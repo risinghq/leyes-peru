@@ -22,7 +22,7 @@ python -m leyes check
 | 2. Constitution, procedure | Reforms with a bill and dated votes                      | 36 of 36       | Closed |
 | 2. Constitution, procedure | Distinct votes with a list of names                      | 62 of 88       | Open   |
 | 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
-| 3. Four laws, text         | Annotations without a decision                           | 182 open       | Open   |
+| 3. Four laws, text         | Annotations without a decision                           | 166 open       | Open   |
 | 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 47 of 54       | Open   |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 2 of 12        | Open   |
 | 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
@@ -62,8 +62,8 @@ needs the legal number of each chamber in `leyes/votaciones.py`.
 | Law                     | Articles       | Open annotations | Paragraphs that match El Peruano |
 | ----------------------- | -------------- | ---------------- | -------------------------------- |
 | Civil Code              | 2,122 of 2,122 | 30               | 3,658 of 3,738                   |
-| Penal Code              | 452 of 452     | 124              | 2,010 of 2,131                   |
-| Criminal Procedure Code | 566 of 566     | 14               | 2,388 of 2,491                   |
+| Penal Code              | 452 of 452     | 117              | 2,008 of 2,128                   |
+| Criminal Procedure Code | 566 of 566     | 5                | 2,380 of 2,474                   |
 | TUO of Ley 27444 (2019) | 265 of 265     | 14               | 1,421 of 1,462                   |
 
 A law closes when it has no open annotation, each paragraph that does not match
@@ -86,14 +86,32 @@ Run `python -m leyes revision pe-codigo-procesal-penal-dl-957` to get the exact
 SPIJ lines. For every change, record the act, provision locator, date rule and
 evidence. Check the affected text on both sides of the effective date.
 
-| Batch                            | Units                                                            | Verification                                                                                                                                                                         |
-| -------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Conditional commencement         | 473, 477, 480                                                    | Find the implementing decree named in [D. Leg. 1757](https://busquedas.elperuano.pe/dispositivo/NL/2583679-3). Keep these amendments out of dated text until the trigger is sourced. |
-| Publication and replacement      | TP-III, 68, 261                                                  | Compare Ley 32735, D. Leg. 1605 and Ley 32255 with the archived text immediately before their changes. Identify the original span for each change.                                   |
-| Quoting and paragraph boundaries | 222, 472                                                         | Compare D. Leg. 1735 against SPIJ. Verify the heading and numbered paragraphs independently.                                                                                         |
-| Competing histories              | 230, 289, 476-A, Segunda disposición modificatoria y derogatoria | Reconcile duplicated paragraphs against the original and each amending act. For 476-A, anchor the first version to D. Leg. 1301.                                                     |
-| Consolidation                    | 103 unmatched comparison paragraphs                              | Classify each mismatch as formatting, version date, source disagreement or missing text. Record the supporting evidence and verify the final diff.                                   |
-| Territorial commencement         | Judicial districts                                               | Source the initial rollout schedule and later amendments. Map effective dates by district and record exceptions for provisions with national commencement.                           |
+| Batch                            | Units                                                       | Verification                                                                                                                                                                                   |
+| -------------------------------- | ----------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Conditional commencement         | 473, 477, 480                                               | Find the implementing decree named in [D. Leg. 1757](https://busquedas.elperuano.pe/dispositivo/NL/2583679-3). Keep these amendments out of dated text until the trigger is sourced.           |
+| Publication and replacement      | TP-III, 68, 261                                             | Dated text checked across the changes by Ley 32735, D. Leg. 1605, Ley 32181 and Ley 32255.                                                                                                     |
+| Quoting and paragraph boundaries | 222, 472                                                    | The heading and numbered paragraphs are checked separately against D. Leg. 1735.                                                                                                               |
+| Competing histories              | 289, 476-A, Segunda disposición modificatoria y derogatoria | Dated text checked. The first version of 476-A starts on the national commencement date under D. Leg. 1301.                                                                                    |
+| Competing histories              | 230                                                         | Still open. The publication order and effective dates disagree for numeral 4. See below.                                                                                                       |
+| Consolidation                    | 94 unmatched comparison paragraphs                          | Classify each mismatch as formatting, version date, source disagreement or missing text. The comparison queue retains the exact paragraphs.                                                    |
+| Territorial commencement         | Judicial districts                                          | The [implementation calendar](vigencia-procesal.md) records the general dates and several exceptions. The archive still needs dated queries by district and the remaining national exceptions. |
+
+The commencement search on December 25, 2026 found no decree implementing the
+rule in article 6 of D. Leg. 1757. The decree that amended the same regulations
+in February 2026 implements Ley 31990. Continue to show the prior text for
+articles 473, 477 and 480 until the required publication is sourced.
+[D. Leg. 1757, article 6 and Fourth Final Provision](https://busquedas.elperuano.pe/dispositivo/NL/2583679-3),
+[D.S. 001-2026-JUS](https://busquedas.elperuano.pe/dispositivo/NL/2483144-1).
+
+For article 230.4, Ley 30096 and its errata amend the text attributed to
+Ley 30077. Ley 30171 then rewrites the same numeral on March 10, 2014. The
+delayed implementation of Ley 30077 is dated July 1, 2014 in SPIJ. OSIPTEL
+applied the Ley 30171 wording in 2016. The sources checked do not settle every
+intermediate interval. The archive still warns about the overlapping texts.
+[Ley 30077](https://elperuano.pe/normaselperuano/2013/08/20/976948-1.html),
+[Ley 30096 and errata](https://leyes.congreso.gob.pe/Documentos/Leyes/30096.pdf#page=6),
+[Ley 30171](https://www.leyes.congreso.gob.pe/Documentos/Leyes/Textos/30171.pdf),
+[OSIPTEL Informe 202-GAL/2016](https://www.osiptel.gob.pe/media/xkwjqhzc/res107-2016-cd_inf202-gal-2016.pdf#page=3).
 
 Keep the code under review until these batches pass and every remaining
 exception has an official source. Verify historical queries across dates and
