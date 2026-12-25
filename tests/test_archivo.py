@@ -336,11 +336,11 @@ class CodigosTest(unittest.TestCase):
                 self.assertIn(entrada, resultado.stdout)
 
     def test_la_consulta_advierte_las_anotaciones_sin_resolver(self):
-        resultado = consulta("ver", "186", "--norma", "pe-codigo-penal-dl-635")
+        resultado = consulta("ver", "52", "--norma", "pe-codigo-penal-dl-635")
 
         self.assertEqual(resultado.returncode, 0, resultado.stderr)
-        self.assertIn("Artículo 186", resultado.stdout)
-        self.assertIn("extremo: la captura no delimita la parte sustituida", resultado.stderr)
+        self.assertIn("Artículo 52", resultado.stdout)
+        self.assertIn("entrada en vigor sin fecha calculable", resultado.stderr)
 
     def test_las_reformas_parciales_conservan_los_numerales_del_articulo_36(self):
         norma = ("--norma", "pe-codigo-penal-dl-635")

@@ -61,7 +61,10 @@ def corregir_lectura(renglones, correcciones):
     for correccion in correcciones:
         exigir_https(correccion["fuente"])
         esperado = correccion["empieza"]
-        posiciones = [i for i, (_, renglon) in enumerate(renglones) if gramatica.compactar(renglon).startswith(esperado)]
+        posiciones = [
+            i for i, (linea, renglon) in enumerate(renglones)
+            if correccion.get("linea", linea) == linea and gramatica.compactar(renglon).startswith(esperado)
+        ]
         if len(posiciones) != correccion.get("apariciones", 1):
             raise ValueError(f"cambió el número de líneas de la corrección para {esperado}: {len(posiciones)}")
 

@@ -672,13 +672,17 @@ class Lector:
             self.pendiente(espera.linea, resolucion["motivo"], espera.anotacion)
             self.espera = replace(espera, ambito="vigencia-pendiente")
             return
-        if resolucion["accion"] != "cerrar":
+        if resolucion["accion"] not in {"cerrar", "sustituir"}:
             raise ValueError(f"acción de revisión desconocida: {resolucion['accion']}")
 
-        cerrados = [p for p in self.vivos() if p.texto.startswith(resolucion["parrafo"])]
-        if len(cerrados) != 1:
-            raise ValueError(f"la resolución no señala un único párrafo vigente: {resolucion['unidad']}")
-        cerrados[0].hasta, cerrados[0].acto_fin = espera.acto.desde, espera.acto.id
+        prefijos = resolucion["parrafos"] if resolucion["accion"] == "sustituir" else [resolucion["parrafo"]]
+        for prefijo in prefijos:
+            cerrados = [p for p in self.vivos() if p.texto.startswith(prefijo)]
+            if len(cerrados) != 1:
+                raise ValueError(f"la resolución no señala un único párrafo vigente: {resolucion['unidad']}, {prefijo}")
+            cerrados[0].hasta, cerrados[0].acto_fin = espera.acto.desde, espera.acto.id
+        if resolucion["accion"] == "sustituir":
+            self.espera = replace(espera, sustituye=False)
 
     def vivos(self):
         return [p for p in self.actual.parrafos if p.hasta is None]
