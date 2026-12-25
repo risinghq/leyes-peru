@@ -40,7 +40,7 @@ def del_procedimiento():
     for periodo, camara, total in proyectos.revisar_registros():
         yield f"Registro de proyectos {periodo}, {camara}. Expedientes: {total}."
     yield f"Reformas constitucionales frustradas: {proyectos.revisar_fichas(votaciones.catalogo())}."
-    yield f"Leyes que modifican códigos, con expediente: {expedientes.revisar()}."
+    yield f"Leyes que modifican códigos, con expediente: {expedientes.revisar(expedientes.catalogo())}."
     yield f"Inventario nacional. Normas: {inventario.revisar()}."
 
 

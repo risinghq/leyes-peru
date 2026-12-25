@@ -158,11 +158,19 @@ import the page of that same bill, and the page of another bill adds to the
 joined bills. For a new law, the main bill is the one with the most steps, so
 import the pages of all its bills together.
 
-For a bill in a historical Congress archive, add the official `fuente` and the
-dated steps directly to
-[`catalogo/expedientes.json`](../catalogo/expedientes.json). A step can link its
-own `fuente`, such as the Diario de los Debates or a voting report. Check the
-dates and links with `python -m leyes expediente ley-31333`.
+For a bill in a historical Congress archive, write one `ley-NNNNN.json` per law,
+with the bills, the official `fuente` and the dated steps, as
+[`catalogo/expedientes.json`](../catalogo/expedientes.json) holds them. A step
+can link its own `fuente`, such as the Diario de los Debates or a voting report.
+Then add the folder to the catalog and read the result:
+
+```sh
+python herramientas/incorporar-expedientes.py capturas/registros
+python -m leyes expediente ley-31333
+```
+
+The command replaces the record of a law that already has one. It writes nothing
+when a record breaks a rule of `python -m leyes check`.
 
 When the historical indexes do not identify a bill, omit `proyecto` and record
 `brecha.detalle` with the search result and `brecha.fuentes` with the official

@@ -79,9 +79,9 @@ def verificar_fuente(url):
         raise ValueError(f"fuente ajena al Congreso: {url}")
 
 
-def revisar():
+def revisar(registros):
     leyes, registrados = leyes_modificatorias(), proyectos.por_numero(PERIODO)
-    for ley, registro in catalogo().items():
+    for ley, registro in registros.items():
         if ley not in leyes:
             raise ValueError(f"expediente de una ley que no modifica ningún código: {ley}")
 
@@ -108,4 +108,4 @@ def revisar():
                 verificar_fuente(paso["fuente"])
         if (leyes[ley] in publicaciones(registro)) == ("diferencia" in registro):
             raise ValueError(f"fecha de publicación sin conciliar entre SPIJ y el Congreso: {ley}")
-    return len(catalogo())
+    return len(registros)

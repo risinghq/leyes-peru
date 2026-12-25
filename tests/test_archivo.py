@@ -320,6 +320,26 @@ class ExpedientesTest(ConCopia):
         self.assertEqual(resultado.returncode, 0, resultado.stderr)
         self.assertEqual(self.leer("catalogo/expedientes.json")["ley-32331"], anterior)
 
+    def incorporar(self, registro):
+        (self.directorio / "ley-25291.json").write_text(json.dumps(registro), encoding="utf-8")
+        return ejecutar(self.copia, "herramientas/incorporar-expedientes.py", str(self.directorio))
+
+    def test_incorporar_agrega_un_registro_valido_y_rechaza_uno_sin_conciliar(self):
+        anteriores = self.leer("catalogo/expedientes.json")
+        paso = {"fecha": "1990-12-24", "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO", "detalle": "Ley 25291"}
+        fuente = "https://www2.congreso.gob.pe/ley/25291"
+        registro = {"proyecto": "00263/1990-CR", "acumulados": [], "fuente": fuente, "seguimientos": [paso]}
+
+        rechazado = self.incorporar(registro | {"seguimientos": [paso | {"fecha": "1990-12-25"}]})
+        sin_cambios = self.leer("catalogo/expedientes.json")
+        aceptado = self.incorporar(registro)
+
+        self.assertEqual(rechazado.returncode, 1)
+        self.assertIn("sin conciliar entre SPIJ y el Congreso: ley-25291", rechazado.stderr)
+        self.assertEqual(sin_cambios, anteriores)
+        self.assertEqual(aceptado.returncode, 0, aceptado.stderr)
+        self.assertEqual(self.leer("catalogo/expedientes.json"), anteriores | {"ley-25291": registro})
+
     def test_la_cobertura_cuenta_las_votaciones_y_no_la_agenda(self):
         registros = self.leer("catalogo/expedientes.json")
         for ley, estado, detalle in [
