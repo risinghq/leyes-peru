@@ -17,6 +17,30 @@ def consulta(*arguments):
 
 
 class CorpusTest(unittest.TestCase):
+    def test_incorporacion_de_las_atribuciones_de_ambas_camaras(self):
+        for article, chamber in [("102-A", "Senado"), ("102-B", "Cámara de Diputados")]:
+            with self.subTest(article=article):
+                before = consulta("ver", article, "--fecha", "2026-04-11")
+                after = consulta("ver", article, "--fecha", "2026-04-12")
+                history = consulta("historial", article)
+
+                self.assertEqual(before.returncode, 0, before.stderr)
+                self.assertEqual(after.returncode, 0, after.stderr)
+                self.assertEqual(history.returncode, 0, history.stderr)
+                self.assertIn("incorporado desde 2026-04-12", before.stdout)
+                self.assertIn(chamber, after.stdout)
+                self.assertIn("\tincorporado", history.stdout)
+
+    def test_busqueda_respeta_la_incorporacion(self):
+        query = "aprobar las propuestas normativas"
+        before = consulta("buscar", query, "--fecha", "2026-04-11")
+        after = consulta("buscar", query, "--fecha", "2026-04-12")
+
+        self.assertEqual(before.returncode, 0, before.stderr)
+        self.assertEqual(after.returncode, 0, after.stderr)
+        self.assertEqual(before.stdout, "")
+        self.assertIn("102-B\t", after.stdout)
+
     def test_derogacion_conserva_la_consulta_historica(self):
         before = consulta("ver", "90-A", "--fecha", "2026-04-11")
         after = consulta("ver", "90-A", "--fecha", "2026-04-12")
