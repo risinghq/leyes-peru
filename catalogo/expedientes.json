@@ -424,6 +424,39 @@
     },
     "seguimientos": []
   },
+  "ley-26770": {
+    "proyecto": "02023/1996-CR",
+    "acumulados": [
+      "01702/1996-CR",
+      "01934/1996-CR",
+      "02184/1996-CR",
+      "02280/1996-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/CLProLey1995.nsf/e3b9fd5d0eae135805256dec006f5871/62c5f54cae9bbd6e05256ce10069f6d8?Click=&OpenDocument=",
+    "brecha": {
+      "detalle": "El artículo 1 modifica el inciso 3 del artículo 78 del Código Penal: en los casos de acción privada, añade desistimiento y transacción como causas de extinción. El artículo 2 sustituye el artículo 178: prescribe alimentos para la prole, delimita los casos de acción privada y conserva para el artículo 175 la exención por matrimonio con consentimiento. El registro del Congreso identifica el Proyecto 2023/1996-CR, aprobado el 03/04/1997, y agrupa 1702, 1934, 2184 y 2280/1996-CR. No muestra votación nominal ni los títulos individuales de 1702, 2184 y 2280; el testimonio de Beatriz Merino en una publicación del Congreso identifica su autoría del Proyecto 1934 y describe esa propuesta. La publicación de la Ley fue el 15/04/1997.",
+      "fuentes": [
+        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26770.pdf",
+        "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/CLProLey1995.nsf/e3b9fd5d0eae135805256dec006f5871/62c5f54cae9bbd6e05256ce10069f6d8?Click=&OpenDocument=",
+        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/",
+        "https://www2.congreso.gob.pe/sicr/cendocbib/con_uibd.nsf/F133B7F034D38D66052574AC006C9C67/$FILE/Townsend_Cuotas_Oportunidades.pdf"
+      ]
+    },
+    "seguimientos": [
+      {
+        "fecha": "1997-04-15",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26770",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26770.pdf"
+      },
+      {
+        "fecha": "1997-04-03",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "La ficha del Congreso registra el dictamen favorable de Justicia por mayoría, el pase a Orden del Día y la aprobación del proyecto.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/CLProLey1995.nsf/e3b9fd5d0eae135805256dec006f5871/62c5f54cae9bbd6e05256ce10069f6d8?Click=&OpenDocument="
+      }
+    ]
+  },
   "ley-27153": {
     "proyecto": "03984/1998-CR",
     "acumulados": [

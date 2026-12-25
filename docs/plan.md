@@ -275,7 +275,7 @@ December 18 as the publication date. The archive also links Leyes 27153, 29263,
 30311, 30313, 30323, 30327, 30364, 30403, 30997, 31146 and 31312 to Congress
 records with dated votes. Ley 26572 links to
 [Project 640/95-CR, approved by unanimous vote on December 7, 1995](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/8E42873B977293D705257816005A1BFC/$FILE/PLO-1995-19A.pdf#page=77).
-Of the 302 distinct amending laws, 135 still need bill links or individual gap
+Of the 302 distinct amending laws, 134 still need bill links or individual gap
 records. None of the 302 has a nominal vote list transcribed in the archive. The
 period totals in `python -m leyes cobertura` count law links per instrument, so
 a law modifying two instruments appears in both totals. Use
