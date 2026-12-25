@@ -24,7 +24,7 @@ python -m leyes check
 | 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
 | 3. Four laws, text         | Annotations without a decision                           | 15 open        | Open   |
 | 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 57 of 57       | Closed |
-| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 105 of 302     | Open   |
+| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 111 of 302     | Open   |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 2 of 12        | Open   |
 | 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
 | 5. National inventory      | Laws with dated text                                     | 5 of 157       | Open   |
@@ -269,13 +269,14 @@ The bills for Ley 31333, Ley 31338 and Ley 31347 come from the 2016–2021
 Congress. For Ley 31960, the bill page gives December 19, 2023 and the
 publication register gives December 18. The archive records both dates and uses
 December 18 as the publication date. The archive also links Leyes 27153, 29263,
-29783, 30214, 30219, 30222, 30230, 30251, 30253, 30292, 30299, 30304, 30311,
-30313, 30323, 30327, 30364, 30403, 30997, 31146 and 31312 to Congress records
-with dated votes. Of the 302 distinct amending laws, 197 still need bill links
-or individual gap records. None of the 302 has a nominal vote list transcribed
-in the archive. The period totals in `python -m leyes cobertura` count law links
-per instrument, so a law modifying two instruments appears in both totals. Use
-`expedientes.leyes_modificatorias()` for the distinct denominator.
+29783, 30111, 30124, 30151, 30162, 30171, 30179, 30214, 30219, 30222, 30230,
+30251, 30253, 30292, 30299, 30304, 30311, 30313, 30323, 30327, 30364, 30403,
+30997, 31146 and 31312 to Congress records with dated votes. Of the 302 distinct
+amending laws, 191 still need bill links or individual gap records. None of the
+302 has a nominal vote list transcribed in the archive. The period totals in
+`python -m leyes cobertura` count law links per instrument, so a law modifying
+two instruments appears in both totals. Use `expedientes.leyes_modificatorias()`
+for the distinct denominator.
 [2016–2021 law register](https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/D_v07?Count=1000&Expand=2&OpenForm=&Seq=1&Start=1),
 [2023–2024 publication register](https://www.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/publicaciones-24/leyes-2023-2024.pdf#page=7).
 
