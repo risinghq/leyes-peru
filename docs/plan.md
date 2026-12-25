@@ -24,7 +24,7 @@ python -m leyes check
 | 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
 | 3. Four laws, text         | Annotations without a decision                           | 15 open        | Open   |
 | 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 57 of 57       | Closed |
-| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 136 of 302     | Open   |
+| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 137 of 302     | Open   |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 2 of 12        | Open   |
 | 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
 | 5. National inventory      | Laws with dated text                                     | 5 of 157       | Open   |
@@ -289,7 +289,7 @@ title and lists Projects 2481, 2588 and 2591 as grouped initiatives. The
 December 22, 1998 plenary record gives the four project numbers, their authors,
 the collective subject and a vote of 54–6–7. Individual Congress dossiers with
 the titles of Projects 2481/96-CR, 2588/96-CR and 2591/96-CR were not located;
-the docket gap is recorded with the vote. Of the 302 distinct amending laws, 114
+the docket gap is recorded with the vote. Of the 302 distinct amending laws, 113
 still need bill links or individual gap records. Ley 27054 links to Project
 3278/97-CR and ten grouped initiatives. The official voting act identifies
 Projects 3414, 3443, 3469, 3472, 3488, 3533 and 3627/97-CR, and Projects 4053,
@@ -363,6 +363,13 @@ law was published on November 15.
 68–16–12. The law was published on December 17.
 [December 14 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/21DDB99381C6CA5505256D810053DB23),
 [official law record](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27224.pdf).
+Ley 27244 links Projects 3856, 4193 and 4233/98-CR. The vote heading uses
+4233/98-CR, while the debate introduction says 4233/99-CR. On December 9, the
+Pleno approved the substitute text on cultural heritage offenses unanimously,
+with 93 votes in favor. The law was published on December 26.
+[December 9 Diario de Debates](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256843000526C3/$FILE/PLO-1999-21.pdf#page=31),
+[Law 27244](https://www2.congreso.gob.pe/sicr/cendocbib/con2_uibd.nsf/A9FC1BA552AFDE11052577E30074E77F/$FILE/7Ley27244.pdf#page=1),
+[official Penal Code publication note](https://www2.congreso.gob.pe/sicr/cendocbib/con5_uibd.nsf/930F1C21337D6263052586F40028372A/$FILE/CODIGOPENAL.pdf#page=158).
 None of the 302 has a nominal vote list transcribed in the archive. The period
 totals in `python -m leyes cobertura` count law links per instrument, so a law
 modifying two instruments appears in both totals. Use
