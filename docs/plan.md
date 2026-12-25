@@ -392,7 +392,12 @@ on June 19.
 Ley 27291 links Project 5650/99-CR. On June 1, the Pleno unanimously approved
 the substitute text with 65 votes. The law was published on June 24.
 [June 1 Diario de Debates](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568F200148741/$FILE/SLO-1999-6C.pdf#page=29),
-[Law 27291](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27291.pdf). None
+[Law 27291](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27291.pdf). Ley
+27295 links Project 5763/99-CR. On June 22, the Pleno approved the substitute
+text by 53–4–12. The law, which also amended Penal Code articles 209 and 211,
+was published on June 29.
+[June 22 Diario de Debates](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256906006FC9C6/$FILE/SLO-1999-9B.pdf#page=20),
+[Law 27295](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27295.pdf). None
 of the 302 has a nominal vote list transcribed in the archive. The period totals
 in `python -m leyes cobertura` count law links per instrument, so a law
 modifying two instruments appears in both totals. Use
@@ -400,7 +405,7 @@ modifying two instruments appears in both totals. Use
 [2016–2021 law register](https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/D_v07?Count=1000&Expand=2&OpenForm=&Seq=1&Start=1),
 [2023–2024 publication register](https://www.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/publicaciones-24/leyes-2023-2024.pdf#page=7).
 
-The first sourced 141 laws are linked in `catalogo/expedientes.json`. Continue
+The first sourced 142 laws are linked in `catalogo/expedientes.json`. Continue
 with older laws in Congress registers and record a gap by law when no bill or
 dated vote can be sourced. Use `python -m leyes expediente ley-<number>` to
 inspect a link and `python -m leyes cobertura` to check the distinct-law
