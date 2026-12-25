@@ -385,6 +385,44 @@
       }
     ]
   },
+  "ley-30924": {
+    "proyecto": "00742/2016-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00742",
+    "seguimientos": [
+      {
+        "fecha": "2019-03-29",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "El índice de leyes del Congreso identifica el Proyecto 00742 para la Ley 30924, que incorpora la pena de multa al delito de trabajo forzoso y modifica los artículos 168-B y 195 del Código Penal."
+      },
+      {
+        "fecha": "2019-03-07",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El registro del Congreso consigna la aprobación del proyecto en el Pleno el 7 de marzo de 2019."
+      }
+    ]
+  },
+  "ley-30963": {
+    "proyecto": "01536/2016-CR",
+    "acumulados": [
+      "02684/2017-CR",
+      "03008/2017-CR",
+      "03013/2017-CR"
+    ],
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/01536PL20191017.pdf#page=5",
+    "seguimientos": [
+      {
+        "fecha": "2019-06-18",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "El seguimiento agrupa 01536, 02684, 03008 y 03013. Sus títulos tratan sanciones por explotación sexual, reglas procesales para feminicidio, imprescriptibilidad de trata de menores y penas para encubrimiento de delitos sexuales."
+      },
+      {
+        "fecha": "2019-05-16",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "Tras la reconsideración del voto del 7 de marzo, el Pleno aprobó un nuevo texto sustitutorio y lo exoneró de segunda votación."
+      }
+    ]
+  },
   "ley-30997": {
     "proyecto": "01866/2017-CR",
     "acumulados": [
