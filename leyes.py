@@ -79,6 +79,8 @@ def validate_vote(vote_id, vote):
     date.fromisoformat(vote["fecha"])
     for tally in vote["recuentos"]:
         source_url(tally)
+    if "constancias" in vote:
+        source_url(vote["constancias"])
 
     nominal = vote.get("nominal")
     if nominal is None:

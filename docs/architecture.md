@@ -21,7 +21,11 @@ El autor del commit es quien incorporó el cambio al repositorio.
 
 Los registros en `reformas/` enlazan la publicación oficial con las
 votaciones de la versión aprobada. Cada registro en `votaciones/` identifica
-la sesión, el texto votado y la fuente. Los registros en `proyectos/` conservan
+la sesión, el texto votado y la fuente. Un CSV con el mismo nombre contiene
+las entradas del registro nominal cuando están verificadas. Conserva los
+recuentos de otras fuentes con el alcance de cada publicación y registra las
+constancias orales por separado.
+Los registros en `proyectos/` conservan
 el expediente y el resultado, incluso cuando el proyecto se archiva.
 
 Las fuentes de consulta incluyen el [SPIJ público](https://spij.minjus.gob.pe/spij-ext-web/#/sidenav),
