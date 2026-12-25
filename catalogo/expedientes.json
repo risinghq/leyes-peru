@@ -5189,6 +5189,31 @@
       }
     ]
   },
+  "ley-30054": {
+    "proyecto": "00195/2011-CR",
+    "acumulados": ["01632/2012-PE", "01937/2012-CR"],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00195",
+    "seguimientos": [
+      {
+        "fecha": "2013-05-02",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó en primera votación el texto sustitutorio de los Proyectos 00195/2011-CR («Ley que modifica el numeral 5 artículo 108 del Código Penal»), 01632/2012-PE («Ley que agrava penas y restringe beneficios penitenciarios en delitos cometidos contra los efectivos policiales o de las Fuerzas Armadas, Magistrados del Poder Judicial o del Ministerio Público en el ejercicio de sus funciones») y 01937/2012-CR («Ley que modifica el artículo 108 del Código Penal referido al Homicidio Calificado - Asesinato»). El expediente registra la segunda votación el 30/05/2013.",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00195"
+      },
+      {
+        "fecha": "2013-05-30",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El expediente registra la segunda votación del texto sustitutorio de los tres proyectos.",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00195"
+      },
+      {
+        "fecha": "2013-06-30",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30054.",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00195"
+      }
+    ]
+  },
   "ley-30068": {
     "proyecto": "00287/2011-CR",
     "acumulados": [
