@@ -12,10 +12,11 @@
         "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=60",
         "format": "application/pdf",
         "cover_date": "2025-01-23",
-        "text_cutoff_date": "2025-01-23"
+        "text_cutoff_date": "2025-01-23",
+        "pdf_sha256": "b55f61d5c83742c175cff07bda2e368f10d4c63acd8009690da658b9fd04ed0d"
       },
-      "sha256": "bd07bbbff0941aa50d4e145a03d781508a89a0b3604269152ac1b7bef484a51d",
-      "text_method": "pdftotext (Poppler default reading order); covers, contents, running headers, and clearly bounded non-operative material removed; amendment annotations retained."
+      "sha256": "cdcd213d78b00b9384262001c2fe61f64305925a4554c66d3b38fe92870f1dab",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigo-civil.py. Includes the promulgation decree and the code with amendment notes."
     },
     {
       "id": "pe-codigo-penal-dl-635",

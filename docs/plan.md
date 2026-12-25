@@ -59,13 +59,13 @@ needs the legal number of each chamber in `leyes/votaciones.py`.
 
 ## Milestone 3: the four laws
 
-| Law                     | Articles       | Open annotations | Paragraphs that match El Peruano |
-| ----------------------- | -------------- | ---------------- | -------------------------------- |
-| Civil Code              | 2,122 of 2,122 | 0                | 3,660 of 3,740                   |
-| Penal Code              | 452 of 452     | 109              | 2,008 of 2,128                   |
-| Criminal Procedure Code | 566 of 566     | 5                | 2,380 of 2,474                   |
-| TUO of Ley 27444 (2019) | 265 of 265     | 0                | 1,421 of 1,462                   |
-| TUO of Ley 27444 (2026) | 244 of 244     | 0                | 1,387 of 1,458                   |
+| Law                     | Articles       | Open annotations | Paragraphs that match the reference edition |
+| ----------------------- | -------------- | ---------------- | ------------------------------------------- |
+| Civil Code              | 2,122 of 2,122 | 0                | 3,717 of 3,740                              |
+| Penal Code              | 452 of 452     | 109              | 2,008 of 2,128                              |
+| Criminal Procedure Code | 566 of 566     | 5                | 2,380 of 2,474                              |
+| TUO of Ley 27444 (2019) | 265 of 265     | 0                | 1,421 of 1,462                              |
+| TUO of Ley 27444 (2026) | 244 of 244     | 0                | 1,387 of 1,458                              |
 
 A law closes when it has no open annotation, each paragraph that does not match
 has a decision, and each amending law of Congress has a bill or a recorded gap.
@@ -78,9 +78,9 @@ Work in this order:
    May 13 errata. Its comparison with the July MINJUSDH edition has 71 unmatched
    paragraphs, including differences in the numeral labels printed in each
    edition.
-3. Civil Code: the dated record includes all resolved annotations. The
-   comparison has 80 unmatched paragraphs. Articles 2030 through 2035 were
-   repealed on July 13, 1995 and reinstated on April 19, 1996.
+3. Civil Code: the annotation queue is empty. The 23 remaining comparison
+   differences have a [review record](cotejo-codigo-civil.md). Articles 2030
+   through 2035 were repealed on July 13, 1995 and reinstated on April 19, 1996.
    [Ley 26497, Seventh Final Provision](https://portal.jne.gob.pe/portal_documentos/files/923b709c-99ac-4277-bd88-8986a8fd7462.pdf#page=83),
    [Ley 26589, article 1](https://www.leyes.congreso.gob.pe/documentos/Leyes/26589.pdf#page=1).
 4. Penal Code: 109 annotations. Start with the articles that have a letter and

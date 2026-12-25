@@ -141,6 +141,8 @@ def revisar_compilaciones():
         cuerpo = texto_compilado(clave)
         if not cuerpo.strip() or "\ufffd" in cuerpo:
             raise ValueError(f"transcripción ilegible: {clave}")
+        if fuentes.resumen(cuerpo.encode("utf-8")) != registro["sha256"]:
+            raise ValueError(f"la transcripción no coincide con su huella: {clave}")
     return len(compilaciones())
 
 
