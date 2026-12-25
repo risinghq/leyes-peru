@@ -1,3 +1,4 @@
+import re
 from datetime import date
 from urllib.parse import urlsplit
 
@@ -8,6 +9,8 @@ ARCHIVO = "catalogo/expedientes.json"
 PERIODO = "2021"
 INICIO_DEL_PERIODO = "2021-07-27"
 PUBLICADA = "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO"
+EN_AGENDA = "PASÓ A LA ORDEN DEL DÍA"
+VOTO = re.compile(r"VOTACI|\bVOTOS?\b|UNANIM|ABSTENCI")
 
 
 def catalogo():
@@ -50,7 +53,11 @@ def unidades(ley):
 
 
 def votaciones(ley):
-    return [paso for paso in expediente(ley)["seguimientos"] if "VOTACI" in paso["detalle"].upper()]
+    return [
+        paso
+        for paso in expediente(ley)["seguimientos"]
+        if paso["estado"] != EN_AGENDA and VOTO.search(paso["detalle"].upper())
+    ]
 
 
 def vinculacion(clave):

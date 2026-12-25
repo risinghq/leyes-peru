@@ -320,6 +320,20 @@ class ExpedientesTest(ConCopia):
         self.assertEqual(resultado.returncode, 0, resultado.stderr)
         self.assertEqual(self.leer("catalogo/expedientes.json")["ley-32331"], anterior)
 
+    def test_la_cobertura_cuenta_las_votaciones_y_no_la_agenda(self):
+        registros = self.leer("catalogo/expedientes.json")
+        for ley, estado, detalle in [
+            ("ley-25291", "APROBADO EN EL PLENO", "El Pleno aprobó el texto por unanimidad."),
+            ("ley-25372", "PASÓ A LA ORDEN DEL DÍA", "El acta no registra una votación ese día."),
+        ]:
+            paso = {"fecha": "1990-11-29", "estado": estado, "detalle": detalle}
+            registros[ley] = {"proyecto": "00263/1990-CR", "acumulados": [], "seguimientos": [paso]}
+        self.escribir("catalogo/expedientes.json", registros)
+
+        resultado = consulta("cobertura", raiz=self.copia)
+
+        self.assertRegex(resultado.stdout, r"pe-codigo-civil-dl-295\t1990-1992\t4\t2\t2/2 [^\t]+\t1/2 ")
+
 
 class CodigosTest(unittest.TestCase):
     def test_la_clausula_de_vigencia_de_la_ley_fija_la_fecha(self):
