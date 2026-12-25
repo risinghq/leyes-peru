@@ -261,6 +261,130 @@
       }
     ]
   },
+  "ley-30737": {
+    "proyecto": "02408/2017-PE",
+    "acumulados": [],
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/02408PL20181226.pdf#page=2",
+    "seguimientos": [
+      {
+        "fecha": "2018-03-12",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "El seguimiento del Proyecto 02408 registra la publicación de la Ley 30737."
+      },
+      {
+        "fecha": "2018-03-08",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El seguimiento registra la aprobación en primera votación del texto sobre pago de reparación civil en casos de corrupción y delitos conexos."
+      }
+    ]
+  },
+  "ley-30819": {
+    "proyecto": "00176/2016-CR",
+    "acumulados": [
+      "00178/2016-CR",
+      "00877/2016-CR",
+      "01026/2016-CR",
+      "00347/2016-CR"
+    ],
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/00176PL20190530.pdf#page=4",
+    "seguimientos": [
+      {
+        "fecha": "2018-07-13",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "El seguimiento de 00176 agrupa 00178, 00877, 01026 y 00347. La ley modifica artículos del Código Penal y del Código de los Niños y Adolescentes para ampliar la protección frente a violencia contra mujeres e integrantes del grupo familiar."
+      },
+      {
+        "fecha": "2018-05-10",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto sustitutorio en primera votación y lo exoneró de segunda votación."
+      }
+    ]
+  },
+  "ley-30822": {
+    "proyecto": "00350/2016-CR",
+    "acumulados": ["01161/2016-SBS"],
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/00350PL20181203.pdf#page=8",
+    "seguimientos": [
+      {
+        "fecha": "2018-07-19",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "El seguimiento registra la publicación de la Ley 30822. Unas páginas agrupan los proyectos 00350 y 01161; otra menciona la acumulación de 02923. Se registra 01161, que aparece en la línea final de proyectos agrupados, y queda pendiente reconciliar 02923."
+      },
+      {
+        "fecha": "2018-06-13",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el dictamen sobre regulación y supervisión de cooperativas de ahorro y crédito y lo exoneró de segunda votación."
+      }
+    ]
+  },
+  "ley-30838": {
+    "proyecto": "00460/2016-CR",
+    "acumulados": [],
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/00460PL20190603.pdf#page=35",
+    "seguimientos": [
+      {
+        "fecha": "2018-08-04",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "El seguimiento registra la publicación de la Ley 30838. Las páginas del informe discrepan sobre la lista de proyectos acumulados, incluso sobre si corresponde 02415 o 02416. Se omiten los acumulados hasta reconciliar cada identificador y título."
+      },
+      {
+        "fecha": "2018-06-26",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "Tras una votación anterior el 2018-05-17, el Pleno aprobó un nuevo texto sustitutorio el 2018-06-26 y lo exoneró de segunda votación. La ley fortalece la prevención y sanción de delitos contra la libertad e indemnidad sexuales."
+      }
+    ]
+  },
+  "ley-30862": {
+    "proyecto": "00062/2016-CR",
+    "acumulados": [],
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/00062PL20190521.pdf#page=15",
+    "seguimientos": [
+      {
+        "fecha": "2018-10-25",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "El seguimiento registra la publicación de la Ley 30862. El informe da números distintos de proyectos acumulados según la página; no se registra ningún sufijo acumulado hasta reconciliar cada título."
+      },
+      {
+        "fecha": "2018-09-06",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto sustitutorio que fortalece normas para prevenir, sancionar y erradicar la violencia contra las mujeres y los integrantes del grupo familiar, y lo exoneró de segunda votación."
+      }
+    ]
+  },
+  "ley-30875": {
+    "proyecto": "03375/2018-CR",
+    "acumulados": [],
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/03375PL20190226.pdf#page=1",
+    "seguimientos": [
+      {
+        "fecha": "2018-11-29",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "El seguimiento del Proyecto 03375 registra la publicación de la Ley 30875, que agrava las penas para delitos graves cometidos por transportistas públicos contra pasajeros."
+      },
+      {
+        "fecha": "2018-10-30",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó un nuevo texto sustitutorio en primera votación y lo exoneró de segunda votación."
+      }
+    ]
+  },
+  "ley-30901": {
+    "proyecto": "00258/2017-CR",
+    "acumulados": [],
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/00258PL20190703.pdf#page=14",
+    "seguimientos": [
+      {
+        "fecha": "2018-12-29",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "El seguimiento registra la publicación de la Ley 30901. Las páginas del informe discrepan sobre un identificador acumulado (02420 o 02451); se omiten los acumulados hasta reconciliar cada título."
+      },
+      {
+        "fecha": "2018-11-22",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto consensuado y lo exoneró de segunda votación. El título establece un subregistro de condenas y la inhabilitación definitiva para actividades de cuidado o vigilancia de niñas, niños y adolescentes."
+      }
+    ]
+  },
   "ley-30997": {
     "proyecto": "01866/2017-CR",
     "acumulados": [
