@@ -374,8 +374,8 @@ Ley 27265 links Project 2505/96-CR. After the Executive observed the autógrafa,
 the Pleno approved the corrected text on May 3, 2000, by 52–3–12. The law was
 published on May 22, 2000.
 [May 3 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/D0C0BCDAF26C230205256D810053DB27),
-[Law 27265](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27265.pdf). None
-Ley 27270 links Projects 4173 and 4184/98-CR. On May 4, the Pleno approved their
+[Law 27265](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27265.pdf). Ley
+27270 links Projects 4173 and 4184/98-CR. On May 4, the Pleno approved their
 substitute text unanimously, with 65 votes. On May 10, it approved a
 reconsideration by 69–2–4 to remove the redundant phrase “por su identidad
 sexual” from article 323; the published law excludes that phrase. The law was
@@ -389,6 +389,10 @@ fourth modifying provision amended Penal Code article 215. The law was published
 on June 19.
 [May 19 Comisión Permanente act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/A2B3B8A4221CC6AA05256D810053DB2C),
 [Law 27287](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27287.pdf). None
+Ley 27291 links Project 5650/99-CR. On June 1, the Pleno unanimously approved
+the substitute text with 65 votes. The law was published on June 24.
+[June 1 Diario de Debates](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568F200148741/$FILE/SLO-1999-6C.pdf#page=29),
+[Law 27291](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27291.pdf). None
 of the 302 has a nominal vote list transcribed in the archive. The period totals
 in `python -m leyes cobertura` count law links per instrument, so a law
 modifying two instruments appears in both totals. Use
@@ -396,7 +400,7 @@ modifying two instruments appears in both totals. Use
 [2016–2021 law register](https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/D_v07?Count=1000&Expand=2&OpenForm=&Seq=1&Start=1),
 [2023–2024 publication register](https://www.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/publicaciones-24/leyes-2023-2024.pdf#page=7).
 
-The first sourced 140 laws are linked in `catalogo/expedientes.json`. Continue
+The first sourced 141 laws are linked in `catalogo/expedientes.json`. Continue
 with older laws in Congress registers and record a gap by law when no bill or
 dated vote can be sourced. Use `python -m leyes expediente ley-<number>` to
 inspect a link and `python -m leyes cobertura` to check the distinct-law
