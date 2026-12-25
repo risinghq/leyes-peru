@@ -340,7 +340,8 @@ class CodigosTest(unittest.TestCase):
 
         self.assertEqual(resultado.returncode, 0, resultado.stderr)
         self.assertIn("Artículo 52", resultado.stdout)
-        self.assertIn("entrada en vigor sin fecha calculable", resultado.stderr)
+        self.assertNotIn("entrada en vigor sin fecha calculable", resultado.stderr)
+        self.assertIn("La Ley 29499 remite el inicio a calendarios", resultado.stderr)
 
     def test_las_reformas_parciales_conservan_los_numerales_del_articulo_36(self):
         norma = ("--norma", "pe-codigo-penal-dl-635")

@@ -570,6 +570,12 @@ class Lector:
             traslado = g.REUBICACION_EN_DESTINO.search(texto)
             if traslado and traslado[1].upper() == self.actual.id and acto and acto.fechado and acto.id in self.actos:
                 self.fechar_reubicacion(numero, acto)
+            resolucion = self.resoluciones.pop((self.actual.id, texto), None)
+            if resolucion:
+                if resolucion["accion"] != "omitir-cita":
+                    raise ValueError(f"acción inválida para una mención: {resolucion['unidad']}")
+                self.pendiente(numero, resolucion["motivo"], texto)
+                return
         if acto and g.ANUNCIA_TEXTO.search(texto):
             self.anuncio = Espera(acto, "unidad", marca, texto, numero, True)
         if not g.NOTA.match(texto):
@@ -669,6 +675,10 @@ class Lector:
 
     def aplicar_resolucion(self, resolucion, espera):
         if resolucion["accion"] == "omitir-cita":
+            self.pendientes[:] = [
+                pendiente for pendiente in self.pendientes
+                if (pendiente.unidad, pendiente.linea) != (self.actual.id, espera.linea)
+            ]
             self.pendiente(espera.linea, resolucion["motivo"], espera.anotacion)
             self.espera = replace(espera, ambito="vigencia-pendiente")
             return

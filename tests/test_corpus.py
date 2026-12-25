@@ -91,6 +91,15 @@ class CorpusTest(unittest.TestCase):
         self.assertIn("pe-codigo-penal-dl-635 · 121, 122", result.stdout)
         self.assertIn("AV0491220210709.pdf", result.stdout)
 
+    def test_decision_de_cambio_de_rubro_del_codigo_penal(self):
+        result = consulta("revision", "pe-codigo-penal-dl-635")
+
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("cambia la mención del Capítulo Único a Capítulo I", result.stdout)
+        self.assertNotIn("anotación sin forma reconocida", result.stdout)
+        self.assertNotIn("entrada en vigor sin fecha calculable", result.stdout)
+        self.assertIn("La Ley 29499 remite el inicio a calendarios", result.stdout)
+
     def test_reforma_enlaza_los_articulos_y_la_evidencia_de_votacion(self):
         result = consulta("reforma", "ley-31988")
 
