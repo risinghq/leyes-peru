@@ -67,6 +67,17 @@ def corregir_lectura(renglones, correcciones):
         renglones[posicion] = (numero, correccion["leer"] + cuerpo[len(esperado):])
 
 
+def reemplazar_referencias(renglones, sustituciones):
+    for sustitucion in sustituciones:
+        exigir_https(sustitucion["fuente"])
+        referencia = sustitucion["referencia"]
+        apariciones = sum(renglon.count(referencia) for _, renglon in renglones)
+        if apariciones != sustitucion["apariciones"]:
+            raise ValueError(f"cambió el número de apariciones de {referencia}: {apariciones}")
+        renglones = [(numero, renglon.replace(referencia, sustitucion["leer"])) for numero, renglon in renglones]
+    return renglones
+
+
 def renglones(registro, textos=None):
     leidos = []
     for parte in registro["capturas"]:
@@ -74,7 +85,7 @@ def renglones(registro, textos=None):
         fin = ubicar(propios, parte["fin"], 1) if "fin" in parte else len(propios)
         acotados = propios[ubicar(propios, parte["inicio"], parte["ocurrencia"]):fin]
         corregir_lectura(acotados, parte.get("correcciones", ()))
-        leidos += acotados
+        leidos += reemplazar_referencias(acotados, parte.get("sustituciones", ()))
     for inserto in registro.get("insertos", ()):
         posicion = ubicar(leidos, inserto["antes_de"], 1)
         ajenos = fuentes.lineas(inserto["id"])

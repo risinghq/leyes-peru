@@ -1,9 +1,9 @@
 # Civil Code comparison
 
 The reference is the El Peruano edition dated January 23, 2025. The
-[extractor](../herramientas/extraer-codigo-civil.py) reads the two columns in
-page order. The [source catalog](../catalogo/fundacionales.json) records the
-hashes of the PDF and the transcription. The
+[extractor](../herramientas/extraer-codigos.py) reads the two columns in page
+order. The [source catalog](../catalogo/fundacionales.json) records the hashes
+of the PDF and the transcription. The
 [comparison queue](../revision/pe-codigo-civil-dl-295-contraste.tsv) lists the
 exact SPIJ paragraphs.
 [Official edition](https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=60).

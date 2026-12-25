@@ -55,18 +55,34 @@
         "id": "H682692",
         "inicio": "TITULO PRELIMINAR",
         "ocurrencia": 1,
-        "fin": "(VER SEGUNDA PARTE"
+        "fin": "(VER SEGUNDA PARTE",
+        "correcciones": [
+          {
+            "empieza": "\"La pena privativa de libertad será no menor de doce ni mayor de quince años, si las conductas antes descritas se realizan con la intervención de un menor de edad u otro inimputable, o desde el interior de un establecimiento penitenciario”.\"",
+            "leer": "\"La pena privativa de libertad será no menor de doce ni mayor de quince años, si las conductas antes descritas se realizan con la intervención de un menor de edad u otro inimputable, o desde el interior de un establecimiento penitenciario\".",
+            "fuente": "https://busquedas.elperuano.pe/dispositivo/EX/2572858-2",
+            "ubicacion": "Artículo 3, último párrafo del artículo 108-D"
+          }
+        ]
       },
       {
         "id": "H1373649",
         "inicio": "Chantaje",
         "ocurrencia": 1,
-        "fin": "VER CUADRO DE MODIFICACIONES"
+        "fin": "VER CUADRO DE MODIFICACIONES",
+        "sustituciones": [
+          {
+            "referencia": "${ES_1794413166602_52}$",
+            "leer": "Artículo 3 del Decreto Legislativo Nº 1744",
+            "apariciones": 7,
+            "fuente": "https://busquedas.elperuano.pe/dispositivo/EX/2572858-2"
+          }
+        ]
       }
     ],
     "contraste": {
       "compilacion": "pe-codigo-penal-dl-635",
-      "fecha": "2026-11-08"
+      "fecha": "2026-11-09"
     }
   },
   "pe-codigo-procesal-penal-dl-957": {
@@ -92,7 +108,7 @@
     ],
     "contraste": {
       "compilacion": "pe-codigo-procesal-penal-dl-957",
-      "fecha": "2026-12-15"
+      "fecha": "2026-12-16"
     },
     "aviso": "El código entró en vigencia progresivamente por distrito judicial, según un calendario oficial. Las fechas del corpus siguen la publicación y no ese calendario (H682695:11830)."
   },

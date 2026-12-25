@@ -22,7 +22,7 @@ python -m leyes check
 | 2. Constitution, procedure | Reforms with a bill and dated votes                      | 36 of 36       | Closed |
 | 2. Constitution, procedure | Distinct votes with a list of names                      | 62 of 88       | Open   |
 | 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
-| 3. Four laws, text         | Annotations without a decision                           | 93 open        | Open   |
+| 3. Four laws, text         | Annotations without a decision                           | 83 open        | Open   |
 | 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 47 of 57       | Open   |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 2 of 12        | Open   |
 | 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
@@ -62,8 +62,8 @@ needs the legal number of each chamber in `leyes/votaciones.py`.
 | Law                     | Articles       | Open annotations | Paragraphs that match the reference edition |
 | ----------------------- | -------------- | ---------------- | ------------------------------------------- |
 | Civil Code              | 2,122 of 2,122 | 0                | 3,717 of 3,740                              |
-| Penal Code              | 452 of 452     | 88               | 2,008 of 2,128                              |
-| Criminal Procedure Code | 566 of 566     | 5                | 2,380 of 2,474                              |
+| Penal Code              | 452 of 452     | 78               | 2,054 of 2,130                              |
+| Criminal Procedure Code | 566 of 566     | 5                | 2,431 of 2,494                              |
 | TUO of Ley 27444 (2019) | 265 of 265     | 0                | 1,421 of 1,462                              |
 | TUO of Ley 27444 (2026) | 244 of 244     | 0                | 1,387 of 1,458                              |
 
@@ -90,6 +90,15 @@ Work in this order:
    [Ley 31146, articles 2–4](https://busquedas.elperuano.pe/dispositivo/NL/1939453-1),
    [D. S. 007-2019-JUS](https://busquedas.elperuano.pe/dispositivo/NL/1737282-3),
    [D. S. 004-2020-MINEDU](https://www.congreso.gob.pe/Docs/DGP/DIDP/files/ds_004-2020-minedu.pdf#page=1).
+
+The Penal Code and Criminal Procedure Code reference transcriptions read each
+printed column in order. Both editions include the amendments published on their
+cover dates. The archive compares the texts in force on November 9 and December
+16, 2026 respectively. The archive also checks the exact paragraphs published
+for the 11 Penal Code articles changed or added by D. Leg. 1744.
+[Penal Code edition](https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=2),
+[Criminal Procedure Code edition](https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=70003),
+[D. Leg. 1744](https://busquedas.elperuano.pe/dispositivo/EX/2572858-2).
 
 ### Criminal Procedure Code worklist
 

@@ -650,5 +650,15 @@
     "publicacion": "2021-03-30",
     "captura": "2026-12-25",
     "sha256": "428b6d0bfd8cd7036b843d27fbdad50f459f1485df65a7734878d0558afbaabb"
+  },
+  "elperuano-decreto-legislativo-1744": {
+    "archivo": "fuentes/elperuano/decreto-legislativo-1744.txt",
+    "titulo": "Decreto Legislativo 1744. Modificación de los códigos Penal y Procesal Penal y otras normas",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/EX/2572858-2",
+    "oficial": true,
+    "publicacion": "2026-11-08",
+    "captura": "2026-12-25",
+    "sha256": "9b267c5bd5897ba7f8f30826021f7fe5d28b232bd501066f5c2e90a3d75965a9"
   }
 }

@@ -16,7 +16,7 @@
         "pdf_sha256": "b55f61d5c83742c175cff07bda2e368f10d4c63acd8009690da658b9fd04ed0d"
       },
       "sha256": "cdcd213d78b00b9384262001c2fe61f64305925a4554c66d3b38fe92870f1dab",
-      "text_method": "Poppler column crops in page order using herramientas/extraer-codigo-civil.py. Includes the promulgation decree and the code with amendment notes."
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py. Includes the promulgation decree and the code with amendment notes."
     },
     {
       "id": "pe-codigo-penal-dl-635",
@@ -28,10 +28,11 @@
         "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=2",
         "format": "application/pdf",
         "cover_date": "2026-11-08",
-        "text_cutoff_date": "2026-11-08"
+        "text_cutoff_date": "2026-11-08",
+        "pdf_sha256": "0a7431a54555861cca448f51a9a457b7bd318209c57fa8a1ad83d701205836a3"
       },
-      "sha256": "16a55ecec07c4ed125c74d7b1ad70a5a66c644bca5f9967eeb22dd7f1e8e4c02",
-      "text_method": "pdftotext (Poppler default reading order); covers, contents, running headers, and clearly bounded non-operative material removed; amendment annotations retained."
+      "sha256": "136097fa072cc61f92065daf14c3c9a46041827138c4687cea8cfbedf5382ef3",
+      "text_method": "Poppler column crops in spread order using herramientas/extraer-codigos.py --edicion penal. Starts at the Preliminary Title and retains amendment notes."
     },
     {
       "id": "pe-codigo-procesal-penal-dl-957",
@@ -43,10 +44,11 @@
         "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=70003",
         "format": "application/pdf",
         "cover_date": "2026-12-15",
-        "text_cutoff_date": "2026-12-15"
+        "text_cutoff_date": "2026-12-15",
+        "pdf_sha256": "f8df06a989b968befdf4c5af751f422213cfbfdeb49b6564c3c2647cc8b91c55"
       },
-      "sha256": "d2e7aac8eaea1a3c555fd6f06f8354444d35474c48de3e69dc97cfef5097796e",
-      "text_method": "pdftotext (Poppler default reading order); covers, contents, running headers, and clearly bounded non-operative material removed; amendment annotations retained."
+      "sha256": "73c59cc5d21ee2401b779f8524f8637cac20d924713a2c0d19cca33df70ddbb5",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --edicion procesal-penal. Includes the promulgation decree and the code with amendment notes."
     },
     {
       "id": "pe-ley-27444-tuo",
