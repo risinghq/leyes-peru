@@ -640,5 +640,15 @@
     "publicacion": "2026-05-13",
     "captura": "2026-12-25",
     "sha256": "aacc26470ed0bea32dbce22f43cfd438ec889af0e465d07e72a99ed7a93a99f1"
+  },
+  "elperuano-ley-31146": {
+    "archivo": "fuentes/elperuano/ley-31146.txt",
+    "titulo": "Ley 31146. Reubicación de los delitos contra la dignidad humana",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/1939453-1",
+    "oficial": true,
+    "publicacion": "2021-03-30",
+    "captura": "2026-12-25",
+    "sha256": "428b6d0bfd8cd7036b843d27fbdad50f459f1485df65a7734878d0558afbaabb"
   }
 }

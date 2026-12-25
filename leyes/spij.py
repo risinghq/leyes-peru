@@ -525,12 +525,27 @@ class Lector:
     def anotar(self, numero, marca, texto, acto):
         if self.actual is not None:
             self.actual.notas.append(Nota(numero, texto, acto.id if acto else None))
+            traslado = g.REUBICACION_EN_DESTINO.search(texto)
+            if traslado and traslado[1].upper() == self.actual.id and acto and acto.fechado and acto.id in self.actos:
+                self.fechar_reubicacion(numero, acto)
         if acto and g.ANUNCIA_TEXTO.search(texto):
             self.anuncio = Espera(acto, "unidad", marca, texto, numero, True)
         if not g.NOTA.match(texto):
             self.pendiente(numero, "anotación sin forma reconocida", texto)
         elif g.CAMBIO_ANUNCIADO.search(texto):
             self.pendiente(numero, "modificación anunciada sin su texto", texto)
+
+    def fechar_reubicacion(self, linea, acto):
+        dia = acto.desde
+        self.actual.parrafos[:] = [p for p in self.actual.parrafos if p.hasta is None or p.hasta > dia]
+        for parrafo in self.actual.parrafos:
+            if parrafo.desde < dia:
+                parrafo.desde, parrafo.acto = dia, acto.id
+        self.cambios[:] = [
+            cambio for cambio in self.cambios
+            if cambio.unidad != self.actual.id or cambio.acto.desde >= dia
+        ]
+        self.cambios.append(Cambio(self.actual.id, linea, "reubicado", acto))
 
     def cambiar(self, numero, marca, texto, acto, cambio):
         if not acto.fechado and g.VIGENCIA_POR_DECRETO.search(texto):
@@ -576,12 +591,16 @@ class Lector:
     def incorporar_bloque(self, espera, encabezado):
         nivel = g.NIVEL.match(encabezado.upper())
         ruta = tuple(self.ruta_de_nivel(nivel).items()) if nivel else None
-        if ruta == self.actual.ruta and self.actual.clase == "nivel" and self.citas and self.citas[-1].acto is None:
-            cita = self.citas[-1]
-            cita.acto, cita.ambito = espera.acto, "bloque"
-            self.fechar(espera, "")
-            self.bloque_incorporado = (ruta, espera.acto)
-            return
+        if ruta == self.actual.ruta and self.actual.clase == "nivel":
+            if self.citas and self.citas[-1].acto is None:
+                cita = self.citas[-1]
+                cita.acto, cita.ambito = espera.acto, "bloque"
+                self.fechar(espera, "")
+                self.bloque_incorporado = (ruta, espera.acto)
+                return
+            if not self.citas and self.actual.parrafos and self.actual.parrafos[-1].cita:
+                self.fechar(espera, "")
+                return
         if (ruta, espera.acto) != self.bloque_incorporado:
             self.pendiente(espera.linea, "incorporación de un bloque sin delimitar", espera.anotacion)
 
@@ -646,6 +665,10 @@ class Lector:
             tramo = [p for p in self.actual.parrafos if p.cita == ultimo.cita and p.acto == self.acto_base]
         elif espera.ambito in {"unidad", "bloque"}:
             tramo = vivos
+        elif espera.ambito == "etiqueta" and (etiqueta := g.ETIQUETA_CITADA.search(detalle)):
+            tramo, motivo = self.tramo(espera, etiqueta[1].lower())
+            if motivo:
+                self.pendiente(espera.linea, motivo, espera.anotacion)
         elif ultimo.cita:
             tramo = [p for p in vivos if p.cita == ultimo.cita]
         else:

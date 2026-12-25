@@ -325,6 +325,8 @@ class CodigosTest(unittest.TestCase):
     def test_la_clausula_de_vigencia_de_la_ley_fija_la_fecha(self):
         for norma, articulo, entrada in [
             ("pe-codigo-penal-dl-635", "307-A", "2012-03-15\tdecreto-legislativo-1102"),
+            ("pe-codigo-penal-dl-635", "102", "2019-02-02\tdecreto-legislativo-1373"),
+            ("pe-codigo-penal-dl-635", "36", "2020-02-14\tdecreto-de-urgencia-019-2019"),
             ("pe-codigo-procesal-penal-dl-957", "248", "2017-03-30\tdecreto-legislativo-1301"),
         ]:
             with self.subTest(norma=norma, articulo=articulo):
@@ -337,7 +339,21 @@ class CodigosTest(unittest.TestCase):
 
         self.assertEqual(resultado.returncode, 0, resultado.stderr)
         self.assertIn("Artículo 36", resultado.stdout)
-        self.assertIn("entrada en vigor sin fecha calculable", resultado.stderr)
+        self.assertIn("cambio anterior al texto que sustituye", resultado.stderr)
+
+    def test_la_reubicacion_conserva_el_texto_bajo_el_numero_anterior(self):
+        norma = ("--norma", "pe-codigo-penal-dl-635")
+        anterior = consulta("ver", "153-A", "--fecha", "2021-03-30", *norma)
+        prematuro = consulta("ver", "129-B", "--fecha", "2021-03-30", *norma)
+        reubicado = consulta("ver", "129-B", "--fecha", "2021-03-31", *norma)
+
+        self.assertEqual(anterior.returncode, 0, anterior.stderr)
+        self.assertIn("6. El hecho es cometido por dos o más personas.", anterior.stdout)
+        self.assertNotIn("estado de gestación", anterior.stdout)
+        self.assertNotIn("El hecho es cometido", prematuro.stdout)
+        self.assertEqual(reubicado.returncode, 0, reubicado.stderr)
+        self.assertIn("6. El hecho es cometido por dos o más personas.", reubicado.stdout)
+        self.assertIn("7. La víctima se encuentra en estado de gestación.", reubicado.stdout)
 
     def test_diferencia_entre_dos_fechas(self):
         resultado = consulta("diferencia", "89", "2024-12-11", "2024-12-12")

@@ -152,6 +152,34 @@
       "criterio": "Primera disposición complementaria final. El Decreto Supremo 001-2018-MIMP, publicado el 10 de febrero de 2018, aprueba el reglamento."
     }
   },
+  "decreto-de-urgencia-019-2019": {
+    "titulo": "Decreto de Urgencia 019-2019. Modificación de la Ley 29988 y de los artículos 36 y 38 del Código Penal",
+    "norma": "pe-codigo-penal-dl-635",
+    "publicacion": "2019-12-02",
+    "fuente": "https://www.gob.pe/institucion/minedu/normas-legales/419660-019-2019",
+    "clase": "reforma",
+    "vigencia": {
+      "desde": "2020-02-14",
+      "no_antes": "2019-12-02",
+      "clausula": "desde el día siguiente de la publicación de su Reglamento",
+      "fuente": "https://www.congreso.gob.pe/Docs/DGP/DIDP/files/ds_004-2020-minedu.pdf#page=1",
+      "criterio": "El Decreto Supremo 004-2020-MINEDU, publicado el 13 de febrero de 2020, aprueba el reglamento."
+    }
+  },
+  "decreto-legislativo-1373": {
+    "titulo": "Decreto Legislativo 1373. Extinción de dominio",
+    "norma": "pe-codigo-penal-dl-635",
+    "publicacion": "2018-08-04",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1677448-2",
+    "clase": "reforma",
+    "vigencia": {
+      "desde": "2019-02-02",
+      "no_antes": "2018-08-04",
+      "clausula": "al día siguiente de la publicación de su Reglamento en el diario oficial El Peruano",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1737282-3",
+      "criterio": "El Decreto Supremo 007-2019-JUS, publicado el 1 de febrero de 2019, aprueba el reglamento."
+    }
+  },
   "decreto-legislativo-1384": {
     "titulo": "Decreto legislativo que reconoce y regula la capacidad jurídica de las personas con discapacidad en igualdad de condiciones",
     "norma": "pe-codigo-civil-dl-295",
@@ -516,5 +544,12 @@
     "captura": "elperuano-ds-006-2026-jus",
     "clase": "promulgación",
     "norma": "pe-ley-27444-tuo-2026"
+  },
+  "ley-31146": {
+    "titulo": "Ley 31146. Reubicación de los delitos contra la dignidad humana",
+    "publicacion": "2021-03-30",
+    "captura": "elperuano-ley-31146",
+    "clase": "otra norma",
+    "norma": "pe-codigo-penal-dl-635"
   }
 }

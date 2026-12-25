@@ -40,6 +40,11 @@ CAMBIO = re.compile(
     re.IGNORECASE | re.DOTALL,
 )
 BLOQUE_VIGENTE = re.compile(r"^(CAP[ÍI]TULO|T[ÍI]TULO)\s+[IVXL]+\s+VIGENTE de conformidad", re.IGNORECASE)
+REUBICACION_EN_DESTINO = re.compile(
+    r"\bse dispuso reubicar y renumerar el art[íi]culo \d+(?:-[A-ZÑ])? "
+    r"por el art[íi]culo (\d+(?:-[A-ZÑ])?)\b",
+    re.IGNORECASE,
+)
 INCONSTITUCIONAL = re.compile(r"((?:Ley|Decreto Legislativo)\s*N?\s*[°º]?\s*\d+)\s+fue\s+DECLARAD[OA]\s+INCONSTITUCIONAL")
 ANUNCIA_TEXTO = re.compile(
     r"(:|siguiente|siguientes|siguiente texto|siguiente manera|siguientes términos|términos siguientes)\s*\.?\s*$",

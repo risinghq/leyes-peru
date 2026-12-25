@@ -22,7 +22,7 @@ python -m leyes check
 | 2. Constitution, procedure | Reforms with a bill and dated votes                      | 36 of 36       | Closed |
 | 2. Constitution, procedure | Distinct votes with a list of names                      | 62 of 88       | Open   |
 | 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
-| 3. Four laws, text         | Annotations without a decision                           | 114 open       | Open   |
+| 3. Four laws, text         | Annotations without a decision                           | 93 open        | Open   |
 | 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 47 of 57       | Open   |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 2 of 12        | Open   |
 | 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
@@ -62,7 +62,7 @@ needs the legal number of each chamber in `leyes/votaciones.py`.
 | Law                     | Articles       | Open annotations | Paragraphs that match the reference edition |
 | ----------------------- | -------------- | ---------------- | ------------------------------------------- |
 | Civil Code              | 2,122 of 2,122 | 0                | 3,717 of 3,740                              |
-| Penal Code              | 452 of 452     | 109              | 2,008 of 2,128                              |
+| Penal Code              | 452 of 452     | 88               | 2,008 of 2,128                              |
 | Criminal Procedure Code | 566 of 566     | 5                | 2,380 of 2,474                              |
 | TUO of Ley 27444 (2019) | 265 of 265     | 0                | 1,421 of 1,462                              |
 | TUO of Ley 27444 (2026) | 244 of 244     | 0                | 1,387 of 1,458                              |
@@ -83,8 +83,13 @@ Work in this order:
    through 2035 were repealed on July 13, 1995 and reinstated on April 19, 1996.
    [Ley 26497, Seventh Final Provision](https://portal.jne.gob.pe/portal_documentos/files/923b709c-99ac-4277-bd88-8986a8fd7462.pdf#page=83),
    [Ley 26589, article 1](https://www.leyes.congreso.gob.pe/documentos/Leyes/26589.pdf#page=1).
-4. Penal Code: 109 annotations. Start with the articles that have a letter and
-   no act of incorporation, because one rule may settle many of them.
+4. Penal Code: the 17 transfers under Ley 31146 take effect on March 31, 2021.
+   The former article numbers lead to the earlier text, and Article 129-B
+   includes the added numeral from that date. The changes to articles 102 and 36
+   take effect on February 2, 2019 and February 14, 2020 respectively.
+   [Ley 31146, articles 2–4](https://busquedas.elperuano.pe/dispositivo/NL/1939453-1),
+   [D. S. 007-2019-JUS](https://busquedas.elperuano.pe/dispositivo/NL/1737282-3),
+   [D. S. 004-2020-MINEDU](https://www.congreso.gob.pe/Docs/DGP/DIDP/files/ds_004-2020-minedu.pdf#page=1).
 
 ### Criminal Procedure Code worklist
 
