@@ -5189,6 +5189,37 @@
       }
     ]
   },
+  "ley-29824": {
+    "proyecto": "00032/2011-CR",
+    "acumulados": ["00312/2011-PJ"],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00032",
+    "seguimientos": [
+      {
+        "fecha": "2011-11-10",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó en primera votación y exoneró de segunda votación el texto sustitutorio de los Proyectos 00032/2011-CR y 00312/2011-PJ. El expediente de Congreso da a ambos el título «Ley de Justicia de Paz»; el informe de la Comisión de Justicia confirma que el proyecto del Poder Judicial se acumuló al 00032/2011-CR.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/4-2011-RLG.pdf#page=74"
+      },
+      {
+        "fecha": "2011-11-30",
+        "estado": "ACLARACIÓN APROBADA EN EL PLENO",
+        "detalle": "El Pleno aprobó la aclaración que asignó al Poder Ejecutivo la aprobación del reglamento de la ley, en lugar del Consejo Ejecutivo del Poder Judicial.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29824-TDD.pdf#page=2"
+      },
+      {
+        "fecha": "2012-01-03",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29824, Ley de Justicia de Paz.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29824.pdf#page=1"
+      },
+      {
+        "fecha": "2012-01-10",
+        "estado": "FE DE ERRATAS PUBLICADA",
+        "detalle": "El Peruano publicó la fe de erratas de la Ley 29824, incluida en el documento oficial de la ley.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29824.pdf#page=10"
+      }
+    ]
+  },
   "ley-29859": {
     "proyecto": "00103/2011-CR",
     "acumulados": [],
