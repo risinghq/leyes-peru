@@ -124,6 +124,19 @@
       "criterio": "Fecha de las Elecciones Generales convocadas por el Decreto Supremo 105-2010-PCM. La cláusula nombra el proceso electoral y no fija un día."
     }
   },
+  "ley-29824": {
+    "titulo": "Ley de Justicia de Paz",
+    "publicacion": "2012-01-03",
+    "captura": "H682695",
+    "clase": "derogación",
+    "vigencia": {
+      "desde": "2012-04-03",
+      "no_antes": "2012-01-03",
+      "clausula": "La presente Ley entra en vigencia a los tres (3) meses de su publicación",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/736089-1",
+      "criterio": "Segunda y Séptima disposiciones finales. El Tribunal Constitucional confirma la fecha en la resolución 00676-2012-AC."
+    }
+  },
   "ley-30305": {
     "titulo": "Ley de reforma de los artículos 191, 194 y 203 de la Constitución Política del Perú sobre denominación y no relección inmediata de autoridades de los gobiernos regionales y de los alcaldes",
     "publicacion": "2015-03-10",
