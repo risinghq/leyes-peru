@@ -1,0 +1,28 @@
+{
+  "fecha": "2004-11-11",
+  "organo": "Pleno del Congreso",
+  "sesion": "PLO-2004-20C",
+  "etapa": "segunda votación",
+  "texto": "Ley de reforma de los artículos 11, 103 y primera disposición final y transitoria de la Constitución Política del Perú",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2004/sesi%C3%B3n_20c_-_plo_2004_(11-11-2004).pdf#page=72",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 88,
+      "contra": 13,
+      "abstencion": 4,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2004/sesi%C3%B3n_20c_-_plo_2004_(11-11-2004).pdf#page=72"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2004/sesi%C3%B3n_20c_-_plo_2004_(11-11-2004).pdf#page=72",
+    "localizador": "Lista impresa tras el anuncio del resultado",
+    "metodo": "texto del Diario",
+    "recuento": {
+      "favor": 88,
+      "contra": 13,
+      "abstencion": 4
+    }
+  }
+}

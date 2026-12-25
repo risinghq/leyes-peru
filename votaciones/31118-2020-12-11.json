@@ -1,0 +1,28 @@
+{
+  "fecha": "2020-12-11",
+  "organo": "Pleno del Congreso",
+  "sesion": "SLO-2020-31B",
+  "etapa": "reconsideración",
+  "texto": "Reconsideración de la primera votación del 10 de diciembre de 2020",
+  "resultado": "rechazado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2020/sesion_31b_-_slo_2020_(11-12-2020).pdf#page=23",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 21,
+      "contra": 87,
+      "abstencion": 7,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2020/sesion_31b_-_slo_2020_(11-12-2020).pdf#page=23"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2020/sesion_31b_-_slo_2020_(11-12-2020).pdf#page=23",
+    "localizador": "Llamado nominal previo al anuncio del resultado",
+    "metodo": "llamado oral transcrito en el Diario",
+    "recuento": {
+      "favor": 21,
+      "contra": 87,
+      "abstencion": 7
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "fecha": "2022-01-31",
+  "organo": "Pleno del Congreso",
+  "sesion": "PLO-2021-27",
+  "etapa": "primera votación",
+  "texto": "Nuevo texto sustitutorio",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2022/sesi%C3%B3n_27_-_plo_2021_(31-1-2022).pdf#page=72",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 99,
+      "contra": 5,
+      "abstencion": 6,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2022/sesi%C3%B3n_27_-_plo_2021_(31-1-2022).pdf#page=72"
+    },
+    {
+      "alcance": "Totales impresos en el reporte digital",
+      "favor": 99,
+      "contra": 5,
+      "abstencion": 6,
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM4NDI=/pdf#page=2"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM4NDI=/pdf#page=2",
+    "localizador": "Reporte digital de votación",
+    "metodo": "OCR",
+    "recuento": {
+      "favor": 99,
+      "contra": 5,
+      "abstencion": 6
+    }
+  }
+}

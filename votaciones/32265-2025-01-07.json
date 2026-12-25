@@ -1,0 +1,27 @@
+{
+  "fecha": "2025-01-07",
+  "organo": "Comisión Permanente",
+  "etapa": "primera votación",
+  "texto": "Restitución de la firma en el texto constitucional, Proyecto de Ley 9385",
+  "resultado": "aprobado",
+  "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEzMDQ3/pdf#page=2",
+  "recuentos": [
+    {
+      "alcance": "Totales impresos en el reporte digital",
+      "favor": 17,
+      "contra": 6,
+      "abstencion": 4,
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEzMDQ3/pdf#page=2"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEzMDQ3/pdf#page=2",
+    "localizador": "Reporte digital de votación",
+    "metodo": "lectura visual",
+    "recuento": {
+      "favor": 17,
+      "contra": 6,
+      "abstencion": 4
+    }
+  }
+}

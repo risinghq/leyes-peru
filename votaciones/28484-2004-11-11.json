@@ -1,0 +1,28 @@
+{
+  "fecha": "2004-11-11",
+  "organo": "Pleno del Congreso",
+  "sesion": "PLO-2004-20C",
+  "etapa": "primera votación",
+  "texto": "Ley de reforma de los artículos 87, 91, 92, 96 y 101 de la Constitución Política del Perú",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2004/sesi%C3%B3n_20c_-_plo_2004_(11-11-2004).pdf#page=42",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 95,
+      "contra": 1,
+      "abstencion": 7,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2004/sesi%C3%B3n_20c_-_plo_2004_(11-11-2004).pdf#page=42"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2004/sesi%C3%B3n_20c_-_plo_2004_(11-11-2004).pdf#page=42",
+    "localizador": "Lista impresa tras el anuncio del resultado",
+    "metodo": "texto del Diario",
+    "recuento": {
+      "favor": 95,
+      "contra": 1,
+      "abstencion": 7
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "fecha": "2016-12-01",
+  "organo": "Pleno del Congreso",
+  "sesion": "PLO-2016-21",
+  "etapa": "primera votación",
+  "texto": "Ley de reforma constitucional que reconoce el acceso al agua como derecho constitucional",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2016/sesi%C3%B3n_21_-_plo_2016_(1-12-2016).pdf#page=78",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 91,
+      "contra": 0,
+      "abstencion": 0,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2016/sesi%C3%B3n_21_-_plo_2016_(1-12-2016).pdf#page=78"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2016/sesi%C3%B3n_21_-_plo_2016_(1-12-2016).pdf#page=78",
+    "localizador": "Lista impresa tras el anuncio del resultado",
+    "metodo": "texto del Diario",
+    "recuento": {
+      "favor": 92,
+      "contra": 0,
+      "abstencion": 0
+    },
+    "diferencia": "La lista nominal suma 92, 0 y 0; el Diario anuncia 91, 0 y 0. La lista imprime «Ochoa Pezo, Calderón, Oliva Corrales», donde «Calderón» figura como un nombre aparte."
+  }
+}

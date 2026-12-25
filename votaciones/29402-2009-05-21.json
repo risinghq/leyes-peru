@@ -1,0 +1,28 @@
+{
+  "fecha": "2009-05-21",
+  "organo": "Pleno del Congreso",
+  "sesion": "SLO-2008-13B",
+  "etapa": "primera votación",
+  "texto": "Ley de reforma del artículo 90 de la Constitución Política del Perú",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_13b_-_slo_2008_(21-5-2009).pdf#page=78",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 81,
+      "contra": 20,
+      "abstencion": 0,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_13b_-_slo_2008_(21-5-2009).pdf#page=78"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_13b_-_slo_2008_(21-5-2009).pdf#page=78",
+    "localizador": "Lista impresa tras el anuncio del resultado",
+    "metodo": "texto del Diario",
+    "recuento": {
+      "favor": 81,
+      "contra": 20,
+      "abstencion": 0
+    }
+  }
+}

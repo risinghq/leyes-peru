@@ -1,0 +1,31 @@
+{
+  "fecha": "2018-09-26",
+  "organo": "Pleno del Congreso",
+  "sesion": "PLO-2018-8C",
+  "etapa": "votación previa al referéndum",
+  "texto": "Ley que modifica el artículo 35 de la Constitución Política del Perú para regular el financiamiento de organizaciones políticas",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2018/sesi%C3%B3n_8c_-_plo_2018_(26-9-2018).pdf#page=118",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 89,
+      "contra": 9,
+      "abstencion": 1,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2018/sesi%C3%B3n_8c_-_plo_2018_(26-9-2018).pdf#page=118"
+    }
+  ],
+  "brecha": "El Diario no imprime la lista nominal de esta votación.",
+  "constancias": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2018/sesi%C3%B3n_8c_-_plo_2018_(26-9-2018).pdf#page=118",
+    "localizador": "Anuncio del resultado",
+    "favor": [
+      "Zeballos Patrón",
+      "Donayre Pasquel"
+    ],
+    "contra": [
+      "Vieira"
+    ],
+    "nota": "El Diario suma además el voto a favor de la Presidencia y da un total de 92 a favor, 10 en contra y una abstención."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "fecha": "2022-01-13",
+  "organo": "Pleno del Congreso",
+  "sesion": "PLO-2021-24A",
+  "etapa": "acuerdo de trámite",
+  "texto": "Acuerdo para continuar el trámite de las reformas aprobadas en primera votación por el Congreso anterior",
+  "resultado": "aprobado",
+  "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc4NDg=/pdf#page=2",
+  "recuentos": [
+    {
+      "alcance": "Totales impresos en el reporte digital",
+      "favor": 88,
+      "contra": 25,
+      "abstencion": 3,
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc4NDg=/pdf#page=2"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc4NDg=/pdf#page=2",
+    "localizador": "Reporte digital de votación",
+    "metodo": "OCR",
+    "recuento": {
+      "favor": 88,
+      "contra": 25,
+      "abstencion": 3
+    }
+  }
+}

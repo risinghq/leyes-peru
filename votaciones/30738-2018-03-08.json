@@ -1,0 +1,28 @@
+{
+  "fecha": "2018-03-08",
+  "organo": "Pleno del Congreso",
+  "sesion": "SLO-2017-1",
+  "etapa": "segunda votación",
+  "texto": "Ley de reforma del artículo 52 de la Constitución Política del Perú",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2018/sesi%C3%B3n_1_-_slo_2017_(8-3-2018).pdf#page=100",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 101,
+      "contra": 0,
+      "abstencion": 5,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2018/sesi%C3%B3n_1_-_slo_2017_(8-3-2018).pdf#page=100"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2018/sesi%C3%B3n_1_-_slo_2017_(8-3-2018).pdf#page=100",
+    "localizador": "Lista impresa tras el anuncio del resultado",
+    "metodo": "texto del Diario",
+    "recuento": {
+      "favor": 101,
+      "contra": 0,
+      "abstencion": 5
+    }
+  }
+}

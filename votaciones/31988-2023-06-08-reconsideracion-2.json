@@ -1,0 +1,41 @@
+{
+  "fecha": "2023-06-08",
+  "organo": "Pleno del Congreso",
+  "sesion": "SLO-2022-12D",
+  "etapa": "reconsideración",
+  "texto": "Reconsideración de la votación del texto sustitutorio, a las 21:33",
+  "resultado": "aprobado",
+  "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA5NjUz/pdf#page=2",
+  "recuentos": [
+    {
+      "alcance": "Totales impresos en el reporte digital",
+      "favor": 80,
+      "contra": 32,
+      "abstencion": 3,
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA5NjUz/pdf#page=2"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA5NjUz/pdf#page=2",
+    "localizador": "Reporte digital de votación",
+    "metodo": "OCR",
+    "recuento": {
+      "favor": 80,
+      "contra": 32,
+      "abstencion": 3
+    }
+  },
+  "constancias": {
+    "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA5NjUz/pdf#page=2",
+    "localizador": "Al pie del reporte digital",
+    "favor": [
+      "Camones Soriano",
+      "Calle Lobatón"
+    ],
+    "contra": [
+      "Palacios Huamán",
+      "Mita Alanoca",
+      "Taipe Coronado"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "fecha": "2024-05-31",
+  "organo": "Pleno del Congreso",
+  "etapa": "primera votación",
+  "texto": "Artículo 191 y otros, texto del Proyecto de Ley 7394",
+  "resultado": "aprobado",
+  "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM5MDEx/pdf#page=2",
+  "recuentos": [
+    {
+      "alcance": "Totales impresos en el reporte digital",
+      "favor": 80,
+      "contra": 25,
+      "abstencion": 1,
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM5MDEx/pdf#page=2"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM5MDEx/pdf#page=2",
+    "localizador": "Reporte digital de votación",
+    "metodo": "OCR",
+    "recuento": {
+      "favor": 80,
+      "contra": 25,
+      "abstencion": 1
+    }
+  },
+  "constancias": {
+    "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM5MDEx/pdf#page=2",
+    "localizador": "Al pie del reporte digital",
+    "favor": [
+      "Camones",
+      "Balcázar",
+      "Echaíz",
+      "Chacón",
+      "Paredes Fonseca",
+      "Trigozo",
+      "Salhuana",
+      "Limachi"
+    ],
+    "contra": [
+      "Palacios Huamán",
+      "Portalatino"
+    ],
+    "nota": "Limachi cambia su abstención por voto a favor."
+  }
+}

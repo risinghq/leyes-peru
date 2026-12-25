@@ -1,0 +1,29 @@
+{
+  "fecha": "2005-03-10",
+  "organo": "Pleno del Congreso",
+  "sesion": "SLO-2004-2B",
+  "etapa": "segunda votación",
+  "texto": "Ley de reforma de los artículos 87, 91, 92, 96 y 101 de la Constitución Política del Perú",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2005/sesi%C3%B3n_2b_-_slo_2004_(10-3-2005).pdf#page=37",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 93,
+      "contra": 0,
+      "abstencion": 4,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2005/sesi%C3%B3n_2b_-_slo_2004_(10-3-2005).pdf#page=37"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2005/sesi%C3%B3n_2b_-_slo_2004_(10-3-2005).pdf#page=37",
+    "localizador": "Lista impresa tras el anuncio del resultado",
+    "metodo": "texto del Diario",
+    "recuento": {
+      "favor": 92,
+      "contra": 0,
+      "abstencion": 4
+    },
+    "diferencia": "La lista nominal suma 92, 0 y 4; el Diario anuncia 93, 0 y 4."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "fecha": "2022-01-21",
+  "organo": "Pleno del Congreso",
+  "sesion": "PLO-2021-26",
+  "etapa": "cuestión previa",
+  "texto": "Cuestión previa sobre la segunda votación",
+  "resultado": "rechazado",
+  "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTAzNjI=/pdf#page=2",
+  "recuentos": [
+    {
+      "alcance": "Totales impresos en el reporte digital",
+      "favor": 46,
+      "contra": 67,
+      "abstencion": 1,
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTAzNjI=/pdf#page=2"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTAzNjI=/pdf#page=2",
+    "localizador": "Reporte digital de votación",
+    "metodo": "OCR",
+    "recuento": {
+      "favor": 46,
+      "contra": 67,
+      "abstencion": 1
+    }
+  }
+}

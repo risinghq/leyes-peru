@@ -1,0 +1,29 @@
+{
+  "fecha": "2020-12-12",
+  "organo": "Pleno del Congreso",
+  "sesion": "SLO-2020-31C",
+  "etapa": "primera votación",
+  "texto": "Ley de reforma constitucional que habilita el doble empleo o cargo público remunerado del personal médico especializado o asistencial de salud, en casos de emergencia sanitaria",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2021/sesi%C3%B3n_31c_-_slo_2020_(12-12-2020).pdf#page=248",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 95,
+      "contra": 0,
+      "abstencion": 22,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2021/sesi%C3%B3n_31c_-_slo_2020_(12-12-2020).pdf#page=248"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2021/sesi%C3%B3n_31c_-_slo_2020_(12-12-2020).pdf#page=248",
+    "localizador": "Llamado nominal previo al anuncio del resultado",
+    "metodo": "llamado oral transcrito en el Diario",
+    "recuento": {
+      "favor": 95,
+      "contra": 0,
+      "abstencion": 22
+    },
+    "nota": "El voto de Meléndez Celis se toma de su propia respuesta, porque el relator no la repite."
+  }
+}

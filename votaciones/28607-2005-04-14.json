@@ -1,0 +1,29 @@
+{
+  "fecha": "2005-04-14",
+  "organo": "Pleno del Congreso",
+  "sesion": "SLO-2004-8B",
+  "etapa": "primera votación",
+  "texto": "Ley de reforma de los artículos 91, 191 y 194 de la Constitución Política del Perú",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2005/sesi%C3%B3n_8b_-_slo_2004_(14-4-2005).pdf#page=39",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 96,
+      "contra": 4,
+      "abstencion": 12,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2005/sesi%C3%B3n_8b_-_slo_2004_(14-4-2005).pdf#page=39"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2005/sesi%C3%B3n_8b_-_slo_2004_(14-4-2005).pdf#page=39",
+    "localizador": "Lista impresa tras el anuncio del resultado",
+    "metodo": "texto del Diario",
+    "recuento": {
+      "favor": 97,
+      "contra": 4,
+      "abstencion": 12
+    },
+    "diferencia": "La lista nominal suma 97, 4 y 12; el Diario anuncia 96, 4 y 12. Chuquival Saavedra figura impreso a la vez entre los votos a favor y entre las abstenciones."
+  }
+}

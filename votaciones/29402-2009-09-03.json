@@ -1,0 +1,28 @@
+{
+  "fecha": "2009-09-03",
+  "organo": "Pleno del Congreso",
+  "sesion": "PLO-2009-7",
+  "etapa": "segunda votación",
+  "texto": "Ley de reforma del artículo 90 de la Constitución Política del Perú",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_7_-_plo_2009_(3-9-2009).pdf#page=22",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 84,
+      "contra": 19,
+      "abstencion": 0,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_7_-_plo_2009_(3-9-2009).pdf#page=22"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_7_-_plo_2009_(3-9-2009).pdf#page=22",
+    "localizador": "Lista impresa tras el anuncio del resultado",
+    "metodo": "texto del Diario",
+    "recuento": {
+      "favor": 84,
+      "contra": 19,
+      "abstencion": 0
+    }
+  }
+}

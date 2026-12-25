@@ -1,0 +1,29 @@
+{
+  "fecha": "2021-02-04",
+  "organo": "Pleno del Congreso",
+  "sesion": "TLO-2020-1",
+  "etapa": "segunda votación",
+  "texto": "Ley de reforma constitucional que elimina la inmunidad parlamentaria",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2020/sesion_1_-_tlo_2020_(4-2-2021).pdf#page=100",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 103,
+      "contra": 14,
+      "abstencion": 1,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2020/sesion_1_-_tlo_2020_(4-2-2021).pdf#page=100"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2020/sesion_1_-_tlo_2020_(4-2-2021).pdf#page=100",
+    "localizador": "Llamado nominal previo al anuncio del resultado",
+    "metodo": "llamado oral transcrito en el Diario",
+    "recuento": {
+      "favor": 103,
+      "contra": 14,
+      "abstencion": 1
+    },
+    "nota": "El voto de Pérez Ochoa se toma de su propia respuesta, porque el relator no la repite."
+  }
+}

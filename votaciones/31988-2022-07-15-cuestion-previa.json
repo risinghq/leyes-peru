@@ -1,0 +1,27 @@
+{
+  "fecha": "2022-07-15",
+  "organo": "Pleno del Congreso",
+  "etapa": "cuestión previa",
+  "texto": "Cuestión previa sobre el dictamen que restablece la bicameralidad",
+  "resultado": "rechazado",
+  "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEwNDQ=/pdf#page=2",
+  "recuentos": [
+    {
+      "alcance": "Totales impresos en el reporte digital",
+      "favor": 46,
+      "contra": 67,
+      "abstencion": 5,
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEwNDQ=/pdf#page=2"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEwNDQ=/pdf#page=2",
+    "localizador": "Reporte digital de votación",
+    "metodo": "OCR",
+    "recuento": {
+      "favor": 46,
+      "contra": 67,
+      "abstencion": 5
+    }
+  }
+}
