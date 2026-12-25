@@ -1,5 +1,23 @@
 [tools]
 python = '3.12'
+"aqua:oxc-project/oxc/oxfmt" = '0.84.0'
 
 [tasks.check]
-run = ['python -m leyes check', 'python -m unittest discover -s tests']
+description = 'Validate the corpus, run the tests and check the documentation format'
+depends = ['corpus', 'test', 'lint']
+
+[tasks.corpus]
+description = 'Validate every source, interval, vote count and derived file'
+run = 'python -m leyes check'
+
+[tasks.test]
+description = 'Run the tests'
+run = 'python -m unittest discover -s tests'
+
+[tasks.lint]
+description = 'Check the format of the documentation'
+run = "oxfmt --check '**/*.md'"
+
+[tasks.fix]
+description = 'Format the documentation'
+run = "oxfmt '**/*.md'"
