@@ -397,6 +397,10 @@ class Lector:
             self.abrir_cita(None)
 
         if cuerpo:
+            if self.citas and self.citas[-1].ambito == "vigencia-pendiente":
+                if cierra:
+                    self.citas.pop()
+                return
             desde, acto = self.origen()
             cita = self.citas[-1].numero if self.citas else 0
             self.actual.parrafos.append(Parrafo(cuerpo, desde, acto, marcas=marcas, cita=cita, linea=numero))
@@ -415,6 +419,9 @@ class Lector:
         espera, self.espera = self.espera, None
         if not espera.anunciado and not abre:
             self.pendiente(espera.linea, "modificación sin el texto nuevo", espera.anotacion)
+            return cuerpo
+        if espera.ambito == "vigencia-pendiente":
+            self.abrir_cita(espera.acto, espera.ambito)
             return cuerpo
         if not espera.sustituye and self.repite_numeral(cuerpo):
             espera = replace(espera, ambito="etiqueta", sustituye=True)
@@ -472,6 +479,10 @@ class Lector:
             self.pendiente(numero, "modificación anunciada sin su texto", texto)
 
     def cambiar(self, numero, marca, texto, acto, cambio):
+        if not acto.fechado and g.VIGENCIA_POR_DECRETO.search(texto):
+            self.pendiente(numero, "vigencia pendiente de la publicación del decreto supremo", texto)
+            self.espera = Espera(acto, "vigencia-pendiente", marca, texto, numero, False)
+            return
         if not acto.fechado:
             self.pendiente(numero, "entrada en vigor sin fecha calculable: se cuenta desde el día siguiente a la publicación", texto)
         verbo = cambio[3].lower()

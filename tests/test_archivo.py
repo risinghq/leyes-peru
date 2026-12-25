@@ -118,6 +118,17 @@ class HistoriaTest(ConDirectorio):
 
 
 class IngestaTest(ConDirectorio):
+    def test_el_decreto_1757_no_cambia_el_texto_al_dia_siguiente_de_publicarse(self):
+        for articulo in ("473", "477", "480"):
+            with self.subTest(articulo=articulo):
+                resultado = consulta(
+                    "diferencia", articulo, "2026-12-15", "2026-12-16",
+                    "--norma", "pe-codigo-procesal-penal-dl-957",
+                )
+                self.assertEqual(resultado.returncode, 0, resultado.stderr)
+                self.assertNotIn("+++ 2026-12-16", resultado.stdout)
+                self.assertIn("vigencia pendiente de la publicación del decreto supremo", resultado.stderr)
+
     def ingerir(self, *cambios, identificador=CAPTURA):
         contenido = (ROOT / f"fuentes/spij/{identificador}.txt").read_text(encoding="utf-8")
         for original, cambiado in cambios:

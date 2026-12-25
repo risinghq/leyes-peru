@@ -64,7 +64,7 @@ def actos_de(clave):
     return {
         acto: registro["publicacion"]
         for acto, registro in compilacion.actos().items()
-        if registro["clase"] != "promulgación"
+        if registro.get("norma", CONSTITUCION) == clave and registro["clase"] != "promulgación"
     }
 
 

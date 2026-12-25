@@ -85,6 +85,7 @@ PLAZO_DE_VIGENCIA = re.compile(
 PLAZOS = {"quince": 15, "treinta": 30, "sesenta": 60, "noventa": 90}
 VIGENCIA_ORDINARIA = re.compile(r"d[íi]a\s+siguiente\s+(?:de|a)\s+su\s+publicaci[óo]n", re.IGNORECASE)
 MENCION_DE_VIGENCIA = re.compile(r"\bentr(?:a|ó|ará|an|aron|arán|en)\s+en\s+vig(?:encia|or)\b|\ben\s+vigencia\s+desde\b", re.IGNORECASE)
+VIGENCIA_POR_DECRETO = re.compile(r"\bvigencia a partir del día siguiente de la publicación del decreto supremo que\b", re.IGNORECASE)
 NIVEL = re.compile(
     r"^\s*[\"“]?\s*(LIBRO|SECCI[ÓO]N|T[ÍI]TULO|SUB[\s-]*CAP[ÍI]TULO|CAP[ÍI]TULO)\s+"
     r"(PRELIMINAR|[ÚU]NIC[OA]|[IVXL]+(?:\s*-\s*[A-Z])?|[A-ZÁÉÍÓÚ]+)\b\s*[.:–-]*\s*(.*)$"

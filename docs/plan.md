@@ -22,7 +22,7 @@ python -m leyes check
 | 2. Constitution, procedure | Reforms with a bill and dated votes                      | 36 of 36       | Closed |
 | 2. Constitution, procedure | Distinct votes with a list of names                      | 62 of 88       | Open   |
 | 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
-| 3. Four laws, text         | Annotations without a decision                           | 183 open       | Open   |
+| 3. Four laws, text         | Annotations without a decision                           | 182 open       | Open   |
 | 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 47 of 54       | Open   |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 2 of 12        | Open   |
 | 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
@@ -63,14 +63,14 @@ needs the legal number of each chamber in `leyes/votaciones.py`.
 | ----------------------- | -------------- | ---------------- | -------------------------------- |
 | Civil Code              | 2,122 of 2,122 | 30               | 3,658 of 3,738                   |
 | Penal Code              | 452 of 452     | 124              | 2,010 of 2,131                   |
-| Criminal Procedure Code | 566 of 566     | 15               | 2,388 of 2,491                   |
+| Criminal Procedure Code | 566 of 566     | 14               | 2,388 of 2,491                   |
 | TUO of Ley 27444 (2019) | 265 of 265     | 14               | 1,421 of 1,462                   |
 
 A law closes when it has no open annotation, each paragraph that does not match
 has a decision, and each amending law of Congress has a bill or a recorded gap.
 Work in this order:
 
-1. Criminal Procedure Code: 15 annotations.
+1. Criminal Procedure Code. Follow the worklist below.
 2. TUO of Ley 27444: 14 annotations. The archived copy announces the amendments
    of 2020 to 2024 and does not print them. They need the text of six laws and
    decrees: D. Leg. 1497, 1561 and 1633, and Leyes 31465, 31603 and 31724. The
@@ -79,6 +79,25 @@ Work in this order:
 3. Civil Code: 30 annotations.
 4. Penal Code: 124 annotations. Start with the 40 articles that have a letter
    and no act of incorporation, because one rule may settle many of them.
+
+### Criminal Procedure Code worklist
+
+Run `python -m leyes revision pe-codigo-procesal-penal-dl-957` to get the exact
+SPIJ lines. For every change, record the act, provision locator, date rule and
+evidence. Check the affected text on both sides of the effective date.
+
+| Batch                            | Units                                                            | Verification                                                                                                                                                                         |
+| -------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Conditional commencement         | 473, 477, 480                                                    | Find the implementing decree named in [D. Leg. 1757](https://busquedas.elperuano.pe/dispositivo/NL/2583679-3). Keep these amendments out of dated text until the trigger is sourced. |
+| Publication and replacement      | TP-III, 68, 261                                                  | Compare Ley 32735, D. Leg. 1605 and Ley 32255 with the archived text immediately before their changes. Identify the original span for each change.                                   |
+| Quoting and paragraph boundaries | 222, 472                                                         | Compare D. Leg. 1735 against SPIJ. Verify the heading and numbered paragraphs independently.                                                                                         |
+| Competing histories              | 230, 289, 476-A, Segunda disposición modificatoria y derogatoria | Reconcile duplicated paragraphs against the original and each amending act. For 476-A, anchor the first version to D. Leg. 1301.                                                     |
+| Consolidation                    | 103 unmatched comparison paragraphs                              | Classify each mismatch as formatting, version date, source disagreement or missing text. Record the supporting evidence and verify the final diff.                                   |
+| Territorial commencement         | Judicial districts                                               | Source the initial rollout schedule and later amendments. Map effective dates by district and record exceptions for provisions with national commencement.                           |
+
+Keep the code under review until these batches pass and every remaining
+exception has an official source. Verify historical queries across dates and
+districts, then rerun `mise run check` and the coverage report.
 
 Seven laws since July 2021 have no bill yet: 31333, 31338, 31347, 31960, 32006,
 32595 and 32615. No amending law of the codes has a list of names. Their dated
