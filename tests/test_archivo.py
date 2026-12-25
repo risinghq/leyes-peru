@@ -424,6 +424,19 @@ class CodigosTest(unittest.TestCase):
                 self.assertEqual(resultado.returncode, 0, resultado.stderr)
                 self.assertTrue(resultado.stdout.startswith("2026-05-17\tley-32595\t"), resultado.stdout)
 
+    def test_la_vacatio_de_la_ley_29263_solo_alcanza_cuatro_articulos(self):
+        norma = ("--norma", "pe-codigo-penal-dl-635")
+        for articulo, fecha in (("309", "2008-10-03"), ("310", "2009-01-01"),
+                                ("310-A", "2009-01-01"), ("310-B", "2009-01-01"), ("310-C", "2009-01-01")):
+            with self.subTest(articulo=articulo):
+                resultado = consulta("historial", articulo, *norma)
+                self.assertEqual(resultado.returncode, 0, resultado.stderr)
+                self.assertIn(f"{fecha}\tley-29263\t", resultado.stdout)
+
+        diferencia = consulta("diferencia", "310", "2008-12-31", "2009-01-01", *norma)
+        self.assertEqual(diferencia.returncode, 0, diferencia.stderr)
+        self.assertIn("+*Delitos contra los bosques", diferencia.stdout)
+
     def test_diferencia_entre_dos_fechas(self):
         resultado = consulta("diferencia", "89", "2024-12-11", "2024-12-12")
 

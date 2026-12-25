@@ -818,6 +818,61 @@
     "clase": "otra norma",
     "norma": "pe-codigo-penal-dl-635"
   },
+  "ley-32615": {
+    "titulo": "Ley 32615. Protección de la vicuña y prevención de su caza furtiva",
+    "publicacion": "2026-05-28",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2519873-1",
+    "clase": "otra norma",
+    "norma": "pe-codigo-penal-dl-635"
+  },
+  "ley-27765": {
+    "titulo": "Ley 27765. Ley Penal contra el Lavado de Activos",
+    "publicacion": "2002-06-27",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27765.pdf#page=2",
+    "clase": "derogación",
+    "norma": "pe-codigo-penal-dl-635"
+  },
+  "ley-28002": {
+    "titulo": "Ley 28002. Modifica el Código Penal en materia de tráfico ilícito de drogas",
+    "publicacion": "2003-06-17",
+    "fuente": "https://docs.peru.justia.com/federales/leyes/28002-jun-16-2003.pdf#page=2",
+    "clase": "derogación",
+    "norma": "pe-codigo-penal-dl-635"
+  },
+  "ley-32250": {
+    "titulo": "Ley 32250. Modifica los artículos 297 y 298 del Código Penal",
+    "publicacion": "2025-01-19",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2363369-3",
+    "clase": "otra norma",
+    "norma": "pe-codigo-penal-dl-635"
+  },
+  "ley-29037": {
+    "titulo": "Ley 29037. Control de insumos químicos y productos fiscalizados",
+    "publicacion": "2007-06-12",
+    "clase": "otra norma",
+    "norma": "pe-codigo-penal-dl-635",
+    "fuente": "https://www2.congreso.gob.pe/sicr/cendocbib/con4_uibd.nsf/EE5DB1E29B4E030E05257CB30074CB39/%24FILE/13.pdf#page=12",
+    "vigencia": {
+      "desde": "2007-11-20",
+      "no_antes": "2007-06-13",
+      "clausula": "Primera disposición final, al día siguiente de publicarse el reglamento. El D.S. 092-2007-PCM se publicó el 19 de noviembre de 2007.",
+      "fuente": "https://www.sunat.gob.pe/legislacion/resumen/2007/noviembre/nov20.htm"
+    }
+  },
+  "ley-29263": {
+    "titulo": "Ley 29263. Modifica diversos artículos del Código Penal y de la Ley General del Ambiente",
+    "publicacion": "2008-10-02",
+    "clase": "otra norma",
+    "norma": "pe-codigo-penal-dl-635",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29263.pdf#page=2",
+    "vigencia": {
+      "desde": "2009-01-01",
+      "no_antes": "2008-10-03",
+      "clausula": "Segunda disposición final, vacatio legis de los artículos 310, 310-A, 310-B y 310-C.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29263.pdf#page=5",
+      "unidades": ["310", "310-A", "310-B", "310-C"]
+    }
+  },
   "decreto-legislativo-1237": {
     "titulo": "Decreto Legislativo 1237. Modifica el Código Penal",
     "publicacion": "2015-09-26",

@@ -275,11 +275,18 @@ class Lector:
         for unidad in self.unidades.values():
             if unidad.ruta[: len(ruta)] != ruta:
                 continue
-            sustituidos = [p for p in unidad.parrafos if p.hasta is None and p.desde <= acto.desde]
+            aplicable = self.acto_del_bloque(acto, unidad.id)
+            sustituidos = [p for p in unidad.parrafos if p.hasta is None and p.desde <= aplicable.desde]
             for parrafo in sustituidos:
-                parrafo.hasta, parrafo.acto_fin = acto.desde, acto.id
+                parrafo.hasta, parrafo.acto_fin = aplicable.desde, aplicable.id
             if sustituidos:
-                self.cambios.append(Cambio(unidad.id, linea, verbo, acto))
+                self.cambios.append(Cambio(unidad.id, linea, verbo, aplicable))
+
+    def acto_del_bloque(self, acto, unidad):
+        vigencia = self.actos.get(acto.id, {}).get("vigencia", {})
+        if unidad in vigencia.get("unidades", ()):
+            return replace(acto, desde=vigencia["desde"], fechado=True)
+        return acto
 
     def clase_de_nivel(self, nivel):
         return g.identificador(nivel[1]).replace("sub-capitulo", "subcapitulo")
@@ -448,7 +455,8 @@ class Lector:
     def origen(self):
         for cita in reversed(self.citas):
             if cita.acto is not None:
-                return cita.acto.desde, cita.acto.id
+                acto = self.acto_del_bloque(cita.acto, self.actual.id) if cita.ambito == "bloque" else cita.acto
+                return acto.desde, acto.id
         if self.incorporacion and (self.reabierta or self.actual.ultimo_total is None):
             acto = self.incorporacion.acto
             return acto.desde, acto.id

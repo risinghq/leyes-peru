@@ -42,7 +42,11 @@ def fuente_del_acto(clave, norma):
 
 
 def vigencias():
-    return {clave: acto["vigencia"]["desde"] for clave, acto in actos().items() if "vigencia" in acto}
+    return {
+        clave: vigencia["desde"]
+        for clave, acto in actos().items()
+        if (vigencia := acto.get("vigencia")) and "unidades" not in vigencia
+    }
 
 
 def ubicar(renglones, texto, ocurrencia):

@@ -62,7 +62,7 @@ needs the legal number of each chamber in `leyes/votaciones.py`.
 | Law                     | Articles       | Open annotations | Paragraphs that match the reference edition |
 | ----------------------- | -------------- | ---------------- | ------------------------------------------- |
 | Civil Code              | 2,122 of 2,122 | 0                | 3,717 of 3,740                              |
-| Penal Code              | 452 of 452     | 30               | 2,057 of 2,114                              |
+| Penal Code              | 452 of 452     | 22               | 2,057 of 2,113                              |
 | Criminal Procedure Code | 566 of 566     | 5                | 2,431 of 2,494                              |
 | TUO of Ley 27444 (2019) | 265 of 265     | 0                | 1,421 of 1,462                              |
 | TUO of Ley 27444 (2026) | 244 of 244     | 0                | 1,387 of 1,458                              |
@@ -148,6 +148,28 @@ July 12, 2014.
 [Ley 27153](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27153.pdf#page=7),
 [Ley 29783](https://busquedas.elperuano.pe/dispositivo/NL/680588-1),
 [Ley 30222](https://leyes.congreso.gob.pe/Documentos/Leyes/30222.pdf#page=1).
+
+Ley 27765 repeals articles 296-A and 296-B on June 28, 2002. Ley 29037 reuses
+article 296-B on November 20, 2007, the day after the implementing regulation
+appears. Article 296 and numeral 6 of article 297 show the text of D. Leg. 982
+for the intervals with competing wording. The queries display the source gap.
+Ley 28002 repeals article 296-C on June 18, 2003. Ley 32250 updates numeral 7 of
+article 297 and adds its last paragraph on January 20, 2025.
+[Ley 27765, repealing provision](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27765.pdf#page=2),
+[Ley 28002, article 3](https://docs.peru.justia.com/federales/leyes/28002-jun-16-2003.pdf#page=2),
+[Ley 29037, First Final Provision](https://www2.congreso.gob.pe/sicr/cendocbib/con4_uibd.nsf/EE5DB1E29B4E030E05257CB30074CB39/%24FILE/13.pdf#page=13),
+[D. S. 092-2007-PCM publication register](https://www.sunat.gob.pe/legislacion/resumen/2007/noviembre/nov20.htm),
+[Ley 32250](https://busquedas.elperuano.pe/dispositivo/NL/2363369-3).
+
+The replacement of article 310 and the addition of articles 310-A through 310-C
+take effect on January 1, 2009. The rest of the title changes on October
+3, 2008. Article 309 gains its fifth ground and new sentencing range on May
+29, 2026. Article 401-C never takes effect. D. Leg. 1352 repeals the provision
+that introduced it before the delayed effective date of Ley 30424.
+[Ley 29263, Second Final Provision](https://www.leyes.congreso.gob.pe/Documentos/Leyes/29263.pdf#page=5),
+[Ley 32615, Second Modifying Provision](https://busquedas.elperuano.pe/dispositivo/NL/2519873-1),
+[Ley 30424, First Final Provision](https://www.leyes.congreso.gob.pe/Documentos/Leyes/30424.pdf#page=3),
+[D. Leg. 1352, repealing provision](https://img.lpderecho.pe/wp-content/uploads/2023/08/DL-1352-LPDerecho.pdf#page=4).
 
 The Penal Code and Criminal Procedure Code reference transcriptions read each
 printed column in order. Both editions include the amendments published on their
