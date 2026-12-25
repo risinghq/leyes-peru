@@ -1337,6 +1337,25 @@
       }
     ]
   },
+  "ley-29106": {
+    "proyecto": "01315/2006-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B007504430525734F0007DACE",
+    "seguimientos": [
+      {
+        "fecha": "2007-09-20",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El resumen oficial del acta registra que el Proyecto 1315 fue aprobado en primera votación y exonerado de segunda votación. El resumen no consigna el resultado numérico. El Diario de los Debates de la sesión matinal del 27/09/2007 (p. 54) dice que el debate del mismo proyecto quedó al voto para la sesión vespertina; la fecha del voto queda sin conciliar entre estos registros: https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/D737E6E87E422A0505257364005DD193/$FILE/PLO-2007-9G.pdf#page=54",
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B007504430525734F0007DACE"
+      },
+      {
+        "fecha": "2007-10-18",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29106, que modifica la Ley 25054 y los artículos 36 y 38 del Código Penal.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29106.pdf#page=1"
+      }
+    ]
+  },
   "ley-29263": {
     "proyecto": "00728/2006-CR",
     "acumulados": [
