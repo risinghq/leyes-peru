@@ -24,7 +24,7 @@ python -m leyes check
 | 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
 | 3. Four laws, text         | Annotations without a decision                           | 15 open        | Open   |
 | 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 57 of 57       | Closed |
-| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 131 of 302     | Open   |
+| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 132 of 302     | Open   |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 2 of 12        | Open   |
 | 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
 | 5. National inventory      | Laws with dated text                                     | 5 of 157       | Open   |
@@ -336,6 +336,12 @@ with 80 votes in favor and 83 members present; it gives no separate against or
 abstention count. The law was published on July 7.
 [June 10 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/67E9CE5F8B0936D405256D810053DB03),
 [Law 27151](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27151.pdf). None
+of the 302 has a nominal vote list transcribed in the archive. Ley 27184 links
+Project 4607/98-CR, attributed in the plenary act to Alva Orlandini. On
+September 30, 1999, the Pleno approved the article 458 amendment by 75–0–3, with
+80 members present. The law was published on October 18.
+[September 30 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/CC9EA286B2659E4705256D810053DB15),
+[Law 27184](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27184.pdf). None
 of the 302 has a nominal vote list transcribed in the archive. The period totals
 in `python -m leyes cobertura` count law links per instrument, so a law
 modifying two instruments appears in both totals. Use
