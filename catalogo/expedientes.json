@@ -1226,6 +1226,25 @@
       }
     ]
   },
+  "ley-27817": {
+    "proyecto": "02634/2001-CR",
+    "acumulados": ["03071/2001-CR"],
+    "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/DF4AC5830E70A76405256D810053DBD0",
+    "seguimientos": [
+      {
+        "fecha": "2002-07-17",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó por unanimidad el texto sustitutorio del Proyecto 2634/2001-CR, agrupado con el Proyecto 3071/2001-CR, que modifica el artículo 298 del Código Penal.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/052564B400212FE105256BF9007DC46B/$FILE/PER-2001-2002-13D.pdf#page=56"
+      },
+      {
+        "fecha": "2002-08-13",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27817, que modifica el artículo 298 del Código Penal.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27817.pdf#page=1"
+      }
+    ]
+  },
   "ley-29263": {
     "proyecto": "00728/2006-CR",
     "acumulados": [
