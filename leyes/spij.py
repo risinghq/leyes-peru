@@ -617,7 +617,7 @@ class Lector:
         espera = Espera(acto, ambito, marca, texto, numero, not (incorpora or restituye))
         resolucion = self.resoluciones.pop((self.actual.id, texto), None)
         if resolucion:
-            self.aplicar_resolucion(resolucion, acto)
+            self.aplicar_resolucion(resolucion, espera)
             return
 
         if verbo.startswith(("derog", "suprim", "reubic", "declar")):
@@ -659,14 +659,18 @@ class Lector:
         if (ruta, espera.acto) != self.bloque_incorporado:
             self.pendiente(espera.linea, "incorporación de un bloque sin delimitar", espera.anotacion)
 
-    def aplicar_resolucion(self, resolucion, acto):
+    def aplicar_resolucion(self, resolucion, espera):
+        if resolucion["accion"] == "omitir-cita":
+            self.pendiente(espera.linea, resolucion["motivo"], espera.anotacion)
+            self.espera = replace(espera, ambito="vigencia-pendiente")
+            return
         if resolucion["accion"] != "cerrar":
             raise ValueError(f"acción de revisión desconocida: {resolucion['accion']}")
 
         cerrados = [p for p in self.vivos() if p.texto.startswith(resolucion["parrafo"])]
         if len(cerrados) != 1:
             raise ValueError(f"la resolución no señala un único párrafo vigente: {resolucion['unidad']}")
-        cerrados[0].hasta, cerrados[0].acto_fin = acto.desde, acto.id
+        cerrados[0].hasta, cerrados[0].acto_fin = espera.acto.desde, espera.acto.id
 
     def vivos(self):
         return [p for p in self.actual.parrafos if p.hasta is None]

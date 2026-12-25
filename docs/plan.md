@@ -22,7 +22,7 @@ python -m leyes check
 | 2. Constitution, procedure | Reforms with a bill and dated votes                      | 36 of 36       | Closed |
 | 2. Constitution, procedure | Distinct votes with a list of names                      | 62 of 88       | Open   |
 | 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
-| 3. Four laws, text         | Annotations without a decision                           | 83 open        | Open   |
+| 3. Four laws, text         | Annotations without a decision                           | 45 open        | Open   |
 | 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 57 of 57       | Done   |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 2 of 12        | Open   |
 | 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
@@ -62,7 +62,7 @@ needs the legal number of each chamber in `leyes/votaciones.py`.
 | Law                     | Articles       | Open annotations | Paragraphs that match the reference edition |
 | ----------------------- | -------------- | ---------------- | ------------------------------------------- |
 | Civil Code              | 2,122 of 2,122 | 0                | 3,717 of 3,740                              |
-| Penal Code              | 452 of 452     | 44               | 2,058 of 2,131                              |
+| Penal Code              | 452 of 452     | 40               | 2,058 of 2,117                              |
 | Criminal Procedure Code | 566 of 566     | 5                | 2,431 of 2,494                              |
 | TUO of Ley 27444 (2019) | 265 of 265     | 0                | 1,421 of 1,462                              |
 | TUO of Ley 27444 (2026) | 244 of 244     | 0                | 1,387 of 1,458                              |
@@ -107,6 +107,28 @@ Work in this order:
    [Ley 30323, article 1](https://busquedas.elperuano.pe/dispositivo/NL/1234092-2),
    [Ley 32329, Second Final Provision](https://busquedas.elperuano.pe/dispositivo/NL/2398238-3),
    [R. M. 2024-2026-IN, article 1](https://busquedas.elperuano.pe/api/visor_html/2586961-1).
+
+For Penal Code article 36, Ley 29439 changes the heading, opening paragraph and
+numeral 7. Ley 29988 adds numeral 9 in January 2013. The date of the repeal of
+articles 262–267 follows article 109 of the Constitution and the third final
+provision of Ley 26461. The gazette published the law on June 8, 1995. The
+published text sets a deadline to issue regulations and gives no later effective
+date. The SUNAT change log lists August 9, 1995 without explaining its basis.
+The archive uses June 9 and keeps the discrepancy in this record.
+[Ley 29439, article 1](https://www.leyes.congreso.gob.pe/Documentos/Leyes/29437.pdf#page=2),
+[Ley 29988, First Modifying Provision](https://cdn.www.gob.pe/uploads/document/file/3270843/1c.%20ANEXO%201.%20Compendio%20Normativo_V11.05.2022_11-05-2022_20-13-32.pdf.pdf?v=1655497117#page=53),
+[Ley 26461, Third Final Provision](https://www.sunat.gob.pe/legislacion/procedim/normasadua/gja-05/ctrlCambios/anexos/Ley26461.pdf#page=4),
+[SUNAT change log](https://www.sunat.gob.pe/legislacion/procedim/normasadua/gja-05/ctrlCambios/cc-gja-05-26461-08.06.1995.htm).
+
+The regulation published on July 6, 2016 starts the Ley 30299 version of article
+279-C. For article 279, D. Leg. 1237 rewrote the same article in September 2015
+before the regulation appeared. The archive displays the text of D. Leg. 1237
+with a warning about the competing wording from July 6 through October 29, 2016.
+D. Leg. 1244 supplies the text from October 30.
+[Ley 30299, First and Second Modifying Provisions](https://busquedas.elperuano.pe/api/visor_html/1191480-1),
+[D. Leg. 1237](https://busquedas.elperuano.pe/dispositivo/NL/1292707-7),
+[D. S. 008-2016-IN](https://busquedas.elperuano.pe/dispositivo/SE/1400743-1),
+[D. Leg. 1244](https://busquedas.elperuano.pe/dispositivo/NL/1447951-1).
 
 The Penal Code and Criminal Procedure Code reference transcriptions read each
 printed column in order. Both editions include the amendments published on their

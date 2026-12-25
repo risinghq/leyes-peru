@@ -664,6 +664,69 @@
       "criterio": "La disposición decimosexta cuenta sesenta días calendario desde el día siguiente de la publicación."
     }
   },
+  "ley-29106": {
+    "titulo": "Ley 29106. Modificación de los artículos 36 y 38 del Código Penal",
+    "publicacion": "2007-10-18",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29106.pdf#page=1",
+    "clase": "otra norma",
+    "norma": "pe-codigo-penal-dl-635"
+  },
+  "ley-29439": {
+    "titulo": "Ley 29439. Modifica el Código Penal y los códigos procesales penales",
+    "publicacion": "2009-11-19",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29437.pdf#page=2",
+    "clase": "otra norma",
+    "norma": "pe-codigo-penal-dl-635"
+  },
+  "ley-29988": {
+    "titulo": "Ley 29988. Medidas extraordinarias para el personal docente y administrativo",
+    "publicacion": "2013-01-18",
+    "fuente": "https://cdn.www.gob.pe/uploads/document/file/3270843/1c.%20ANEXO%201.%20Compendio%20Normativo_V11.05.2022_11-05-2022_20-13-32.pdf.pdf?v=1655497117#page=53",
+    "clase": "otra norma",
+    "norma": "pe-codigo-penal-dl-635"
+  },
+  "ley-30299": {
+    "titulo": "Ley 30299. Armas de fuego, municiones, explosivos, productos pirotécnicos y materiales relacionados de uso civil",
+    "publicacion": "2015-01-22",
+    "fuente": "https://busquedas.elperuano.pe/api/visor_html/1191480-1",
+    "clase": "otra norma",
+    "norma": "pe-codigo-penal-dl-635",
+    "vigencia": {
+      "desde": "2016-07-06",
+      "no_antes": "2015-01-22",
+      "clausula": "a partir de la publicación de su reglamento en el Diario Oficial El Peruano",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/SE/1400743-1",
+      "criterio": "La primera disposición transitoria fija la vigencia en la fecha de publicación del Decreto Supremo 008-2016-IN."
+    }
+  },
+  "decreto-legislativo-813": {
+    "titulo": "Decreto Legislativo 813. Ley Penal Tributaria",
+    "publicacion": "1996-04-20",
+    "fuente": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100011#page=5",
+    "clase": "derogación",
+    "norma": "pe-codigo-penal-dl-635"
+  },
+  "ley-26461": {
+    "titulo": "Ley 26461. Ley de los Delitos Aduaneros",
+    "publicacion": "1995-06-08",
+    "fuente": "https://www.sunat.gob.pe/legislacion/procedim/normasadua/gja-05/ctrlCambios/anexos/Ley26461.pdf#page=4",
+    "clase": "derogación",
+    "norma": "pe-codigo-penal-dl-635"
+  },
+  "decreto-legislativo-1237": {
+    "titulo": "Decreto Legislativo 1237. Modifica el Código Penal",
+    "publicacion": "2015-09-26",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1292707-7",
+    "clase": "otra norma",
+    "norma": "pe-codigo-penal-dl-635"
+  },
+  "decreto-legislativo-1244": {
+    "titulo": "Decreto Legislativo 1244. Lucha contra el crimen organizado y la tenencia ilegal de armas",
+    "publicacion": "2016-10-29",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1447951-1",
+    "clase": "otra norma",
+    "norma": "pe-codigo-penal-dl-635"
+  },
   "ley-32329": {
     "titulo": "Ley 32329. Fabricación y comercialización de uniformes de la Policía Nacional del Perú",
     "publicacion": "2025-05-10",

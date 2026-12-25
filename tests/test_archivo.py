@@ -336,11 +336,31 @@ class CodigosTest(unittest.TestCase):
                 self.assertIn(entrada, resultado.stdout)
 
     def test_la_consulta_advierte_las_anotaciones_sin_resolver(self):
-        resultado = consulta("ver", "36", "--norma", "pe-codigo-penal-dl-635")
+        resultado = consulta("ver", "186", "--norma", "pe-codigo-penal-dl-635")
 
         self.assertEqual(resultado.returncode, 0, resultado.stderr)
-        self.assertIn("Artículo 36", resultado.stdout)
-        self.assertIn("cambio anterior al texto que sustituye", resultado.stderr)
+        self.assertIn("Artículo 186", resultado.stdout)
+        self.assertIn("extremo: la captura no delimita la parte sustituida", resultado.stderr)
+
+    def test_las_reformas_parciales_conservan_los_numerales_del_articulo_36(self):
+        norma = ("--norma", "pe-codigo-penal-dl-635")
+        for fecha in ("2007-10-19", "2009-11-20", "2013-01-18", "2013-01-19"):
+            with self.subTest(fecha=fecha):
+                resultado = consulta("ver", "36", *norma, "--fecha", fecha)
+                self.assertEqual(resultado.returncode, 0, resultado.stderr)
+                self.assertEqual(resultado.stdout.count("1. Privación de la función"), 1)
+                self.assertEqual(resultado.stdout.count("7. Suspensión o cancelación"), 1)
+                self.assertEqual("9. Incapacidad definitiva" in resultado.stdout, fecha == "2013-01-19")
+
+    def test_el_articulo_279_no_superpone_los_textos_en_disputa(self):
+        norma = ("--norma", "pe-codigo-penal-dl-635")
+        resultado = consulta("ver", "279", *norma, "--fecha", "2016-07-06")
+        posterior = consulta("historial", "279-C", *norma)
+
+        self.assertEqual(resultado.returncode, 0, resultado.stderr)
+        self.assertIn("La sucesión entre la Ley 30299 y el D. Leg. 1237 sigue en revisión", resultado.stderr)
+        self.assertEqual(resultado.stdout.count("El que, sin estar debidamente autorizado, fabrica"), 1)
+        self.assertIn("2016-07-06\tley-30299\t", posterior.stdout)
 
     def test_la_incorporacion_condicionada_queda_pendiente(self):
         norma = ("--norma", "pe-codigo-penal-dl-635")
