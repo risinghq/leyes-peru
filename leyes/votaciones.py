@@ -83,8 +83,14 @@ def votos_finales(clave):
     return Counter(votos.values())
 
 
+def recuento_que_rige(registro):
+    return next((recuento for recuento in registro.get("recuentos", ()) if recuento.get("rige")), None)
+
+
 def favorables(clave):
     registro = votacion(clave)
+    if recuento_que_rige(registro):
+        return recuento_que_rige(registro)["favor"]
     if "nominal" in registro:
         return votos_finales(clave)["favor"]
     return max((recuento["favor"] for recuento in registro.get("recuentos", ())), default=None)
@@ -152,6 +158,23 @@ def coincide_con_un_recuento(registro):
     )
 
 
+def revisar_recuento_que_rige(clave, registro):
+    marcas = [recuento["rige"] for recuento in registro.get("recuentos", ()) if "rige" in recuento]
+    if not marcas:
+        return
+    if marcas != [True]:
+        raise ValueError(f"solo un recuento puede regir, marcado con true: {clave}")
+    if "diferencia" not in registro.get("nominal", {}):
+        raise ValueError(f"un recuento solo rige si la lista nominal explica su diferencia: {clave}")
+
+    rige, reunidos = recuento_que_rige(registro), votos_finales(clave)
+    totales = [rige.get(sentido, -1) for sentido in SENTIDOS]
+    if sum(totales) <= reunidos.total() or any(
+        total < reunidos[sentido] for sentido, total in zip(SENTIDOS, totales)
+    ):
+        raise ValueError(f"el recuento que rige no completa la lista nominal y sus constancias: {clave}")
+
+
 def revisar_umbral(clave, registro):
     exigidos, reunidos = votos_exigidos(clave, registro), favorables(clave)
     if exigidos is None or reunidos is None:
@@ -167,6 +190,7 @@ def revisar(leyes_ordinarias=frozenset()):
         revisar_fuentes(registro)
         if "nominal" in registro:
             individuales += revisar_lista(clave, registro)
+        revisar_recuento_que_rige(clave, registro)
         if clave not in leyes_ordinarias:
             revisar_umbral(clave, registro)
     listas = {ruta.stem for ruta in (ROOT / "votaciones").glob("*.csv")}

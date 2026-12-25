@@ -142,7 +142,9 @@ def referendo(datos):
 
 def cuentas(recuento):
     return ", ".join(
-        f"{campo.replace('_', ' ')} {total}" for campo, total in recuento.items() if campo not in ("alcance", "fuente")
+        f"{campo.replace('_', ' ')} {total}"
+        for campo, total in recuento.items()
+        if campo not in ("alcance", "fuente", "rige")
     )
 
 
@@ -152,7 +154,8 @@ def informe_de_votacion(clave):
     yield registro["texto"]
     yield registro["fuente"]
     for recuento in registro.get("recuentos", ()):
-        yield f'  {recuento["alcance"]} · {cuentas(recuento)}'
+        rige = " · rige sobre la lista incompleta" if recuento.get("rige") else ""
+        yield f'  {recuento["alcance"]} · {cuentas(recuento)}{rige}'
         yield f'  {recuento["fuente"]}'
 
     if "nominal" in registro:
