@@ -58,13 +58,14 @@ def corregir_lectura(renglones, correcciones):
         exigir_https(correccion["fuente"])
         esperado = correccion["empieza"]
         posiciones = [i for i, (_, renglon) in enumerate(renglones) if gramatica.compactar(renglon).startswith(esperado)]
-        if len(posiciones) != 1:
-            raise ValueError(f"la corrección requiere una única línea en la captura: {esperado}")
+        if len(posiciones) != correccion.get("apariciones", 1):
+            raise ValueError(f"cambió el número de líneas de la corrección para {esperado}: {len(posiciones)}")
 
-        posicion = posiciones[0]
-        numero, renglon = renglones[posicion]
-        cuerpo = gramatica.compactar(renglon)
-        renglones[posicion] = (numero, correccion["leer"] + cuerpo[len(esperado):])
+        for posicion in reversed(posiciones):
+            numero, renglon = renglones[posicion]
+            cuerpo = gramatica.compactar(renglon)
+            lectura = correccion["leer"] + cuerpo[len(esperado):]
+            renglones[posicion:posicion + 1] = [(numero, parte) for parte in lectura.split("\n")]
 
 
 def reemplazar_referencias(renglones, sustituciones):

@@ -62,7 +62,7 @@ needs the legal number of each chamber in `leyes/votaciones.py`.
 | Law                     | Articles       | Open annotations | Paragraphs that match the reference edition |
 | ----------------------- | -------------- | ---------------- | ------------------------------------------- |
 | Civil Code              | 2,122 of 2,122 | 0                | 3,717 of 3,740                              |
-| Penal Code              | 452 of 452     | 40               | 2,058 of 2,117                              |
+| Penal Code              | 452 of 452     | 30               | 2,057 of 2,114                              |
 | Criminal Procedure Code | 566 of 566     | 5                | 2,431 of 2,494                              |
 | TUO of Ley 27444 (2019) | 265 of 265     | 0                | 1,421 of 1,462                              |
 | TUO of Ley 27444 (2026) | 244 of 244     | 0                | 1,387 of 1,458                              |
@@ -129,6 +129,25 @@ D. Leg. 1244 supplies the text from October 30.
 [D. Leg. 1237](https://busquedas.elperuano.pe/dispositivo/NL/1292707-7),
 [D. S. 008-2016-IN](https://busquedas.elperuano.pe/dispositivo/SE/1400743-1),
 [D. Leg. 1244](https://busquedas.elperuano.pe/dispositivo/NL/1447951-1).
+
+Articles 296-A and 296-B first take effect on December 12, 1991 and return on
+April 12, 1992 after their repeal on February 11. Article 331-A starts on
+December 15, 1991 and also ends on February 11. Article 404 returns to its
+original wording on February 11 and changes again on April 12. The archive
+retains the former Article 394-A through October 6, 2004 and records its
+rewording and transfer to Article 376-A on October 7. The same law repeals
+articles 398-A and 398-B before those numbers are reused in 2017. Article 243-A
+ends on July 10, 1999. Article 168-A starts on August 21, 2011 and changes on
+July 12, 2014.
+[D. Leg. 736](https://img.lpderecho.pe/wp-content/uploads/2024/01/DL-736-LPDerecho.pdf#page=1),
+[D. Leg. 747](https://img.lpderecho.pe/wp-content/uploads/2024/01/DL-747-LP-Derecho.pdf#page=1),
+[D. Leg. 762](https://img.lpderecho.pe/wp-content/uploads/2024/01/DL-762-LP-Derecho.pdf#page=1),
+[Ley 25399](https://img.lpderecho.pe/wp-content/uploads/2024/01/LEY-25399-LP-Derecho.pdf#page=1),
+[Decretos Leyes 25428 and 25429](https://img.lpderecho.pe/wp-content/uploads/2024/01/D-Ley-25429-LPDerecho.pdf#page=1),
+[Ley 28355](https://www.leyes.congreso.gob.pe/Documentos/Leyes/28355.pdf#page=2),
+[Ley 27153](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27153.pdf#page=7),
+[Ley 29783](https://busquedas.elperuano.pe/dispositivo/NL/680588-1),
+[Ley 30222](https://leyes.congreso.gob.pe/Documentos/Leyes/30222.pdf#page=1).
 
 The Penal Code and Criminal Procedure Code reference transcriptions read each
 printed column in order. Both editions include the amendments published on their

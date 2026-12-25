@@ -401,6 +401,21 @@ class CodigosTest(unittest.TestCase):
         self.assertIn("Derogado desde 1992-05-07", derogado.stdout)
         self.assertIn("por su diferencia racial", incorporado.stdout)
 
+    def test_una_derogacion_doble_restituye_el_articulo_404_y_cierra_el_296_a(self):
+        norma = ("--norma", "pe-codigo-penal-dl-635")
+        for articulo, fecha, texto in (
+            ("296-A", "1991-12-12", "ni mayor de diez años"),
+            ("296-A", "1992-02-11", "Derogado desde 1992-02-11 por [ley-25399]"),
+            ("296-A", "1992-04-12", "ni mayor de dieciocho años"),
+            ("404", "1992-02-10", "ni mayor de quince años"),
+            ("404", "1992-02-11", "ni mayor de cuatro años"),
+            ("404", "1992-04-12", "ni mayor de seis años"),
+        ):
+            with self.subTest(articulo=articulo, fecha=fecha):
+                resultado = consulta("ver", articulo, *norma, "--fecha", fecha)
+                self.assertEqual(resultado.returncode, 0, resultado.stderr)
+                self.assertIn(texto, resultado.stdout)
+
     def test_los_articulos_siguen_la_vigencia_del_capitulo_incorporado(self):
         norma = ("--norma", "pe-codigo-penal-dl-635")
         for articulo in ("437-A", "437-B", "437-C"):

@@ -141,7 +141,9 @@ def identificador(texto):
 
 
 def continua_una_cita(texto):
-    return etiqueta(texto) is None and (texto[0].islower() or texto.count(")") > texto.count("("))
+    return etiqueta(texto) is None and not ARTICULO.match(texto) and (
+        texto[0].islower() or texto.count(")") > texto.count("(")
+    )
 
 
 def separar_marcas(texto):
