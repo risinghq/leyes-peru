@@ -27,6 +27,28 @@ ANOTACION = """{parrafo}(*)
 
      "La forma del matrimonio se regula por la ley."
 """
+ARTICULO_5 = (
+    "Artículo 5.- La unión estable de un varón y una mujer, libres de impedimento matrimonial, que forman un hogar de hecho, "
+    "da lugar a una comunidad de bienes sujeta al régimen de la sociedad de gananciales en cuanto sea aplicable."
+)
+ANOTACION_SIN_CAMBIO = f"""{ARTICULO_5}(*)
+
+(*) Artículo modificado por el Artículo Único de la Ley Nº 99999, publicada el 10 enero 2030, cuyo texto es el siguiente:
+
+     "{ARTICULO_5}"
+"""
+CAPITULO_SIGUIENTE = "\nCAPITULO XII\n"
+CAPITULO_VIGENTE = f"""
+(2) CAPÍTULO XI VIGENTE de conformidad con el Artículo Único de la Ley Nº 99999, publicada el 10 enero 2030, cuyo texto es el siguiente:
+
+“CAPÍTULO XI
+
+DE LA DEFENSORÍA DEL PUEBLO
+
+     Artículo 161.- La Defensoría del Pueblo es autónoma.
+
+     Artículo 162.- La Defensoría del Pueblo supervisa a la administración.”
+{CAPITULO_SIGUIENTE}"""
 
 
 def ejecutar(raiz, *argumentos):
@@ -96,10 +118,13 @@ class HistoriaTest(ConDirectorio):
 
 
 class IngestaTest(ConDirectorio):
-    def ingerir(self, *cambio, identificador=CAPTURA):
-        original = (ROOT / f"fuentes/spij/{identificador}.txt").read_text(encoding="utf-8")
+    def ingerir(self, *cambios, identificador=CAPTURA):
+        contenido = (ROOT / f"fuentes/spij/{identificador}.txt").read_text(encoding="utf-8")
+        for original, cambiado in cambios:
+            self.assertIn(original, contenido)
+            contenido = contenido.replace(original, cambiado, 1)
         captura = self.directorio / "captura.txt"
-        captura.write_text(original.replace(*cambio, 1) if cambio else original, encoding="utf-8")
+        captura.write_text(contenido, encoding="utf-8")
         return captura
 
     def test_una_captura_sin_cambios_no_propone_nada(self):
@@ -109,7 +134,7 @@ class IngestaTest(ConDirectorio):
         self.assertIn("Cambios de rutina: 0. Por revisar: 0.", resultado.stdout)
 
     def test_una_reforma_posterior_es_rutinaria_y_exige_registrar_la_ley(self):
-        captura = str(self.ingerir(PARRAFO, ANOTACION.format(parrafo=PARRAFO)))
+        captura = str(self.ingerir((PARRAFO, ANOTACION.format(parrafo=PARRAFO))))
         propuesta = consulta("ingerir", CAPTURA, captura)
         aplicada = consulta("ingerir", CAPTURA, captura, "--aplicar")
 
@@ -119,8 +144,27 @@ class IngestaTest(ConDirectorio):
         self.assertEqual(aplicada.returncode, 1)
         self.assertIn("registre primero en catalogo/actos.json: ley-99999", aplicada.stderr)
 
+    def test_la_anotacion_de_otro_articulo_sin_version_nueva_necesita_revision(self):
+        reforma = (PARRAFO, ANOTACION.format(parrafo=PARRAFO))
+        captura = str(self.ingerir(reforma, (ARTICULO_5, ANOTACION_SIN_CAMBIO)))
+        propuesta = consulta("ingerir", CAPTURA, captura)
+        aplicada = consulta("ingerir", CAPTURA, captura, "--aplicar")
+
+        self.assertIn("Cambios de rutina: 1. Por revisar: 1.", propuesta.stdout)
+        self.assertIn("rutina\t4\t2030-01-11\tversión nueva", propuesta.stdout)
+        self.assertRegex(propuesta.stdout, "revisar\t5\t[^\t]*\tanotación sin versión nueva: ley-99999, 2030-01-10")
+        self.assertEqual(aplicada.returncode, 1)
+        self.assertIn("1 cambios necesitan revisión", aplicada.stderr)
+
+    def test_la_anotacion_de_un_capitulo_es_rutinaria_si_sus_articulos_tienen_version_nueva(self):
+        propuesta = consulta("ingerir", CAPTURA, str(self.ingerir((CAPITULO_SIGUIENTE, CAPITULO_VIGENTE))))
+
+        self.assertIn("Cambios de rutina: 3. Por revisar: 0.", propuesta.stdout)
+        self.assertIn("rutina\t161\t2030-01-11\tversión nueva", propuesta.stdout)
+        self.assertIn("rutina\t162\t2030-01-11\tversión nueva", propuesta.stdout)
+
     def test_un_cambio_en_el_texto_ya_registrado_necesita_revision(self):
-        captura = str(self.ingerir(PARRAFO, PARRAFO.replace("matrimonio", "concubinato")))
+        captura = str(self.ingerir((PARRAFO, PARRAFO.replace("matrimonio", "concubinato"))))
         propuesta = consulta("ingerir", CAPTURA, captura)
         aplicada = consulta("ingerir", CAPTURA, captura, "--aplicar")
 
@@ -134,7 +178,7 @@ class IngestaTest(ConDirectorio):
             ("atribución", ATRIBUCION, ATRIBUCION.replace("30819", "30818"), "acto ya registrado que cambia"),
         ]:
             with self.subTest(caso):
-                captura = str(self.ingerir(original, cambiado, identificador=CAPTURA_PENAL))
+                captura = str(self.ingerir((original, cambiado), identificador=CAPTURA_PENAL))
                 propuesta = consulta("ingerir", CAPTURA_PENAL, captura)
                 aplicada = consulta("ingerir", CAPTURA_PENAL, captura, "--aplicar")
 
@@ -216,6 +260,31 @@ class VotosTest(ConCopia):
         resultado = consulta("check", raiz=self.copia)
 
         self.assertEqual(resultado.returncode, 0, resultado.stderr)
+
+    def registrar_lista_incompleta(self, **anunciado):
+        registro = self.leer(f"{RONDA}.json")
+        registro["resultado"] = "aprobado"
+        registro["nominal"]["diferencia"] = "A la lista le falta un voto a favor."
+        registro["recuentos"].append({"alcance": "Resultado final", "fuente": registro["fuente"]} | anunciado)
+        self.escribir(f"{RONDA}.json", registro)
+
+    def test_el_recuento_que_rige_decide_y_la_lista_incompleta_se_conserva(self):
+        self.registrar_lista_incompleta(favor=87, contra=35, abstencion=2, rige=True)
+
+        revision = consulta("check", raiz=self.copia)
+        votacion = consulta("votacion", Path(RONDA).name, raiz=self.copia)
+
+        self.assertEqual(revision.returncode, 0, revision.stderr)
+        self.assertIn("Resultado final · favor 87, contra 35, abstencion 2 · rige", votacion.stdout)
+        self.assertRegex(votacion.stdout, "Registro nominal transcrito .* favor 84, contra 32, abstencion 3\n")
+
+    def test_un_recuento_que_contradice_la_lista_no_puede_regir(self):
+        self.registrar_lista_incompleta(favor=90, contra=30, abstencion=4, rige=True)
+
+        resultado = consulta("check", raiz=self.copia)
+
+        self.assertEqual(resultado.returncode, 1)
+        self.assertIn("no completa la lista nominal y sus constancias: 31988-2023-06-08", resultado.stderr)
 
     def test_una_ronda_sin_numero_legal_registrado_se_nombra(self):
         nueva = RONDA.replace("2023-06-08", "2026-08-01")
