@@ -91,7 +91,7 @@ def leer(clave, textos=None):
     registro = instrumento(clave)
     lector = spij.Lector(
         registro["desde"], registro.get("acto_base", clave), vigencias(),
-        registro.get("secciones", ()), resoluciones(clave), edicion=registro.get("edicion", False),
+        registro.get("secciones", ()), resoluciones(clave), edicion=registro.get("edicion", False), actos=actos(),
     )
     norma = lector.leer(renglones(registro, textos))
     if "enmiendas" in registro:

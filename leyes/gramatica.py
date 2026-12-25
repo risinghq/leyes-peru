@@ -91,7 +91,8 @@ MENCION_DE_VIGENCIA = re.compile(r"\bentr(?:a|ó|ará|an|aron|arán|en)\s+en\s+v
 VIGENCIA_POR_DECRETO = re.compile(r"\bvigencia a partir del día siguiente de la publicación del decreto supremo que\b", re.IGNORECASE)
 NIVEL = re.compile(
     r"^\s*[\"“]?\s*(LIBRO|SECCI[ÓO]N|T[ÍI]TULO|SUB[\s-]*CAP[ÍI]TULO|CAP[ÍI]TULO)\s+"
-    r"(PRELIMINAR|[ÚU]NIC[OA]|[IVXL]+(?:\s*-\s*[A-Z])?|[A-ZÁÉÍÓÚ]+)\b\s*[.:–-]*\s*(.*)$"
+    r"(PRELIMINAR|[ÚU]NIC[OA]|[IVXL]+(?:\s*-\s*[A-Z])?|D[ÉE]CIM[OA]\s+(?:PRIMER[OA]|SEGUND[OA]|TERCER[OA])|"
+    r"[A-ZÁÉÍÓÚ]+)\b\s*[.:–-]*\s*(.*)$"
 )
 SECCION_DE_DISPOSICIONES = re.compile(
     r"^\s*[\"“]?\s*(DISPOSICIONES\s+(?:COMPLEMENTARIAS|FINALES|TRANSITORIAS|"

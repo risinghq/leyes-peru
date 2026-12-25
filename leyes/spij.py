@@ -87,11 +87,12 @@ class Norma:
 
 
 class Lector:
-    def __init__(self, base, acto_base, vigencias, secciones=(), resoluciones=(), *, edicion=False):
+    def __init__(self, base, acto_base, vigencias, secciones=(), resoluciones=(), *, actos, edicion=False):
         self.base = base
         self.acto_base = acto_base
         self.vigencias = vigencias
         self.edicion = edicion
+        self.actos = actos
         self.secciones = {titulo: g.identificador(titulo) for titulo in secciones}
         self.resoluciones = {(r["unidad"], r["anotacion"]): r for r in resoluciones}
 
@@ -105,6 +106,7 @@ class Lector:
         self.total_citas = 0
         self.espera = None
         self.anuncio = None
+        self.bloque_incorporado = None
 
         self.ruta = {}
         self.seccion = None
@@ -113,6 +115,9 @@ class Lector:
         self.reabierta = False
 
     def leer(self, lineas):
+        lineas = list(lineas)
+        self.reincorporaciones = self.buscar_reincorporaciones(lineas)
+        self.reincorporaciones_leidas = set()
         for numero, cruda in lineas:
             texto = g.compactar(cruda)
             if not texto or self.es_editorial(texto):
@@ -125,6 +130,24 @@ class Lector:
         if self.resoluciones:
             raise ValueError(f"resoluciones de revisión sin anotación en la captura: {sorted(self.resoluciones)}")
         return Norma(list(self.unidades.values()), self.pendientes, self.anotaciones, self.cambios)
+
+    def buscar_reincorporaciones(self, lineas):
+        reincorporaciones = {}
+        inicio = None
+        for numero, renglon in lineas:
+            texto = g.compactar(renglon)
+            if g.numero_de_articulo(texto) or g.NIVEL.match(texto):
+                inicio = numero if g.APERTURA.match(texto) else None
+            nota = g.ANOTACION.match(texto)
+            if inicio is None or nota is None:
+                continue
+            cambio = g.CAMBIO.match(nota[2])
+            if cambio and cambio[1].lower() == "artículo" and cambio[3].lower() == "incorporad":
+                acto = g.leer_acto(nota[2], self.vigencias)
+                if acto and acto.fechado and acto.id in self.actos:
+                    reincorporaciones[inicio] = (numero, acto)
+                inicio = None
+        return reincorporaciones
 
     def revisar_publicaciones(self):
         primeras = {}
@@ -242,6 +265,7 @@ class Lector:
         return {superior: self.ruta[superior] for superior in superiores} | {clase: g.identificador(nivel[2])}
 
     def abrir_nivel(self, numero, texto, nivel):
+        self.bloque_incorporado = None
         self.ruta = self.ruta_de_nivel(nivel)
         self.seccion = None
         clave = "-".join(f"{k}-{v}" for k, v in self.ruta.items())
@@ -258,6 +282,8 @@ class Lector:
         if mismo and self.espera is None and self.anuncio and citado and not self.citas:
             self.espera, self.anuncio = self.anuncio, None
         if mismo and self.espera is not None:
+            if citado and self.espera.ambito == "extremo":
+                self.espera = replace(self.espera, ambito="parrafo")
             self.agregar(numero, texto, inicio)
             self.reconocer_sumilla()
             return
@@ -266,7 +292,11 @@ class Lector:
             self.agregar(numero, texto, inicio)
             return
 
-        self.abrir(clave, "articulo", numero, f"Artículo {articulo}", sumilla, citado)
+        reincorporacion = self.reincorporaciones.get(numero) if mismo and not self.vivos() else None
+        acto = reincorporacion[1] if reincorporacion else None
+        self.abrir(clave, "articulo", numero, f"Artículo {articulo}", sumilla, citado, acto)
+        if reincorporacion:
+            self.reincorporaciones_leidas.add(reincorporacion[0])
         self.agregar_resto(numero, texto, inicio)
 
     def reconocer_sumilla(self):
@@ -297,7 +327,7 @@ class Lector:
         else:
             self.actual.sumilla = sumilla
 
-    def abrir(self, clave, clase, linea, encabezado, sumilla="", cita=None):
+    def abrir(self, clave, clase, linea, encabezado, sumilla="", cita=None, acto=None):
         self.cerrar_unidad(linea)
         ruta = tuple(self.ruta.items())
         if clave in self.unidades:
@@ -306,7 +336,10 @@ class Lector:
             self.actual = Unidad(clave, clase, linea, ruta, self.seccion, encabezado, g.separar_comillas(sumilla)[0])
             self.unidades[clave] = self.actual
         if cita:
-            self.abrir_cita(None)
+            self.abrir_cita(acto)
+        if acto and sumilla:
+            parrafo = self.actual.parrafos[-1]
+            parrafo.desde, parrafo.acto = acto.desde, acto.id
 
     def reabrir(self, unidad, linea, sumilla, ruta):
         self.actual = unidad
@@ -353,9 +386,16 @@ class Lector:
             return "versión con un párrafo repetido"
         if any(una == otra for una, otra in pairwise(numerales)):
             return "versión con un numeral repetido"
-        if not parrafos and any(p.desde > version["desde"] for p in unidad.parrafos):
+        if not parrafos and any(p.desde > version["desde"] for p in unidad.parrafos) and not self.derogacion_registrada(unidad, version):
             return "intervalo sin texto vigente"
         return None
+
+    def derogacion_registrada(self, unidad, version):
+        return any(
+            cambio.unidad == unidad.id and cambio.verbo == "derogad" and cambio.acto.desde == version["desde"]
+            and self.actos.get(cambio.acto.id, {}).get("clase") == "derogación"
+            for cambio in self.cambios
+        )
 
     def descartar_sin_fecha(self, linea):
         if self.actual is None:
@@ -513,6 +553,8 @@ class Lector:
         incorpora = verbo.startswith(("incorpor", "agreg", "adicion", "añad", "anad"))
         restituye = verbo.startswith("restitu")
         self.cambios.append(Cambio(self.actual.id, numero, verbo, acto))
+        if numero in self.reincorporaciones_leidas:
+            return
         espera = Espera(acto, ambito, marca, texto, numero, not (incorpora or restituye))
         resolucion = self.resoluciones.pop((self.actual.id, texto), None)
         if resolucion:
@@ -525,11 +567,23 @@ class Lector:
         elif anuncia:
             self.espera = espera
         elif incorpora and ambito == "bloque":
-            self.pendiente(numero, "incorporación de un bloque sin delimitar", texto)
+            self.incorporar_bloque(espera, cambio[1] + cambio[2])
         elif incorpora:
             self.fechar(espera, cambio[2])
         else:
             self.espera = replace(espera, anunciado=False)
+
+    def incorporar_bloque(self, espera, encabezado):
+        nivel = g.NIVEL.match(encabezado.upper())
+        ruta = tuple(self.ruta_de_nivel(nivel).items()) if nivel else None
+        if ruta == self.actual.ruta and self.actual.clase == "nivel" and self.citas and self.citas[-1].acto is None:
+            cita = self.citas[-1]
+            cita.acto, cita.ambito = espera.acto, "bloque"
+            self.fechar(espera, "")
+            self.bloque_incorporado = (ruta, espera.acto)
+            return
+        if (ruta, espera.acto) != self.bloque_incorporado:
+            self.pendiente(espera.linea, "incorporación de un bloque sin delimitar", espera.anotacion)
 
     def aplicar_resolucion(self, resolucion, acto):
         if resolucion["accion"] != "cerrar":

@@ -124,6 +124,76 @@
       "criterio": "Fecha de las Elecciones Generales convocadas por el Decreto Supremo 105-2010-PCM. La cláusula nombra el proceso electoral y no fija un día."
     }
   },
+  "ley-26497": {
+    "titulo": "Ley Orgánica del Registro Nacional de Identificación y Estado Civil",
+    "norma": "pe-codigo-civil-dl-295",
+    "publicacion": "1995-07-12",
+    "fuente": "https://portal.jne.gob.pe/portal_documentos/files/923b709c-99ac-4277-bd88-8986a8fd7462.pdf#page=83",
+    "clase": "derogación"
+  },
+  "ley-26589": {
+    "titulo": "Incorporan en el Código Civil artículos referidos al Registro Personal",
+    "norma": "pe-codigo-civil-dl-295",
+    "publicacion": "1996-04-18",
+    "fuente": "https://www.leyes.congreso.gob.pe/documentos/Leyes/26589.pdf#page=1",
+    "clase": "incorporación"
+  },
+  "decreto-legislativo-1297": {
+    "titulo": "Decreto legislativo para la protección de niñas, niños y adolescentes sin cuidados parentales o en riesgo de perderlos",
+    "norma": "pe-codigo-civil-dl-295",
+    "publicacion": "2016-12-30",
+    "fuente": "https://www.gob.pe/institucion/mimp/normas-legales/2015609-1297",
+    "clase": "reforma",
+    "vigencia": {
+      "desde": "2018-02-11",
+      "no_antes": "2016-12-30",
+      "clausula": "a partir del día siguiente de la publicación de su Reglamento",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1615368-4",
+      "criterio": "Primera disposición complementaria final. El Decreto Supremo 001-2018-MIMP, publicado el 10 de febrero de 2018, aprueba el reglamento."
+    }
+  },
+  "decreto-legislativo-1384": {
+    "titulo": "Decreto legislativo que reconoce y regula la capacidad jurídica de las personas con discapacidad en igualdad de condiciones",
+    "norma": "pe-codigo-civil-dl-295",
+    "publicacion": "2018-09-04",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1687393-2",
+    "clase": "reforma"
+  },
+  "decreto-legislativo-1400": {
+    "titulo": "Decreto legislativo que aprueba el régimen de garantía mobiliaria",
+    "norma": "pe-codigo-civil-dl-295",
+    "publicacion": "2018-09-10",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1689445-5",
+    "clase": "reforma",
+    "vigencia": {
+      "desde": "2025-03-03",
+      "no_antes": "2018-09-10",
+      "clausula": "a partir del día hábil siguiente del funcionamiento de la base de datos del SIGM",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2364343-1",
+      "criterio": "Los artículos 1 y 2 de la Resolución 00011-2025-SUNARP/SN disponen el inicio del sistema el 2 de marzo y la vigencia del decreto el 3 de marzo de 2025."
+    }
+  },
+  "ley-29973": {
+    "titulo": "Ley General de la Persona con Discapacidad",
+    "norma": "pe-codigo-civil-dl-295",
+    "publicacion": "2012-12-24",
+    "fuente": "https://www.leyes.congreso.gob.pe/documentos/leyes/29973.pdf#page=11",
+    "clase": "reforma"
+  },
+  "ley-32006": {
+    "titulo": "Ley que modifica el Código Procesal Civil, respecto al acceso de oficio a información en línea sobre la capacidad económica del demandado",
+    "norma": "pe-codigo-civil-dl-295",
+    "publicacion": "2024-04-24",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2282515-2",
+    "clase": "derogación",
+    "vigencia": {
+      "desde": "2024-06-05",
+      "no_antes": "2024-04-24",
+      "clausula": "a los 30 días hábiles de su publicación en el diario oficial El Peruano",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/6991690/6026994-r-a-812-2024-p-csjju-precisan-sobre-responsables-de-brindar-servicio-de-publicidad-registral-en-linea-sprl.pdf#page=4",
+      "criterio": "La Resolución Administrativa 812-2024-P-CSJJU-PJ confirma la fecha de vigencia."
+    }
+  },
   "ley-29824": {
     "titulo": "Ley de Justicia de Paz",
     "norma": "pe-codigo-procesal-penal-dl-957",

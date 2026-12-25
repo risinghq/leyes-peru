@@ -118,6 +118,37 @@ class HistoriaTest(ConDirectorio):
 
 
 class IngestaTest(ConDirectorio):
+    def test_el_codigo_civil_respeta_las_vigencias_diferidas(self):
+        norma = "pe-codigo-civil-dl-295"
+        casos = (
+            ("510", "2018-02-10", "2018-02-11", "+La tutela de los niños y adolescentes"),
+            ("481", "2024-06-04", "2024-06-05", "-No es necesario investigar"),
+            ("1130", "2025-03-02", "2025-03-03", "Régimen de Garantía Mobiliaria."),
+        )
+        for articulo, antes, despues, cambio in casos:
+            with self.subTest(articulo=articulo):
+                resultado = consulta("diferencia", articulo, antes, despues, "--norma", norma)
+                self.assertEqual(resultado.returncode, 0, resultado.stderr)
+                self.assertIn(cambio, resultado.stdout)
+                self.assertNotIn("Anotación por revisar", resultado.stderr)
+
+    def test_el_codigo_civil_fecha_el_capitulo_y_la_reincorporacion(self):
+        norma = "pe-codigo-civil-dl-295"
+        capitulo = consulta("historial", "659-H", "--norma", norma)
+        self.assertEqual(capitulo.returncode, 0, capitulo.stderr)
+        self.assertIn("2018-09-05\tdecreto-legislativo-1384", capitulo.stdout)
+        self.assertNotIn("1984-11-14", capitulo.stdout)
+
+        registro = consulta("ver", "2030", "--fecha", "1995-07-13", "--norma", norma)
+        self.assertEqual(registro.returncode, 0, registro.stderr)
+        self.assertIn("Derogado desde 1995-07-13 por [ley-26497]", registro.stdout)
+
+        registro = consulta("ver", "2030", "--fecha", "1996-04-19", "--norma", norma)
+        self.assertEqual(registro.returncode, 0, registro.stderr)
+        self.assertIn("\n1. Las resoluciones en que se declare la incapacidad", registro.stdout)
+        self.assertIn("\n2. Las resoluciones que declaren la desaparición", registro.stdout)
+        self.assertNotIn("Anotación por revisar", registro.stderr)
+
     def test_el_tuo_de_2026_conserva_su_numeracion_y_la_fe_de_erratas(self):
         norma = "pe-ley-27444-tuo-2026"
         anterior = consulta("ver", "143", "--fecha", "2026-04-30", "--norma", norma)
