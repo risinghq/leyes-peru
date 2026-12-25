@@ -1,35 +1,65 @@
 # Leyes del Perú
 
-Corpus versionado de la legislación peruana. Incluye el texto completo de la
-Constitución de 1993 según las ediciones oficiales de diciembre de 2023 y
-mayo de 2026,
-compilaciones de cuatro normas fundacionales y el registro de proyectos
-2021–2026 del Congreso. Los historiales de vigencia y de votación tienen
-cobertura parcial.
+A versioned archive of Peruvian legislation. You can read a law as it stood on
+any day, compare two dates, and follow each change to the law, the bill, the
+votes and the official source behind it.
 
 ```sh
 git clone https://github.com/risinghq/leyes-peru.git
 cd leyes-peru
+python -m leyes ver 90 --fecha 2026-04-11
 ```
 
-Con Python 3.12 puedes consultar cualquier artículo de esa edición.
+The archive needs Python 3.12 and no other package.
+
+## Coverage
+
+The 1993 Constitution is verified from its first day in force. It includes the
+36 reforms that Congress indexes, the bills behind them and their votes. The
+Civil Code, the Penal Code, the Criminal Procedure Code and the TUO of Ley 27444
+have dated text, and some of their annotations still need review. A query on
+those four laws prints a notice when the article has one.
 
 ```sh
-python -m leyes ver 1 --edicion 2026-05
+python -m leyes cobertura
 ```
 
-- [Constitución completa de diciembre de 2023](ediciones/2023-12-31.md).
-- [Edición oficial del Congreso de mayo de 2026](ediciones/2026-05.md).
-- Comparación entre ediciones con `python -m leyes comparar 102-A 2023-12-31 2026-05`.
-- Búsqueda en una edición con `python -m leyes buscar sufragio --edicion 2023-12-31`.
-- Texto fechado e historial de artículos con `python -m leyes ver 90 --fecha 2026-04-12`
-  y `python -m leyes historial 90`.
-- Artículos afectados, publicación y votaciones con `python -m leyes reforma ley-31988`.
-- Registro de las 36 reformas del apéndice del Congreso con `python -m leyes reformas`.
-- [Reconocimiento del Pueblo Afroperuano y sus votaciones](reformas/ley-32189.json).
-- Compilaciones del Código Civil, Código Penal, Código Procesal Penal y el
-  TUO de la Ley 27444 con `python -m leyes norma`.
-- Proyectos archivados con `python -m leyes proyectos --estado "Al Archivo"`.
-- [Expediente de una propuesta archivada](proyectos/06132-2020-cr.json).
+This command measures the archive by law, period and chamber, with the
+denominator of each figure. The [delivery plan](docs/plan.md) lists what is
+missing.
 
-Consulta el [manual](docs/readme.md).
+## Queries
+
+| Question                                     | Command                                                     |
+| -------------------------------------------- | ----------------------------------------------------------- |
+| What did an article say on a date?           | `python -m leyes ver 21 --fecha 2021-11-26`                 |
+| What changed between two dates?              | `python -m leyes diferencia 89 2024-12-11 2024-12-12`       |
+| Which laws changed an article?               | `python -m leyes historial 206`                             |
+| Which articles contain a phrase?             | `python -m leyes buscar "Senado" --fecha 2026-04-12`        |
+| What did a code say on a date?               | `python -m leyes ver 108-B --norma pe-codigo-penal-dl-635`  |
+| What are the bill and the votes of a reform? | `python -m leyes reforma ley-31988`                         |
+| How did each member vote?                    | `python -m leyes votacion 32189-2024-11-20`                 |
+| How did one member vote?                     | `python -m leyes votaciones --congresista "Limachi Quispe"` |
+| Which constitutional reforms failed?         | `python -m leyes proyecto`                                  |
+| Which bills were archived?                   | `python -m leyes proyectos --disposicion archivado`         |
+| Where do the sources disagree?               | `python -m leyes discrepancias`                             |
+| What does a printed edition say?             | `python -m leyes ver 1 --edicion 2026-05`                   |
+| How do two printed editions differ?          | `python -m leyes comparar 102-A 2023-12-31 2026-05`         |
+
+The printed editions are the [December 2023](ediciones/2023-12-31.md) and the
+[May 2026](ediciones/2026-05.md) editions of the Constitution.
+
+## Git history of the Constitution
+
+```sh
+python -m leyes historia ../constitucion
+git -C ../constitucion blame constitucion/articulos/89.md
+```
+
+The first command writes a separate repository with one commit for each group of
+laws that took effect together. Each commit names the law, its publication, the
+bill, the votes and the lines of the official text. The same archive always
+gives the same commit hashes.
+
+The [manual](docs/readme.md) explains how the archive works and how to add to
+it.
