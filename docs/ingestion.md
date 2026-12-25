@@ -1,0 +1,185 @@
+# Adding and updating sources
+
+Every change starts with a new copy of an official source. You compare it with
+the archived copy, review what is ambiguous, and save it. The derived files are
+rebuilt by command. Never edit `normas/`, `versiones/` or the tables in
+`revision/` by hand.
+
+## Requirements
+
+`mise install` installs Python and the documentation formatter. The two capture
+tools also need [agent-browser](https://github.com/vercel-labs/agent-browser),
+because SPIJ and the Congress portal draw their pages with JavaScript. Set
+`NAVEGADOR` to use another command that accepts the same orders:
+
+```sh
+export NAVEGADOR="agent-browser"
+```
+
+The capture tools read the public pages. They do not sign in.
+
+## Update a law
+
+Take the capture identifier from
+[`catalogo/instrumentos.json`](../catalogo/instrumentos.json). The Penal Code
+has two. The TUO of Ley 27444 comes from a PDF and has no capture tool.
+
+```sh
+mkdir -p capturas
+python herramientas/capturar-spij.py H682695 capturas/H682695.txt
+python -m leyes ingerir H682695 capturas/H682695.txt
+```
+
+`ingerir` reads the new capture and lists each difference in one of two groups:
+
+- **Routine**: a new version later than every version of the article, or a new
+  article written by an act that the archive did not have.
+- **To review**: everything else. That is a past version whose text, heading or
+  amending act changed, a past version that disappeared or was inserted, a
+  missing article, an article whose title, place or order changed, an annotation
+  that disappeared, a new annotation whose act wrote no new version of that same
+  article, or an annotation that the reader cannot apply. An annotation on a
+  whole chapter is routine if its act wrote a new version of an article in it.
+
+The last line counts the lines that differ from the archived capture. If that
+count is not zero and both groups are empty, the difference is outside what the
+reader dates, such as a note. Compare the two files before you save.
+
+It writes nothing. When the list is right, save it:
+
+```sh
+python -m leyes ingerir H682695 capturas/H682695.txt --aplicar
+```
+
+If there are changes to review, `--aplicar` stops. Compare each one with the
+source, then add `--revisado`. The command stores the capture, its date and its
+hash, and rebuilds the derived files. `--revisado` alone is an error. A law in
+the state `verificado` accepts no annotation without a resolution. Then remove
+`capturas/` and run `mise run check`.
+
+## Record an act of the Constitution
+
+The Constitution accepts only acts listed in
+[`catalogo/actos.json`](../catalogo/actos.json). Before you apply a capture with
+a new reform:
+
+1. Capture the reform law from SPIJ into `fuentes/spij/` and add it to
+   [`fuentes/indice.json`](../fuentes/indice.json) with its URL, date and
+   SHA-256 hash.
+2. Add the act to `catalogo/actos.json` with its title, publication date,
+   capture and class.
+3. If the law defers its commencement, add `vigencia` with the date, the clause,
+   the source of the date and the rule used. If no source gives the date, do not
+   apply the capture yet.
+4. Add the reform to [`catalogo/reformas.json`](../catalogo/reformas.json) and
+   its bills and votes to [`catalogo/tramites.json`](../catalogo/tramites.json).
+
+A deferred act of a code uses the same `vigencia` entry. It clears the review
+entry that says the commencement date cannot be calculated.
+
+## Resolve a review entry
+
+Read the entry in `revision/<law>.tsv` and find the amending law. There are
+three outcomes:
+
+- **The annotation ends one paragraph.** Add a resolution to
+  `revision/<law>.json`, as in
+  [`revision/constitucion-1993.json`](../revision/constitucion-1993.json). It
+  copies the annotation, names the first words of the paragraph, gives the
+  reason and links the source.
+- **The date is missing.** Add `vigencia` to the act.
+- **The reader does not know the form of the annotation.** Extend the grammar in
+  `leyes/gramatica.py` or the reader in `leyes/spij.py`, and check every version
+  that the change moves.
+
+Then rebuild and check:
+
+```sh
+python -m leyes construir
+python -m leyes check
+```
+
+If the official sources do not settle the question, leave the entry open.
+
+## Add a vote
+
+Create `votaciones/<law>-<date>.json` with the session, stage, text, result,
+counts and sources. If a list of names exists, add a CSV with the same name and
+the columns `name,vote`. The vote is `favor`, `contra` or `abstencion`.
+
+- `nominal.metodo` says how the list was read: text, oral roll call, OCR or
+  visual reading. Compare OCR with the image before you save it.
+- `nominal.recuento` is the count printed on the list.
+- `nominal.diferencia` explains a list that differs from the announced result.
+- `rige: true` on one entry of `recuentos` says that this published count, and
+  not the list, decides the result. Use it only when the list lacks members and
+  `diferencia` says so. The count must give the final total of all three votes,
+  with the stated votes included, and must be larger than the list. The names
+  and their votes stay as printed: do not add a member the source does not name.
+- `constancias` holds the votes stated aloud after the electronic count. Each
+  one replaces the vote of the listed member whose name contains its words. If
+  more than one listed member matches, the check fails: write the full name. If
+  the member meant is not on the list but shares a surname with one who is, the
+  full name is also needed.
+- `brecha` says why there is no list.
+
+The check compares each round with the legal number of members on its date. The
+archive has no number from 26 July 2026, when the two chambers start. A round
+from that date fails the check until the number of its chamber is added to
+`NUMERO_LEGAL` in `leyes/votaciones.py`.
+
+Then add the identifier to the reform in `catalogo/tramites.json` or to the file
+of the failed bill in `proyectos/`.
+
+## Update the bill registers
+
+```sh
+python herramientas/importar-proyectos.py 2026
+```
+
+The argument is the first year of the parliamentary period. If Congress prints a
+new state, the command or the check fails until you give it a class in
+[`catalogo/proyectos.json`](../catalogo/proyectos.json).
+
+## Link a law to its bill
+
+Find the candidate bills, capture their pages and import them:
+
+```sh
+python -m leyes proyectos "código penal" --disposicion publicado --periodo 2021
+python herramientas/capturar-expedientes.py capturas/expedientes 1011 2280
+python herramientas/importar-expedientes.py capturas/expedientes
+```
+
+The importer links a bill only when its page says that it was published as a law
+that changed one of the codes. It keeps the links it already had. For a law that
+is already linked, the main bill stays the same: its steps change only when you
+import the page of that same bill, and the page of another bill adds to the
+joined bills. For a new law, the main bill is the one with the most steps, so
+import the pages of all its bills together.
+
+## Update the national inventory
+
+```sh
+python herramientas/importar-inventario.py
+```
+
+The command prints the laws that El Peruano added or changed. It stops without
+writing if the response omits a law already recorded. The server sometimes drops
+the connection. If it does, wait a few seconds and run it again, or download the
+response and pass it with `--captura FILE`.
+
+## Add a law
+
+1. Capture it from SPIJ, store the file in `fuentes/spij/` and add it to
+   `fuentes/indice.json`.
+2. Add it to `catalogo/instrumentos.json` with its inventory row, its first day
+   in force, its number of articles, and the first and last lines of its text.
+   Use the state `en revisión`.
+3. If El Peruano has a compilation, add it to
+   [`catalogo/fundacionales.json`](../catalogo/fundacionales.json) and name it
+   in `contraste`.
+4. Run `python -m leyes construir`, then `python -m leyes cobertura`. The count
+   of articles must match the official text.
+5. Work through the review entries. Change the state to `verificado` when none
+   is open.

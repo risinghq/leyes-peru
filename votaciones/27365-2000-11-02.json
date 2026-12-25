@@ -1,0 +1,28 @@
+{
+  "fecha": "2000-11-02",
+  "organo": "Pleno del Congreso",
+  "sesion": "SLO-2000-1",
+  "etapa": "segunda votación",
+  "texto": "Ley de reforma constitucional que elimina la reelección presidencial inmediata y modifica la duración del mandato del presidente, vicepresidentes y congresistas de la República elegidos en las elecciones generales de 2000",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2000/sesi%C3%B3n_1_-_slo_2000_(2-11-2000).pdf#page=6",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 109,
+      "contra": 2,
+      "abstencion": 5,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2000/sesi%C3%B3n_1_-_slo_2000_(2-11-2000).pdf#page=6"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2000/sesi%C3%B3n_1_-_slo_2000_(2-11-2000).pdf#page=6",
+    "localizador": "Lista impresa tras el anuncio del resultado",
+    "metodo": "texto del Diario",
+    "recuento": {
+      "favor": 109,
+      "contra": 2,
+      "abstencion": 5
+    }
+  }
+}

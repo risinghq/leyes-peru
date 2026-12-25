@@ -1,0 +1,49 @@
+{
+  "titulo": "Artículo 21",
+  "clase": "articulo",
+  "versiones": [
+    {
+      "desde": "1993-12-31",
+      "actos": [
+        "constitucion-1993"
+      ],
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682678",
+      "evidencia": [
+        "H682678:1423"
+      ]
+    },
+    {
+      "desde": "2021-07-24",
+      "actos": [
+        "ley-31304"
+      ],
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1288458",
+      "evidencia": [
+        "H682678:1432",
+        "H682678:1435"
+      ]
+    },
+    {
+      "desde": "2021-11-27",
+      "actos": [
+        "expediente-00019-2021-pi-tc"
+      ],
+      "fuente": "https://www.tc.gob.pe/jurisprudencia/2021/00019-2021-AI.pdf",
+      "evidencia": [
+        "H682678:1442",
+        "H682678:1423"
+      ]
+    },
+    {
+      "desde": "2022-02-13",
+      "actos": [
+        "ley-31414"
+      ],
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1304421",
+      "evidencia": [
+        "H682678:1445",
+        "H682678:1448"
+      ]
+    }
+  ]
+}

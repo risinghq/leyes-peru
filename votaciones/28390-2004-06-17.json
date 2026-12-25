@@ -1,0 +1,29 @@
+{
+  "fecha": "2004-06-17",
+  "organo": "Pleno del Congreso",
+  "sesion": "SLO-2003-17B",
+  "etapa": "primera votación",
+  "texto": "Ley de reforma de los artículos 74 y 107 de la Constitución Política del Perú",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2004/sesi%C3%B3n_17b_-_slo_2003_(17-6-2004).pdf#page=61",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 83,
+      "contra": 6,
+      "abstencion": 7,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2004/sesi%C3%B3n_17b_-_slo_2003_(17-6-2004).pdf#page=61"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2004/sesi%C3%B3n_17b_-_slo_2003_(17-6-2004).pdf#page=61",
+    "localizador": "Lista impresa tras el anuncio del resultado",
+    "metodo": "texto del Diario",
+    "recuento": {
+      "favor": 83,
+      "contra": 6,
+      "abstencion": 6
+    },
+    "diferencia": "La lista nominal suma 83, 6 y 6; el Diario anuncia 83, 6 y 7."
+  }
+}

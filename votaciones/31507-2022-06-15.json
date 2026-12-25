@@ -1,0 +1,35 @@
+{
+  "fecha": "2022-06-15",
+  "organo": "Pleno del Congreso",
+  "sesion": "SLO-2021-15",
+  "etapa": "segunda votación",
+  "texto": "Texto aprobado en primera votación el 31 de enero de 2022",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2022/sesi%C3%B3n_15_-_slo_2021_(15-6-2022).pdf#page=60",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 104,
+      "contra": 1,
+      "abstencion": 8,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2022/sesi%C3%B3n_15_-_slo_2021_(15-6-2022).pdf#page=60"
+    },
+    {
+      "alcance": "Totales impresos en el reporte digital",
+      "favor": 104,
+      "contra": 1,
+      "abstencion": 8,
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTAzNTc=/pdf#page=2"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTAzNTc=/pdf#page=2",
+    "localizador": "Reporte digital de votación",
+    "metodo": "OCR",
+    "recuento": {
+      "favor": 104,
+      "contra": 1,
+      "abstencion": 8
+    }
+  }
+}

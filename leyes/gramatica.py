@@ -1,0 +1,226 @@
+import re
+from dataclasses import dataclass
+from datetime import date, timedelta
+
+MESES = {
+    nombre: numero
+    for numero, nombre in enumerate(
+        "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split(), 1
+    )
+} | {"setiembre": 9}
+
+SIN_TILDE = str.maketrans("áéíóúüÁÉÍÓÚÜ", "aeiouuAEIOUU")
+
+ROTULO_EDITORIAL = re.compile(
+    r"^(CONCORDANCIAS?\b|JURISPRUDENCIA\b|PROCESOS CONSTITUCIONALES|LINK DE ACCESO|Enlace Web)", re.IGNORECASE
+)
+CITA_DE_NORMA = re.compile(
+    r"^(?:[A-Z]{1,5}\.|Ley|LEY|Res|Acuerdo|Directiva|Decreto|Ordenanza|Oficio|Casaci|Exp|EXP|STC|Fe de|TUO|"
+    r"PROYECTO|Convenio|Convención|RTF|Sentencia|Pleno|Anexo|Reglamento)[^a-z]*\b.*(?:N\s*[°º.]|\d)"
+)
+
+MARCA = r"\((?:\*+|\d{1,2})\)"
+MARCAS_FINALES = re.compile(rf"\s*((?:{MARCA}\s*\.?\s*)+)$")
+ANOTACION = re.compile(rf"^\s*({MARCA})\s*(\S.*)$", re.DOTALL)
+NOTA = re.compile(
+    r"^(De conformidad|De acuerdo|Para efectos|Confrontar|Mediante|Por medio|Hacer Click|NOTA|La referencia|Ver|"
+    r"Posteriormente|Vigencia|El presente art[íi]culo entr|RECTIFICADO|Rectificad|Extracto|Expresi|Texto del|Entra|Nota)",
+    re.IGNORECASE,
+)
+UNIDAD = (
+    r"(?:(?:Primer|Primero|Segundo|Tercer|Tercero|Cuarto|Quinto|Sexto|S[eé]p?timo|Octavo|[ÚU]ltimo|Pen[úu]ltimo)\s+)?"
+    r"(?:Art[íi]culos?|Incisos?|Numeral(?:es)?|Literal(?:es)?|Acápites?|P[áa]rrafos?|Extremo|Encabezado|Ep[íi]grafe|"
+    r"Denominaci[óo]n|Subt[íi]tulo|Sumilla|T[íi]tulo|Cap[íi]tulo|Secci[óo]n|Libro|Texto|Disposici[óo]n(?:es)?|"
+    r"Definici[óo]n|Rubro|Nombre\s+del\s+(?:T[íi]tulo|Cap[íi]tulo))"
+)
+CAMBIO = re.compile(
+    rf"^({UNIDAD})\b(.{{0,120}}?)\s+(modificad|sustituid|incorporad|agregad|adicionad|a[ñn]adid|derogad|suprimid|"
+    r"reubicad|declarad)[oa]s?\s+(?:y\s+(?:renumerad|modificad|reformad)[oa]s?\s+|INCONSTITUCIONAL(?:ES)?\s+|"
+    r"al\s+agregarse\s+[^,.]{1,40}?\s+)?(?:por|mediante|de\s+conformidad\s+con)\b",
+    re.IGNORECASE | re.DOTALL,
+)
+BLOQUE_VIGENTE = re.compile(r"^(CAP[ÍI]TULO|T[ÍI]TULO)\s+[IVXL]+\s+VIGENTE de conformidad", re.IGNORECASE)
+INCONSTITUCIONAL = re.compile(r"((?:Ley|Decreto Legislativo)\s*N?\s*[°º]?\s*\d+)\s+fue\s+DECLARAD[OA]\s+INCONSTITUCIONAL")
+ANUNCIA_TEXTO = re.compile(
+    r"(:|siguiente|siguientes|siguiente texto|siguiente manera|siguientes términos|términos siguientes)\s*\.?\s*$",
+    re.IGNORECASE,
+)
+CAMBIO_ANUNCIADO = re.compile(r"\b(?:modific|incorpor|deroga)\w+.*\bcorrespondiendo al\b", re.IGNORECASE | re.DOTALL)
+CREDITO = re.compile(r"^\((?:Texto|Art[íi]culo|Numeral|P[áa]rrafo|Literal|Inciso)\b.*\bDecreto Legislativo\b.*\)$|^\(Texto seg[úu]n\b", re.DOTALL)
+ARTICULO_COMPLETO = re.compile(r"quedando redactado el artículo", re.IGNORECASE)
+
+ACLARACION_EDITORIAL = re.compile(r"\s*\(\*\)\s*NOTA SPIJ,?")
+RECTIFICACION = re.compile(
+    r"\s*\(\*\)\s*(RECTIFICADO POR FE DE ERRATAS)\b(?:\s*[.:]?\s*(?=$|\(\*)|(?=\s*[\w,]))", re.IGNORECASE
+)
+
+PUBLICACION = re.compile(
+    r"publicad[oa]s?\s*(?:en el diario oficial\s*(?:El Peruano)?,?\s*)?(?:el|con fecha)?\s*"
+    r"(\d{1,2})\s*(?:de\s+)?([a-záéíóú]+)\s*(?:del?\s+)?(\d{4})",
+    re.IGNORECASE,
+)
+PUBLICACION_NUMERICA = re.compile(r"publicad[oa]s?\s*(?:el)?\s*(\d{1,2})[-/.](\d{1,2})[-/.](\d{4}|\d{2})", re.IGNORECASE)
+ACTO = re.compile(
+    r"(Decreto Legislativo|Decreto de Urgencia|Decreto Ley|Decreto Supremo|Ley|Expediente|"
+    r"Resoluci[óo]n(?: Administrativa| Ministerial| Legislativa)?)"
+    r"\s*(?:N\s*[°ºo.]*\s*)?(\d[0-9A-Z./-]*)",
+    re.IGNORECASE,
+)
+
+ARTICULO = re.compile(
+    r"^\s*[\"“”«']?\s*Art[íi]culo\s+(\d+(?:\s*-\s*[A-ZÑ]{1,2}(?![A-Za-záéíóúñ])|\s*\.\s*-\s*[A-Z](?=\s*\.\s*-)|\s+[A-Z](?=\s*\.\s*-))?|[IVXL]+)\s*[°º]?"
+    r"(?:\s*\(art[^)]{1,40}\))?\s*(?:\.\s*-|[.:]|-|–|(?=\s(?-i:[A-ZÁÉÍÓÚ])[^\s.;:]{1,}))\s*",
+    re.IGNORECASE,
+)
+NIVEL_SUELTO = re.compile(r"^\s*[\"“]?\s*(T[íi]tulo|Cap[íi]tulo|Secci[óo]n)\s+([IVXL]+(?:\s*-\s*[A-Z])?)()$")
+ENTRADA_EN_VIGENCIA = re.compile(
+    r"entr[óa]\s+en\s+vig(?:encia|or)[^,.;(]{0,40}?\s(\d{1,2})\s*de\s+([a-z]+)\s+del?\s+(\d{4})", re.IGNORECASE
+)
+PLAZO_DE_VIGENCIA = re.compile(
+    r"en\s+vig(?:encia|or)\b[^.;(]{0,40}?\s+a\s+(?:partir\s+de\s+)?los\s+"
+    r"(?:[a-z ]*\((\d+)\)|(\d+)|(quince|treinta|sesenta|noventa))\s+d[íi]as(?!\s+h[áa]biles)"
+    r"[^.;]{0,60}?\s+(?:de|desde|a)\s+(?:su|la(?:\s+fecha\s+de)?(?:\s+su)?)\s+publicaci[óo]n",
+    re.IGNORECASE,
+)
+PLAZOS = {"quince": 15, "treinta": 30, "sesenta": 60, "noventa": 90}
+VIGENCIA_ORDINARIA = re.compile(r"d[íi]a\s+siguiente\s+(?:de|a)\s+su\s+publicaci[óo]n", re.IGNORECASE)
+MENCION_DE_VIGENCIA = re.compile(r"\bentr(?:a|ó|ará|an|aron|arán|en)\s+en\s+vig(?:encia|or)\b|\ben\s+vigencia\s+desde\b", re.IGNORECASE)
+NIVEL = re.compile(
+    r"^\s*[\"“]?\s*(LIBRO|SECCI[ÓO]N|T[ÍI]TULO|SUB[\s-]*CAP[ÍI]TULO|CAP[ÍI]TULO)\s+"
+    r"(PRELIMINAR|[ÚU]NIC[OA]|[IVXL]+(?:\s*-\s*[A-Z])?|[A-ZÁÉÍÓÚ]+)\b\s*[.:–-]*\s*(.*)$"
+)
+SECCION_DE_DISPOSICIONES = re.compile(
+    r"^\s*[\"“]?\s*(DISPOSICIONES\s+(?:COMPLEMENTARIAS|FINALES|TRANSITORIAS|"
+    r"ESPECIALES|MODIFICATORIAS|DEROGATORIAS)[A-ZÁÉÍÓÚÑ ,]*)$"
+)
+DISPOSICION = re.compile(
+    r"^\s*[\"“]?\s*((?:PRIMERA|SEGUNDA|TERCERA|CUARTA|QUINTA|SEXTA|S[EÉ]P?TIMA|OCTAVA|NOVENA|D[EÉ]CIMO?A?|UND[EÉ]CIMA|"
+    r"DUOD[EÉ]CIMA|VIG[EÉ]SIMO?A?|[ÚU]NICA)(?:\s*(?:PRIMERA|SEGUNDA|TERCERA|CUARTA|QUINTA|SEXTA|S[EÉ]P?TIMA|OCTAVA|"
+    r"NOVENA))?)\s*(?:\.\s*-|[.:]|-|–)\s*",
+    re.IGNORECASE,
+)
+ETIQUETA = re.compile(r"^\s*[\"“”']?\s*(\d{1,2}(?:\.\d{1,2})?|[a-zñ]{1,2}|[IVX]{1,5})\s*(?:\)|\.\s*-|\.(?!\d)|-)\s*\S")
+ETIQUETA_CITADA = re.compile(r"\b(\d{1,2}(?:\.\d{1,2})?|[a-zñ])\b\s*\)?")
+COMILLAS = re.compile(r"[\"“”«»]")
+APERTURA = re.compile(r"^\s*[\"“”«]\s*")
+CIERRE = re.compile(r"\s*[\"”“»]\s*(\.?)\s*$")
+
+
+@dataclass(frozen=True)
+class Acto:
+    id: str
+    publicacion: date
+    desde: str
+    fechado: bool = True
+
+
+def compactar(texto):
+    return " ".join(texto.replace("\xa0", " ").replace("\u200b", "").split())
+
+
+def identificador(texto):
+    plano = texto.translate(SIN_TILDE).lower().replace("ñ", "n")
+    return re.sub(r"[^a-z0-9]+", "-", plano).strip("-")
+
+
+def continua_una_cita(texto):
+    return etiqueta(texto) is None and (texto[0].islower() or texto.count(")") > texto.count("("))
+
+
+def separar_marcas(texto):
+    hallazgo = MARCAS_FINALES.search(texto)
+    if hallazgo is None:
+        return texto, ()
+    return texto[: hallazgo.start()].rstrip(), tuple(re.findall(MARCA, hallazgo[1]))
+
+
+def separar_comillas(texto):
+    abre = APERTURA.match(texto) is not None
+    cuerpo = APERTURA.sub("", texto) if abre else texto
+    cierra = CIERRE.search(cuerpo) is not None and len(COMILLAS.findall(cuerpo)) % 2 == 1
+    if cierra:
+        cierre = CIERRE.search(cuerpo)
+        previo = cuerpo[: cierre.start()].rstrip()
+        cuerpo = previo if previo.endswith((".", ";", ":", ",")) else previo + cierre[1]
+    return cuerpo.strip(), abre, cierra
+
+
+def fecha_publicacion(texto):
+    hallazgo = PUBLICACION.search(texto)
+    if hallazgo and hallazgo[2].lower() in MESES:
+        return date(int(hallazgo[3]), MESES[hallazgo[2].lower()], int(hallazgo[1])), hallazgo.start()
+
+    hallazgo = PUBLICACION_NUMERICA.search(texto)
+    if hallazgo is None:
+        return None, None
+    anio = int(hallazgo[3])
+    if anio < 100:
+        anio += 1900 if anio > 30 else 2000
+    return date(anio, int(hallazgo[2]), int(hallazgo[1])), hallazgo.start()
+
+
+def identificar_acto(clase, numero):
+    return f"{identificador(clase)}-{identificador(numero)}"
+
+
+def vigencia_anunciada(texto, publicacion):
+    fecha = ENTRADA_EN_VIGENCIA.search(texto)
+    if fecha and fecha[2].lower() in MESES:
+        return date(int(fecha[3]), MESES[fecha[2].lower()], int(fecha[1])).isoformat()
+
+    plazo = PLAZO_DE_VIGENCIA.search(texto)
+    if plazo:
+        dias = int(plazo[1] or plazo[2] or PLAZOS[plazo[3].lower()])
+        return (publicacion + timedelta(days=dias)).isoformat()
+    return None
+
+
+def vigencia_ordinaria(publicacion):
+    return (publicacion + timedelta(days=1)).isoformat()
+
+
+def leer_acto(texto, vigencias):
+    publicacion, posicion = fecha_publicacion(texto)
+    if publicacion is None:
+        return None
+    actos = ACTO.findall(texto[:posicion])
+    if not actos:
+        return None
+    clave = identificar_acto(*actos[-1])
+    desde = vigencias.get(clave) or vigencia_anunciada(texto, publicacion)
+    fechado = desde is not None or VIGENCIA_ORDINARIA.search(texto) or not MENCION_DE_VIGENCIA.search(texto)
+    return Acto(clave, publicacion, desde or vigencia_ordinaria(publicacion), bool(fechado))
+
+
+def numero_de_articulo(texto):
+    hallazgo = ARTICULO.match(texto)
+    if hallazgo is None:
+        return None
+    numero = re.sub(r"[\s.]+", "", hallazgo[1]).upper()
+    return re.sub(r"(?<=\d)(?=[A-ZÑ])", "-", numero)
+
+
+def etiqueta(texto):
+    hallazgo = ETIQUETA.match(texto)
+    return hallazgo[1].lower() if hallazgo else None
+
+
+def es_rotulo(texto):
+    return len(texto) < 220 and not texto.endswith((".", ";", ":", ",", "”", '"', ")")) and etiqueta(texto) is None
+
+
+def ambito(unidad):
+    plano = unidad.translate(SIN_TILDE).lower()
+    if re.search(r"parrafo|encabezado", plano):
+        return "parrafo"
+    if re.search(r"inciso|numeral|literal|acapite", plano):
+        return "etiqueta"
+    if re.search(r"extremo|definicion", plano):
+        return "extremo"
+    if re.search(r"epigrafe|sumilla|rubro", plano):
+        return "epigrafe"
+    if plano.startswith("nombre"):
+        return "unidad"
+    if re.search(r"^(titulo|capitulo|seccion|libro)", plano):
+        return "bloque"
+    return "unidad"

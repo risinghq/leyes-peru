@@ -1,0 +1,46 @@
+{
+  "fecha": "2024-05-08",
+  "organo": "Pleno del Congreso",
+  "sesion": "SLO-2023-13",
+  "etapa": "primera votación",
+  "texto": "Texto del Proyecto de Ley 1320 y otros",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/slo-2023-13(m).pdf#page=57",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 103,
+      "contra": 0,
+      "abstencion": 0,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/slo-2023-13(m).pdf#page=57"
+    },
+    {
+      "alcance": "Totales impresos en el reporte digital",
+      "favor": 103,
+      "contra": 0,
+      "abstencion": 0,
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjcxNjEz/pdf#page=2"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjcxNjEz/pdf#page=2",
+    "localizador": "Reporte digital de votación",
+    "metodo": "lectura visual",
+    "recuento": {
+      "favor": 103,
+      "contra": 0,
+      "abstencion": 0
+    }
+  },
+  "constancias": {
+    "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjcxNjEz/pdf#page=2",
+    "localizador": "Al pie del reporte digital",
+    "favor": [
+      "Balcázar Zelada",
+      "Tello Montes",
+      "Mori Celis",
+      "Barbarán Reyes",
+      "Cerrón Rojas"
+    ]
+  }
+}

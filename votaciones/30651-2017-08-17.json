@@ -1,0 +1,28 @@
+{
+  "fecha": "2017-08-17",
+  "organo": "Pleno del Congreso",
+  "sesion": "PLO-2017-5",
+  "etapa": "segunda votación",
+  "texto": "Ley de reforma del artículo 203 de la constitución política del Perú, para otorgar legitimación activa al presidente del Poder Judicial en los procesos de inconstitucionalidad",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2017/sesi%C3%B3n_5_-_plo_2017_(17-8-2017).pdf#page=17",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 91,
+      "contra": 0,
+      "abstencion": 0,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2017/sesi%C3%B3n_5_-_plo_2017_(17-8-2017).pdf#page=17"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2017/sesi%C3%B3n_5_-_plo_2017_(17-8-2017).pdf#page=17",
+    "localizador": "Lista impresa tras el anuncio del resultado",
+    "metodo": "texto del Diario",
+    "recuento": {
+      "favor": 91,
+      "contra": 0,
+      "abstencion": 0
+    }
+  }
+}

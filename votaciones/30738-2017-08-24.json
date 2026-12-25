@@ -1,0 +1,36 @@
+{
+  "fecha": "2017-08-24",
+  "organo": "Pleno del Congreso",
+  "sesion": "PLO-2017-6",
+  "etapa": "primera votación",
+  "texto": "Ley de reforma del artículo 52 de la Constitución Política del Perú",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2017/sesi%C3%B3n_6_-_plo_2017_(24-8-2017).pdf#page=48",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 102,
+      "contra": 5,
+      "abstencion": 1,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2017/sesi%C3%B3n_6_-_plo_2017_(24-8-2017).pdf#page=48"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2017/sesi%C3%B3n_6_-_plo_2017_(24-8-2017).pdf#page=48",
+    "localizador": "Lista impresa tras el anuncio del resultado",
+    "metodo": "texto del Diario",
+    "recuento": {
+      "favor": 101,
+      "contra": 5,
+      "abstencion": 1
+    },
+    "diferencia": "La lista nominal suma 101, 5 y 1; el Diario anuncia 102, 5 y 1."
+  },
+  "constancias": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2017/sesi%C3%B3n_6_-_plo_2017_(24-8-2017).pdf#page=48",
+    "localizador": "Anuncio del resultado",
+    "favor": [
+      "Vieira Portugal"
+    ]
+  }
+}

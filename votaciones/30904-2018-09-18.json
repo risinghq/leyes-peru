@@ -1,0 +1,29 @@
+{
+  "fecha": "2018-09-18",
+  "organo": "Pleno del Congreso",
+  "sesion": "PLO-2018-8A",
+  "etapa": "votación previa al referéndum",
+  "texto": "Ley de reforma constitucional sobre la conformación y funciones de la Junta Nacional de Justicia",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2018/sesi%C3%B3n_8a_-_plo_2018_(18-9-2018).pdf#page=122",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 109,
+      "contra": 0,
+      "abstencion": 0,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2018/sesi%C3%B3n_8a_-_plo_2018_(18-9-2018).pdf#page=122"
+    }
+  ],
+  "brecha": "El Diario no imprime la lista nominal de esta votación.",
+  "constancias": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2018/sesi%C3%B3n_8a_-_plo_2018_(18-9-2018).pdf#page=122",
+    "localizador": "Anuncio del resultado",
+    "favor": [
+      "Apaza",
+      "Arana",
+      "Morales"
+    ],
+    "nota": "El Diario da un total de 112 votos a favor."
+  }
+}

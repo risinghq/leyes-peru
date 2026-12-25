@@ -1,14 +1,29 @@
-[
-  {
-    "desde": "2023-12-31",
-    "fuente": "https://cdn.www.gob.pe/uploads/document/file/5632101/4989133-constitucion_politica-bolsillo_dic_2023.pdf?v=1704313961#page=75",
-    "fuente_incorporacion": "https://busquedas.elperuano.pe/dispositivo/NL/1730158-3"
-  },
-  {
-    "desde": "2026-04-12",
-    "estado": "derogado",
-    "reforma": "ley-31988",
-    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2272076-2",
-    "fuente_fecha": "https://www.gob.pe/institucion/pcm/normas-legales/6709184-039-2025-pcm"
-  }
-]
+{
+  "titulo": "Artículo 90-A",
+  "clase": "articulo",
+  "versiones": [
+    {
+      "desde": "2019-01-11",
+      "actos": [
+        "ley-30906"
+      ],
+      "estado": "incorporado",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1225783",
+      "evidencia": [
+        "H682678:2564",
+        "H682678:2562"
+      ]
+    },
+    {
+      "desde": "2026-04-12",
+      "actos": [
+        "ley-31988"
+      ],
+      "estado": "derogado",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2272076-2",
+      "evidencia": [
+        "H682678:2568"
+      ]
+    }
+  ]
+}

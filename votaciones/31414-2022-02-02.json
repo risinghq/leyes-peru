@@ -1,0 +1,35 @@
+{
+  "fecha": "2022-02-02",
+  "organo": "Pleno del Congreso",
+  "sesion": "PLO-2021-27B",
+  "etapa": "segunda votación",
+  "texto": "Texto aprobado en primera votación el 23 de abril de 2021",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2021/sesi%C3%B3n_27b_-_plo_2021_(2-2-2022).pdf#page=55",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 112,
+      "contra": 0,
+      "abstencion": 1,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2021/sesi%C3%B3n_27b_-_plo_2021_(2-2-2022).pdf#page=55"
+    },
+    {
+      "alcance": "Totales impresos en el reporte digital",
+      "favor": 112,
+      "contra": 0,
+      "abstencion": 1,
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU5MDE=/pdf#page=2"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU5MDE=/pdf#page=2",
+    "localizador": "Reporte digital de votación",
+    "metodo": "OCR",
+    "recuento": {
+      "favor": 112,
+      "contra": 0,
+      "abstencion": 1
+    }
+  }
+}

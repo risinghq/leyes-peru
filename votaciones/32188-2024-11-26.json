@@ -1,0 +1,36 @@
+{
+  "fecha": "2024-11-26",
+  "organo": "Pleno del Congreso",
+  "etapa": "segunda votación",
+  "texto": "Texto del Proyecto de Ley 1320 y otros",
+  "resultado": "aprobado",
+  "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjcxNjAy/pdf#page=2",
+  "recuentos": [
+    {
+      "alcance": "Totales impresos en el reporte digital",
+      "favor": 96,
+      "contra": 0,
+      "abstencion": 0,
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjcxNjAy/pdf#page=2"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjcxNjAy/pdf#page=2",
+    "localizador": "Reporte digital de votación",
+    "metodo": "lectura visual",
+    "recuento": {
+      "favor": 96,
+      "contra": 0,
+      "abstencion": 0
+    }
+  },
+  "constancias": {
+    "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjcxNjAy/pdf#page=2",
+    "localizador": "Al pie del reporte digital",
+    "favor": [
+      "Limachi Quispe",
+      "Medina Hermosilla",
+      "Quiroz Barboza"
+    ]
+  }
+}

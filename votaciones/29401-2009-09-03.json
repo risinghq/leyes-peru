@@ -1,0 +1,28 @@
+{
+  "fecha": "2009-09-03",
+  "organo": "Pleno del Congreso",
+  "sesion": "PLO-2009-7",
+  "etapa": "segunda votación",
+  "texto": "Ley de reforma de los artículos 80 y 81 de la Constitución Política del Perú",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_7_-_plo_2009_(3-9-2009).pdf#page=20",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 103,
+      "contra": 0,
+      "abstencion": 0,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_7_-_plo_2009_(3-9-2009).pdf#page=20"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_7_-_plo_2009_(3-9-2009).pdf#page=20",
+    "localizador": "Lista impresa tras el anuncio del resultado",
+    "metodo": "texto del Diario",
+    "recuento": {
+      "favor": 103,
+      "contra": 0,
+      "abstencion": 0
+    }
+  }
+}

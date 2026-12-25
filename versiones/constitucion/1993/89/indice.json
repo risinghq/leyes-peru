@@ -1,11 +1,27 @@
-[
-  {
-    "desde": "2023-12-31",
-    "fuente": "https://cdn.www.gob.pe/uploads/document/file/5632101/4989133-constitucion_politica-bolsillo_dic_2023.pdf?v=1704313961#page=72"
-  },
-  {
-    "desde": "2024-12-12",
-    "reforma": "ley-32189",
-    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2352508-2"
-  }
-]
+{
+  "titulo": "Artículo 89",
+  "clase": "articulo",
+  "versiones": [
+    {
+      "desde": "1993-12-31",
+      "actos": [
+        "constitucion-1993"
+      ],
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682678",
+      "evidencia": [
+        "H682678:2487"
+      ]
+    },
+    {
+      "desde": "2024-12-12",
+      "actos": [
+        "ley-32189"
+      ],
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2352508-2",
+      "evidencia": [
+        "H682678:2495",
+        "H682678:2498"
+      ]
+    }
+  ]
+}

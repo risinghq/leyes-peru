@@ -1,0 +1,38 @@
+{
+  "fecha": "2024-10-03",
+  "organo": "Pleno del Congreso",
+  "etapa": "segunda votación",
+  "texto": "Texto del Proyecto de Ley 7394",
+  "resultado": "aprobado",
+  "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM5MDMz/pdf#page=2",
+  "recuentos": [
+    {
+      "alcance": "Totales impresos en el reporte digital",
+      "favor": 83,
+      "contra": 17,
+      "abstencion": 2,
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM5MDMz/pdf#page=2"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM5MDMz/pdf#page=2",
+    "localizador": "Reporte digital de votación",
+    "metodo": "OCR",
+    "recuento": {
+      "favor": 83,
+      "contra": 17,
+      "abstencion": 2
+    }
+  },
+  "constancias": {
+    "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM5MDMz/pdf#page=2",
+    "localizador": "Al pie del reporte digital",
+    "favor": [
+      "Salhuana Cavides",
+      "Córdova Lobatón",
+      "Ramírez García",
+      "Juárez Gallegos",
+      "Jerí Oré"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "fecha": "2015-03-05",
+  "organo": "Pleno del Congreso",
+  "sesion": "SLO-2014-2",
+  "etapa": "segunda votación",
+  "texto": "Ley de reforma de los artículos 191, 194 y 203 de la Constitución Política del Perú sobre denominación y no relección inmediata de autoridades de los gobiernos regionales y de los alcaldes",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2015/sesi%C3%B3n_2_-_slo_2014_(5-3-2015).pdf#page=55",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 91,
+      "contra": 5,
+      "abstencion": 9,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2015/sesi%C3%B3n_2_-_slo_2014_(5-3-2015).pdf#page=55"
+    }
+  ],
+  "brecha": "El Diario no imprime la lista nominal de esta votación.",
+  "constancias": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2015/sesi%C3%B3n_2_-_slo_2014_(5-3-2015).pdf#page=55",
+    "localizador": "Anuncio del resultado",
+    "favor": [
+      "Wong"
+    ],
+    "contra": [
+      "Eguren",
+      "Abugattás",
+      "Uribe",
+      "Martín Belaunde"
+    ],
+    "abstencion": [
+      "Coari"
+    ],
+    "nota": "El Diario suma además el voto a favor de la Presidenta y da un total de 93 a favor, 9 en contra y 10 abstenciones."
+  }
+}

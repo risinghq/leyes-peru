@@ -1,0 +1,39 @@
+{
+  "titulo": "Artículo 40",
+  "clase": "articulo",
+  "versiones": [
+    {
+      "desde": "1993-12-31",
+      "actos": [
+        "constitucion-1993"
+      ],
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682678",
+      "evidencia": [
+        "H682678:1751"
+      ]
+    },
+    {
+      "desde": "2021-02-11",
+      "actos": [
+        "ley-31122"
+      ],
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1276610",
+      "evidencia": [
+        "H682678:1760",
+        "H682678:1758"
+      ]
+    },
+    {
+      "desde": "2024-10-30",
+      "actos": [
+        "ley-32145"
+      ],
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1387966",
+      "evidencia": [
+        "H682678:1753",
+        "H682678:1762",
+        "H682678:1756"
+      ]
+    }
+  ]
+}

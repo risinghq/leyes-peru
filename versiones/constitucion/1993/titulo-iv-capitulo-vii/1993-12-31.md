@@ -1,0 +1,3 @@
+# Título IV, Capítulo VII
+
+REGIMEN DE EXCEPCION

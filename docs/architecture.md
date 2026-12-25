@@ -1,104 +1,177 @@
-# Corpus y procedencia
+# How the archive works
 
-Las [ediciones](../ediciones/) contienen transcripciones de publicaciones
-oficiales. El JSON junto al texto identifica el editor, la edición y el PDF.
-La fecha del nombre identifica la edición. El PDF de diciembre de 2023 indica
-el mes de edición.
+The archive keeps a copy of each official source and derives the rest from it.
+Dated text is never edited by hand.
 
-```sh
-python -m leyes edicion
-python -m leyes edicion 2023-12-31
-python -m leyes ver 1 --edicion 2026-05
-python -m leyes buscar sufragio --edicion 2023-12-31
-python -m leyes comparar 102-A 2023-12-31 2026-05
+```text
+fuentes/ ──► reader ──► units with dated paragraphs ──► normas/, versiones/
+                 ▲                    │
+   catalogo/actos.json                ├──► revision/  (what needs a person)
+   revision/<law>.json                └──► Git history (python -m leyes historia)
+
+votaciones/ + catalogo/tramites.json + proyectos/ ──► reforms, votes and bills
 ```
 
-La consulta con `--edicion` lee un ejemplar concreto. La consulta con
-`--fecha` usa los historiales de vigencia incorporados. La búsqueda sin
-opciones usa la fecha del sistema y se limita a esos historiales.
-La edición de mayo de 2026 incluye redacciones anteriores y cambios en
-notas del Congreso. La comparación refleja el contenido de los ejemplares.
-El historial de un artículo lista los ejemplares que lo contienen y las
-reformas que lo afectan. Las entradas con fecha de publicación enlazan el
-instrumento. Las redacciones fechadas tienen su propia entrada.
+`python -m leyes check` rebuilds the derived files in memory and compares them
+with the committed ones. A derived file that does not follow from its source
+fails the check.
 
-El [catálogo de reformas](../catalogo/reformas.json) recoge el índice del
-apéndice de la edición de mayo de 2026. La búsqueda por artículo usa las
-menciones del apéndice. Los registros de `reformas/` aportan la publicación
-oficial y las votaciones cuando están incorporadas.
+## Sources
+
+[`fuentes/indice.json`](../fuentes/indice.json) lists every archived source with
+its publisher, URL, capture date and SHA-256 hash. The field `oficial` says
+whether a State body publishes the copy. A line of evidence is written
+`H682678:2466`, which is the source and the line number in its file.
+
+The dated text comes from SPIJ, the legal database of the Ministry of Justice.
+SPIJ prints the original wording of an article and then each change, with the
+law and its publication date. That makes one capture enough to rebuild every
+earlier version.
+
+The Constitution is then compared with three independent copies: the text of
+each amending law, the two printed editions of Congress, and a transcription of
+the 1993 original. The four other laws are compared with the El Peruano
+compilations in `normas/`.
+
+Differences between sources are recorded in
+[`catalogo/discrepancias.json`](../catalogo/discrepancias.json) with the
+decision taken. The check fails when a new difference appears and when a
+recorded one no longer exists.
+
+## Units and intervals
+
+A law is a list of units: articles, dispositions, headings and sections. A unit
+is a list of paragraphs. Each paragraph has the date it took effect, the act
+that wrote it, the date it stopped, the act that ended it and its source line. A
+version of an article is the set of paragraphs in force on a day.
+
+The interval belongs to the paragraph because Peruvian laws often change one
+paragraph or one numeral. The evidence for each part of an article then stays
+with that part.
+
+A repealed article keeps its earlier versions. From the repeal on, queries show
+the repeal and searches skip the text.
+
+SPIJ adds a heading to most articles of the Constitution. The published text has
+none, so the archive leaves those headings out.
+
+## Commencement
+
+A law takes effect the day after publication unless it says otherwise (article
+109 of the Constitution). A ruling of the Constitutional Court that strikes down
+a law takes effect the day after publication (article 204).
+
+An act with another date has a `vigencia` entry in
+[`catalogo/actos.json`](../catalogo/actos.json). It holds the date, the clause
+that defers it, the source of the date and the rule used to reach it. A query
+for a day between publication and commencement shows the text still in force and
+prints a notice.
+
+For the codes, the reader applies the commencement clause that SPIJ quotes when
+it gives a date or a number of days. When it gives neither, the archive counts
+from the day after publication and queues the change for review.
+
+## Annotations that need review
+
+The reader applies an annotation only when it can tell which paragraphs change.
+Otherwise it adds an entry to `revision/<law>.tsv` with the unit, the line, the
+reason and the text of the annotation. `python -m leyes revision` counts the
+entries, and `ver` prints them for the article you read.
+
+The Constitution admits no open entry. A law with open entries has the state
+`en revisión`, never `verificado`.
+
+`revision/<law>-contraste.tsv` lists the paragraphs in force that do not match
+the El Peruano compilation. That text was extracted from a PDF with several
+columns, so an entry there can be a difference in the law or a fault in the
+extraction.
+
+## Reforms, votes and bills
+
+- [`catalogo/reformas.json`](../catalogo/reformas.json) is the index of 36
+  reforms in the May 2026 edition.
+- [`catalogo/tramites.json`](../catalogo/tramites.json) links each reform to its
+  bills, its votes and its referendum.
+- `votaciones/<law>-<date>.json` describes one vote: the session, the stage, the
+  text voted, the result, every published count and its source. The CSV with the
+  same name holds the vote of each member.
+- `proyectos/<number>.json` holds the file of a constitutional reform that did
+  not become law.
+- [`catalogo/expedientes.json`](../catalogo/expedientes.json) links laws that
+  changed a code to the bill and the dated steps in the Congress portal.
+
+A vote without a list of names says so in `brecha`. A list that does not add up
+to the announced count explains it in `diferencia`. A member who states a vote
+after the electronic count appears in `constancias`, apart from the list. The
+query by member shows both and names the origin of each. The check counts one
+vote for each member: the stated vote replaces the electronic one. If the list
+lacks members, `rige` marks the published count that decides the result. The
+list and the query by member do not change, so no vote is given to a name that
+the source does not print.
+
+The check compares each result with the votes the Constitution requires for a
+reform: more than two thirds of the legal number of members in each of two
+rounds, or more than half before a referendum (article 206). The legal number
+was 80 until July 1995, 120 until July 2011 and 130 until July 2026.
+
+A commit never carries a member of Congress as its author. The history uses the
+identity of the project, and the message links to the list of votes.
+
+## Bill registers
+
+[`catalogo/proyectos.json`](../catalogo/proyectos.json) describes the registers
+downloaded from the Congress portal. Each row keeps the state that Congress
+prints. The catalogue maps each state to a class, such as `archivado`,
+`retirado` or `rechazado`. A state without a class fails the check.
 
 ```sh
-python -m leyes reformas --articulo 90
-python -m leyes reforma ley-31042
+python -m leyes proyectos "reforma constitucional" --periodo 2021 --estado "Al Archivo"
 ```
 
-Los índices de [versiones](../versiones/constitucion/1993/90/indice.json)
-vinculan cada artículo con su fuente y sus textos fechados. La primera fecha
-del índice marca el inicio de la cobertura. Las siguientes corresponden al
-inicio de vigencia de cada redacción incorporada.
+## National inventory
 
-Si la primera redacción documenta la creación del artículo, su entrada
-lleva `"estado": "incorporado"` y enlaza la reforma. Una consulta anterior
-a esa fecha informa cuándo se incorporó el artículo.
+[`catalogo/inventario.csv`](../catalogo/inventario.csv) is the list of laws that
+El Peruano keeps up to date. It is the denominator of the national backlog. A
+law of the archive points to its row, and every other row is pending.
 
-[La herramienta de consulta](../leyes.py) selecciona la última redacción con
-vigencia en la fecha solicitada. El archivo en `normas/` proyecta la última
-redacción incorporada para que sus cambios puedan verse con Git.
+## Git history
 
-Una derogación se registra con `"estado": "derogado"` en el índice. Desde esa
-fecha, la consulta y el archivo consolidado muestran la derogación con su
-fuente. La búsqueda omite el texto derogado para ese período. Las versiones
-anteriores siguen disponibles por fecha.
+`python -m leyes historia DIRECTORY` writes the Constitution as a new Git
+repository, one file per unit. It refuses a directory with files in it and any
+path inside this repository. It never touches a branch here.
 
-```sh
-git log -p -- normas/constitucion/1993/articulos/90.md
-git blame normas/constitucion/1993/articulos/90.md
-```
+Acts that take effect on the same day share a commit only when they change the
+same unit. The commit date is the day of commencement in Lima. The message
+carries the evidence:
 
-Al incorporar una reforma, conserva un párrafo por línea y actualiza el
-índice y la proyección en el mismo commit. Cita el instrumento publicado y
-el fundamento de la fecha de vigencia si requieren fuentes distintas.
-El autor del commit es quien incorporó el cambio al repositorio.
+| Trailer            | Content                             |
+| ------------------ | ----------------------------------- |
+| `Norma`            | The act in `catalogo/actos.json`    |
+| `Publicacion`      | Its publication date                |
+| `Fuente`           | The official publication            |
+| `Vigencia`         | The day the text took effect        |
+| `Vigencia-fuente`  | The source of a deferred date       |
+| `Proyecto`         | The bill and its Congress           |
+| `Votacion`         | Each vote with its stage and result |
+| `Registro-nominal` | The list of names and its source    |
+| `Referendum`       | The date, the count and the source  |
+| `Evidencia`        | The source lines of the change      |
+| `Captura`          | The source with its SHA-256 hash    |
 
-Los registros en `reformas/` enlazan la publicación oficial con las
-votaciones de la versión aprobada. Cada registro en `votaciones/` identifica
-la sesión, el texto votado y la fuente. Un CSV con el mismo nombre contiene
-las entradas del registro nominal cuando están verificadas. Conserva los
-recuentos de otras fuentes con el alcance de cada publicación y registra las
-constancias orales por separado.
-Los registros en `proyectos/` conservan
-el expediente y el resultado, incluso cuando el proyecto se archiva.
+The author, the dates and the content come from the archive, so two exports of
+the same archive have the same hashes.
 
-Los [registros de SPLEY](../catalogo/proyectos.json) conservan número, fecha
-de presentación, estado y título tal como los devuelve el Congreso en la
-fecha de captura. La consulta enlaza los expedientes del período 2021–2026.
-Para el período 2026–2031, conserva las filas que devuelve SPLEY y enlaza a
-su buscador.
+## Printed editions and compilations
 
-```sh
-python -m leyes proyectos bicameralidad --periodo 2021 --estado "Al Archivo"
-python herramientas/importar-proyectos.py 2021 proyectos/registro-2021.csv
-```
+The files in [`ediciones/`](../ediciones/) are transcriptions of the editions
+that Congress published. `--edicion` reads one of them and `--fecha` reads the
+dated text. The May 2026 edition also prints earlier wordings in its notes, so a
+comparison between editions shows changes in the notes too.
 
-El importador verifica el total devuelto por SPLEY y los números de proyecto
-antes de reemplazar el CSV. Actualiza la fecha y el total en el catálogo
-después de verificar una captura nueva.
-
-Las [compilaciones fundacionales](../catalogo/fundacionales.json) son copias
-de consulta en texto de las ediciones de El Peruano. El catálogo conserva la
-fecha de corte editorial de cada PDF. Las copias pueden incluir notas de la
-edición. El PDF enlazado conserva la presentación original.
-En páginas con varias columnas, la extracción puede alterar el orden de
-lectura. El Código Civil incluye material suplementario de la compilación.
+The [compilations](../catalogo/fundacionales.json) are plain text copies of
+editions of El Peruano, with their cut-off date. On pages with several columns
+the extraction can change the reading order.
 
 ```sh
-python -m leyes norma
 python -m leyes norma pe-codigo-civil-dl-295 --buscar propiedad
 ```
-
-Las fuentes de consulta incluyen el [SPIJ público](https://spij.minjus.gob.pe/spij-ext-web/#/sidenav),
-[El Peruano](https://busquedas.elperuano.pe/) y el
-[Archivo Digital de la Legislación](https://leyes.congreso.gob.pe/).
-
-Ejecuta `mise run check` para validar las referencias del corpus, la
-proyección consolidada y las consultas.

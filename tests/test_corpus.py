@@ -158,7 +158,7 @@ class CorpusTest(unittest.TestCase):
         self.assertIn("Senado y la Cámara de Diputados", after.stdout)
 
     def test_fecha_fuera_de_cobertura(self):
-        result = consulta("ver", "90", "--fecha", "1993-12-31")
+        result = consulta("ver", "90", "--fecha", "1993-12-30")
 
         self.assertEqual(result.returncode, 1)
         self.assertIn("anterior a la cobertura", result.stderr)

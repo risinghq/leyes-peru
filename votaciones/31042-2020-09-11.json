@@ -1,0 +1,29 @@
+{
+  "fecha": "2020-09-11",
+  "organo": "Pleno del Congreso",
+  "sesion": "SLO-2020-13",
+  "etapa": "segunda votación",
+  "texto": "Ley de reforma constitucional que incorpora el artículo 34-A y el artículo 39-A sobre impedimentos para postular a cargos de elección popular o ejercer función pública",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2020/sesi%C3%B3n_13_-_slo_2020_(11-9-2020).pdf#page=23",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 111,
+      "contra": 8,
+      "abstencion": 8,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2020/sesi%C3%B3n_13_-_slo_2020_(11-9-2020).pdf#page=23"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2020/sesi%C3%B3n_13_-_slo_2020_(11-9-2020).pdf#page=23",
+    "localizador": "Llamado nominal previo al anuncio del resultado",
+    "metodo": "llamado oral transcrito en el Diario",
+    "recuento": {
+      "favor": 111,
+      "contra": 8,
+      "abstencion": 8
+    },
+    "nota": "El voto de Urresti Elera se toma de su propia respuesta, porque el relator no la repite."
+  }
+}

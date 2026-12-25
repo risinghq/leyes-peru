@@ -1,0 +1,28 @@
+{
+  "titulo": "Artículo 195",
+  "clase": "articulo",
+  "versiones": [
+    {
+      "desde": "1993-12-31",
+      "actos": [
+        "constitucion-1993"
+      ],
+      "fuente": "https://pdba.georgetown.edu/Constitutions/Peru/per93.html",
+      "oficial": false,
+      "evidencia": [
+        "pdba-per93:937"
+      ]
+    },
+    {
+      "desde": "2002-03-08",
+      "actos": [
+        "ley-27680"
+      ],
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H822429",
+      "evidencia": [
+        "H682678:4457",
+        "H682678:4682"
+      ]
+    }
+  ]
+}

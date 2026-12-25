@@ -1,0 +1,322 @@
+{
+  "constitucion-1993": {
+    "titulo": "Constitución Política del Perú de 1993",
+    "publicacion": "1993-12-30",
+    "captura": "H682678",
+    "clase": "promulgación"
+  },
+  "ley-26470": {
+    "titulo": "Modifican la Constitución Política del Estado, en lo referido a las garantías constitucionales",
+    "publicacion": "1995-06-12",
+    "captura": "H767331",
+    "clase": "reforma"
+  },
+  "ley-26472": {
+    "titulo": "Modifican artículo de la Constitución Política del Estado en lo referido a la asignación de recursos del presupuesto del sector público",
+    "publicacion": "1995-06-13",
+    "captura": "H767337",
+    "clase": "reforma"
+  },
+  "ley-26657": {
+    "titulo": "Ley de interpretación auténtica del artículo 112 de la Constitución",
+    "publicacion": "1996-08-23",
+    "clase": "interpretación",
+    "captura": "H682678",
+    "brecha": "El corpus conserva la anotación del SPIJ y no incorpora el texto de este acto."
+  },
+  "ley-27365": {
+    "titulo": "Ley de reforma constitucional que elimina la reelección presidencial inmediata y modifica la duración del mandato del presidente, vicepresidentes y congresistas de la República elegidos en las elecciones generales de 2000",
+    "publicacion": "2000-11-05",
+    "captura": "H797055",
+    "clase": "reforma"
+  },
+  "decreto-supremo-028-2000-pcm": {
+    "titulo": "Convocatoria a Elecciones Generales de 2001",
+    "publicacion": "2000-11-10",
+    "clase": "convocatoria",
+    "captura": "H682678",
+    "brecha": "El corpus conserva la anotación del SPIJ y no incorpora el texto de este acto."
+  },
+  "ley-27375": {
+    "titulo": "Ley de Interpretación del Artículo 115 de la Constitución Política del Perú",
+    "publicacion": "2000-12-05",
+    "captura": "H798124",
+    "clase": "interpretación"
+  },
+  "resolucion-administrativa-102-2001-ce-pj": {
+    "titulo": "Resolución vinculada al artículo 152 de la Constitución",
+    "publicacion": "2001-09-08",
+    "clase": "interpretación",
+    "captura": "H682678",
+    "brecha": "El corpus conserva la anotación del SPIJ y no incorpora el texto de este acto."
+  },
+  "ley-27600": {
+    "titulo": "Ley que suprime firma y establece proceso de Reforma Constitucional",
+    "publicacion": "2001-12-16",
+    "captura": "H818200",
+    "clase": "firma"
+  },
+  "ley-27680": {
+    "titulo": "Ley de reforma constitucional del Capítulo XIV del Título IV, sobre descentralización",
+    "publicacion": "2002-03-07",
+    "captura": "H822429",
+    "clase": "reforma"
+  },
+  "ley-28389": {
+    "titulo": "Ley de reforma de los artículos 11, 103 y primera disposición final y transitoria de la Constitución Política del Perú",
+    "publicacion": "2004-11-17",
+    "captura": "H878804",
+    "clase": "reforma"
+  },
+  "ley-28390": {
+    "titulo": "Ley de reforma de los artículos 74 y 107 de la Constitución Política del Perú",
+    "publicacion": "2004-11-17",
+    "captura": "H878805",
+    "clase": "reforma"
+  },
+  "ley-28480": {
+    "titulo": "Ley de reforma de los artículos 31 y 34 de la Constitución Política del Perú",
+    "publicacion": "2005-03-30",
+    "captura": "H888897",
+    "clase": "reforma"
+  },
+  "ley-28484": {
+    "titulo": "Ley de reforma de los artículos 87, 91, 92, 96 y 101 de la Constitución Política del Perú",
+    "publicacion": "2005-04-05",
+    "captura": "H889336",
+    "clase": "reforma"
+  },
+  "expediente-050-2004-ai-tc": {
+    "titulo": "Sentencia sobre la reforma del régimen pensionario del Decreto Ley 20530",
+    "publicacion": "2005-06-12",
+    "clase": "sentencia",
+    "captura": "H682678",
+    "brecha": "El corpus conserva la anotación del SPIJ y no incorpora el texto de este acto."
+  },
+  "ley-28581": {
+    "titulo": "Ley que establece normas que regirán para las Elecciones Generales del año 2006",
+    "publicacion": "2005-07-20",
+    "captura": "H896501",
+    "clase": "regla electoral"
+  },
+  "ley-28607": {
+    "titulo": "Ley de reforma de los artículos 91, 191 y 194 de la Constitución Política del Perú",
+    "publicacion": "2005-10-04",
+    "captura": "H901141",
+    "clase": "reforma"
+  },
+  "ley-29401": {
+    "titulo": "Ley de reforma de los artículos 80 y 81 de la Constitución Política del Perú",
+    "publicacion": "2009-09-08",
+    "captura": "H993468",
+    "clase": "reforma"
+  },
+  "ley-29402": {
+    "titulo": "Ley de reforma del artículo 90 de la Constitución Política del Perú",
+    "publicacion": "2009-09-08",
+    "captura": "H993469",
+    "clase": "reforma",
+    "vigencia": {
+      "desde": "2011-04-10",
+      "no_antes": "2009-09-09",
+      "clausula": "entra en vigencia para el proceso electoral del año 2011",
+      "fuente": "https://portal.jne.gob.pe/portal_documentos/files/procesoselectorales/Documentos%20%20Procesos%20electorales/Elecciones%20Generales%202011/NL20101205.PDF",
+      "criterio": "Fecha de las Elecciones Generales convocadas por el Decreto Supremo 105-2010-PCM. La cláusula nombra el proceso electoral y no fija un día."
+    }
+  },
+  "ley-30305": {
+    "titulo": "Ley de reforma de los artículos 191, 194 y 203 de la Constitución Política del Perú sobre denominación y no relección inmediata de autoridades de los gobiernos regionales y de los alcaldes",
+    "publicacion": "2015-03-10",
+    "captura": "H1123148",
+    "clase": "reforma"
+  },
+  "ley-30558": {
+    "titulo": "Ley de reforma del literal f del inciso 24 del artículo 2 de la Constitución Política del Perú",
+    "publicacion": "2017-05-09",
+    "captura": "H1180021",
+    "clase": "reforma"
+  },
+  "ley-30588": {
+    "titulo": "Ley de reforma constitucional que reconoce el acceso al agua como derecho constitucional",
+    "publicacion": "2017-06-22",
+    "captura": "H1183225",
+    "clase": "reforma"
+  },
+  "ley-30650": {
+    "titulo": "Ley de reforma del artículo 41 de la Constitución Política del Perú",
+    "publicacion": "2017-08-20",
+    "captura": "H1187324",
+    "clase": "reforma"
+  },
+  "ley-30651": {
+    "titulo": "Ley de reforma del artículo 203 de la constitución política del Perú, para otorgar legitimación activa al presidente del Poder Judicial en los procesos de inconstitucionalidad",
+    "publicacion": "2017-08-20",
+    "captura": "H1187325",
+    "clase": "reforma"
+  },
+  "ley-30738": {
+    "titulo": "Ley de reforma del artículo 52 de la Constitución Política del Perú",
+    "publicacion": "2018-03-14",
+    "captura": "H1202520",
+    "clase": "reforma"
+  },
+  "ley-30904": {
+    "titulo": "Ley de reforma constitucional sobre la conformación y funciones de la Junta Nacional de Justicia",
+    "publicacion": "2019-01-10",
+    "captura": "H1225781",
+    "clase": "reforma"
+  },
+  "ley-30905": {
+    "titulo": "Ley que modifica el artículo 35 de la Constitución Política del Perú para regular el financiamiento de organizaciones políticas",
+    "publicacion": "2019-01-10",
+    "captura": "H1225782",
+    "clase": "reforma"
+  },
+  "ley-30906": {
+    "titulo": "Ley de reforma constitucional que prohíbe la reelección inmediata de parlamentarios de la República",
+    "publicacion": "2019-01-10",
+    "captura": "H1225783",
+    "clase": "reforma"
+  },
+  "resolucion-0187-2019-jne": {
+    "titulo": "Consulta sobre el artículo 90-A de la Constitución",
+    "publicacion": "2019-11-16",
+    "clase": "interpretación",
+    "captura": "H682678",
+    "brecha": "El corpus conserva la anotación del SPIJ y no incorpora el texto de este acto."
+  },
+  "ley-31042": {
+    "titulo": "Ley de reforma constitucional que incorpora el artículo 34-A y el artículo 39-A sobre impedimentos para postular a cargos de elección popular o ejercer función pública",
+    "publicacion": "2020-09-15",
+    "captura": "H1266424",
+    "clase": "reforma"
+  },
+  "ley-31097": {
+    "titulo": "Ley de reforma del artículo 16 de la Constitución Política del Perú con el fin de fortalecer el sector de educación",
+    "publicacion": "2020-12-29",
+    "captura": "H1273326",
+    "clase": "reforma"
+  },
+  "ley-31118": {
+    "titulo": "Ley de reforma constitucional que elimina la inmunidad parlamentaria",
+    "publicacion": "2021-02-06",
+    "captura": "H1276393",
+    "clase": "reforma"
+  },
+  "ley-31122": {
+    "titulo": "Ley de reforma constitucional que habilita el doble empleo o cargo público remunerado del personal médico especializado o asistencial de salud, en casos de emergencia sanitaria",
+    "publicacion": "2021-02-10",
+    "captura": "H1276610",
+    "clase": "reforma"
+  },
+  "ley-31280": {
+    "titulo": "Ley de reforma constitucional que establece el régimen de residencia temporal del expresidente de la República",
+    "publicacion": "2021-07-16",
+    "captura": "H1287988",
+    "clase": "reforma"
+  },
+  "ley-31304": {
+    "titulo": "Ley de reforma constitucional que refuerza la protección del patrimonio cultural de la nación",
+    "publicacion": "2021-07-23",
+    "captura": "H1288458",
+    "clase": "reforma"
+  },
+  "ley-31305": {
+    "titulo": "Ley de reforma constitucional que fortalece la lucha anticorrupción en el marco del levantamiento del secreto bancario y la reserva tributaria",
+    "publicacion": "2021-07-23",
+    "captura": "H1288459",
+    "clase": "reforma"
+  },
+  "ley-31355": {
+    "titulo": "Ley que desarrolla el ejercicio de la cuestión de confianza regulada en el último párrafo del artículo 132 y en el artículo 133 de la Constitución Política del Perú",
+    "publicacion": "2021-10-21",
+    "captura": "H1294889",
+    "clase": "interpretación"
+  },
+  "expediente-00019-2021-pi-tc": {
+    "titulo": "Sentencia 918/2021 del Tribunal Constitucional, inconstitucionalidad por consecuencia de las Leyes 31280, 31304 y 31305",
+    "publicacion": "2021-11-26",
+    "clase": "sentencia",
+    "fuente": "https://www.tc.gob.pe/jurisprudencia/2021/00019-2021-AI.pdf",
+    "anula": [
+      "ley-31280",
+      "ley-31304",
+      "ley-31305"
+    ]
+  },
+  "ley-31414": {
+    "titulo": "Ley de reforma constitucional que refuerza la protección del patrimonio cultural de la nación",
+    "publicacion": "2022-02-12",
+    "captura": "H1304421",
+    "clase": "reforma"
+  },
+  "ley-31427": {
+    "titulo": "Ley que amplía temporalmente la excepción del desempeño de más de un empleo o cargo público remunerado del personal médico especialista o asistencial de salud debido a una emergencia sanitaria",
+    "publicacion": "2022-02-25",
+    "captura": "H1305924",
+    "clase": "desarrollo"
+  },
+  "ley-31507": {
+    "titulo": "Ley de reforma constitucional que fortalece la lucha anticorrupción en el marco del levantamiento del secreto bancario y la reserva tributaria",
+    "publicacion": "2022-07-03",
+    "captura": "H1317785",
+    "clase": "reforma"
+  },
+  "ley-31878": {
+    "titulo": "Ley de reforma constitucional que promueve el uso de las tecnologías de la información y la comunicación, y reconoce el derecho de acceso a internet libre en todo el país",
+    "publicacion": "2023-09-23",
+    "captura": "H1358627",
+    "clase": "reforma"
+  },
+  "ley-31988": {
+    "titulo": "Ley de reforma constitucional que restablece la Bicameralidad en el Congreso de la República del Perú",
+    "publicacion": "2024-03-20",
+    "captura": "H1372297",
+    "clase": "reforma",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2272076-2",
+    "vigencia": {
+      "desde": "2026-04-12",
+      "no_antes": "2024-03-21",
+      "clausula": "entran en vigor a partir de las próximas elecciones generales",
+      "fuente": "https://www.gob.pe/institucion/pcm/normas-legales/6709184-039-2025-pcm",
+      "criterio": "Fecha de las Elecciones Generales convocadas por el Decreto Supremo 039-2025-PCM."
+    }
+  },
+  "ley-32135": {
+    "titulo": "Ley de reforma constitucional que incorpora la Disposición Transitoria Especial Cuarta en la Constitución Política del Perú para autorizar excepcionalmente la elaboración y aprobación de reglamentos",
+    "publicacion": "2024-10-15",
+    "captura": "H1387140",
+    "clase": "reforma"
+  },
+  "ley-32145": {
+    "titulo": "Ley de reforma constitucional del artículo 40 de la Constitución Política del Perú para habilitar el doble empleo o cargo público remunerado al personal médico o asistencial de salud",
+    "publicacion": "2024-10-29",
+    "captura": "H1387966",
+    "clase": "reforma"
+  },
+  "ley-32188": {
+    "titulo": "Ley de reforma constitucional que modifica los artículos 7 y 23 de la Constitución Política del Perú para considerar el término “discapacidad”",
+    "publicacion": "2024-12-11",
+    "captura": "H1391370",
+    "clase": "reforma"
+  },
+  "ley-32189": {
+    "titulo": "Ley de reforma constitucional del subtítulo del capítulo VI del título III y del artículo 89 de la Constitución Política del Perú para el reconocimiento del pueblo afroperuano",
+    "publicacion": "2024-12-11",
+    "captura": "H1391371",
+    "clase": "reforma",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2352508-2"
+  },
+  "ley-32265": {
+    "titulo": "Ley que deroga la Ley 27600−Ley que suprime firma y establece proceso de Reforma Constitucional− y restituye la firma del Presidente Alberto Fujimori Fujimori en la Constitucion Pólitica del Perú de 1993",
+    "publicacion": "2025-03-22",
+    "captura": "H1399370",
+    "clase": "firma"
+  },
+  "ley-32735": {
+    "titulo": "Ley que modifica el Código Penal Militar Policial, Decreto Legislativo 1094, y el nuevo Código Procesal Penal, Decreto Legislativo 957, para precisar el delito de función, fortalecer la función milita",
+    "publicacion": "2026-07-21",
+    "captura": "H1445984",
+    "clase": "otra norma"
+  }
+}

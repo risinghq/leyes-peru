@@ -1,0 +1,128 @@
+# Delivery plan
+
+The goal is a national archive in which every version of a law leads to an
+official source, and every amendment by Congress leads to its bill and its
+votes. A milestone closes when its measure reaches its denominator. An example
+never closes one.
+
+The figures here are from 25 December 2026. These commands print the current
+ones:
+
+```sh
+python -m leyes cobertura
+python -m leyes check
+```
+
+## State
+
+| Milestone                  | Measure                                                  | Done           | State  |
+| -------------------------- | -------------------------------------------------------- | -------------- | ------ |
+| 1. Constitution, text      | Indexed reforms with source, commencement and dated text | 36 of 36       | Closed |
+| 1. Constitution, text      | Annotations without a decision                           | 0 open         | Closed |
+| 2. Constitution, procedure | Reforms with a bill and dated votes                      | 36 of 36       | Closed |
+| 2. Constitution, procedure | Distinct votes with a list of names                      | 62 of 88       | Open   |
+| 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
+| 3. Four laws, text         | Annotations without a decision                           | 183 open       | Open   |
+| 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 47 of 54       | Open   |
+| 4. Bills                   | Parliamentary periods since 1980 with a register         | 2 of 12        | Open   |
+| 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
+| 5. National inventory      | Laws with dated text                                     | 5 of 157       | Open   |
+
+## Milestone 1: text of the Constitution
+
+Closed. It closes again after each reform when the check passes with the new
+capture. It covers the original text of 1993, the transitory provisions, the 36
+reforms, the later ordinary law and the rulings that changed the text.
+
+Known gap: the main text of ruling 050-2004-AI was not found at an official
+address.
+
+## Milestone 2: procedure of the reforms
+
+Closes when each of the 88 votes has a list of names or a statement by Congress
+that no list exists. Today 26 votes have a recorded gap:
+
+| Period    | Votes without a list | Reason                                                    |
+| --------- | -------------------- | --------------------------------------------------------- |
+| 1994-1995 | 4                    | The Diario prints no list. Two votes have no count either |
+| 2014-2015 | 2                    | The Diario prints no list                                 |
+| 2018      | 6                    | The Diario prints no list                                 |
+| 2020      | 6                    | Party spokespersons voted for their groups                |
+| 2021-2022 | 7                    | The Diario prints no list                                 |
+| 2023      | 1                    | The published report cannot be read name by name          |
+
+Next step: ask Congress for the electronic voting reports of 2014 to 2022
+through an access to information request. A maintainer must send it.
+
+The first reform that passes through the Senate and the Chamber of Deputies
+needs the legal number of each chamber in `leyes/votaciones.py`.
+
+## Milestone 3: the four laws
+
+| Law                     | Articles       | Open annotations | Paragraphs that match El Peruano |
+| ----------------------- | -------------- | ---------------- | -------------------------------- |
+| Civil Code              | 2,122 of 2,122 | 30               | 3,658 of 3,738                   |
+| Penal Code              | 452 of 452     | 124              | 2,010 of 2,131                   |
+| Criminal Procedure Code | 566 of 566     | 15               | 2,388 of 2,491                   |
+| TUO of Ley 27444 (2019) | 265 of 265     | 14               | 1,421 of 1,462                   |
+
+A law closes when it has no open annotation, each paragraph that does not match
+has a decision, and each amending law of Congress has a bill or a recorded gap.
+Work in this order:
+
+1. Criminal Procedure Code: 15 annotations.
+2. TUO of Ley 27444: 14 annotations. The archived copy announces the amendments
+   of 2020 to 2024 and does not print them. They need the text of six laws and
+   decrees: D. Leg. 1497, 1561 and 1633, and Leyes 31465, 31603 and 31724. The
+   TUO of 2026 (D.S. 006-2026-JUS) has its own numbering and needs its own
+   entry.
+3. Civil Code: 30 annotations.
+4. Penal Code: 124 annotations. Start with the 40 articles that have a letter
+   and no act of incorporation, because one rule may settle many of them.
+
+Seven laws since July 2021 have no bill yet: 31333, 31338, 31347, 31960, 32006,
+32595 and 32615. No amending law of the codes has a list of names. Their dated
+votes come from the bill pages, which attach documents to each step. Look there
+first for the voting reports.
+
+## Milestone 4: bill registers
+
+Closes when each period since 1980 has a register or a statement that none
+exists. The periods 2021-2026 and 2026-2031 are complete, with 16,174 bills, and
+keep rejected, archived and withdrawn bills. The older bills are in other
+systems of Congress. Start with 2016-2021, which contains 15 of the 36 reforms.
+
+## Milestone 5: national backlog
+
+The denominator is the list of El Peruano in
+[`catalogo/inventario.csv`](../catalogo/inventario.csv), with 157 rows. One row,
+the reader's guide, is not a law. The list does not contain every law in force.
+Before this milestone closes, compare it with the index of SPIJ, which was not
+obtained.
+
+`python -m leyes inventario --estado pendiente` prints the backlog. Take it in
+waves, and finish the open annotations of a wave before the next one:
+
+1. **Codes**: Procesal Constitucional, Procesal Civil, Tributario, Niños y
+   Adolescentes, Ejecución Penal, Responsabilidad de Adolescentes and Protección
+   y Defensa del Consumidor.
+2. **Organic laws of the State**: Poder Ejecutivo, Poder Judicial, Ministerio
+   Público, Elecciones, Jurado Nacional de Elecciones, Municipalidades,
+   Gobiernos Regionales, Defensoría del Pueblo and Contraloría, with the rules
+   of the Congress and its two chambers.
+3. **The other subjects**, by number of pending rows: Laboral (28),
+   Administrativo, Medio Ambiente, Familia and the rest.
+
+Codes come first because many other laws refer to them. The reader was built on
+SPIJ's annotations of three codes, so it should need the fewest changes there.
+
+## Routine work
+
+Run these after each change in the law, and at least once a month:
+
+1. Capture the Constitution and the codes again and ingest the differences.
+2. Update the bill registers of 2026 and the national inventory.
+3. Link new amending laws to their bills.
+4. Run `mise run check`.
+
+[Adding and updating sources](ingestion.md) has the commands.

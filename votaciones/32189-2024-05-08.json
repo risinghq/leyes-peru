@@ -6,6 +6,31 @@
   "texto": "Texto sustitutorio del Proyecto de Ley 2280/2021-CR presentado a las 17:34",
   "resultado": "aprobado",
   "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/slo-2023-13(m).pdf",
+  "nominal": {
+    "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc1NTUy/pdf#page=2",
+    "localizador": "Reporte digital de votación",
+    "metodo": "lectura visual",
+    "recuento": {
+      "favor": 93,
+      "contra": 0,
+      "abstencion": 0
+    }
+  },
+  "constancias": {
+    "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc1NTUy/pdf#page=2",
+    "localizador": "Al pie del reporte digital",
+    "favor": [
+      "Cavero Alva",
+      "Mori Celis",
+      "Elías Ávalos",
+      "Portalatino Ávalos",
+      "Paredes Castro",
+      "Ventura Ángel",
+      "Montalvo Cubas",
+      "Bustamante",
+      "Torres Salinas"
+    ]
+  },
   "recuentos": [
     {
       "alcance": "Recuento citado por el Área de Redacción de Actas",

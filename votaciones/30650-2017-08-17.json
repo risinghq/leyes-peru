@@ -1,0 +1,39 @@
+{
+  "fecha": "2017-08-17",
+  "organo": "Pleno del Congreso",
+  "sesion": "PLO-2017-5",
+  "etapa": "segunda votación",
+  "texto": "Ley de reforma del artículo 41 de la Constitución Política del Perú",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2017/sesi%C3%B3n_5_-_plo_2017_(17-8-2017).pdf#page=12",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 97,
+      "contra": 0,
+      "abstencion": 0,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2017/sesi%C3%B3n_5_-_plo_2017_(17-8-2017).pdf#page=12"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2017/sesi%C3%B3n_5_-_plo_2017_(17-8-2017).pdf#page=12",
+    "localizador": "Lista impresa tras el anuncio del resultado",
+    "metodo": "texto del Diario",
+    "recuento": {
+      "favor": 96,
+      "contra": 0,
+      "abstencion": 0
+    },
+    "diferencia": "La lista nominal suma 96, 0 y 0; el Diario anuncia 97, 0 y 0."
+  },
+  "constancias": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2017/sesi%C3%B3n_5_-_plo_2017_(17-8-2017).pdf#page=12",
+    "localizador": "Anuncio del resultado",
+    "favor": [
+      "Salgado Rubianes",
+      "García Belaunde",
+      "Andrade Salguero de Álvarez",
+      "Albrecht Rodríguez"
+    ]
+  }
+}

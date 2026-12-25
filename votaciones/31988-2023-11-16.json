@@ -6,7 +6,16 @@
   "texto": "Nuevo texto sustitutorio presentado el 16 de noviembre de 2023 para restablecer la bicameralidad",
   "resultado": "aprobado",
   "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM4OTU5/pdf#page=3",
-  "fuente_nominal": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQ3NTg2/pdf#page=2",
+  "nominal": {
+    "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQ3NTg2/pdf#page=2",
+    "localizador": "Reporte digital de votación de las 12:16",
+    "metodo": "OCR",
+    "recuento": {
+      "favor": 82,
+      "contra": 28,
+      "abstencion": 1
+    }
+  },
   "constancias": {
     "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/files/diario-debates/plo-2023/tomo3/plo-2023-27.pdf#page=33",
     "localizador": "Página impresa 2033, anuncio posterior al resultado digital",

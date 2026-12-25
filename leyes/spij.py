@@ -1,0 +1,607 @@
+import re
+from dataclasses import dataclass, field, replace
+from itertools import pairwise
+
+from leyes import gramatica as g
+
+
+SIN_FECHAR = "sin-fechar"
+ARTICULO_AGREGADO = re.compile(r"\d+-[A-ZÑ]")
+
+
+@dataclass
+class Parrafo:
+    texto: str
+    desde: str
+    acto: str
+    hasta: str | None = None
+    acto_fin: str | None = None
+    marcas: tuple = ()
+    cita: int = 0
+    es_sumilla: bool = False
+    linea: str = ""
+
+
+@dataclass
+class Unidad:
+    id: str
+    clase: str
+    linea: str
+    ruta: tuple = ()
+    seccion: str | None = None
+    encabezado: str = ""
+    sumilla: str = ""
+    parrafos: list = field(default_factory=list)
+    notas: list = field(default_factory=list)
+    ultimo_total: g.Acto | None = None
+
+
+@dataclass(frozen=True)
+class Nota:
+    linea: str
+    texto: str
+    acto: str | None
+
+
+@dataclass(frozen=True)
+class Pendiente:
+    unidad: str
+    linea: str
+    motivo: str
+    anotacion: str
+
+
+@dataclass
+class Cita:
+    numero: int
+    acto: g.Acto | None
+    ambito: str = "unidad"
+
+
+@dataclass(frozen=True)
+class Espera:
+    acto: g.Acto
+    ambito: str
+    marca: str
+    anotacion: str
+    linea: str
+    sustituye: bool
+    anunciado: bool = True
+
+
+@dataclass(frozen=True)
+class Cambio:
+    unidad: str
+    linea: str
+    verbo: str
+    acto: g.Acto
+
+
+@dataclass
+class Norma:
+    unidades: list
+    pendientes: list
+    anotaciones: int
+    cambios: list
+
+
+class Lector:
+    def __init__(self, base, acto_base, vigencias, secciones=(), resoluciones=()):
+        self.base = base
+        self.acto_base = acto_base
+        self.vigencias = vigencias
+        self.secciones = {titulo: g.identificador(titulo) for titulo in secciones}
+        self.resoluciones = {(r["unidad"], r["anotacion"]): r for r in resoluciones}
+
+        self.unidades = {}
+        self.pendientes = []
+        self.cambios = []
+        self.anotaciones = 0
+
+        self.actual = None
+        self.citas = []
+        self.total_citas = 0
+        self.espera = None
+        self.anuncio = None
+
+        self.ruta = {}
+        self.seccion = None
+        self.previa = None
+        self.listando = False
+        self.reabierta = False
+
+    def leer(self, lineas):
+        for numero, cruda in lineas:
+            texto = g.compactar(cruda)
+            if not texto or self.es_editorial(texto):
+                continue
+            self.leer_linea(numero, texto)
+        self.volcar_previa()
+        self.cerrar_unidad(None)
+        self.revisar_versiones()
+        self.revisar_publicaciones()
+        if self.resoluciones:
+            raise ValueError(f"resoluciones de revisión sin anotación en la captura: {sorted(self.resoluciones)}")
+        return Norma(list(self.unidades.values()), self.pendientes, self.anotaciones, self.cambios)
+
+    def revisar_publicaciones(self):
+        primeras = {}
+        for cambio in self.cambios:
+            primera = primeras.setdefault(cambio.acto.id, cambio)
+            if primera.acto.publicacion != cambio.acto.publicacion:
+                motivo = "la misma norma figura con dos fechas de publicación"
+                detalle = f"{cambio.acto.id}: {primera.acto.publicacion} en {primera.linea}, {cambio.acto.publicacion} en {cambio.linea}"
+                self.pendientes.append(Pendiente(cambio.unidad, cambio.linea, motivo, detalle))
+
+    def es_editorial(self, texto):
+        if g.ROTULO_EDITORIAL.match(texto):
+            self.listando = True
+            return True
+        if self.listando and (g.CITA_DE_NORMA.match(texto) or g.continua_una_cita(texto)):
+            return True
+        self.listando = False
+        return False
+
+    def leer_linea(self, numero, texto):
+        anotacion = g.ANOTACION.match(texto)
+        if anotacion:
+            self.volcar_previa()
+            self.leer_anotacion(numero, anotacion[1], anotacion[2])
+            return
+
+        if self.leer_encabezado(numero, texto):
+            return
+        self.volcar_previa()
+        self.previa = (numero, texto)
+        if self.espera is not None:
+            self.volcar_previa()
+
+    def volcar_previa(self):
+        if self.previa is not None:
+            numero, texto = self.previa
+            self.previa = None
+            self.agregar(numero, texto)
+
+    def tomar_sumilla(self):
+        if self.previa is None:
+            return ""
+        texto = g.RECTIFICACION.sub("", self.previa[1])
+        nombra_nivel = self.actual is not None and self.actual.clase == "nivel" and not self.vivos()
+        if nombra_nivel or not g.es_rotulo(texto):
+            self.volcar_previa()
+            return ""
+        self.previa = None
+        return texto
+
+    def leer_encabezado(self, numero, texto):
+        sin_marcas, _ = g.separar_marcas(texto)
+        if sin_marcas in self.secciones and self.espera is None:
+            self.volcar_previa()
+            self.seccion = None
+            self.abrir(self.secciones[sin_marcas], "seccion", numero, sin_marcas)
+            return True
+
+        disposiciones = g.SECCION_DE_DISPOSICIONES.match(sin_marcas)
+        if disposiciones and self.espera is None:
+            self.volcar_previa()
+            self.seccion = g.identificador(disposiciones[1]).replace("disposiciones-", "").replace("disposicion-", "")
+            self.ruta = {}
+            self.actual = None
+            return True
+
+        nivel = g.NIVEL.match(sin_marcas) or g.NIVEL_SUELTO.match(sin_marcas)
+        if nivel and self.espera is not None and self.espera.ambito == "bloque" and g.APERTURA.match(texto):
+            self.sustituir_bloque(nivel)
+        if nivel and self.espera is None:
+            self.volcar_previa()
+            self.abrir_nivel(numero, texto, nivel)
+            return True
+
+        articulo = g.numero_de_articulo(texto)
+        if articulo:
+            self.leer_articulo(numero, texto, articulo)
+            return True
+
+        disposicion = g.DISPOSICION.match(texto) if self.seccion else None
+        if disposicion and self.espera is None:
+            sumilla = self.tomar_sumilla()
+            clave = f"{self.seccion}-{g.identificador(disposicion[1])}"
+            self.abrir(clave, "disposicion", numero, disposicion[0].strip(' "“'), sumilla, g.APERTURA.match(texto))
+            self.agregar_resto(numero, texto, disposicion.end())
+            return True
+        return False
+
+    def sustituir_bloque(self, nivel):
+        espera, self.espera = self.espera, None
+        self.cerrar_bloque(nivel, espera.linea, espera.acto)
+        self.abrir_cita(espera.acto, "bloque")
+
+    def cerrar_bloque(self, nivel, linea, acto):
+        tramo = (self.clase_de_nivel(nivel), g.identificador(nivel[2]))
+        for unidad in self.unidades.values():
+            if tramo not in unidad.ruta:
+                continue
+            sustituidos = [p for p in unidad.parrafos if p.hasta is None and p.desde <= acto.desde]
+            for parrafo in sustituidos:
+                parrafo.hasta, parrafo.acto_fin = acto.desde, acto.id
+            if sustituidos:
+                self.cambios.append(Cambio(unidad.id, linea, "sustituido", acto))
+
+    def clase_de_nivel(self, nivel):
+        return g.identificador(nivel[1]).replace("sub-capitulo", "subcapitulo")
+
+    def abrir_nivel(self, numero, texto, nivel):
+        clase = self.clase_de_nivel(nivel)
+        superiores = list(self.ruta)
+        if clase == "libro":
+            superiores = []
+        elif clase in superiores:
+            superiores = superiores[: superiores.index(clase)]
+        self.ruta = {superior: self.ruta[superior] for superior in superiores} | {clase: g.identificador(nivel[2])}
+        self.seccion = None
+        clave = "-".join(f"{k}-{v}" for k, v in self.ruta.items())
+        self.abrir(clave, "nivel", numero, f"{nivel[1]} {nivel[2]}", cita=g.APERTURA.match(texto))
+        if nivel[3]:
+            self.agregar(numero, nivel[3] + texto[len(g.separar_marcas(texto)[0]):])
+
+    def leer_articulo(self, numero, texto, articulo):
+        sumilla = self.tomar_sumilla()
+        inicio = g.ARTICULO.match(texto).end()
+        clave = self.clave_articulo(articulo)
+        mismo = self.actual is not None and self.actual.id == clave
+        citado = g.APERTURA.match(texto) or g.APERTURA.match(sumilla)
+        if mismo and self.espera is None and self.anuncio and citado and not self.citas:
+            self.espera, self.anuncio = self.anuncio, None
+        if mismo and self.espera is not None:
+            self.agregar(numero, texto, inicio)
+            self.reconocer_sumilla()
+            return
+        if mismo and self.citas:
+            self.reconocer_sumilla()
+            self.agregar(numero, texto, inicio)
+            return
+
+        self.abrir(clave, "articulo", numero, f"Artículo {articulo}", sumilla, citado)
+        self.agregar_resto(numero, texto, inicio)
+
+    def reconocer_sumilla(self):
+        ultimo = self.actual.parrafos[-1]
+        if self.citas and ultimo.cita == self.citas[-1].numero and g.es_rotulo(ultimo.texto):
+            ultimo.texto = ultimo.texto.removesuffix("-").rstrip(" .")
+            ultimo.es_sumilla = True
+
+    def clave_articulo(self, articulo):
+        if self.seccion:
+            return f"{self.seccion}-articulo-{articulo}"
+        if articulo.isalpha() and self.ruta.get("titulo") == "preliminar":
+            return f"TP-{articulo}"
+        return articulo
+
+    def agregar_resto(self, numero, texto, inicio):
+        resto = texto[inicio:]
+        sin_marcas, marcas = g.separar_marcas(g.RECTIFICACION.sub("", resto))
+        if not sin_marcas or marcas or not g.es_rotulo(sin_marcas):
+            if resto:
+                self.agregar(numero, resto)
+            return
+
+        sumilla = g.separar_comillas(sin_marcas)[0].removesuffix("-").rstrip(" .")
+        if self.actual.sumilla:
+            desde, acto = self.origen()
+            self.actual.parrafos.append(Parrafo(sumilla, desde, acto, es_sumilla=True, linea=numero))
+        else:
+            self.actual.sumilla = sumilla
+
+    def abrir(self, clave, clase, linea, encabezado, sumilla="", cita=None):
+        self.cerrar_unidad(linea)
+        ruta = tuple(self.ruta.items())
+        if clave in self.unidades:
+            self.reabrir(self.unidades[clave], linea, sumilla, ruta)
+        else:
+            self.actual = Unidad(clave, clase, linea, ruta, self.seccion, encabezado, g.separar_comillas(sumilla)[0])
+            self.unidades[clave] = self.actual
+        if cita:
+            self.abrir_cita(None)
+
+    def reabrir(self, unidad, linea, sumilla, ruta):
+        self.actual = unidad
+        self.reabierta = True
+        unidad.ruta = ruta
+        if self.vivos() and self.origen()[1] != SIN_FECHAR:
+            self.pendiente(linea, "texto repetido sin cambio que lo explique", unidad.encabezado)
+        if sumilla:
+            texto, _, _ = g.separar_comillas(sumilla)
+            desde, acto = self.origen()
+            self.actual.parrafos.append(Parrafo(texto, desde, acto, es_sumilla=True, linea=linea))
+
+    def cerrar_unidad(self, linea):
+        if self.espera is not None:
+            self.pendiente(self.espera.linea, "la captura anuncia un texto que no contiene", self.espera.anotacion)
+            self.espera = None
+        while self.citas and self.citas[-1].ambito != "bloque":
+            cita = self.citas.pop()
+            if cita.acto is not None and cita.ambito != "unidad":
+                self.pendiente(linea, "comillas sin cierre en el texto incorporado", cita.acto.id)
+        self.descartar_sin_fecha(linea)
+        self.revisar_origen()
+
+    def revisar_origen(self):
+        if self.actual is None or not ARTICULO_AGREGADO.match(self.actual.id):
+            return
+        if any(p.acto == self.acto_base for p in self.actual.parrafos):
+            self.pendiente(self.actual.linea, "artículo con letra sin norma que lo incorpore", self.actual.encabezado)
+
+    def revisar_versiones(self):
+        for unidad in self.unidades.values():
+            for version in versiones(unidad):
+                motivo = self.incoherencia(unidad, version)
+                if motivo:
+                    detalle = f"{unidad.encabezado}, texto vigente desde {version['desde']}"
+                    self.pendientes.append(Pendiente(unidad.id, unidad.linea, motivo, detalle))
+                    break
+
+    def incoherencia(self, unidad, version):
+        parrafos = [p for p in version["texto"].split("\n\n") if p and not g.CREDITO.match(p)]
+        etiquetas = [e for e in map(g.etiqueta, parrafos) if e and e.isdigit()]
+        if len(parrafos) != len(set(parrafos)):
+            return "versión con un párrafo repetido"
+        if any(una == otra for una, otra in pairwise(etiquetas)):
+            return "versión con un numeral repetido"
+        if not parrafos and any(p.desde > version["desde"] for p in unidad.parrafos):
+            return "intervalo sin texto vigente"
+        return None
+
+    def descartar_sin_fecha(self, linea):
+        if self.actual is None:
+            return
+        sueltos = [p for p in self.actual.parrafos if p.acto == SIN_FECHAR]
+        if sueltos:
+            self.actual.parrafos = [p for p in self.actual.parrafos if p.acto != SIN_FECHAR]
+            self.pendiente(sueltos[0].linea, "texto repetido sin norma que lo incorpore", sueltos[0].texto)
+        self.reabierta = False
+
+    def abrir_cita(self, acto, ambito="unidad"):
+        self.total_citas += 1
+        self.citas.append(Cita(self.total_citas, acto, ambito))
+
+    def pendiente(self, linea, motivo, anotacion):
+        unidad = self.actual.id if self.actual else "encabezado"
+        self.pendientes.append(Pendiente(unidad, linea, motivo, anotacion[:500]))
+
+    def origen(self):
+        for cita in reversed(self.citas):
+            if cita.acto is not None:
+                return cita.acto.desde, cita.acto.id
+        if self.reabierta:
+            return self.base, SIN_FECHAR
+        if self.actual.ultimo_total is not None:
+            return self.actual.ultimo_total.desde, self.actual.ultimo_total.id
+        return self.base, self.acto_base
+
+    def agregar(self, numero, crudo, inicio=0):
+        if self.actual is None:
+            return
+        texto, marcas = g.separar_marcas(self.separar_rectificacion(numero, crudo))
+        cuerpo, abre, cierra = g.separar_comillas(texto)
+        if inicio:
+            cuerpo = g.ARTICULO.sub("", cuerpo)
+
+        if self.anuncio and self.espera is None and abre and not self.citas and g.etiqueta(cuerpo):
+            self.espera, self.anuncio = replace(self.anuncio, ambito="etiqueta"), None
+        if self.espera is not None:
+            cuerpo = self.empezar_sustitucion(cuerpo, abre)
+        elif abre and not self.citas:
+            self.abrir_cita(None)
+
+        if cuerpo:
+            desde, acto = self.origen()
+            cita = self.citas[-1].numero if self.citas else 0
+            self.actual.parrafos.append(Parrafo(cuerpo, desde, acto, marcas=marcas, cita=cita, linea=numero))
+        elif marcas and self.actual.parrafos:
+            self.actual.parrafos[-1].marcas += marcas
+        if cierra and self.citas:
+            self.citas.pop()
+
+    def separar_rectificacion(self, numero, texto):
+        hallazgo = g.RECTIFICACION.search(texto)
+        if hallazgo:
+            self.actual.notas.append(Nota(numero, hallazgo[1], None))
+        return g.ACLARACION_EDITORIAL.sub("", g.RECTIFICACION.sub("", texto)).strip()
+
+    def empezar_sustitucion(self, cuerpo, abre):
+        espera, self.espera = self.espera, None
+        if not espera.anunciado and not abre:
+            self.pendiente(espera.linea, "modificación sin el texto nuevo", espera.anotacion)
+            return cuerpo
+        if not espera.sustituye and self.repite_numeral(cuerpo):
+            espera = replace(espera, ambito="etiqueta", sustituye=True)
+        if espera.sustituye:
+            self.cerrar(espera, g.etiqueta(cuerpo))
+            if espera.ambito == "unidad":
+                self.actual.ultimo_total = espera.acto
+        if espera.ambito == "bloque":
+            self.abrir_cita(espera.acto, "bloque")
+            return cuerpo
+        self.abrir_cita(espera.acto, espera.ambito)
+        nivel = g.NIVEL.match(cuerpo.upper()) if self.actual.clase == "nivel" else None
+        return g.compactar(cuerpo[nivel.start(3):]) if nivel else cuerpo
+
+    def repite_numeral(self, cuerpo):
+        etiqueta = g.etiqueta(cuerpo)
+        comienzo = cuerpo.split()[:5]
+        return etiqueta is not None and any(p.texto.split()[:5] == comienzo for p in self.vivos())
+
+    def leer_anotacion(self, numero, marca, texto):
+        self.anotaciones += 1
+        texto = g.ACLARACION_EDITORIAL.sub("", texto)
+        acto = g.leer_acto(texto, self.vigencias)
+        fallo = g.INCONSTITUCIONAL.search(texto)
+        cambio = g.CAMBIO.match(texto)
+
+        if g.BLOQUE_VIGENTE.match(texto) and acto:
+            self.abrir_bloque_vigente(numero, texto, acto)
+        elif fallo and acto:
+            self.anular(numero, texto, acto, fallo[1])
+        elif cambio is None:
+            self.anotar(numero, marca, texto, acto)
+        elif acto is None:
+            self.pendiente(numero, "cambio sin norma o fecha de publicación legible", texto)
+        elif self.actual is None:
+            self.pendiente(numero, "cambio anotado fuera de un artículo", texto)
+        else:
+            self.cambiar(numero, marca, texto, acto, cambio)
+
+    def abrir_bloque_vigente(self, numero, texto, acto):
+        self.cerrar_unidad(numero)
+        self.cerrar_bloque(g.NIVEL.match(texto), numero, acto)
+        self.actual = Unidad("bloque", "nivel", numero)
+        self.abrir_cita(acto, "bloque")
+        self.cambios.append(Cambio("bloque", numero, "sustituido", acto))
+
+    def anotar(self, numero, marca, texto, acto):
+        if self.actual is not None:
+            self.actual.notas.append(Nota(numero, texto, acto.id if acto else None))
+        if acto and g.ANUNCIA_TEXTO.search(texto):
+            self.anuncio = Espera(acto, "unidad", marca, texto, numero, True)
+        if not g.NOTA.match(texto):
+            self.pendiente(numero, "anotación sin forma reconocida", texto)
+        elif g.CAMBIO_ANUNCIADO.search(texto):
+            self.pendiente(numero, "modificación anunciada sin su texto", texto)
+
+    def cambiar(self, numero, marca, texto, acto, cambio):
+        if not acto.fechado:
+            self.pendiente(numero, "entrada en vigor sin fecha calculable: se cuenta desde el día siguiente a la publicación", texto)
+        verbo = cambio[3].lower()
+        ambito = g.ambito(cambio[1])
+        if g.ARTICULO_COMPLETO.search(texto):
+            ambito = "unidad"
+        anuncia = g.ANUNCIA_TEXTO.search(texto) is not None
+        incorpora = verbo.startswith(("incorpor", "agreg", "adicion", "añad", "anad"))
+        self.cambios.append(Cambio(self.actual.id, numero, verbo, acto))
+        espera = Espera(acto, ambito, marca, texto, numero, not incorpora)
+        resolucion = self.resoluciones.pop((self.actual.id, texto), None)
+        if resolucion:
+            self.aplicar_resolucion(resolucion, acto)
+            return
+
+        if verbo.startswith(("derog", "suprim", "reubic", "declar")):
+            citada = g.ETIQUETA_CITADA.search(cambio[2])
+            self.cerrar(espera, citada[1].lower() if citada else None)
+        elif anuncia:
+            self.espera = espera
+        elif incorpora and ambito == "bloque":
+            self.pendiente(numero, "incorporación de un bloque sin delimitar", texto)
+        elif incorpora:
+            self.fechar(espera, cambio[2])
+        else:
+            self.espera = replace(espera, anunciado=False)
+
+    def aplicar_resolucion(self, resolucion, acto):
+        if resolucion["accion"] != "cerrar":
+            raise ValueError(f"acción de revisión desconocida: {resolucion['accion']}")
+
+        cerrados = [p for p in self.vivos() if p.texto.startswith(resolucion["parrafo"])]
+        if len(cerrados) != 1:
+            raise ValueError(f"la resolución no señala un único párrafo vigente: {resolucion['unidad']}")
+        cerrados[0].hasta, cerrados[0].acto_fin = acto.desde, acto.id
+
+    def vivos(self):
+        return [p for p in self.actual.parrafos if p.hasta is None]
+
+    def tramo(self, espera, etiqueta):
+        vivos = self.vivos()
+        if not vivos:
+            return [], "no queda texto vigente que cambiar"
+        if espera.ambito in {"unidad", "bloque"}:
+            return vivos, None
+        if espera.marca not in vivos[-1].marcas:
+            return [], "el texto anterior no lleva la marca de la anotación"
+        if espera.ambito == "parrafo":
+            return vivos[-1:], None
+        if espera.ambito == "epigrafe":
+            return [p for p in vivos if p.es_sumilla], None
+
+        if etiqueta is None and espera.ambito == "extremo":
+            return vivos[-1:], "extremo: la captura no delimita la parte sustituida"
+        if etiqueta is None:
+            etiqueta = next((g.etiqueta(p.texto) for p in reversed(vivos) if g.etiqueta(p.texto)), None)
+        for posicion in range(len(vivos) - 1, -1, -1):
+            if g.etiqueta(vivos[posicion].texto) == etiqueta:
+                return vivos[posicion:], None
+        return [], f"no hay un texto vigente con la etiqueta {etiqueta}"
+
+    def cerrar(self, espera, etiqueta):
+        dia = espera.acto.desde
+        tramo, motivo = self.tramo(espera, etiqueta)
+        if motivo:
+            self.pendiente(espera.linea, motivo, espera.anotacion)
+        for parrafo in tramo:
+            if parrafo.desde > dia:
+                self.pendiente(espera.linea, "cambio anterior al texto que sustituye", espera.anotacion)
+                return
+            parrafo.hasta, parrafo.acto_fin = dia, espera.acto.id
+
+    def fechar(self, espera, detalle):
+        vivos = self.vivos()
+        if not vivos:
+            self.pendiente(espera.linea, "no queda texto vigente que fechar", espera.anotacion)
+            return
+
+        ultimo = vivos[-1]
+        sueltos = [p for p in vivos if p.acto == SIN_FECHAR]
+        if sueltos and espera.ambito == "unidad":
+            self.cerrar_texto_repetido(espera, sueltos)
+            tramo = sueltos
+        elif espera.ambito in {"unidad", "bloque"}:
+            tramo = vivos
+        elif ultimo.cita:
+            tramo = [p for p in vivos if p.cita == ultimo.cita]
+        else:
+            tramo, motivo = self.tramo(espera, None)
+            if motivo:
+                self.pendiente(espera.linea, motivo, espera.anotacion)
+
+        for parrafo in tramo:
+            parrafo.desde, parrafo.acto = espera.acto.desde, espera.acto.id
+
+    def cerrar_texto_repetido(self, espera, sueltos):
+        for parrafo in self.vivos():
+            if parrafo not in sueltos:
+                parrafo.hasta, parrafo.acto_fin = espera.acto.desde, espera.acto.id
+
+    def anular(self, numero, texto, fallo, norma):
+        if self.actual is None:
+            self.pendiente(numero, "sentencia fuera de un artículo", texto)
+            return
+        anulada = g.identificar_acto(*g.ACTO.search(norma).groups())
+        dia = fallo.desde
+        self.cambios.append(Cambio(self.actual.id, numero, "inconstitucional", fallo))
+        self.actual.notas.append(Nota(numero, texto, fallo.id))
+
+        anulados = [p for p in self.actual.parrafos if p.acto == anulada and p.hasta is None]
+        if not anulados:
+            self.pendiente(numero, "la sentencia no alcanza ningún texto vigente", texto)
+        for parrafo in anulados:
+            parrafo.hasta, parrafo.acto_fin = dia, fallo.id
+        if g.ANUNCIA_TEXTO.search(texto):
+            self.espera = Espera(fallo, "unidad", "", texto, numero, False)
+            return
+
+        restituidos = [p for p in self.actual.parrafos if p.acto_fin == anulada]
+        self.actual.parrafos.extend(
+            replace(p, desde=dia, acto=fallo.id, hasta=None, acto_fin=None, marcas=()) for p in restituidos
+        )
+
+
+def versiones(unidad):
+    fechas = sorted({p.desde for p in unidad.parrafos} | {p.hasta for p in unidad.parrafos if p.hasta})
+    resultado = []
+    for dia in fechas:
+        vigentes = [p for p in unidad.parrafos if p.desde <= dia and (p.hasta is None or p.hasta > dia)]
+        actos = sorted({p.acto for p in unidad.parrafos if p.desde == dia} | {p.acto_fin for p in unidad.parrafos if p.hasta == dia})
+        texto = "\n\n".join(p.texto for p in vigentes if not p.es_sumilla)
+        sumilla = next((p.texto for p in vigentes if p.es_sumilla), unidad.sumilla)
+        if resultado and (resultado[-1]["texto"], resultado[-1]["sumilla"]) == (texto, sumilla):
+            continue
+        resultado.append({"desde": dia, "actos": actos, "sumilla": sumilla, "texto": texto})
+    return resultado

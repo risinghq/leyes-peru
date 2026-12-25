@@ -1,0 +1,28 @@
+{
+  "fecha": "2017-05-04",
+  "organo": "Pleno del Congreso",
+  "sesion": "SLO-2016-9",
+  "etapa": "segunda votación",
+  "texto": "Ley de reforma del literal f del inciso 24 del artículo 2 de la Constitución Política del Perú",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2017/sesi%C3%B3n_9_-_slo_2016_(4-5-2017).pdf#page=58",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 94,
+      "contra": 13,
+      "abstencion": 6,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2017/sesi%C3%B3n_9_-_slo_2016_(4-5-2017).pdf#page=58"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2017/sesi%C3%B3n_9_-_slo_2016_(4-5-2017).pdf#page=58",
+    "localizador": "Lista impresa tras el anuncio del resultado",
+    "metodo": "texto del Diario",
+    "recuento": {
+      "favor": 94,
+      "contra": 13,
+      "abstencion": 6
+    }
+  }
+}

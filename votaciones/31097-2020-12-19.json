@@ -1,0 +1,29 @@
+{
+  "fecha": "2020-12-19",
+  "organo": "Pleno del Congreso",
+  "sesion": "SLO-2020-32",
+  "etapa": "segunda votación",
+  "texto": "Ley de reforma del artículo 16 de la Constitución Política del Perú con el fin de fortalecer el sector de educación",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2020/sesi%C3%B3n_32_-_slo_2020_(19-12-2020).pdf#page=102",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 94,
+      "contra": 6,
+      "abstencion": 15,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2020/sesi%C3%B3n_32_-_slo_2020_(19-12-2020).pdf#page=102"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2020/sesi%C3%B3n_32_-_slo_2020_(19-12-2020).pdf#page=102",
+    "localizador": "Llamado nominal previo al anuncio del resultado",
+    "metodo": "llamado oral transcrito en el Diario",
+    "recuento": {
+      "favor": 94,
+      "contra": 6,
+      "abstencion": 15
+    },
+    "nota": "El voto de Valer Collado se toma de su propia respuesta, porque el relator no la repite."
+  }
+}

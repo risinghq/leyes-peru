@@ -1,0 +1,28 @@
+{
+  "fecha": "2004-11-11",
+  "organo": "Pleno del Congreso",
+  "sesion": "PLO-2004-20C",
+  "etapa": "segunda votación",
+  "texto": "Ley de reforma de los artículos 74 y 107 de la Constitución Política del Perú",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2004/sesi%C3%B3n_20c_-_plo_2004_(11-11-2004).pdf#page=45",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 94,
+      "contra": 8,
+      "abstencion": 3,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2004/sesi%C3%B3n_20c_-_plo_2004_(11-11-2004).pdf#page=45"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2004/sesi%C3%B3n_20c_-_plo_2004_(11-11-2004).pdf#page=45",
+    "localizador": "Lista impresa tras el anuncio del resultado",
+    "metodo": "texto del Diario",
+    "recuento": {
+      "favor": 94,
+      "contra": 8,
+      "abstencion": 3
+    }
+  }
+}

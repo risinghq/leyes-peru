@@ -1,0 +1,187 @@
+[
+  {
+    "cotejo": "original:pdba-per93",
+    "unidad": "31",
+    "detalle": "El texto de Georgetown añade la frase sobre la neutralidad estatal que incorporó la Ley 28480 en 2005.",
+    "resolucion": "Se conserva el texto del SPIJ para 1993. La frase entra el 2005-03-31 con la Ley 28480."
+  },
+  {
+    "cotejo": "original:pdba-per93",
+    "unidad": "42",
+    "detalle": "El texto de Georgetown une al artículo el encabezado del Título II.",
+    "resolucion": "Diferencia de composición. Se conserva el SPIJ."
+  },
+  {
+    "cotejo": "original:pdba-per93",
+    "unidad": "92",
+    "detalle": "El texto de Georgetown omite el segundo y el tercer párrafo.",
+    "resolucion": "Se conserva el SPIJ. Las ediciones del Congreso contienen esos párrafos."
+  },
+  {
+    "cotejo": "original:pdba-per93",
+    "unidad": "158",
+    "detalle": "El SPIJ imprime una preposición «del» que Georgetown omite.",
+    "resolucion": "Se conserva el SPIJ."
+  },
+  {
+    "cotejo": "original:pdba-per93",
+    "unidad": "200",
+    "detalle": "El texto de Georgetown repite una frase del inciso 2.",
+    "resolucion": "Se conserva el SPIJ."
+  },
+  {
+    "cotejo": "ley:ley-28480",
+    "unidad": "34",
+    "detalle": "La ley publicada imprime «caros de elección popular». El texto consolidado del SPIJ y las ediciones del Congreso dicen «cargos».",
+    "resolucion": "Se conserva «cargos», según el SPIJ y el Congreso. La errata queda en la captura de la ley."
+  },
+  {
+    "cotejo": "ley:ley-30650",
+    "unidad": "41",
+    "detalle": "La captura de la ley une dos palabras y dice «El plazode prescripción».",
+    "resolucion": "Error de composición de la captura. Se conserva el texto consolidado."
+  },
+  {
+    "cotejo": "edicion:2026-05@2026-04-11",
+    "unidad": "39",
+    "detalle": "La edición de 2026 nombra a la Junta Nacional de Justicia antes de que rija la Ley 31988. El SPIJ mantiene «Consejo Nacional de la Magistratura» hasta esa fecha.",
+    "resolucion": "Se conserva el SPIJ. La Ley 30904 creó la Junta y no modificó la redacción del artículo 39."
+  },
+  {
+    "unidad": "ley-31507",
+    "detalle": "La página del Congreso fecha la publicación el 23 de julio de 2022. El apéndice de la Constitución y el SPIJ dicen 3 de julio de 2022.",
+    "resolucion": "Se conserva el 2022-07-03.",
+    "fuentes": [
+      "https://www3.congreso.gob.pe/diariodebates/leyesrefconstit/ley31507",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/Constitucion-web_2026.pdf#page=172",
+      "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682678"
+    ]
+  },
+  {
+    "unidad": "ley-27680",
+    "detalle": "La página del Congreso fecha la publicación el 07/03/2022. El apéndice y el SPIJ dicen 7 de marzo de 2002.",
+    "resolucion": "Se conserva el 2002-03-07.",
+    "fuentes": [
+      "https://www3.congreso.gob.pe/diariodebates/leyesrefconstit/ley27680",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/Constitucion-web_2026.pdf#page=172",
+      "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682678"
+    ]
+  },
+  {
+    "unidad": "ley-31414",
+    "detalle": "La página y la tabla del Congreso citan la sesión 24A, del 13 de enero de 2022, como primera votación. El Diario de los Debates de la sesión 27B registra la primera votación el 23 de abril de 2021. El 13 de enero de 2022 el Pleno acordó continuar el trámite.",
+    "resolucion": "Se conserva la fecha del Diario, 2021-04-23.",
+    "fuentes": [
+      "https://www3.congreso.gob.pe/diariodebates/leyesrefconstit/ley31414",
+      "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/consolidado_cambios-a-la-constitucion-de-1993_%5Bfinal%5D.pdf"
+    ]
+  },
+  {
+    "unidad": "ley-31042",
+    "detalle": "La edición de 2026 imprime «31043» en un punto del apéndice. La tabla imprime el proyecto 2772 donde el Diario dice 2472, y la página intercambia los rótulos de sus dos sesiones.",
+    "resolucion": "Se conservan el número 31042, el proyecto 2472 y las fechas del Diario.",
+    "fuentes": [
+      "https://www3.congreso.gob.pe/diariodebates/leyesrefconstit/ley31042",
+      "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/consolidado_cambios-a-la-constitucion-de-1993_%5Bfinal%5D.pdf",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/Constitucion-web_2026.pdf#page=172"
+    ]
+  },
+  {
+    "unidad": "ley-26470",
+    "detalle": "El título de la página del Congreso describe otro proyecto.",
+    "resolucion": "Se conserva el título de la ley publicada.",
+    "fuentes": [
+      "https://www3.congreso.gob.pe/diariodebates/leyesrefconstit/ley26470",
+      "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682678"
+    ]
+  },
+  {
+    "unidad": "ley-26472",
+    "detalle": "El título de la página del Congreso describe otro proyecto.",
+    "resolucion": "Se conserva el título de la ley publicada.",
+    "fuentes": [
+      "https://www3.congreso.gob.pe/diariodebates/leyesrefconstit/ley26472",
+      "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682678"
+    ]
+  },
+  {
+    "unidad": "ley-31878",
+    "detalle": "La tabla del Congreso cita el inciso 8 del artículo 2, el SPIJ el inciso 4, y el apéndice solo el artículo 14-A.",
+    "resolucion": "Se conserva el SPIJ, que transcribe el inciso 4 modificado.",
+    "fuentes": [
+      "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/consolidado_cambios-a-la-constitucion-de-1993_%5Bfinal%5D.pdf",
+      "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682678",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/Constitucion-web_2026.pdf#page=172"
+    ]
+  },
+  {
+    "unidad": "ley-31988",
+    "detalle": "La tabla del Congreso resume la reforma como «Artículo 90, inciso 5» e imprime el proyecto 2023 donde el Diario dice 2053.",
+    "resolucion": "Se conservan los artículos de la publicación oficial y el proyecto 2053.",
+    "fuentes": [
+      "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/consolidado_cambios-a-la-constitucion-de-1993_%5Bfinal%5D.pdf",
+      "https://busquedas.elperuano.pe/dispositivo/NL/2272076-2"
+    ]
+  },
+  {
+    "unidad": "ley-31988",
+    "detalle": "El portal del Congreso fecha las primeras votaciones de 2023 el 9 de junio. Los registros de votación dicen 8 de junio.",
+    "resolucion": "Se conserva la fecha de los registros, 2023-06-08.",
+    "fuentes": [
+      "https://wb2server.congreso.gob.pe/spley-portal/#/expediente/2021/3744",
+      "https://www3.congreso.gob.pe/diariodebates/leyesrefconstit/ley31988"
+    ]
+  },
+  {
+    "unidad": "ley-30558",
+    "detalle": "El rótulo de un enlace de la página del Congreso dice 30588.",
+    "resolucion": "Se conserva 30558, el número de la ley enlazada.",
+    "fuentes": [
+      "https://www3.congreso.gob.pe/diariodebates/leyesrefconstit/ley30558"
+    ]
+  },
+  {
+    "unidad": "ley-28389",
+    "detalle": "Un enlace de la página del Congreso lleva a un documento de 2014.",
+    "resolucion": "No se usa ese documento como fuente.",
+    "fuentes": [
+      "https://www3.congreso.gob.pe/diariodebates/leyesrefconstit/ley28389"
+    ]
+  },
+  {
+    "unidad": "ley-30305",
+    "detalle": "El Diario de los Debates del 5 de marzo de 2015 imprime «191, 194 y 230». La ley modifica el artículo 203.",
+    "resolucion": "Se conserva el artículo 203 de la ley publicada.",
+    "fuentes": [
+      "https://www3.congreso.gob.pe/diariodebates/leyesrefconstit/ley30305",
+      "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682678"
+    ]
+  },
+  {
+    "unidad": "expediente-00019-2021-pi-tc",
+    "detalle": "El apéndice fecha la sentencia el 11 de noviembre de 2021, día de su expedición. La publicación oficial es del 26 de noviembre.",
+    "resolucion": "Los efectos se cuentan desde el día siguiente a la publicación, 2021-11-27.",
+    "fuentes": [
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/Constitucion-web_2026.pdf#page=172",
+      "https://www.tc.gob.pe/jurisprudencia/2021/00019-2021-AI.pdf"
+    ]
+  },
+  {
+    "unidad": "87",
+    "detalle": "El SPIJ rotula el cambio de la Ley 31988 como «Párrafo» y transcribe el artículo completo.",
+    "resolucion": "Se registra la sustitución del artículo, como en la publicación oficial.",
+    "fuentes": [
+      "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682678",
+      "https://busquedas.elperuano.pe/dispositivo/NL/2272076-2"
+    ]
+  },
+  {
+    "unidad": "89",
+    "detalle": "El SPIJ rotula el cambio de la Ley 32189 como «Párrafo tercero» y transcribe el artículo completo.",
+    "resolucion": "Se registra la sustitución del artículo, como en la publicación oficial.",
+    "fuentes": [
+      "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682678",
+      "https://busquedas.elperuano.pe/dispositivo/NL/2352508-2"
+    ]
+  }
+]

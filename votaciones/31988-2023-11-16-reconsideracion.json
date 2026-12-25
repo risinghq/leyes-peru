@@ -1,0 +1,42 @@
+{
+  "fecha": "2023-11-16",
+  "organo": "Pleno del Congreso",
+  "sesion": "PLO-2023-27",
+  "etapa": "reconsideración",
+  "texto": "Reconsideración de la primera votación",
+  "resultado": "rechazado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/plo-2023-27.pdf#page=57",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 32,
+      "contra": 69,
+      "abstencion": 3,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/plo-2023-27.pdf#page=57"
+    },
+    {
+      "alcance": "Totales impresos en el reporte digital",
+      "favor": 32,
+      "contra": 69,
+      "abstencion": 3,
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM4OTU1/pdf#page=2"
+    }
+  ],
+  "brecha": "El reporte digital publicado no es legible nombre por nombre; solo se registran los totales.",
+  "constancias": {
+    "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM4OTU1/pdf#page=2",
+    "localizador": "Al pie del reporte digital",
+    "contra": [
+      "Tudela",
+      "Salhuana",
+      "Alegría",
+      "Flores Ruiz",
+      "Alva Rojas",
+      "Limachi",
+      "Zeta",
+      "Alcarraz",
+      "Calle Lobatón",
+      "Alva Prieto"
+    ]
+  }
+}

@@ -1,0 +1,316 @@
+import json
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+CAPTURA = "H682678"
+CAPTURA_PENAL = "H682692"
+EPIGRAFE = '"Artículo 108-B.- Feminicidio'
+ATRIBUCION = f"Ley N° 30819, publicada el\u00a013 julio 2018, cuyo texto es el siguiente:\n\n\u00a0 \u00a0 \u00a0\u00a0{EPIGRAFE}"
+RONDA = "votaciones/31988-2023-06-08"
+EXPEDIENTE = """PROYECTO DE LEY N° 06505/2023-CR
+SEGUIMIENTOS
+FECHA\tESTADO\tDETALLE
+13/05/2025\tPUBLICADA EN EL DIARIO OFICIAL EL PERUANO\tLEY N° 32331
+DOCUMENTACIÓN ANEXA
+"""
+PARRAFO = "La forma del matrimonio y las causas de separación y de disolución son reguladas por la ley."
+ANOTACION = """{parrafo}(*)
+
+(*) Párrafo segundo modificado por el Artículo Único de la Ley Nº 99999, publicada el 10 enero 2030, cuyo texto es el siguiente:
+
+
+     "La forma del matrimonio se regula por la ley."
+"""
+ARTICULO_5 = (
+    "Artículo 5.- La unión estable de un varón y una mujer, libres de impedimento matrimonial, que forman un hogar de hecho, "
+    "da lugar a una comunidad de bienes sujeta al régimen de la sociedad de gananciales en cuanto sea aplicable."
+)
+ANOTACION_SIN_CAMBIO = f"""{ARTICULO_5}(*)
+
+(*) Artículo modificado por el Artículo Único de la Ley Nº 99999, publicada el 10 enero 2030, cuyo texto es el siguiente:
+
+     "{ARTICULO_5}"
+"""
+CAPITULO_SIGUIENTE = "\nCAPITULO XII\n"
+CAPITULO_VIGENTE = f"""
+(2) CAPÍTULO XI VIGENTE de conformidad con el Artículo Único de la Ley Nº 99999, publicada el 10 enero 2030, cuyo texto es el siguiente:
+
+“CAPÍTULO XI
+
+DE LA DEFENSORÍA DEL PUEBLO
+
+     Artículo 161.- La Defensoría del Pueblo es autónoma.
+
+     Artículo 162.- La Defensoría del Pueblo supervisa a la administración.”
+{CAPITULO_SIGUIENTE}"""
+
+
+def ejecutar(raiz, *argumentos):
+    return subprocess.run([sys.executable, *argumentos], cwd=raiz, capture_output=True, text=True, check=False)
+
+
+def consulta(*argumentos, raiz=ROOT):
+    return ejecutar(raiz, "-m", "leyes", *argumentos)
+
+
+def git(repositorio, *argumentos):
+    return subprocess.run(
+        ["git", "-C", repositorio, *argumentos], capture_output=True, text=True, check=True
+    ).stdout
+
+
+class ConDirectorio(unittest.TestCase):
+    def setUp(self):
+        temporal = tempfile.TemporaryDirectory()
+        self.addCleanup(temporal.cleanup)
+        self.directorio = Path(temporal.name)
+
+
+class ConCopia(ConDirectorio):
+    def setUp(self):
+        super().setUp()
+        self.copia = self.directorio / "copia"
+        ignorados = shutil.ignore_patterns(".git", "__pycache__")
+        shutil.copytree(ROOT, self.copia, ignore=ignorados)
+
+    def leer(self, archivo):
+        return json.loads((self.copia / archivo).read_text(encoding="utf-8"))
+
+    def escribir(self, archivo, datos):
+        (self.copia / archivo).write_text(json.dumps(datos, ensure_ascii=False), encoding="utf-8")
+
+
+class HistoriaTest(ConDirectorio):
+    def exportar(self, nombre):
+        resultado = consulta("historia", str(self.directorio / nombre))
+        self.assertEqual(resultado.returncode, 0, resultado.stderr)
+        return resultado.stdout.split("\t")[1]
+
+    def test_dos_exportaciones_son_identicas(self):
+        self.assertEqual(self.exportar("una"), self.exportar("otra"))
+
+    def test_blame_lleva_a_la_evidencia_de_la_ley(self):
+        self.exportar("historia")
+        repositorio = str(self.directorio / "historia")
+
+        lineas = git(repositorio, "blame", "--line-porcelain", "constitucion/articulos/89.md").splitlines()
+        indice = next(i for i, linea in enumerate(lineas) if linea.startswith("\t") and "Pueblo Afroperuano" in linea)
+        inicio = max(i for i, linea in enumerate(lineas[:indice]) if linea.startswith("\t"))
+        mensaje = git(repositorio, "show", "--no-patch", "--format=%B", lineas[inicio + 1].split()[0])
+
+        self.assertIn("Norma: ley-32189\n", mensaje)
+        self.assertIn("Publicacion: 2024-12-11\n", mensaje)
+        self.assertIn("Votacion: 32189-2024-11-20 · segunda votación · aprobado\n", mensaje)
+        self.assertIn(f"Captura: {CAPTURA} sha256:", mensaje)
+
+    def test_no_escribe_sobre_un_destino_con_archivos(self):
+        (self.directorio / "propio.txt").write_text("ajeno", encoding="utf-8")
+        resultado = consulta("historia", str(self.directorio))
+
+        self.assertEqual(resultado.returncode, 1)
+        self.assertIn("el destino no está vacío", resultado.stderr)
+
+
+class IngestaTest(ConDirectorio):
+    def ingerir(self, *cambios, identificador=CAPTURA):
+        contenido = (ROOT / f"fuentes/spij/{identificador}.txt").read_text(encoding="utf-8")
+        for original, cambiado in cambios:
+            self.assertIn(original, contenido)
+            contenido = contenido.replace(original, cambiado, 1)
+        captura = self.directorio / "captura.txt"
+        captura.write_text(contenido, encoding="utf-8")
+        return captura
+
+    def test_una_captura_sin_cambios_no_propone_nada(self):
+        resultado = consulta("ingerir", CAPTURA, str(self.ingerir()))
+
+        self.assertEqual(resultado.returncode, 0, resultado.stderr)
+        self.assertIn("Cambios de rutina: 0. Por revisar: 0.", resultado.stdout)
+
+    def test_una_reforma_posterior_es_rutinaria_y_exige_registrar_la_ley(self):
+        captura = str(self.ingerir((PARRAFO, ANOTACION.format(parrafo=PARRAFO))))
+        propuesta = consulta("ingerir", CAPTURA, captura)
+        aplicada = consulta("ingerir", CAPTURA, captura, "--aplicar")
+
+        self.assertEqual(propuesta.returncode, 0, propuesta.stderr)
+        self.assertIn("Cambios de rutina: 1. Por revisar: 0.", propuesta.stdout)
+        self.assertIn("rutina\t4\t2030-01-11\tversión nueva", propuesta.stdout)
+        self.assertEqual(aplicada.returncode, 1)
+        self.assertIn("registre primero en catalogo/actos.json: ley-99999", aplicada.stderr)
+
+    def test_la_anotacion_de_otro_articulo_sin_version_nueva_necesita_revision(self):
+        reforma = (PARRAFO, ANOTACION.format(parrafo=PARRAFO))
+        captura = str(self.ingerir(reforma, (ARTICULO_5, ANOTACION_SIN_CAMBIO)))
+        propuesta = consulta("ingerir", CAPTURA, captura)
+        aplicada = consulta("ingerir", CAPTURA, captura, "--aplicar")
+
+        self.assertIn("Cambios de rutina: 1. Por revisar: 1.", propuesta.stdout)
+        self.assertIn("rutina\t4\t2030-01-11\tversión nueva", propuesta.stdout)
+        self.assertRegex(propuesta.stdout, "revisar\t5\t[^\t]*\tanotación sin versión nueva: ley-99999, 2030-01-10")
+        self.assertEqual(aplicada.returncode, 1)
+        self.assertIn("1 cambios necesitan revisión", aplicada.stderr)
+
+    def test_la_anotacion_de_un_capitulo_es_rutinaria_si_sus_articulos_tienen_version_nueva(self):
+        propuesta = consulta("ingerir", CAPTURA, str(self.ingerir((CAPITULO_SIGUIENTE, CAPITULO_VIGENTE))))
+
+        self.assertIn("Cambios de rutina: 3. Por revisar: 0.", propuesta.stdout)
+        self.assertIn("rutina\t161\t2030-01-11\tversión nueva", propuesta.stdout)
+        self.assertIn("rutina\t162\t2030-01-11\tversión nueva", propuesta.stdout)
+
+    def test_un_cambio_en_el_texto_ya_registrado_necesita_revision(self):
+        captura = str(self.ingerir((PARRAFO, PARRAFO.replace("matrimonio", "concubinato"))))
+        propuesta = consulta("ingerir", CAPTURA, captura)
+        aplicada = consulta("ingerir", CAPTURA, captura, "--aplicar")
+
+        self.assertIn("revisar\t4\t1993-12-31\ttexto ya registrado que cambia", propuesta.stdout)
+        self.assertEqual(aplicada.returncode, 1)
+        self.assertIn("1 cambios necesitan revisión", aplicada.stderr)
+
+    def test_un_cambio_de_epigrafe_o_de_atribucion_necesita_revision(self):
+        for caso, original, cambiado, aviso in [
+            ("epígrafe", EPIGRAFE, EPIGRAFE + " alterado", "sumilla ya registrada que cambia"),
+            ("atribución", ATRIBUCION, ATRIBUCION.replace("30819", "30818"), "acto ya registrado que cambia"),
+        ]:
+            with self.subTest(caso):
+                captura = str(self.ingerir((original, cambiado), identificador=CAPTURA_PENAL))
+                propuesta = consulta("ingerir", CAPTURA_PENAL, captura)
+                aplicada = consulta("ingerir", CAPTURA_PENAL, captura, "--aplicar")
+
+                self.assertRegex(propuesta.stdout, f"revisar\t108-B\t[^\t]+\t{aviso}")
+                self.assertEqual(aplicada.returncode, 1)
+                self.assertIn("necesitan revisión", aplicada.stderr)
+
+
+class ExpedientesTest(ConCopia):
+    def test_la_pagina_de_un_acumulado_conserva_el_expediente_registrado(self):
+        anterior = self.leer("catalogo/expedientes.json")["ley-32331"]
+        paginas = self.directorio / "paginas"
+        paginas.mkdir()
+        (paginas / "06505.txt").write_text(EXPEDIENTE, encoding="utf-8")
+
+        resultado = ejecutar(self.copia, "herramientas/importar-expedientes.py", str(paginas))
+
+        self.assertEqual(resultado.returncode, 0, resultado.stderr)
+        self.assertEqual(self.leer("catalogo/expedientes.json")["ley-32331"], anterior)
+
+
+class CodigosTest(unittest.TestCase):
+    def test_la_clausula_de_vigencia_de_la_ley_fija_la_fecha(self):
+        for norma, articulo, entrada in [
+            ("pe-codigo-penal-dl-635", "307-A", "2012-03-15\tdecreto-legislativo-1102"),
+            ("pe-codigo-procesal-penal-dl-957", "248", "2017-03-30\tdecreto-legislativo-1301"),
+        ]:
+            with self.subTest(norma=norma, articulo=articulo):
+                resultado = consulta("historial", articulo, "--norma", norma)
+                self.assertEqual(resultado.returncode, 0, resultado.stderr)
+                self.assertIn(entrada, resultado.stdout)
+
+    def test_la_consulta_advierte_las_anotaciones_sin_resolver(self):
+        resultado = consulta("ver", "36", "--norma", "pe-codigo-penal-dl-635")
+
+        self.assertEqual(resultado.returncode, 0, resultado.stderr)
+        self.assertIn("Artículo 36", resultado.stdout)
+        self.assertIn("entrada en vigor sin fecha calculable", resultado.stderr)
+
+    def test_diferencia_entre_dos_fechas(self):
+        resultado = consulta("diferencia", "89", "2024-12-11", "2024-12-12")
+
+        self.assertEqual(resultado.returncode, 0, resultado.stderr)
+        self.assertIn("-El Estado respeta la identidad cultural de las Comunidades Campesinas y Nativas.", resultado.stdout)
+        self.assertIn("+El Estado respeta la identidad cultural de las Comunidades Campesinas, Nativas y del Pueblo Afroperuano.", resultado.stdout)
+
+
+class OpcionesTest(unittest.TestCase):
+    def test_rechaza_las_opciones_que_no_tendrian_efecto(self):
+        codigo = ("--norma", "pe-codigo-penal-dl-635", "--edicion", "2026-05")
+        for argumentos in [
+            ("ver", "1", *codigo),
+            ("buscar", "pena", *codigo),
+            ("ingerir", CAPTURA, f"fuentes/spij/{CAPTURA}.txt", "--revisado"),
+        ]:
+            with self.subTest(argumentos[0]):
+                self.assertNotEqual(consulta(*argumentos).returncode, 0)
+
+
+class EstadoTest(ConCopia):
+    def test_un_codigo_verificado_no_lleva_el_aviso_de_texto_sin_verificar(self):
+        instrumentos = self.leer("catalogo/instrumentos.json")
+        instrumentos["pe-codigo-penal-dl-635"]["estado"] = "verificado"
+        self.escribir("catalogo/instrumentos.json", instrumentos)
+
+        resultado = consulta("ver", "1", "--norma", "pe-codigo-penal-dl-635", raiz=self.copia)
+
+        self.assertEqual(resultado.returncode, 0, resultado.stderr)
+        self.assertNotIn("no verificado", resultado.stdout + resultado.stderr)
+
+
+class VotosTest(ConCopia):
+    def test_la_constancia_por_apellido_reemplaza_el_voto_de_la_lista(self):
+        registro = self.leer(f"{RONDA}.json")
+        registro["constancias"]["favor"].append("Persona Ausente")
+        registro["constancias"]["contra"].append("Aguinaga Recuenco")
+        self.escribir(f"{RONDA}.json", registro)
+
+        resultado = consulta("check", raiz=self.copia)
+
+        self.assertEqual(resultado.returncode, 0, resultado.stderr)
+
+    def registrar_lista_incompleta(self, **anunciado):
+        registro = self.leer(f"{RONDA}.json")
+        registro["resultado"] = "aprobado"
+        registro["nominal"]["diferencia"] = "A la lista le falta un voto a favor."
+        registro["recuentos"].append({"alcance": "Resultado final", "fuente": registro["fuente"]} | anunciado)
+        self.escribir(f"{RONDA}.json", registro)
+
+    def test_el_recuento_que_rige_decide_y_la_lista_incompleta_se_conserva(self):
+        self.registrar_lista_incompleta(favor=87, contra=35, abstencion=2, rige=True)
+
+        revision = consulta("check", raiz=self.copia)
+        votacion = consulta("votacion", Path(RONDA).name, raiz=self.copia)
+
+        self.assertEqual(revision.returncode, 0, revision.stderr)
+        self.assertIn("Resultado final · favor 87, contra 35, abstencion 2 · rige", votacion.stdout)
+        self.assertRegex(votacion.stdout, "Registro nominal transcrito .* favor 84, contra 32, abstencion 3\n")
+
+    def test_un_recuento_que_contradice_la_lista_no_puede_regir(self):
+        self.registrar_lista_incompleta(favor=90, contra=30, abstencion=4, rige=True)
+
+        resultado = consulta("check", raiz=self.copia)
+
+        self.assertEqual(resultado.returncode, 1)
+        self.assertIn("no completa la lista nominal y sus constancias: 31988-2023-06-08", resultado.stderr)
+
+    def test_una_ronda_sin_numero_legal_registrado_se_nombra(self):
+        nueva = RONDA.replace("2023-06-08", "2026-08-01")
+        self.escribir(f"{nueva}.json", self.leer(f"{RONDA}.json") | {"fecha": "2026-08-01"})
+        shutil.copy(self.copia / f"{RONDA}.csv", self.copia / f"{nueva}.csv")
+
+        resultado = consulta("check", raiz=self.copia)
+
+        self.assertEqual(resultado.returncode, 1)
+        self.assertIn("Error: número legal de miembros sin registrar para la votación 31988-2026-08-01", resultado.stderr)
+
+
+class ProcedimientoTest(unittest.TestCase):
+    def test_una_reforma_frustrada_conserva_su_votacion_y_su_resultado(self):
+        resultado = consulta("proyecto", "02662")
+
+        self.assertEqual(resultado.returncode, 0, resultado.stderr)
+        self.assertIn("favor 69, contra 35", resultado.stdout)
+
+    def test_los_votos_de_un_congresista_abarcan_varias_votaciones(self):
+        resultado = consulta("votaciones", "--congresista", "Limachi")
+
+        self.assertEqual(resultado.returncode, 0, resultado.stderr)
+        self.assertGreater(len(resultado.stdout.splitlines()), 1)
+        self.assertIn("31988-2024-03-06", resultado.stdout)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,37 @@
+{
+  "fecha": "2005-09-15",
+  "organo": "Pleno del Congreso",
+  "sesion": "PLO-2005-9",
+  "etapa": "segunda votación",
+  "texto": "Ley de reforma de los artículos 91, 191 y 194 de la Constitución Política del Perú",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2005/sesi%C3%B3n_9_-_plo_2005_(15-9-2005).pdf#page=58",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 82,
+      "contra": 3,
+      "abstencion": 2,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2005/sesi%C3%B3n_9_-_plo_2005_(15-9-2005).pdf#page=58"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2005/sesi%C3%B3n_9_-_plo_2005_(15-9-2005).pdf#page=58",
+    "localizador": "Lista impresa tras el anuncio del resultado",
+    "metodo": "texto del Diario",
+    "recuento": {
+      "favor": 82,
+      "contra": 3,
+      "abstencion": 2
+    }
+  },
+  "constancias": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2005/sesi%C3%B3n_9_-_plo_2005_(15-9-2005).pdf#page=58",
+    "localizador": "Anuncio del resultado y constancia escrita al pie de la votación",
+    "favor": [
+      "Chávez Sibina",
+      "Cabanillas Bustamante",
+      "Chávez Trujillo"
+    ]
+  }
+}

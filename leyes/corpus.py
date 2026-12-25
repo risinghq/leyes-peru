@@ -1,0 +1,32 @@
+import json
+from functools import cache
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+@cache
+def leer_json(ruta):
+    return json.loads((ROOT / ruta).read_text(encoding="utf-8"))
+
+
+def registros(directorio):
+    return {ruta.stem: leer_json(ruta.relative_to(ROOT)) for ruta in sorted((ROOT / directorio).glob("*.json"))}
+
+
+def exigir_https(url):
+    if not url.startswith("https://"):
+        raise ValueError(f"fuente sin URL HTTPS: {url}")
+    return url
+
+
+def a_json(objeto):
+    return json.dumps(objeto, ensure_ascii=False, indent=2) + "\n"
+
+
+def coincidencias(consulta, textos):
+    aguja = consulta.casefold()
+    for clave, cuerpo in textos:
+        for linea in cuerpo.splitlines():
+            if aguja in linea.casefold():
+                yield clave, linea

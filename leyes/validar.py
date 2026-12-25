@@ -1,0 +1,50 @@
+from leyes import (
+    constitucion,
+    cotejo,
+    ediciones,
+    expedientes,
+    fuentes,
+    inventario,
+    normas,
+    proyectos,
+    reformas,
+    votaciones,
+)
+
+
+def del_texto():
+    yield f"Fuentes archivadas con su sha256. Capturas: {fuentes.revisar()}."
+    for clave, articulos in ediciones.revisar():
+        yield f"Edición {clave}. Artículos: {articulos}."
+    yield f"Compilaciones fundacionales. Normas: {normas.revisar_compilaciones()}."
+
+    unidades, versiones = constitucion.revisar()
+    yield f"Constitución reproducida desde la captura. Unidades: {unidades}. Versiones: {versiones}."
+    for clave in normas.codigos():
+        yield f"{clave} reproducida desde la captura. Artículos: {normas.revisar_codigo(clave)}."
+
+
+def del_cotejo():
+    recuento, registradas = cotejo.revisar()
+    for grupo in ("ley", "edicion", "original"):
+        pares = [par for clave, par in recuento.items() if clave.startswith(f"{grupo}:")]
+        iguales, total = (sum(columna) for columna in zip(*pares))
+        yield f"Cotejo de la Constitución, {grupo}. Coinciden: {iguales} de {total}."
+    yield f"Diferencias del cotejo registradas: {registradas}. De metadatos: {len(cotejo.metadatos())}."
+
+
+def del_procedimiento():
+    rondas, listas, votos = votaciones.revisar(reformas.leyes_ordinarias())
+    yield f"Votaciones: {rondas}. Con lista nominal: {listas}. Votos individuales: {votos}."
+    yield f"Reformas constitucionales con proyecto y votación: {reformas.revisar()}."
+    for periodo, camara, total in proyectos.revisar_registros():
+        yield f"Registro de proyectos {periodo}, {camara}. Expedientes: {total}."
+    yield f"Reformas constitucionales frustradas: {proyectos.revisar_fichas(votaciones.catalogo())}."
+    yield f"Leyes que modifican códigos, con expediente: {expedientes.revisar()}."
+    yield f"Inventario nacional. Normas: {inventario.revisar()}."
+
+
+def revisar():
+    for parte in (del_texto, del_cotejo, del_procedimiento):
+        yield from parte()
+    yield "Corpus válido."

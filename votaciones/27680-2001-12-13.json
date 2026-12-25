@@ -1,0 +1,29 @@
+{
+  "fecha": "2001-12-13",
+  "organo": "Pleno del Congreso",
+  "sesion": "PLO-2001-36A",
+  "etapa": "primera votación",
+  "texto": "Ley de reforma constitucional del Capítulo XIV del Título IV, sobre descentralización",
+  "resultado": "aprobado",
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2002/sesion_36a_-_plo_2001_(13-12-2001).pdf#page=159",
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado y consignado en el Diario de los Debates",
+      "favor": 91,
+      "contra": 0,
+      "abstencion": 9,
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2002/sesion_36a_-_plo_2001_(13-12-2001).pdf#page=159"
+    }
+  ],
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2002/sesion_36a_-_plo_2001_(13-12-2001).pdf#page=159",
+    "localizador": "Lista impresa tras el anuncio del resultado",
+    "metodo": "texto del Diario",
+    "recuento": {
+      "favor": 91,
+      "contra": 0,
+      "abstencion": 8
+    },
+    "diferencia": "La lista nominal suma 91, 0 y 8; el Diario anuncia 91, 0 y 9."
+  }
+}
