@@ -5189,6 +5189,31 @@
       }
     ]
   },
+  "ley-29867": {
+    "proyecto": "00289/2011-CR",
+    "acumulados": ["00553/2011-CR", "00654/2011-CR"],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00289",
+    "seguimientos": [
+      {
+        "fecha": "2012-04-19",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó en primera votación y exoneró de segunda votación el texto sustitutorio de los Proyectos 00289/2011-CR (tipifica la posesión de armas, municiones, explosivos y teléfonos en establecimientos penitenciarios), 00553/2011-CR (incorpora los artículos 374, 374-A y 374-B al Código Penal) y 00654/2011-CR (criminaliza la destrucción e inutilización de bloqueadores telefónicos y la vulneración de sistemas de seguridad penitenciarios). El Diario de los Debates identifica los tres números y sufijos; el expediente oficial registra los títulos de cada proyecto.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29867-TDD.pdf#page=2"
+      },
+      {
+        "fecha": "2012-05-03",
+        "estado": "ACLARACIÓN APROBADA EN EL PLENO",
+        "detalle": "El Pleno aprobó la aclaración solicitada por la Comisión de Justicia y Derechos Humanos, para excluir un párrafo incorporado por error material en el texto sustitutorio.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29867-TDD.pdf#page=24"
+      },
+      {
+        "fecha": "2012-05-22",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29867. Su disposición final establece vigencia a los sesenta días calendario de su publicación.",
+        "fuente": "https://www.leyes.congreso.gob.pe/documentos/leyes/29867.pdf"
+      }
+    ]
+  },
   "ley-29973": {
     "proyecto": "00377/2011-IC",
     "acumulados": [
