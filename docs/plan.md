@@ -24,7 +24,7 @@ python -m leyes check
 | 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
 | 3. Four laws, text         | Annotations without a decision                           | 15 open        | Open   |
 | 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 57 of 57       | Closed |
-| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 137 of 302     | Open   |
+| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 138 of 302     | Open   |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 2 of 12        | Open   |
 | 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
 | 5. National inventory      | Laws with dated text                                     | 5 of 157       | Open   |
@@ -370,8 +370,13 @@ with 93 votes in favor. The law was published on December 26.
 [December 9 Diario de Debates](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256843000526C3/$FILE/PLO-1999-21.pdf#page=31),
 [Law 27244](https://www2.congreso.gob.pe/sicr/cendocbib/con2_uibd.nsf/A9FC1BA552AFDE11052577E30074E77F/$FILE/7Ley27244.pdf#page=1),
 [official Penal Code publication note](https://www2.congreso.gob.pe/sicr/cendocbib/con5_uibd.nsf/930F1C21337D6263052586F40028372A/$FILE/CODIGOPENAL.pdf#page=158).
-None of the 302 has a nominal vote list transcribed in the archive. The period
-totals in `python -m leyes cobertura` count law links per instrument, so a law
+Ley 27265 links Project 2505/96-CR. After the Executive observed the autógrafa,
+the Pleno approved the corrected text on November 4, 1999, by 52–3–12. The law
+was published on May 22, 2000.
+[November 4 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/D0C0BCDAF26C230205256D810053DB27),
+[Law 27265](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27265.pdf). None
+of the 302 has a nominal vote list transcribed in the archive. The period totals
+in `python -m leyes cobertura` count law links per instrument, so a law
 modifying two instruments appears in both totals. Use
 `expedientes.leyes_modificatorias()` for the distinct denominator.
 [2016–2021 law register](https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/D_v07?Count=1000&Expand=2&OpenForm=&Seq=1&Start=1),
