@@ -24,7 +24,7 @@ python -m leyes check
 | 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
 | 3. Four laws, text         | Annotations without a decision                           | 15 open        | Open   |
 | 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 57 of 57       | Closed |
-| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 138 of 302     | Open   |
+| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 176 of 302     | Open   |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 2 of 12        | Open   |
 | 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
 | 5. National inventory      | Laws with dated text                                     | 5 of 157       | Open   |
@@ -90,7 +90,7 @@ Work in this order:
    take effect on February 2, 2019 and February 14, 2020 respectively.
    [Ley 31146, articles 2–4](https://busquedas.elperuano.pe/dispositivo/NL/1939453-1),
    [D. S. 007-2019-JUS](https://busquedas.elperuano.pe/dispositivo/NL/1737282-3),
-   [D. S. 004-2020-MINEDU](https://www.congreso.gob.pe/Docs/DGP/DIDP/files/ds_004-2020-minedu.pdf#page=1).
+   [D. S. 004-2020-MINEDU](https://www3.congreso.gob.pe/Docs/DGP/DIDP/files/ds_004-2020-minedu.pdf#page=1).
    Dated queries show the May 7, 1992 repeal of articles 319–324 and their later
    use for distinct offenses. The abigeato chapter takes effect on August 3,
    1994, after the June 10 errata to Article 189-B. The archive also dates the
@@ -273,11 +273,11 @@ December 18 as the publication date. The archive also links Leyes 27153, 29263,
 30050, 30054, 30068, 30076, 30077, 30084, 30096, 30111, 30124, 30151, 30162,
 30171, 30179, 30214, 30219, 30222, 30230, 30251, 30253, 30292, 30299, 30304,
 30311, 30313, 30323, 30327, 30364, 30403, 30997, 31146 and 31312 to Congress
-records with dated votes. Ley 27024 links to Executive Project 3869/98-CR; the
+records with dated votes. Ley 27024 links to Executive Project 3869/98-PE; the
 December 11 plenary record confirms its individual title and vote count. Ley
-26993 links to Executive Project 3875/98-CR; the Justice Committee record gives
+26993 links to Executive Project 3875/98-PE; the Justice Committee record gives
 its proposed article 78 wording and the November 5 plenary record confirms
-unanimous approval. Ley 26981 links to Project 3622/97-CR, whose own Congress
+unanimous approval. Ley 26981 links to Project 3622/97-PE, whose own Congress
 dossier gives the bill title and whose plenary record reports the September 24,
 1998 vote. Ley 26926 links to Projects 1167/95-CR, 2640/96-CR, 2641/96-CR,
 2644/96-CR, 2666/96-CR, 2668/96-CR, 2680/96-CR and 2950/97-CR; the January 28,
@@ -289,7 +289,7 @@ title and lists Projects 2481, 2588 and 2591 as grouped initiatives. The
 December 22, 1998 plenary record gives the four project numbers, their authors,
 the collective subject and a vote of 54–6–7. Individual Congress dossiers with
 the titles of Projects 2481/96-CR, 2588/96-CR and 2591/96-CR were not located;
-the docket gap is recorded with the vote. Of the 302 distinct amending laws, 113
+the docket gap is recorded with the vote. Of the 302 distinct amending laws, 73
 still need bill links or individual gap records. Ley 27054 links to Project
 3278/97-CR and ten grouped initiatives. The official voting act identifies
 Projects 3414, 3443, 3469, 3472, 3488, 3533 and 3627/97-CR, and Projects 4053,
@@ -317,15 +317,15 @@ individual project titles were not located; the record names that gap.
 [April 22 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/FDAAC7759A95B60A05256D810053DAF8),
 [Informe Defensorial 21](https://www.defensoria.gob.pe/modules/Downloads/informes/defensoriales/informe_21.pdf#page=107),
 [Congress law record](https://www.leyes.congreso.gob.pe/DetLeyNume_1p.aspx?xNorma=6&xNumero=27115&xTipoNorma=0).
-Ley 27118 links to Project 3249/1998-CR. The April 8 plenary act attributes the
+Ley 27118 links to Project 3249/1997-CR. The April 8 plenary act attributes the
 initiative to Flores-Araoz Esparza and records unanimous approval with 69 votes
-in favor. A March 1999 plenary transcript identifies Project 3249/1997-CR; the
-archive retains the number in the approval act. The law was published on May
-23, 1999.
+in favor. The act prints 3249/1998-CR; the archive uses the number of the bill's
+own page, December 1997, which the March 1999 plenary transcript also gives. The
+law was published on May 23, 1999.
 [April 8 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/4D9E0DC67646C4BC05256D810053DAF6),
 [March 18, 1999 plenary transcript](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256739005AE169/$FILE/SLO-1998-4.pdf#page=2),
 [Law 27118](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27118.pdf). Ley
-27146 links to Project 4806/1998-CR, a proposal from the Executive. The June 3,
+27146 links to Project 4806/1998-PE, a proposal from the Executive. The June 3,
 1999 plenary act records approval of the substitute text with 82 votes in favor,
 none against and five abstentions. The law was published on June 24.
 [June 3 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/1AA40F19C0F95B1005256D810053DB00),
@@ -358,7 +358,7 @@ presidential observation and approved a modified substitute text by 80–0–1. 
 law was published on November 15.
 [November 4 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/DDECD10F01BC9EBA05256D810053DB1B),
 [Law 27202](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27202.pdf). Ley
-27225 links Project 5509/99-CR, presented by the Poder Ejecutivo. On December
+27225 links Project 5509/99-PE, presented by the Poder Ejecutivo. On December
 14, the Pleno approved the final wording to amend articles 296-B and 402 by
 68–16–12. The law was published on December 17.
 [December 14 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/21DDB99381C6CA5505256D810053DB23),
@@ -383,7 +383,7 @@ published on May 29.
 [May 4 Diario de Debates](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568D6001517A0/$FILE/SLO-1999-3C.pdf#page=1),
 [May 10 Diario de Debates](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568DB007649D1/$FILE/SLO-1999-4.pdf#page=3),
 [Law 27270](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27270.pdf#page=1).
-Ley 27287 links Project 4195/98-CR. On May 19, the Comisión Permanente approved
+Ley 27287 links Project 4195/98-PE. On May 19, the Comisión Permanente approved
 the new Law of Negotiable Instruments by 13–0–1 under delegated authority. Its
 fourth modifying provision amended Penal Code article 215. The law was published
 on June 19.
@@ -403,13 +403,18 @@ in `python -m leyes cobertura` count law links per instrument, so a law
 modifying two instruments appears in both totals. Use
 `expedientes.leyes_modificatorias()` for the distinct denominator.
 [2016–2021 law register](https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/D_v07?Count=1000&Expand=2&OpenForm=&Seq=1&Start=1),
-[2023–2024 publication register](https://www.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/publicaciones-24/leyes-2023-2024.pdf#page=7).
+[2023–2024 publication register](https://www3.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/publicaciones-24/leyes-2023-2024.pdf#page=7).
 
-The first sourced 148 laws are linked in `catalogo/expedientes.json`. Continue
-with older laws in Congress registers and record a gap by law when no bill or
-dated vote can be sourced. Use `python -m leyes expediente ley-<number>` to
-inspect a link and `python -m leyes cobertura` to check the distinct-law
-denominator.
+The laws sourced so far are linked in `catalogo/expedientes.json`. Continue with
+older laws in Congress registers and record a gap by law when no bill or dated
+vote can be sourced. Use `python -m leyes expediente ley-<number>` to inspect a
+link and `python -m leyes cobertura` to check the distinct-law denominator.
+
+Take the year and suffix of a bill from the register of its Congress, never from
+an act or from the date of the vote. The year is the first one of the
+parliamentary year, so a bill of March 2009 is a 2008 bill. Before 2006 the
+register prints most numbers without a suffix. The follow-up page of the bill
+then gives its proposer, its legislature and its date.
 
 The Civil Code comparison has a decision record. The Criminal Procedure Code and
 the two TUO editions still need one for their respective queues. In the 2019 TUO
