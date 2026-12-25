@@ -1039,6 +1039,35 @@
       }
     ]
   },
+  "ley-27335": {
+    "proyecto": "05765/1999-CR",
+    "acumulados": [
+      "04318/1998-CR",
+      "05015/1999-CR",
+      "05030/1999-CR",
+      "05032/1999-CR",
+      "05039/1999-CR",
+      "05042/1999-CR",
+      "05619/1999-CR",
+      "05694/1999-CR",
+      "05695/1999-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/E4561950E3822E7005256D810053DB35",
+    "seguimientos": [
+      {
+        "fecha": "2000-07-05",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó por 75 votos a favor, ninguno en contra y una abstención el texto sustitutorio de los Proyectos 5765, 4318, 5015, 5030, 5032, 5039, 5042, 5619, 5694 y 5695-99-CR. La octava disposición final y transitoria sustituye el artículo 272 del Código Penal.",
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/E4561950E3822E7005256D810053DB35"
+      },
+      {
+        "fecha": "2000-07-31",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27335, que modifica diversos artículos del Código Tributario y extingue sanciones tributarias.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/Leyes/27335.pdf#page=1"
+      }
+    ]
+  },
   "ley-27636": {
     "proyecto": "00264/2001-CR",
     "acumulados": ["00615/2001-CR"],
