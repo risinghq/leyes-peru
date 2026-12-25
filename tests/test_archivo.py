@@ -118,6 +118,15 @@ class HistoriaTest(ConDirectorio):
 
 
 class IngestaTest(ConDirectorio):
+    def test_el_epigrafe_del_articulo_222_se_sustituye_sin_absorber_el_cuerpo(self):
+        resultado = consulta(
+            "diferencia", "222", "2026-02-12", "2026-02-13",
+            "--norma", "pe-codigo-procesal-penal-dl-957",
+        )
+        self.assertEqual(resultado.returncode, 0, resultado.stderr)
+        self.assertIn("+*Devolución de bienes incautados y entrega de bienes sustraídos u otorgados en acto de extorsión*", resultado.stdout)
+        self.assertNotIn("comillas sin cierre", resultado.stderr)
+
     def test_el_decreto_1757_no_cambia_el_texto_al_dia_siguiente_de_publicarse(self):
         for articulo in ("473", "477", "480"):
             with self.subTest(articulo=articulo):

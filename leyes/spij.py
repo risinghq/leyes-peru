@@ -403,7 +403,13 @@ class Lector:
                 return
             desde, acto = self.origen()
             cita = self.citas[-1].numero if self.citas else 0
-            self.actual.parrafos.append(Parrafo(cuerpo, desde, acto, marcas=marcas, cita=cita, linea=numero))
+            es_sumilla = bool(self.citas and self.citas[-1].ambito == "epigrafe")
+            if es_sumilla:
+                cuerpo = cuerpo.removesuffix("-").rstrip(" .")
+                cierra = True
+            self.actual.parrafos.append(
+                Parrafo(cuerpo, desde, acto, marcas=marcas, cita=cita, linea=numero, es_sumilla=es_sumilla)
+            )
         elif marcas and self.actual.parrafos:
             self.actual.parrafos[-1].marcas += marcas
         if cierra and self.citas:
@@ -487,6 +493,10 @@ class Lector:
             self.pendiente(numero, "entrada en vigor sin fecha calculable: se cuenta desde el día siguiente a la publicación", texto)
         verbo = cambio[3].lower()
         ambito = g.ambito(cambio[1])
+        if ambito == "epigrafe" and self.actual.parrafos:
+            encabezado = self.actual.parrafos[-1]
+            if encabezado.linea == self.actual.linea and marca in encabezado.marcas:
+                encabezado.es_sumilla = True
         if g.ARTICULO_COMPLETO.search(texto):
             ambito = "unidad"
         anuncia = g.ANUNCIA_TEXTO.search(texto) is not None
