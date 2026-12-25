@@ -269,11 +269,11 @@ The bills for Ley 31333, Ley 31338 and Ley 31347 come from the 2016–2021
 Congress. For Ley 31960, the bill page gives December 19, 2023 and the
 publication register gives December 18. The archive records both dates and uses
 December 18 as the publication date. The archive also links Leyes 27153, 29263,
-29783, 30007, 30030, 30037, 30050, 30054, 30068, 30076, 30077, 30084, 30096,
-30111, 30124, 30151, 30162, 30171, 30179, 30214, 30219, 30222, 30230, 30251,
-30253, 30292, 30299, 30304, 30311, 30313, 30323, 30327, 30364, 30403, 30997,
-31146 and 31312 to Congress records with dated votes. Of the 302 distinct
-amending laws, 181 still need bill links or individual gap records. None of the
+29783, 29988, 30007, 30030, 30037, 30050, 30054, 30068, 30076, 30077, 30084,
+30096, 30111, 30124, 30151, 30162, 30171, 30179, 30214, 30219, 30222, 30230,
+30251, 30253, 30292, 30299, 30304, 30311, 30313, 30323, 30327, 30364, 30403,
+30997, 31146 and 31312 to Congress records with dated votes. Of the 302 distinct
+amending laws, 180 still need bill links or individual gap records. None of the
 302 has a nominal vote list transcribed in the archive. The period totals in
 `python -m leyes cobertura` count law links per instrument, so a law modifying
 two instruments appears in both totals. Use `expedientes.leyes_modificatorias()`
