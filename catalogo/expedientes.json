@@ -5227,6 +5227,35 @@
       }
     ]
   },
+  "ley-30037": {
+    "proyecto": "00273/2011-CR",
+    "acumulados": [
+      "00304/2011-CR", "00317/2011-CR", "00323/2011-CR", "00337/2011-CR",
+      "00450/2011-CR", "00451/2011-CR", "00452/2011-CR", "00453/2011-CR",
+      "00463/2011-CR", "00470/2011-CR", "00618/2011-CR", "01197/2011-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00273",
+    "seguimientos": [
+      {
+        "fecha": "2012-11-15",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó en primera votación el texto sustitutorio de proyectos sobre prevención y sanción de violencia en espectáculos deportivos.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/30037_DD_2.pdf#page=55"
+      },
+      {
+        "fecha": "2013-03-07",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto sustitutorio en segunda votación. El Congreso registra una aclaración aprobada el 09/05/2013.",
+        "fuente": "https://www.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/produccion/produccionlegislativa_2012-2013.pdf#page=9"
+      },
+      {
+        "fecha": "2013-06-07",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30037.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/30037-FTE.pdf#page=1"
+      }
+    ]
+  },
   "ley-30050": {
     "proyecto": "02276/2012-CR",
     "acumulados": [],
