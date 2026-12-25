@@ -1103,6 +1103,25 @@
       }
     ]
   },
+  "ley-27765": {
+    "proyecto": "01084/2001-CR",
+    "acumulados": ["01931/2001-CR"],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256BDF000E8B87/$FILE/SLO-2001-17.pdf#page=35",
+    "seguimientos": [
+      {
+        "fecha": "2002-06-20",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó por 64 votos a favor, ninguno en contra y ninguna abstención el texto sustitutorio concordado de los Proyectos 1084 y 1931/2001-CR, que propone la Ley Penal contra el Lavado de Activos. La ley deroga los artículos 296-A y 296-B del Código Penal.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256BDF000E8B87/$FILE/SLO-2001-17.pdf#page=35"
+      },
+      {
+        "fecha": "2002-06-27",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27765, Ley Penal contra el Lavado de Activos.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27765.pdf#page=1"
+      }
+    ]
+  },
   "ley-29263": {
     "proyecto": "00728/2006-CR",
     "acumulados": [
