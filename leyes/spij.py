@@ -20,6 +20,7 @@ class Parrafo:
     cita: int = 0
     es_sumilla: bool = False
     linea: str = ""
+    dentro_de_numeral: bool = False
 
 
 @dataclass
@@ -344,11 +345,12 @@ class Lector:
                     break
 
     def incoherencia(self, unidad, version):
-        parrafos = [p for p in version["texto"].split("\n\n") if p and not g.CREDITO.match(p)]
-        etiquetas = [e for e in map(g.etiqueta, parrafos) if e and e.isdigit()]
-        if len(parrafos) != len(set(parrafos)):
+        parrafos = [p for p in parrafos_en(unidad, version["desde"]) if not p.es_sumilla and not g.CREDITO.match(p.texto)]
+        etiquetas = [g.etiqueta(p.texto) for p in parrafos if not p.dentro_de_numeral]
+        numerales = [e for e in etiquetas if e and e.isdigit()]
+        if len(parrafos) != len({(p.texto, p.cita if p.dentro_de_numeral else 0) for p in parrafos}):
             return "versión con un párrafo repetido"
-        if any(una == otra for una, otra in pairwise(etiquetas)):
+        if any(una == otra for una, otra in pairwise(numerales)):
             return "versión con un numeral repetido"
         if not parrafos and any(p.desde > version["desde"] for p in unidad.parrafos):
             return "intervalo sin texto vigente"
@@ -391,8 +393,11 @@ class Lector:
 
         if self.anuncio and self.espera is None and abre and not self.citas and g.etiqueta(cuerpo):
             self.espera, self.anuncio = replace(self.anuncio, ambito="etiqueta"), None
+        dentro_de_numeral = bool(self.citas and self.citas[-1].ambito == "numeral-citado")
         if self.espera is not None:
             cuerpo = self.empezar_sustitucion(cuerpo, abre)
+        elif self.actual.clase == "disposicion" and g.NUMERAL_CON_CITA.match(texto):
+            self.abrir_cita(None, "numeral-citado")
         elif abre and not self.citas:
             self.abrir_cita(None)
 
@@ -408,7 +413,8 @@ class Lector:
                 cuerpo = cuerpo.removesuffix("-").rstrip(" .")
                 cierra = True
             self.actual.parrafos.append(
-                Parrafo(cuerpo, desde, acto, marcas=marcas, cita=cita, linea=numero, es_sumilla=es_sumilla)
+                Parrafo(cuerpo, desde, acto, marcas=marcas, cita=cita, linea=numero,
+                        es_sumilla=es_sumilla, dentro_de_numeral=dentro_de_numeral)
             )
         elif marcas and self.actual.parrafos:
             self.actual.parrafos[-1].marcas += marcas
@@ -554,7 +560,8 @@ class Lector:
         if etiqueta is None:
             etiqueta = next((g.etiqueta(p.texto) for p in reversed(vivos) if g.etiqueta(p.texto)), None)
         for posicion in range(len(vivos) - 1, -1, -1):
-            if g.etiqueta(vivos[posicion].texto) == etiqueta:
+            parrafo = vivos[posicion]
+            if not parrafo.dentro_de_numeral and g.etiqueta(parrafo.texto) == etiqueta:
                 return vivos[posicion:], None
         return [], f"no hay un texto vigente con la etiqueta {etiqueta}"
 
@@ -563,10 +570,10 @@ class Lector:
         tramo, motivo = self.tramo(espera, etiqueta)
         if motivo:
             self.pendiente(espera.linea, motivo, espera.anotacion)
+        if any(parrafo.desde > dia for parrafo in tramo):
+            self.pendiente(espera.linea, "cambio anterior al texto que sustituye", espera.anotacion)
+            return
         for parrafo in tramo:
-            if parrafo.desde > dia:
-                self.pendiente(espera.linea, "cambio anterior al texto que sustituye", espera.anotacion)
-                return
             parrafo.hasta, parrafo.acto_fin = dia, espera.acto.id
 
     def fechar(self, espera, detalle):
@@ -580,6 +587,8 @@ class Lector:
         if sueltos and espera.ambito == "unidad":
             self.cerrar_texto_repetido(espera, sueltos)
             tramo = sueltos
+        elif espera.ambito == "unidad" and ultimo.cita and ultimo.acto == self.acto_base and espera.marca in ultimo.marcas:
+            tramo = [p for p in self.actual.parrafos if p.cita == ultimo.cita and p.acto == self.acto_base]
         elif espera.ambito in {"unidad", "bloque"}:
             tramo = vivos
         elif ultimo.cita:
@@ -630,11 +639,15 @@ class Lector:
         )
 
 
+def parrafos_en(unidad, dia):
+    return [p for p in unidad.parrafos if p.desde <= dia and (p.hasta is None or p.hasta > dia)]
+
+
 def versiones(unidad):
     fechas = sorted({p.desde for p in unidad.parrafos} | {p.hasta for p in unidad.parrafos if p.hasta})
     resultado = []
     for dia in fechas:
-        vigentes = [p for p in unidad.parrafos if p.desde <= dia and (p.hasta is None or p.hasta > dia)]
+        vigentes = parrafos_en(unidad, dia)
         actos = sorted({p.acto for p in unidad.parrafos if p.desde == dia} | {p.acto_fin for p in unidad.parrafos if p.hasta == dia})
         texto = "\n\n".join(p.texto for p in vigentes if not p.es_sumilla)
         sumilla = next((p.texto for p in vigentes if p.es_sumilla), unidad.sumilla)

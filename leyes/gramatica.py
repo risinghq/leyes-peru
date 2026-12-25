@@ -49,6 +49,7 @@ CAMBIO_ANUNCIADO = re.compile(r"\b(?:modific|incorpor|deroga)\w+.*\bcorrespondie
 CREDITO = re.compile(r"^\((?:Texto|Art[íi]culo|Numeral|P[áa]rrafo|Literal|Inciso)\b.*\bDecreto Legislativo\b.*\)$|^\(Texto seg[úu]n\b", re.DOTALL)
 ARTICULO_COMPLETO = re.compile(r"quedando redactado el artículo", re.IGNORECASE)
 NUMERAL_COMPLETO = re.compile(r"quedando redactado el numeral", re.IGNORECASE)
+NUMERAL_CON_CITA = re.compile(r'^\d+\.\s+["“«]\s*Art[íi]culo\b', re.IGNORECASE)
 
 ACLARACION_EDITORIAL = re.compile(r"\s*\(\*\)\s*NOTA SPIJ,?")
 MARCADOR_DE_ENLACE = re.compile(r"\$\{MP_\d+_\d+\}\$")
