@@ -1,0 +1,51 @@
+{
+  "fecha": "2024-03-06",
+  "organo": "Pleno del Congreso",
+  "sesion": "SLO-2023-2",
+  "etapa": "segunda votación",
+  "texto": "Nuevo texto sustitutorio presentado el 16 de noviembre de 2023 para restablecer la bicameralidad",
+  "resultado": "aprobado",
+  "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM4OTA4/pdf#page=3",
+  "nominal": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/files/slo-2023/tomo1/slo-2023-2.pdf#page=43",
+    "localizador": "Página impresa 59, registro digital de la segunda votación del Proyecto 660 y otros",
+    "recuento": {
+      "favor": 87,
+      "contra": 30,
+      "abstencion": 1
+    }
+  },
+  "constancias": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/files/slo-2023/tomo1/slo-2023-2.pdf#page=33",
+    "localizador": "Página impresa 49, anuncio posterior al resultado digital",
+    "favor": [
+      "Alva Rojas",
+      "Julon Irigoin",
+      "Lizarzaburu Lizarzaburu",
+      "Limachi Quispe"
+    ]
+  },
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado según Redacción de Actas",
+      "favor": 87,
+      "contra": 30,
+      "abstencion": 1,
+      "fuente": "https://www3.congreso.gob.pe/Docs/legislativo/TemasTratados/files/02_ctt_06.mar.2024_.pdf#page=3"
+    },
+    {
+      "alcance": "Informe del Pleno, incluidos votos orales",
+      "favor": 91,
+      "contra": 30,
+      "abstencion": 1,
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM4OTA4/pdf#page=3"
+    },
+    {
+      "alcance": "Nota de prensa del Congreso",
+      "favor": 91,
+      "contra": 31,
+      "abstencion": 3,
+      "fuente": "https://comunicaciones.congreso.gob.pe/noticias/pleno-aprueba-en-segunda-votacion-reforma-constitucional-que-permite-el-retorno-de-la-bicameralidad/"
+    }
+  ]
+}
