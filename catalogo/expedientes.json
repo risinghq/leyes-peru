@@ -42,6 +42,35 @@
     },
     "seguimientos": []
   },
+  "ley-26189": {
+    "brecha": {
+      "detalle": "El índice del Archivo del Congreso registra los Proyectos de Diputados 418 y 420, ambos sobre la modificación de los artículos 1623, 1624 y 1625 del Código Civil. El índice no documenta que alguno de ellos fuera aprobado ni que originara la Ley 26189. No se asigna uno de los candidatos sin esa constancia.",
+      "fuentes": [
+        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26189.pdf",
+        "https://www3.congreso.gob.pe/Docs/Archivo/files/copia_de_diputados_90-92.pdf#page=91"
+      ]
+    },
+    "seguimientos": []
+  },
+  "ley-26198": {
+    "proyecto": "00433/1993-CCD",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/F31B7E28AE299C6D05258B870073FA46/$FILE/PLO-1993-24.pdf#page=43",
+    "seguimientos": [
+      {
+        "fecha": "1993-06-13",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26198",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26198.pdf"
+      },
+      {
+        "fecha": "1993-05-28",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto sustitutorio del Proyecto de Ley 433/93 que modifica los artículos 387, 389 y 392 del Código Penal. El debate identifica a la congresista Luz Salgado Rubianes de Paredes como autora de la iniciativa.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/F31B7E28AE299C6D05258B870073FA46/$FILE/PLO-1993-24.pdf#page=43"
+      }
+    ]
+  },
   "ley-27153": {
     "proyecto": "03984/1998-CR",
     "acumulados": [
