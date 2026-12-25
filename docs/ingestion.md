@@ -37,8 +37,9 @@ python -m leyes ingerir H682695 capturas/H682695.txt
 - **To review**: everything else. That is a past version whose text, heading or
   amending act changed, a past version that disappeared or was inserted, a
   missing article, an article whose title, place or order changed, an annotation
-  that disappeared or that names a new act without a new version, or an
-  annotation that the reader cannot apply.
+  that disappeared, a new annotation whose act wrote no new version of that same
+  article, or an annotation that the reader cannot apply. An annotation on a
+  whole chapter is routine if its act wrote a new version of an article in it.
 
 The last line counts the lines that differ from the archived capture. If that
 count is not zero and both groups are empty, the difference is outside what the
@@ -110,6 +111,11 @@ the columns `name,vote`. The vote is `favor`, `contra` or `abstencion`.
   visual reading. Compare OCR with the image before you save it.
 - `nominal.recuento` is the count printed on the list.
 - `nominal.diferencia` explains a list that differs from the announced result.
+- `rige: true` on one entry of `recuentos` says that this published count, and
+  not the list, decides the result. Use it only when the list lacks members and
+  `diferencia` says so. The count must give the final total of all three votes,
+  with the stated votes included, and must be larger than the list. The names
+  and their votes stay as printed: do not add a member the source does not name.
 - `constancias` holds the votes stated aloud after the electronic count. Each
   one replaces the vote of the listed member whose name contains its words. If
   more than one listed member matches, the check fails: write the full name. If

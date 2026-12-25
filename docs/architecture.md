@@ -104,7 +104,10 @@ A vote without a list of names says so in `brecha`. A list that does not add up
 to the announced count explains it in `diferencia`. A member who states a vote
 after the electronic count appears in `constancias`, apart from the list. The
 query by member shows both and names the origin of each. The check counts one
-vote for each member: the stated vote replaces the electronic one.
+vote for each member: the stated vote replaces the electronic one. If the list
+lacks members, `rige` marks the published count that decides the result. The
+list and the query by member do not change, so no vote is given to a name that
+the source does not print.
 
 The check compares each result with the votes the Constitution requires for a
 reform: more than two thirds of the legal number of members in each of two
