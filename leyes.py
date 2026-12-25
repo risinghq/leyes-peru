@@ -41,6 +41,10 @@ def article_versions(article):
 
     for version in versions:
         source_url(version)
+        if version.get("estado") == "derogado":
+            version["texto"] = None
+            continue
+
         filename = f'{version["desde"]}.md'
         version["texto"] = (directory / filename).read_text(encoding="utf-8")
         if not version["texto"].startswith(f"# Artículo {article}\n"):
@@ -49,11 +53,22 @@ def article_versions(article):
     return versions
 
 
-def version_at(article, day):
-    for version in reversed(article_versions(article)):
+def version_at(versions, day):
+    for version in reversed(versions):
         if date.fromisoformat(version["desde"]) <= day:
             return version
-    raise ValueError(f"fecha anterior a la cobertura del artículo {article}")
+    return None
+
+
+def display_text(article, version):
+    if version["texto"] is not None:
+        return version["texto"]
+
+    return (
+        f'# Artículo {article}\n\n'
+        f'Derogado desde {version["desde"]} por '
+        f'[{version["reforma"]}]({version["fuente"]}).\n'
+    )
 
 
 def article_paths():
@@ -64,11 +79,10 @@ def search(query, day):
     needle = query.casefold()
     for index in article_paths():
         article = index.parent.name
-        versions = article_versions(article)
-        if day < date.fromisoformat(versions[0]["desde"]):
+        version = version_at(article_versions(article), day)
+        if version is None or version["texto"] is None:
             continue
 
-        version = version_at(article, day)
         for line in version["texto"].splitlines():
             if needle in line.casefold():
                 print(f"{article}\t{line}")
@@ -129,13 +143,15 @@ def validate():
     for index in articles:
         article = index.parent.name
         versions = article_versions(article)
+        if versions[0]["texto"] is None:
+            raise ValueError(f"derogación sin texto anterior: {article}")
         for version in versions[1:]:
             reform = reforms[version["reforma"]]
             if version["desde"] < reform["publicacion"]:
                 raise ValueError(f"vigencia anterior a la publicación: {article}")
 
         current = ROOT / "normas/constitucion/1993/articulos" / f"{article}.md"
-        if current.read_text(encoding="utf-8") != versions[-1]["texto"]:
+        if current.read_text(encoding="utf-8") != display_text(article, versions[-1]):
             raise ValueError(f"texto consolidado distinto de su última versión: {article}")
 
     print(f"Corpus válido. Artículos: {len(articles)}. Reformas: {len(reforms)}. Votaciones: {len(votes)}.")
@@ -157,12 +173,16 @@ def main():
         if args.command == "check":
             validate()
         elif args.command == "ver":
-            print(version_at(args.articulo, args.fecha)["texto"], end="")
+            version = version_at(article_versions(args.articulo), args.fecha)
+            if version is None:
+                raise ValueError(f"fecha anterior a la cobertura del artículo {args.articulo}")
+            print(display_text(args.articulo, version), end="")
         elif args.command == "buscar":
             search(args.consulta, args.fecha)
         else:
             for version in article_versions(args.articulo):
-                print(f'{version["desde"]}\t{version.get("reforma", "base")}\t{version["fuente"]}')
+                status = "\tderogado" if version["texto"] is None else ""
+                print(f'{version["desde"]}\t{version.get("reforma", "base")}\t{version["fuente"]}{status}')
     except (KeyError, OSError, ValueError) as error:
         print(f"Error: {error}", file=sys.stderr)
         return 1
