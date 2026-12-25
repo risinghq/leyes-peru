@@ -24,7 +24,7 @@ python -m leyes check
 | 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
 | 3. Four laws, text         | Annotations without a decision                           | 15 open        | Open   |
 | 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 57 of 57       | Closed |
-| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 82 of 302      | Open   |
+| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 84 of 302      | Open   |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 2 of 12        | Open   |
 | 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
 | 5. National inventory      | Laws with dated text                                     | 5 of 157       | Open   |
@@ -270,7 +270,7 @@ Congress. For Ley 31960, the bill page gives December 19, 2023 and the
 publication register gives December 18. The archive records both dates and uses
 December 18 as the publication date. The archive also links Leyes 27153, 29263,
 29783, 30323, 30997, 31146 and 31312 to Congress records with dated votes. Of
-the 302 distinct amending laws, 238 still need bill links or individual gap
+the 302 distinct amending laws, 236 still need bill links or individual gap
 records. None of the 302 has a nominal vote list transcribed in the archive. The
 period totals in `python -m leyes cobertura` count law links per instrument, so
 a law modifying two instruments appears in both totals. Use
