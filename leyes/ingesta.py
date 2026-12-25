@@ -86,12 +86,30 @@ def anotaciones(norma):
     return {(cambio.unidad, cambio.verbo, cambio.acto.id, cambio.acto.publicacion.isoformat()) for cambio in norma.cambios}
 
 
-def comparar_anotaciones(anterior, reciente, actos_nuevos):
+def actos_de_rutina(cambios, nuevas):
+    for unidad, desde, clase in cambios:
+        if clase not in RUTINARIOS:
+            continue
+        for dia, version in nuevas[unidad].items():
+            if clase == "unidad nueva" or dia == desde:
+                for acto in version["actos"]:
+                    yield unidad, acto
+
+
+def anotaciones_explicadas(norma, de_rutina):
+    con_version = {
+        (cambio.linea, cambio.acto.id) for cambio in norma.cambios if (cambio.unidad, cambio.acto.id) in de_rutina
+    }
+    return {(cambio.unidad, cambio.acto.id) for cambio in norma.cambios if (cambio.linea, cambio.acto.id) in con_version}
+
+
+def comparar_anotaciones(anterior, reciente, de_rutina):
     viejas, nuevas = anotaciones(anterior), anotaciones(reciente)
+    explicadas = anotaciones_explicadas(reciente, de_rutina)
     for unidad, _, acto, publicacion in viejas - nuevas:
         yield unidad, "", f"anotación ya registrada que desaparece: {acto}, {publicacion}"
     for unidad, _, acto, publicacion in nuevas - viejas:
-        if acto not in actos_nuevos:
+        if (unidad, acto) not in explicadas:
             yield unidad, "", f"anotación sin versión nueva: {acto}, {publicacion}"
 
 
@@ -108,17 +126,11 @@ def comparar_pendientes(anterior, reciente):
 
 def comparar(anterior, reciente):
     de_unidades = list(comparar_unidades(anterior, reciente))
-    nuevas = versiones(reciente)
-    actos_nuevos = {
-        acto
-        for unidad, desde, clase in de_unidades
-        if clase in RUTINARIOS and desde
-        for acto in nuevas[unidad][desde]["actos"]
-    }
+    de_rutina = set(actos_de_rutina(de_unidades, versiones(reciente)))
 
     yield from de_unidades
     yield from comparar_ubicacion(anterior, reciente)
-    yield from comparar_anotaciones(anterior, reciente, actos_nuevos)
+    yield from comparar_anotaciones(anterior, reciente, de_rutina)
     yield from comparar_pendientes(anterior, reciente)
 
 
