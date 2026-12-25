@@ -15,7 +15,7 @@ from leyes.corpus import coincidencias, registros
 
 def registro_de(norma, unidad):
     registro = constitucion.historia(unidad) if norma == CONSTITUCION else normas.historia(norma, unidad)
-    if not registro["versiones"]:
+    if not registro["versiones"] and not registro.get("incorporacion_pendiente"):
         raise ValueError(f"la unidad {unidad} no tiene texto propio en {norma}")
     return registro
 
@@ -45,6 +45,8 @@ def ver(norma, unidad, dia):
     registro = registro_de(norma, unidad)
     exigir_cobertura(norma, unidad, dia)
     _, texto = texto_en(norma, unidad, dia)
+    if not registro["versiones"]:
+        return f'{registro["titulo"]}. Vigencia pendiente de la publicación del reglamento.\n'
     if texto is None:
         primera = registro["versiones"][0]
         return f'{registro["titulo"]} incorporado desde {primera["desde"]} por {primera["actos"][-1]}.\n'
@@ -80,6 +82,8 @@ def historial(norma, unidad):
     for entrada in registro["versiones"]:
         estado = [entrada["estado"]] if "estado" in entrada else []
         yield entrada["desde"], ", ".join(entrada["actos"]), entrada["fuente"], *estado
+    if acto := registro.get("incorporacion_pendiente"):
+        yield "vigencia pendiente", acto, compilacion.fuente_del_acto(acto, norma)
 
 
 def menciones(unidad):

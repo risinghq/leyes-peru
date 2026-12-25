@@ -62,7 +62,7 @@ needs the legal number of each chamber in `leyes/votaciones.py`.
 | Law                     | Articles       | Open annotations | Paragraphs that match the reference edition |
 | ----------------------- | -------------- | ---------------- | ------------------------------------------- |
 | Civil Code              | 2,122 of 2,122 | 0                | 3,717 of 3,740                              |
-| Penal Code              | 452 of 452     | 52               | 2,063 of 2,137                              |
+| Penal Code              | 452 of 452     | 44               | 2,058 of 2,131                              |
 | Criminal Procedure Code | 566 of 566     | 5                | 2,431 of 2,494                              |
 | TUO of Ley 27444 (2019) | 265 of 265     | 0                | 1,421 of 1,462                              |
 | TUO of Ley 27444 (2026) | 244 of 244     | 0                | 1,387 of 1,458                              |
@@ -98,7 +98,15 @@ Work in this order:
    [Decreto Ley 25475, articles 22–23](https://www2.congreso.gob.pe/sicr/cendocbib/con3_uibd.nsf/78EF1A354B2A6A56052579900050EFF6/%24FILE/6_DECRETO_LEY_25475.pdf#page=20),
    [Ley 26326](https://www.leyes.congreso.gob.pe/Documentos/Leyes/26326.pdf),
    [Congressional register of amendments](https://www2.congreso.gob.pe/sicr/cendocbib/con2_uibd.nsf/771198DA8AB8D48A052577BD006EABC3/%24FILE/DLeg_635.pdf#page=178),
-   [Ley 32595](https://busquedas.elperuano.pe/dispositivo/NL/2516162-1).
+   [Ley 32595](https://busquedas.elperuano.pe/dispositivo/NL/2516162-1). Article
+   243-B enters into force on March 24, 2002, sixty days after publication.
+   Article 107 gains its final paragraph on May 8, 2015. Articles 271-A and
+   272-A await the publication of the regulation under Ley 32329. The December
+   25, 2026 ministerial resolution orders publication of the draft regulation.
+   [Ley 27649, Eleventh and Sixteenth Provisions](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27649.pdf#page=15),
+   [Ley 30323, article 1](https://busquedas.elperuano.pe/dispositivo/NL/1234092-2),
+   [Ley 32329, Second Final Provision](https://busquedas.elperuano.pe/dispositivo/NL/2398238-3),
+   [R. M. 2024-2026-IN, article 1](https://busquedas.elperuano.pe/api/visor_html/2586961-1).
 
 The Penal Code and Criminal Procedure Code reference transcriptions read each
 printed column in order. Both editions include the amendments published on their

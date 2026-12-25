@@ -621,5 +621,55 @@
     "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2516162-1",
     "clase": "otra norma",
     "norma": "pe-codigo-penal-dl-635"
+  },
+  "decreto-legislativo-1034": {
+    "titulo": "Decreto Legislativo 1034. Ley de Represión de Conductas Anticompetitivas",
+    "publicacion": "2008-06-25",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/217892-3",
+    "clase": "derogación",
+    "norma": "pe-codigo-penal-dl-635"
+  },
+  "decreto-legislativo-1044": {
+    "titulo": "Decreto Legislativo 1044. Ley de Represión de la Competencia Desleal",
+    "publicacion": "2008-06-26",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01044.pdf#page=11",
+    "clase": "derogación",
+    "norma": "pe-codigo-penal-dl-635",
+    "vigencia": {
+      "desde": "2008-07-26",
+      "no_antes": "2008-06-26",
+      "clausula": "luego de treinta (30) días calendario de la fecha de su publicación",
+      "fuente": "https://www.osiptel.gob.pe/media/3wklfdpb/exp0022004ccostcd_inf0042008st.pdf#page=18",
+      "criterio": "La sección 6.3 del Informe 004-2008-ST señala el 26 de julio de 2008."
+    }
+  },
+  "ley-30323": {
+    "titulo": "Ley 30323. Restricción del ejercicio de la patria potestad por la comisión de delitos graves",
+    "publicacion": "2015-05-07",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1234092-2",
+    "clase": "otra norma",
+    "norma": "pe-codigo-penal-dl-635"
+  },
+  "ley-27649": {
+    "titulo": "Ley 27649. Modificación de la Ley del Mercado de Valores",
+    "publicacion": "2002-01-23",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27649.pdf#page=15",
+    "clase": "otra norma",
+    "norma": "pe-codigo-penal-dl-635",
+    "vigencia": {
+      "desde": "2002-03-24",
+      "no_antes": "2002-01-23",
+      "clausula": "a los 60 (sesenta) días calendario siguientes a su publicación",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27649.pdf#page=15",
+      "criterio": "La disposición decimosexta cuenta sesenta días calendario desde el día siguiente de la publicación."
+    }
+  },
+  "ley-32329": {
+    "titulo": "Ley 32329. Fabricación y comercialización de uniformes de la Policía Nacional del Perú",
+    "publicacion": "2025-05-10",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2398238-3",
+    "clase": "otra norma",
+    "norma": "pe-codigo-penal-dl-635",
+    "brecha": "La segunda disposición final exige la publicación del reglamento. La R. M. 2024-2026-IN dispone publicar el proyecto el 25 de diciembre de 2026."
   }
 }

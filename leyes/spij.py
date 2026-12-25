@@ -35,6 +35,7 @@ class Unidad:
     parrafos: list = field(default_factory=list)
     notas: list = field(default_factory=list)
     ultimo_total: g.Acto | None = None
+    incorporacion_pendiente: str | None = None
 
 
 @dataclass(frozen=True)
@@ -581,12 +582,6 @@ class Lector:
         self.cambios.append(Cambio(self.actual.id, linea, "reubicado", acto))
 
     def cambiar(self, numero, marca, texto, acto, cambio):
-        if not acto.fechado and g.VIGENCIA_POR_DECRETO.search(texto):
-            self.pendiente(numero, "vigencia pendiente de la publicación del decreto supremo", texto)
-            self.espera = Espera(acto, "vigencia-pendiente", marca, texto, numero, False)
-            return
-        if not acto.fechado:
-            self.pendiente(numero, "entrada en vigor sin fecha calculable: se cuenta desde el día siguiente a la publicación", texto)
         verbo = cambio[3].lower()
         ambito = g.ambito(cambio[1])
         if ambito == "epigrafe" and self.actual.parrafos:
@@ -600,6 +595,17 @@ class Lector:
         anuncia = g.ANUNCIA_TEXTO.search(texto) is not None
         incorpora = verbo.startswith(("incorpor", "agreg", "adicion", "añad", "anad"))
         restituye = verbo.startswith("restitu")
+
+        if not acto.fechado and g.VIGENCIA_POR_DECRETO.search(texto):
+            espera = Espera(acto, "vigencia-pendiente", marca, texto, numero, False)
+            if incorpora and ambito == "unidad" and not anuncia:
+                self.aplazar_incorporacion(espera, verbo)
+            else:
+                self.pendiente(numero, "vigencia pendiente de la publicación del decreto supremo", texto)
+                self.espera = espera
+            return
+        if not acto.fechado:
+            self.pendiente(numero, "entrada en vigor sin fecha calculable: se cuenta desde el día siguiente a la publicación", texto)
         if verbo == "derogad" and ambito == "bloque" and acto.fechado and acto.id in self.actos:
             nivel = g.NIVEL.match((cambio[1] + cambio[2]).upper())
             if nivel and tuple(self.ruta_de_nivel(nivel).items()) == tuple(self.ruta.items()):
@@ -625,6 +631,17 @@ class Lector:
             self.fechar(espera, cambio[2])
         else:
             self.espera = replace(espera, anunciado=False)
+
+    def aplazar_incorporacion(self, espera, verbo):
+        unidad = self.actual
+        texto = unidad.parrafos[-1] if unidad.parrafos else None
+        if not texto or not texto.cita or espera.marca not in texto.marcas:
+            raise ValueError(f"incorporación pendiente sin bloque citado: {espera.linea}")
+
+        unidad.parrafos[:] = [p for p in unidad.parrafos if p.cita != texto.cita]
+        unidad.incorporacion_pendiente = espera.acto.id
+        self.pendiente(espera.linea, "vigencia pendiente de la publicación del reglamento", espera.anotacion)
+        self.cambios.append(Cambio(unidad.id, espera.linea, verbo, espera.acto))
 
     def incorporar_bloque(self, espera, encabezado):
         nivel = g.NIVEL.match(encabezado.upper())

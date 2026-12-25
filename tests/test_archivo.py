@@ -327,6 +327,7 @@ class CodigosTest(unittest.TestCase):
             ("pe-codigo-penal-dl-635", "307-A", "2012-03-15\tdecreto-legislativo-1102"),
             ("pe-codigo-penal-dl-635", "102", "2019-02-02\tdecreto-legislativo-1373"),
             ("pe-codigo-penal-dl-635", "36", "2020-02-14\tdecreto-de-urgencia-019-2019"),
+            ("pe-codigo-penal-dl-635", "243-B", "2002-03-24\tley-27649"),
             ("pe-codigo-procesal-penal-dl-957", "248", "2017-03-30\tdecreto-legislativo-1301"),
         ]:
             with self.subTest(norma=norma, articulo=articulo):
@@ -340,6 +341,19 @@ class CodigosTest(unittest.TestCase):
         self.assertEqual(resultado.returncode, 0, resultado.stderr)
         self.assertIn("Artículo 36", resultado.stdout)
         self.assertIn("cambio anterior al texto que sustituye", resultado.stderr)
+
+    def test_la_incorporacion_condicionada_queda_pendiente(self):
+        norma = ("--norma", "pe-codigo-penal-dl-635")
+        for articulo in ("271-A", "272-A"):
+            with self.subTest(articulo=articulo):
+                vigente = consulta("ver", articulo, "--fecha", "2026-12-25", *norma)
+                historial = consulta("historial", articulo, *norma)
+
+                self.assertEqual(vigente.returncode, 0, vigente.stderr)
+                self.assertEqual(historial.returncode, 0, historial.stderr)
+                self.assertIn("Vigencia pendiente de la publicación del reglamento.", vigente.stdout)
+                self.assertNotIn("pena privativa", vigente.stdout)
+                self.assertIn("vigencia pendiente\tley-32329\thttps://busquedas.elperuano.pe/dispositivo/NL/2398238-3", historial.stdout)
 
     def test_la_reubicacion_conserva_el_texto_bajo_el_numero_anterior(self):
         norma = ("--norma", "pe-codigo-penal-dl-635")

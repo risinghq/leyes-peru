@@ -64,6 +64,12 @@
             "ubicacion": "Artículo 1, encabezado del capítulo de abigeato"
           },
           {
+            "empieza": "(*) Artículo modificado (*) NOTA SPIJ por el Artículo 1 de la Ley N° 30323",
+            "leer": "(*) Párrafo incorporado por el Artículo 1 de la Ley N° 30323",
+            "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1234092-2",
+            "ubicacion": "Artículo 1, último párrafo del artículo 107"
+          },
+          {
             "empieza": "\"La pena privativa de libertad será no menor de doce ni mayor de quince años, si las conductas antes descritas se realizan con la intervención de un menor de edad u otro inimputable, o desde el interior de un establecimiento penitenciario”.\"",
             "leer": "\"La pena privativa de libertad será no menor de doce ni mayor de quince años, si las conductas antes descritas se realizan con la intervención de un menor de edad u otro inimputable, o desde el interior de un establecimiento penitenciario\".",
             "fuente": "https://busquedas.elperuano.pe/dispositivo/EX/2572858-2",
@@ -98,6 +104,7 @@
       "H682692:9829": {"anotacion": "H682692:9861", "acto": "ley-26326"},
       "H1373649:230": {"anotacion": "H1373649:258", "acto": "ley-27309"},
       "H1373649:272": {"anotacion": "H1373649:276", "acto": "ley-27309"},
+      "H1373649:1273": {"anotacion": "H1373649:1279", "acto": "ley-27649"},
       "H1373649:3024": {"anotacion": "H1373649:3042", "acto": "ley-27202"},
       "H1373649:4200": {"anotacion": "H1373649:4301", "acto": "ley-26926"},
       "H1373649:4308": {"anotacion": "H1373649:4320", "acto": "ley-27270"},

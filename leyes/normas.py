@@ -58,7 +58,10 @@ def historia(clave, identificador):
             entrada["estado"] = "incorporado"
         evidencia = compilacion.evidencia(norma, hallada, version)
         entradas.append(entrada | compilacion.procedencia(version["actos"][-1], clave, evidencia) | {"evidencia": evidencia})
-    return {"titulo": compilacion.titulo(hallada), "clase": hallada.clase, "versiones": entradas}
+    registro = {"titulo": compilacion.titulo(hallada), "clase": hallada.clase, "versiones": entradas}
+    if hallada.incorporacion_pendiente:
+        registro["incorporacion_pendiente"] = hallada.incorporacion_pendiente
+    return registro
 
 
 def texto_de(registro, entrada):
