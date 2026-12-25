@@ -158,6 +158,12 @@ import the page of that same bill, and the page of another bill adds to the
 joined bills. For a new law, the main bill is the one with the most steps, so
 import the pages of all its bills together.
 
+For a bill in a historical Congress archive, add the official `fuente` and the
+dated steps directly to
+[`catalogo/expedientes.json`](../catalogo/expedientes.json). A step can link its
+own `fuente`, such as the Diario de los Debates or a voting report. Check the
+dates and links with `python -m leyes expediente ley-31333`.
+
 ## Update the national inventory
 
 ```sh

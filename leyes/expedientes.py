@@ -1,7 +1,8 @@
 from datetime import date
+from urllib.parse import urlsplit
 
 from leyes import compilacion, normas, proyectos
-from leyes.corpus import leer_json
+from leyes.corpus import exigir_https, leer_json
 
 ARCHIVO = "catalogo/expedientes.json"
 PERIODO = "2021"
@@ -20,7 +21,8 @@ def expediente(ley):
 
 
 def enlace(ley):
-    return proyectos.enlace(PERIODO, expediente(ley)["proyecto"])
+    registro = expediente(ley)
+    return registro.get("fuente") or proyectos.enlace(PERIODO, registro["proyecto"])
 
 
 def actos_modificatorios(clave):
@@ -60,16 +62,28 @@ def publicaciones(registro):
     return {paso["fecha"] for paso in registro["seguimientos"] if paso["estado"] == PUBLICADA}
 
 
+def verificar_fuente(url):
+    servidor = urlsplit(exigir_https(url)).hostname or ""
+    if servidor != "congreso.gob.pe" and not servidor.endswith(".congreso.gob.pe"):
+        raise ValueError(f"fuente ajena al Congreso: {url}")
+
+
 def revisar():
     leyes, registrados = leyes_modificatorias(), proyectos.por_numero(PERIODO)
     for ley, registro in catalogo().items():
         if ley not in leyes:
             raise ValueError(f"expediente de una ley que no modifica ningún código: {ley}")
+        legado = "fuente" in registro
+        if legado:
+            verificar_fuente(registro["fuente"])
         for numero in (registro["proyecto"], *registro["acumulados"]):
-            if registrados.get(proyectos.numero(numero), {}).get("proyecto") != numero:
+            indice = proyectos.numero(numero)
+            if not legado and registrados.get(indice, {}).get("proyecto") != numero:
                 raise ValueError(f"proyecto ausente del registro {PERIODO}: {numero}")
         for paso in registro["seguimientos"]:
             date.fromisoformat(paso["fecha"])
+            if "fuente" in paso:
+                verificar_fuente(paso["fuente"])
         if (leyes[ley] in publicaciones(registro)) == ("diferencia" in registro):
             raise ValueError(f"fecha de publicación sin conciliar entre SPIJ y el Congreso: {ley}")
     return len(catalogo())

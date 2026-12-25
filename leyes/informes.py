@@ -233,7 +233,10 @@ def expediente(ley):
         yield f'Diferencia · {registro["diferencia"]}'
     yield ""
     for paso in registro["seguimientos"]:
-        yield f'{paso["fecha"]}\t{paso["estado"]}\t{paso["detalle"]}'
+        campos = [paso["fecha"], paso["estado"], paso["detalle"]]
+        if "fuente" in paso:
+            campos.append(paso["fuente"])
+        yield "\t".join(campos)
 
 
 def lista_de_discrepancias(unidad):

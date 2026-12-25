@@ -23,7 +23,7 @@ python -m leyes check
 | 2. Constitution, procedure | Distinct votes with a list of names                      | 62 of 88       | Open   |
 | 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
 | 3. Four laws, text         | Annotations without a decision                           | 83 open        | Open   |
-| 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 47 of 57       | Open   |
+| 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 57 of 57       | Done   |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 2 of 12        | Open   |
 | 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
 | 5. National inventory      | Laws with dated text                                     | 5 of 157       | Open   |
@@ -113,7 +113,7 @@ evidence. Check the affected text on both sides of the effective date.
 | Quoting and paragraph boundaries | 222, 472                                                    | The heading and numbered paragraphs are checked separately against D. Leg. 1735.                                                                                                               |
 | Competing histories              | 289, 476-A, Segunda disposición modificatoria y derogatoria | Dated text checked. The first version of 476-A starts on the national commencement date under D. Leg. 1301.                                                                                    |
 | Competing histories              | 230                                                         | Still open. The publication order and effective dates disagree for numeral 4. See below.                                                                                                       |
-| Consolidation                    | 94 unmatched comparison paragraphs                          | Classify each mismatch as formatting, version date, source disagreement or missing text. The comparison queue retains the exact paragraphs.                                                    |
+| Consolidation                    | 63 unmatched comparison paragraphs                          | Classify each mismatch as formatting, version date, source disagreement or missing text. The comparison queue retains the exact paragraphs.                                                    |
 | Territorial commencement         | Judicial districts                                          | The [implementation calendar](vigencia-procesal.md) records the general dates and several exceptions. The archive still needs dated queries by district and the remaining national exceptions. |
 
 The commencement search on December 25, 2026 found no decree implementing the
@@ -137,10 +137,15 @@ Keep the code under review until these batches pass and every remaining
 exception has an official source. Verify historical queries across dates and
 districts, then rerun `mise run check` and the coverage report.
 
-Seven laws since July 2021 have no bill yet: 31333, 31338, 31347, 31960, 32006,
-32595 and 32615. No amending law of the codes has a list of names. Their dated
-votes come from the bill pages, which attach documents to each step. Look there
-first for the voting reports.
+All 57 amending laws published since July 27, 2021 have a bill and a dated vote.
+The bills for Ley 31333, Ley 31338 and Ley 31347 come from the 2016–2021
+Congress. For Ley 31960, the bill page gives December 19, 2023 and the
+publication register gives December 18. The archive records both dates and uses
+December 18 as the publication date. Of the 298 amending laws identified, 241
+older laws still need bills. The archive has yet to transcribe the nominal votes
+for these instruments.
+[2016–2021 law register](https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/D_v07?Count=1000&Expand=2&OpenForm=&Seq=1&Start=1),
+[2023–2024 publication register](https://www.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/publicaciones-24/leyes-2023-2024.pdf#page=7).
 
 ## Milestone 4: bill registers
 

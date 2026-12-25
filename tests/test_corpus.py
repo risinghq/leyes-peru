@@ -82,6 +82,15 @@ class CorpusTest(unittest.TestCase):
         self.assertIn("idNorma=60", result.stdout)
         self.assertIn("pe-codigo-civil-dl-295\t", result.stdout)
 
+    def test_consulta_un_expediente_del_congreso_anterior(self):
+        result = consulta("expediente", "ley-31333")
+
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("/visbusqptramdoc1621/04912", result.stdout)
+        self.assertIn("Proyectos acumulados · 04833/2019-CR", result.stdout)
+        self.assertIn("pe-codigo-penal-dl-635 · 121, 122", result.stdout)
+        self.assertIn("AV0491220210709.pdf", result.stdout)
+
     def test_reforma_enlaza_los_articulos_y_la_evidencia_de_votacion(self):
         result = consulta("reforma", "ley-31988")
 
