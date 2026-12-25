@@ -5132,6 +5132,44 @@
       }
     ]
   },
+  "ley-30077": {
+    "proyecto": "01803/2012-CR",
+    "acumulados": ["01833/2012-CR", "01946/2012-CR", "02167/2012-CR"],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01803",
+    "seguimientos": [
+      {
+        "fecha": "2013-07-17",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El expediente registra los proyectos 01803/2012-CR («Ley que fortalece las normas de protección de la identidad del denunciante en el ámbito de la criminalidad organizada»), 01833/2012-CR («Ley penal contra el crimen organizado»), 01946/2012-CR («Ley que modifica la Ley de 27697, Ley que otorga facultad al Fiscal para la intervención y control de comunicaciones y documentos privados en caso excepcional») y 02167/2012-CR («Ley que promueve la lucha contra la criminalidad corrupta y organizada»). Tras una reconsideración aprobada el 17/07/2013, el Pleno volvió a votar el texto sustitutorio el 17/07/2013 y dispensó la segunda votación.",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01803"
+      },
+      {
+        "fecha": "2013-08-20",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30077",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/30077-FTE.pdf#page=1"
+      }
+    ]
+  },
+  "ley-30084": {
+    "proyecto": "00528/2011-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00528",
+    "seguimientos": [
+      {
+        "fecha": "2013-08-29",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el Proyecto 00528/2011-CR, «Modificación del artículo 22 del Código Civil que precisa la conformación del nombre en el caso que un cónyuge adopte el hijo del otro», en primera votación y dispensó la segunda votación.",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00528"
+      },
+      {
+        "fecha": "2013-09-22",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30084",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/30084-FTE.pdf#page=1"
+      }
+    ]
+  },
   "ley-30214": {
     "proyecto": "02531/2013-CGR",
     "acumulados": [],
