@@ -88,6 +88,51 @@ def search(query, day):
                 print(f"{article}\t{line}")
 
 
+def show_vote(vote_id, vote):
+    print(f'\n{vote["fecha"]} · {vote["organo"]} · {vote["etapa"]} · {vote["resultado"]}')
+    print(vote["texto"])
+    print(source_url(vote))
+    for tally in vote["recuentos"]:
+        counts = ", ".join(
+            f"{label.replace('_', ' ')} {count}"
+            for label, count in tally.items()
+            if label not in {"alcance", "fuente"}
+        )
+        print(f'  {tally["alcance"]} · {counts}')
+        print(f'  {source_url(tally)}')
+
+    if "nominal" in vote:
+        print(f'  Registro nominal transcrito · votaciones/{vote_id}.csv')
+        print(f'  {source_url(vote["nominal"])}')
+    elif "fuente_nominal" in vote:
+        print(f'  Registro nominal en PDF · {vote["fuente_nominal"]}')
+
+    if "constancias" in vote:
+        confirmations = vote["constancias"]
+        print(f'  Constancias a favor · {", ".join(confirmations["favor"])}')
+        print(f'  {source_url(confirmations)}')
+
+
+def show_reform(reform_id):
+    reform = records("reformas").get(reform_id)
+    if reform is None:
+        raise ValueError(f"reforma fuera de la cobertura: {reform_id}")
+
+    print(reform["titulo"])
+    print(f'Publicación · {reform["publicacion"]} · {source_url(reform)}')
+    print("\nArtículos cubiertos por el corpus")
+    for index in article_paths():
+        article = index.parent.name
+        for version in article_versions(article):
+            if version.get("reforma") == reform_id:
+                status = version.get("estado", "modificado")
+                print(f'  {article} · {status} · {version["desde"]}')
+
+    votes = records("votaciones")
+    for vote_id in reform["votaciones"]:
+        show_vote(vote_id, votes[vote_id])
+
+
 def validate_vote(vote_id, vote):
     source_url(vote)
     date.fromisoformat(vote["fecha"])
@@ -172,6 +217,8 @@ def main():
         subparser.add_argument("--fecha", type=date.fromisoformat, default=date.today())
     history = commands.add_parser("historial")
     history.add_argument("articulo")
+    reform = commands.add_parser("reforma", help="Consultar la publicación, los artículos y las votaciones.")
+    reform.add_argument("identificador")
 
     args = parser.parse_args()
     try:
@@ -189,6 +236,8 @@ def main():
                 raise ValueError(f"fecha anterior a la cobertura del artículo {args.articulo}")
         elif args.command == "buscar":
             search(args.consulta, args.fecha)
+        elif args.command == "reforma":
+            show_reform(args.identificador)
         else:
             for version in article_versions(args.articulo):
                 status = f'\t{version["estado"]}' if "estado" in version else ""
