@@ -17,6 +17,29 @@ def consulta(*arguments):
 
 
 class CorpusTest(unittest.TestCase):
+    def test_derogacion_conserva_la_consulta_historica(self):
+        before = consulta("ver", "90-A", "--fecha", "2026-04-11")
+        after = consulta("ver", "90-A", "--fecha", "2026-04-12")
+        history = consulta("historial", "90-A")
+
+        self.assertEqual(before.returncode, 0, before.stderr)
+        self.assertEqual(after.returncode, 0, after.stderr)
+        self.assertEqual(history.returncode, 0, history.stderr)
+        self.assertIn("no pueden ser reelegidos", before.stdout)
+        self.assertIn("Derogado desde 2026-04-12", after.stdout)
+        self.assertNotIn("no pueden ser reelegidos", after.stdout)
+        self.assertIn("\tderogado", history.stdout)
+
+    def test_busqueda_respeta_la_derogacion(self):
+        query = "no pueden ser reelegidos"
+        before = consulta("buscar", query, "--fecha", "2026-04-11")
+        after = consulta("buscar", query, "--fecha", "2026-04-12")
+
+        self.assertEqual(before.returncode, 0, before.stderr)
+        self.assertEqual(after.returncode, 0, after.stderr)
+        self.assertIn("90-A\t", before.stdout)
+        self.assertEqual(after.stdout, "")
+
     def test_cambio_en_la_fecha_de_vigencia(self):
         before = consulta("ver", "90", "--fecha", "2026-04-11")
         after = consulta("ver", "90", "--fecha", "2026-04-12")
