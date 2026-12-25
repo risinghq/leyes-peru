@@ -383,14 +383,20 @@ published on May 29.
 [May 4 Diario de Debates](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568D6001517A0/$FILE/SLO-1999-3C.pdf#page=1),
 [May 10 Diario de Debates](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568DB007649D1/$FILE/SLO-1999-4.pdf#page=3),
 [Law 27270](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27270.pdf#page=1).
-None of the 302 has a nominal vote list transcribed in the archive. The period
-totals in `python -m leyes cobertura` count law links per instrument, so a law
+Ley 27287 links Project 4195/98-CR. On May 19, the Comisión Permanente approved
+the new Law of Negotiable Instruments by 13–0–1 under delegated authority. Its
+fourth modifying provision amended Penal Code article 215. The law was published
+on June 19.
+[May 19 Comisión Permanente act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/A2B3B8A4221CC6AA05256D810053DB2C),
+[Law 27287](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27287.pdf). None
+of the 302 has a nominal vote list transcribed in the archive. The period totals
+in `python -m leyes cobertura` count law links per instrument, so a law
 modifying two instruments appears in both totals. Use
 `expedientes.leyes_modificatorias()` for the distinct denominator.
 [2016–2021 law register](https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/D_v07?Count=1000&Expand=2&OpenForm=&Seq=1&Start=1),
 [2023–2024 publication register](https://www.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/publicaciones-24/leyes-2023-2024.pdf#page=7).
 
-The first sourced 139 laws are linked in `catalogo/expedientes.json`. Continue
+The first sourced 140 laws are linked in `catalogo/expedientes.json`. Continue
 with older laws in Congress registers and record a gap by law when no bill or
 dated vote can be sourced. Use `python -m leyes expediente ley-<number>` to
 inspect a link and `python -m leyes cobertura` to check the distinct-law
