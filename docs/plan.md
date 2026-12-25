@@ -208,13 +208,12 @@ and explicit gaps where commencement or text intervals remain unsettled.
 | 307-A                                 | The earlier article on imports appears in the amendment register under Ley 26828. Ley 29263 replaces Title XIII in 2008. D. Leg. 1102 incorporates a new article 307-A on illegal mining on March 15, 2012. The queue records the interval without text between these versions. [Congressional amendment register](https://www3.congreso.gob.pe/Docs/DGP/DIDP/files/nir_2024-2025/nir_59_modificaciones_al_c%C3%93digo_penal.pdf#page=30), [Ley 29263](https://www.leyes.congreso.gob.pe/Documentos/Leyes/29263.pdf). |
 
 The [comparison queue](../revision/pe-codigo-penal-dl-635-contraste.tsv) holds
-56 paragraphs and headings. Each row now has a recorded decision. Sixteen rows
-are compared with their identified amendment publication, including article 220,
-where Ley 32314 prints `noventa a trescientos sesenticinco`, and article 225,
-where Ley 30077 prints `y noventa` while the consolidated edition adds `con`.
-The other 40 rows retain the dated SPIJ text and record the consolidated edition
-as a difference. The Penal Code remains in review because the annotation queue
-and other legal-text questions remain open.
+56 paragraphs and headings. The [comparison record](cotejo-codigo-penal.md)
+records an individual decision for every row. Seven rows name a primary-source
+gap; the other rows record their comparison with the last-amending publication.
+The Penal Code remains in review because the annotation queue and other
+legal-text questions remain open.
+
 [Ley 32314](https://busquedas.elperuano.pe/dispositivo/NL/2394851-2),
 [Ley 30077](https://www.leyes.congreso.gob.pe/Documentos/Leyes/30077.pdf#page=5),
 [D. Leg. 1513](https://busquedas.elperuano.pe/api/visor_html/1867337-1),
