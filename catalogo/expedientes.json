@@ -1387,6 +1387,31 @@
       }
     ]
   },
+  "ley-29439": {
+    "proyecto": "03132/2009-CR",
+    "acumulados": [
+      "00765/2006-CR",
+      "03167/2009-CR",
+      "03207/2009-CR",
+      "03239/2009-CR",
+      "03468/2009-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/5C26E09BB2A7CFDA052574AC005DA5B7/03239",
+    "seguimientos": [
+      {
+        "fecha": "2009-10-29",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó en primera votación el texto sustitutorio de los Proyectos 3132, 3167, 3207, 3239 y 3468/2009-CR por 55 votos a favor, 7 en contra y 11 abstenciones. Aprobó la exoneración de segunda votación por 36 votos a favor, 33 en contra y 7 abstenciones. El expediente también registra el Proyecto 765/2006-CR; el Diario del debate menciona ocho iniciativas acumuladas, pero su sumilla solo enumera cinco y el expediente enlazado muestra seis. La relación completa queda sin conciliar.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/cf4e6e84dc22a782052576640055c5ad/$FILE/TSP12A291009.pdf#page=35"
+      },
+      {
+        "fecha": "2009-11-19",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29439, que modifica el artículo 36, inciso 7, y otros artículos del Código Penal, e incorpora disposiciones relacionadas con conducción en estado de ebriedad o drogadicción.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2006_2011/ADLP/Normas_Legales/29439-LEY.pdf#page=1"
+      }
+    ]
+  },
   "ley-29783": {
     "proyecto": "04208/2010-CR",
     "acumulados": ["04324/2010-CR"],
