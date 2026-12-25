@@ -73,7 +73,8 @@ def procedimiento(ley):
         registradas = [votaciones.votacion(clave) for clave in reformas.tramite(ley)["votaciones"]]
         return True, bool(registradas), any("nominal" in registro for registro in registradas)
     if ley in expedientes.catalogo():
-        return True, bool(expedientes.votaciones(ley)), False
+        registro = expedientes.expediente(ley)
+        return "proyecto" in registro, bool(expedientes.votaciones(ley)), False
     return False, False, False
 
 

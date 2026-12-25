@@ -164,6 +164,11 @@ dated steps directly to
 own `fuente`, such as the Diario de los Debates or a voting report. Check the
 dates and links with `python -m leyes expediente ley-31333`.
 
+When the historical indexes do not identify a bill, omit `proyecto` and record
+`brecha.detalle` with the search result and `brecha.fuentes` with the official
+indexes checked. `python -m leyes expediente ley-<number>` prints the gap and
+its sources.
+
 ## Update the national inventory
 
 ```sh

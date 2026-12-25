@@ -22,7 +22,11 @@ def expediente(ley):
 
 def enlace(ley):
     registro = expediente(ley)
-    return registro.get("fuente") or proyectos.enlace(PERIODO, registro["proyecto"])
+    if "fuente" in registro:
+        return registro["fuente"]
+    if "proyecto" in registro:
+        return proyectos.enlace(PERIODO, registro["proyecto"])
+    return None
 
 
 def actos_modificatorios(clave):
@@ -73,6 +77,17 @@ def revisar():
     for ley, registro in catalogo().items():
         if ley not in leyes:
             raise ValueError(f"expediente de una ley que no modifica ningún código: {ley}")
+
+        if "proyecto" not in registro:
+            brecha = registro.get("brecha")
+            if not brecha or not brecha.get("detalle") or not brecha.get("fuentes"):
+                raise ValueError(f"ley sin proyecto ni brecha documentada: {ley}")
+            if registro.get("seguimientos"):
+                raise ValueError(f"ley sin proyecto con pasos de seguimiento: {ley}")
+            for url in brecha["fuentes"]:
+                verificar_fuente(url)
+            continue
+
         legado = "fuente" in registro
         if legado:
             verificar_fuente(registro["fuente"])

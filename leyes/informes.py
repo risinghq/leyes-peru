@@ -228,6 +228,14 @@ def proyecto(clave):
 
 def expediente(ley):
     registro = expedientes.expediente(ley)
+
+    if "proyecto" not in registro:
+        yield f"{ley} · sin proyecto identificado"
+        yield f'Brecha · {registro["brecha"]["detalle"]}'
+        for fuente in registro["brecha"]["fuentes"]:
+            yield f"Fuente · {fuente}"
+        return
+
     yield f'{ley} · proyecto {registro["proyecto"]} · {expedientes.enlace(ley)}'
     if registro["acumulados"]:
         yield f'Proyectos acumulados · {", ".join(registro["acumulados"])}'
