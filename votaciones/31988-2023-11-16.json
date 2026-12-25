@@ -5,8 +5,41 @@
   "etapa": "primera votación",
   "texto": "Nuevo texto sustitutorio presentado el 16 de noviembre de 2023 para restablecer la bicameralidad",
   "resultado": "aprobado",
-  "fuente": "https://comunicaciones.congreso.gob.pe/wpuploads/2024/02/AGENDA-PLENO-01-03-2024.pdf#page=38",
+  "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM4OTU5/pdf#page=3",
+  "fuente_nominal": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQ3NTg2/pdf#page=2",
+  "constancias": {
+    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/files/diario-debates/plo-2023/tomo3/plo-2023-27.pdf#page=33",
+    "localizador": "Página impresa 2033, anuncio posterior al resultado digital",
+    "favor": [
+      "Cavero Alva",
+      "Barbarán Reyes",
+      "Aguinaga Recuenco",
+      "Camones Soriano",
+      "Alva Rojas",
+      "Marticorena Mendoza",
+      "Medina Hermosilla",
+      "Paredes Fonseca",
+      "Limachi Quispe",
+      "Zeta Chunga",
+      "Heidinger Ballesteros"
+    ]
+  },
   "recuentos": [
+    {
+      "alcance": "Totales impresos en el reporte digital de las 12:16",
+      "favor": 82,
+      "contra": 28,
+      "abstencion": 1,
+      "sin_respuesta": 3,
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQ3NTg2/pdf#page=2"
+    },
+    {
+      "alcance": "Informe del Pleno, incluidos votos orales",
+      "favor": 93,
+      "contra": 28,
+      "abstencion": 1,
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM4OTU5/pdf#page=3"
+    },
     {
       "alcance": "Agenda del Pleno",
       "favor": 91,
