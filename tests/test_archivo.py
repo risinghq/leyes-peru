@@ -118,6 +118,22 @@ class HistoriaTest(ConDirectorio):
 
 
 class IngestaTest(ConDirectorio):
+    def test_el_tuo_de_2026_conserva_su_numeracion_y_la_fe_de_erratas(self):
+        norma = "pe-ley-27444-tuo-2026"
+        anterior = consulta("ver", "143", "--fecha", "2026-04-30", "--norma", norma)
+        self.assertEqual(anterior.returncode, 1, anterior.stdout)
+        self.assertIn("fecha anterior a la cobertura", anterior.stderr)
+
+        actual = consulta("ver", "143", "--fecha", "2026-05-01", "--norma", norma)
+        self.assertEqual(actual.returncode, 0, actual.stderr)
+        self.assertIn("\n143.1 El incumplimiento injustificado", actual.stdout)
+        self.assertIn("\n143.2 También alcanza solidariamente", actual.stdout)
+        self.assertIn("fe de erratas del 13 de mayo", actual.stderr)
+
+        original = consulta("ver", "154", "--fecha", "2026-05-01", "--norma", norma)
+        self.assertEqual(original.returncode, 0, original.stderr)
+        self.assertIn("\n154.1 Las entidades disponen", original.stdout)
+
     def test_enmiendas_del_tuo_muestran_texto_y_fuente_en_su_fecha(self):
         norma = "pe-ley-27444-tuo"
         cambio = consulta("diferencia", "44", "2023-05-26", "2023-05-27", "--norma", norma)

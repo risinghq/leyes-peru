@@ -87,10 +87,11 @@ class Norma:
 
 
 class Lector:
-    def __init__(self, base, acto_base, vigencias, secciones=(), resoluciones=()):
+    def __init__(self, base, acto_base, vigencias, secciones=(), resoluciones=(), *, edicion=False):
         self.base = base
         self.acto_base = acto_base
         self.vigencias = vigencias
+        self.edicion = edicion
         self.secciones = {titulo: g.identificador(titulo) for titulo in secciones}
         self.resoluciones = {(r["unidad"], r["anotacion"]): r for r in resoluciones}
 
@@ -330,7 +331,7 @@ class Lector:
         self.revisar_origen()
 
     def revisar_origen(self):
-        if self.actual is None or not ARTICULO_AGREGADO.match(self.actual.id):
+        if self.edicion or self.actual is None or not ARTICULO_AGREGADO.match(self.actual.id):
             return
         if any(p.acto == self.acto_base for p in self.actual.parrafos):
             self.pendiente(self.actual.linea, "artículo con letra sin norma que lo incorpore", self.actual.encabezado)

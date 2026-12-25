@@ -103,7 +103,10 @@ DISPOSICION = re.compile(
     r"NOVENA))?)\s*(?:\.\s*-|[.:]|-|–)\s*",
     re.IGNORECASE,
 )
-ETIQUETA = re.compile(r"^\s*[\"“”']?\s*(\d{1,2}(?:\.\d{1,2})?|[a-zñ]{1,2}|[IVX]{1,5})\s*(?:\)|\.\s*-|\.(?!\d)|-)\s*\S")
+ETIQUETA = re.compile(
+    r"^\s*[\"“”']?\s*(\d+(?:-[A-ZÑ])?(?:\.\d+)+)(?:\.\s*-?\s*|\s+)(?=\S)"
+    r"|^\s*[\"“”']?\s*(\d{1,2}|[a-zñ]{1,2}|[IVX]{1,5})\s*(?:\)|\.\s*-|\.(?!\d)|-)\s*\S"
+)
 ETIQUETA_CITADA = re.compile(r"\b(\d{1,2}(?:\.\d{1,2})?|[a-zñ])\b\s*\)?")
 COMILLAS = re.compile(r"[\"“”«»]")
 APERTURA = re.compile(r"^\s*[\"“”«]\s*")
@@ -206,7 +209,7 @@ def numero_de_articulo(texto):
 
 def etiqueta(texto):
     hallazgo = ETIQUETA.match(texto)
-    return hallazgo[1].lower() if hallazgo else None
+    return (hallazgo[1] or hallazgo[2]).lower() if hallazgo else None
 
 
 def es_rotulo(texto):

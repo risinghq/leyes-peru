@@ -65,6 +65,7 @@ needs the legal number of each chamber in `leyes/votaciones.py`.
 | Penal Code              | 452 of 452     | 117              | 2,008 of 2,128                   |
 | Criminal Procedure Code | 566 of 566     | 5                | 2,380 of 2,474                   |
 | TUO of Ley 27444 (2019) | 265 of 265     | 0                | 1,421 of 1,462                   |
+| TUO of Ley 27444 (2026) | 244 of 244     | 0                | 1,387 of 1,458                   |
 
 A law closes when it has no open annotation, each paragraph that does not match
 has a decision, and each amending law of Congress has a bill or a recorded gap.
@@ -73,8 +74,10 @@ Work in this order:
 1. Criminal Procedure Code. Follow the worklist below.
 2. TUO of Ley 27444: the 2019 edition includes the six amending acts announced
    in the archived copy between 2020 and 2024. Its 2019 comparison has 41
-   unmatched paragraphs. The TUO of 2026 (D.S. 006-2026-JUS) has its own
-   numbering and needs its own entry.
+   unmatched paragraphs. The 2026 edition has its own numbering and applies the
+   May 13 errata. Its comparison with the July MINJUSDH edition has 71 unmatched
+   paragraphs, including differences in the numeral labels printed in each
+   edition.
 3. Civil Code: 30 annotations.
 4. Penal Code: 117 annotations. Start with the articles that have a letter and
    no act of incorporation, because one rule may settle many of them.
@@ -100,7 +103,7 @@ rule in article 6 of D. Leg. 1757. The decree that amended the same regulations
 in February 2026 implements Ley 31990. Continue to show the prior text for
 articles 473, 477 and 480 until the required publication is sourced.
 [D. Leg. 1757, article 6 and Fourth Final Provision](https://busquedas.elperuano.pe/dispositivo/NL/2583679-3),
-[D.S. 001-2026-JUS](https://busquedas.elperuano.pe/dispositivo/NL/2483144-1).
+[D.S. 003-2026-JUS](https://busquedas.elperuano.pe/dispositivo/NL/2483144-1).
 
 For article 230.4, Ley 30096 and its errata amend the text attributed to
 Ley 30077. Ley 30171 then rewrites the same numeral on March 10, 2014. The

@@ -30,8 +30,8 @@ earlier version.
 
 The Constitution is then compared with three independent copies: the text of
 each amending law, the two printed editions of Congress, and a transcription of
-the 1993 original. The four other laws are compared with the El Peruano
-compilations in `normas/`.
+the 1993 original. The codes are compared with compilations from El Peruano. The
+two TUO editions of Ley 27444 are compared with editions published by MINJUSDH.
 
 Differences between sources are recorded in
 [`catalogo/discrepancias.json`](../catalogo/discrepancias.json) with the
@@ -83,6 +83,12 @@ The 2019 TUO lists amendments without printing their text.
 to the published paragraphs and identifies the text they replace.
 [`leyes/enmiendas.py`](../leyes/enmiendas.py) checks the publication date
 against the annotation, then applies the text under the TUO's article numbers.
+
+The 2026 TUO has its own instrument. It starts on May 1, 2026, with the
+numbering in D.S. 006-2026-JUS. The published text stays in the source capture.
+The archive applies the May 13 errata to the affected numeral labels as
+corrections to that edition. Its article history starts with the decree that
+approved the edition.
 
 The Constitution admits no open entry. A law with open entries has the state
 `en revisión`, never `verificado`.

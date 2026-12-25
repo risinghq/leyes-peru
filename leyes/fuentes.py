@@ -5,7 +5,10 @@ from datetime import date
 from leyes.corpus import ROOT, exigir_https, leer_json
 
 CABECERA_DE_PAGINA = re.compile(r"^(Actualizado al \d|Fecha de Publicación:)")
-INICIO_DE_PARRAFO = re.compile(r"^(\s{3,}|\(\*|CONCORDANCIAS|(?:T[ÍI]TULO|CAP[ÍI]TULO|DISPOSICIONES) [A-Z])")
+INICIO_DE_PARRAFO = re.compile(
+    r"^(\s{3,}|\(\*|CONCORDANCIAS|(?:T[ÍI]TULO|CAP[ÍI]TULO|DISPOSICIONES) [A-Z])"
+    r"|^\s{0,2}(?:Art[íi]culo\s+(?:\d+|[IVXL]+)[.°º:-]|\(Texto seg[úu]n\b)"
+)
 NIVEL_DE_PDF = re.compile(r"^(?:T[ÍI]TULO|CAP[ÍI]TULO|DISPOSICIONES) [A-Z]")
 
 

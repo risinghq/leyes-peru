@@ -609,5 +609,36 @@
     "publicacion": "2023-04-11",
     "captura": "2026-12-25",
     "sha256": "45840b356f7e9f012e1b7f8b9d51fafe3d31a7ab441daa04f9b692def49ed0b0"
+  },
+  "elperuano-ds-006-2026-jus": {
+    "archivo": "fuentes/elperuano/ds-006-2026-jus.txt",
+    "titulo": "Decreto Supremo 006-2026-JUS. Texto Único Ordenado de la Ley 27444",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/SE/2511263-1",
+    "oficial": true,
+    "publicacion": "2026-04-30",
+    "captura": "2026-12-25",
+    "sha256": "e544004848fee355c1854467e75ab1f196134f9c572ecb89a275ee4a890dd135",
+    "formato": "pdf"
+  },
+  "minjus-ds-006-2026-jus": {
+    "archivo": "fuentes/minjus/ds-006-2026-jus.txt",
+    "titulo": "Decreto Supremo 006-2026-JUS. Texto Único Ordenado de la Ley 27444. Primera edición oficial, julio de 2026",
+    "editor": "Ministerio de Justicia y Derechos Humanos",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10399631/8441836-tuo-ley-27444-ley-procedimiento-administrativo-general-julio-2026-ok.pdf?v=1785866517",
+    "oficial": true,
+    "publicacion": "2026-07-22",
+    "captura": "2026-12-25",
+    "sha256": "77b67a62b1d2c80f62878b0630db477ddd68e1c8fdc79ea9dde147cb7e00bd80"
+  },
+  "elperuano-fe-de-erratas-ds-006-2026-jus": {
+    "archivo": "fuentes/elperuano/fe-de-erratas-ds-006-2026-jus.txt",
+    "titulo": "Fe de erratas del Decreto Supremo 006-2026-JUS",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/EX/2515226-1",
+    "oficial": true,
+    "publicacion": "2026-05-13",
+    "captura": "2026-12-25",
+    "sha256": "aacc26470ed0bea32dbce22f43cfd438ec889af0e465d07e72a99ed7a93a99f1"
   }
 }
