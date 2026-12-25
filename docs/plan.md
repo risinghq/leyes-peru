@@ -24,7 +24,7 @@ python -m leyes check
 | 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
 | 3. Four laws, text         | Annotations without a decision                           | 15 open        | Open   |
 | 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 57 of 57       | Closed |
-| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 124 of 302     | Open   |
+| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 125 of 302     | Open   |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 2 of 12        | Open   |
 | 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
 | 5. National inventory      | Laws with dated text                                     | 5 of 157       | Open   |
@@ -284,11 +284,17 @@ dossier gives the bill title and whose plenary record reports the September 24,
 1998 plenary record names the individual proposal for each project and records
 unanimous approval of the substitute text. Ley 26572 links to
 [Project 640/95-CR, approved by unanimous vote on December 7, 1995](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/8E42873B977293D705257816005A1BFC/$FILE/PLO-1995-19A.pdf#page=77).
-Of the 302 distinct amending laws, 125 still need bill links or individual gap
-records. None of the 302 has a nominal vote list transcribed in the archive. The
-period totals in `python -m leyes cobertura` count law links per instrument, so
-a law modifying two instruments appears in both totals. Use
-`expedientes.leyes_modificatorias()` for the distinct denominator.
+Ley 27048 links to Project 2708/96-CR. Its Congress dossier gives the project
+title and lists Projects 2481, 2588 and 2591 as grouped initiatives. The
+December 22, 1998 plenary record gives the four project numbers, their authors,
+the collective subject and a vote of 54–6–7. Individual Congress dossiers with
+the titles of Projects 2481/96-CR, 2588/96-CR and 2591/96-CR were not located;
+the docket gap is recorded with the vote. Of the 302 distinct amending laws, 124
+still need bill links or individual gap records. None of the 302 has a nominal
+vote list transcribed in the archive. The period totals in
+`python -m leyes cobertura` count law links per instrument, so a law modifying
+two instruments appears in both totals. Use `expedientes.leyes_modificatorias()`
+for the distinct denominator.
 [2016–2021 law register](https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/D_v07?Count=1000&Expand=2&OpenForm=&Seq=1&Start=1),
 [2023–2024 publication register](https://www.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/publicaciones-24/leyes-2023-2024.pdf#page=7).
 
