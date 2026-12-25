@@ -217,9 +217,9 @@ class Lector:
         self.abrir_cita(espera.acto, "bloque")
 
     def cerrar_bloque(self, nivel, linea, acto):
-        tramo = (self.clase_de_nivel(nivel), g.identificador(nivel[2]))
+        ruta = tuple(self.ruta_de_nivel(nivel).items())
         for unidad in self.unidades.values():
-            if tramo not in unidad.ruta:
+            if unidad.ruta[: len(ruta)] != ruta:
                 continue
             sustituidos = [p for p in unidad.parrafos if p.hasta is None and p.desde <= acto.desde]
             for parrafo in sustituidos:
@@ -230,14 +230,17 @@ class Lector:
     def clase_de_nivel(self, nivel):
         return g.identificador(nivel[1]).replace("sub-capitulo", "subcapitulo")
 
-    def abrir_nivel(self, numero, texto, nivel):
+    def ruta_de_nivel(self, nivel):
         clase = self.clase_de_nivel(nivel)
         superiores = list(self.ruta)
         if clase == "libro":
             superiores = []
         elif clase in superiores:
             superiores = superiores[: superiores.index(clase)]
-        self.ruta = {superior: self.ruta[superior] for superior in superiores} | {clase: g.identificador(nivel[2])}
+        return {superior: self.ruta[superior] for superior in superiores} | {clase: g.identificador(nivel[2])}
+
+    def abrir_nivel(self, numero, texto, nivel):
+        self.ruta = self.ruta_de_nivel(nivel)
         self.seccion = None
         clave = "-".join(f"{k}-{v}" for k, v in self.ruta.items())
         self.abrir(clave, "nivel", numero, f"{nivel[1]} {nivel[2]}", cita=g.APERTURA.match(texto))

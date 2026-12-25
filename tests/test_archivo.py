@@ -163,6 +163,17 @@ class IngestaTest(ConDirectorio):
         self.assertIn("rutina\t161\t2030-01-11\tversión nueva", propuesta.stdout)
         self.assertIn("rutina\t162\t2030-01-11\tversión nueva", propuesta.stdout)
 
+    def test_un_capitulo_sustituido_no_cierra_el_del_mismo_numero_en_otro_titulo(self):
+        captura = self.ingerir(
+            ("\nCAPITULO I\n", "\nCAPITULO XI\n"),
+            (CAPITULO_SIGUIENTE, CAPITULO_VIGENTE),
+        )
+        propuesta = consulta("ingerir", CAPTURA, str(captura))
+
+        self.assertEqual(propuesta.returncode, 0, propuesta.stderr)
+        self.assertIn("rutina\t161\t2030-01-11\tversión nueva", propuesta.stdout)
+        self.assertNotRegex(propuesta.stdout, r"(?m)^(rutina|revisar)\t[123]\t2030-01-11\t")
+
     def test_un_cambio_en_el_texto_ya_registrado_necesita_revision(self):
         captura = str(self.ingerir((PARRAFO, PARRAFO.replace("matrimonio", "concubinato"))))
         propuesta = consulta("ingerir", CAPTURA, captura)
