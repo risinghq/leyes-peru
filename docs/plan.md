@@ -24,7 +24,7 @@ python -m leyes check
 | 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
 | 3. Four laws, text         | Annotations without a decision                           | 15 open        | Open   |
 | 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 57 of 57       | Closed |
-| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 125 of 302     | Open   |
+| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 126 of 302     | Open   |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 2 of 12        | Open   |
 | 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
 | 5. National inventory      | Laws with dated text                                     | 5 of 157       | Open   |
@@ -289,12 +289,26 @@ title and lists Projects 2481, 2588 and 2591 as grouped initiatives. The
 December 22, 1998 plenary record gives the four project numbers, their authors,
 the collective subject and a vote of 54–6–7. Individual Congress dossiers with
 the titles of Projects 2481/96-CR, 2588/96-CR and 2591/96-CR were not located;
-the docket gap is recorded with the vote. Of the 302 distinct amending laws, 124
-still need bill links or individual gap records. None of the 302 has a nominal
-vote list transcribed in the archive. The period totals in
-`python -m leyes cobertura` count law links per instrument, so a law modifying
-two instruments appears in both totals. Use `expedientes.leyes_modificatorias()`
-for the distinct denominator.
+the docket gap is recorded with the vote. Of the 302 distinct amending laws, 123
+still need bill links or individual gap records. Ley 27054 links to Project
+3278/97-CR and ten grouped initiatives. The official voting act identifies
+Projects 3414, 3443, 3469, 3472, 3488, 3533 and 3627/97-CR, and Projects 4053,
+4214 and 4250/98-CR. It records 75 votes in favor, none against and one
+abstention on January 13, 1999. The December 22 agenda lists ten projects and
+their authors, then separately records the request to include 4214/98-CR. The
+plenary draft gives inconsistent suffixes for 4214 and 4250. No individual
+project title records were located for Projects 3278, 3414, 3443, 3469, 3472,
+3488, 3533, 3627, 4053 and 4250. The diary gives their collective subject. The
+agenda describes 4214/98-CR as a proposal to modify the Code of Criminal
+Procedure on homicide, negligent injuries and driving while intoxicated or
+drugged.
+[January 13 voting act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/Acta_Pleno/05256D7B00750443052566FB0001D35F),
+[December 22 agenda](https://www2.congreso.gob.pe/sicr/apoycomisiones/agendaO.nsf/Agant/0394972c6e2c53f8052566e20004c4b7?Click=&OpenDocument=),
+[plenary draft](https://www2.congreso.gob.pe/sicr/diariodebates/Publicad.nsf/2b66b8a68552546d05256f1000575a5c/05256d6e0073dfe9052576ce005e64d8?Click=&OpenDocument=).
+None of the 302 has a nominal vote list transcribed in the archive. The period
+totals in `python -m leyes cobertura` count law links per instrument, so a law
+modifying two instruments appears in both totals. Use
+`expedientes.leyes_modificatorias()` for the distinct denominator.
 [2016–2021 law register](https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/D_v07?Count=1000&Expand=2&OpenForm=&Seq=1&Start=1),
 [2023–2024 publication register](https://www.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/publicaciones-24/leyes-2023-2024.pdf#page=7).
 
