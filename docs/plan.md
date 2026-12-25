@@ -273,12 +273,13 @@ December 18 as the publication date. The archive also links Leyes 27153, 29263,
 30050, 30054, 30068, 30076, 30077, 30084, 30096, 30111, 30124, 30151, 30162,
 30171, 30179, 30214, 30219, 30222, 30230, 30251, 30253, 30292, 30299, 30304,
 30311, 30313, 30323, 30327, 30364, 30403, 30997, 31146 and 31312 to Congress
-records with dated votes. Of the 302 distinct amending laws, 151 still need bill
-links or individual gap records. None of the 302 has a nominal vote list
-transcribed in the archive. The period totals in `python -m leyes cobertura`
-count law links per instrument, so a law modifying two instruments appears in
-both totals. Use `expedientes.leyes_modificatorias()` for the distinct
-denominator.
+records with dated votes. Ley 26572 links to
+[Project 640/95-CR, approved by unanimous vote on December 7, 1995](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/8E42873B977293D705257816005A1BFC/$FILE/PLO-1995-19A.pdf#page=77).
+Of the 302 distinct amending laws, 147 still need bill links or individual gap
+records. None of the 302 has a nominal vote list transcribed in the archive. The
+period totals in `python -m leyes cobertura` count law links per instrument, so
+a law modifying two instruments appears in both totals. Use
+`expedientes.leyes_modificatorias()` for the distinct denominator.
 [2016–2021 law register](https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/D_v07?Count=1000&Expand=2&OpenForm=&Seq=1&Start=1),
 [2023–2024 publication register](https://www.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/publicaciones-24/leyes-2023-2024.pdf#page=7).
 

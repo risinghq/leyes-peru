@@ -233,6 +233,56 @@
     },
     "seguimientos": []
   },
+  "ley-26572": {
+    "proyecto": "00640/1995-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/8E42873B977293D705257816005A1BFC/$FILE/PLO-1995-19A.pdf#page=77",
+    "seguimientos": [
+      {
+        "fecha": "1996-01-05",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26572. El PDF de la edición del Diario Oficial está fechado el 5 de enero; la ficha del Archivo Digital consigna 3 de enero como publicación.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26572.pdf"
+      },
+      {
+        "fecha": "1995-12-07",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó por unanimidad el texto sustitutorio del Proyecto de Ley 640/95-CR sobre la Ley General de Arbitraje. El debate atribuye el dictamen a la Comisión de Justicia y registra las modificaciones aceptadas en el debate.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/8E42873B977293D705257816005A1BFC/$FILE/PLO-1995-19A.pdf#page=77"
+      }
+    ]
+  },
+  "ley-26589": {
+    "brecha": {
+      "detalle": "El artículo 1 de la Ley 26589 incorpora nuevamente en el Código Civil el Título IV del Libro IX y los artículos 2030 a 2035 sobre el Registro Personal, después de su derogación por la Ley 26497. La publicación oficial es del 18/04/1996. La búsqueda en el repositorio oficial de debates y actas del Pleno no permitió identificar el proyecto ni una votación nominal.",
+      "fuentes": [
+        "https://www.leyes.congreso.gob.pe/documentos/Leyes/26589.pdf",
+        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
+      ]
+    },
+    "seguimientos": []
+  },
+  "ley-26598": {
+    "brecha": {
+      "detalle": "El artículo 1 de la Ley 26598 sustituye el artículo 1236 del Código Civil: el valor de la prestación que debe restituirse se calcula según el valor al día del pago, salvo disposición legal o pacto en contrario. La publicación oficial es del 24/04/1996. La búsqueda en el repositorio oficial de debates y actas del Pleno no permitió identificar el proyecto ni una votación nominal.",
+      "fuentes": [
+        "https://www.leyes.congreso.gob.pe/documentos/Leyes/26598.pdf",
+        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
+      ]
+    },
+    "seguimientos": []
+  },
+  "ley-26619": {
+    "brecha": {
+      "detalle": "La Ley 26619 incorpora el inciso 7 al artículo 297 del Código Penal: agrava el delito cuando intervienen tres o más personas o el agente integra una organización dedicada al tráfico ilícito de drogas nacional o internacional. El Diario Oficial publicó la ley el 09/06/1996. La búsqueda en el repositorio oficial de debates y actas del Pleno no permitió identificar el proyecto ni una votación nominal.",
+      "fuentes": [
+        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26620.pdf",
+        "https://www.leyes.congreso.gob.pe/DetLeyNume_1p.aspx?xNorma=6&xNumero=26619&xTipoNorma=0",
+        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
+      ]
+    },
+    "seguimientos": []
+  },
   "ley-27153": {
     "proyecto": "03984/1998-CR",
     "acumulados": [
