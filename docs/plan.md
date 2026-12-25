@@ -24,7 +24,7 @@ python -m leyes check
 | 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
 | 3. Four laws, text         | Annotations without a decision                           | 15 open        | Open   |
 | 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 57 of 57       | Closed |
-| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 123 of 302     | Open   |
+| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 124 of 302     | Open   |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 2 of 12        | Open   |
 | 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
 | 5. National inventory      | Laws with dated text                                     | 5 of 157       | Open   |
@@ -273,17 +273,18 @@ December 18 as the publication date. The archive also links Leyes 27153, 29263,
 30050, 30054, 30068, 30076, 30077, 30084, 30096, 30111, 30124, 30151, 30162,
 30171, 30179, 30214, 30219, 30222, 30230, 30251, 30253, 30292, 30299, 30304,
 30311, 30313, 30323, 30327, 30364, 30403, 30997, 31146 and 31312 to Congress
-records with dated votes. Ley 26993 links to Executive Project 3875/98-CR; the
-Justice Committee record gives its proposed article 78 wording and the November
-5 plenary record confirms unanimous approval. Ley 26981 links to Project
-3622/97-CR, whose own Congress dossier gives the bill title and whose plenary
-record reports the September 24, 1998 vote. Ley 26926 links to Projects
-1167/95-CR, 2640/96-CR, 2641/96-CR, 2644/96-CR, 2666/96-CR, 2668/96-CR,
-2680/96-CR and 2950/97-CR; the January 28, 1998 plenary record names the
-individual proposal for each project and records unanimous approval of the
-substitute text. Ley 26572 links to
+records with dated votes. Ley 27024 links to Executive Project 3869/98-CR; the
+December 11 plenary record confirms its individual title and vote count. Ley
+26993 links to Executive Project 3875/98-CR; the Justice Committee record gives
+its proposed article 78 wording and the November 5 plenary record confirms
+unanimous approval. Ley 26981 links to Project 3622/97-CR, whose own Congress
+dossier gives the bill title and whose plenary record reports the September 24,
+1998 vote. Ley 26926 links to Projects 1167/95-CR, 2640/96-CR, 2641/96-CR,
+2644/96-CR, 2666/96-CR, 2668/96-CR, 2680/96-CR and 2950/97-CR; the January 28,
+1998 plenary record names the individual proposal for each project and records
+unanimous approval of the substitute text. Ley 26572 links to
 [Project 640/95-CR, approved by unanimous vote on December 7, 1995](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/8E42873B977293D705257816005A1BFC/$FILE/PLO-1995-19A.pdf#page=77).
-Of the 302 distinct amending laws, 126 still need bill links or individual gap
+Of the 302 distinct amending laws, 125 still need bill links or individual gap
 records. None of the 302 has a nominal vote list transcribed in the archive. The
 period totals in `python -m leyes cobertura` count law links per instrument, so
 a law modifying two instruments appears in both totals. Use
