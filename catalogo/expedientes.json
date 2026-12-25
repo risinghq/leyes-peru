@@ -5189,6 +5189,39 @@
       }
     ]
   },
+  "ley-30076": {
+    "proyecto": "00083/2011-CR",
+    "acumulados": [
+      "00166/2011-CR", "00177/2011-CR", "00179/2011-CR", "00227/2011-CR",
+      "00241/2011-CR", "00303/2011-CR", "00306/2011-CR", "00609/2011-CR",
+      "01024/2011-CR", "01095/2011-CR", "01113/2011-CR", "01274/2011-CR",
+      "01275/2011-CR", "01497/2012-CR", "01580/2012-CR", "01590/2012-CR",
+      "01627/2012-CR", "01652/2012-CR", "01686/2012-CR", "01860/2012-CR",
+      "01867/2012-CR", "01870/2012-CR", "01872/2012-CR", "01878/2012-CR",
+      "01886/2012-CR", "01887/2012-CR", "01912/2012-CR", "01915/2012-CR",
+      "01916/2012-CR", "01928/2012-CR", "01951/2012-CR", "01980/2012-CR",
+      "02043/2012-CR", "02045/2012-CR", "02049/2012-CR", "02051/2012-CR",
+      "02052/2012-CR", "02055/2012-CR", "02056/2012-CR", "02057/2012-CR",
+      "02100/2012-CR", "02101/2012-CR", "02129/2012-CR", "02153/2012-CR",
+      "02154/2012-CR", "02155/2012-CR", "02156/2012-CR", "02157/2012-CR",
+      "02168/2012-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00083",
+    "seguimientos": [
+      {
+        "fecha": "2013-07-16",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó en primera votación y dispensó la segunda votación el texto sustitutorio de 50 proyectos de ley que el informe oficial de producción legislativa identifica como origen de la Ley 30076. Se verificó el número, sufijo y título de cada proyecto contra el cuadro de proyectos del expediente; se excluye el 01937/2012-CR, cuyo retiro del dictamen consta en un oficio del propio expediente.",
+        "fuente": "https://www.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/produccion/produccionlegislativa_2013-2014.pdf#page=10"
+      },
+      {
+        "fecha": "2013-08-19",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30076",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/30076-FTE.pdf#page=1"
+      }
+    ]
+  },
   "ley-30214": {
     "proyecto": "02531/2013-CGR",
     "acumulados": [],
