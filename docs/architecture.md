@@ -9,6 +9,11 @@ inicio de vigencia de cada redacción incorporada.
 vigencia en la fecha solicitada. El archivo en `normas/` proyecta la última
 redacción incorporada para que sus cambios puedan verse con Git.
 
+Una derogación se registra con `"estado": "derogado"` en el índice. Desde esa
+fecha, la consulta y el archivo consolidado muestran la derogación con su
+fuente. La búsqueda omite el texto derogado para ese período. Las versiones
+anteriores siguen disponibles por fecha.
+
 ```sh
 git log -p -- normas/constitucion/1993/articulos/90.md
 git blame normas/constitucion/1993/articulos/90.md
