@@ -549,5 +549,65 @@
     "publicacion": "2026-02-12",
     "captura": "2026-12-25",
     "sha256": "782f37f9bc8363eb27a6510a8a89f3ead04748f7d01642213b1aab4f49bd06bc"
+  },
+  "elperuano-decreto-legislativo-1497": {
+    "archivo": "fuentes/elperuano/decreto-legislativo-1497.txt",
+    "titulo": "Decreto Legislativo 1497. Medidas para promover y facilitar condiciones regulatorias que contribuyan a reducir el impacto en la economía peruana por la emergencia sanitaria producida por el COVID-19",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/1866211-4",
+    "oficial": true,
+    "publicacion": "2020-05-10",
+    "captura": "2026-12-25",
+    "sha256": "6ef85ccccb4734b7577934305fdbfbc23bf54743b60df90889b417a42e1cbce8"
+  },
+  "elperuano-decreto-legislativo-1561": {
+    "archivo": "fuentes/elperuano/decreto-legislativo-1561.txt",
+    "titulo": "Decreto Legislativo 1561. Procedimientos y servicios prestados en exclusividad estandarizados y ratificación de tasas",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2181493-1",
+    "oficial": true,
+    "publicacion": "2023-05-26",
+    "captura": "2026-12-25",
+    "sha256": "1e1d8e62b01263ac15c9cf4859ebec4856ff4881e53710d109f8c39cfc7b6025"
+  },
+  "elperuano-decreto-legislativo-1633": {
+    "archivo": "fuentes/elperuano/decreto-legislativo-1633.txt",
+    "titulo": "Decreto Legislativo 1633. Modificación del numeral 207.2 del artículo 207 de la Ley 27444",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2320348-1",
+    "oficial": true,
+    "publicacion": "2024-08-30",
+    "captura": "2026-12-25",
+    "sha256": "dfad4f46f97b7e1b011e403bf0a4a1abcd504fe0de1bfe1c14368ea3637006ae"
+  },
+  "elperuano-ley-31465": {
+    "archivo": "fuentes/elperuano/ley-31465.txt",
+    "titulo": "Ley 31465. Recepción documental digital",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2063845-4",
+    "oficial": true,
+    "publicacion": "2022-05-04",
+    "captura": "2026-12-25",
+    "sha256": "f317a80bade4fa173fb1838603c1e043b7c7cde45bf103d0148d525f6822b098"
+  },
+  "elperuano-ley-31603": {
+    "archivo": "fuentes/elperuano/ley-31603.txt",
+    "titulo": "Ley 31603. Reducción del plazo para resolver el recurso de reconsideración",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2122112-3",
+    "oficial": true,
+    "publicacion": "2022-11-05",
+    "captura": "2026-12-25",
+    "sha256": "a57d275b33e5036158899b09f2def6e6deb50b9ed559ac51d61b3f5519cd7361"
+  },
+  "elperuano-ley-31724": {
+    "archivo": "fuentes/elperuano/ley-31724.txt",
+    "titulo": "Ley 31724. Reducción del derecho de tramitación para la micro y pequeña empresa",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2167825-2",
+    "oficial": true,
+    "publicacion": "2023-04-11",
+    "captura": "2026-12-25",
+    "sha256": "45840b356f7e9f012e1b7f8b9d51fafe3d31a7ab441daa04f9b692def49ed0b0"
   }
 }

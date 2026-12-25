@@ -1,6 +1,6 @@
 from functools import cache
 
-from leyes import fuentes, gramatica, spij
+from leyes import enmiendas, fuentes, gramatica, spij
 from leyes.corpus import ROOT, exigir_https, leer_json
 
 CONSTITUCION = "constitucion-1993"
@@ -92,7 +92,10 @@ def leer(clave, textos=None):
     lector = spij.Lector(
         registro["desde"], clave, vigencias(), registro.get("secciones", ()), resoluciones(clave)
     )
-    return lector.leer(renglones(registro, textos))
+    norma = lector.leer(renglones(registro, textos))
+    if "enmiendas" in registro:
+        enmiendas.aplicar(norma, leer_json(registro["enmiendas"]), actos())
+    return norma
 
 
 @cache

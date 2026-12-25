@@ -78,6 +78,12 @@ Otherwise it adds an entry to `revision/<law>.tsv` with the unit, the line, the
 reason and the text of the annotation. `python -m leyes revision` counts the
 entries, and `ver` prints them for the article you read.
 
+The 2019 TUO lists amendments without printing their text.
+[`catalogo/enmiendas-tuo-2019.json`](../catalogo/enmiendas-tuo-2019.json) points
+to the published paragraphs and identifies the text they replace.
+[`leyes/enmiendas.py`](../leyes/enmiendas.py) checks the publication date
+against the annotation, then applies the text under the TUO's article numbers.
+
 The Constitution admits no open entry. A law with open entries has the state
 `en revisión`, never `verificado`.
 

@@ -118,6 +118,17 @@ class HistoriaTest(ConDirectorio):
 
 
 class IngestaTest(ConDirectorio):
+    def test_enmiendas_del_tuo_muestran_texto_y_fuente_en_su_fecha(self):
+        norma = "pe-ley-27444-tuo"
+        cambio = consulta("diferencia", "44", "2023-05-26", "2023-05-27", "--norma", norma)
+        self.assertEqual(cambio.returncode, 0, cambio.stderr)
+        self.assertIn("\n+44.3. El TUPA y la norma de aprobación", cambio.stdout)
+        self.assertIn("\n a) Solicita o exige", cambio.stdout)
+
+        resultado = consulta("historial", "218", "--norma", norma)
+        self.assertEqual(resultado.returncode, 0, resultado.stderr)
+        self.assertIn("2024-08-31\tdecreto-legislativo-1633\thttps://busquedas.elperuano.pe/dispositivo/NL/2320348-1", resultado.stdout)
+
     def test_las_reformas_procesales_conservan_los_parrafos_vecinos(self):
         casos = (
             ("TP-III", "2026-07-21", "2026-07-22", "No podrán seguirse", "La excepción a esta norma"),

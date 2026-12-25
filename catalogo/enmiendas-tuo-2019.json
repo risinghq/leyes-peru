@@ -1,0 +1,27 @@
+[
+  {"unidad":"20","acto":"decreto-legislativo-1497","tramos":[{"lineas":[93,93]}]},
+  {"unidad":"40","acto":"decreto-legislativo-1561","renumerar":["36","40"],"tramos":[
+    {"lineas":[47,47],"sumilla":true}, {"lineas":[51,51]}
+  ]},
+  {"unidad":"41","acto":"decreto-legislativo-1561","renumerar":["36-A","41"],"tramos":[
+    {"lineas":[53,53],"sumilla":true}, {"lineas":[55,65],"desde":"41.1 "}
+  ]},
+  {"unidad":"43","acto":"decreto-legislativo-1561","renumerar":["37","43"],"tramos":[
+    {"lineas":[71,71],"desde":"43.3 ","hasta":"43.4 "}, {"lineas":[73,73],"desde":"43.4 "}
+  ]},
+  {"unidad":"44","acto":"decreto-legislativo-1561","renumerar":["38","44"],"tramos":[
+    {"lineas":[79,79],"desde":"44.3 ","hasta":"44.4 "},
+    {"lineas":[83,83],"desde":"44.8 ","hasta":"a) Solicita"},
+    {"lineas":[87,87],"desde":"Asimismo, incurre en responsabilidad administrativa el Alcalde","hasta":"Sin perjuicio de lo anterior, las exigencias"}
+  ]},
+  {"unidad":"53","acto":"decreto-legislativo-1561","renumerar":["44","53"],"tramos":[{"lineas":[95,95],"desde":"53.7 "}]},
+  {"unidad":"54","acto":"ley-31724","renumerar":["45","54"],"tramos":[{"lineas":[65,65],"desde":"54.2 "}]},
+  {"unidad":"124","acto":"ley-31465","tramos":[{"lineas":[25,25],"desde":"5. La dirección del lugar","hasta":"6. La relación"}]},
+  {"unidad":"125","acto":"ley-31465","renumerar":["114","125"],"tramos":[{"lineas":[31,31],"desde":"125.1 ","hasta":"125.2 "}]},
+  {"unidad":"128","acto":"ley-31465","renumerar":["117","128"],"tramos":[{"lineas":[37,39],"desde":"128.1 ","hasta":"128.2 "}]},
+  {"unidad":"134","acto":"ley-31465","renumerar":["123","134"],"tramos":[
+    {"lineas":[47,47],"desde":"134.2 ","hasta":"134.3 "}, {"lineas":[49,49],"desde":"134.3 "}
+  ]},
+  {"unidad":"218","acto":"ley-31603","renumerar":["207","218"],"tramos":[{"lineas":[19,27],"desde":"218.1 "}]},
+  {"unidad":"218","acto":"decreto-legislativo-1633","renumerar":["207","218"],"tramos":[{"lineas":[37,37],"desde":"218.2 "}]}
+]
