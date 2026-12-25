@@ -1,0 +1,22 @@
+# Leyes del Perú
+
+Corpus versionado de la legislación peruana. El piloto cubre el artículo 90 de
+la Constitución de 1993 a partir de la edición oficial de diciembre de 2023.
+
+```sh
+git clone https://github.com/risinghq/leyes-peru.git
+cd leyes-peru
+```
+
+Con Python 3.12 puedes consultar el texto en una fecha determinada.
+
+```sh
+python -m leyes ver 90 --fecha 2024-03-20
+```
+
+- [Texto consolidado del artículo 90](normas/constitucion/1993/articulos/90.md).
+- Historial de reformas y fuentes con `python -m leyes historial 90`.
+- Búsqueda en el corpus con `python -m leyes buscar Senado`.
+- [Expediente de una propuesta archivada](proyectos/06132-2020-cr.json).
+
+Consulta el [manual](docs/readme.md).

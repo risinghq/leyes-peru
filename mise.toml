@@ -1,0 +1,5 @@
+[tools]
+python = '3.12'
+
+[tasks.check]
+run = ['python -m leyes check', 'python -m unittest discover -s tests']

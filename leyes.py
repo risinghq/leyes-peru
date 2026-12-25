@@ -1,0 +1,146 @@
+import argparse
+import json
+import re
+import sys
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+ARTICLE_ID = re.compile(r"[0-9]+(?:-[A-Z]+)?")
+
+
+def records(directory):
+    return {
+        path.stem: json.loads(path.read_text(encoding="utf-8"))
+        for path in sorted((ROOT / directory).glob("*.json"))
+    }
+
+
+def source_url(record):
+    url = record["fuente"]
+    if not url.startswith("https://"):
+        raise ValueError(f"fuente sin URL HTTPS: {url}")
+    return url
+
+
+def article_versions(article):
+    if not ARTICLE_ID.fullmatch(article):
+        raise ValueError(f"identificador de artículo inválido: {article}")
+
+    directory = ROOT / "versiones" / "constitucion" / "1993" / article
+    index = directory / "indice.json"
+    if not index.is_file():
+        raise ValueError(f"artículo fuera de la cobertura: {article}")
+
+    versions = json.loads(index.read_text(encoding="utf-8"))
+    dates = [date.fromisoformat(version["desde"]) for version in versions]
+    if not dates or dates != sorted(set(dates)):
+        raise ValueError(f"fechas vacías, duplicadas o fuera de orden: {article}")
+
+    for version in versions:
+        source_url(version)
+        filename = f'{version["desde"]}.md'
+        version["texto"] = (directory / filename).read_text(encoding="utf-8")
+        if not version["texto"].startswith(f"# Artículo {article}\n"):
+            raise ValueError(f"encabezado de artículo inválido: {filename}")
+
+    return versions
+
+
+def version_at(article, day):
+    for version in reversed(article_versions(article)):
+        if date.fromisoformat(version["desde"]) <= day:
+            return version
+    raise ValueError(f"fecha anterior a la cobertura del artículo {article}")
+
+
+def article_paths():
+    return sorted((ROOT / "versiones/constitucion/1993").glob("*/indice.json"))
+
+
+def normalize(text):
+    return text.casefold()
+
+
+def search(query, day):
+    for index in article_paths():
+        article = index.parent.name
+        versions = article_versions(article)
+        if day < date.fromisoformat(versions[0]["desde"]):
+            continue
+
+        version = version_at(article, day)
+        for line in version["texto"].splitlines():
+            if normalize(query) in normalize(line):
+                print(f"{article}\t{line}")
+
+
+def validate():
+    reforms = records("reformas")
+    votes = records("votaciones")
+
+    for reform in reforms.values():
+        source_url(reform)
+        date.fromisoformat(reform["publicacion"])
+        for vote in reform["votaciones"]:
+            if vote not in votes:
+                raise ValueError(f"votación sin registro: {vote}")
+
+    for vote in votes.values():
+        source_url(vote)
+        date.fromisoformat(vote["fecha"])
+
+    for proposal in records("proyectos").values():
+        source_url(proposal)
+        if date.fromisoformat(proposal["resultado_fecha"]) < date.fromisoformat(proposal["presentacion"]):
+            raise ValueError("resultado anterior a la presentación del proyecto")
+
+    articles = article_paths()
+    if not articles:
+        raise ValueError("el corpus no contiene artículos")
+
+    for index in articles:
+        article = index.parent.name
+        versions = article_versions(article)
+        for version in versions[1:]:
+            reform = reforms[version["reforma"]]
+            if version["desde"] < reform["publicacion"]:
+                raise ValueError(f"vigencia anterior a la publicación: {article}")
+
+        current = ROOT / "normas/constitucion/1993/articulos" / f"{article}.md"
+        if current.read_text(encoding="utf-8") != versions[-1]["texto"]:
+            raise ValueError(f"texto consolidado distinto de su última versión: {article}")
+
+    print(f"Corpus válido. Artículos: {len(articles)}. Reformas: {len(reforms)}. Votaciones: {len(votes)}.")
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Consultar el corpus constitucional del Perú.")
+    commands = parser.add_subparsers(dest="command", required=True)
+    commands.add_parser("check", help="Validar el corpus y sus referencias.")
+    for command, argument in [("ver", "articulo"), ("buscar", "consulta")]:
+        subparser = commands.add_parser(command)
+        subparser.add_argument(argument)
+        subparser.add_argument("--fecha", type=date.fromisoformat, default=date.today())
+    history = commands.add_parser("historial")
+    history.add_argument("articulo")
+
+    args = parser.parse_args()
+    try:
+        if args.command == "check":
+            validate()
+        elif args.command == "ver":
+            print(version_at(args.articulo, args.fecha)["texto"], end="")
+        elif args.command == "buscar":
+            search(args.consulta, args.fecha)
+        else:
+            for version in article_versions(args.articulo):
+                print(f'{version["desde"]}\t{version.get("reforma", "base")}\t{version["fuente"]}')
+    except (KeyError, OSError, ValueError) as error:
+        print(f"Error: {error}", file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
