@@ -1,11 +1,21 @@
 {
   "ley-25291": {
     "brecha": {
-      "detalle": "Los índices del Archivo del Congreso para Diputados 1990–1992, Senado 1990–1992 y Diputados 1985–1990 no permitieron identificar con seguridad el proyecto que dio lugar a esta ley. No se registra un número de proyecto ni una votación sin un expediente individual que los confirme.",
+      "detalle": "El índice del Archivo del Congreso identifica el Proyecto del Senado 263, presentado el 30/10/1985 por Gastón Acurio Velarde, para modificar los artículos 1776 y 1781 del Código Civil. Esos artículos coinciden con la materia de la Ley 25291, pero el índice no documenta que el proyecto fuera aprobado ni que originara esa ley. El vínculo legislativo queda sin confirmar.",
       "fuentes": [
+        "https://www.congreso.gob.pe/Docs/Archivo/files/proyectos_ley_senado_1985-1990.pdf#page=17",
+        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25291.pdf"
+      ]
+    },
+    "seguimientos": []
+  },
+  "ley-25372": {
+    "brecha": {
+      "detalle": "La Ley 25372 modifica el artículo 2028 del Código Civil. El texto oficial indica que el Congreso la comunicó para promulgación el 14/12/1991 y fue publicada el 27/12/1991. Los índices del Archivo del Congreso para Diputados y Senado 1990–1992 consultados no permiten identificar el proyecto individual ni documentar su trámite.",
+      "fuentes": [
+        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25372.pdf",
         "https://www3.congreso.gob.pe/Docs/Archivo/files/copia_de_diputados_90-92.pdf",
-        "https://www3.congreso.gob.pe/Docs/Archivo/files/senado_90-92.pdf",
-        "https://www3.congreso.gob.pe/Docs/Archivo/files/c%C3%A1mara_de_diputados_1985-1990.pdf"
+        "https://www3.congreso.gob.pe/Docs/Archivo/files/senado_90-92.pdf"
       ]
     },
     "seguimientos": []
