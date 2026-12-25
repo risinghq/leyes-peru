@@ -91,6 +91,32 @@ class CorpusTest(unittest.TestCase):
         self.assertIn("pe-codigo-penal-dl-635 · 121, 122", result.stdout)
         self.assertIn("AV0491220210709.pdf", result.stdout)
 
+    def test_consulta_todos_los_proyectos_acumulados_de_leyes_historicas(self):
+        grupos = {
+            "ley-29263": (
+                "00728/2006-CR", "00729/2006-CR", "01206/2006-CR", "01268/2006-CR",
+                "01625/2006-CR", "01805/2006-CR", "01972/2006-CR", "02275/2006-CR",
+                "02314/2006-CR", "02325/2006-CR", "02536/2006-CR", "02547/2006-CR",
+            ),
+            "ley-30997": (
+                "01866/2017-CR", "02653/2017-CR", "02750/2017-CR", "02792/2017-CR",
+                "03641/2018-CR", "03963/2018-CR", "04189/2018-CR", "04199/2018-CR",
+                "04468/2018-CR",
+            ),
+            "ley-31146": (
+                "05556/2020-CR", "02481/2017-CR", "02949/2017-CR", "04415/2018-CR",
+                "05050/2020-CR", "05557/2020-CR",
+            ),
+        }
+
+        for ley, proyectos in grupos.items():
+            with self.subTest(ley=ley):
+                result = consulta("expediente", ley)
+
+                self.assertEqual(result.returncode, 0, result.stderr)
+                for proyecto in proyectos:
+                    self.assertIn(proyecto, result.stdout)
+
     def test_decision_de_cambio_de_rubro_del_codigo_penal(self):
         result = consulta("revision", "pe-codigo-penal-dl-635")
 
