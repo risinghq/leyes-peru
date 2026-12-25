@@ -24,7 +24,7 @@ python -m leyes check
 | 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
 | 3. Four laws, text         | Annotations without a decision                           | 15 open        | Open   |
 | 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 57 of 57       | Closed |
-| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 57 of 302      | Open   |
+| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 64 of 302      | Open   |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 2 of 12        | Open   |
 | 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
 | 5. National inventory      | Laws with dated text                                     | 5 of 157       | Open   |
@@ -266,30 +266,20 @@ All 57 amending laws published since July 27, 2021 have a bill and a dated vote.
 The bills for Ley 31333, Ley 31338 and Ley 31347 come from the 2016–2021
 Congress. For Ley 31960, the bill page gives December 19, 2023 and the
 publication register gives December 18. The archive records both dates and uses
-December 18 as the publication date. Of the 302 distinct amending laws, 245
-older laws still need bill links or individual gap records. None of the 302 has
-a nominal vote list transcribed in the archive. The period totals in
-`python -m leyes cobertura` count law links per instrument, so a law modifying
-two instruments appears in both totals. Use `expedientes.leyes_modificatorias()`
-for the distinct denominator.
+December 18 as the publication date. The archive also links Leyes 27153, 29263,
+29783, 30323, 30997, 31146 and 31312 to Congress records with dated votes. Of
+the 302 distinct amending laws, 238 still need bill links or individual gap
+records. None of the 302 has a nominal vote list transcribed in the archive. The
+period totals in `python -m leyes cobertura` count law links per instrument, so
+a law modifying two instruments appears in both totals. Use
+`expedientes.leyes_modificatorias()` for the distinct denominator.
 [2016–2021 law register](https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/D_v07?Count=1000&Expand=2&OpenForm=&Seq=1&Start=1),
 [2023–2024 publication register](https://www.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/publicaciones-24/leyes-2023-2024.pdf#page=7).
 
-Start with the older laws for which Congress already lists a bill or a dated
-vote. Its procedure records identify Ley 29783 in the 2006–2011 register, Ley
-30323 in the 2011–2016 register, Ley 30997 and Ley 31312 in the 2016–2021 files,
-Ley 29263 in the 2008–2009 production report, Ley 31146 in the 2020–2021 report
-and Ley 27153 in the 1998–1999 debate log. Check the complete project
-identifiers and each step before importing them. Record a gap by law for any
-project or vote the archive cannot source. Use `python -m leyes expediente LEY`
-to verify the links that were added.
-[Ley 29783](https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/1a2c115721957e3a05256cdf006c92c0/98427ce8c3405de8052577820054eebe?Click=&OpenDocument=),
-[Ley 30323](https://www2.congreso.gob.pe/Sicr/TraDocEstProc/CLProLey2011.nsf/b82580d36391e10405257e1f006236ca/bd511cd2896a7462052583850063b0c3),
-[Ley 30997](https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/01866PL20191210.pdf#page=17),
-[Ley 31312](https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/06532),
-[Ley 29263](https://www.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/produccion/produccionlegislativa_2008-2009.pdf#page=18),
-[Ley 31146](https://www3.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/historicos/26-07-21-h-funcion-legislativa-al-23-08-21_compressed.pdf#page=157),
-[Ley 27153](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256791007B929F/%24FILE/SLO-1998-16F.pdf#page=3).
+The first sourced batch is linked in `catalogo/expedientes.json`. Continue with
+older laws in Congress registers and record a gap by law when no bill or dated
+vote can be sourced. Use `python -m leyes expediente ley-<number>` to inspect a
+link and `python -m leyes cobertura` to check the distinct-law denominator.
 
 The Civil Code comparison has a decision record. The Criminal Procedure Code and
 the two TUO editions still need one for their respective queues. In the 2019 TUO

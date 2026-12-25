@@ -1,4 +1,141 @@
 {
+  "ley-27153": {
+    "proyecto": "03984/1998-CR",
+    "acumulados": [
+      "04057/1998-CR",
+      "04098/1998-CR",
+      "04240/1998-CR",
+      "04299/1998-CR",
+      "04352/1998-CR",
+      "04538/1998-CR",
+      "04725/1998-CR",
+      "04796/1998-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256791007B929F/$FILE/SLO-1998-16F.pdf#page=3",
+    "seguimientos": [
+      {
+        "fecha": "1999-07-09",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27153",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256791007B929F/$FILE/SLO-1998-16F.pdf#page=3"
+      },
+      {
+        "fecha": "1999-06-15",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "Votación del Pleno. Se aprobó con modificaciones el texto sustitutorio de los proyectos 03984, 04057, 04098, 04240, 04299, 04352, 04538, 04725 y 04796/98-CR.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256791007B929F/$FILE/SLO-1998-16F.pdf#page=3"
+      }
+    ]
+  },
+  "ley-29263": {
+    "proyecto": "00728/2006-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_expdig_2006.nsf/D_v07",
+    "seguimientos": [
+      {
+        "fecha": "2008-10-02",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29263",
+        "fuente": "https://www.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/produccion/produccionlegislativa_2008-2009.pdf#page=18"
+      },
+      {
+        "fecha": "2008-09-04",
+        "estado": "SESIÓN DEL PLENO",
+        "detalle": "Votación del proyecto en la sesión del Pleno. El informe fecha su aprobación el 4 de septiembre de 2008.",
+        "fuente": "https://www.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/produccion/produccionlegislativa_2008-2009.pdf#page=18"
+      }
+    ]
+  },
+  "ley-29783": {
+    "proyecto": "04208/2010-CR",
+    "acumulados": ["04324/2010-CR"],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/1a2c115721957e3a05256cdf006c92c0/98427ce8c3405de8052577820054eebe?Click=&OpenDocument=",
+    "seguimientos": [
+      {
+        "fecha": "2011-08-20",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29783"
+      },
+      {
+        "fecha": "2011-05-12",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el proyecto en primera votación y lo dispensó de segunda votación.",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/1a2c115721957e3a05256cdf006c92c0/98427ce8c3405de8052577820054eebe?Click=&OpenDocument="
+      }
+    ]
+  },
+  "ley-30323": {
+    "proyecto": "04226/2014-CR",
+    "acumulados": ["03313/2013-CR"],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/CLProLey2011.nsf/b82580d36391e10405257e1f006236ca/bd511cd2896a7462052583850063b0c3",
+    "seguimientos": [
+      {
+        "fecha": "2015-05-07",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30323"
+      },
+      {
+        "fecha": "2015-04-09",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "Aprobación en primera votación y dispensa de segunda votación.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/CLProLey2011.nsf/b82580d36391e10405257e1f006236ca/bd511cd2896a7462052583850063b0c3"
+      }
+    ]
+  },
+  "ley-30997": {
+    "proyecto": "01866/2016-CR",
+    "acumulados": [],
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/01866PL20191210.pdf#page=17",
+    "seguimientos": [
+      {
+        "fecha": "2019-08-27",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30997"
+      },
+      {
+        "fecha": "2019-07-23",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "Aprobación en primera votación; el Pleno dispensó la segunda votación.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/01866PL20191210.pdf#page=17"
+      }
+    ]
+  },
+  "ley-31146": {
+    "proyecto": "05556/2020-CR",
+    "acumulados": ["05557/2020-CR"],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/04415",
+    "seguimientos": [
+      {
+        "fecha": "2021-03-30",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31146"
+      },
+      {
+        "fecha": "2021-02-18",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Congreso registra la primera votación y la exoneración de segunda votación.",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/04415"
+      }
+    ]
+  },
+  "ley-31312": {
+    "proyecto": "06532/2020-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/06532",
+    "seguimientos": [
+      {
+        "fecha": "2021-07-25",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31312"
+      },
+      {
+        "fecha": "2021-07-15",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Congreso registra la primera votación y la exoneración de segunda votación.",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/06532"
+      }
+    ]
+  },
   "ley-31333": {
     "proyecto": "04912/2019-CR",
     "acumulados": ["04833/2019-CR"],
