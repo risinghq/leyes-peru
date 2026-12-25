@@ -1,0 +1,76 @@
+import hashlib
+import re
+from datetime import date
+
+from leyes.corpus import ROOT, exigir_https, leer_json
+
+CABECERA_DE_PAGINA = re.compile(r"^(Actualizado al \d|Fecha de Publicación:)")
+INICIO_DE_PARRAFO = re.compile(r"^(\s{3,}|\(\*|CONCORDANCIAS|(?:T[ÍI]TULO|CAP[ÍI]TULO|DISPOSICIONES) [A-Z])")
+NIVEL_DE_PDF = re.compile(r"^(?:T[ÍI]TULO|CAP[ÍI]TULO|DISPOSICIONES) [A-Z]")
+
+
+def indice():
+    return leer_json("fuentes/indice.json")
+
+
+def fuente(clave):
+    if clave not in indice():
+        raise ValueError(f"captura fuera del índice de fuentes: {clave}")
+    return indice()[clave]
+
+
+def texto(clave):
+    return (ROOT / fuente(clave)["archivo"]).read_text(encoding="utf-8")
+
+
+def lineas(clave, contenido=None):
+    impresas = numerar(clave, texto(clave) if contenido is None else contenido)
+    return list(parrafos_de_pdf(impresas)) if fuente(clave).get("formato") == "pdf" else impresas
+
+
+def numerar(clave, contenido):
+    return [(f"{clave}:{numero}", linea) for numero, linea in enumerate(contenido.split("\n"), 1)]
+
+
+def parrafos_de_pdf(impresas):
+    lugar, abierto = None, ""
+    for localizador, linea in impresas:
+        linea = linea.replace("\f", "")
+        if not linea.strip() or CABECERA_DE_PAGINA.match(linea):
+            continue
+        if abierto and not INICIO_DE_PARRAFO.match(linea) and not NIVEL_DE_PDF.match(abierto):
+            abierto += f" {linea.strip()}"
+            continue
+        if abierto:
+            yield lugar, abierto
+        lugar, abierto = localizador, linea
+    if abierto:
+        yield lugar, abierto
+
+
+def linea(localizador):
+    clave, _, numero = localizador.partition(":")
+    return texto(clave).split("\n")[int(numero) - 1]
+
+
+def resumen(contenido):
+    return hashlib.sha256(contenido).hexdigest()
+
+
+def revisar():
+    registradas = set()
+    for clave, registro in indice().items():
+        exigir_https(registro["url"])
+        date.fromisoformat(registro["captura"])
+        if registro["publicacion"] is not None:
+            date.fromisoformat(registro["publicacion"])
+        ruta = ROOT / registro["archivo"]
+        if resumen(ruta.read_bytes()) != registro["sha256"]:
+            raise ValueError(f"la captura no coincide con su huella: {clave}")
+        registradas.add(ruta)
+
+    archivadas = {ruta for ruta in (ROOT / "fuentes").rglob("*") if ruta.is_file()} - {ROOT / "fuentes/indice.json"}
+    if archivadas != registradas:
+        sueltas = sorted(str(ruta.relative_to(ROOT)) for ruta in archivadas ^ registradas)
+        raise ValueError(f"capturas sin registrar en el índice: {sueltas}")
+    return len(registradas)

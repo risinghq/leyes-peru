@@ -1,0 +1,130 @@
+from functools import cache
+
+from leyes import fuentes, spij
+from leyes.corpus import ROOT, leer_json
+
+CONSTITUCION = "constitucion-1993"
+ROTULOS = {
+    "titulo": "Título",
+    "capitulo": "Capítulo",
+    "subcapitulo": "Subcapítulo",
+    "seccion": "Sección",
+    "libro": "Libro",
+}
+
+
+def instrumentos():
+    return leer_json("catalogo/instrumentos.json")
+
+
+def instrumento(clave):
+    if clave not in instrumentos():
+        raise ValueError(f"norma fuera de la cobertura: {clave}")
+    return instrumentos()[clave]
+
+
+def actos():
+    return leer_json("catalogo/actos.json")
+
+
+def procedencia(clave, norma, evidencia):
+    captura = fuentes.fuente(evidencia[0].partition(":")[0])
+    if not captura["oficial"]:
+        return {"fuente": captura["url"], "oficial": False}
+    return {"fuente": fuente_del_acto(clave, norma)}
+
+
+def fuente_del_acto(clave, norma):
+    acto = actos().get(clave)
+    if acto is None:
+        return fuentes.fuente(instrumento(norma)["capturas"][0]["id"])["url"]
+    return acto.get("fuente") or fuentes.fuente(acto["captura"])["url"]
+
+
+def vigencias():
+    return {clave: acto["vigencia"]["desde"] for clave, acto in actos().items() if "vigencia" in acto}
+
+
+def ubicar(renglones, texto, ocurrencia):
+    posiciones = [i for i, (_, renglon) in enumerate(renglones) if " ".join(renglon.split()).startswith(texto)]
+    exactas = [i for i in posiciones if renglones[i][1].rstrip() == texto] or posiciones
+    if len(exactas) < ocurrencia:
+        raise ValueError(f"la captura no contiene la línea inicial: {texto}")
+    return exactas[ocurrencia - 1]
+
+
+def renglones(registro, textos=None):
+    leidos = []
+    for parte in registro["capturas"]:
+        propios = fuentes.lineas(parte["id"], (textos or {}).get(parte["id"]))
+        fin = ubicar(propios, parte["fin"], 1) if "fin" in parte else len(propios)
+        leidos += propios[ubicar(propios, parte["inicio"], parte["ocurrencia"]):fin]
+    for inserto in registro.get("insertos", ()):
+        posicion = ubicar(leidos, inserto["antes_de"], 1)
+        ajenos = fuentes.lineas(inserto["id"])
+        leidos[posicion:posicion] = ajenos[ubicar(ajenos, inserto["inicio"], 1):ubicar(ajenos, inserto["fin"], 1)]
+    return leidos
+
+
+def resoluciones(clave):
+    ruta = f"revision/{clave}.json"
+    return leer_json(ruta) if (ROOT / ruta).is_file() else []
+
+
+def leer(clave, textos=None):
+    registro = instrumento(clave)
+    lector = spij.Lector(
+        registro["desde"], clave, vigencias(), registro.get("secciones", ()), resoluciones(clave)
+    )
+    return lector.leer(renglones(registro, textos))
+
+
+@cache
+def lectura(clave):
+    return leer(clave)
+
+
+def version_en(versiones, dia):
+    return next((version for version in reversed(versiones) if version["desde"] <= dia), None)
+
+
+def aviso_de_vigencia(versiones, dia):
+    for version in versiones:
+        for clave in version["actos"]:
+            vigencia = actos().get(clave, {}).get("vigencia")
+            if vigencia and vigencia["no_antes"] <= dia < vigencia["desde"] == version["desde"]:
+                return (
+                    f"{clave} se publicó antes de esta fecha y rige desde {vigencia['desde']}: "
+                    f"«{vigencia['clausula']}». Se muestra el último texto en vigor."
+                )
+    return None
+
+
+def titulo(unidad):
+    if unidad.clase == "articulo" and unidad.id.startswith("TP-"):
+        return f"{unidad.encabezado} del Título Preliminar"
+    if unidad.clase == "articulo" and unidad.seccion is None:
+        return unidad.encabezado
+    if unidad.clase == "nivel":
+        return ", ".join(f"{ROTULOS[clase]} {numero.upper()}" for clase, numero in unidad.ruta)
+    if unidad.clase == "seccion":
+        return {"PREAMBULO": "Preámbulo", "DECLARACION": "Declaración"}.get(unidad.encabezado, unidad.encabezado)
+    seccion = unidad.seccion.replace("-", " ")
+    return f"Disposiciones {seccion}. {unidad.encabezado.strip(' .-').capitalize()}"
+
+
+def evidencia(norma, unidad, version):
+    cambios = [
+        cambio.linea
+        for cambio in norma.cambios
+        if cambio.unidad in {unidad.id, "bloque"} and cambio.acto.id in version["actos"]
+    ]
+    textos = [
+        parrafo.linea
+        for parrafo in unidad.parrafos
+        if parrafo.desde == version["desde"] and parrafo.acto in version["actos"] and not parrafo.es_sumilla
+    ]
+    halladas = list(dict.fromkeys(cambios + textos[:1]))
+    if not halladas:
+        raise ValueError(f"versión sin evidencia: {unidad.id} desde {version['desde']}")
+    return halladas

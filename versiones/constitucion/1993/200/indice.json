@@ -1,0 +1,28 @@
+{
+  "titulo": "Artículo 200",
+  "clase": "articulo",
+  "versiones": [
+    {
+      "desde": "1993-12-31",
+      "actos": [
+        "constitucion-1993"
+      ],
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682678",
+      "evidencia": [
+        "H682678:4780"
+      ]
+    },
+    {
+      "desde": "1995-06-13",
+      "actos": [
+        "ley-26470"
+      ],
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H767331",
+      "evidencia": [
+        "H682678:4789",
+        "H682678:4802",
+        "H682678:4792"
+      ]
+    }
+  ]
+}
