@@ -24,7 +24,7 @@ python -m leyes check
 | 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
 | 3. Four laws, text         | Annotations without a decision                           | 15 open        | Open   |
 | 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 57 of 57       | Closed |
-| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 127 of 302     | Open   |
+| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 128 of 302     | Open   |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 2 of 12        | Open   |
 | 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
 | 5. National inventory      | Laws with dated text                                     | 5 of 157       | Open   |
@@ -289,7 +289,7 @@ title and lists Projects 2481, 2588 and 2591 as grouped initiatives. The
 December 22, 1998 plenary record gives the four project numbers, their authors,
 the collective subject and a vote of 54–6–7. Individual Congress dossiers with
 the titles of Projects 2481/96-CR, 2588/96-CR and 2591/96-CR were not located;
-the docket gap is recorded with the vote. Of the 302 distinct amending laws, 122
+the docket gap is recorded with the vote. Of the 302 distinct amending laws, 121
 still need bill links or individual gap records. Ley 27054 links to Project
 3278/97-CR and ten grouped initiatives. The official voting act identifies
 Projects 3414, 3443, 3469, 3472, 3488, 3533 and 3627/97-CR, and Projects 4053,
@@ -309,6 +309,14 @@ and
 Ley 27074 links to Project 3872/98-CR. The March 11, 1999 plenary record gives
 its individual article 397 subject and records approval by 60–0–3.
 [Plenary record](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256732000783B3/$FILE/SLO-1998-3.pdf#page=36).
+Ley 27115 links to Projects 3991/98-CR and 4185/98-CR. The April 22 plenary act
+records 57 votes in favor, 12 against and 19 abstentions. The Defensoría del
+Pueblo identifies Beatriz Merino Lucero and Ana Elena Townsend Diez Canseco as
+the respective authors and describes the proposals' shared subject. The
+individual project titles were not located; the record names that gap.
+[April 22 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/FDAAC7759A95B60A05256D810053DAF8),
+[Informe Defensorial 21](https://www.defensoria.gob.pe/modules/Downloads/informes/defensoriales/informe_21.pdf#page=107),
+[Congress law record](https://www.leyes.congreso.gob.pe/DetLeyNume_1p.aspx?xNorma=6&xNumero=27115&xTipoNorma=0).
 None of the 302 has a nominal vote list transcribed in the archive. The period
 totals in `python -m leyes cobertura` count law links per instrument, so a law
 modifying two instruments appears in both totals. Use
