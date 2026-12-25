@@ -145,7 +145,12 @@ def validate():
         versions = article_versions(article)
         if versions[0]["texto"] is None:
             raise ValueError(f"derogación sin texto anterior: {article}")
-        for version in versions[1:]:
+        for position, version in enumerate(versions):
+            if version.get("estado") == "incorporado" and position:
+                raise ValueError(f"incorporación posterior a la primera versión: {article}")
+            if position == 0 and version.get("estado") != "incorporado":
+                continue
+
             reform = reforms[version["reforma"]]
             if version["desde"] < reform["publicacion"]:
                 raise ValueError(f"vigencia anterior a la publicación: {article}")
@@ -173,15 +178,20 @@ def main():
         if args.command == "check":
             validate()
         elif args.command == "ver":
-            version = version_at(article_versions(args.articulo), args.fecha)
-            if version is None:
+            versions = article_versions(args.articulo)
+            version = version_at(versions, args.fecha)
+            if version is not None:
+                print(display_text(args.articulo, version), end="")
+            elif versions[0].get("estado") == "incorporado":
+                first = versions[0]
+                print(f'Artículo {args.articulo} incorporado desde {first["desde"]} por {first["reforma"]}.')
+            else:
                 raise ValueError(f"fecha anterior a la cobertura del artículo {args.articulo}")
-            print(display_text(args.articulo, version), end="")
         elif args.command == "buscar":
             search(args.consulta, args.fecha)
         else:
             for version in article_versions(args.articulo):
-                status = "\tderogado" if version["texto"] is None else ""
+                status = f'\t{version["estado"]}' if "estado" in version else ""
                 print(f'{version["desde"]}\t{version.get("reforma", "base")}\t{version["fuente"]}{status}')
     except (KeyError, OSError, ValueError) as error:
         print(f"Error: {error}", file=sys.stderr)
