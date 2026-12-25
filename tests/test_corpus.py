@@ -17,6 +17,17 @@ def consulta(*arguments):
 
 
 class CorpusTest(unittest.TestCase):
+    def test_consulta_el_apendice_de_reformas(self):
+        result = consulta("reformas")
+        filtered = consulta("reformas", "--articulo", "34-A")
+        detail = consulta("reforma", "ley-31042")
+
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(len(result.stdout.splitlines()), 36)
+        self.assertIn("2020-09-15\tley-31042", filtered.stdout)
+        self.assertIn("34-A, 39-A", detail.stdout)
+        self.assertIn("confirma 31042", detail.stdout)
+
     def test_edicion_integra_incluye_el_texto_y_las_disposiciones(self):
         result = consulta("edicion", "2023-12-31")
 

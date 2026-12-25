@@ -22,6 +22,16 @@ El historial de un artículo lista los ejemplares que lo contienen y las
 reformas que lo afectan. Las entradas con fecha de publicación enlazan el
 instrumento. Las redacciones fechadas tienen su propia entrada.
 
+El [catálogo de reformas](../catalogo/reformas.json) recoge el índice del
+apéndice de la edición de mayo de 2026. La búsqueda por artículo usa las
+menciones del apéndice. Los registros de `reformas/` aportan la publicación
+oficial y las votaciones cuando están incorporadas.
+
+```sh
+python -m leyes reformas --articulo 90
+python -m leyes reforma ley-31042
+```
+
 Los índices de [versiones](../versiones/constitucion/1993/90/indice.json)
 vinculan cada artículo con su fuente y sus textos fechados. La primera fecha
 del índice marca el inicio de la cobertura. Las siguientes corresponden al

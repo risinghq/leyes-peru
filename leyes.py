@@ -275,10 +275,36 @@ def show_vote(vote_id, vote):
         print(f'  {source_url(confirmations)}')
 
 
+def reform_catalog():
+    catalog = json.loads((ROOT / "catalogo/reformas.json").read_text(encoding="utf-8"))
+    return {
+        f'ley-{entry["id"]}': {"fuente": source_url(catalog), **entry}
+        for entry in catalog["reformas"]
+    }
+
+
+def list_reforms(article):
+    detailed = records("reformas")
+    for identifier, entry in reform_catalog().items():
+        if article and article not in entry["articulos"]:
+            continue
+        evidence = "votaciones registradas" if identifier in detailed else "apéndice"
+        print(f'{entry["publicacion"]}\t{identifier}\t{entry["titulo"]}\t{evidence}')
+
+
 def show_reform(reform_id):
     reform = records("reformas").get(reform_id)
     if reform is None:
-        raise ValueError(f"reforma fuera de la cobertura: {reform_id}")
+        entry = reform_catalog().get(reform_id)
+        if entry is None:
+            raise ValueError(f"reforma fuera de la cobertura: {reform_id}")
+        print(entry["titulo"])
+        print(f'Publicación · {entry["publicacion"]} · {source_url(entry)}')
+        if entry["articulos"]:
+            print(f'Artículos que menciona el apéndice · {", ".join(entry["articulos"])}')
+        if "nota" in entry:
+            print(entry["nota"])
+        return
 
     print(reform["titulo"])
     print(f'Publicación · {reform["publicacion"]} · {source_url(reform)}')
@@ -310,7 +336,13 @@ def show_history(article):
             print(f'Edición\t{identifier}\t{source_url(edition)}')
             seen = True
 
-    for reform_id, reform in records("reformas").items():
+    detailed = records("reformas")
+    for identifier, entry in reform_catalog().items():
+        if identifier not in detailed and article in entry["articulos"]:
+            print(f'Apéndice\t{entry["publicacion"]}\t{identifier}\t{source_url(entry)}')
+            seen = True
+
+    for reform_id, reform in detailed.items():
         for action, affected in reform.get("articulos_afectados", {}).items():
             if article in affected:
                 print(f'Publicación\t{reform["publicacion"]}\t{reform_id}\t{action}\t{source_url(reform)}')
@@ -361,6 +393,16 @@ def validate():
     validate_proposal_registers()
     reforms = records("reformas")
     votes = records("votaciones")
+    catalog = reform_catalog()
+
+    for identifier, entry in catalog.items():
+        source_url(entry)
+        date.fromisoformat(entry["publicacion"])
+        if any(not ARTICLE_ID.fullmatch(article) for article in entry["articulos"]):
+            raise ValueError(f"artículos inválidos en el catálogo: {identifier}")
+        if identifier in reforms and entry["publicacion"] != reforms[identifier]["publicacion"]:
+            raise ValueError(f"fecha de publicación distinta en el catálogo: {identifier}")
+    print(f"Apéndice constitucional. Reformas: {len(catalog)}.")
 
     for reform in reforms.values():
         source_url(reform)
@@ -442,6 +484,8 @@ def main():
         selection.add_argument("--edicion")
     history = commands.add_parser("historial")
     history.add_argument("articulo")
+    catalog = commands.add_parser("reformas", help="Listar reformas del apéndice del Congreso.")
+    catalog.add_argument("--articulo")
     reform = commands.add_parser("reforma", help="Consultar la publicación, los artículos y las votaciones.")
     reform.add_argument("identificador")
 
@@ -483,6 +527,8 @@ def main():
             search(args.consulta, dated_texts(args.fecha or date.today()))
         elif args.command == "reforma":
             show_reform(args.identificador)
+        elif args.command == "reformas":
+            list_reforms(args.articulo)
         else:
             show_history(args.articulo)
     except (KeyError, OSError, ValueError) as error:

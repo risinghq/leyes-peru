@@ -25,6 +25,7 @@ python -m leyes ver 1 --edicion 2026-05
 - Texto fechado e historial de artículos con `python -m leyes ver 90 --fecha 2026-04-12`
   y `python -m leyes historial 90`.
 - Artículos afectados, publicación y votaciones con `python -m leyes reforma ley-31988`.
+- Registro de las 36 reformas del apéndice del Congreso con `python -m leyes reformas`.
 - [Reconocimiento del Pueblo Afroperuano y sus votaciones](reformas/ley-32189.json).
 - Compilaciones del Código Civil, Código Penal, Código Procesal Penal y el
   TUO de la Ley 27444 con `python -m leyes norma`.
