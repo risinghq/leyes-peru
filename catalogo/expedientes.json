@@ -1084,6 +1084,34 @@
       }
     ]
   },
+  "ley-27753": {
+    "proyecto": "02673/2001-CR",
+    "acumulados": [
+      "01593/2001-CR", "01788/2001-CR", "02242/2001-CR", "02498/2001-CR",
+      "02505/2001-CR", "02457/2001-CR", "02493/2001-CR", "02494/2001-CR",
+      "02578/2001-CR", "02589/2001-CR", "02623/2001-CR", "02449/2001-CR",
+      "02418/2001-CR", "02316/2001-CR", "02328/2001-CR", "02330/2001-CR",
+      "02339/2001-CR", "02383/2001-CR", "02392/2001-CR", "02394/2001-CR",
+      "02399/2001-CR", "02700/2001-CR", "02730/2001-CR", "02352/2001-CR",
+      "02800/2001-CR", "02657/2001-CR", "02092/2001-CR", "02828/2001-CR",
+      "02832/2001-CR", "02833/2001-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/02673",
+    "seguimientos": [
+      {
+        "fecha": "2002-05-21",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó la versión definitiva de los proyectos encabezados por el 2673/2001-CR por 86 votos a favor, uno en contra y dos abstenciones. La ficha del Congreso agrupa 2673 con 30 iniciativas. El acta de debate enumera 2673 y 27 acumulados, luego incorpora el 2833; no menciona 2828 ni 2832. Queda sin conciliar esa diferencia con la ficha del expediente.",
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/A2AE0625272B606905256D810053DBBF"
+      },
+      {
+        "fecha": "2002-06-09",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27753, que modifica los artículos 111, 124 y 274 del Código Penal y el artículo 135 del Código Procesal Penal.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27753.pdf#page=1"
+      }
+    ]
+  },
   "ley-27754": {
     "proyecto": "00243/2001-CR",
     "acumulados": ["01089/2001-CR", "01242/2001-CR"],

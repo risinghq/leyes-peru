@@ -405,7 +405,7 @@ modifying two instruments appears in both totals. Use
 [2016–2021 law register](https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/D_v07?Count=1000&Expand=2&OpenForm=&Seq=1&Start=1),
 [2023–2024 publication register](https://www.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/publicaciones-24/leyes-2023-2024.pdf#page=7).
 
-The first sourced 147 laws are linked in `catalogo/expedientes.json`. Continue
+The first sourced 148 laws are linked in `catalogo/expedientes.json`. Continue
 with older laws in Congress registers and record a gap by law when no bill or
 dated vote can be sourced. Use `python -m leyes expediente ley-<number>` to
 inspect a link and `python -m leyes cobertura` to check the distinct-law
