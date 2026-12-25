@@ -24,7 +24,7 @@ python -m leyes check
 | 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
 | 3. Four laws, text         | Annotations without a decision                           | 15 open        | Open   |
 | 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 57 of 57       | Closed |
-| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 135 of 302     | Open   |
+| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 136 of 302     | Open   |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 2 of 12        | Open   |
 | 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
 | 5. National inventory      | Laws with dated text                                     | 5 of 157       | Open   |
@@ -289,7 +289,7 @@ title and lists Projects 2481, 2588 and 2591 as grouped initiatives. The
 December 22, 1998 plenary record gives the four project numbers, their authors,
 the collective subject and a vote of 54–6–7. Individual Congress dossiers with
 the titles of Projects 2481/96-CR, 2588/96-CR and 2591/96-CR were not located;
-the docket gap is recorded with the vote. Of the 302 distinct amending laws, 115
+the docket gap is recorded with the vote. Of the 302 distinct amending laws, 114
 still need bill links or individual gap records. Ley 27054 links to Project
 3278/97-CR and ten grouped initiatives. The official voting act identifies
 Projects 3414, 3443, 3469, 3472, 3488, 3533 and 3627/97-CR, and Projects 4053,
@@ -357,9 +357,14 @@ November 14.
 presidential observation and approved a modified substitute text by 80–0–1. The
 law was published on November 15.
 [November 4 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/DDECD10F01BC9EBA05256D810053DB1B),
-[Law 27202](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27202.pdf). None
-of the 302 has a nominal vote list transcribed in the archive. The period totals
-in `python -m leyes cobertura` count law links per instrument, so a law
+[Law 27202](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27202.pdf). Ley
+27225 links Project 5509/99-CR, presented by the Poder Ejecutivo. On December
+14, the Pleno approved the final wording to amend articles 296-B and 402 by
+68–16–12. The law was published on December 17.
+[December 14 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/21DDB99381C6CA5505256D810053DB23),
+[official law record](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27224.pdf).
+None of the 302 has a nominal vote list transcribed in the archive. The period
+totals in `python -m leyes cobertura` count law links per instrument, so a law
 modifying two instruments appears in both totals. Use
 `expedientes.leyes_modificatorias()` for the distinct denominator.
 [2016–2021 law register](https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/D_v07?Count=1000&Expand=2&OpenForm=&Seq=1&Start=1),
