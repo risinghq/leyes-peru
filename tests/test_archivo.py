@@ -359,7 +359,7 @@ class CodigosTest(unittest.TestCase):
         posterior = consulta("historial", "279-C", *norma)
 
         self.assertEqual(resultado.returncode, 0, resultado.stderr)
-        self.assertIn("La sucesión entre la Ley 30299 y el D. Leg. 1237 sigue en revisión", resultado.stderr)
+        self.assertIn("no se valida la versión mostrada para el intervalo del 6 de julio al 29 de octubre de 2016", resultado.stderr)
         self.assertEqual(resultado.stdout.count("El que, sin estar debidamente autorizado, fabrica"), 1)
         self.assertIn("2016-07-06\tley-30299\t", posterior.stdout)
 
