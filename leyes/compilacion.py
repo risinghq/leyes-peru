@@ -98,13 +98,42 @@ def resoluciones(clave):
     return leer_json(ruta) if (ROOT / ruta).is_file() else []
 
 
+def incorporaciones(registro, lineas):
+    bloques = registro.get("incorporaciones", {})
+    if not bloques:
+        return
+
+    por_linea = {
+        linea: (posicion, gramatica.compactar(texto))
+        for posicion, (linea, texto) in enumerate(lineas)
+    }
+    for inicio, bloque in bloques.items():
+        fin, clave = bloque["anotacion"], bloque["acto"]
+        primero, encabezado = por_linea[inicio]
+        ultimo, renglon = por_linea[fin]
+        nivel = gramatica.NIVEL.match(encabezado) or gramatica.NIVEL_SUELTO.match(encabezado)
+        nota = gramatica.ANOTACION.match(renglon)
+        acto = gramatica.leer_acto(nota[2], vigencias()) if nota else None
+
+        if (
+            primero >= ultimo or not nivel or not nota or "incorporad" not in nota[2].lower()
+            or not acto or acto.id != clave or not acto.fechado
+            or actos()[clave]["publicacion"] != acto.publicacion.isoformat()
+        ):
+            raise ValueError(f"incorporación sin encabezado o anotación verificados: {inicio}, {fin}")
+        exigir_https(actos()[clave]["fuente"])
+        yield inicio, spij.Incorporacion(fin, acto)
+
+
 def leer(clave, textos=None):
     registro = instrumento(clave)
+    lineas = renglones(registro, textos)
     lector = spij.Lector(
         registro["desde"], registro.get("acto_base", clave), vigencias(),
         registro.get("secciones", ()), resoluciones(clave), edicion=registro.get("edicion", False), actos=actos(),
+        incorporaciones=dict(incorporaciones(registro, lineas)),
     )
-    norma = lector.leer(renglones(registro, textos))
+    norma = lector.leer(lineas)
     if "enmiendas" in registro:
         enmiendas.aplicar(norma, leer_json(registro["enmiendas"]), actos())
     return norma

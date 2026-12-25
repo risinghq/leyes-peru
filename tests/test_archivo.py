@@ -355,6 +355,26 @@ class CodigosTest(unittest.TestCase):
         self.assertIn("6. El hecho es cometido por dos o más personas.", reubicado.stdout)
         self.assertIn("7. La víctima se encuentra en estado de gestación.", reubicado.stdout)
 
+    def test_el_numero_reutilizado_conserva_el_periodo_derogado(self):
+        norma = ("--norma", "pe-codigo-penal-dl-635")
+        original = consulta("ver", "323", "--fecha", "1992-05-06", *norma)
+        derogado = consulta("ver", "323", "--fecha", "1992-05-07", *norma)
+        incorporado = consulta("ver", "323", "--fecha", "2000-05-30", *norma)
+
+        for resultado in (original, derogado, incorporado):
+            self.assertEqual(resultado.returncode, 0, resultado.stderr)
+        self.assertIn("tengan por resultado su desaparición", original.stdout)
+        self.assertIn("Derogado desde 1992-05-07", derogado.stdout)
+        self.assertIn("por su diferencia racial", incorporado.stdout)
+
+    def test_los_articulos_siguen_la_vigencia_del_capitulo_incorporado(self):
+        norma = ("--norma", "pe-codigo-penal-dl-635")
+        for articulo in ("437-A", "437-B", "437-C"):
+            with self.subTest(articulo=articulo):
+                resultado = consulta("historial", articulo, *norma)
+                self.assertEqual(resultado.returncode, 0, resultado.stderr)
+                self.assertTrue(resultado.stdout.startswith("2026-05-17\tley-32595\t"), resultado.stdout)
+
     def test_diferencia_entre_dos_fechas(self):
         resultado = consulta("diferencia", "89", "2024-12-11", "2024-12-12")
 

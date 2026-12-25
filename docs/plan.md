@@ -62,7 +62,7 @@ needs the legal number of each chamber in `leyes/votaciones.py`.
 | Law                     | Articles       | Open annotations | Paragraphs that match the reference edition |
 | ----------------------- | -------------- | ---------------- | ------------------------------------------- |
 | Civil Code              | 2,122 of 2,122 | 0                | 3,717 of 3,740                              |
-| Penal Code              | 452 of 452     | 78               | 2,054 of 2,130                              |
+| Penal Code              | 452 of 452     | 52               | 2,063 of 2,137                              |
 | Criminal Procedure Code | 566 of 566     | 5                | 2,431 of 2,494                              |
 | TUO of Ley 27444 (2019) | 265 of 265     | 0                | 1,421 of 1,462                              |
 | TUO of Ley 27444 (2026) | 244 of 244     | 0                | 1,387 of 1,458                              |
@@ -90,6 +90,15 @@ Work in this order:
    [Ley 31146, articles 2–4](https://busquedas.elperuano.pe/dispositivo/NL/1939453-1),
    [D. S. 007-2019-JUS](https://busquedas.elperuano.pe/dispositivo/NL/1737282-3),
    [D. S. 004-2020-MINEDU](https://www.congreso.gob.pe/Docs/DGP/DIDP/files/ds_004-2020-minedu.pdf#page=1).
+   Dated queries show the May 7, 1992 repeal of articles 319–324 and their later
+   use for distinct offenses. The abigeato chapter takes effect on August 3,
+   1994, after the June 10 errata to Article 189-B. The archive also dates the
+   other sourced chapter incorporations, including the genetic identification
+   provisions in force on May 17, 2026.
+   [Decreto Ley 25475, articles 22–23](https://www2.congreso.gob.pe/sicr/cendocbib/con3_uibd.nsf/78EF1A354B2A6A56052579900050EFF6/%24FILE/6_DECRETO_LEY_25475.pdf#page=20),
+   [Ley 26326](https://www.leyes.congreso.gob.pe/Documentos/Leyes/26326.pdf),
+   [Congressional register of amendments](https://www2.congreso.gob.pe/sicr/cendocbib/con2_uibd.nsf/771198DA8AB8D48A052577BD006EABC3/%24FILE/DLeg_635.pdf#page=178),
+   [Ley 32595](https://busquedas.elperuano.pe/dispositivo/NL/2516162-1).
 
 The Penal Code and Criminal Procedure Code reference transcriptions read each
 printed column in order. Both editions include the amendments published on their

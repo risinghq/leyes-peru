@@ -70,6 +70,13 @@ class Espera:
     anunciado: bool = True
 
 
+@dataclass
+class Incorporacion:
+    fin: str
+    acto: g.Acto
+    unidades: list = field(default_factory=list)
+
+
 @dataclass(frozen=True)
 class Cambio:
     unidad: str
@@ -87,7 +94,7 @@ class Norma:
 
 
 class Lector:
-    def __init__(self, base, acto_base, vigencias, secciones=(), resoluciones=(), *, actos, edicion=False):
+    def __init__(self, base, acto_base, vigencias, secciones=(), resoluciones=(), *, actos, edicion=False, incorporaciones=None):
         self.base = base
         self.acto_base = acto_base
         self.vigencias = vigencias
@@ -95,6 +102,8 @@ class Lector:
         self.actos = actos
         self.secciones = {titulo: g.identificador(titulo) for titulo in secciones}
         self.resoluciones = {(r["unidad"], r["anotacion"]): r for r in resoluciones}
+        self.incorporaciones = incorporaciones or {}
+        self.incorporacion = None
 
         self.unidades = {}
         self.pendientes = []
@@ -129,6 +138,8 @@ class Lector:
         self.revisar_publicaciones()
         if self.resoluciones:
             raise ValueError(f"resoluciones de revisión sin anotación en la captura: {sorted(self.resoluciones)}")
+        if self.incorporacion:
+            raise ValueError(f"incorporación sin cierre: {self.incorporacion.fin}")
         return Norma(list(self.unidades.values()), self.pendientes, self.anotaciones, self.cambios)
 
     def buscar_reincorporaciones(self, lineas):
@@ -168,9 +179,17 @@ class Lector:
         return False
 
     def leer_linea(self, numero, texto):
+        if numero in self.incorporaciones:
+            self.volcar_previa()
+            if self.incorporacion:
+                raise ValueError(f"incorporaciones superpuestas: {numero}")
+            self.incorporacion = self.incorporaciones[numero]
         anotacion = g.ANOTACION.match(texto)
         if anotacion:
             self.volcar_previa()
+            if self.incorporacion and numero == self.incorporacion.fin:
+                self.terminar_incorporacion(numero, anotacion[2])
+                return
             self.leer_anotacion(numero, anotacion[1], anotacion[2])
             return
 
@@ -180,6 +199,15 @@ class Lector:
         self.previa = (numero, texto)
         if self.espera is not None:
             self.volcar_previa()
+
+    def terminar_incorporacion(self, numero, texto):
+        incorporacion = self.incorporacion
+        self.incorporacion = None
+        self.anotaciones += 1
+        for clave in dict.fromkeys(incorporacion.unidades):
+            unidad = self.unidades[clave]
+            unidad.notas.append(Nota(numero, texto, incorporacion.acto.id))
+            self.cambios.append(Cambio(clave, numero, "incorporad", incorporacion.acto))
 
     def volcar_previa(self):
         if self.previa is not None:
@@ -241,7 +269,7 @@ class Lector:
         self.cerrar_bloque(nivel, espera.linea, espera.acto)
         self.abrir_cita(espera.acto, "bloque")
 
-    def cerrar_bloque(self, nivel, linea, acto):
+    def cerrar_bloque(self, nivel, linea, acto, verbo="sustituido"):
         ruta = tuple(self.ruta_de_nivel(nivel).items())
         for unidad in self.unidades.values():
             if unidad.ruta[: len(ruta)] != ruta:
@@ -250,7 +278,7 @@ class Lector:
             for parrafo in sustituidos:
                 parrafo.hasta, parrafo.acto_fin = acto.desde, acto.id
             if sustituidos:
-                self.cambios.append(Cambio(unidad.id, linea, "sustituido", acto))
+                self.cambios.append(Cambio(unidad.id, linea, verbo, acto))
 
     def clase_de_nivel(self, nivel):
         return g.identificador(nivel[1]).replace("sub-capitulo", "subcapitulo")
@@ -335,6 +363,8 @@ class Lector:
         else:
             self.actual = Unidad(clave, clase, linea, ruta, self.seccion, encabezado, g.separar_comillas(sumilla)[0])
             self.unidades[clave] = self.actual
+        if self.incorporacion:
+            self.incorporacion.unidades.append(clave)
         if cita:
             self.abrir_cita(acto)
         if acto and sumilla:
@@ -418,6 +448,9 @@ class Lector:
         for cita in reversed(self.citas):
             if cita.acto is not None:
                 return cita.acto.desde, cita.acto.id
+        if self.incorporacion and (self.reabierta or self.actual.ultimo_total is None):
+            acto = self.incorporacion.acto
+            return acto.desde, acto.id
         if self.reabierta:
             return self.base, SIN_FECHAR
         if self.actual.ultimo_total is not None:
@@ -567,6 +600,11 @@ class Lector:
         anuncia = g.ANUNCIA_TEXTO.search(texto) is not None
         incorpora = verbo.startswith(("incorpor", "agreg", "adicion", "añad", "anad"))
         restituye = verbo.startswith("restitu")
+        if verbo == "derogad" and ambito == "bloque" and acto.fechado and acto.id in self.actos:
+            nivel = g.NIVEL.match((cambio[1] + cambio[2]).upper())
+            if nivel and tuple(self.ruta_de_nivel(nivel).items()) == tuple(self.ruta.items()):
+                self.cerrar_bloque(nivel, numero, acto, verbo)
+                return
         self.cambios.append(Cambio(self.actual.id, numero, verbo, acto))
         if numero in self.reincorporaciones_leidas:
             return

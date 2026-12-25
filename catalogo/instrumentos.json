@@ -58,6 +58,12 @@
         "fin": "(VER SEGUNDA PARTE",
         "correcciones": [
           {
+            "empieza": "\" CAPITULO II \"A\"",
+            "leer": "\"CAPITULO II-A",
+            "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26326.pdf#page=1",
+            "ubicacion": "Artículo 1, encabezado del capítulo de abigeato"
+          },
+          {
             "empieza": "\"La pena privativa de libertad será no menor de doce ni mayor de quince años, si las conductas antes descritas se realizan con la intervención de un menor de edad u otro inimputable, o desde el interior de un establecimiento penitenciario”.\"",
             "leer": "\"La pena privativa de libertad será no menor de doce ni mayor de quince años, si las conductas antes descritas se realizan con la intervención de un menor de edad u otro inimputable, o desde el interior de un establecimiento penitenciario\".",
             "fuente": "https://busquedas.elperuano.pe/dispositivo/EX/2572858-2",
@@ -70,6 +76,14 @@
         "inicio": "Chantaje",
         "ocurrencia": 1,
         "fin": "VER CUADRO DE MODIFICACIONES",
+        "correcciones": [
+          {
+            "empieza": "(*) Quinta disposición incorporada por el Artículo 7 de la Ley Nº 26926",
+            "leer": "(*) Disposición incorporada por el Artículo 7 de la Ley Nº 26926",
+            "fuente": "https://www.leyes.congreso.gob.pe/documentos/Leyes/26926.pdf#page=2",
+            "ubicacion": "Artículo 7, incorporación de la Quinta Disposición Final y Transitoria"
+          }
+        ],
         "sustituciones": [
           {
             "referencia": "${ES_1794413166602_52}$",
@@ -80,6 +94,16 @@
         ]
       }
     ],
+    "incorporaciones": {
+      "H682692:9829": {"anotacion": "H682692:9861", "acto": "ley-26326"},
+      "H1373649:230": {"anotacion": "H1373649:258", "acto": "ley-27309"},
+      "H1373649:272": {"anotacion": "H1373649:276", "acto": "ley-27309"},
+      "H1373649:3024": {"anotacion": "H1373649:3042", "acto": "ley-27202"},
+      "H1373649:4200": {"anotacion": "H1373649:4301", "acto": "ley-26926"},
+      "H1373649:4308": {"anotacion": "H1373649:4320", "acto": "ley-27270"},
+      "H1373649:4374": {"anotacion": "H1373649:4381", "acto": "ley-27636"},
+      "H1373649:6652": {"anotacion": "H1373649:6670", "acto": "ley-32595"}
+    },
     "contraste": {
       "compilacion": "pe-codigo-penal-dl-635",
       "fecha": "2026-11-09"
