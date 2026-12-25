@@ -1125,6 +1125,25 @@
       }
     ]
   },
+  "ley-27482": {
+    "proyecto": "00582/2000-CR",
+    "acumulados": ["01305/2000-CR", "01816/2000-CR"],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_2000.nsf/ProyectosExpDigital/00582",
+    "seguimientos": [
+      {
+        "fecha": "2001-05-24",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó por unanimidad el texto sustitutorio de los Proyectos 582, 1305 y 1816/2000-CR, con 84 votos a favor y 85 congresistas presentes. El artículo 7 incorpora un párrafo al artículo 401 del Código Penal. El encabezado de la lista nominal del acta dice 1806, pero el debate y la ficha oficial del expediente identifican el proyecto acumulado como 1816.",
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/2C4E478B6E67A75B05256D810053DB7E"
+      },
+      {
+        "fecha": "2001-06-15",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27482, que regula la publicación de la declaración jurada de ingresos y de bienes y rentas de los funcionarios y servidores públicos del Estado.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27482.pdf#page=1"
+      }
+    ]
+  },
   "ley-27636": {
     "proyecto": "00264/2001-CR",
     "acumulados": ["00615/2001-CR"],
