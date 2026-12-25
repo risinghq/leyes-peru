@@ -5170,6 +5170,25 @@
       }
     ]
   },
+  "ley-30096": {
+    "proyecto": "00034/2011-CR",
+    "acumulados": ["00307/2011-CR", "01136/2011-CR"],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00034",
+    "seguimientos": [
+      {
+        "fecha": "2013-09-12",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó en primera votación y dispensó la segunda votación el texto sustitutorio de los Proyectos 034/2011-CR («Ley de los Delitos Informáticos»), 307/2011-CR («Ley especial sobre delitos cometidos con el uso de las tecnologías de la información y comunicaciones») y 1136/2011-CR («Ley que modifica el artículo 207-C del Código Penal incorporando el delito de robo de identidad virtual, e incorpora el artículo 207-D, delito informático agravado»). La página del expediente enumera además otras iniciativas, pero el dictamen final de la Comisión de Justicia y el Diario de los Debates identifican estas tres como el texto sustitutorio votado.",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00034"
+      },
+      {
+        "fecha": "2013-10-22",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30096",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/30096-FTE.pdf#page=1"
+      }
+    ]
+  },
   "ley-30214": {
     "proyecto": "02531/2013-CGR",
     "acumulados": [],
