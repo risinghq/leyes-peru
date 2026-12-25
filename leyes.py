@@ -1,7 +1,9 @@
 import argparse
+import csv
 import json
 import re
 import sys
+from collections import Counter
 from datetime import date
 from pathlib import Path
 
@@ -58,11 +60,8 @@ def article_paths():
     return sorted((ROOT / "versiones/constitucion/1993").glob("*/indice.json"))
 
 
-def normalize(text):
-    return text.casefold()
-
-
 def search(query, day):
+    needle = query.casefold()
     for index in article_paths():
         article = index.parent.name
         versions = article_versions(article)
@@ -71,8 +70,35 @@ def search(query, day):
 
         version = version_at(article, day)
         for line in version["texto"].splitlines():
-            if normalize(query) in normalize(line):
+            if needle in line.casefold():
                 print(f"{article}\t{line}")
+
+
+def validate_vote(vote_id, vote):
+    source_url(vote)
+    date.fromisoformat(vote["fecha"])
+    for tally in vote["recuentos"]:
+        source_url(tally)
+
+    nominal = vote.get("nominal")
+    if nominal is None:
+        return
+
+    source_url(nominal)
+    path = ROOT / "votaciones" / f"{vote_id}.csv"
+    with path.open(encoding="utf-8", newline="") as stream:
+        reader = csv.DictReader(stream)
+        if reader.fieldnames != ["name", "vote"]:
+            raise ValueError(f"encabezado nominal inválido: {path.name}")
+        rows = list(reader)
+
+    names = {row["name"].strip().casefold() for row in rows}
+    if "" in names or len(names) != len(rows):
+        raise ValueError(f"nombres vacíos o duplicados: {path.name}")
+
+    tally = Counter(row["vote"] for row in rows)
+    if tally != Counter(nominal["recuento"]):
+        raise ValueError(f"el recuento nominal no coincide: {path.name}")
 
 
 def validate():
@@ -86,9 +112,8 @@ def validate():
             if vote not in votes:
                 raise ValueError(f"votación sin registro: {vote}")
 
-    for vote in votes.values():
-        source_url(vote)
-        date.fromisoformat(vote["fecha"])
+    for vote_id, vote in votes.items():
+        validate_vote(vote_id, vote)
 
     for proposal in records("proyectos").values():
         source_url(proposal)
