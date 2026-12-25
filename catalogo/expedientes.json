@@ -925,7 +925,7 @@
     "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/D0C0BCDAF26C230205256D810053DB27",
     "seguimientos": [
       {
-        "fecha": "1999-11-04",
+        "fecha": "2000-05-03",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El acta identifica el Proyecto 2505-96-CR, cuya autógrafa había sido observada por el Ejecutivo. Tras debatir las observaciones y corregir el texto, el Pleno aprobó el proyecto por 52 votos a favor, 3 en contra y 12 abstenciones.",
         "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/D0C0BCDAF26C230205256D810053DB27"
@@ -935,6 +935,31 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 27265, Ley de protección a los animales domésticos y a los animales silvestres mantenidos en cautiverio.",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27265.pdf"
+      }
+    ]
+  },
+  "ley-27270": {
+    "proyecto": "04173/1998-CR",
+    "acumulados": ["04184/1998-CR"],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568D6001517A0/$FILE/SLO-1999-3C.pdf#page=1",
+    "seguimientos": [
+      {
+        "fecha": "2000-05-04",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó por unanimidad, con 65 votos, el texto sustitutorio de los Proyectos 4173 y 4184/98-CR sobre delitos de discriminación; el texto incorporó al Código Penal el artículo 323.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568D6001517A0/$FILE/SLO-1999-3C.pdf#page=1"
+      },
+      {
+        "fecha": "2000-05-10",
+        "estado": "RECONSIDERACIÓN APROBADA EN EL PLENO",
+        "detalle": "El Pleno aprobó por 69 votos a favor, 2 en contra y 4 abstenciones la reconsideración del artículo 323, para retirar la frase redundante «por su identidad sexual»; el texto publicado no contiene esa frase.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568DB007649D1/$FILE/SLO-1999-4.pdf#page=3"
+      },
+      {
+        "fecha": "2000-05-29",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27270, Ley contra actos de discriminación.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27270.pdf#page=1"
       }
     ]
   },

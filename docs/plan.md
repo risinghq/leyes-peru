@@ -371,21 +371,30 @@ with 93 votes in favor. The law was published on December 26.
 [Law 27244](https://www2.congreso.gob.pe/sicr/cendocbib/con2_uibd.nsf/A9FC1BA552AFDE11052577E30074E77F/$FILE/7Ley27244.pdf#page=1),
 [official Penal Code publication note](https://www2.congreso.gob.pe/sicr/cendocbib/con5_uibd.nsf/930F1C21337D6263052586F40028372A/$FILE/CODIGOPENAL.pdf#page=158).
 Ley 27265 links Project 2505/96-CR. After the Executive observed the autógrafa,
-the Pleno approved the corrected text on November 4, 1999, by 52–3–12. The law
-was published on May 22, 2000.
-[November 4 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/D0C0BCDAF26C230205256D810053DB27),
+the Pleno approved the corrected text on May 3, 2000, by 52–3–12. The law was
+published on May 22, 2000.
+[May 3 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/D0C0BCDAF26C230205256D810053DB27),
 [Law 27265](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27265.pdf). None
-of the 302 has a nominal vote list transcribed in the archive. The period totals
-in `python -m leyes cobertura` count law links per instrument, so a law
+Ley 27270 links Projects 4173 and 4184/98-CR. On May 4, the Pleno approved their
+substitute text unanimously, with 65 votes. On May 10, it approved a
+reconsideration by 69–2–4 to remove the redundant phrase “por su identidad
+sexual” from article 323; the published law excludes that phrase. The law was
+published on May 29.
+[May 4 Diario de Debates](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568D6001517A0/$FILE/SLO-1999-3C.pdf#page=1),
+[May 10 Diario de Debates](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568DB007649D1/$FILE/SLO-1999-4.pdf#page=3),
+[Law 27270](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27270.pdf#page=1).
+None of the 302 has a nominal vote list transcribed in the archive. The period
+totals in `python -m leyes cobertura` count law links per instrument, so a law
 modifying two instruments appears in both totals. Use
 `expedientes.leyes_modificatorias()` for the distinct denominator.
 [2016–2021 law register](https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/D_v07?Count=1000&Expand=2&OpenForm=&Seq=1&Start=1),
 [2023–2024 publication register](https://www.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/publicaciones-24/leyes-2023-2024.pdf#page=7).
 
-The first sourced batch is linked in `catalogo/expedientes.json`. Continue with
-older laws in Congress registers and record a gap by law when no bill or dated
-vote can be sourced. Use `python -m leyes expediente ley-<number>` to inspect a
-link and `python -m leyes cobertura` to check the distinct-law denominator.
+The first sourced 139 laws are linked in `catalogo/expedientes.json`. Continue
+with older laws in Congress registers and record a gap by law when no bill or
+dated vote can be sourced. Use `python -m leyes expediente ley-<number>` to
+inspect a link and `python -m leyes cobertura` to check the distinct-law
+denominator.
 
 The Civil Code comparison has a decision record. The Criminal Procedure Code and
 the two TUO editions still need one for their respective queues. In the 2019 TUO
