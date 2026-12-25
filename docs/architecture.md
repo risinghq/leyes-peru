@@ -1,5 +1,27 @@
 # Corpus y procedencia
 
+Las [ediciones](../ediciones/) contienen transcripciones de publicaciones
+oficiales. El JSON junto al texto identifica el editor, la edición y el PDF.
+La fecha del nombre identifica la edición. El PDF de diciembre de 2023 indica
+el mes de edición.
+
+```sh
+python -m leyes edicion
+python -m leyes edicion 2023-12-31
+python -m leyes ver 1 --edicion 2026-05
+python -m leyes buscar sufragio --edicion 2023-12-31
+python -m leyes comparar 102-A 2023-12-31 2026-05
+```
+
+La consulta con `--edicion` lee un ejemplar concreto. La consulta con
+`--fecha` usa los historiales de vigencia incorporados. La búsqueda sin
+opciones usa la fecha del sistema y se limita a esos historiales.
+La edición de mayo de 2026 incluye redacciones anteriores y cambios en
+notas del Congreso. La comparación refleja el contenido de los ejemplares.
+El historial de un artículo lista los ejemplares que lo contienen y las
+reformas que lo afectan. Las entradas con fecha de publicación enlazan el
+instrumento. Las redacciones fechadas tienen su propia entrada.
+
 Los índices de [versiones](../versiones/constitucion/1993/90/indice.json)
 vinculan cada artículo con su fuente y sus textos fechados. La primera fecha
 del índice marca el inicio de la cobertura. Las siguientes corresponden al
@@ -36,6 +58,33 @@ recuentos de otras fuentes con el alcance de cada publicación y registra las
 constancias orales por separado.
 Los registros en `proyectos/` conservan
 el expediente y el resultado, incluso cuando el proyecto se archiva.
+
+Los [registros de SPLEY](../catalogo/proyectos.json) conservan número, fecha
+de presentación, estado y título tal como los devuelve el Congreso en la
+fecha de captura. La consulta enlaza los expedientes del período 2021–2026.
+Para el período 2026–2031, conserva las filas que devuelve SPLEY y enlaza a
+su buscador.
+
+```sh
+python -m leyes proyectos bicameralidad --periodo 2021 --estado "Al Archivo"
+python herramientas/importar-proyectos.py 2021 proyectos/registro-2021.csv
+```
+
+El importador verifica el total devuelto por SPLEY y los números de proyecto
+antes de reemplazar el CSV. Actualiza la fecha y el total en el catálogo
+después de verificar una captura nueva.
+
+Las [compilaciones fundacionales](../catalogo/fundacionales.json) son copias
+de consulta en texto de las ediciones de El Peruano. El catálogo conserva la
+fecha de corte editorial de cada PDF. Las copias pueden incluir notas de la
+edición. El PDF enlazado conserva la presentación original.
+En páginas con varias columnas, la extracción puede alterar el orden de
+lectura. El Código Civil incluye material suplementario de la compilación.
+
+```sh
+python -m leyes norma
+python -m leyes norma pe-codigo-civil-dl-295 --buscar propiedad
+```
 
 Las fuentes de consulta incluyen el [SPIJ público](https://spij.minjus.gob.pe/spij-ext-web/#/sidenav),
 [El Peruano](https://busquedas.elperuano.pe/) y el

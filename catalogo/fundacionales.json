@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "jurisdiction": "PE",
+  "records": [
+    {
+      "id": "pe-codigo-civil-dl-295",
+      "title": "Código Civil",
+      "instrument": "Decreto Legislativo N.° 295",
+      "location": "ediciones/fundacionales/pe-codigo-civil-dl-295.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=60",
+        "format": "application/pdf",
+        "cover_date": "2025-01-23",
+        "text_cutoff_date": "2025-01-23"
+      },
+      "sha256": "bd07bbbff0941aa50d4e145a03d781508a89a0b3604269152ac1b7bef484a51d",
+      "text_method": "pdftotext (Poppler default reading order); covers, contents, running headers, and clearly bounded non-operative material removed; amendment annotations retained."
+    },
+    {
+      "id": "pe-codigo-penal-dl-635",
+      "title": "Código Penal",
+      "instrument": "Decreto Legislativo N.° 635",
+      "location": "ediciones/fundacionales/pe-codigo-penal-dl-635.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=2",
+        "format": "application/pdf",
+        "cover_date": "2026-11-08",
+        "text_cutoff_date": "2026-11-08"
+      },
+      "sha256": "16a55ecec07c4ed125c74d7b1ad70a5a66c644bca5f9967eeb22dd7f1e8e4c02",
+      "text_method": "pdftotext (Poppler default reading order); covers, contents, running headers, and clearly bounded non-operative material removed; amendment annotations retained."
+    },
+    {
+      "id": "pe-codigo-procesal-penal-dl-957",
+      "title": "Código Procesal Penal",
+      "instrument": "Decreto Legislativo N.° 957",
+      "location": "ediciones/fundacionales/pe-codigo-procesal-penal-dl-957.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=70003",
+        "format": "application/pdf",
+        "cover_date": "2026-12-15",
+        "text_cutoff_date": "2026-12-15"
+      },
+      "sha256": "d2e7aac8eaea1a3c555fd6f06f8354444d35474c48de3e69dc97cfef5097796e",
+      "text_method": "pdftotext (Poppler default reading order); covers, contents, running headers, and clearly bounded non-operative material removed; amendment annotations retained."
+    },
+    {
+      "id": "pe-ley-27444-tuo",
+      "title": "TUO de la Ley del Procedimiento Administrativo General",
+      "instrument": "Ley N.° 27444; TUO aprobado por Decreto Supremo N.° 006-2026-JUS",
+      "location": "ediciones/fundacionales/pe-ley-27444-tuo.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=12",
+        "format": "application/pdf",
+        "cover_date": "2026-04-30",
+        "text_cutoff_date": "2026-04-30"
+      },
+      "sha256": "203caa4c3bcfb3ddbad0d6168a081573dd44e6558e297dae5dff5cf0388326f3",
+      "text_method": "pdftotext (Poppler default reading order); covers, contents, running headers, and clearly bounded non-operative material removed; amendment annotations retained."
+    }
+  ]
+}

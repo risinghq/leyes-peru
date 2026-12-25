@@ -1,0 +1,13 @@
+{
+  "fuente": "https://api.congreso.gob.pe/spley-portal-service/proyecto-ley/lista-con-filtro",
+  "periodos": {
+    "2021": {
+      "captura": "2026-12-25",
+      "registros": 14864
+    },
+    "2026": {
+      "captura": "2026-12-25",
+      "registros": 7
+    }
+  }
+}

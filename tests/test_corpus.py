@@ -17,6 +17,60 @@ def consulta(*arguments):
 
 
 class CorpusTest(unittest.TestCase):
+    def test_edicion_integra_incluye_el_texto_y_las_disposiciones(self):
+        result = consulta("edicion", "2023-12-31")
+
+        self.assertEqual(result.returncode, 0, result.stderr)
+        for section in ["Preámbulo", "Artículo 1\n", "Artículo 206\n", "Declaración"]:
+            self.assertIn(f"## {section}", result.stdout)
+
+    def test_compara_la_incorporacion_del_senado_entre_ediciones(self):
+        result = consulta("comparar", "102-A", "2023-12-31", "2026-05")
+
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("+++ 2026-05/102-A", result.stdout)
+        self.assertIn("atribuciones del", result.stdout)
+        self.assertIn("Senado", result.stdout)
+
+    def test_consulta_de_un_articulo_sin_historial(self):
+        result = consulta("ver", "1", "--edicion", "2023-12-31")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("La defensa de la persona humana", result.stdout)
+        self.assertNotIn("Artículo 2", result.stdout)
+
+        matches = consulta("buscar", "fin supremo", "--edicion", "2023-12-31")
+        self.assertEqual(matches.returncode, 0, matches.stderr)
+        self.assertIn("1\tLa defensa", matches.stdout)
+
+    def test_reconocimiento_del_pueblo_afroperuano(self):
+        before = consulta("ver", "89", "--fecha", "2024-12-11")
+        after = consulta("ver", "89", "--fecha", "2024-12-12")
+        reform = consulta("reforma", "ley-32189")
+
+        self.assertEqual(before.returncode, 0, before.stderr)
+        self.assertEqual(after.returncode, 0, after.stderr)
+        self.assertEqual(reform.returncode, 0, reform.stderr)
+        self.assertNotIn("Pueblo Afroperuano", before.stdout)
+        self.assertIn("Pueblo Afroperuano", after.stdout)
+        self.assertIn("favor 109, contra 0, abstencion 1", reform.stdout)
+
+    def test_consulta_el_registro_del_congreso(self):
+        result = consulta("proyectos", "02280/2021-CR", "--periodo", "2021")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("2022-06-06\tPublicada en el Diario Oficial El Peruano", result.stdout)
+        self.assertIn("/expediente/2021/2280", result.stdout)
+
+        archived = consulta("proyectos", "--periodo", "2021", "--estado", "Al Archivo")
+        self.assertEqual(archived.returncode, 0, archived.stderr)
+        self.assertEqual(len(archived.stdout.splitlines()), 275)
+
+    def test_busca_en_la_compilacion_del_codigo_civil(self):
+        result = consulta("norma", "pe-codigo-civil-dl-295", "--buscar", "propiedad")
+
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("idNorma=60", result.stdout)
+        self.assertIn("pe-codigo-civil-dl-295\t", result.stdout)
+
     def test_reforma_enlaza_los_articulos_y_la_evidencia_de_votacion(self):
         result = consulta("reforma", "ley-31988")
 
@@ -113,3 +167,10 @@ class CorpusTest(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertIn("2026-04-12\tley-31988\t", result.stdout)
         self.assertIn("2272076-2", result.stdout)
+
+    def test_historial_enlaza_la_reforma_sin_redaccion_fechada(self):
+        result = consulta("historial", "206")
+
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("Edición\t2026-05", result.stdout)
+        self.assertIn("Publicación\t2024-03-20\tley-31988", result.stdout)

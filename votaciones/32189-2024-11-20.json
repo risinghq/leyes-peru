@@ -1,0 +1,41 @@
+{
+  "fecha": "2024-11-20",
+  "organo": "Pleno del Congreso",
+  "sesion": "PLO-2024-24",
+  "etapa": "segunda votación",
+  "texto": "Texto sustitutorio del Proyecto de Ley 2280/2021-CR",
+  "resultado": "aprobado",
+  "fuente": "https://www.congreso.gob.pe/Docs/DGP/diariodebates/files/aprobacion-insistencia/periodo-2021-2026/2024/plo-2024-24.pdf#page=15",
+  "constancias": {
+    "fuente": "https://www.congreso.gob.pe/Docs/DGP/diariodebates/files/aprobacion-insistencia/periodo-2021-2026/2024/plo-2024-24.pdf#page=15",
+    "favor": [
+      "Paredes Fonseca", "Ugarte Mamani", "Zeta Chunga", "Palacios Huamán",
+      "Balcázar Zelada", "Espinoza Vargas", "Trigoso Reátegui", "Limachi Quispe",
+      "Alva Rojas", "Soto Palacios", "Bazán Calderón", "Portalatino Ávalos",
+      "Quiroz Barboza", "Paredes Gonzales"
+    ]
+  },
+  "recuentos": [
+    {
+      "alcance": "Resultado anunciado por la Presidencia",
+      "favor": 95,
+      "contra": 0,
+      "abstencion": 1,
+      "fuente": "https://www3.congreso.gob.pe/Docs/legislativo/TemasTratados/files/24_ctt_20.nov.2024.pdf#page=4"
+    },
+    {
+      "alcance": "Informe del Pleno, incluidos votos orales",
+      "favor": 109,
+      "contra": 0,
+      "abstencion": 1,
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc1NTUw/pdf#page=3"
+    },
+    {
+      "alcance": "Comunicado del Congreso",
+      "favor": 111,
+      "contra": 0,
+      "abstencion": 1,
+      "fuente": "https://comunicaciones.congreso.gob.pe/noticias/congreso-ratifica-en-segunda-votacion-reforma-constitucional-que-reconoce-al-pueblo-afroperuano/"
+    }
+  ]
+}
