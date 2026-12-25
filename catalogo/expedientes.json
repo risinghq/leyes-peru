@@ -5189,6 +5189,25 @@
       }
     ]
   },
+  "ley-29819": {
+    "proyecto": "00008/2011-CR",
+    "acumulados": ["00224/2011-CR", "00350/2011-CR", "00537/2011-PE"],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00008",
+    "seguimientos": [
+      {
+        "fecha": "2011-12-01",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó en primera votación y exoneró de segunda votación el texto sustitutorio conjunto de los Proyectos 00008/2011-CR (incorpora el delito de feminicidio al Código Penal), 00224/2011-CR (mujeres a una vida sin violencia; incorpora el feminicidio al Código Penal), 00350/2011-CR (tipifica el delito de feminicidio) y 00537/2011-PE (modifica el artículo 107 e incorpora el delito de feminicidio). El Diario de los Debates confirma los cuatro números y sus sufijos; el expediente oficial registra los títulos individuales.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29819-TDD.pdf#page=4"
+      },
+      {
+        "fecha": "2011-12-27",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29819, que modifica el artículo 107 del Código Penal e incorpora el feminicidio.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29819.pdf"
+      }
+    ]
+  },
   "ley-29824": {
     "proyecto": "00032/2011-CR",
     "acumulados": ["00312/2011-PJ"],
