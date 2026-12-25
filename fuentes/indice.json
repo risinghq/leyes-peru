@@ -499,5 +499,55 @@
     "publicacion": "2019-01-25",
     "captura": "2026-12-25",
     "sha256": "6c482ed9cfdb542050ce5e551ab9c8d7712a105160e9b32526f458dacce10937"
+  },
+  "elperuano-decreto-legislativo-1605": {
+    "archivo": "fuentes/elperuano/decreto-legislativo-1605.txt",
+    "titulo": "Decreto Legislativo 1605. Investigación del delito e intervención de la Policía Nacional y del Ministerio Público",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2246611-4",
+    "oficial": true,
+    "publicacion": "2023-12-21",
+    "captura": "2026-12-25",
+    "sha256": "4c56de64c0a15289a5727933024bf32a357f41fb9155f84f5d2417e109ec2617"
+  },
+  "elperuano-ley-32130": {
+    "archivo": "fuentes/elperuano/ley-32130.txt",
+    "titulo": "Ley 32130. Investigación del delito y agilización de los procesos penales",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2332876-1",
+    "oficial": true,
+    "publicacion": "2024-10-10",
+    "captura": "2026-12-25",
+    "sha256": "8917322f029a2a55e7692d87a445a5ecaacbae7cf8b074f2d1df9eae0686ef2f"
+  },
+  "elperuano-ley-32181": {
+    "archivo": "fuentes/elperuano/ley-32181.txt",
+    "titulo": "Ley 32181. Presunción de inocencia y protección del personal policial",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2352315-2",
+    "oficial": true,
+    "publicacion": "2024-12-11",
+    "captura": "2026-12-25",
+    "sha256": "52286d0ad17526283ad4edc933534063a02f825f8159e8d5607bcef3c1ad5088"
+  },
+  "elperuano-ley-32255": {
+    "archivo": "fuentes/elperuano/ley-32255.txt",
+    "titulo": "Ley 32255. Restitución y modificación del literal a) del numeral 1 del artículo 261",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2378622-1",
+    "oficial": true,
+    "publicacion": "2025-03-10",
+    "captura": "2026-12-25",
+    "sha256": "843eed26d44cc4c23c57d8c35a680bd422704b44cd9e2f74aebb3bae40a2b763"
+  },
+  "elperuano-decreto-legislativo-1735": {
+    "archivo": "fuentes/elperuano/decreto-legislativo-1735.txt",
+    "titulo": "Decreto Legislativo 1735. Subsistema Especializado contra la Extorsión y sus Delitos Conexos",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2486266-9",
+    "oficial": true,
+    "publicacion": "2026-02-12",
+    "captura": "2026-12-25",
+    "sha256": "782f37f9bc8363eb27a6510a8a89f3ead04748f7d01642213b1aab4f49bd06bc"
   }
 }

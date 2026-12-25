@@ -1,7 +1,7 @@
 from functools import cache
 
-from leyes import fuentes, spij
-from leyes.corpus import ROOT, leer_json
+from leyes import fuentes, gramatica, spij
+from leyes.corpus import ROOT, exigir_https, leer_json
 
 CONSTITUCION = "constitucion-1993"
 ROTULOS = {
@@ -53,12 +53,28 @@ def ubicar(renglones, texto, ocurrencia):
     return exactas[ocurrencia - 1]
 
 
+def corregir_lectura(renglones, correcciones):
+    for correccion in correcciones:
+        exigir_https(correccion["fuente"])
+        esperado = correccion["empieza"]
+        posiciones = [i for i, (_, renglon) in enumerate(renglones) if gramatica.compactar(renglon).startswith(esperado)]
+        if len(posiciones) != 1:
+            raise ValueError(f"la corrección requiere una única línea en la captura: {esperado}")
+
+        posicion = posiciones[0]
+        numero, renglon = renglones[posicion]
+        cuerpo = gramatica.compactar(renglon)
+        renglones[posicion] = (numero, correccion["leer"] + cuerpo[len(esperado):])
+
+
 def renglones(registro, textos=None):
     leidos = []
     for parte in registro["capturas"]:
         propios = fuentes.lineas(parte["id"], (textos or {}).get(parte["id"]))
         fin = ubicar(propios, parte["fin"], 1) if "fin" in parte else len(propios)
-        leidos += propios[ubicar(propios, parte["inicio"], parte["ocurrencia"]):fin]
+        acotados = propios[ubicar(propios, parte["inicio"], parte["ocurrencia"]):fin]
+        corregir_lectura(acotados, parte.get("correcciones", ()))
+        leidos += acotados
     for inserto in registro.get("insertos", ()):
         posicion = ubicar(leidos, inserto["antes_de"], 1)
         ajenos = fuentes.lineas(inserto["id"])

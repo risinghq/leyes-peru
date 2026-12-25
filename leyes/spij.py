@@ -419,6 +419,7 @@ class Lector:
         hallazgo = g.RECTIFICACION.search(texto)
         if hallazgo:
             self.actual.notas.append(Nota(numero, hallazgo[1], None))
+        texto = g.MARCADOR_DE_ENLACE.sub("", texto)
         return g.ACLARACION_EDITORIAL.sub("", g.RECTIFICACION.sub("", texto)).strip()
 
     def empezar_sustitucion(self, cuerpo, abre):
@@ -499,10 +500,13 @@ class Lector:
                 encabezado.es_sumilla = True
         if g.ARTICULO_COMPLETO.search(texto):
             ambito = "unidad"
+        elif g.NUMERAL_COMPLETO.search(texto):
+            ambito = "etiqueta"
         anuncia = g.ANUNCIA_TEXTO.search(texto) is not None
         incorpora = verbo.startswith(("incorpor", "agreg", "adicion", "añad", "anad"))
+        restituye = verbo.startswith("restitu")
         self.cambios.append(Cambio(self.actual.id, numero, verbo, acto))
-        espera = Espera(acto, ambito, marca, texto, numero, not incorpora)
+        espera = Espera(acto, ambito, marca, texto, numero, not (incorpora or restituye))
         resolucion = self.resoluciones.pop((self.actual.id, texto), None)
         if resolucion:
             self.aplicar_resolucion(resolucion, acto)
@@ -581,12 +585,21 @@ class Lector:
         elif ultimo.cita:
             tramo = [p for p in vivos if p.cita == ultimo.cita]
         else:
-            tramo, motivo = self.tramo(espera, None)
-            if motivo:
-                self.pendiente(espera.linea, motivo, espera.anotacion)
+            tramo = self.tramo_incorporado(espera, vivos)
 
         for parrafo in tramo:
             parrafo.desde, parrafo.acto = espera.acto.desde, espera.acto.id
+
+    def tramo_incorporado(self, espera, vivos):
+        if espera.ambito == "parrafo":
+            marcados = [parrafo for parrafo in vivos if espera.marca in parrafo.marcas]
+            if len(marcados) == 1:
+                return marcados
+
+        tramo, motivo = self.tramo(espera, None)
+        if motivo:
+            self.pendiente(espera.linea, motivo, espera.anotacion)
+        return tramo
 
     def cerrar_texto_repetido(self, espera, sueltos):
         for parrafo in self.vivos():

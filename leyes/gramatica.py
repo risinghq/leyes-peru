@@ -34,7 +34,7 @@ UNIDAD = (
     r"Definici[óo]n|Rubro|Nombre\s+del\s+(?:T[íi]tulo|Cap[íi]tulo))"
 )
 CAMBIO = re.compile(
-    rf"^({UNIDAD})\b(.{{0,120}}?)\s+(modificad|sustituid|incorporad|agregad|adicionad|a[ñn]adid|derogad|suprimid|"
+    rf"^({UNIDAD})\b(.{{0,120}}?)\s+(modificad|sustituid|incorporad|restituid|agregad|adicionad|a[ñn]adid|derogad|suprimid|"
     r"reubicad|declarad)[oa]s?\s+(?:y\s+(?:renumerad|modificad|reformad)[oa]s?\s+|INCONSTITUCIONAL(?:ES)?\s+|"
     r"al\s+agregarse\s+[^,.]{1,40}?\s+)?(?:por|mediante|de\s+conformidad\s+con)\b",
     re.IGNORECASE | re.DOTALL,
@@ -48,8 +48,10 @@ ANUNCIA_TEXTO = re.compile(
 CAMBIO_ANUNCIADO = re.compile(r"\b(?:modific|incorpor|deroga)\w+.*\bcorrespondiendo al\b", re.IGNORECASE | re.DOTALL)
 CREDITO = re.compile(r"^\((?:Texto|Art[íi]culo|Numeral|P[áa]rrafo|Literal|Inciso)\b.*\bDecreto Legislativo\b.*\)$|^\(Texto seg[úu]n\b", re.DOTALL)
 ARTICULO_COMPLETO = re.compile(r"quedando redactado el artículo", re.IGNORECASE)
+NUMERAL_COMPLETO = re.compile(r"quedando redactado el numeral", re.IGNORECASE)
 
 ACLARACION_EDITORIAL = re.compile(r"\s*\(\*\)\s*NOTA SPIJ,?")
+MARCADOR_DE_ENLACE = re.compile(r"\$\{MP_\d+_\d+\}\$")
 RECTIFICACION = re.compile(
     r"\s*\(\*\)\s*(RECTIFICADO POR FE DE ERRATAS)\b(?:\s*[.:]?\s*(?=$|\(\*)|(?=\s*[\w,]))", re.IGNORECASE
 )

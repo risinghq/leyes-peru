@@ -118,6 +118,26 @@ class HistoriaTest(ConDirectorio):
 
 
 class IngestaTest(ConDirectorio):
+    def test_las_reformas_procesales_conservan_los_parrafos_vecinos(self):
+        casos = (
+            ("TP-III", "2026-07-21", "2026-07-22", "No podrán seguirse", "La excepción a esta norma"),
+            ("68", "2023-12-21", "2023-12-22", "l. Recibir la manifestación", "m) Reunir"),
+            ("261", "2025-03-10", "2025-03-11", "a) No se presente", "b) El sorprendido"),
+            ("289", "2024-10-10", "2024-10-11", "La calidad y cantidad", "No podrá imponerse"),
+            ("472", "2026-02-12", "2026-02-13", "1. El Fiscal está facultado", "2. El Fiscal requerirá"),
+        )
+        for articulo, antes, despues, cambiado, vecino in casos:
+            with self.subTest(articulo=articulo):
+                resultado = consulta(
+                    "diferencia", articulo, antes, despues,
+                    "--norma", "pe-codigo-procesal-penal-dl-957",
+                )
+                self.assertEqual(resultado.returncode, 0, resultado.stderr)
+                agregados = [linea[1:] for linea in resultado.stdout.splitlines() if linea.startswith("+")]
+                self.assertEqual(sum(linea.startswith(cambiado) for linea in agregados), 1)
+                self.assertIn(f"\n {vecino}", resultado.stdout)
+                self.assertNotIn("Anotación por revisar", resultado.stderr)
+
     def test_el_epigrafe_del_articulo_222_se_sustituye_sin_absorber_el_cuerpo(self):
         resultado = consulta(
             "diferencia", "222", "2026-02-12", "2026-02-13",

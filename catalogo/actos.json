@@ -328,9 +328,46 @@
     "clase": "firma"
   },
   "ley-32735": {
-    "titulo": "Ley que modifica el Código Penal Militar Policial, Decreto Legislativo 1094, y el nuevo Código Procesal Penal, Decreto Legislativo 957, para precisar el delito de función, fortalecer la función milita",
+    "titulo": "Ley que modifica el Código Penal Militar Policial y el Nuevo Código Procesal Penal",
     "publicacion": "2026-07-21",
     "captura": "H1445984",
-    "clase": "otra norma"
+    "clase": "otra norma",
+    "norma": "pe-codigo-procesal-penal-dl-957",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2536798-1"
+  },
+  "decreto-legislativo-1605": {
+    "titulo": "Decreto Legislativo 1605. Investigación del delito e intervención de la Policía Nacional y del Ministerio Público",
+    "publicacion": "2023-12-21",
+    "captura": "elperuano-decreto-legislativo-1605",
+    "clase": "otra norma",
+    "norma": "pe-codigo-procesal-penal-dl-957"
+  },
+  "ley-32130": {
+    "titulo": "Ley 32130. Investigación del delito y agilización de los procesos penales",
+    "publicacion": "2024-10-10",
+    "captura": "elperuano-ley-32130",
+    "clase": "otra norma",
+    "norma": "pe-codigo-procesal-penal-dl-957"
+  },
+  "ley-32181": {
+    "titulo": "Ley 32181. Presunción de inocencia y protección del personal policial",
+    "publicacion": "2024-12-11",
+    "captura": "elperuano-ley-32181",
+    "clase": "otra norma",
+    "norma": "pe-codigo-procesal-penal-dl-957"
+  },
+  "ley-32255": {
+    "titulo": "Ley 32255. Restitución y modificación del literal a) del numeral 1 del artículo 261",
+    "publicacion": "2025-03-10",
+    "captura": "elperuano-ley-32255",
+    "clase": "otra norma",
+    "norma": "pe-codigo-procesal-penal-dl-957"
+  },
+  "decreto-legislativo-1735": {
+    "titulo": "Decreto Legislativo 1735. Subsistema Especializado contra la Extorsión y sus Delitos Conexos",
+    "publicacion": "2026-02-12",
+    "captura": "elperuano-decreto-legislativo-1735",
+    "clase": "otra norma",
+    "norma": "pe-codigo-procesal-penal-dl-957"
   }
 }
