@@ -24,7 +24,7 @@ python -m leyes check
 | 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
 | 3. Four laws, text         | Annotations without a decision                           | 15 open        | Open   |
 | 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 57 of 57       | Closed |
-| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 129 of 302     | Open   |
+| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 130 of 302     | Open   |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 2 of 12        | Open   |
 | 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
 | 5. National inventory      | Laws with dated text                                     | 5 of 157       | Open   |
@@ -289,7 +289,7 @@ title and lists Projects 2481, 2588 and 2591 as grouped initiatives. The
 December 22, 1998 plenary record gives the four project numbers, their authors,
 the collective subject and a vote of 54–6–7. Individual Congress dossiers with
 the titles of Projects 2481/96-CR, 2588/96-CR and 2591/96-CR were not located;
-the docket gap is recorded with the vote. Of the 302 distinct amending laws, 120
+the docket gap is recorded with the vote. Of the 302 distinct amending laws, 119
 still need bill links or individual gap records. Ley 27054 links to Project
 3278/97-CR and ten grouped initiatives. The official voting act identifies
 Projects 3414, 3443, 3469, 3472, 3488, 3533 and 3627/97-CR, and Projects 4053,
@@ -324,7 +324,12 @@ archive retains the number in the approval act. The law was published on May
 23, 1999.
 [April 8 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/4D9E0DC67646C4BC05256D810053DAF6),
 [March 18, 1999 plenary transcript](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256739005AE169/$FILE/SLO-1998-4.pdf#page=2),
-[Law 27118](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27118.pdf). None
+[Law 27118](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27118.pdf). Ley
+27146 links to Project 4806/1998-CR, a proposal from the Executive. The June 3,
+1999 plenary act records approval of the substitute text with 82 votes in favor,
+none against and five abstentions. The law was published on June 24.
+[June 3 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/1AA40F19C0F95B1005256D810053DB00),
+[Law 27146](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27146.pdf). None
 of the 302 has a nominal vote list transcribed in the archive. The period totals
 in `python -m leyes cobertura` count law links per instrument, so a law
 modifying two instruments appears in both totals. Use
