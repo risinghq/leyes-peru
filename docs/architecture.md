@@ -5,6 +5,10 @@ vinculan cada artículo con su fuente y sus textos fechados. La primera fecha
 del índice marca el inicio de la cobertura. Las siguientes corresponden al
 inicio de vigencia de cada redacción incorporada.
 
+Si la primera redacción documenta la creación del artículo, su entrada
+lleva `"estado": "incorporado"` y enlaza la reforma. Una consulta anterior
+a esa fecha informa cuándo se incorporó el artículo.
+
 [La herramienta de consulta](../leyes.py) selecciona la última redacción con
 vigencia en la fecha solicitada. El archivo en `normas/` proyecta la última
 redacción incorporada para que sus cambios puedan verse con Git.
