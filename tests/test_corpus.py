@@ -17,6 +17,25 @@ def consulta(*arguments):
 
 
 class CorpusTest(unittest.TestCase):
+    def test_reforma_enlaza_los_articulos_y_la_evidencia_de_votacion(self):
+        result = consulta("reforma", "ley-31988")
+
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("Publicación · 2024-03-20", result.stdout)
+        self.assertIn("90-A · derogado · 2026-04-12", result.stdout)
+        self.assertIn("102-B · incorporado · 2026-04-12", result.stdout)
+        self.assertIn("Registro nominal en PDF", result.stdout)
+        self.assertIn("votaciones/31988-2024-03-06.csv", result.stdout)
+        self.assertIn("favor 87, contra 30, abstencion 1", result.stdout)
+        self.assertIn("favor 91, contra 30, abstencion 1", result.stdout)
+        self.assertIn("Limachi Quispe", result.stdout)
+
+    def test_reforma_fuera_de_cobertura(self):
+        result = consulta("reforma", "ley-0")
+
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("reforma fuera de la cobertura: ley-0", result.stderr)
+
     def test_incorporacion_de_las_atribuciones_de_ambas_camaras(self):
         for article, chamber in [("102-A", "Senado"), ("102-B", "Cámara de Diputados")]:
             with self.subTest(article=article):
