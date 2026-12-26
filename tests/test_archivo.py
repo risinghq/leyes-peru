@@ -535,6 +535,22 @@ class CodigosTest(unittest.TestCase):
         sin_distrito = consulta("ver", "230", *procesal, "--fecha", "2017-06-30")
         self.assertIn("29 de 34 distritos judiciales", sin_distrito.stderr)
 
+    def test_el_codigo_de_adolescentes_se_aplica_por_partes(self):
+        adolescentes = ("--norma", "pe-codigo-responsabilidad-penal-adolescentes-dl-1348", "--fecha", "2026-12-26")
+        for articulo, aviso in (
+            ("60", "todavía no regía en Lima Norte. Rige allí desde 2027-06-01"),
+            ("160", "en todo el país desde 2018-03-25"),
+            ("181", "en todo el país desde 2026-12-16"),
+        ):
+            with self.subTest(articulo=articulo):
+                resultado = consulta("ver", articulo, *adolescentes, "--distrito", "Lima Norte")
+
+                self.assertEqual(resultado.returncode, 0, resultado.stderr)
+                self.assertIn(aviso, resultado.stderr)
+
+        pendiente = consulta("ver", "175-A", *adolescentes)
+        self.assertNotIn("175-A.1", pendiente.stdout)
+
     def test_un_distrito_desconocido_o_una_norma_sin_calendario_es_un_error(self):
         for norma, distrito, motivo in (
             ("pe-codigo-procesal-penal-dl-957", "Narnia", "distrito judicial desconocido"),
@@ -552,6 +568,7 @@ class CodigosTest(unittest.TestCase):
             ("pe-codigo-penal-dl-635", "20", "2026-01-24", "2. El menor de dieciocho años.\n", "adolescentes"),
             ("pe-codigo-penal-dl-635", "22", "2026-01-23", "entre dieciséis y menos de veintiún", "cuando el agente tenga menos"),
             ("pe-codigo-penal-dl-635", "22", "2026-01-24", "cuando el agente tenga menos de veintiún", "entre dieciséis"),
+            ("pe-codigo-responsabilidad-penal-adolescentes-dl-1348", "TP-I", "2026-01-24", "características personales.\n", "responsabilidad penal ordinaria"),
             ("pe-codigo-civil-dl-295", "337", "1996-01-01", "La sevicia, la injuria grave y", "La injuria grave son"),
             ("pe-codigo-civil-dl-295", "337", "2000-01-01", "La injuria grave son apreciadas", "La sevicia, la injuria"),
         ):

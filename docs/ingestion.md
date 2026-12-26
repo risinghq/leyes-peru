@@ -88,13 +88,14 @@ in the state `por revisar` needs a decision. There are three outcomes:
   It copies the annotation, gives the reason, links the source and names one
   `accion`:
 
-  | `accion`     | Effect                                                                                     |
-  | ------------ | ------------------------------------------------------------------------------------------ |
-  | `cerrar`     | Ends the paragraph that starts with the words in `parrafo`                                 |
-  | `sustituir`  | Ends the paragraphs that start with the words in `parrafos` and puts the quoted text there |
-  | `suprimir`   | Removes the words in `expresiones` from `parrafo`, when a ruling struck only those words   |
-  | `sin-fecha`  | Leaves the change out of the dated text, because no source gives its date                  |
-  | `sin-efecto` | Leaves the change out, because it never altered a dated text                               |
+  | `accion`          | Effect                                                                                     |
+  | ----------------- | ------------------------------------------------------------------------------------------ |
+  | `cerrar`          | Ends the paragraph that starts with the words in `parrafo`                                 |
+  | `sustituir`       | Ends the paragraphs that start with the words in `parrafos` and puts the quoted text there |
+  | `suprimir`        | Removes the words in `expresiones` from `parrafo`, when a ruling struck only those words   |
+  | `sin-fecha`       | Leaves the change out of the dated text, because no source gives its date                  |
+  | `por-reglamentar` | Leaves the change out until the act that starts it is published                            |
+  | `sin-efecto`      | Leaves the change out, because it never altered a dated text                               |
 
 - **The date is known but SPIJ does not print it.** Add `vigencia` to the act.
 - **The reader does not know the form of the annotation.** Extend the grammar in

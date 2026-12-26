@@ -1,0 +1,44 @@
+[
+  {
+    "unidad": "8",
+    "empieza": "En lo que no se encuentre regulado",
+    "clase": "extracción",
+    "detalle": "El texto del PDF sale en otro orden. Las palabras son las mismas."
+  },
+  {
+    "unidad": "10",
+    "empieza": "c. Conocer de los demás casos",
+    "clase": "errata de la referencia",
+    "detalle": "La referencia intercala los literales d) y e) del texto original, que el Decreto Legislativo 1709 ya no trae."
+  },
+  {
+    "unidad": "101",
+    "empieza": "100.2 El auto de enjuiciamiento",
+    "clase": "errata de la publicación",
+    "detalle": "El diario oficial numera «100.2» el segundo numeral del artículo 101. La referencia lo corrige a «101.2».",
+    "fuentes": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01348.pdf#page=17"
+    ]
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "c conocer de los demas casos",
+    "clase": "errata de la referencia",
+    "detalle": "Artículo 10, numeral 10.4. Conserva los literales d) y e) del texto original."
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "si el adolescente tiene entre dieciseis",
+    "clase": "otra versión",
+    "detalle": "Artículo I del Título Preliminar. La referencia trae la oración de la Ley 32330 que la sentencia 00008-2025-PI/TC retira desde el 24 de enero de 2026.",
+    "fuentes": [
+      "https://tc.gob.pe/jurisprudencia/2026/00008-2025-AI.pdf"
+    ]
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "salas penales que conozcan",
+    "clase": "errata de la referencia",
+    "detalle": "Epígrafe anterior del artículo 11. El Decreto Legislativo 1673 lo cambió."
+  }
+]

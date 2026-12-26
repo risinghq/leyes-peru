@@ -1,4 +1,6 @@
-# Entrada en vigencia del Código Procesal Penal
+# Códigos que comienzan por distrito judicial
+
+## Código Procesal Penal
 
 El código comenzó a regir por distrito judicial, entre el 1 de julio de 2006 en
 Huaura y el 15 de junio de 2021 en Lima. El archivo fecha el texto desde su
@@ -24,7 +26,7 @@ Los datos están en
   el resto. Cada uno cita la línea de la captura del SPIJ. Si `alcance` limita
   el adelanto a un numeral o a una clase de proceso, la consulta lo dice.
 
-## Distritos que cambiaron
+### Distritos que cambiaron
 
 Sullana se separó de Piura el 1 de julio de 2011, y la Selva Central se separó
 de Junín. El calendario les da la fecha del distrito del que salieron. El
@@ -34,7 +36,7 @@ distrito de Puente Piedra pasó de Lima Norte a Ventanilla el 3 de marzo de 2020
 [Unidad de Implementación](https://scc.pj.gob.pe/wps/wcm/connect/ncpp/s_ncpp/as_info/),
 [Corte de Puente Piedra–Ventanilla](https://busquedas.elperuano.pe/dispositivo/NL/1877170-1).
 
-## Lo que el calendario no cubre
+### Lo que el calendario no cubre
 
 - Las reglas para los procesos que ya estaban en trámite.
 - Los artículos que otra ley modificó con vigencia nacional sin decir que
@@ -43,3 +45,21 @@ distrito de Puente Piedra pasó de Lima Norte a Ventanilla el 3 de marzo de 2020
 - Las disposiciones modificatorias del código, que rigen en todo el país desde
   el 1 de febrero de 2006. Los numerales 5, 6 y 7 de la segunda rigen desde el 1
   de julio de 2006.
+
+## Código de Responsabilidad Penal de Adolescentes
+
+El código está vigente desde el 25 de marzo de 2018, el día siguiente de la
+publicación de su reglamento. Aún no se aplica entero en ningún distrito. El
+Decreto Supremo 007-2026-JUS fija el primer inicio en Lima Norte, el 1 de junio
+de 2027, y el último, el 1 de agosto de 2032.
+[Calendario oficial](https://busquedas.elperuano.pe/dispositivo/NL/2511513-2).
+
+Se aplican ya en todo el país las medidas socioeducativas y su ejecución: los
+títulos I y II de las secciones VII y VIII. El título III de la sección VIII los
+sigue desde el 16 de diciembre de 2026.
+
+Mientras un distrito espera su fecha, el proceso sigue los capítulos III a VI
+del título II del libro IV del Código de los Niños y Adolescentes. Lo dispone la
+disposición transitoria del Decreto Legislativo 1348, y lo confirma la Corte
+Suprema en la
+[Casación 2172-2021](https://cdn.www.gob.pe/uploads/document/file/2795076/CAS%202172-2021.pdf.pdf).

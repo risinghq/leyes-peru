@@ -17,7 +17,7 @@ POR_REVISAR = "por revisar"
 SIN_FECHA = "sin fecha"
 POR_REGLAMENTAR = "por reglamentar"
 SIN_EFECTO = "sin efecto"
-ESTADO_DE_LA_ACCION = {"sin-fecha": SIN_FECHA, "sin-efecto": SIN_EFECTO}
+ESTADO_DE_LA_ACCION = {"sin-fecha": SIN_FECHA, "por-reglamentar": POR_REGLAMENTAR, "sin-efecto": SIN_EFECTO}
 
 
 @dataclass
@@ -787,7 +787,7 @@ class Lector:
         self.pendiente(espera.linea, resolucion["motivo"], espera.anotacion, ESTADO_DE_LA_ACCION[resolucion["accion"]])
         if g.ANUNCIA_TEXTO.search(espera.anotacion):
             self.espera = replace(espera, ambito="vigencia-pendiente")
-        elif resolucion["accion"] == "sin-fecha":
+        elif resolucion["accion"] != "sin-efecto":
             self.aplazar_incorporacion(espera)
 
     def vivos(self):

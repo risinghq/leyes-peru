@@ -630,16 +630,32 @@
   },
   "pe-codigo-responsabilidad-penal-adolescentes-dl-1348": {
     "titulo": "Código de Responsabilidad Penal de Adolescentes",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "83",
-    "desde": "2017-01-08",
+    "desde": "2018-03-25",
     "articulos": 183,
     "capturas": [
       {
         "id": "H682687",
         "inicio": "TÍTULO PRELIMINAR",
         "ocurrencia": 1,
-        "fin": "CUADRO DE MODIFICACIONES DEL CODIGO DE DE RESPONSABILIDAD PENAL DE ADOLESCENTES"
+        "fin": "CUADRO DE MODIFICACIONES DEL CODIGO DE DE RESPONSABILIDAD PENAL DE ADOLESCENTES",
+        "correcciones": [
+          {
+            "linea": "H682687:233",
+            "empieza": "\"1. El adolescente entre catorce (14) y menos de dieciocho (18) años de edad, es sujeto de derechos y obligaciones, y responde por la comisión de una infracción en virtud de una responsabilidad penal especial, considerándose para ello su edad y características personales. Si el adolescente tiene entre dieciséis (16) y menos de dieciocho (18) años y comete los delitos señalados en el numeral 2 del artículo 20 del Código Penal, se le aplicará responsabilidad penal ordinaria.(*)",
+            "leer": "\"1. El adolescente entre catorce (14) y menos de dieciocho (18) años de edad, es sujeto de derechos y obligaciones, y responde por la comisión de una infracción en virtud de una responsabilidad penal especial, considerándose para ello su edad y características personales. Si el adolescente tiene entre dieciséis (16) y menos de dieciocho (18) años y comete los delitos señalados en el numeral 2 del artículo 20 del Código Penal, se le aplicará responsabilidad penal ordinaria.\"(*)",
+            "fuente": "https://leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32330-TXM.pdf",
+            "ubicacion": "Artículo 2, comillas de cierre del numeral 1"
+          },
+          {
+            "linea": "H682687:1066",
+            "empieza": "SUB CAPÍTULO I I",
+            "leer": "SUB CAPÍTULO II",
+            "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01348.pdf#page=11",
+            "ubicacion": "Encabezado anterior al artículo 57. El diario oficial imprime «CAPÍTULO II» y la fe de erratas lo cambia a subcapítulo"
+          }
+        ]
       }
     ],
     "contraste": {
