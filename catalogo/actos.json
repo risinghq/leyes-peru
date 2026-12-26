@@ -152,8 +152,29 @@
       "criterio": "Primera disposición complementaria final. El Decreto Supremo 001-2018-MIMP, publicado el 10 de febrero de 2018, aprueba el reglamento."
     }
   },
+  "decreto-legislativo-1204": {
+    "titulo": "Decreto Legislativo 1204. Sanciones a adolescentes infractores de la ley penal y su ejecución",
+    "norma": "pe-codigo-ninos-adolescentes-ley-27337",
+    "publicacion": "2015-09-23",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01204.pdf",
+    "clase": "incorporación"
+  },
+  "decreto-legislativo-1348": {
+    "titulo": "Decreto Legislativo 1348. Código de Responsabilidad Penal de Adolescentes",
+    "norma": "pe-codigo-ninos-adolescentes-ley-27337",
+    "publicacion": "2017-01-07",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01348.pdf",
+    "clase": "derogación",
+    "vigencia": {
+      "desde": "2018-03-25",
+      "no_antes": "2017-01-07",
+      "clausula": "entra en vigencia al día siguiente de la publicación de su Reglamento en el diario oficial",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1630176-1",
+      "criterio": "Segunda disposición complementaria final. El Decreto Supremo 004-2018-JUS, publicado el 24 de marzo de 2018, aprueba el reglamento."
+    }
+  },
   "decreto-de-urgencia-019-2019": {
-    "titulo": "Decreto de Urgencia 019-2019. Modificación de la Ley 29988 y de los artículos 36 y 38 del Código Penal",
+    "titulo": "Decreto de Urgencia 019-2019.Modificación de la Ley 29988 y de los artículos 36 y 38 del Código Penal",
     "norma": "pe-codigo-penal-dl-635",
     "publicacion": "2019-12-02",
     "fuente": "https://www.gob.pe/institucion/minedu/normas-legales/419660-019-2019",

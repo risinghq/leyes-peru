@@ -58,8 +58,23 @@ Se aplican ya en todo el país las medidas socioeducativas y su ejecución: los
 títulos I y II de las secciones VII y VIII. El título III de la sección VIII los
 sigue desde el 16 de diciembre de 2026.
 
+### Artículos derogados que se siguen aplicando
+
 Mientras un distrito espera su fecha, el proceso sigue los capítulos III a VI
 del título II del libro IV del Código de los Niños y Adolescentes. Lo dispone la
 disposición transitoria del Decreto Legislativo 1348, y lo confirma la Corte
 Suprema en la
 [Casación 2172-2021](https://cdn.www.gob.pe/uploads/document/file/2795076/CAS%202172-2021.pdf.pdf).
+
+El historial registra que esos artículos se derogaron el 25 de marzo de 2018. La
+consulta muestra su último texto mientras quede un distrito pendiente, y avisa
+hasta cuándo se aplica en el distrito que se indique:
+
+```sh
+python -m leyes ver 200 --norma pe-codigo-ninos-adolescentes-ley-27337 --distrito Tumbes
+```
+
+[`catalogo/ultractividad.json`](../catalogo/ultractividad.json) guarda la regla:
+los artículos, la cláusula que los mantiene y la norma cuyo calendario los
+reemplaza. Los artículos 193 a 199 no figuran, porque el Decreto Legislativo
+1204 los derogó en 2015.

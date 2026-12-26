@@ -135,6 +135,7 @@ class Lector:
         self.espera = None
         self.anuncio = None
         self.bloque_incorporado = None
+        self.derogaciones_anunciadas = {}
         self.apartados = []
 
         self.ruta = {}
@@ -156,6 +157,8 @@ class Lector:
         self.cerrar_unidad(None)
         self.revisar_versiones()
         self.revisar_publicaciones()
+        for unidad, linea, anotacion in self.derogaciones_anunciadas.values():
+            self.pendientes.append(Pendiente(unidad, linea, "derogación anunciada en el encabezado sin su anotación final", anotacion))
         if self.resoluciones:
             raise ValueError(f"resoluciones de revisión sin anotación en la captura: {sorted(self.resoluciones)}")
         if self.incorporacion:
@@ -296,6 +299,7 @@ class Lector:
 
     def cerrar_bloque(self, nivel, linea, acto, verbo=BLOQUE_SUSTITUIDO):
         ruta = tuple(self.ruta_de_nivel(nivel).items())
+        self.derogaciones_anunciadas.pop(ruta, None)
         for unidad in self.unidades.values():
             if unidad.ruta[: len(ruta)] != ruta:
                 continue
@@ -581,14 +585,15 @@ class Lector:
 
     def leer_anotacion(self, numero, marca, texto):
         self.anotaciones += 1
-        texto = g.ACLARACION_EN_ANOTACION.sub("", texto)
+        texto = g.compactar(g.ACLARACION_EN_ANOTACION.sub(" ", texto))
         acto = g.leer_acto(texto, self.vigencias)
         fallo = g.INCONSTITUCIONAL.search(texto)
         cambio = g.CAMBIO.match(texto)
+        delimitado = self.actual is not None and (self.actual.id, texto) in self.resoluciones
 
         if g.BLOQUE_VIGENTE.match(texto) and acto:
             self.abrir_bloque_vigente(numero, texto, acto)
-        elif fallo and acto:
+        elif fallo and acto and not delimitado:
             self.anular(numero, texto, acto, fallo[1])
         elif cambio is None:
             self.anotar(numero, marca, texto, acto)
@@ -618,6 +623,9 @@ class Lector:
                 return
         if g.FALLO_EN_UNA_MENCION.search(texto):
             self.pendiente(numero, "sentencia que declara inconstitucional un texto que la anotación no delimita", texto)
+            return
+        if acto and self.actual and self.actual.clase == "nivel" and g.DEROGACION_DEL_NIVEL.match(texto):
+            self.derogaciones_anunciadas[tuple(self.ruta.items())] = (self.actual.id, numero, texto)
             return
         if acto and g.ANUNCIA_TEXTO.search(texto):
             self.anuncio = Espera(acto, "unidad", marca, texto, numero, True)
@@ -695,7 +703,8 @@ class Lector:
             self.pendiente(numero, "entrada en vigor sin fecha calculable: se cuenta desde el día siguiente a la publicación", texto)
         if verbo == "derogad" and ambito == "bloque" and acto.fechado and acto.id in self.actos:
             nivel = g.NIVEL.match((cambio[1] + cambio[2]).upper())
-            if nivel and tuple(self.ruta_de_nivel(nivel).items()) == tuple(self.ruta.items()):
+            citada = tuple(self.ruta_de_nivel(nivel).items()) if nivel else None
+            if citada and tuple(self.ruta.items())[:len(citada)] == citada:
                 self.cerrar_bloque(nivel, numero, acto, verbo)
                 return
         self.cambios.append(Cambio(self.actual.id, numero, verbo, acto, texto))
@@ -731,6 +740,8 @@ class Lector:
     def incorporar_bloque(self, espera, encabezado):
         nivel = g.NIVEL.match(encabezado.upper())
         ruta = tuple(self.ruta_de_nivel(nivel).items()) if nivel else None
+        if " " not in encabezado and next(reversed(self.ruta), None) == g.identificador(encabezado):
+            ruta = tuple(self.ruta.items())
         if ruta == self.actual.ruta and self.actual.clase == "nivel":
             if self.citas and self.citas[-1].acto is None:
                 cita = self.citas[-1]

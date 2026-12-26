@@ -80,7 +80,7 @@ entry that says the commencement date cannot be calculated.
 ## Resolve a review entry
 
 Read the entry in `revision/<law>.tsv` and find the amending law. Only an entry
-in the state `por revisar` needs a decision. There are three outcomes:
+in the state `por revisar` needs a decision. There are four outcomes:
 
 - **The annotation needs a decision.** Add a resolution to
   `revision/<law>.json`, as in
@@ -98,6 +98,9 @@ in the state `por revisar` needs a decision. There are three outcomes:
   | `sin-efecto`      | Leaves the change out, because it never altered a dated text                               |
 
 - **The date is known but SPIJ does not print it.** Add `vigencia` to the act.
+- **A repealed article still applies in some judicial districts.** Add it to
+  [`catalogo/ultractividad.json`](../catalogo/ultractividad.json) with the
+  clause that keeps it and the law whose calendar replaces it.
 - **The reader does not know the form of the annotation.** Extend the grammar in
   `leyes/gramatica.py` or the reader in `leyes/spij.py`, and check every version
   that the change moves.

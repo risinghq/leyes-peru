@@ -9,6 +9,7 @@ from leyes import (
     normas,
     proyectos,
     reformas,
+    ultractividad,
     votaciones,
 )
 from leyes.compilacion import CONSTITUCION
@@ -26,8 +27,14 @@ def texto_en(norma, unidad, dia):
     if norma == CONSTITUCION:
         return constitucion.texto_en(unidad, dia)
     registro = registro_de(norma, unidad)
-    entrada = compilacion.version_en(registro["versiones"], dia)
+    entrada = version_aplicable(norma, unidad, registro["versiones"], dia)
     return entrada, entrada and normas.texto_de(registro, entrada)
+
+
+def version_aplicable(norma, unidad, versiones, dia):
+    if ultractividad.se_aplica(norma, unidad, dia):
+        return ultractividad.ultimo_texto(versiones, dia)
+    return compilacion.version_en(versiones, dia)
 
 
 def avisos(norma, unidad, dia, distrito=None):
@@ -36,6 +43,9 @@ def avisos(norma, unidad, dia, distrito=None):
         yield aviso
     if norma != CONSTITUCION:
         yield from normas.avisos(norma, unidad, dia)
+    if ultractividad.se_aplica(norma, unidad, dia):
+        yield from ultractividad.avisos(norma, unidad, dia, distrito)
+        return
     yield from calendario.avisos(norma, unidad, dia, distrito)
 
 
@@ -74,7 +84,7 @@ def textos_vigentes(norma, dia):
         return
     for unidad in normas.unidades(norma):
         registro = normas.historia(norma, unidad)
-        entrada = compilacion.version_en(registro["versiones"], dia)
+        entrada = version_aplicable(norma, unidad, registro["versiones"], dia)
         if entrada and entrada["texto"]:
             yield unidad, normas.texto_de(registro, entrada)
 

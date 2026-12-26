@@ -551,6 +551,24 @@ class CodigosTest(unittest.TestCase):
         pendiente = consulta("ver", "175-A", *adolescentes)
         self.assertNotIn("175-A.1", pendiente.stdout)
 
+    def test_el_articulo_ultractivo_conserva_su_texto_hasta_la_fecha_del_distrito(self):
+        ninos = ("--norma", "pe-codigo-ninos-adolescentes-ley-27337")
+        for articulo, fecha, distrito, aviso, texto in (
+            ("200", "2026-12-26", "Lima Norte", "Se aplica en Lima Norte hasta 2027-06-01", "sólo podrá ser detenido"),
+            ("200", "2027-06-01", "Lima Norte", "Ya no se aplica en Lima Norte desde 2027-06-01", "sólo podrá ser detenido"),
+            ("200", "2026-12-26", None, "se aplica en 34 de 34 distritos", "sólo podrá ser detenido"),
+            ("200", "2033-01-01", None, "", "Derogado desde 2018-03-25"),
+            ("229", "2026-12-26", None, "", "Derogado desde 2018-03-25"),
+            ("194", "2026-12-26", None, "", "Derogado desde 2015-09-24"),
+        ):
+            with self.subTest(articulo=articulo, fecha=fecha, distrito=distrito):
+                lugar = ("--distrito", distrito) if distrito else ()
+                resultado = consulta("ver", articulo, *ninos, "--fecha", fecha, *lugar)
+
+                self.assertEqual(resultado.returncode, 0, resultado.stderr)
+                self.assertIn(aviso, resultado.stderr)
+                self.assertIn(texto, resultado.stdout)
+
     def test_un_distrito_desconocido_o_una_norma_sin_calendario_es_un_error(self):
         for norma, distrito, motivo in (
             ("pe-codigo-procesal-penal-dl-957", "Narnia", "distrito judicial desconocido"),
@@ -569,6 +587,8 @@ class CodigosTest(unittest.TestCase):
             ("pe-codigo-penal-dl-635", "22", "2026-01-23", "entre dieciséis y menos de veintiún", "cuando el agente tenga menos"),
             ("pe-codigo-penal-dl-635", "22", "2026-01-24", "cuando el agente tenga menos de veintiún", "entre dieciséis"),
             ("pe-codigo-responsabilidad-penal-adolescentes-dl-1348", "TP-I", "2026-01-24", "características personales.\n", "responsabilidad penal ordinaria"),
+            ("pe-codigo-ninos-adolescentes-ley-27337", "75", "2022-12-03", "Decreto Ley 25475", "183-B del Código Penal.\n"),
+            ("pe-codigo-ninos-adolescentes-ley-27337", "75", "2022-12-04", "182-A, 183, 183-A y 183-B del Código Penal.\n", "Decreto Ley 25475"),
             ("pe-codigo-civil-dl-295", "337", "1996-01-01", "La sevicia, la injuria grave y", "La injuria grave son"),
             ("pe-codigo-civil-dl-295", "337", "2000-01-01", "La injuria grave son apreciadas", "La sevicia, la injuria"),
         ):

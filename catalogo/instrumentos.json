@@ -599,9 +599,21 @@
         "id": "H682689",
         "inicio": "TÍTULO PRELIMINAR",
         "ocurrencia": 2,
-        "fin": "Comuníquese al señor Presidente de la República para su promulgación."
+        "fin": "Comuníquese al señor Presidente de la República para su promulgación.",
+        "correcciones": [
+          {
+            "linea": "H682689:2193",
+            "empieza": "Se podrá solicitar la Tenencia Provisional si el niño fuere menor de tres años y estuviere en peligro su integridad física, debiendo el Juez resolver en los plazo",
+            "leer": "Se podrá solicitar la Tenencia Provisional si el niño fuere menor de tres años y estuviere en peligro su integridad física, debiendo el Juez resolver en el plazo",
+            "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27337.pdf#page=7",
+            "ubicacion": "Artículo 87"
+          }
+        ]
       }
     ],
+    "incorporaciones": {
+      "H682689:4700": {"anotacion": "H682689:4837", "acto": "decreto-legislativo-1204"}
+    },
     "contraste": {
       "compilacion": "pe-codigo-ninos-adolescentes-ley-27337",
       "fecha": "2026-05-30",

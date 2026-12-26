@@ -42,6 +42,8 @@ CAMBIO = re.compile(
     r"al\s+agregarse\s+[^,.]{1,40}?\s+)?(?:por|mediante|de\s+conformidad\s+con)\b",
     re.IGNORECASE | re.DOTALL,
 )
+DEROGACION_DEL_NIVEL = re.compile(r"^DEROGADO por\b")
+"""Bajo el encabezado de un capítulo, anuncia la derogación que la anotación final del capítulo fecha."""
 BLOQUE_VIGENTE = re.compile(r"^(CAP[ÍI]TULO|T[ÍI]TULO)\s+[IVXL]+\s+VIGENTE de conformidad", re.IGNORECASE)
 REUBICACION_EN_DESTINO = re.compile(
     r"\bse dispuso reubicar y renumerar el art[íi]culo \d+(?:-[A-ZÑ])? "

@@ -1,0 +1,21 @@
+[
+  {
+    "unidad": "75",
+    "anotacion": "De conformidad con el Resolutivo 5 del Expediente N° 00005-2020-PI/TC, publicado el 03 diciembre 2022, la frase “Por haberse abierto proceso penal al padre o a la madre (...) por cualquiera de los delitos establecidos en el Decreto Ley 25475, que establece la penalidad para los delitos de terrorismo y los procedimientos para la investigación, la instrucción y el juicio” modificada por la Cuarta Disposición Complementaria Modificatoria de la Ley N° 30963 fue DECLARADA INCONSTITUCIONAL, al no ser suficiente la mera apertura del proceso para que proceda la suspensión de la patria potestad.",
+    "accion": "suprimir",
+    "parrafo": "h) Por haberse abierto proceso penal",
+    "expresiones": [
+      ", o por cualquiera de los delitos establecidos en el Decreto Ley 25475, que establece la penalidad para los delitos de terrorismo y los procedimientos para la investigación, la instrucción y el juicio"
+    ],
+    "motivo": "El resolutivo 5 cita la frase con puntos suspensivos: alcanza al proceso abierto por los delitos del Decreto Ley 25475. Los demás delitos que la Ley 30963 enumera siguen vigentes.",
+    "fuente": "https://tc.gob.pe/jurisprudencia/2022/00005-2020-AI.pdf"
+  },
+  {
+    "unidad": "libro-segundo-capitulo-iii",
+    "anotacion": "Extremo modificado por el Artículo 4 del Decreto Legislativo N° 1377, publicado el 24 agosto 2018, cuyo texto es el siguiente:",
+    "accion": "sustituir",
+    "parrafos": ["DEFENSORÍA DEL NIÑO Y DEL ADOLESCENTE"],
+    "motivo": "El artículo 4 del Decreto Legislativo 1377 cambia el nombre entero del capítulo.",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01377.pdf"
+  }
+]
