@@ -137,9 +137,14 @@ of the failed bill in `proyectos/`.
 python herramientas/importar-proyectos.py 2026
 ```
 
-The argument is the first year of the parliamentary period. If Congress prints a
-new state, the command or the check fails until you give it a class in
-[`catalogo/proyectos.json`](../catalogo/proyectos.json).
+The argument is the first year of the parliamentary period. A period with a
+`vista` in [`catalogo/proyectos.json`](../catalogo/proyectos.json) comes from
+the historical archive, and the others come from the portal. If Congress prints
+a new state, the command or the check fails until you give it a class in that
+file.
+
+When a register contradicts the first page of a bill, add the number and the URL
+of its PDF to `leidos` in the period. The check then takes the number as read.
 
 ## Link a law to its bill
 

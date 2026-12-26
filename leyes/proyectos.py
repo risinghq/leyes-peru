@@ -2,11 +2,14 @@ import csv
 import re
 from collections import Counter
 from datetime import date
+from functools import cache
 
 from leyes.corpus import ROOT, exigir_https, leer_json, registros
 
 CAMPOS = ("proyecto", "presentacion", "estado", "titulo")
-IDENTIFICADOR = re.compile(r"(\d{5})(?:/\d{4}|-\d{4}-\d{4})-[A-Z]+")
+IDENTIFICADOR = re.compile(r"(\d{5})(?:/(\d{4})|-(\d{4})-\d{4})-[A-Z]+")
+# Los registros antiguos imprimen el número solo, o con un sufijo incompleto.
+IMPRESO = re.compile(r"(\d{5})(?:[/-].*)?")
 PORTAL = "https://wb2server.congreso.gob.pe/spley-portal/#/expediente"
 CAMARAS = {"C": "Congreso", "S": "Senado", "D": "Cámara de Diputados"}
 
@@ -53,7 +56,20 @@ def numero(proyecto):
     return int(hallazgo[1])
 
 
+def anio_de(proyecto):
+    hallazgo = IDENTIFICADOR.fullmatch(proyecto)
+    if not hallazgo:
+        raise ValueError(f"identificador de proyecto inválido: {proyecto}")
+    return int(hallazgo[2] or hallazgo[3])
+
+
+def numero_impreso(proyecto):
+    return int(IMPRESO.fullmatch(proyecto)[1])
+
+
 def enlace(clave, proyecto):
+    if "pagina" in periodo(clave):
+        return f"{periodo(clave)['pagina']}{numero_impreso(proyecto):05d}"
     return f"{PORTAL}/{clave}/{numero(proyecto)}" if clave == "2021" else f"{PORTAL}/search"
 
 
@@ -72,8 +88,42 @@ def buscar(consulta="", estado=None, clase=None, clave=None):
                 yield elegido, fila
 
 
+@cache
 def por_numero(clave):
-    return {numero(fila["proyecto"]): fila for codigo, fila in filas(clave) if codigo == "C"}
+    return {numero_impreso(fila["proyecto"]): fila for codigo, fila in filas(clave) if codigo == "C"}
+
+
+def periodo_de(anio):
+    """El período del Congreso que numeró un proyecto de ese año, o None si no tiene registro."""
+    iniciados = [clave for clave in periodos() if int(clave) <= anio]
+    return max(iniciados, default=None)
+
+
+def anios_posibles(presentacion):
+    # El año del número es el primero de la legislatura, que empieza entre fines de julio y agosto.
+    dia = date.fromisoformat(presentacion)
+    if (7, 20) <= (dia.month, dia.day) <= (8, 15):
+        return {dia.year - 1, dia.year}
+    return {dia.year if dia.month >= 8 else dia.year - 1}
+
+
+def verificar(proyecto):
+    """Rechaza un número que el registro de su Congreso no tiene o contradice."""
+    clave = periodo_de(anio_de(proyecto))
+    if clave is not None and proyecto not in periodo(clave).get("leidos", {}):
+        contrastar(proyecto, clave)
+
+
+def contrastar(proyecto, clave):
+    fila = por_numero(clave).get(numero(proyecto))
+    if fila is None:
+        raise ValueError(f"proyecto ausente del registro {clave}: {proyecto}")
+    impreso = fila["proyecto"]
+    if IDENTIFICADOR.fullmatch(impreso):
+        if impreso != proyecto:
+            raise ValueError(f"proyecto distinto del registro {clave}: {proyecto}, impreso {impreso}")
+    elif anio_de(proyecto) not in anios_posibles(fila["presentacion"]):
+        raise ValueError(f"año de proyecto contrario a su presentación el {fila['presentacion']}: {proyecto}")
 
 
 def fichas():
@@ -110,24 +160,38 @@ def comparar(anteriores, nuevas):
                 yield clave, campo, anterior[campo], fila[campo]
 
 
+def revisar_leidos(clave):
+    """Exige que cada número leído en el propio proyecto falte en el registro o lo contradiga."""
+    for proyecto, fuente in periodo(clave).get("leidos", {}).items():
+        exigir_https(fuente)
+        try:
+            contrastar(proyecto, clave)
+        except ValueError:
+            continue
+        raise ValueError(f"proyecto leído que el registro {clave} ya confirma: {proyecto}")
+
+
 def revisar_registros():
     exigir_https(catalogo()["fuente"])
     for clave, captura in periodos().items():
+        revisar_leidos(clave)
         for codigo, camara in captura["camaras"].items():
             date.fromisoformat(camara["captura"])
-            total = revisar_registro(ROOT / camara["archivo"])
+            total = revisar_registro(ROOT / camara["archivo"], historico="vista" in captura)
             if total != camara["registros"]:
                 raise ValueError(f"total de proyectos distinto del publicado para {clave}, {CAMARAS[codigo]}")
             yield clave, CAMARAS[codigo], total
 
 
-def revisar_registro(ruta):
+def revisar_registro(ruta, historico):
     vistos = set()
     for fila in leer_registro(ruta):
         proyecto = fila["proyecto"]
         date.fromisoformat(fila["presentacion"])
         disposicion(fila["estado"])
-        if not IDENTIFICADOR.fullmatch(proyecto) or proyecto in vistos or not fila["titulo"]:
+        forma = IMPRESO if historico else IDENTIFICADOR
+        sin_titulo = not fila["titulo"] and not historico
+        if not forma.fullmatch(proyecto) or proyecto in vistos or sin_titulo:
             raise ValueError(f"registro de proyecto incompleto o duplicado: {proyecto}")
         vistos.add(proyecto)
     return len(vistos)

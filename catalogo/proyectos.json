@@ -17,33 +17,148 @@
       "Pendiente 2da. votación",
       "EN DEBATE - PLENO",
       "Expediente de propuesta legislativa remitida al senado de la república",
-      "ACLARACIÓN"
+      "ACLARACIÓN",
+      "Presentado",
+      "En comisión",
+      "En Comisión",
+      "Actualizado",
+      "Decretado a...",
+      "Se inhibe",
+      "Dispensado de Trámite de Comisión",
+      "Dictamen",
+      "Dictamen Conjunto",
+      "Dictamen Favorable",
+      "Dictamen Favorable Sustitutorio",
+      "Aprobado en Primera Votación",
+      "Reconsideración"
     ],
     "aprobado": [
       "APROBADO",
-      "AUTÓGRAFA"
+      "AUTÓGRAFA",
+      "Aprobado",
+      "Autógrafa",
+      "Al Pdte. República",
+      "Dispensado 2da. votación"
     ],
     "observado": [
-      "AUTÓGRAFA OBSERVADA"
+      "AUTÓGRAFA OBSERVADA",
+      "Observado",
+      "Insistencia"
     ],
     "publicado": [
-      "Publicada en el Diario Oficial El Peruano"
+      "Publicada en el Diario Oficial El Peruano",
+      "Publicado El Peruano",
+      "Publicado en El Peruano",
+      "Promulgado",
+      "Promulgado Ley",
+      "Promulgado Resolución Legislativa",
+      "Promulgado Resolución Legislativa del Congreso",
+      "Promulgado Resolución Congreso",
+      "Promulgado Resolución del Congreso",
+      "Promulgado Decreto Legislativo",
+      "Promulgado Decreto Supremo",
+      "Promulgado Decreto de Urgencia"
     ],
     "archivado": [
       "Al Archivo",
       "ARCHIVADO",
       "Archivado de Plano",
-      "DECRETO DE ARCHIVO"
+      "DECRETO DE ARCHIVO",
+      "Archivo",
+      "Dictamen Negativo"
     ],
     "retirado": [
       "RETIRADO",
-      "Retirado por su Autor"
+      "Retirado por su Autor",
+      "Retirado"
     ],
     "rechazado": [
-      "Rechazado de Plano"
+      "Rechazado de Plano",
+      "Devuelto"
+    ],
+    "anulado": [
+      "Anulado",
+      "ANULADO"
     ]
   },
   "periodos": {
+    "1995": {
+      "vista": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso",
+      "pagina": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/",
+      "camaras": {
+        "C": {
+          "archivo": "proyectos/registro-1995.csv",
+          "captura": "2026-12-26",
+          "registros": 5807
+        }
+      }
+    },
+    "2000": {
+      "vista": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso",
+      "pagina": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso/",
+      "camaras": {
+        "C": {
+          "archivo": "proyectos/registro-2000.csv",
+          "captura": "2026-12-26",
+          "registros": 1966
+        }
+      }
+    },
+    "2001": {
+      "vista": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso",
+      "pagina": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/",
+      "camaras": {
+        "C": {
+          "archivo": "proyectos/registro-2001.csv",
+          "captura": "2026-12-26",
+          "registros": 14841
+        }
+      }
+    },
+    "2006": {
+      "vista": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa",
+      "pagina": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/",
+      "leidos": {
+        "00311/2006-CR": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/fad2db7d7e8627a3052571f60003eb67/$FILE/00311.PDF",
+        "01935/2007-CR": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/5a48e19d33952073052573a80055cafb/$FILE/01935.PDF",
+        "01940/2007-CR": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/243a9a43d2db3e25052573a9004f9da9/$FILE/01940.PDF",
+        "02060/2007-JNE": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/302f4f780ca01007052573d100804e07/$FILE/02060.PDF",
+        "02155/2007-PE": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/4135c5259ce35917052573fd00544c3b/$FILE/02155.pdf",
+        "02422/2007-CR": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/6bb8cda31d7a04080525744f0073e3f6/$FILE/02422.PDF",
+        "02959/2008-PE": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/1ea6434ea1b490b30525753800611582/$FILE/02959,.-.pdf",
+        "03240/2008-CR": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/52c6e1bc5ab8d226052575af006eb4cb/$FILE/03240.pdf",
+        "03683/2009-PE": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/3b1377a40362e4ad0525767300744388/$FILE/03683.pdf"
+      },
+      "camaras": {
+        "C": {
+          "archivo": "proyectos/registro-2006.csv",
+          "captura": "2026-12-26",
+          "registros": 4714
+        }
+      }
+    },
+    "2011": {
+      "vista": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso",
+      "pagina": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/",
+      "camaras": {
+        "C": {
+          "archivo": "proyectos/registro-2011.csv",
+          "captura": "2026-12-26",
+          "registros": 5420
+        }
+      }
+    },
+    "2016": {
+      "vista": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso",
+      "pagina": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/",
+      "camaras": {
+        "C": {
+          "archivo": "proyectos/registro-2016.csv",
+          "captura": "2026-12-26",
+          "registros": 8104
+        }
+      }
+    },
     "2021": {
       "camaras": {
         "C": {

@@ -9,6 +9,8 @@ from urllib.request import Request, urlopen
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+import archivo
+
 from leyes import proyectos
 from leyes.corpus import ROOT, a_json
 
@@ -37,6 +39,11 @@ def pedir(periodo, camara, pagina):
 
 
 def descargar(periodo, camara):
+    vista = proyectos.periodo(periodo).get("vista")
+    return archivo.descargar(vista) if vista else descargar_de_spley(int(periodo), camara)
+
+
+def descargar_de_spley(periodo, camara):
     primera = pedir(periodo, camara, 1)
     total = primera["rowsTotal"]
     ultima = (total + POR_PAGINA - 1) // POR_PAGINA
@@ -80,7 +87,7 @@ def sin_clasificar(filas):
 
 def actualizar(periodo, camara, registro):
     ruta = ROOT / registro["archivo"]
-    filas = descargar(int(periodo), camara)
+    filas = descargar(periodo, camara)
     anteriores = list(proyectos.leer_registro(ruta)) if ruta.is_file() else []
     cambios = list(proyectos.comparar(anteriores, filas))
 
@@ -90,7 +97,7 @@ def actualizar(periodo, camara, registro):
 
 
 def main():
-    analizador = argparse.ArgumentParser(description="Actualizar los registros de proyectos desde SPLEY.")
+    analizador = argparse.ArgumentParser(description="Actualizar los registros de proyectos desde los servidores del Congreso.")
     analizador.add_argument("periodo", choices=proyectos.periodos())
     periodo = analizador.parse_args().periodo
 
