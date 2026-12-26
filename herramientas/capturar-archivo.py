@@ -13,6 +13,7 @@ from urllib.request import urlopen
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import expediente_digital as digital
+import seguimiento
 
 from leyes import expedientes, proyectos, vinculos
 from leyes.corpus import a_json
@@ -53,6 +54,12 @@ def ubicar(ley):
     return paginas[0]
 
 
+def seguir(numero, clave):
+    """La ficha de seguimiento de un proyecto, con su dirección, o None si el registro no la tiene."""
+    url = seguimiento.ubicar(proyectos.periodo(clave)["vista"], numero, pedir)
+    return url and {"url": url, **seguimiento.leer(digital.lineas(pagina(url), url))}
+
+
 def identificador(numero, clave, presentado):
     """El número oficial, o uno con "??" que incorporar-expedientes.py rechaza hasta que alguien lo lea."""
     leidos = {proyectos.numero(proyecto): proyecto for proyecto in proyectos.periodo(clave).get("leidos", {})}
@@ -61,9 +68,25 @@ def identificador(numero, clave, presentado):
         return leidos[numero]
     if fila and proyectos.IDENTIFICADOR.fullmatch(fila["proyecto"]):
         return fila["proyecto"]
+
+    ficha = seguir(numero, clave) or {}
     presentacion = fila["presentacion"] if fila else presentado
     anios = proyectos.anios_posibles(presentacion) if presentacion else set()
-    return f"{numero:05d}/{anios.pop() if len(anios) == 1 else '????'}-??"
+    anio = ficha.get("anio") or (anios.pop() if len(anios) == 1 else "????")
+    return f"{numero:05d}/{anio}-{ficha.get('sufijo') or '??'}"
+
+
+def aprobaciones(proyecto, numero, clave):
+    ficha = seguir(numero, clave) or {"aprobaciones": ()}
+    return [
+        {
+            "fecha": paso["fecha"],
+            "estado": paso["estado"],
+            "detalle": f"La ficha de seguimiento del Proyecto {proyecto} imprime «{paso['impreso']}».",
+            "fuente": ficha["url"],
+        }
+        for paso in ficha["aprobaciones"]
+    ]
 
 
 def principal(numeros, documentos):
@@ -96,7 +119,7 @@ def registro(ley, url, hallados, documentos):
         "proyecto": numeros[cabeza],
         "acumulados": sorted(numero for corto, numero in numeros.items() if corto != cabeza),
         "fuente": url,
-        "seguimientos": [publicacion],
+        "seguimientos": [*aprobaciones(numeros[cabeza], cabeza, clave), publicacion],
     }
 
 

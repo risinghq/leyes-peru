@@ -203,16 +203,21 @@ python herramientas/capturar-archivo.py capturas/registros ley-30924
 bill that Congress published as each law, and the command finds the docket
 there. If the file has no docket for the law, or has several, pass the page with
 `--expediente URL`. The command needs `poppler-utils`. It saves the vote sheets
-as images, the debates as text and a draft `ley-30924.json`. If the server
-fails, repeat the command: it downloads only what is missing.
+as images, the debates as text and a draft `ley-30924.json`. The follow-up sheet
+of the bill gives the draft its year, its suffix and one step for each dated
+approval. If the server fails, repeat the command: it downloads only what is
+missing.
 
 Complete the draft by eye. It has the format of
 [`catalogo/expedientes.json`](../catalogo/expedientes.json):
 
-- A bill number that ends in `??` has no official suffix in the register. Read
-  it on the first page of the bill.
-- Add one step per vote, with the sheet and its page as `fuente`. `votos` is the
-  result printed on the sheet. It leaves out the votes stated aloud afterwards.
+- A bill number that ends in `??` has no proposer in the register or in the
+  follow-up sheet. Read it on the first page of the bill, not in the minutes or
+  the debate, which sometimes cite it wrongly.
+- Give each vote its tally in `votos`, with the vote sheet and its page as
+  `fuente`. `votos` is the result printed on the sheet. It leaves out the votes
+  stated aloud afterwards. An approval without `votos` stays in the table of
+  `python -m leyes cobertura` as a vote to find.
 - A rejected motion has no `votos`. Its count goes in `detalle`.
 - A sheet can cover several bills. Check that it names the bill of this law, and
   whether the Pleno or the Comisión Permanente voted.
