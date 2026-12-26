@@ -56,7 +56,13 @@ ANUNCIA_TEXTO = re.compile(
     r"(:|siguiente|siguientes|siguiente texto|siguiente manera|siguientes términos|términos siguientes)\s*\.?\s*$",
     re.IGNORECASE,
 )
-CAMBIO_ANUNCIADO = re.compile(r"\b(?:modific|incorpor|deroga)\w+.*\bcorrespondiendo al\b", re.IGNORECASE | re.DOTALL)
+CAMBIO_ANUNCIADO = re.compile(
+    r"\b(?:modific|incorpor|deroga)\w+.*\bcorrespondiendo al\b"
+    r"|\bse\s+(?:modifican?|incorporan?)\s+(?:(?:el|los)\s+art[íi]culos?\s+(?:\d|[IVX]+\b)|un\s+\w+\s+p[áa]rrafo\s+en\b)"
+    r"|\bincorporando\s+el\s+art[íi]culo\s+\d",
+    re.IGNORECASE | re.DOTALL,
+)
+INTERPRETACION = re.compile(r"\bse\s+resuelve\s+INTERPRETAR\b")
 CREDITO = re.compile(r"^\((?:Texto|Art[íi]culo|Numeral|P[áa]rrafo|Literal|Inciso)\b.*\bDecreto Legislativo\b.*\)$|^\(Texto seg[úu]n\b", re.DOTALL)
 ARTICULO_COMPLETO = re.compile(r"quedando redactado el artículo", re.IGNORECASE)
 NUMERAL_COMPLETO = re.compile(r"quedando redactado el numeral", re.IGNORECASE)
@@ -208,6 +214,11 @@ def vigencia_anunciada(texto, publicacion):
 
 def vigencia_ordinaria(publicacion):
     return (publicacion + timedelta(days=1)).isoformat()
+
+
+def acto_registrado(clave, publicacion, desde=None):
+    dia = date.fromisoformat(publicacion)
+    return Acto(clave, dia, desde or vigencia_ordinaria(dia))
 
 
 def leer_acto(texto, vigencias):

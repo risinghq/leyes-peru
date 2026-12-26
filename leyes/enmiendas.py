@@ -1,66 +1,192 @@
+"""Cambios que la captura anuncia sin su texto, o que son posteriores a ella, leídos en su publicación."""
+
 import re
 
 from leyes import fuentes, gramatica, spij
 
+SIN_TEXTO = "modificación anunciada sin su texto"
+NUMERO_SUELTO = re.compile(r"^\s*[\"“]?\s*\d+-[A-ZÑ]\.\s*")
+
 
 def aplicar(norma, enmiendas, actos):
     unidades = {unidad.id: unidad for unidad in norma.unidades}
+    atendidas = set()
     for enmienda in enmiendas:
-        unidad = unidades[enmienda["unidad"]]
         clave = enmienda["acto"]
-        registro = actos[clave]
-        acto = acto_de_las_notas(norma, unidad, clave, registro)
-        captura = registro["captura"]
-        if not fuentes.fuente(captura)["oficial"]:
-            raise ValueError(f"la enmienda requiere una publicación oficial: {clave}")
-        impreso = fuentes.lineas(captura)
+        if "tras" in enmienda:
+            unidad = crear_unidad(norma, unidades, enmienda)
+        else:
+            unidad = unidades[enmienda["unidad"]]
 
-        for tramo in enmienda["tramos"]:
-            nuevos = transcribir(impreso, tramo, acto, enmienda.get("renumerar"))
-            sustituir(unidad, acto, tramo, nuevos)
-            verbo = "modificado" if "desde" in tramo or tramo.get("sumilla") else "incorporado"
-            norma.cambios.append(spij.Cambio(unidad.id, nuevos[0].linea, verbo, acto))
+        if "suprimir" in enmienda:
+            acto = registrado(clave, actos[clave])
+        elif enmienda.get("sin_nota"):
+            acto = acto_posterior(norma, clave, actos[clave])
+        else:
+            anuncios, acto = acto_anunciado(norma, unidad, enmienda, actos[clave])
+            atendidas.update(anuncio.anotacion for anuncio in anuncios)
+
+        for linea, verbo in efectuar(norma, unidad, enmienda, acto, actos[clave]):
+            norma.cambios.append(spij.Cambio(unidad.id, linea, verbo, acto))
+    norma.pendientes[:] = [p for p in norma.pendientes if p.motivo != SIN_TEXTO or p.anotacion not in atendidas]
 
 
-def acto_de_las_notas(norma, unidad, clave, registro):
+def efectuar(norma, unidad, enmienda, acto, registro):
+    """Aplica la enmienda y devuelve la línea que prueba cada cambio, con su verbo."""
+    if "suprimir" in enmienda:
+        supresion = enmienda["suprimir"]
+        vigentes = spij.parrafos_en(unidad, acto.desde)
+        parrafo = vigentes[posicion(vigentes, supresion["parrafo"])]
+        spij.suprimir_expresiones(unidad, parrafo, supresion["expresiones"], acto, supresion["aviso"])
+        return [(linea_de_la_nota(norma, enmienda["nota"], acto.id), "inconstitucional")]
+
+    impreso = publicacion(acto.id, registro)
+    if "por_reglamentar" in enmienda:
+        linea, texto = impreso[enmienda["linea"] - 1]
+        norma.pendientes.append(
+            spij.Pendiente(unidad.id, linea, enmienda["por_reglamentar"], gramatica.compactar(texto), spij.POR_REGLAMENTAR)
+        )
+        return []
+    if enmienda.get("derogar"):
+        cerrar(spij.parrafos_en(unidad, acto.desde), acto)
+        return [(impreso[enmienda["linea"] - 1][0], "derogado")]
+    return reescribir(unidad, enmienda, acto, impreso)
+
+
+def reescribir(unidad, enmienda, acto, impreso):
+    if enmienda.get("entero"):
+        cerrar(spij.parrafos_en(unidad, acto.desde), acto)
+
+    cambios = []
+    for tramo in enmienda["tramos"]:
+        nuevos = transcribir(impreso, tramo, acto, enmienda.get("renumerar"))
+        sustituir(unidad, acto, tramo, nuevos)
+        modifica = enmienda.get("entero") or "desde" in tramo or tramo.get("sumilla")
+        cambios.append((nuevos[0].linea, "modificado" if modifica and "tras" not in enmienda else "incorporado"))
+    return cambios
+
+
+def publicacion(clave, registro):
+    captura = registro["captura"]
+    if not fuentes.fuente(captura)["oficial"]:
+        raise ValueError(f"la enmienda requiere una publicación oficial: {clave}")
+    return fuentes.lineas(captura)
+
+
+def crear_unidad(norma, unidades, enmienda):
+    """Abre un artículo nuevo, o un nivel nuevo, después de la unidad que indica «tras»."""
+    clave, previa = enmienda["unidad"], unidades[enmienda["tras"]]
+    if clave in unidades:
+        raise ValueError(f"la enmienda incorpora una unidad que ya existe: {clave}")
+
+    linea = f'{enmienda["acto"]}:{enmienda["tramos"][0]["lineas"][0]}'
+    if "nivel" in enmienda:
+        clase, numero = enmienda["nivel"]
+        ruta = (*(nivel for nivel in previa.ruta if nivel[0] != clase), (clase, numero))
+        unidad = spij.Unidad(clave, "nivel", linea, ruta, previa.seccion, f"{clase} {numero}".upper())
+    else:
+        unidad = spij.Unidad(clave, "articulo", linea, previa.ruta, previa.seccion, f"Artículo {clave}")
+    unidades[clave] = unidad
+    norma.unidades.insert(norma.unidades.index(previa) + 1, unidad)
+    return unidad
+
+
+def acto_posterior(norma, clave, registro):
+    """Fecha por el registro el acto que la captura, anterior a él, no anota."""
+    if any(nota.acto == clave for unidad in norma.unidades for nota in unidad.notas):
+        raise ValueError(f"la captura anota el acto que la enmienda declara sin nota: {clave}")
+    return registrado(clave, registro)
+
+
+def registrado(clave, registro):
+    return gramatica.acto_registrado(clave, registro["publicacion"], registro.get("vigencia", {}).get("desde"))
+
+
+def linea_de_la_nota(norma, linea, clave):
+    if not any(nota.linea == linea and nota.acto == clave for unidad in norma.unidades for nota in unidad.notas):
+        raise ValueError(f"la captura no anota el acto en la línea indicada: {clave}, {linea}")
+    return linea
+
+
+def acto_anunciado(norma, unidad, enmienda, registro):
+    """La anotación que anuncia el cambio, en la propia unidad o en la línea que indica «nota»."""
+    clave = enmienda["acto"]
+    if "nota" in enmienda:
+        notas = {nota.linea: nota for ajena in norma.unidades for nota in ajena.notas if nota.linea == enmienda["nota"]}
+    else:
+        notas = {nota.linea: nota for nota in unidad.notas if nota.acto == clave}
+    anuncios = [p for p in norma.pendientes if p.linea in notas and p.motivo == SIN_TEXTO]
+
     fechas = {clave: registro["vigencia"]["desde"]} if "vigencia" in registro else {}
-    notas = {nota.linea: nota for nota in unidad.notas if nota.acto == clave}
-    pendientes = [p for p in norma.pendientes if p.unidad == unidad.id and p.linea in notas
-                  and p.motivo == "modificación anunciada sin su texto"]
-    actos = {gramatica.leer_acto(notas[p.linea].texto, fechas) for p in pendientes}
-    if len(actos) != 1:
+    leidos = {gramatica.leer_acto(notas[p.linea].texto, fechas) for p in anuncios}
+    if len(leidos) != 1:
         raise ValueError(f"la enmienda carece de una fecha única en la captura: {clave}, {unidad.id}")
-
-    acto = actos.pop()
-    if not acto or not acto.fechado or acto.publicacion.isoformat() != registro["publicacion"]:
+    acto = leidos.pop()
+    if not acto or acto.id != clave or not acto.fechado or acto.publicacion.isoformat() != registro["publicacion"]:
         raise ValueError(f"la enmienda no coincide con el acto publicado: {clave}, {unidad.id}")
-    norma.pendientes[:] = [p for p in norma.pendientes if p not in pendientes]
-    return acto
+    return anuncios, acto
 
 
 def transcribir(impreso, tramo, acto, renumerar):
     inicio, fin = tramo["lineas"]
     if not 1 <= inicio <= fin <= len(impreso):
         raise ValueError(f"rango fuera de la publicación: {acto.id}, {inicio}-{fin}")
+    renglones = [(linea, gramatica.compactar(texto)) for linea, texto in impreso[inicio - 1:fin] if texto.strip()]
+    if tramo.get("unir"):
+        renglones = unir(renglones)
 
+    es_sumilla = tramo.get("sumilla", False)
     nuevos = []
-    for linea, texto in impreso[inicio - 1:fin]:
-        cuerpo, _, _ = gramatica.separar_comillas(texto)
-        if not cuerpo:
-            continue
-        if tramo.get("sumilla"):
-            articulo = gramatica.ARTICULO.match(texto)
-            if not articulo:
-                raise ValueError(f"la sumilla no empieza con un artículo: {linea}")
-            cuerpo = texto[articulo.end():].strip()
+    for linea, texto in renglones:
+        cuerpo = limpiar_sumilla(linea, texto) if es_sumilla else limpiar_parrafo(texto)
         if renumerar:
             origen, destino = renumerar
             cuerpo = re.sub(rf"^{re.escape(origen)}(?=\.\d)", destino, cuerpo)
-        nuevos.append(spij.Parrafo(cuerpo, acto.desde, acto.id, es_sumilla=tramo.get("sumilla", False), linea=linea))
+        if cuerpo:
+            nuevos.append(spij.Parrafo(cuerpo, acto.desde, acto.id, es_sumilla=es_sumilla, linea=linea))
 
     if not nuevos:
         raise ValueError(f"rango vacío en la publicación: {acto.id}, {inicio}-{fin}")
+    if "numerales" in tramo:
+        numerar(nuevos, tramo["numerales"])
     return nuevos
+
+
+def unir(renglones):
+    """Junta las líneas que el PDF partió: solo una etiqueta, como «a)» o «63.1», abre un párrafo."""
+    unidos = []
+    for linea, texto in renglones:
+        if unidos and gramatica.etiqueta(texto) is None:
+            unidos[-1] = (unidos[-1][0], f"{unidos[-1][1]} {texto}")
+        else:
+            unidos.append((linea, texto))
+    return unidos
+
+
+def limpiar_sumilla(linea, texto):
+    rotulo = gramatica.ARTICULO.match(texto) or NUMERO_SUELTO.match(texto)
+    sumilla = texto[rotulo.end():] if rotulo else gramatica.separar_comillas(texto)[0]
+    sumilla = sumilla.strip().rstrip(".")
+    if not gramatica.es_rotulo(sumilla):
+        raise ValueError(f"la línea no es una sumilla: {linea}")
+    return sumilla
+
+
+def limpiar_parrafo(texto):
+    """Quita las comillas de la cita y el rótulo que la publicación imprime en la misma línea."""
+    cuerpo, _, _ = gramatica.separar_comillas(texto)
+    nivel = gramatica.NIVEL.match(cuerpo)
+    if nivel and nivel[3]:
+        return nivel[3]
+    return gramatica.ARTICULO.sub("", cuerpo, count=1)
+
+
+def numerar(parrafos, numerales):
+    """Antepone la numeración del texto ordenado a los párrafos que la publicación no numera."""
+    if len(parrafos) != len(numerales):
+        raise ValueError(f"la enmienda numera {len(numerales)} párrafos y la publicación trae {len(parrafos)}")
+    for parrafo, numeral in zip(parrafos, numerales):
+        parrafo.texto = f"{numeral} {parrafo.texto}"
 
 
 def posicion(vigentes, prefijo):

@@ -90,11 +90,19 @@ the earlier one was due to take effect after it. The reader then drops the
 earlier wording and marks its annotation `sin efecto`. If the order of the acts
 is not clear, the annotation stays `por revisar`.
 
-The 2019 TUO lists amendments without printing their text.
-[`catalogo/enmiendas-tuo-2019.json`](../catalogo/enmiendas-tuo-2019.json) points
-to the published paragraphs and identifies the text they replace.
-[`leyes/enmiendas.py`](../leyes/enmiendas.py) checks the publication date
-against the annotation, then applies the text under the TUO's article numbers.
+Two sources announce amendments without printing their text: the 2019 TUO of Law
+27444 and the TUO of the Código de Ejecución Penal. For each, a file
+`catalogo/enmiendas-*.json` points to the published paragraphs and identifies
+the text they replace. [`leyes/enmiendas.py`](../leyes/enmiendas.py) checks the
+publication date against the annotation, then applies the text under the TUO's
+article numbers. The same file carries acts published after the capture
+(`sin_nota`), which take their date from `catalogo/actos.json`. The fields are
+in
+[Adding and updating sources](ingestion.md#amendments-announced-without-their-text).
+
+A ruling can order how a text must be read without changing it. The archive
+shows that reading as a notice on the article, from the day the ruling binds
+until the paragraph it refers to is replaced.
 
 The 2026 TUO has its own instrument. It starts on May 1, 2026, with the
 numbering in D.S. 006-2026-JUS. The published text stays in the source capture.

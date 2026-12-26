@@ -170,6 +170,34 @@ class IngestaTest(ConDirectorio):
         self.assertEqual(resultado.returncode, 0, resultado.stderr)
         self.assertIn("2024-08-31\tdecreto-legislativo-1633\thttps://busquedas.elperuano.pe/dispositivo/NL/2320348-1", resultado.stdout)
 
+    def test_la_sentencia_sobre_la_edad_se_avisa_mientras_rige_el_texto_que_afecta(self):
+        consultas = {
+            dia: consulta("ver", "TP-IV", "--fecha", dia, "--norma", "pe-codigo-ejecucion-penal-dl-654")
+            for dia in ("2026-01-23", "2026-01-24", "2026-12-20")
+        }
+
+        self.assertIn("internos de dieciséis a veintiún años", consultas["2026-01-23"].stdout)
+        self.assertNotIn("Tribunal Constitucional", consultas["2026-01-23"].stderr)
+        self.assertNotIn("dieciséis", consultas["2026-01-24"].stdout)
+        self.assertIn("desde los 18 años", consultas["2026-01-24"].stderr)
+        self.assertIn("4.1 La ejecución penal se rige", consultas["2026-12-20"].stdout)
+        self.assertNotIn("Tribunal Constitucional", consultas["2026-12-20"].stderr)
+
+    def test_los_articulos_incorporados_siguen_la_numeracion_del_texto_ordenado(self):
+        norma = "pe-codigo-ejecucion-penal-dl-654"
+        incorporado = consulta("ver", "71-A", "--fecha", "2025-05-11", "--norma", norma)
+        self.assertEqual(incorporado.returncode, 0, incorporado.stderr)
+        self.assertIn("\n71-A.2 El tratamiento penitenciario busca mejorar capacidades", incorporado.stdout)
+
+        derogado = consulta("ver", "71-A", "--fecha", "2026-12-20", "--norma", norma)
+        self.assertIn("Derogado desde 2026-12-20 por [decreto-legislativo-1761]", derogado.stdout)
+
+    def test_la_interpretacion_de_una_sentencia_se_avisa_desde_que_obliga(self):
+        for dia, avisa in (("2021-10-13", False), ("2021-10-14", True)):
+            with self.subTest(dia=dia):
+                resultado = consulta("ver", "20", "--fecha", dia, "--norma", "pe-codigo-civil-dl-295")
+                self.assertEqual("orden de prelación entre los apellidos" in resultado.stderr, avisa)
+
     def test_las_reformas_procesales_conservan_los_parrafos_vecinos(self):
         casos = (
             ("TP-III", "2026-07-21", "2026-07-22", "No podrán seguirse", "La excepción a esta norma"),

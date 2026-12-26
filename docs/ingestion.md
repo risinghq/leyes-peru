@@ -328,6 +328,42 @@ response and pass it with `--captura FILE`.
 6. Work through the comparison, as below. The [delivery plan](plan.md) says when
    a law takes the state `verificado`.
 
+Three captures need one more key in `catalogo/instrumentos.json`:
+
+- `notas_al_pie: true`: the capture prints its amendments as numbered notes at
+  the end of the text.
+- `incorporaciones`: the capture prints an added heading and leaves its
+  annotation somewhere else. The key gives the line of the heading, the line of
+  the annotation and the act.
+- `enmiendas`: the capture announces amendments without their text.
+
+## Amendments announced without their text
+
+Store the publication of the act in `fuentes/elperuano/` or `fuentes/congreso/`,
+add it to `catalogo/actos.json` and write one entry per article in the
+`enmiendas` file, in the order in which the acts take effect:
+
+| Field             | Use                                                                                                   |
+| ----------------- | ----------------------------------------------------------------------------------------------------- |
+| `unidad`, `acto`  | The article of the archive and the act that changes it                                                |
+| `tramos`          | The passages to copy, as line ranges (`lineas`) of the publication                                    |
+| `entero`          | The passages replace the whole article                                                                |
+| `tras`, `nivel`   | The unit is new and goes after `tras`. `nivel` makes it a chapter or other heading                    |
+| `derogar`         | The act repeals the article. `linea` is the line that proves it                                       |
+| `suprimir`        | A ruling removes `expresiones` from `parrafo` and leaves `aviso` on it                                |
+| `por_reglamentar` | The change waits for another act. The value says which one, and `linea` is the line that proves it    |
+| `renumerar`       | The number the act cites and the number the archive uses                                              |
+| `nota`            | The line of the annotation that announces the change, when it is not in the article                   |
+| `sin_nota`        | The act is later than the capture, so no annotation exists. Its date comes from `catalogo/actos.json` |
+
+A passage of `tramos` goes to the end of the article unless `desde` and `hasta`
+give the first words of the paragraph it replaces and of the one that follows.
+`sumilla` marks the title of the article, `unir` joins the lines that a PDF
+split, and `numerales` adds the numbers that the act does not print.
+
+The build stops when the date of the annotation and the date of the publication
+disagree, or when a passage matches more than one paragraph.
+
 ## Decide a difference with the reference edition
 
 `revision/<law>-contraste.tsv` lists each difference. A row marked `por decidir`

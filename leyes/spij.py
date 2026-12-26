@@ -1,6 +1,5 @@
 import re
 from dataclasses import dataclass, field, replace
-from datetime import date
 from itertools import pairwise
 
 from leyes import gramatica as g
@@ -32,6 +31,7 @@ class Parrafo:
     es_sumilla: bool = False
     linea: str = ""
     dentro_de_numeral: bool = False
+    aviso: str = ""
 
 
 @dataclass
@@ -47,6 +47,16 @@ class Unidad:
     notas: list = field(default_factory=list)
     ultimo_total: g.Acto | None = None
     incorporacion_pendiente: str | None = None
+    interpretaciones: list = field(default_factory=list)
+
+
+@dataclass(frozen=True)
+class Interpretacion:
+    """Lectura que una sentencia impone a un párrafo sin cambiar su texto."""
+
+    parrafo: Parrafo
+    desde: str
+    texto: str
 
 
 @dataclass(frozen=True)
@@ -631,7 +641,9 @@ class Lector:
             self.anuncio = Espera(acto, "unidad", marca, texto, numero, True)
         if not g.NOTA.match(texto):
             self.pendiente(numero, "anotación sin forma reconocida", texto)
-        elif g.CAMBIO_ANUNCIADO.search(texto):
+        elif acto and self.actual and self.vivos() and g.INTERPRETACION.search(texto):
+            self.actual.interpretaciones.append(Interpretacion(self.vivos()[-1], acto.desde, texto))
+        elif g.CAMBIO_ANUNCIADO.search(texto) and not g.ANUNCIA_TEXTO.search(texto):
             self.pendiente(numero, "modificación anunciada sin su texto", texto)
 
     def resolver_mencion(self, resolucion, numero, texto, acto):
@@ -646,21 +658,11 @@ class Lector:
         self.suprimir(resolucion, fallo)
 
     def acto_registrado(self, clave):
-        publicacion = date.fromisoformat(self.actos[clave]["publicacion"])
-        return g.Acto(clave, publicacion, self.vigencias.get(clave) or g.vigencia_ordinaria(publicacion))
+        return g.acto_registrado(clave, self.actos[clave]["publicacion"], self.vigencias.get(clave))
 
     def suprimir(self, resolucion, fallo):
-        """Quita del párrafo las expresiones que una sentencia declaró inconstitucionales."""
-        anterior = self.parrafo_vigente(resolucion, resolucion["parrafo"])
-        texto = anterior.texto
-        for expresion in resolucion["expresiones"]:
-            if texto.count(expresion) != 1:
-                raise ValueError(f"la expresión no figura una sola vez: {resolucion['unidad']}, {expresion}")
-            texto = texto.replace(expresion, "")
-
-        posterior = replace(anterior, texto=texto, desde=fallo.desde, acto=fallo.id)
-        anterior.hasta, anterior.acto_fin = fallo.desde, fallo.id
-        self.actual.parrafos.insert(self.actual.parrafos.index(anterior) + 1, posterior)
+        parrafo = self.parrafo_vigente(resolucion, resolucion["parrafo"])
+        suprimir_expresiones(self.actual, parrafo, resolucion["expresiones"], fallo)
 
     def fechar_reubicacion(self, linea, acto):
         dia = acto.desde
@@ -937,6 +939,31 @@ class Lector:
         self.actual.parrafos.extend(
             replace(p, desde=dia, acto=fallo.id, hasta=None, acto_fin=None, marcas=()) for p in restituidos
         )
+
+
+def suprimir_expresiones(unidad, anterior, expresiones, fallo, aviso=""):
+    """Quita del párrafo las expresiones que una sentencia declaró inconstitucionales."""
+    texto = anterior.texto
+    for expresion in expresiones:
+        if texto.count(expresion) != 1:
+            raise ValueError(f"la expresión no figura una sola vez: {unidad.id}, {expresion}")
+        texto = texto.replace(expresion, "")
+
+    posterior = replace(anterior, texto=texto, desde=fallo.desde, acto=fallo.id, aviso=aviso)
+    anterior.hasta, anterior.acto_fin = fallo.desde, fallo.id
+    unidad.parrafos.insert(unidad.parrafos.index(anterior) + 1, posterior)
+
+
+def lecturas_en(unidad, dia):
+    """Avisos de los párrafos vigentes ese día sobre cómo una sentencia ordena leerlos."""
+    vigentes = parrafos_en(unidad, dia)
+    propios = [parrafo.aviso for parrafo in vigentes if parrafo.aviso]
+    impuestas = [
+        f"Interpretación obligatoria desde el {lectura.desde}. «{lectura.texto}»"
+        for lectura in unidad.interpretaciones
+        if lectura.desde <= dia and any(parrafo is lectura.parrafo for parrafo in vigentes)
+    ]
+    return list(dict.fromkeys(propios + impuestas))
 
 
 def parrafos_en(unidad, dia):

@@ -730,5 +730,95 @@
     "publicacion": "2026-11-08",
     "captura": "2026-12-25",
     "sha256": "9b267c5bd5897ba7f8f30826021f7fe5d28b232bd501066f5c2e90a3d75965a9"
+  },
+  "elperuano-decreto-legislativo-1576": {
+    "archivo": "fuentes/elperuano/decreto-legislativo-1576.txt",
+    "titulo": "Decreto Legislativo 1576. Beneficios penitenciarios en delitos de especial gravedad",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2225694-2",
+    "oficial": true,
+    "publicacion": "2023-10-17",
+    "captura": "2026-12-26",
+    "sha256": "b103f469d7233394f607dd58a6e4d3703c1c8c0d0284f1568ecf507dc7d3149c"
+  },
+  "elperuano-decreto-legislativo-1585": {
+    "archivo": "fuentes/elperuano/decreto-legislativo-1585.txt",
+    "titulo": "Decreto Legislativo 1585. Deshacinamiento de los establecimientos penitenciarios",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2237339-3",
+    "oficial": true,
+    "publicacion": "2023-11-22",
+    "captura": "2026-12-26",
+    "sha256": "b279686c69de610e7909a1810fc2ec9798d7b1c54e7fc0ad09ecb9789df6ce6d"
+  },
+  "elperuano-decreto-legislativo-1688": {
+    "archivo": "fuentes/elperuano/decreto-legislativo-1688.txt",
+    "titulo": "Decreto Legislativo 1688. Comunicaciones ilegales en establecimientos penitenciarios y centros juveniles",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/EX/2331229-2",
+    "oficial": true,
+    "publicacion": "2024-10-02",
+    "captura": "2026-12-26",
+    "sha256": "cfe34d455bcecafda5623c496311eb5557c46c4a29c9f28e713ca20dccc48229"
+  },
+  "elperuano-decreto-legislativo-1736": {
+    "archivo": "fuentes/elperuano/decreto-legislativo-1736.txt",
+    "titulo": "Decreto Legislativo 1736. Trabajo asistido externo",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2486266-10",
+    "oficial": true,
+    "publicacion": "2026-02-12",
+    "captura": "2026-12-26",
+    "sha256": "b99e14850aad431024061e6fccac66f1976bb4ffe0e56e204e5720487e4f1664"
+  },
+  "elperuano-decreto-legislativo-1737": {
+    "archivo": "fuentes/elperuano/decreto-legislativo-1737.txt",
+    "titulo": "Decreto Legislativo 1737. Etapa Extrema Seguridad del Régimen Cerrado Especial",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2486266-11",
+    "oficial": true,
+    "publicacion": "2026-02-12",
+    "captura": "2026-12-26",
+    "sha256": "4fdb4afb7c1ae6f813e8d24c7986919327ff6ec08866de696a559e143a39aa26"
+  },
+  "elperuano-decreto-legislativo-1761": {
+    "archivo": "fuentes/elperuano/decreto-legislativo-1761.txt",
+    "titulo": "Decreto Legislativo 1761. Fortalecimiento del régimen penitenciario y reinserción social",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2585391-1",
+    "oficial": true,
+    "publicacion": "2026-12-19",
+    "captura": "2026-12-26",
+    "sha256": "a1449617f2cc776f45f5533eea2f9289ac0db0e33a119f7842233765feae0a55"
+  },
+  "elperuano-ley-32684": {
+    "archivo": "fuentes/elperuano/ley-32684.txt",
+    "titulo": "Ley 32684. Criminalidad organizada en establecimientos penitenciarios y centros juveniles",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2530996-5",
+    "oficial": true,
+    "publicacion": "2026-07-02",
+    "captura": "2026-12-26",
+    "sha256": "e29faf80ded95f5004d05327e09fc381622fa1ea6e7809d2691cc18690b9787e"
+  },
+  "congreso-ley-32330": {
+    "archivo": "fuentes/congreso/ley-32330.txt",
+    "titulo": "Ley 32330. Adolescentes de 16 y 17 años como sujetos imputables",
+    "editor": "Congreso de la República, Archivo Digital de la Legislación del Perú",
+    "url": "https://leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32330-TXM.pdf",
+    "oficial": true,
+    "publicacion": "2025-05-10",
+    "captura": "2026-12-26",
+    "sha256": "040ead2214dd86c9f4b923ba9b6476dae1510c988054c86de153cfe198d55443"
+  },
+  "congreso-ley-32209": {
+    "archivo": "fuentes/congreso/ley-32209.txt",
+    "titulo": "Ley 32209. Congelamiento administrativo de cuentas e interceptación de comunicaciones ilegales",
+    "editor": "Congreso de la República, Archivo Digital de la Legislación del Perú",
+    "url": "https://leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32209-TXM.pdf",
+    "oficial": true,
+    "publicacion": "2024-12-20",
+    "captura": "2026-12-26",
+    "sha256": "3d38d30bc0e08fdab4e7cc081b579184342636ef9c0ee4448e686227efb38914"
   }
 }

@@ -56,6 +56,7 @@ def avisos(clave, identificador, dia):
         yield registro["hasta"]["nota"]
     elif "corte" in registro and dia > registro["corte"]:
         yield f'La captura llega al {registro["corte"]}. No recoge cambios posteriores.'
+    yield from spij.lecturas_en(unidad(clave, identificador), dia)
     for pendiente in compilacion.lectura(clave).pendientes:
         if pendiente.unidad == identificador:
             yield f"Anotación {pendiente.estado} en {pendiente.linea}: {pendiente.motivo.rstrip('.')}. «{pendiente.anotacion}»"
