@@ -12,7 +12,8 @@ MESES = {
 SIN_TILDE = str.maketrans("áéíóúüÁÉÍÓÚÜ", "aeiouuAEIOUU")
 
 ROTULO_EDITORIAL = re.compile(
-    r"^(CONCORDANCIAS?\b|JURISPRUDENCIA\b|PROCESOS CONSTITUCIONALES|LINK DE ACCESO|Enlace Web|Casaci[óo]n\s+N\s*[°º.])",
+    r"^(CONCORDANCIAS?\b|(?:J\s+)?JURISPRUDENCIA\b|PROCESOS CONSTITUCIONALES|LINK DE ACCESO|(?:Enlace|Gr[áa]fico) Web|"
+    r"Casaci[óo]n\s+N\s*[°º.]|Nota\.-\s+Posteriormente\b)",
     re.IGNORECASE,
 )
 CITA_DE_NORMA = re.compile(
@@ -36,18 +37,20 @@ ORDINAL = rf"(?:(?:D[ée]cimo|Vig[ée]simo)(?:\s+{ORDINAL_SIMPLE})?|{ORDINAL_SIM
 UNIDAD = (
     rf"(?:{ORDINAL}(?:\s+y\s+{ORDINAL})?\s+)?"
     r"(?:Art[íi]culos?|Norma|Incisos?|Numeral(?:es)?|Literal(?:es)?|Acápites?|P[áa]rrafos?|Extremo|Encabezado|Ep[íi]grafe|"
-    r"Denominaci[óo]n|Subt[íi]tulo|Sumilla|T[íi]tulo|Cap[íi]tulo|Secci[óo]n|Libro|Texto(?:\s+introductorio)?|Disposici[óo]n(?:es)?|"
+    r"Denominaci[óo]n|Subt[íi]tulo|Sumilla|T[íi]tulo|(?:Sub[\s-]*)?Cap[íi]tulo|Secci[óo]n|Libro|Texto(?:\s+introductorio)?|Disposici[óo]n(?:es)?|"
     r"Definici[óo]n|Rubro|Nombre(?:\s+del\s+(?:T[íi]tulo|Cap[íi]tulo))?)"
 )
 CAMBIO = re.compile(
-    rf"^({UNIDAD})\b(.{{0,120}}?)\s+(modificad|sustituid|incorporad|restituid|agregad|adicionad|a[ñn]adid|derogad|suprimid|"
+    rf"^({UNIDAD})\b(.{{0,120}}?)\s+(modificad|sustitu[íi]d|incorporad|restituid|agregad|adicionad|a[ñn]adid|derogad|suprimid|"
     r"reubicad|declarad)[oa]s?\s+(?:y\s+(?:renumerad|modificad|reformad)[oa]s?\s+|INCONSTITUCIONAL(?:ES)?\s+|"
     r"al\s+agregarse\s+[^,.]{1,40}?\s+)?(?:por|mediante|de\s+conformidad\s+con)\b",
     re.IGNORECASE | re.DOTALL,
 )
 DEROGACION_DEL_NIVEL = re.compile(r"^DEROGADO por\b")
 """Bajo el encabezado de un capítulo, anuncia la derogación que la anotación final del capítulo fecha."""
-BLOQUE_VIGENTE = re.compile(r"^(CAP[ÍI]TULO|T[ÍI]TULO)\s+[IVXL]+\s+VIGENTE de conformidad", re.IGNORECASE)
+BLOQUE_REEMPLAZADO = re.compile(r"^(?:(?:SUB)?CAP[ÍI]TULO|T[ÍI]TULO)\s+(?:[IVXL]+|\d+)\s+MODIFICADO de conformidad", re.IGNORECASE)
+"""Junto al encabezado del bloque; la anotación BLOQUE_VIGENTE que la sigue trae el texto y la fecha."""
+BLOQUE_VIGENTE = re.compile(r"^(?:(?:SUB)?CAP[ÍI]TULO|T[ÍI]TULO)\s+(?:[IVXL]+|\d+)\s+VIGENTE de conformidad", re.IGNORECASE)
 REUBICACION_EN_DESTINO = re.compile(
     r"\bse dispuso reubicar y renumerar el art[íi]culo \d+(?:-[A-ZÑ])? "
     r"por el art[íi]culo (\d+(?:-[A-ZÑ])?)\b",
@@ -62,7 +65,8 @@ ANUNCIA_TEXTO = re.compile(
 CAMBIO_ANUNCIADO = re.compile(
     r"\b(?:modific|incorpor|deroga)\w+.*\bcorrespondiendo al\b"
     r"|\bse\s+(?:modifican?|incorporan?)\s+(?:(?:el|los)\s+art[íi]culos?\s+(?:\d|[IVX]+\b)|un\s+\w+\s+p[áa]rrafo\s+en\b)"
-    r"|\bincorporando\s+el\s+art[íi]culo\s+\d",
+    r"|\bincorporando\s+el\s+art[íi]culo\s+\d"
+    r"|\bse\s+dispone\s+la\s+derogaci[óo]n\s+del\s+art[íi]culo\s+\d",
     re.IGNORECASE | re.DOTALL,
 )
 INTERPRETACION = re.compile(r"\bse\s+resuelve\s+INTERPRETAR\b")
@@ -107,7 +111,7 @@ ENTRADA_EN_VIGENCIA = re.compile(
 )
 PLAZO_DE_VIGENCIA = re.compile(
     r"en\s+vig(?:encia|or)\b[^.;(]{0,40}?\s+a\s+(?:partir\s+de\s+)?los\s+"
-    r"(?:[a-z ]*\((\d+)\)|(\d+)|(quince|treinta|sesenta|noventa))\s+d[íi]as(?!\s+h[áa]biles)"
+    r"(?:[a-z ]*\((\d+)\)|(\d+)(?:\s*\([a-z ]+\))?|(quince|treinta|sesenta|noventa))\s+d[íi]as(?!\s+h[áa]biles)"
     r"[^.;]{0,60}?\s+(?:de|desde|a)\s+(?:su|la(?:\s+fecha\s+de)?(?:\s+su)?)\s+publicaci[óo]n",
     re.IGNORECASE,
 )
@@ -122,7 +126,7 @@ VIGENCIA_POR_DECRETO = re.compile(
 NIVEL = re.compile(
     r"^\s*[\"“]?\s*(LIBRO|SECCI[ÓO]N|T[ÍI]TULO|SUB[\s-]*CAP[ÍI]TULO|CAP[ÍI]TULO)\s+"
     r"(PRELIMINAR|[ÚU]NIC[OA]|[IVXL]+(?:\s*-\s*[A-Z])?|D[ÉE]CIM[OA]\s+(?:PRIMER[OA]|SEGUND[OA]|TERCER[OA])|"
-    r"[A-ZÁÉÍÓÚ]+)\b\s*[.:–-]*\s*(.*)$"
+    r"[A-ZÁÉÍÓÚ]+|\d{1,2})\b\s*[.:–-]*\s*(.*)$"
 )
 SECCION_DE_DISPOSICIONES = re.compile(
     r"^\s*[\"“]?\s*(DISPOSICI(?:ONES|[ÓO]N)\s+(?:COMPLEMENTARIAS?|FINAL(?:ES)?|TRANSITORIAS?|"
@@ -144,7 +148,7 @@ INCISO_CITADO = re.compile(r"\b(?:incisos?|literal(?:es)?|numeral(?:es)?)\s+(?:\
 OMISION = re.compile(r"\.\.\.|…")
 COMILLAS = re.compile(r"[\"“”«»]")
 APERTURA = re.compile(r"^\s*[\"“”«]\s*")
-CIERRE = re.compile(r"\s*[\"”“»]\s*(\.?)\s*$")
+CIERRE = re.compile(r"\s*[\"”“»]\s*([.;]?)\s*$")
 
 
 @dataclass(frozen=True)
@@ -275,6 +279,6 @@ def ambito(unidad):
         return "epigrafe"
     if plano.startswith("nombre"):
         return "unidad"
-    if re.search(r"^(titulo|capitulo|seccion|libro)", plano):
+    if re.search(r"^(titulo|(sub[\s-]*)?capitulo|seccion|libro)", plano):
         return "bloque"
     return "unidad"

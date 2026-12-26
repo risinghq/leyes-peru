@@ -531,11 +531,59 @@ class CodigosTest(unittest.TestCase):
         self.assertIn("15.4 Realizar", despues)
 
     def test_una_ley_rige_mas_tarde_solo_en_los_articulos_que_su_clausula_nombra(self):
-        for articulo, inicio in (("87", "2022-02-19"), ("106", "2023-03-01")):
-            with self.subTest(articulo=articulo):
-                historial = consulta("historial", articulo, "--norma", "pe-codigo-tributario-dl-816")
+        for norma, articulo, inicio, acto in (
+            ("pe-codigo-tributario-dl-816", "87", "2022-02-19", "decreto-legislativo-1523"),
+            ("pe-codigo-tributario-dl-816", "106", "2023-03-01", "decreto-legislativo-1523"),
+            ("pe-codigo-procesal-civil-dl-768", "419", "2015-02-10", "ley-30293"),
+            ("pe-codigo-procesal-civil-dl-768", "167", "2015-06-19", "ley-30293"),
+        ):
+            with self.subTest(norma=norma, articulo=articulo):
+                historial = consulta("historial", articulo, "--norma", norma)
 
-                self.assertIn(f"{inicio}\tdecreto-legislativo-1523\t", historial.stdout)
+                self.assertIn(f"{inicio}\t{acto}\t", historial.stdout)
+
+    def test_el_parrafo_final_del_inciso_diferido_espera_la_fecha_de_su_ley(self):
+        tributario = ("--norma", "pe-codigo-tributario-dl-816")
+        texto = "cuya ejecución sólo pueda realizarse de forma presencial"
+
+        self.assertNotIn(texto, consulta("ver", "104", *tributario, "--fecha", "2023-02-28").stdout)
+        self.assertIn(texto, consulta("ver", "104", *tributario, "--fecha", "2023-03-01").stdout)
+
+    def test_las_derogaciones_del_codigo_procesal_civil_cierran_sus_articulos(self):
+        for articulo, inicio, acto in (
+            ("703", "2008-06-29", "decreto-legislativo-1069"),
+            ("835", "2025-06-08", "ley-32377"),
+        ):
+            with self.subTest(articulo=articulo):
+                resultado = consulta("ver", articulo, "--norma", "pe-codigo-procesal-civil-dl-768", "--fecha", inicio)
+
+                self.assertIn(f"Derogado desde {inicio} por [{acto}]", resultado.stdout)
+
+    def test_la_sentencia_mencionada_cierra_el_inciso_y_conserva_los_demas(self):
+        procesal = ("--norma", "pe-codigo-procesal-civil-dl-768")
+        antes = consulta("ver", "648", *procesal, "--fecha", "1997-03-07").stdout
+        despues = consulta("ver", "648", *procesal, "--fecha", "1997-03-08").stdout
+
+        self.assertIn("1. Los Bienes del Estado", antes)
+        self.assertNotIn("1. Los Bienes del Estado", despues)
+        self.assertIn("2. Los bienes constituidos en patrimonio familiar", despues)
+
+    def test_los_parrafos_que_la_captura_no_anota_cambian_con_su_ley(self):
+        for articulo, vispera, inicio, antes, despues in (
+            ("122", "2001-10-06", "2001-10-07", "salvo los decretos que no requerirán", "salvo los decretos que no requieren cumplir"),
+            ("827", "2018-09-04", "2018-09-05", "La solicitud será formulada por:", "La solicitud es formulada por:"),
+        ):
+            with self.subTest(articulo=articulo):
+                procesal = ("ver", articulo, "--norma", "pe-codigo-procesal-civil-dl-768", "--fecha")
+
+                self.assertIn(antes, consulta(*procesal, vispera).stdout)
+                self.assertIn(despues, consulta(*procesal, inicio).stdout)
+
+    def test_una_exigencia_que_rige_por_territorio_se_avisa(self):
+        resultado = consulta("ver", "491", "--norma", "pe-codigo-procesal-civil-dl-768", "--fecha", "2026-12-01")
+
+        self.assertEqual(resultado.returncode, 0, resultado.stderr)
+        self.assertIn("decreto-legislativo-1070 rige desde 2008-08-27 solo en los distritos conciliatorios de Lima", resultado.stderr)
 
     def test_una_lista_de_concordancias_no_absorbe_el_parrafo_que_cita_un_inciso(self):
         for norma, articulo, texto in (

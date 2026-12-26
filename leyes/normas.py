@@ -56,10 +56,19 @@ def avisos(clave, identificador, dia):
         yield registro["hasta"]["nota"]
     elif "corte" in registro and dia > registro["corte"]:
         yield f'La captura llega al {registro["corte"]}. No recoge cambios posteriores.'
-    yield from spij.lecturas_en(unidad(clave, identificador), dia)
+    hallada = unidad(clave, identificador)
+    yield from spij.lecturas_en(hallada, dia)
+    yield from compilacion.avisos_territoriales(actos_en(hallada, dia))
     for pendiente in compilacion.lectura(clave).pendientes:
         if pendiente.unidad == identificador:
             yield f"Anotación {pendiente.estado} en {pendiente.linea}: {pendiente.motivo.rstrip('.')}. «{pendiente.anotacion}»"
+
+
+def actos_en(unidad, dia):
+    """Los actos que dieron el texto vigente ese día, o el que dejó sin texto a la unidad."""
+    aplicable = compilacion.version_en(spij.versiones(unidad), dia)
+    propios = [parrafo.acto for parrafo in spij.parrafos_en(unidad, dia)]
+    return sorted({*propios, *(aplicable["actos"] if aplicable else ())})
 
 
 def cuenta_de_revision(clave):

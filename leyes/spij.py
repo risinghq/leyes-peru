@@ -313,17 +313,19 @@ class Lector:
         for unidad in self.unidades.values():
             if unidad.ruta[: len(ruta)] != ruta:
                 continue
-            aplicable = self.acto_del_bloque(acto, unidad.id)
+            aplicable = self.acto_de_la_unidad(acto, unidad.id)
             sustituidos = [p for p in unidad.parrafos if p.hasta is None and p.desde <= aplicable.desde]
             for parrafo in sustituidos:
                 parrafo.hasta, parrafo.acto_fin = aplicable.desde, aplicable.id
             if sustituidos:
                 self.cambios.append(Cambio(unidad.id, linea, verbo, aplicable))
 
-    def acto_del_bloque(self, acto, unidad):
+    def acto_de_la_unidad(self, acto, unidad):
+        """El acto con la fecha que su norma fija solo para esa unidad, si fija alguna."""
         vigencia = self.actos.get(acto.id, {}).get("vigencia", {})
-        if unidad in vigencia.get("unidades", ()):
-            return replace(acto, desde=vigencia["desde"], fechado=True)
+        for clausula in (vigencia, *vigencia.get("aparte", ())):
+            if unidad in clausula.get("unidades", ()):
+                return replace(acto, desde=clausula["desde"], fechado=True)
         return acto
 
     def clase_de_nivel(self, nivel):
@@ -529,7 +531,7 @@ class Lector:
     def origen(self):
         for cita in reversed(self.citas):
             if cita.acto is not None:
-                acto = self.acto_del_bloque(cita.acto, self.actual.id) if cita.ambito == "bloque" else cita.acto
+                acto = self.acto_de_la_unidad(cita.acto, self.actual.id) if cita.ambito == "bloque" else cita.acto
                 return acto.desde, acto.id
         if self.incorporacion and (self.reabierta or self.actual.ultimo_total is None):
             acto = self.incorporacion.acto
@@ -632,6 +634,8 @@ class Lector:
 
         if g.BLOQUE_VIGENTE.match(texto) and acto:
             self.abrir_bloque_vigente(numero, texto, acto)
+        elif g.BLOQUE_REEMPLAZADO.match(texto) and self.actual is not None:
+            self.actual.notas.append(Nota(numero, texto, acto.id if acto else None))
         elif fallo and acto and not delimitado:
             self.anular(numero, texto, acto, fallo[1])
         elif cambio is None:
@@ -679,21 +683,20 @@ class Lector:
         if resolucion["accion"] == "sin-efecto":
             self.pendiente(numero, resolucion["motivo"], texto, SIN_EFECTO)
             return
-        if resolucion["accion"] != "suprimir":
+        if resolucion["accion"] not in {"cerrar", "suprimir"}:
             raise ValueError(f"acción inválida para una mención: {resolucion['unidad']}")
 
         fallo = self.acto_registrado(resolucion["acto"]) if "acto" in resolucion else acto
         self.cambios.append(Cambio(self.actual.id, numero, "inconstitucional", fallo, texto))
-        self.suprimir(resolucion, fallo)
+        if resolucion["accion"] == "suprimir":
+            self.suprimir(resolucion, fallo)
+        else:
+            self.cerrar_parrafos(resolucion, resolucion["parrafos"], fallo)
 
     def con_comienzo_propio(self, acto):
-        """Fecha con el catálogo el cambio que su norma pone en vigor aparte y solo en ciertas unidades."""
-        if acto is None or acto.fechado or self.actual is None:
+        if acto is None or self.actual is None:
             return acto
-        vigencia = self.actos.get(acto.id, {}).get("vigencia", {})
-        if self.actual.id not in vigencia.get("unidades", ()):
-            return acto
-        return replace(acto, desde=vigencia["desde"], fechado=True)
+        return self.acto_de_la_unidad(acto, self.actual.id)
 
     def acto_registrado(self, clave):
         return g.acto_registrado(clave, self.actos[clave]["publicacion"], self.vigencias.get(clave))
@@ -757,6 +760,8 @@ class Lector:
             return
 
         if verbo.startswith(("derog", "suprim", "reubic", "declar")):
+            if ambito == "bloque" and self.derogada_por(acto):
+                return
             citada = g.ETIQUETA_CITADA.search(cambio[2])
             self.cerrar(espera, citada[1].lower() if citada else None)
         elif anuncia:
@@ -767,6 +772,11 @@ class Lector:
             self.fechar(espera, cambio[2])
         else:
             self.espera = replace(espera, anunciado=False)
+
+    def derogada_por(self, acto):
+        """La norma que deroga un bloque puede derogar también, en otra anotación, un artículo suyo."""
+        parrafos = self.actual.parrafos
+        return bool(parrafos) and not self.vivos() and parrafos[-1].acto_fin == acto.id
 
     def aplazar_incorporacion(self, espera):
         unidad = self.actual
@@ -806,12 +816,17 @@ class Lector:
             raise ValueError(f"acción de revisión desconocida: {resolucion['accion']}")
 
         prefijos = resolucion["parrafos"] if resolucion["accion"] == "sustituir" else [resolucion["parrafo"]]
+        ultimo = self.cerrar_parrafos(resolucion, prefijos, espera.acto)
+        if resolucion["accion"] == "sustituir":
+            self.apartar(ultimo)
+            self.espera = replace(espera, sustituye=False)
+
+    def cerrar_parrafos(self, resolucion, prefijos, acto):
+        """Cierra los párrafos que empiezan así y devuelve el último."""
         for prefijo in prefijos:
             cerrado = self.parrafo_vigente(resolucion, prefijo)
-            cerrado.hasta, cerrado.acto_fin = espera.acto.desde, espera.acto.id
-        if resolucion["accion"] == "sustituir":
-            self.apartar(cerrado)
-            self.espera = replace(espera, sustituye=False)
+            cerrado.hasta, cerrado.acto_fin = acto.desde, acto.id
+        return cerrado
 
     def apartar(self, sustituido):
         """El texto vigente que sigue al sustituido va después del texto nuevo, que la captura imprime más abajo."""

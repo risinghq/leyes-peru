@@ -173,13 +173,30 @@ def version_en(versiones, dia):
 def aviso_de_vigencia(versiones, dia):
     for version in versiones:
         for clave in version["actos"]:
-            vigencia = actos().get(clave, {}).get("vigencia")
-            if vigencia and vigencia["no_antes"] <= dia < vigencia["desde"] == version["desde"]:
-                return (
-                    f"{clave} se publicó antes de esta fecha y rige desde {vigencia['desde']}: "
-                    f"«{vigencia['clausula']}». Se muestra el último texto en vigor."
-                )
+            for vigencia in clausulas_de_vigencia(clave):
+                if vigencia["no_antes"] <= dia < vigencia["desde"] == version["desde"]:
+                    return (
+                        f"{clave} se publicó antes de esta fecha y rige desde {vigencia['desde']}: "
+                        f"«{vigencia['clausula']}». Se muestra el último texto en vigor."
+                    )
     return None
+
+
+def clausulas_de_vigencia(clave):
+    """La cláusula general de un acto y las que fijan otra fecha para algunas de sus unidades."""
+    vigencia = actos().get(clave, {}).get("vigencia")
+    return (vigencia, *vigencia.get("aparte", ())) if vigencia else ()
+
+
+def avisos_territoriales(claves):
+    """Los actos cuya fecha en el archivo vale solo para una parte del territorio."""
+    for clave in claves:
+        for vigencia in clausulas_de_vigencia(clave):
+            if "territorio" in vigencia:
+                yield (
+                    f"{clave} rige desde {vigencia['desde']} solo en {vigencia['territorio']}. "
+                    f"{vigencia['resto']} Fuente: {vigencia['fuente']}"
+                )
 
 
 def titulo(unidad):

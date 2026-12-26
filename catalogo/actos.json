@@ -1072,9 +1072,9 @@
     "vigencia": {
       "desde": "2023-03-01",
       "no_antes": "2022-02-19",
-      "clausula": "Primera disposición complementaria final, vigencia de los cambios en los artículos 104 y 106.",
+      "clausula": "con excepción de las modificaciones al inciso b) del artículo 104 y del último párrafo del artículo 106 del Código Tributario que entran en vigencia el 1 de marzo de 2023",
       "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2040462-1",
-      "criterio": "La disposición fija el 1 de marzo de 2023 para esos dos artículos. El resto del decreto rige desde el día siguiente de su publicación.",
+      "criterio": "Primera disposición complementaria final. El decreto solo cambia esas partes de los dos artículos. El resto rige desde el día siguiente de su publicación.",
       "unidades": ["104", "106"]
     }
   },
@@ -1120,6 +1120,81 @@
       "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30296.pdf",
       "criterio": "Quinta disposición complementaria final, numeral 4. Fecha calculada: 120 días hábiles desde el 1 de enero de 2015, sin contar el 2 de enero, que el Decreto Supremo 073-2014-PCM declaró no laborable para el sector público, aunque lo considera hábil para fines tributarios.",
       "unidades": ["92", "95-A"]
+    }
+  },
+  "ley-32377": {
+    "titulo": "Ley 32377. Modifica el Código Procesal Civil para optimizar el trámite de la sucesión intestada",
+    "publicacion": "2025-06-07",
+    "captura": "congreso-ley-32377",
+    "clase": "reforma",
+    "norma": "pe-codigo-procesal-civil-dl-768"
+  },
+  "ley-31591": {
+    "titulo": "Ley 31591. Modifica el Código Procesal Civil para optimizar el recurso de casación",
+    "publicacion": "2022-10-26",
+    "clase": "reforma",
+    "norma": "pe-codigo-procesal-civil-dl-768",
+    "fuente": "https://leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31591-TXM.pdf"
+  },
+  "ley-29364": {
+    "titulo": "Ley 29364. Modifica el Código Procesal Civil",
+    "publicacion": "2009-05-28",
+    "clase": "derogación",
+    "norma": "pe-codigo-procesal-civil-dl-768",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29364.pdf"
+  },
+  "ley-30293": {
+    "titulo": "Ley 30293. Modifica el Código Procesal Civil para promover la modernidad y la celeridad procesal",
+    "publicacion": "2014-12-28",
+    "clase": "reforma",
+    "norma": "pe-codigo-procesal-civil-dl-768",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30293.pdf",
+    "vigencia": {
+      "desde": "2015-02-10",
+      "no_antes": "2014-12-29",
+      "clausula": "La presente Ley entra en vigencia a los treinta días hábiles de su publicación en el diario oficial El Peruano, a excepción del artículo 167, el cual entra en vigencia a los ciento veinte días hábiles.",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1182576-2",
+      "criterio": "Primera disposición complementaria final. Fecha calculada: treinta días hábiles desde la publicación, sin contar el 2 de enero de 2015, que el Decreto Supremo 073-2014-PCM declaró no laborable para el sector público.",
+      "aparte": [
+        {
+          "unidades": ["167"],
+          "desde": "2015-06-19",
+          "no_antes": "2014-12-29",
+          "clausula": "a excepción del artículo 167, el cual entra en vigencia a los ciento veinte días hábiles",
+          "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1182576-2",
+          "criterio": "Fecha calculada con los mismos días hábiles que la regla general."
+        }
+      ]
+    }
+  },
+  "ley-30201": {
+    "titulo": "Ley 30201. Crea el Registro de Deudores Judiciales Morosos",
+    "publicacion": "2014-05-28",
+    "clase": "reforma",
+    "norma": "pe-codigo-procesal-civil-dl-768",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1088754-2",
+    "vigencia": {
+      "desde": "2014-08-01",
+      "no_antes": "2014-05-29",
+      "clausula": "La presente Ley entra en vigencia a los cuarenta y cinco días hábiles de su publicación.",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1088754-2",
+      "criterio": "Primera disposición complementaria final. Fecha calculada en días hábiles desde la publicación."
+    }
+  },
+  "decreto-legislativo-1070": {
+    "titulo": "Decreto Legislativo 1070. Modifica la Ley 26872, Ley de Conciliación",
+    "publicacion": "2008-06-28",
+    "clase": "reforma",
+    "norma": "pe-codigo-procesal-civil-dl-768",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01070.pdf",
+    "vigencia": {
+      "desde": "2008-08-27",
+      "no_antes": "2008-06-29",
+      "clausula": "Se exceptúa de dicho Calendario a los distritos conciliatorios de Lima, Trujillo y Arequipa, así como el Distrito Judicial del Cono Norte de Lima, salvo la provincia de Canta, en los cuales será aplicado a los sesenta (60) días calendario de su publicación.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01070.pdf",
+      "criterio": "Primera disposición final. La fecha es la de los distritos exceptuados del calendario.",
+      "territorio": "los distritos conciliatorios de Lima, Trujillo y Arequipa y en el Distrito Judicial del Cono Norte de Lima, salvo la provincia de Canta",
+      "resto": "En los demás distritos conciliatorios rige desde la fecha que fija el Calendario Oficial aprobado por decreto supremo."
     }
   }
 }
