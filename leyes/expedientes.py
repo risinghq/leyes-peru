@@ -94,35 +94,52 @@ def verificar_votos(ley, paso):
         raise ValueError(f"recuento distinto de su detalle en {ley}, {paso['fecha']}: {votos}")
 
 
+def verificar_brecha(ley, registro):
+    """Exige que se explique por qué falta el proyecto y que cada paso conocido cite su propia fuente."""
+    brecha = registro.get("brecha")
+    if not brecha or not brecha.get("detalle") or not brecha.get("fuentes"):
+        raise ValueError(f"ley sin proyecto ni brecha documentada: {ley}")
+    for url in brecha["fuentes"]:
+        verificar_fuente(url)
+    if any("fuente" not in paso for paso in registro["seguimientos"]):
+        raise ValueError(f"paso sin fuente en una ley sin proyecto: {ley}")
+
+
+def verificar_proyectos(registro):
+    if "fuente" in registro:
+        verificar_fuente(registro["fuente"])
+    for numero in numeros(registro):
+        proyectos.verificar(numero)
+
+
+def verificar_pasos(ley, registro, publicacion):
+    for paso in registro["seguimientos"]:
+        date.fromisoformat(paso["fecha"])
+        if "fuente" in paso:
+            verificar_fuente(paso["fuente"])
+        if "votos" in paso:
+            verificar_votos(ley, paso)
+        elif "sin_lista" in paso:
+            raise ValueError(f"motivo de una lista ausente en un paso sin recuento en {ley}, {paso['fecha']}")
+    if publicacion not in publicaciones(registro):
+        raise ValueError(f"fecha de publicación sin conciliar entre SPIJ y el Congreso: {ley}")
+
+
+def numeros(registro):
+    return (registro["proyecto"], *registro["acumulados"]) if "proyecto" in registro else ()
+
+
 def revisar(registros):
     leyes = leyes_modificatorias()
     for ley, registro in registros.items():
         if ley not in leyes:
             raise ValueError(f"expediente de una ley que no modifica ningún código: {ley}")
 
-        if "proyecto" not in registro:
-            brecha = registro.get("brecha")
-            if not brecha or not brecha.get("detalle") or not brecha.get("fuentes"):
-                raise ValueError(f"ley sin proyecto ni brecha documentada: {ley}")
-            if registro.get("seguimientos"):
-                raise ValueError(f"ley sin proyecto con pasos de seguimiento: {ley}")
-            for url in brecha["fuentes"]:
-                verificar_fuente(url)
-            vinculos.verificar(ley, ())
-            continue
-
-        if "fuente" in registro:
-            verificar_fuente(registro["fuente"])
-        numeros = (registro["proyecto"], *registro["acumulados"])
-        for numero in numeros:
-            proyectos.verificar(numero)
-        vinculos.verificar(ley, numeros)
-        for paso in registro["seguimientos"]:
-            date.fromisoformat(paso["fecha"])
-            if "fuente" in paso:
-                verificar_fuente(paso["fuente"])
-            if "votos" in paso:
-                verificar_votos(ley, paso)
-        if leyes[ley] not in publicaciones(registro):
-            raise ValueError(f"fecha de publicación sin conciliar entre SPIJ y el Congreso: {ley}")
+        if "proyecto" in registro:
+            verificar_proyectos(registro)
+        else:
+            verificar_brecha(ley, registro)
+        vinculos.verificar(ley, numeros(registro))
+        if "proyecto" in registro or registro["seguimientos"]:
+            verificar_pasos(ley, registro, leyes[ley])
     return len(registros)

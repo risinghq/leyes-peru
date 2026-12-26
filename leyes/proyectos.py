@@ -93,9 +93,12 @@ def por_numero(clave):
     return {numero_impreso(fila["proyecto"]): fila for codigo, fila in filas(clave) if codigo == "C"}
 
 
-def periodo_de(anio):
-    """El período del Congreso que numeró un proyecto de ese año, o None si no tiene registro."""
-    iniciados = [clave for clave in periodos() if int(clave) <= anio]
+def periodo_de(proyecto):
+    """El período del Congreso que numeró el proyecto, o None si no tiene registro."""
+    # El Congreso Constituyente siguió con su propia numeración hasta julio de 1995, cuando empezó otro período.
+    if proyecto.endswith("-CCD"):
+        return None
+    iniciados = [clave for clave in periodos() if int(clave) <= anio_de(proyecto)]
     return max(iniciados, default=None)
 
 
@@ -109,7 +112,7 @@ def anios_posibles(presentacion):
 
 def verificar(proyecto):
     """Rechaza un número que el registro de su Congreso no tiene o contradice."""
-    clave = periodo_de(anio_de(proyecto))
+    clave = periodo_de(proyecto)
     if clave is not None and proyecto not in periodo(clave).get("leidos", {}):
         contrastar(proyecto, clave)
 

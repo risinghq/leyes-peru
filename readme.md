@@ -17,8 +17,9 @@ The archive needs Python 3.12 and no other package.
 The 1993 Constitution is verified from its first day in force. It includes the
 36 reforms that Congress indexes, the bills behind them and their votes. The
 Civil Code, the Penal Code, the Criminal Procedure Code and the TUO of Ley 27444
-have dated text, and some of their annotations still need review. A query on
-those four laws prints a notice when the article has one.
+have dated text that is still under review. A query on those four laws says so,
+and says when no source gives the date of a change. Most votes on the laws that
+changed them since 2001 have the vote of each member.
 
 ```sh
 python -m leyes cobertura

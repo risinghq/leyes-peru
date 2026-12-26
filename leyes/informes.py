@@ -4,6 +4,7 @@ from leyes import (
     cotejo,
     ediciones,
     expedientes,
+    hojas,
     normas,
     proyectos,
     reformas,
@@ -49,12 +50,12 @@ def ver(norma, unidad, dia):
         return f'{registro["titulo"]}. Vigencia pendiente de la publicación del reglamento.\n'
     if texto is None:
         primera = registro["versiones"][0]
-        return f'{registro["titulo"]} incorporado desde {primera["desde"]} por {primera["actos"][-1]}.\n'
         if acto := registro.get("incorporacion_pendiente"):
             return (
                 f'{registro["titulo"]} incorporado por {acto}, sin fecha de vigencia establecida. '
                 f'Primer texto fechado: {primera["desde"]}, por {primera["actos"][-1]}.\n'
             )
+        return f'{registro["titulo"]} incorporado desde {primera["desde"]} por {primera["actos"][-1]}.\n'
     return texto
 
 
@@ -199,6 +200,8 @@ def lista_de_votaciones():
 def votos_de(congresista):
     for clave, registro, nombre, voto, origen in votaciones.votos_de(congresista):
         yield clave, registro["fecha"], registro["etapa"], nombre, voto, origen
+    for ley, paso, nombre, voto in hojas.votos_de(congresista):
+        yield ley, paso["fecha"], paso["estado"], nombre, voto, "hoja de votación"
 
 
 def votacion(clave):
@@ -234,16 +237,16 @@ def proyecto(clave):
 def expediente(ley):
     registro = expedientes.expediente(ley)
 
-    if "proyecto" not in registro:
+    if "proyecto" in registro:
+        yield f'{ley} · proyecto {registro["proyecto"]} · {expedientes.enlace(ley)}'
+        if registro["acumulados"]:
+            yield f'Proyectos acumulados · {", ".join(registro["acumulados"])}'
+    else:
         yield f"{ley} · sin proyecto identificado"
         yield f'Brecha · {registro["brecha"]["detalle"]}'
         for fuente in registro["brecha"]["fuentes"]:
             yield f"Fuente · {fuente}"
-        return
 
-    yield f'{ley} · proyecto {registro["proyecto"]} · {expedientes.enlace(ley)}'
-    if registro["acumulados"]:
-        yield f'Proyectos acumulados · {", ".join(registro["acumulados"])}'
     for norma, unidades in expedientes.unidades(ley):
         yield f'{norma} · {", ".join(unidades)}'
     for _, detalle, resolucion, *_ in lista_de_discrepancias(ley):
@@ -253,6 +256,10 @@ def expediente(ley):
         campos = [paso["fecha"], paso["estado"], paso["detalle"]]
         if "fuente" in paso:
             campos.append(paso["fuente"])
+        if hojas.tiene_lista(paso):
+            campos.append(f"votaciones/leyes/{hojas.ruta(paso).name}")
+        if "sin_lista" in paso:
+            campos.append(f'Sin lista de nombres: {paso["sin_lista"]}')
         yield "\t".join(campos)
 
 

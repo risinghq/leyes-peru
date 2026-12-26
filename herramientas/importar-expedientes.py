@@ -51,9 +51,9 @@ def leer_expediente(datos, recuentos):
 
 
 def recuentos_leidos(registros):
-    """Lo que se leyó en cada hoja de votación: su recuento y el detalle que lo cita."""
+    """Lo que se leyó en cada hoja de votación: su recuento, el detalle que lo cita y por qué no da nombres."""
     return {
-        paso["fuente"]: {campo: paso[campo] for campo in ("detalle", "fuente", "votos")}
+        paso["fuente"]: {campo: paso[campo] for campo in ("detalle", "fuente", "sin_lista", "votos") if campo in paso}
         for registro in registros.values()
         for paso in registro.get("seguimientos", ())
         if "votos" in paso

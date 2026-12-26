@@ -362,6 +362,22 @@ class ExpedientesTest(ConCopia):
         self.assertEqual(aceptado.returncode, 0, aceptado.stderr)
         self.assertEqual(self.leer("catalogo/expedientes.json"), anteriores | {"ley-25291": registro})
 
+    def test_una_ley_sin_proyecto_conserva_los_pasos_que_citan_su_fuente(self):
+        fuente = "https://www2.congreso.gob.pe/ley/25291"
+        publicada = {"fecha": "1990-12-24", "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO", "detalle": "Ley 25291"}
+        aprobada = {"fecha": "1990-11-29", "estado": "APROBADO EN EL PLENO", "detalle": "El Pleno aprobó el texto."}
+        registro = {"brecha": {"detalle": "El índice no nombra el proyecto.", "fuentes": [fuente]}}
+
+        sin_fuente = self.incorporar(registro | {"seguimientos": [publicada | {"fuente": fuente}, aprobada]})
+        citados = [paso | {"fuente": fuente} for paso in (publicada, aprobada)]
+        aceptado = self.incorporar(registro | {"seguimientos": citados})
+        informe = consulta("expediente", "ley-25291", raiz=self.copia)
+
+        self.assertIn("paso sin fuente en una ley sin proyecto: ley-25291", sin_fuente.stderr)
+        self.assertEqual(aceptado.returncode, 0, aceptado.stderr)
+        self.assertIn("Brecha · El índice no nombra el proyecto.", informe.stdout)
+        self.assertIn("1990-11-29\tAPROBADO EN EL PLENO", informe.stdout)
+
     def test_incorporar_rechaza_un_proyecto_que_su_registro_contradice(self):
         publicada = {"fecha": "2008-11-27", "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO", "detalle": "Ley 29282"}
         fuente = "https://www2.congreso.gob.pe/ley/29282"

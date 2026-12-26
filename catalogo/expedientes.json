@@ -22,7 +22,7 @@
   },
   "ley-25399": {
     "brecha": {
-      "detalle": "La Ley 25399 deroga varios decretos legislativos, entre ellos el Decreto Legislativo 736. El índice oficial del Archivo del Congreso para Diputados y Senado 1990–1992 consultado no identifica el proyecto individual que dio lugar a la ley ni sus pasos de trámite.",
+      "detalle": "La Ley 25399 deroga varios decretos legislativos, entre ellos el Decreto Legislativo 736. El Congreso la dio el 05/12/1991, el Presidente la observó y ambas Cámaras la reconsideraron, con lo que quedó sancionada el 05/02/1992. El índice oficial del Archivo del Congreso para Diputados y Senado 1990–1992 consultado no identifica el proyecto individual que dio lugar a la ley ni sus pasos de trámite.",
       "fuentes": [
         "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25399.pdf",
         "https://www3.congreso.gob.pe/Docs/Archivo/files/copia_de_diputados_90-92.pdf",
@@ -33,24 +33,33 @@
   },
   "ley-25404": {
     "brecha": {
-      "detalle": "La Ley 25404 sustituye el artículo 195 del Código Penal. Su publicación registra que el proyecto fue observado por el Presidente y reconsiderado por ambas Cámaras antes de quedar sancionado el 05/02/1992. Los índices oficiales del Archivo del Congreso para Diputados y Senado 1990–1992 consultados no identifican el proyecto individual ni documentan ese trámite.",
+      "detalle": "La Ley 25404 sustituye el artículo 195 del Código Penal. El Congreso la dio el 11/02/1992 y el Presidente la promulgó el 25/02/1992. El índice del Archivo del Congreso identifica el Proyecto del Senado 1532, presentado el 14/11/1991 por Javier Alva Orlandini, para sustituir el texto del mismo artículo, pero no documenta que ese proyecto originara la ley. El vínculo legislativo queda sin confirmar.",
       "fuentes": [
         "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25404.pdf",
-        "https://www3.congreso.gob.pe/Docs/Archivo/files/copia_de_diputados_90-92.pdf",
-        "https://www3.congreso.gob.pe/Docs/Archivo/files/senado_90-92.pdf"
+        "https://www3.congreso.gob.pe/Docs/Archivo/files/senado_90-92.pdf#page=323",
+        "https://www3.congreso.gob.pe/Docs/Archivo/files/copia_de_diputados_90-92.pdf"
       ]
     },
     "seguimientos": []
   },
   "ley-26189": {
-    "brecha": {
-      "detalle": "El índice del Archivo del Congreso registra los Proyectos de Diputados 418 y 420, ambos sobre la modificación de los artículos 1623, 1624 y 1625 del Código Civil. El índice no documenta que alguno de ellos fuera aprobado ni que originara la Ley 26189. No se asigna uno de los candidatos sin esa constancia.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26189.pdf",
-        "https://www3.congreso.gob.pe/Docs/Archivo/files/copia_de_diputados_90-92.pdf#page=91"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "00364/1993-CCD",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/2E2514A2D0D6A1B705258B870070463C/$FILE/PLO-1993-23.pdf#page=23",
+    "seguimientos": [
+      {
+        "fecha": "1993-05-22",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26189",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26189.pdf"
+      },
+      {
+        "fecha": "1993-05-14",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó por unanimidad, a mano alzada, el Proyecto de Ley 364/93-CCD, del congresista Flores-Araoz Esparza, que modifica los artículos 1623, 1624 y 1625 del Código Civil. El Diario de los Debates no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/2E2514A2D0D6A1B705258B870070463C/$FILE/PLO-1993-23.pdf#page=24"
+      }
+    ]
   },
   "ley-26198": {
     "proyecto": "00433/1993-CCD",
@@ -73,7 +82,7 @@
   },
   "ley-26205": {
     "brecha": {
-      "detalle": "La Ley 26205 modifica el artículo 250 del Código Civil para permitir la publicación de avisos matrimoniales por radio donde no exista periódico. El texto oficial consigna su comunicación para promulgación el 24/06/1993 y promulgación el 01/07/1993; fue publicada el 02/07/1993. La búsqueda en los registros oficiales de debates del Pleno del Congreso Constituyente Democrático de 1993 no permitió identificar el proyecto individual ni su debate.",
+      "detalle": "La Ley 26205 modifica el artículo 250 del Código Civil para permitir la publicación de avisos matrimoniales por radio donde no exista periódico. El texto oficial consigna su comunicación para promulgación el 24/06/1993 y promulgación el 01/07/1993; fue publicada el 02/07/1993. El Diario de los Debates que el Congreso publica en línea no incluye ninguna sesión de trabajo del Pleno entre junio de 1993 y enero de 1994, por lo que no se conoce el proyecto ni su votación.",
       "fuentes": [
         "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26205.pdf",
         "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
@@ -83,7 +92,7 @@
   },
   "ley-26222": {
     "brecha": {
-      "detalle": "La Ley 26222 añade al artículo 152 del Código Penal la pena de cadena perpetua cuando el secuestrado sufre daños graves en el cuerpo o la salud, o muere durante el secuestro o a consecuencia de este. El texto oficial consigna su comunicación para promulgación el 13/08/1993 y promulgación el 20/08/1993; fue publicada el 21/08/1993. La búsqueda en los registros oficiales de debates del Pleno del Congreso Constituyente Democrático de 1993 no permitió identificar el proyecto individual ni su debate.",
+      "detalle": "La Ley 26222 añade al artículo 152 del Código Penal la pena de cadena perpetua cuando el secuestrado sufre daños graves en el cuerpo o la salud, o muere durante el secuestro o a consecuencia de este. El texto oficial consigna su comunicación para promulgación el 13/08/1993 y promulgación el 20/08/1993; fue publicada el 21/08/1993. El Diario de los Debates que el Congreso publica en línea no incluye ninguna sesión de trabajo del Pleno entre junio de 1993 y enero de 1994, por lo que no se conoce el proyecto ni su votación.",
       "fuentes": [
         "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26222.pdf",
         "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
@@ -93,7 +102,7 @@
   },
   "ley-26223": {
     "brecha": {
-      "detalle": "La Ley 26223 modifica los artículos 296-B y 297 e incorpora el artículo 296-C del Código Penal. El texto oficial consigna que el Congreso la comunicó para promulgación el 13/08/1993; fue publicada el 21/08/1993. La búsqueda en los registros oficiales de debates del Pleno del Congreso Constituyente Democrático de 1993 no permitió identificar el proyecto individual ni su debate.",
+      "detalle": "La Ley 26223 modifica los artículos 296-B y 297 e incorpora el artículo 296-C del Código Penal. El texto oficial consigna que el Congreso la comunicó para promulgación el 13/08/1993; fue publicada el 21/08/1993. El Diario de los Debates que el Congreso publica en línea no incluye ninguna sesión de trabajo del Pleno entre junio de 1993 y enero de 1994, por lo que no se conoce el proyecto ni su votación.",
       "fuentes": [
         "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26223.pdf",
         "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
@@ -102,147 +111,308 @@
     "seguimientos": []
   },
   "ley-26293": {
-    "brecha": {
-      "detalle": "La Ley 26293 modifica los artículos 170, 171, 172, 173, 174, 176 y 177 del Código Penal e incorpora los artículos 173-A, 176-A y 178-A. El texto oficial consigna su comunicación para promulgación el 07/02/1994 y promulgación el 11/02/1994; fue publicada el 14/02/1994. La búsqueda en los registros oficiales de debates del Pleno del Congreso Constituyente Democrático no permitió identificar el proyecto individual ni su debate.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26293.pdf",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "01386/1993-CCD",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/12C68BE10F8A2B2105257816005AD8FB/$FILE/PLO-SC-1993-2.pdf#page=40",
+    "seguimientos": [
+      {
+        "fecha": "1994-02-14",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26293",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26293.pdf"
+      },
+      {
+        "fecha": "1994-02-07",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el nuevo texto sustitutorio del Proyecto de Ley 1386/93, del Poder Ejecutivo, que modifica los artículos 170 a 174, 176 y 177 del Código Penal y añade los artículos 173-A, 176-A y 178-A. El Diario de los Debates no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/12C68BE10F8A2B2105257816005AD8FB/$FILE/PLO-SC-1993-2.pdf#page=50"
+      }
+    ]
   },
   "ley-26309": {
-    "brecha": {
-      "detalle": "La Ley 26309 modifica el artículo 153 del Código Penal e incorpora el artículo 153-A. El texto oficial consigna su comunicación para promulgación el 05/05/1994 y promulgación el 18/05/1994; fue publicada el 20/05/1994. La búsqueda en los registros oficiales de debates del Pleno del Congreso Constituyente Democrático no permitió identificar el proyecto individual ni su debate.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26309.pdf",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "00732/1993-CCD",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/597116E4381FB1B205257816005AC91F/$FILE/SLO-1993-3.pdf#page=25",
+    "seguimientos": [
+      {
+        "fecha": "1994-05-20",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26309",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26309.pdf"
+      },
+      {
+        "fecha": "1994-05-04",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó con modificaciones el texto sustitutorio del Proyecto de Ley 732/93, que el Poder Ejecutivo había observado, y que modifica el artículo 153 del Código Penal y añade el artículo 153-A. El Diario de los Debates no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/597116E4381FB1B205257816005AC91F/$FILE/SLO-1993-3.pdf#page=28"
+      }
+    ]
   },
   "ley-26314": {
-    "brecha": {
-      "detalle": "La Ley 26314 incorpora al artículo 80 del Código Penal la duplicación del plazo de prescripción para delitos cometidos por funcionarios o servidores públicos contra el patrimonio del Estado. El texto oficial consigna su comunicación para promulgación el 12/05/1994 y promulgación el 26/05/1994; fue publicada el 28/05/1994. La búsqueda en los registros oficiales de debates del Pleno del Congreso Constituyente Democrático no permitió identificar el proyecto individual ni su debate.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26314.pdf",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "01427/1994-CCD",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/DD08BDB7776984F905257816005AC922/$FILE/SLO-1993-4A.pdf#page=13",
+    "seguimientos": [
+      {
+        "fecha": "1994-05-28",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26314",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26314.pdf"
+      },
+      {
+        "fecha": "1994-05-11",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto sustitutorio del Proyecto de Ley 1427/94, que añade un párrafo al artículo 80 del Código Penal sobre los delitos de funcionarios contra el patrimonio del Estado. El Diario de los Debates no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/DD08BDB7776984F905257816005AC922/$FILE/SLO-1993-4A.pdf#page=15"
+      }
+    ]
   },
   "ley-26319": {
-    "brecha": {
-      "detalle": "La Ley 26319 modifica los artículos 186, 188 y 189 del Código Penal sobre hurto y robo. El texto oficial consigna que fue comunicada para promulgación y promulgada el 27/05/1994; fue publicada el 01/06/1994. La búsqueda en los registros oficiales de debates del Pleno del Congreso Constituyente Democrático no permitió identificar el proyecto individual ni su debate.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26319.pdf",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "01066/1993-CCD",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/F88E206420078F7705257816005AC923/$FILE/SLO-1993-5.pdf#page=13",
+    "seguimientos": [
+      {
+        "fecha": "1994-06-01",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26319",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26319.pdf"
+      },
+      {
+        "fecha": "1994-05-27",
+        "estado": "APROBADA LA RECTIFICACIÓN DEL TEXTO",
+        "detalle": "El Pleno aprobó por unanimidad rectificar el inciso 3 del segundo párrafo del artículo 186, antes de comunicar la ley al Poder Ejecutivo.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/197329607D33E3E605257816005AC927/$FILE/SLO-1993-6B.pdf#page=120"
+      },
+      {
+        "fecha": "1994-05-18",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó los dos artículos del dictamen sobre el Proyecto de Ley 1066/93, del Poder Ejecutivo, que modifica los artículos 186, 188 y 189 del Código Penal, con la adición de Róger Cáceres Velásquez. El Diario de los Debates no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/F88E206420078F7705257816005AC923/$FILE/SLO-1993-5.pdf#page=18"
+      }
+    ]
   },
   "ley-26320": {
-    "brecha": {
-      "detalle": "La Ley 26320 añade al artículo 298 del Código Penal umbrales de cantidad para drogas y establece reglas procesales y beneficios penitenciarios para delitos de tráfico ilícito de drogas. El texto oficial consigna su comunicación para promulgación el 17/05/1994 y promulgación el 30/05/1994; fue publicada el 02/06/1994. La búsqueda en los registros oficiales de debates del Pleno del Congreso Constituyente Democrático no permitió identificar el proyecto individual ni su debate.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26320.pdf",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "01385/1994-CCD",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/DD08BDB7776984F905257816005AC922/$FILE/SLO-1993-4A.pdf#page=45",
+    "seguimientos": [
+      {
+        "fecha": "1994-06-02",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26320",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26320.pdf"
+      },
+      {
+        "fecha": "1994-05-18",
+        "estado": "RECONSIDERACIÓN RECHAZADA EN EL PLENO",
+        "detalle": "El Pleno rechazó la reconsideración que pidió Róger Cáceres Velásquez.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/F88E206420078F7705257816005AC923/$FILE/SLO-1993-5.pdf#page=4"
+      },
+      {
+        "fecha": "1994-05-11",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó con modificaciones el Proyecto de Ley 1385/94, del Poder Ejecutivo, sobre el tráfico ilícito de drogas. La votación rectificada, de pie, fue de 39 votos a favor y 6 en contra. Se pidió una votación nominal y la Presidencia no la concedió.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/DD08BDB7776984F905257816005AC922/$FILE/SLO-1993-4A.pdf#page=66",
+        "votos": {
+          "favor": 39,
+          "contra": 6
+        }
+      }
+    ]
   },
   "ley-26326": {
-    "brecha": {
-      "detalle": "La Ley 26326 incorpora los artículos 189-A, 189-B y 189-C al Código Penal y amplía el artículo 444 para sancionar formas de abigeato. Su artículo 3 dispone la vigencia a los 60 días de la publicación. El texto oficial se publicó el 04/06/1994. La búsqueda en el repositorio oficial de debates y actas del Pleno no permitió identificar el proyecto ni una votación nominal.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26326.pdf",
-        "https://www3.congreso.gob.pe/Docs/DGP/DIDP/files/nir_2024-2025/nir_37_legislacion_penal_procesal_orientada_combatir_crimen_organiz_etc.pdf#page=14",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "01399/1994-CCD",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/F88E206420078F7705257816005AC923/$FILE/SLO-1993-5.pdf#page=33",
+    "seguimientos": [
+      {
+        "fecha": "1994-06-04",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26326. Su artículo 3 dispone la vigencia a los 60 días de la publicación.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26326.pdf"
+      },
+      {
+        "fecha": "1994-05-18",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó con modificaciones los tres artículos del dictamen sobre el Proyecto de Ley 1399/94, del Poder Ejecutivo, que incorpora el abigeato al Código Penal. Antes rechazó devolver el proyecto a la Comisión de Justicia. El Diario de los Debates no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/F88E206420078F7705257816005AC923/$FILE/SLO-1993-5.pdf#page=45"
+      }
+    ]
   },
   "ley-26332": {
-    "brecha": {
-      "detalle": "La Ley 26332 incorpora el artículo 296-D al Código Penal, con penas por cultivo, promoción, facilitación o financiación de plantaciones de adormidera. También modifica los artículos 1 y 19 del Decreto Ley 25623. El texto oficial consigna su comunicación para promulgación el 17/06/1994 y promulgación el 23/06/1994; fue publicada el 24/06/1994. Los registros oficiales consultados documentan el texto de la ley, pero no identifican el proyecto individual ni su debate.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26332.pdf",
-        "https://www2.congreso.gob.pe/sicr/cendocbib/con3_uibd.nsf/34D855532C1CAED1052579900060D8E8/$FILE/3.Ley_26332.pdf"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "01387/1994-CCD",
+    "acumulados": [
+      "01465/1994-CCD"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/E831FBC9706A27DA05257816005AC929/$FILE/SLO-SC-1993-1A.pdf#page=8",
+    "seguimientos": [
+      {
+        "fecha": "1994-06-24",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26332",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26332.pdf"
+      },
+      {
+        "fecha": "1994-06-15",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó por unanimidad el nuevo texto sustitutorio de la Comisión de Justicia, después de que el Poder Ejecutivo observara la autógrafa. El Diario de los Debates no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/E831FBC9706A27DA05257816005AC929/$FILE/SLO-SC-1993-1A.pdf#page=27"
+      },
+      {
+        "fecha": "1994-04-27",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó por unanimidad el texto sustitutorio de los Proyectos de Ley 1387/94 y 1465/94, que castiga el cultivo de adormidera. El Diario de los Debates no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/FD8A1F499EDD6EAB05257816005AC91D/$FILE/SLO-1993-2.pdf#page=45"
+      }
+    ]
   },
   "ley-26357": {
-    "brecha": {
-      "detalle": "La Ley 26357 modifica el artículo 175 del Código Penal sobre acto sexual mediante engaño con persona de catorce a menos de dieciocho años. El texto oficial consigna su comunicación para promulgación el 09/09/1994 y promulgación el 23/09/1994; fue publicada el 28/09/1994. La búsqueda en los registros oficiales de debates del Pleno del Congreso Constituyente Democrático no permitió identificar el proyecto individual ni su debate.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26357.pdf",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "01520/1994-CCD",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/78F3843610CF2B1C05257816005A98B5/$FILE/PLO-1994-9A.pdf#page=7",
+    "seguimientos": [
+      {
+        "fecha": "1994-09-28",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26357",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26357.pdf"
+      },
+      {
+        "fecha": "1994-09-07",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó con modificaciones el texto sustitutorio del Proyecto de Ley 1520/94, que modifica el artículo 175 del Código Penal. El Diario de los Debates no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/78F3843610CF2B1C05257816005A98B5/$FILE/PLO-1994-9A.pdf#page=10"
+      }
+    ]
   },
   "ley-26360": {
-    "brecha": {
-      "detalle": "La Ley 26360 modifica los artículos 29 y 80 del Código Penal. Fija la pena privativa de libertad temporal entre dos días y veinticinco años y establece reglas de prescripción para concurso real, concurso ideal y delitos sancionados con cadena perpetua. El texto oficial consigna su comunicación para promulgación el 09/09/1994 y promulgación el 23/09/1994; fue publicada el 29/09/1994. La búsqueda en los registros oficiales de debates del Pleno del Congreso Constituyente Democrático no permitió identificar el proyecto individual ni su debate.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26360.pdf",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "00932/1993-CCD",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/78F3843610CF2B1C05257816005A98B5/$FILE/PLO-1994-9A.pdf#page=10",
+    "seguimientos": [
+      {
+        "fecha": "1994-09-29",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26360",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26360.pdf"
+      },
+      {
+        "fecha": "1994-09-07",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto sustitutorio del Proyecto de Ley 932/93, que modifica los artículos 29 y 80 del Código Penal. El Diario de los Debates no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/78F3843610CF2B1C05257816005A98B5/$FILE/PLO-1994-9A.pdf#page=13"
+      }
+    ]
   },
   "ley-26364": {
-    "brecha": {
-      "detalle": "La Ley 26364 añade al artículo 2028 del Código Civil una reserva de preferencia registral de nombre por 30 días hábiles y prohíbe adoptar un nombre reservado o inscrito. También modifica la Ley General de Sociedades y el Decreto Ley 21621 sobre reserva de denominación. El texto oficial consigna su comunicación para promulgación el 16/09/1994 y promulgación el 29/09/1994; fue publicada el 02/10/1994. La búsqueda en los registros oficiales de debates del Pleno del Congreso Constituyente Democrático no permitió identificar el proyecto individual ni su debate.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26364.pdf",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "01556/1994-CCD",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/78F3843610CF2B1C05257816005A98B5/$FILE/PLO-1994-9A.pdf#page=13",
+    "seguimientos": [
+      {
+        "fecha": "1994-10-02",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26364",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26364.pdf"
+      },
+      {
+        "fecha": "1994-09-07",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó por unanimidad el texto sustitutorio del Proyecto de Ley 1556/94, que añade una reserva de nombre a la Ley General de Sociedades y al artículo 2028 del Código Civil. El Diario de los Debates no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/78F3843610CF2B1C05257816005A98B5/$FILE/PLO-1994-9A.pdf#page=15"
+      }
+    ]
   },
   "ley-26447": {
     "brecha": {
-      "detalle": "La Ley 26447 sustituye el numeral 2 del artículo 20 del Código Penal para declarar exento de responsabilidad penal al menor de 18 años. El Archivo Digital del Congreso registra promulgación y publicación el 20/04/1995. La consulta del repositorio oficial de debates y actas del Pleno no permitió identificar el proyecto que dio lugar a esta disposición ni una votación nominal.",
+      "detalle": "La Ley 26447 sustituye el numeral 2 del artículo 20 del Código Penal para declarar exento de responsabilidad penal al menor de 18 años. El número del proyecto se leyó en la sesión matinal del 18/04/1995, que el Diario de los Debates en línea no incluye. En la sesión de la tarde, que sí se publica, solo se nombra el Proyecto de Ley 1482, de Róger Cáceres Velásquez, como uno de los que la Comisión de Justicia tuvo en cuenta.",
       "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26447.pdf",
-        "https://www.leyes.congreso.gob.pe/DetLeyNume_1p.aspx?xNorma=6&xNumero=26447&xTipoNorma=0",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
+        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/D55484163356564505257816005A64B6/$FILE/SLO-1994-1A.pdf#page=3",
+        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26447.pdf"
       ]
     },
-    "seguimientos": []
+    "seguimientos": [
+      {
+        "fecha": "1995-04-21",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26447. El Archivo Digital del Congreso consigna como publicación el 20 de abril, que es la fecha de promulgación.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26447.pdf"
+      },
+      {
+        "fecha": "1995-04-18",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto sustitutorio de la Comisión de Justicia sobre los procesos por terrorismo, después de rechazar que volviera a la comisión. El Diario de los Debates no imprime las cifras de la aprobación. En la misma sesión se añadió el artículo sobre la vigencia.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/D55484163356564505257816005A64B6/$FILE/SLO-1994-1A.pdf#page=11"
+      }
+    ]
   },
   "ley-26451": {
-    "brecha": {
-      "detalle": "La Ley 26451 sustituye el artículo 1433 del Código Civil. El nuevo texto aplica los artículos 1431 y 1432 a la imposibilidad parcial de la prestación, salvo que el acreedor acepte el cumplimiento parcial, caso en que se reduce proporcionalmente la contraprestación. La ley fue publicada el 10/05/1995. La consulta del repositorio oficial de debates y actas del Pleno no permitió identificar el proyecto ni una votación nominal.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26451.pdf",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "02197/1994-CCD",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/FCF1C2619DC7912905257816005A64B7/$FILE/SLO-1994-1B.pdf#page=2",
+    "seguimientos": [
+      {
+        "fecha": "1995-05-11",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26451, promulgada el 10 de mayo.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26451.pdf"
+      },
+      {
+        "fecha": "1995-04-21",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó por unanimidad el texto sustitutorio del Proyecto de Ley 2197/94-CCD, que modifica el artículo 1433 del Código Civil. El Diario de los Debates no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/FCF1C2619DC7912905257816005A64B7/$FILE/SLO-1994-1B.pdf#page=2"
+      }
+    ]
   },
   "ley-26461": {
-    "brecha": {
-      "detalle": "La Tercera Disposición Final de la Ley 26461 deroga el Capítulo I del Título XI y la Sección I del Capítulo II del Título XI del Código Penal, relativos a contrabando y defraudación de rentas de aduanas; la ley regula esos delitos en una ley especial. El Archivo Digital del Congreso y SUNAT registran la publicación el 08/06/1995. La consulta del repositorio oficial de debates y actas del Pleno no permitió identificar el proyecto ni una votación nominal.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26461.pdf",
-        "https://www.leyes.congreso.gob.pe/DetLeyNume_1p.aspx?xNorma=6&xNumero=26461&xTipoNorma=0",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "00851/1993-CCD",
+    "acumulados": [
+      "01238/1993-CCD",
+      "01310/1993-CCD",
+      "01326/1993-CCD",
+      "01989/1994-CCD",
+      "02186/1994-CCD"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/60B8C215D8774FBA05257816005A98CD/$FILE/PLO-1994-21A.pdf#page=38",
+    "seguimientos": [
+      {
+        "fecha": "1995-06-08",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26461",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26461.pdf"
+      },
+      {
+        "fecha": "1995-05-19",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó la nueva fórmula sustitutoria de la Comisión de Justicia, que saca del Código Penal el contrabando y la defraudación de rentas de aduanas y los regula en una ley especial. El Diario de los Debates no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/3D1ADB4EE930D6CD05257816005A64C1/$FILE/SLO-1994-5A.pdf#page=48"
+      }
+    ]
   },
   "ley-26497": {
-    "brecha": {
-      "detalle": "La Séptima Disposición Final de la Ley 26497 deroga los artículos 2030 a 2035 del Código Civil, sobre los actos inscribibles en el Registro Personal, al organizar el registro civil bajo RENIEC. El texto oficial fue publicado el 12/07/1995. La consulta del repositorio oficial de debates y actas del Pleno no permitió identificar el proyecto ni una votación nominal.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26497.pdf",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "02800/1995-CCD",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/142D25BCF9863B5005257816005A64C8/$FILE/SLO-SC-1994-1B.pdf#page=2",
+    "seguimientos": [
+      {
+        "fecha": "1995-07-12",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26497",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26497.pdf"
+      },
+      {
+        "fecha": "1995-06-13",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó con modificaciones el Proyecto de Ley 2800/95-CCD, de la congresista Martha Chávez Cossío, Ley Orgánica del Registro Nacional de Identificación y Estado Civil. La votación rectificada fue de 48 votos a favor y 13 en contra.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/142D25BCF9863B5005257816005A64C8/$FILE/SLO-SC-1994-1B.pdf#page=70",
+        "votos": {
+          "favor": 48,
+          "contra": 13
+        }
+      }
+    ]
   },
   "ley-26572": {
     "proyecto": "00640/1995-CR",
@@ -1573,6 +1743,7 @@
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El Pleno aprobó por 56 votos a favor, 7 en contra y 12 abstenciones el texto sustitutorio de los Proyectos 264 y 615/2001-CR, que incorpora el capítulo de manipulación genética al Código Penal. La ficha del expediente también lista el Proyecto 203/2001-CR, pero el Diario de Debates solo identifica los Proyectos 264 y 615; queda sin conciliar si el 203 fue acumulado al texto votado.",
         "fuente": "https://www2.congreso.gob.pe/Sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256B3B006D917A",
+        "sin_lista": "El acta nombra a los congresistas, pero solo a 11 de los 12 que se abstuvieron.",
         "votos": {
           "favor": 56,
           "contra": 7,
@@ -1943,6 +2114,7 @@
         "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
         "detalle": "La Comisión Permanente aprobó el texto sustitutorio de la Ley General del Sistema Concursal, con excepción de los numerales 59.1 y 88.3, por 10 votos a favor, ninguno en contra y 6 abstenciones.",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/4bb57223a0cd14000525747c005e9d4f/$FILE/TSCP13-G180702.pdf#page=28",
+        "sin_lista": "La Comisión Permanente votó a mano alzada y la transcripción solo da el total.",
         "votos": {
           "favor": 10,
           "contra": 0,
@@ -1954,6 +2126,7 @@
         "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
         "detalle": "Al completar el texto, la Comisión Permanente aprobó la propuesta de Economía para suprimir el numeral 59.1: 9 votos por suprimirlo, 2 por mantenerlo y 6 abstenciones.",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/4bb57223a0cd14000525747c005e9d4f/$FILE/TSCP13-G180702.pdf#page=30",
+        "sin_lista": "La Comisión Permanente votó a mano alzada y la transcripción solo da el total.",
         "votos": {
           "favor": 9,
           "contra": 2,
@@ -2029,6 +2202,7 @@
         "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
         "detalle": "La Comisión Permanente aprobó con una modificación el proyecto de Ley de condiciones del ejercicio de la legítima defensa por 19 votos a favor, uno en contra y una abstención. El texto modifica el artículo 20, inciso 3, literal b), e incluye disposiciones sobre evaluación de la legítima defensa y medida cautelar.",
         "fuente": "https://www2.congreso.gob.pe/Sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256CB800508124",
+        "sin_lista": "El acta de la Comisión Permanente solo da el total.",
         "votos": {
           "favor": 19,
           "contra": 1,
@@ -2053,6 +2227,7 @@
         "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
         "detalle": "La Comisión Permanente aprobó por unanimidad el proyecto 4404, con 18 parlamentarios a favor. La ley modifica los artículos 366 y 367 del Código Penal. El acta identifica el proyecto como iniciativa del Poder Ejecutivo.",
         "fuente": "https://www2.congreso.gob.pe/Sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256CB800508124",
+        "sin_lista": "El acta de la Comisión Permanente solo da el total.",
         "votos": {
           "favor": 18
         }
@@ -2075,6 +2250,7 @@
         "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
         "detalle": "La Comisión Permanente aprobó por unanimidad, con 17 votos a favor, el texto sustitutorio del Proyecto 4400/2002-CR, del Poder Ejecutivo, que establece el procedimiento en casos de faltas y modifica los artículos 440, 441 y 444 del Código Penal.",
         "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256CB800508124",
+        "sin_lista": "El acta de la Comisión Permanente solo da el total.",
         "votos": {
           "favor": 17
         }
@@ -2106,6 +2282,7 @@
         "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
         "detalle": "La Comisión Permanente aprobó el texto sustitutorio para modificar el artículo 249 del Código Penal por 15 votos a favor, uno en contra y una abstención. El acta enumera los proyectos 2039 y 2486/2001-CR y 4378, 4919, 4954, 5039, 5089 y 5158/2002-CR; la ficha del Proyecto 5158 enumera entre sus iniciativas agrupadas el Proyecto 5332 en lugar del 5158. Se conserva esta diferencia entre fuentes oficiales.",
         "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/69E8FFB83D9EBD4C05256E35005BAC92",
+        "sin_lista": "El acta de la Comisión Permanente solo da el total.",
         "votos": {
           "favor": 15,
           "contra": 1,
@@ -2290,6 +2467,7 @@
         "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
         "detalle": "La Comisión Permanente aprobó por unanimidad, con 22 votos a favor, el texto de consenso, excepto el inciso 1 del artículo 10; ese inciso se aprobó con 15 votos a favor.",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/fed128272327c3f2052574c80073420d/$FILE/DV01329180204.pdf#page=1",
+        "sin_lista": "La hoja de la Comisión Permanente solo imprime el total.",
         "votos": {
           "favor": 22,
           "contra": 0,
@@ -2958,6 +3136,7 @@
         "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
         "detalle": "La Comisión Permanente aprobó el proyecto por 14 votos a favor, ninguno en contra y ninguna abstención; la transcripción confirma el resultado.",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/875f8e4a1b079877052574c6004e165e/$FILE/DV14223250106.pdf#page=1",
+        "sin_lista": "La hoja de la Comisión Permanente solo imprime el total.",
         "votos": {
           "favor": 14,
           "contra": 0,
@@ -2984,6 +3163,7 @@
         "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
         "detalle": "La Comisión Permanente aprobó en nueva votación el texto sustitutorio por 13 votos a favor, ninguno en contra y 2 abstenciones. La transcripción explica que la votación anterior del 2 de febrero quedó nula por falta de quórum; no se cuenta como aprobación.",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/4143ddd5c82e26e4052574cf0058057d/$FILE/DV06911090206.pdf#page=1",
+        "sin_lista": "La hoja de la Comisión Permanente solo imprime el total.",
         "votos": {
           "favor": 13,
           "contra": 0,
@@ -4234,23 +4414,23 @@
       {
         "fecha": "2009-10-29",
         "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "El Pleno aprobó en primera votación el texto sustitutorio de los Proyectos 3132, 3167, 3207, 3239 y 3468/2009-CR por 55 votos a favor, 7 en contra y 11 abstenciones. El expediente también registra el Proyecto 765/2006-CR; el Diario del debate menciona ocho iniciativas acumuladas, pero su sumilla solo enumera cinco y el expediente enlazado muestra seis. La relación completa queda sin conciliar.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/cf4e6e84dc22a782052576640055c5ad/$FILE/TSP12A291009.pdf#page=35",
+        "detalle": "El Pleno aprobó en primera votación el texto sustitutorio de los Proyectos 3132, 3167, 3207, 3239 y 3468/2009-CR por 51 votos a favor, 6 en contra y 11 abstenciones según el registro electrónico. Con los votos dichos de palabra, el Presidente anunció 55 a favor, 7 en contra y 11 abstenciones. La hoja de votación y el expediente también registran el Proyecto 765/2006-CR; el Diario del debate menciona ocho iniciativas acumuladas, pero su sumilla solo enumera cinco. La relación completa queda sin conciliar.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/4d46e07493ec31a905257664005a9a80/$FILE/AV00765291009.pdf#page=2",
         "votos": {
-          "favor": 55,
-          "contra": 7,
+          "favor": 51,
+          "contra": 6,
           "abstencion": 11
         }
       },
       {
         "fecha": "2009-10-29",
         "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
-        "detalle": "El Pleno aprobó la exoneración de segunda votación por 36 votos a favor, 33 en contra y 7 abstenciones.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/cf4e6e84dc22a782052576640055c5ad/$FILE/TSP12A291009.pdf#page=36",
+        "detalle": "El Pleno aprobó la exoneración de segunda votación por 32 votos a favor, 31 en contra y 6 abstenciones según el registro electrónico. Con los votos dichos de palabra, el Presidente anunció 36 a favor, 33 en contra y 7 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/9a942c09edfc8c3b05257664005add28/$FILE/AVSV00765291009.pdf#page=2",
         "votos": {
-          "favor": 36,
-          "contra": 33,
-          "abstencion": 7
+          "favor": 32,
+          "contra": 31,
+          "abstencion": 6
         }
       },
       {
@@ -4969,12 +5149,12 @@
       {
         "fecha": "2011-11-10",
         "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
-        "detalle": "El Pleno exoneró el texto de la segunda votación por 77 votos a favor, 0 en contra y 0 abstenciones.",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 77 votos a favor, 0 en contra y 1 abstención.",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/4af0491006a7e36b052579b300734d10/$FILE/ESV0003210112011.pdf#page=2",
         "votos": {
           "favor": 77,
           "contra": 0,
-          "abstencion": 0
+          "abstencion": 1
         }
       },
       {
@@ -5016,10 +5196,10 @@
       {
         "fecha": "2012-04-11",
         "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó en primera votación el texto sustitutorio del Proyecto 00103/2011-CR, con 96 votos a favor, ninguno en contra y 9 abstenciones. El informe de gestión registra el título de la propuesta como incorporación del artículo 137-A sobre marcaje o reglaje; el texto sustitutorio aprobado incorporó el artículo 317-A.",
+        "detalle": "El Pleno aprobó en primera votación el texto sustitutorio del Proyecto 00103/2011-CR, con 86 votos a favor, ninguno en contra y 9 abstenciones; con los 10 votos orales a favor que constan en el Diario, el resultado final fue 96-0-9. El informe de gestión registra el título de la propuesta como incorporación del artículo 137-A sobre marcaje o reglaje; el texto sustitutorio aprobado incorporó el artículo 317-A.",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29859-TDD.pdf#page=15",
         "votos": {
-          "favor": 96,
+          "favor": 86,
           "contra": 0,
           "abstencion": 9
         }
@@ -5203,10 +5383,10 @@
       {
         "fecha": "2012-12-06",
         "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
-        "detalle": "El Pleno exoneró el texto de la segunda votación por 76 votos a favor, 5 en contra y 0 abstenciones.",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 79 votos a favor, 5 en contra y 0 abstenciones.",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/99c430c18adf731f05257afe005c794e/$FILE/ESV0094506122012.pdf#page=2",
         "votos": {
-          "favor": 76,
+          "favor": 79,
           "contra": 5,
           "abstencion": 0
         }
@@ -5694,12 +5874,12 @@
       {
         "fecha": "2013-07-17",
         "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
-        "detalle": "El Pleno exoneró el texto de la segunda votación por 66 votos a favor, 25 en contra y 0 abstenciones.",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 66 votos a favor, 25 en contra y 2 abstenciones.",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/c3cb1a5debf7f4cd05257bb3005cc369/$FILE/ESV0180317072013.pdf#page=2",
         "votos": {
           "favor": 66,
           "contra": 25,
-          "abstencion": 0
+          "abstencion": 2
         }
       },
       {
@@ -6095,6 +6275,7 @@
         "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
         "detalle": "La Comisión Permanente aprobó el texto por 21 votos a favor, 1 en contra y 0 abstenciones.",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/d11447664496372605257d48005043e9/$FILE/AVCP0366603072017.-.pdf#page=3",
+        "sin_lista": "La hoja marca el voto a favor de 20 congresistas e imprime un total de 21.",
         "votos": {
           "favor": 21,
           "contra": 1,
@@ -6511,6 +6692,7 @@
         "estado": "APROBADO EN PRIMERA VOTACIÓN",
         "detalle": "El Pleno aprobó el texto en primera votación, nuevo tras las observaciones del Poder Ejecutivo, por 78 votos a favor, 0 en contra y 0 abstenciones.",
         "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905257EE6000D5367/$FILE/PLO-2015-21.pdf#page=30",
+        "sin_lista": "El Diario de los Debates solo da el total y el expediente del Congreso no incluye la hoja de votación.",
         "votos": {
           "favor": 78,
           "contra": 0,
@@ -6522,6 +6704,7 @@
         "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
         "detalle": "El Pleno exoneró el texto de la segunda votación por 77 votos a favor, 0 en contra y 0 abstenciones.",
         "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905257EE6000D5367/$FILE/PLO-2015-21.pdf#page=30",
+        "sin_lista": "El Diario de los Debates solo da el total y el expediente del Congreso no incluye la hoja de votación.",
         "votos": {
           "favor": 77,
           "contra": 0,
@@ -8049,7 +8232,7 @@
         "fecha": "2021-07-14",
         "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
         "detalle": "Exoneración de segunda votación: 90 a favor, 0 en contra, 13 abstenciones",
-        "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/files/diario-debates/clo-2020-4.pdf#page=169",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0666820210714.pdf#page=2",
         "votos": {
           "favor": 90,
           "contra": 0,
@@ -8060,7 +8243,7 @@
         "fecha": "2021-07-14",
         "estado": "APROBADO EN PRIMERA VOTACIÓN",
         "detalle": "Primera votación: 92 a favor, 0 en contra, 11 abstenciones",
-        "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/files/diario-debates/clo-2020-4.pdf#page=168",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0666820210714.pdf#page=2",
         "votos": {
           "favor": 92,
           "contra": 0,

@@ -74,9 +74,21 @@ from the day after publication and queues the change for review.
 ## Annotations that need review
 
 The reader applies an annotation only when it can tell which paragraphs change.
-Otherwise it adds an entry to `revision/<law>.tsv` with the unit, the line, the
-reason and the text of the annotation. `python -m leyes revision` counts the
-entries, and `ver` prints them for the article you read.
+Otherwise it adds an entry to `revision/<law>.tsv` with the unit, the state, the
+line, the reason and the text of the annotation. `python -m leyes revision`
+counts the entries by state, and `ver` prints them for the article you read:
+
+| State             | Meaning                                                                 |
+| ----------------- | ----------------------------------------------------------------------- |
+| `por revisar`     | Nobody has decided what the annotation changes                          |
+| `sin fecha`       | The change is known, but no source gives the day it took effect         |
+| `por reglamentar` | The change waits for a regulation or decree that has not been published |
+| `sin efecto`      | The change never altered the dated text, and the reason is in the entry |
+
+When two acts rewrite the same text, the one published later prevails, even if
+the earlier one was due to take effect after it. The reader then drops the
+earlier wording and marks its annotation `sin efecto`. If the order of the acts
+is not clear, the annotation stays `por revisar`.
 
 The 2019 TUO lists amendments without printing their text.
 [`catalogo/enmiendas-tuo-2019.json`](../catalogo/enmiendas-tuo-2019.json) points
@@ -90,8 +102,9 @@ The archive applies the May 13 errata to the affected numeral labels as
 corrections to that edition. Its article history starts with the decree that
 approved the edition.
 
-The Constitution admits no open entry. A law with open entries has the state
-`en revisión`, never `verificado`.
+The Constitution admits no entry `por revisar`. A law with one has the state
+`en revisión`, never `verificado`. The other three states do not block a law:
+they describe the sources, not pending work.
 
 `revision/<law>-contraste.tsv` lists the paragraphs in force that do not match
 the El Peruano compilation. That text was extracted from a PDF with several
@@ -159,8 +172,11 @@ of a docket can have another number than its bill, so the file keeps both.
 
 [`catalogo/expedientes.json`](../catalogo/expedientes.json) links each law that
 amends a code to its bill. A law without a known bill has a `brecha` in its
-place. The `estado` of a step decides whether it is an approval. The words of
-`detalle` do not, because committee reports also say "por unanimidad".
+place. It can still have steps, each with its own source. Bills of the
+Democratic Constituent Congress of 1993-1995 end in `-CCD` and have no register,
+so the check cannot look them up. The `estado` of a step decides whether it is
+an approval. The words of `detalle` do not, because committee reports also say
+"por unanimidad".
 
 An approval holds its tally as numbers in `votos`. The check accepts a tally
 only on an approval. The votes in favor must exceed those against, the sum must
@@ -168,6 +184,17 @@ fit in the legal number, and each number must appear in `detalle`. A source that
 prints no votes against or no abstentions leaves that count out: an absent count
 is not a zero. An approval without `votos` has no printed count, or one that
 nobody has read yet.
+
+`votos` is the printed electronic result. It leaves out the votes stated aloud
+afterwards.
+
+[`votaciones/leyes/`](../votaciones/leyes/) holds the vote of each member, one
+CSV per vote sheet. [`leyes/hojas.py`](../leyes/hojas.py) finds the list of a
+step from its date and source. The check requires every name to belong to a
+member of that period in
+[`catalogo/congresistas.json`](../catalogo/congresistas.json), and every list to
+add up to its tally. A tally since 2001 without a list gives the reason in
+`sin_lista`.
 
 ```sh
 python -m leyes proyectos "reforma constitucional" --periodo 2021 --estado "Al Archivo"

@@ -33,7 +33,7 @@ def paginas(ley):
 
 def verificar(ley, registrados):
     """Exige que el registro de una ley incluya el proyecto que el Congreso le atribuye."""
-    propios = {(proyectos.periodo_de(proyectos.anio_de(proyecto)), proyectos.numero(proyecto)) for proyecto in registrados}
+    propios = {(proyectos.periodo_de(proyecto),proyectos.numero(proyecto)) for proyecto in registrados}
     for fila in por_ley().get(ley, ()):
         if (fila["periodo"], int(fila["proyecto"])) not in propios:
             raise ValueError(f"proyecto {fila['proyecto']} del período {fila['periodo']} ausente del registro de {ley}")

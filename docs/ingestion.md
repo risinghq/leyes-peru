@@ -79,15 +79,23 @@ entry that says the commencement date cannot be calculated.
 
 ## Resolve a review entry
 
-Read the entry in `revision/<law>.tsv` and find the amending law. There are
-three outcomes:
+Read the entry in `revision/<law>.tsv` and find the amending law. Only an entry
+in the state `por revisar` needs a decision. There are three outcomes:
 
-- **The annotation ends one paragraph.** Add a resolution to
+- **The annotation needs a decision.** Add a resolution to
   `revision/<law>.json`, as in
-  [`revision/constitucion-1993.json`](../revision/constitucion-1993.json). It
-  copies the annotation, names the first words of the paragraph, gives the
-  reason and links the source.
-- **The date is missing.** Add `vigencia` to the act.
+  [`revision/pe-codigo-penal-dl-635.json`](../revision/pe-codigo-penal-dl-635.json).
+  It copies the annotation, gives the reason, links the source and names one
+  `accion`:
+
+  | `accion`     | Effect                                                                                     |
+  | ------------ | ------------------------------------------------------------------------------------------ |
+  | `cerrar`     | Ends the paragraph that starts with the words in `parrafo`                                 |
+  | `sustituir`  | Ends the paragraphs that start with the words in `parrafos` and puts the quoted text there |
+  | `sin-fecha`  | Leaves the change out of the dated text, because no source gives its date                  |
+  | `sin-efecto` | Leaves the change out, because it never altered a dated text                               |
+
+- **The date is known but SPIJ does not print it.** Add `vigencia` to the act.
 - **The reader does not know the form of the annotation.** Extend the grammar in
   `leyes/gramatica.py` or the reader in `leyes/spij.py`, and check every version
   that the change moves.
@@ -99,7 +107,8 @@ python -m leyes construir
 python -m leyes check
 ```
 
-If the official sources do not settle the question, leave the entry open.
+If the official sources give no date, use `sin-fecha`. If they leave any other
+doubt, leave the entry open.
 
 ## Add a vote
 
@@ -121,7 +130,9 @@ the columns `name,vote`. The vote is `favor`, `contra` or `abstencion`.
   more than one listed member matches, the check fails: write the full name. If
   the member meant is not on the list but shares a surname with one who is, the
   full name is also needed.
-- `brecha` says why there is no list.
+- `brecha` says why there is no list. Before you write it, look at the vote
+  sheet in the file of the bill: the Diario often omits names that the sheet
+  prints.
 
 The check compares each round with the legal number of members on its date. The
 archive has no number from 26 July 2026, when the two chambers start. A round
@@ -216,10 +227,71 @@ its main bill or as a joined one.
 `python herramientas/importar-vinculos.py` downloads the list of published bills
 again. The list is closed: the archive ends in 2021.
 
-When the historical indexes do not identify a bill, omit `proyecto` and record
-`brecha.detalle` with the search result and `brecha.fuentes` with the official
-indexes checked. `python -m leyes expediente ley-<number>` prints the gap and
-its sources.
+For a law of 1993-1995, search the Diario de los Debates by the words of the
+law. This address lists the sessions that contain them:
+
+```text
+https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno?SearchView&SearchMax=0&Count=2000&Query=<words>
+```
+
+The debate names the bill. Write its number as `00364/1993-CCD`. The Diario
+online has no working session between June 1993 and January 1994.
+
+When no source identifies the bill, omit `proyecto` and record `brecha.detalle`
+with the search result and `brecha.fuentes` with the official sources checked.
+Such a law can still have steps, and each one needs its own `fuente`.
+`python -m leyes expediente ley-<number>` prints the gap, its sources and the
+steps.
+
+## Add the names of a vote on a code law
+
+The sheet that gives the tally in `votos` usually prints how each member voted.
+Its list goes in `votaciones/leyes/`, in a file named after the date and the
+`fuente` of the step. Laws that cite the same sheet share the list.
+
+1. Print the tallies that have no list, and download each URL as
+   `capturas/hojas/<document>.pdf`:
+
+   ```sh
+   python herramientas/reconocer-hojas.py --pendientes
+   ```
+
+2. Read the sheets with OCR. This needs `poppler-utils` and `tesseract` with its
+   Spanish data:
+
+   ```sh
+   python herramientas/reconocer-hojas.py capturas/hojas capturas/lecturas
+   ```
+
+3. Write the lists that are certain:
+
+   ```sh
+   python herramientas/leer-hojas.py capturas/borradores capturas/lecturas
+   ```
+
+   A list is written only when every name belongs to a member of that period and
+   the votes add up to the tally. The other readings go to
+   `capturas/borradores`. Compare them with the image.
+
+4. Write what you read by eye in a text file, and save it with
+   `python herramientas/anotar-hojas.py FILE`. The command also refuses a list
+   that does not add up.
+
+If the sum is wrong, the tally in the catalog can be the error. Read the printed
+result again before you doubt the list.
+
+Votes of 2001 to 2007 can have their names in the minutes or in the Diario
+instead. Extract the text with `pdftotext` to `TEXTS/<document>.txt` and run
+`python herramientas/leer-actas.py TEXTS --escribir`.
+
+If the source prints no names, write the reason in `sin_lista`, in the step. The
+check fails when a tally since 2001 has neither a list nor a reason.
+
+[`catalogo/congresistas.json`](../catalogo/congresistas.json) holds the members
+of each period. For a new period, add its first day to `PERIODOS` in
+`leyes/congresistas.py`. Then
+`python herramientas/reunir-congresistas.py capturas/lecturas` proposes the list
+from the sheets already read. Compare it with the official one.
 
 ## Update the national inventory
 
@@ -244,5 +316,5 @@ response and pass it with `--captura FILE`.
    in `contraste`.
 4. Run `python -m leyes construir`, then `python -m leyes cobertura`. The count
    of articles must match the official text.
-5. Work through the review entries. Change the state to `verificado` when none
-   is open.
+5. Work through the review entries. The [delivery plan](plan.md) says when a law
+   takes the state `verificado`.

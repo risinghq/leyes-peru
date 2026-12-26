@@ -1,6 +1,6 @@
 from collections import Counter
 
-from leyes import compilacion, expedientes, inventario, normas, proyectos, reformas, spij, votaciones
+from leyes import compilacion, expedientes, hojas, inventario, normas, proyectos, reformas, spij, votaciones
 from leyes.compilacion import CONSTITUCION
 
 SIN_CONGRESO = "1992, sin Congreso"
@@ -75,7 +75,8 @@ def procedimiento(ley):
     if ley in expedientes.catalogo():
         aprobaciones = expedientes.aprobaciones(ley)
         con_recuento = any("votos" in paso for paso in aprobaciones)
-        return "proyecto" in expedientes.expediente(ley), bool(aprobaciones), con_recuento, False
+        con_lista = any(hojas.tiene_lista(paso) for paso in aprobaciones)
+        return "proyecto" in expedientes.expediente(ley), bool(aprobaciones), con_recuento, con_lista
     return False, False, False, False
 
 

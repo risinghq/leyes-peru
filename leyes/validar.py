@@ -1,9 +1,11 @@
 from leyes import (
+    congresistas,
     constitucion,
     cotejo,
     ediciones,
     expedientes,
     fuentes,
+    hojas,
     inventario,
     normas,
     proyectos,
@@ -43,6 +45,9 @@ def del_procedimiento():
     yield f"Proyectos publicados como ley, 1995-2021: {vinculos.revisar()}."
     yield f"Reformas constitucionales frustradas: {proyectos.revisar_fichas(votaciones.catalogo())}."
     yield f"Leyes que modifican códigos, con expediente: {expedientes.revisar(expedientes.catalogo())}."
+    yield f"Congresistas en las relaciones por período: {congresistas.revisar()}."
+    listas, votos = hojas.revisar()
+    yield f"Votaciones de esas leyes con lista de nombres: {listas}. Votos individuales: {votos}."
     yield f"Inventario nacional. Normas: {inventario.revisar()}."
 
 
