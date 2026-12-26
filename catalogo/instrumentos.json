@@ -650,16 +650,47 @@
   },
   "pe-codigo-consumidor-ley-29571": {
     "titulo": "Código de Protección y Defensa del Consumidor",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "17",
     "desde": "2010-10-02",
+    "comienzos": [
+      {
+        "desde": "2010-09-03",
+        "unidades": ["complementarias-finales-quinta"],
+        "clausula": "La presente disposición entra en vigencia el día siguiente de la publicación del presente Código",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29571.pdf"
+      },
+      {
+        "desde": "2010-12-01",
+        "unidades": ["124", "125", "126", "127"],
+        "clausula": "a los sesenta (60) días calendario contados a partir de la entrada en vigencia del presente Código",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29571.pdf",
+        "criterio": "El cómputo excluye el día inicial, como manda el artículo 183 del Código Civil."
+      },
+      {
+        "desde": "2011-03-31",
+        "unidades": ["36", "37"],
+        "clausula": "a los ciento ochenta (180) días calendario contados a partir de la entrada en vigencia del presente Código",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29571.pdf",
+        "criterio": "El cómputo excluye el día inicial, como manda el artículo 183 del Código Civil."
+      }
+    ],
     "articulos": 160,
     "capturas": [
       {
         "id": "H682697",
         "inicio": "TÍTULO PRELIMINAR",
         "ocurrencia": 2,
-        "fin": "Comuníquese al señor Presidente de la República para su promulgación."
+        "fin": "Comuníquese al señor Presidente de la República para su promulgación.",
+        "correcciones": [
+          {
+            "linea": "H682697:2468",
+            "empieza": "(*) Literal modificado",
+            "leer": "(*) Literal g modificado",
+            "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01390.pdf#page=2",
+            "ubicacion": "Artículo 1, numeral 106.2 del artículo 106"
+          }
+        ]
       }
     ],
     "contraste": {

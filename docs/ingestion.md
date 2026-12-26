@@ -311,7 +311,9 @@ response and pass it with `--captura FILE`.
    `fuentes/indice.json`.
 2. Add it to `catalogo/instrumentos.json` with its inventory row, its first day
    in force, its number of articles, and the first and last lines of its text.
-   Use the state `en revisión`.
+   Use the state `en revisión`. If the law puts some articles in force on
+   another day, list them in `comienzos` with that day, the clause and its
+   source.
 3. If El Peruano has a compilation, add it to
    [`catalogo/fundacionales.json`](../catalogo/fundacionales.json) and name it
    in `contraste`. Add to `cabeceras` a regular expression for each thing the

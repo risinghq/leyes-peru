@@ -137,6 +137,22 @@ class CorpusTest(unittest.TestCase):
         self.assertIn("\n2) certificación de las firmas", before.stdout)
         self.assertIn("\n4) certificación de las firmas", after.stdout)
 
+    def test_un_articulo_puede_comenzar_despues_que_su_norma(self):
+        norma = ("--norma", "pe-codigo-consumidor-ley-29571")
+        before = consulta("ver", "36", *norma, "--fecha", "2011-03-30")
+        after = consulta("ver", "36", *norma, "--fecha", "2011-03-31")
+
+        self.assertNotIn("grasas trans", before.stdout)
+        self.assertEqual(after.returncode, 0, after.stderr)
+        self.assertIn("grasas trans", after.stdout)
+
+    def test_el_decreto_legislativo_1390_reemplaza_el_literal_por_un_numeral(self):
+        result = consulta("ver", "106", "--norma", "pe-codigo-consumidor-ley-29571")
+
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("106.2 Procedimiento de liquidación", result.stdout)
+        self.assertNotIn("g. Procedimiento de liquidación", result.stdout)
+
     def test_el_codigo_tributario_no_imprime_las_llamadas_de_sus_notas(self):
         result = consulta("ver", "18", "--norma", "pe-codigo-tributario-dl-816", "--fecha", "2014-01-01")
 

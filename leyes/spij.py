@@ -112,8 +112,9 @@ class Norma:
 
 
 class Lector:
-    def __init__(self, base, acto_base, vigencias, secciones=(), resoluciones=(), *, actos, edicion=False, incorporaciones=None):
+    def __init__(self, base, acto_base, vigencias, secciones=(), resoluciones=(), *, actos, edicion=False, incorporaciones=None, comienzos=None):
         self.base = base
+        self.comienzos = comienzos or {}
         self.acto_base = acto_base
         self.vigencias = vigencias
         self.edicion = edicion
@@ -159,6 +160,8 @@ class Lector:
             raise ValueError(f"resoluciones de revisión sin anotación en la captura: {sorted(self.resoluciones)}")
         if self.incorporacion:
             raise ValueError(f"incorporación sin cierre: {self.incorporacion.fin}")
+        if ajenas := set(self.comienzos) - set(self.unidades):
+            raise ValueError(f"fechas de inicio de unidades que la norma no contiene: {sorted(ajenas)}")
         return Norma(list(self.unidades.values()), self.pendientes, self.anotaciones, self.cambios)
 
     def buscar_reincorporaciones(self, lineas):
@@ -488,11 +491,12 @@ class Lector:
         if self.incorporacion and (self.reabierta or self.actual.ultimo_total is None):
             acto = self.incorporacion.acto
             return acto.desde, acto.id
+        comienzo = self.comienzos.get(self.actual.id, self.base)
         if self.reabierta:
-            return self.base, SIN_FECHAR
+            return comienzo, SIN_FECHAR
         if self.actual.ultimo_total is not None:
             return self.actual.ultimo_total.desde, self.actual.ultimo_total.id
-        return self.base, self.acto_base
+        return comienzo, self.acto_base
 
     def agregar(self, numero, crudo, inicio=0):
         if self.actual is None:

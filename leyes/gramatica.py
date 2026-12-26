@@ -15,12 +15,13 @@ ROTULO_EDITORIAL = re.compile(
     r"^(CONCORDANCIAS?\b|JURISPRUDENCIA\b|PROCESOS CONSTITUCIONALES|LINK DE ACCESO|Enlace Web)", re.IGNORECASE
 )
 CITA_DE_NORMA = re.compile(
-    r"^(?:[A-Z]{1,5}\.|Ley|LEY|Res|Acuerdo|Directiva|Decreto|Ordenanza|Oficio|Casaci|Exp|EXP|STC|Fe de|TUO|"
+    r"^(?:[A-Z]{1,5}\.|Ley|LEY|Res|Acuerdo|Directiva|DIRECTIVA|Decreto|Ordenanza|Oficio|Casaci|Exp|EXP|STC|Fe de|TUO|"
     r"PROYECTO|Convenio|Convención|RTF|Sentencia|Pleno|Anexo|Reglamento)[^a-z]*\b.*(?:N\s*[°º.]|\d)"
 )
 
 MARCA = r"\((?:\*+|\s?\d{1,2})\)"
 MARCAS_FINALES = re.compile(rf"\s*((?:{MARCA}\s*\.?\s*)+)$")
+MARCA_ANTES_DEL_CIERRE = re.compile(rf"({MARCA})\s*([\"”])\s*$")
 # El SPIJ también intercala su llamada junto a la palabra que comenta: no es texto de la ley.
 LLAMADA_INTERCALADA = re.compile(r"\s*\(\*+\)")
 ANOTACION = re.compile(rf"^\s*({MARCA})\s*(\S.*)$", re.DOTALL)
@@ -85,7 +86,9 @@ ARTICULO = re.compile(
     r"(?:\s*\(art[^)]{1,40}\))?\s*(?:\.\s*-|[.:]|-|–|(?=\s(?-i:[A-ZÁÉÍÓÚ])[^\s.;:]{1,}))\s*",
     re.IGNORECASE,
 )
-NIVEL_SUELTO = re.compile(r"^\s*[\"“]?\s*(T[íi]tulo|Cap[íi]tulo|Secci[óo]n)\s+([IVXL]+(?:\s*-\s*[A-Z])?)()$")
+NIVEL_SUELTO = re.compile(
+    r"^\s*[\"“]?\s*(T[íi]tulo|Cap[íi]tulo|Secci[óo]n|Sub[\s-]*[Cc]ap[íi]tulo)\s+([IVXL]+(?:\s*-\s*[A-Z])?|\d{1,2})()$"
+)
 ENTRADA_EN_VIGENCIA = re.compile(
     r"entr[óa]\s+en\s+vig(?:encia|or)[^,.;(]{0,40}?\s(\d{1,2})\s*de\s+([a-z]+)\s+del?\s+(\d{4})", re.IGNORECASE
 )
@@ -153,6 +156,7 @@ def continua_una_cita(texto):
 
 
 def separar_marcas(texto):
+    texto = MARCA_ANTES_DEL_CIERRE.sub(r"\2\1", texto)
     hallazgo = MARCAS_FINALES.search(texto)
     if hallazgo is None:
         return texto, ()

@@ -133,6 +133,18 @@ def incorporaciones(registro, lineas):
         yield inicio, spij.Incorporacion(fin, acto)
 
 
+def comienzos(registro):
+    """Las unidades que la propia norma pone en vigor en una fecha distinta de la general."""
+    inicios = {}
+    for comienzo in registro.get("comienzos", ()):
+        exigir_https(comienzo["fuente"])
+        for unidad in comienzo["unidades"]:
+            if unidad in inicios:
+                raise ValueError(f"unidad con dos fechas de inicio: {unidad}")
+            inicios[unidad] = comienzo["desde"]
+    return inicios
+
+
 def leer(clave, textos=None):
     registro = instrumento(clave)
     lineas = renglones(registro, textos)
@@ -141,7 +153,7 @@ def leer(clave, textos=None):
     lector = spij.Lector(
         registro["desde"], registro.get("acto_base", clave), vigencias(),
         registro.get("secciones", ()), resoluciones(clave), edicion=registro.get("edicion", False), actos=actos(),
-        incorporaciones=dict(incorporaciones(registro, lineas)),
+        incorporaciones=dict(incorporaciones(registro, lineas)), comienzos=comienzos(registro),
     )
     norma = lector.leer(lineas)
     if "enmiendas" in registro:
