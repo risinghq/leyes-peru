@@ -1,6 +1,6 @@
 from collections import Counter
 
-from leyes import compilacion, contraste, spij
+from leyes import calendario, compilacion, contraste, spij
 from leyes.compilacion import CONSTITUCION
 from leyes.corpus import ROOT
 
@@ -103,6 +103,7 @@ def revisar_codigo(clave):
         raise ValueError(f"{clave} figura como verificado y conserva anotaciones sin resolver")
     if registro["estado"] == "verificado" and contraste.por_decidir(clave):
         raise ValueError(f"{clave} figura como verificado y conserva diferencias por decidir")
+    calendario.revisar(clave, articulos)
 
     for ruta, contenido in derivados(clave).items():
         if not al_dia(ruta, contenido):

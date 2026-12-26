@@ -1,0 +1,530 @@
+{
+  "distritos": [
+    {
+      "nombre": "Huaura",
+      "desde": "2006-07-01",
+      "acto": "Ley 28671 y D. S. 007-2006-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "La Libertad",
+      "desde": "2007-04-01",
+      "acto": "D. S. 007-2006-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Tacna",
+      "desde": "2008-04-01",
+      "acto": "D. S. 005-2007-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Moquegua",
+      "desde": "2008-04-01",
+      "acto": "D. S. 005-2007-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Arequipa",
+      "desde": "2008-04-01",
+      "acto": "D. S. 005-2007-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Tumbes",
+      "desde": "2009-04-01",
+      "acto": "D. S. 005-2007-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Piura",
+      "desde": "2009-04-01",
+      "acto": "D. S. 005-2007-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Sullana",
+      "desde": "2009-04-01",
+      "nota": "Formaba parte de Piura hasta el 1 de julio de 2011.",
+      "acto": "D. S. 005-2007-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Lambayeque",
+      "desde": "2009-04-01",
+      "acto": "D. S. 005-2007-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Cusco",
+      "desde": "2009-10-01",
+      "acto": "D. S. 005-2007-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Puno",
+      "desde": "2009-10-01",
+      "acto": "D. S. 005-2007-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Madre de Dios",
+      "desde": "2009-10-01",
+      "acto": "D. S. 005-2007-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Ica",
+      "desde": "2009-12-01",
+      "acto": "D. S. 016-2009-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Cañete",
+      "desde": "2009-12-01",
+      "acto": "D. S. 016-2009-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Amazonas",
+      "desde": "2010-04-01",
+      "acto": "D. S. 016-2009-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "San Martín",
+      "desde": "2010-04-01",
+      "acto": "D. S. 016-2009-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Cajamarca",
+      "desde": "2010-04-01",
+      "acto": "D. S. 016-2009-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Santa",
+      "desde": "2012-06-01",
+      "acto": "D. S. 004-2011-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Áncash",
+      "desde": "2012-06-01",
+      "acto": "D. S. 004-2011-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Pasco",
+      "desde": "2012-06-01",
+      "acto": "D. S. 004-2011-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Huánuco",
+      "desde": "2012-06-01",
+      "acto": "D. S. 004-2011-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Loreto",
+      "desde": "2012-10-01",
+      "acto": "D. S. 004-2011-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Ucayali",
+      "desde": "2012-10-01",
+      "acto": "D. S. 004-2011-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Apurímac",
+      "desde": "2015-04-01",
+      "acto": "D. S. 003-2014-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Huancavelica",
+      "desde": "2015-04-01",
+      "acto": "D. S. 003-2014-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Junín",
+      "desde": "2015-07-01",
+      "acto": "D. S. 003-2014-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Selva Central",
+      "desde": "2015-07-01",
+      "nota": "Formaba parte de Junín. El Poder Judicial registra el 1 de enero de 2018 para el distrito judicial nuevo.",
+      "acto": "D. S. 003-2014-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Ayacucho",
+      "desde": "2015-07-01",
+      "acto": "D. S. 003-2014-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Ventanilla",
+      "desde": "2016-05-01",
+      "otros_nombres": [
+        "Puente Piedra-Ventanilla"
+      ],
+      "nota": "El distrito de Puente Piedra pertenecía a Lima Norte hasta el 3 de marzo de 2020.",
+      "acto": "D. S. 002-2016-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Callao",
+      "desde": "2017-07-01",
+      "acto": "D. S. 015-2017-JUS",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1613045-6"
+    },
+    {
+      "nombre": "Lima Norte",
+      "desde": "2018-07-01",
+      "acto": "D. S. 015-2017-JUS",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/1487705/Anuario%20Estadistico%202019.pdf#page=39"
+    },
+    {
+      "nombre": "Lima Este",
+      "desde": "2019-10-01",
+      "acto": "D. S. 012-2019-JUS",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1792882-4"
+    },
+    {
+      "nombre": "Lima Sur",
+      "desde": "2021-05-31",
+      "acto": "D. S. 005-2021-JUS, artículo 1",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1948340-10"
+    },
+    {
+      "nombre": "Lima",
+      "desde": "2021-06-15",
+      "otros_nombres": [
+        "Lima Centro"
+      ],
+      "acto": "D. S. 005-2021-JUS, artículo 1",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1948340-10"
+    }
+  ],
+  "materias": [
+    {
+      "alcance": "para los delitos de los artículos 382 a 401 del Código Penal",
+      "desde": {
+        "Lima": "2011-01-15",
+        "Lima Norte": "2011-04-01",
+        "Lima Sur": "2011-04-01",
+        "Callao": "2011-04-01"
+      },
+      "demas": "2011-06-01",
+      "acto": "Ley 29648, artículo 2",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682695"
+    }
+  ],
+  "adelantos": [
+    {
+      "desde": "2005-04-04",
+      "unidades": [
+        "39",
+        "40",
+        "41"
+      ],
+      "acto": "Ley 28482, artículo único",
+      "linea": "H682695:1152",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682695"
+    },
+    {
+      "desde": "2006-02-01",
+      "unidades": [
+        "468",
+        "469",
+        "470",
+        "471",
+        "508",
+        "509",
+        "510",
+        "511",
+        "512",
+        "513",
+        "514",
+        "515",
+        "516",
+        "517",
+        "518",
+        "519",
+        "520",
+        "521",
+        "522",
+        "523",
+        "524",
+        "525",
+        "526",
+        "527",
+        "528",
+        "529",
+        "530",
+        "531",
+        "532",
+        "533",
+        "534",
+        "535",
+        "536",
+        "537",
+        "538",
+        "539",
+        "540",
+        "541",
+        "542",
+        "543",
+        "544",
+        "545",
+        "546",
+        "547",
+        "548",
+        "549",
+        "550",
+        "551",
+        "552",
+        "553",
+        "554",
+        "555",
+        "556",
+        "557",
+        "558",
+        "559",
+        "560",
+        "561",
+        "562",
+        "563",
+        "564",
+        "565",
+        "566"
+      ],
+      "acto": "Ley 28671, artículo 1",
+      "linea": "H682695:11830",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682695"
+    },
+    {
+      "desde": "2009-07-01",
+      "unidades": [
+        "259",
+        "260"
+      ],
+      "acto": "Ley 29372, artículo 2",
+      "linea": "H682695:4208",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682695"
+    },
+    {
+      "desde": "2009-11-20",
+      "unidades": [
+        "213"
+      ],
+      "acto": "Ley 29439, Primera Disposición Final",
+      "linea": "H682695:3418",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682695"
+    },
+    {
+      "desde": "2009-11-20",
+      "alcance": "solo el numeral 4",
+      "unidades": [
+        "210"
+      ],
+      "acto": "Ley 29439, Primera Disposición Final",
+      "linea": "H682695:3368",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682695"
+    },
+    {
+      "desde": "2010-09-02",
+      "hasta": "2010-09-16",
+      "alcance": "en parte, en los procesos del artículo 2 del Decreto Legislativo 1097",
+      "unidades": [
+        "288",
+        "296"
+      ],
+      "acto": "Decreto Legislativo 1097, artículos 3 a 5",
+      "linea": "H682695:5020",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682695"
+    },
+    {
+      "desde": "2010-09-02",
+      "hasta": "2010-09-16",
+      "alcance": "en los procesos del artículo 2 del Decreto Legislativo 1097",
+      "unidades": [
+        "344",
+        "345",
+        "346",
+        "347",
+        "348",
+        "352"
+      ],
+      "acto": "Decreto Legislativo 1097, artículo 6",
+      "linea": "H682695:6136",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682695"
+    },
+    {
+      "desde": "2013-08-20",
+      "unidades": [
+        "2",
+        "160",
+        "161",
+        "268",
+        "269",
+        "270",
+        "271",
+        "311"
+      ],
+      "acto": "Ley 30076, Primera Disposición Complementaria Final",
+      "linea": "H682695:710",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682695"
+    },
+    {
+      "desde": "2014-07-01",
+      "unidades": [
+        "247",
+        "248",
+        "249",
+        "250",
+        "251",
+        "252",
+        "472",
+        "473",
+        "474",
+        "475",
+        "476",
+        "477",
+        "478",
+        "479",
+        "480",
+        "481"
+      ],
+      "acto": "Ley 30077, Tercera Disposición Complementaria Transitoria",
+      "linea": "H682695:4035",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682695"
+    },
+    {
+      "desde": "2015-08-23",
+      "unidades": [
+        "297",
+        "298",
+        "299",
+        "300",
+        "301",
+        "312-A",
+        "313"
+      ],
+      "acto": "Decreto Legislativo 1190, Segunda Disposición Complementaria Final",
+      "linea": "H682695:46",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682695"
+    },
+    {
+      "desde": "2015-11-22",
+      "unidades": [
+        "272",
+        "273",
+        "274",
+        "275",
+        "276",
+        "277",
+        "278",
+        "279",
+        "280",
+        "281",
+        "282",
+        "283",
+        "284",
+        "285",
+        "334"
+      ],
+      "acto": "Decreto Legislativo 1206, Segunda Disposición Complementaria Final",
+      "linea": "H682695:4668",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682695"
+    },
+    {
+      "desde": "2015-11-28",
+      "unidades": [
+        "446",
+        "447",
+        "448"
+      ],
+      "acto": "Decreto Legislativo 1194, artículo 3",
+      "linea": "H682695:8158",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682695"
+    },
+    {
+      "desde": "2017-01-29",
+      "unidades": [
+        "261",
+        "262",
+        "263",
+        "264",
+        "265",
+        "266",
+        "267"
+      ],
+      "acto": "Decreto Legislativo 1298, Cuarta Disposición Complementaria Final",
+      "linea": "H682695:4296",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682695"
+    },
+    {
+      "desde": "2017-01-29",
+      "alcance": "solo los numerales 1, 3 y 6",
+      "unidades": [
+        "85"
+      ],
+      "acto": "Decreto Legislativo 1298, Cuarta Disposición Complementaria Final",
+      "linea": "H682695:1871",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682695"
+    },
+    {
+      "desde": "2017-03-30",
+      "alcance": "en el proceso inmediato",
+      "unidades": [
+        "401",
+        "402",
+        "403",
+        "404",
+        "405",
+        "406",
+        "407",
+        "408",
+        "409",
+        "412",
+        "414",
+        "417",
+        "418",
+        "419",
+        "420",
+        "421",
+        "422",
+        "423",
+        "424",
+        "425",
+        "426"
+      ],
+      "acto": "Decreto Legislativo 1307, Sétima Disposición Complementaria Final",
+      "linea": "H682695:7171",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682695"
+    },
+    {
+      "desde": "2018-01-01",
+      "alcance": "en los procesos contra personas jurídicas de la Ley 30424",
+      "unidades": [
+        "90",
+        "91",
+        "92",
+        "93",
+        "372"
+      ],
+      "acto": "Ley 30424, Tercera Disposición Complementaria Final",
+      "linea": "H682695:1973",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682695"
+    }
+  ]
+}

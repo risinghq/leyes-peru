@@ -3,6 +3,7 @@ import sys
 from datetime import date
 
 from leyes import (
+    calendario,
     cobertura,
     compilacion,
     constitucion,
@@ -49,7 +50,7 @@ def ver(args):
         return
     dia = args.fecha or hoy()
     texto = informes.ver(args.norma, args.unidad, dia)
-    advertir(informes.avisos(args.norma, args.unidad, dia))
+    advertir(informes.avisos(args.norma, args.unidad, dia, args.distrito))
     yield texto.removesuffix("\n")
 
 
@@ -174,7 +175,14 @@ def con_fecha(nueva):
 def ordenes_de_texto(ordenes):
     lectura = orden(ordenes, "ver", ver, "Leer el texto vigente de una unidad en una fecha.")
     lectura.add_argument("unidad")
+    lectura.add_argument("--distrito", help="Distrito judicial, para una norma que comenzó por distritos.")
     con_fecha(lectura)
+
+    distritos = orden(
+        ordenes, "calendario", lambda args: filas(calendario.lista(args.norma)),
+        "Listar los distritos judiciales y el día en que comenzó a regir allí la norma.",
+    )
+    distritos.add_argument("norma", nargs="?", default="pe-codigo-procesal-penal-dl-957")
 
     busqueda = orden(ordenes, "buscar", buscar, "Buscar una frase en el texto vigente.")
     busqueda.add_argument("consulta")

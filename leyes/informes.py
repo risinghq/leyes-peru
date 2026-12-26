@@ -1,4 +1,5 @@
 from leyes import (
+    calendario,
     compilacion,
     constitucion,
     cotejo,
@@ -29,12 +30,13 @@ def texto_en(norma, unidad, dia):
     return entrada, entrada and normas.texto_de(registro, entrada)
 
 
-def avisos(norma, unidad, dia):
+def avisos(norma, unidad, dia, distrito=None):
     aviso = compilacion.aviso_de_vigencia(registro_de(norma, unidad)["versiones"], dia)
     if aviso:
         yield aviso
     if norma != CONSTITUCION:
         yield from normas.avisos(norma, unidad, dia)
+    yield from calendario.avisos(norma, unidad, dia, distrito)
 
 
 def exigir_cobertura(norma, unidad, dia):

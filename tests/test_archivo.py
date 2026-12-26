@@ -516,13 +516,35 @@ class CodigosTest(unittest.TestCase):
 
         self.assertIn("contracatuela, cuando corresponde, será", resultado.stdout)
 
-    def test_solo_el_codigo_en_revision_lleva_el_aviso_de_texto_sin_verificar(self):
-        for norma, avisa in (("pe-codigo-penal-dl-635", False), ("pe-codigo-procesal-penal-dl-957", True)):
-            with self.subTest(norma=norma):
-                resultado = consulta("ver", "1", "--norma", norma)
+    def test_la_consulta_dice_si_el_codigo_procesal_penal_regia_en_el_distrito(self):
+        procesal = ("--norma", "pe-codigo-procesal-penal-dl-957")
+        for articulo, fecha, distrito, aviso in (
+            ("230", "2017-06-30", "Callao", "todavía no regía en Callao"),
+            ("230", "2017-06-30", "Callao", "delitos de los artículos 382 a 401 del Código Penal desde 2011-04-01"),
+            ("230", "2017-07-01", "Callao", "rige en Callao desde 2017-07-01"),
+            ("268", "2013-08-20", "Lima Centro", "en todo el país desde 2013-08-20"),
+            ("268", "2013-08-19", "Lima Centro", "todavía no regía en Lima"),
+            ("344", "2010-09-15", "Lima", "en los procesos del artículo 2 del Decreto Legislativo 1097"),
+        ):
+            with self.subTest(articulo=articulo, fecha=fecha, aviso=aviso):
+                resultado = consulta("ver", articulo, *procesal, "--fecha", fecha, "--distrito", distrito)
 
                 self.assertEqual(resultado.returncode, 0, resultado.stderr)
-                self.assertEqual("no verificado" in resultado.stderr, avisa)
+                self.assertIn(aviso, resultado.stderr)
+
+        sin_distrito = consulta("ver", "230", *procesal, "--fecha", "2017-06-30")
+        self.assertIn("29 de 34 distritos judiciales", sin_distrito.stderr)
+
+    def test_un_distrito_desconocido_o_una_norma_sin_calendario_es_un_error(self):
+        for norma, distrito, motivo in (
+            ("pe-codigo-procesal-penal-dl-957", "Narnia", "distrito judicial desconocido"),
+            ("pe-codigo-penal-dl-635", "Lima", "no tiene un calendario"),
+        ):
+            with self.subTest(norma=norma):
+                resultado = consulta("ver", "1", "--norma", norma, "--distrito", distrito)
+
+                self.assertEqual(resultado.returncode, 1)
+                self.assertIn(motivo, resultado.stderr)
 
     def test_una_sentencia_retira_solo_las_palabras_inconstitucionales(self):
         for norma, articulo, fecha, contiene, omite in (

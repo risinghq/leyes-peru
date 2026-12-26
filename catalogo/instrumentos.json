@@ -413,7 +413,7 @@
   },
   "pe-codigo-procesal-penal-dl-957": {
     "titulo": "Código Procesal Penal",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "70003",
     "desde": "2004-07-30",
     "articulos": 566,
@@ -498,8 +498,7 @@
       "compilacion": "pe-codigo-procesal-penal-dl-957",
       "fecha": "2026-12-16",
       "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"]
-    },
-    "aviso": "El código entró en vigencia progresivamente por distrito judicial, según un calendario oficial. Las fechas del corpus siguen la publicación y no ese calendario (H682695:11830)."
+    }
   },
   "pe-ley-27444-tuo": {
     "titulo": "TUO de la Ley del Procedimiento Administrativo General, Decreto Supremo 004-2019-JUS",
