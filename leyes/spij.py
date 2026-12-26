@@ -238,12 +238,14 @@ class Lector:
         if self.previa is None:
             return ""
         texto = g.RECTIFICACION.sub("", self.previa[1])
-        nombra_nivel = self.actual is not None and self.actual.clase == "nivel" and not self.vivos()
-        if nombra_nivel or not g.es_rotulo(texto):
+        if self.falta_el_nombre_del_nivel() or not g.es_rotulo(texto):
             self.volcar_previa()
             return ""
         self.previa = None
         return texto
+
+    def falta_el_nombre_del_nivel(self):
+        return self.actual is not None and self.actual.clase == "nivel" and not self.vivos()
 
     def leer_encabezado(self, numero, texto):
         sin_marcas, _ = g.separar_marcas(texto)
@@ -254,7 +256,8 @@ class Lector:
             return True
 
         disposiciones = g.SECCION_DE_DISPOSICIONES.match(sin_marcas)
-        if disposiciones and self.espera is None:
+        titula_un_nivel = self.previa is None and self.falta_el_nombre_del_nivel()
+        if disposiciones and self.espera is None and not titula_un_nivel:
             self.volcar_previa()
             self.seccion = g.identificador(disposiciones[1]).replace("disposiciones-", "").replace("disposicion-", "")
             self.ruta = {}
@@ -312,7 +315,9 @@ class Lector:
     def ruta_de_nivel(self, nivel):
         clase = self.clase_de_nivel(nivel)
         superiores = list(self.ruta)
-        if clase == "libro":
+        # El título preliminar precede a la primera sección: no la contiene.
+        tras_el_preliminar = clase == "seccion" and self.ruta.get("titulo") == "preliminar"
+        if clase == "libro" or tras_el_preliminar:
             superiores = []
         elif clase in superiores:
             superiores = superiores[: superiores.index(clase)]
@@ -545,6 +550,8 @@ class Lector:
             return cuerpo
         if not espera.sustituye and self.repite_numeral(cuerpo):
             espera = replace(espera, ambito="etiqueta", sustituye=True)
+        if espera.ambito == "extremo" and self.reescribe_el_parrafo(espera, cuerpo):
+            espera = replace(espera, ambito="parrafo")
         if espera.sustituye:
             self.cerrar(espera, g.etiqueta(cuerpo))
             if espera.ambito == "unidad":
@@ -560,6 +567,13 @@ class Lector:
         etiqueta = g.etiqueta(cuerpo)
         comienzo = cuerpo.split()[:5]
         return etiqueta is not None and any(p.texto.split()[:5] == comienzo for p in self.vivos())
+
+    def reescribe_el_parrafo(self, espera, cuerpo):
+        """Un «extremo» puede ser el párrafo entero: el texto nuevo empieza igual y no lleva puntos suspensivos."""
+        vivos = self.vivos()
+        if not vivos or espera.marca not in vivos[-1].marcas or g.OMISION.search(cuerpo):
+            return False
+        return cuerpo.split()[:5] == vivos[-1].texto.split()[:5]
 
     def leer_anotacion(self, numero, marca, texto):
         self.anotaciones += 1

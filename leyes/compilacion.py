@@ -1,6 +1,6 @@
 from functools import cache
 
-from leyes import enmiendas, fuentes, gramatica, spij
+from leyes import enmiendas, fuentes, gramatica, notas_al_pie, spij
 from leyes.corpus import ROOT, exigir_https, leer_json
 
 CONSTITUCION = "constitucion-1993"
@@ -136,6 +136,8 @@ def incorporaciones(registro, lineas):
 def leer(clave, textos=None):
     registro = instrumento(clave)
     lineas = renglones(registro, textos)
+    if registro.get("notas_al_pie"):
+        lineas = list(notas_al_pie.separar(lineas, registro["desde"], vigencias()))
     lector = spij.Lector(
         registro["desde"], registro.get("acto_base", clave), vigencias(),
         registro.get("secciones", ()), resoluciones(clave), edicion=registro.get("edicion", False), actos=actos(),
@@ -178,7 +180,8 @@ def titulo(unidad):
     if unidad.clase == "seccion":
         return {"PREAMBULO": "Preámbulo", "DECLARACION": "Declaración"}.get(unidad.encabezado, unidad.encabezado)
     seccion = unidad.seccion.replace("-", " ")
-    return f"Disposiciones {seccion}. {unidad.encabezado.strip(' .-').capitalize()}"
+    rotulo = "Disposiciones" if seccion.partition(" ")[0].endswith("s") else "Disposición"
+    return f"{rotulo} {seccion}. {unidad.encabezado.strip(' .-').capitalize()}"
 
 
 def evidencia(norma, unidad, version):
