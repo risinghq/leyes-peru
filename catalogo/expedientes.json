@@ -683,13 +683,25 @@
   "ley-26832": {
     "proyecto": "02805/1996-CR",
     "acumulados": [],
-    "fuente": "https://www3.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/publicaciones-25/proyectos-de-ley-1995-2021-parte-2.pdf#page=2340",
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/B4ECED864D3A55A5052580CF005C798C?OpenDocument",
     "seguimientos": [
       {
         "fecha": "1997-06-12",
         "estado": "PASÓ A LA ORDEN DEL DÍA",
         "detalle": "El Pleno registra el dictamen sustitutorio del Proyecto 2805/96-CR, de los congresistas Samalvides Dongo y León Trelles, para modificar el artículo 51 del Código Penal. El acta no registra una votación ese día.",
         "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/0E0361053E7D6DE205257816005973CD/$FILE/SLO-1996-22D.pdf#page=47"
+      },
+      {
+        "fecha": "1997-06-13",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "Debate del texto. El Diario de los Debates no da el recuento.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/97DC02C8C5D32BD805257816005973CF/$FILE/SLO-1996-23A.pdf#page=39"
+      },
+      {
+        "fecha": "1997-06-13",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El dictamen lleva el sello de aprobación del Pleno.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/408dc622894acf0b052580cf005a0ae0/$FILE/DV0280519970613.pdf"
       },
       {
         "fecha": "1997-07-03",
@@ -2293,9 +2305,12 @@
     ]
   },
   "ley-28190": {
-    "proyecto": "08390/2003-CR",
-    "acumulados": [],
-    "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/98b282978a93d87d0525748300561856/$FILE/TSCP23250204.pdf",
+    "proyecto": "03263/2001-CR",
+    "acumulados": [
+      "08390/2003-CR",
+      "09455/2003-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/03263",
     "seguimientos": [
       {
         "fecha": "2004-02-25",
@@ -2632,7 +2647,7 @@
       "09986/2003-CR",
       "10926/2003-CR",
       "10974/2003-CR",
-      "11084/2004-CR",
+      "11048/2004-CR",
       "11301/2004-CR"
     ],
     "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/FE57C9B62D4E128C0525748A005535A9?OpenDocument",
@@ -2647,6 +2662,12 @@
           "contra": 1,
           "abstencion": 1
         }
+      },
+      {
+        "fecha": "2004-12-06",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN POR LA JUNTA DE PORTAVOCES",
+        "detalle": "La Junta de Portavoces exoneró el texto de la segunda votación.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/2fab40c32d899be10525748a0054d5de/$FILE/JP11048061204.pdf"
       },
       {
         "fecha": "2004-12-28",
@@ -3830,6 +3851,41 @@
       }
     ]
   },
+  "ley-29274": {
+    "proyecto": "02156/2007-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/02156",
+    "seguimientos": [
+      {
+        "fecha": "2008-10-16",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 80 votos a favor, 1 en contra y 2 abstenciones. La exoneración de la segunda votación se rechazó el mismo día.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/ce9afb386032facf052574ec0054c5f9/$FILE/AV02156161008.pdf#page=2",
+        "votos": {
+          "favor": 80,
+          "contra": 1,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2008-10-23",
+        "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en segunda votación por 83 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/88de3ce87acdae8e0525755500602363/$FILE/AVSV02156231008.pdf#page=2",
+        "votos": {
+          "favor": 83,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2008-10-28",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29274",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/464dce7c7e141fa10525752400609549/$FILE/29274.pdf"
+      }
+    ]
+  },
   "ley-29282": {
     "proyecto": "00155/2006-CR",
     "acumulados": [
@@ -4469,6 +4525,41 @@
       }
     ]
   },
+  "ley-29604": {
+    "proyecto": "04254/2010-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/04254",
+    "seguimientos": [
+      {
+        "fecha": "2010-09-23",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 70 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/28414ff82a57cb5b052577f5005d7ff9/$FILE/AV04254230910.pdf#page=2",
+        "votos": {
+          "favor": 70,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2010-09-23",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 66 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/0d57be77b505186b052589cd0065cdf8/$FILE/AVSV0425420100923.pdf#page=2",
+        "votos": {
+          "favor": 66,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2010-10-22",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29604",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29604-LEY.pdf"
+      }
+    ]
+  },
   "ley-29632": {
     "proyecto": "04036/2009-PE",
     "acumulados": [],
@@ -4769,9 +4860,31 @@
     "seguimientos": [
       {
         "fecha": "2011-12-01",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó en primera votación y exoneró de segunda votación el texto sustitutorio conjunto de los Proyectos 00008/2011-CR (incorpora el delito de feminicidio al Código Penal), 00224/2011-CR (mujeres a una vida sin violencia; incorpora el feminicidio al Código Penal), 00350/2011-CR (tipifica el delito de feminicidio) y 00537/2011-PE (modifica el artículo 107 e incorpora el delito de feminicidio). El Diario de los Debates confirma los cuatro números y sus sufijos; el expediente oficial registra los títulos individuales.",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "Debate del texto en el Diario de los Debates.",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29819-TDD.pdf#page=4"
+      },
+      {
+        "fecha": "2011-12-01",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 83 votos a favor, 2 en contra y 13 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/2c49550e4cbd6a250525796400527241/$FILE/AV0053701122011.pdf#page=2",
+        "votos": {
+          "favor": 83,
+          "contra": 2,
+          "abstencion": 13
+        }
+      },
+      {
+        "fecha": "2011-12-01",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 81 votos a favor, 4 en contra y 7 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/828f1f5b5e645cb4052579640052a50a/$FILE/ESV0053701122011.pdf#page=2",
+        "votos": {
+          "favor": 81,
+          "contra": 4,
+          "abstencion": 7
+        }
       },
       {
         "fecha": "2011-12-27",
@@ -4790,15 +4903,48 @@
     "seguimientos": [
       {
         "fecha": "2011-11-10",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó en primera votación y exoneró de segunda votación el texto sustitutorio de los Proyectos 00032/2011-CR y 00312/2011-PJ. El expediente de Congreso da a ambos el título «Ley de Justicia de Paz»; el informe de la Comisión de Justicia confirma que el proyecto del Poder Judicial se acumuló al 00032/2011-CR.",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "Debate del texto en el Diario de los Debates.",
         "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/4-2011-RLG.pdf#page=74"
+      },
+      {
+        "fecha": "2011-11-10",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 87 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/6d7addc90a279e45052579b3007329a7/$FILE/AV0003210112011.pdf#page=2",
+        "votos": {
+          "favor": 87,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2011-11-10",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 77 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/4af0491006a7e36b052579b300734d10/$FILE/ESV0003210112011.pdf#page=2",
+        "votos": {
+          "favor": 77,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2011-11-30",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "Debate del texto en el Diario de los Debates.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29824-TDD.pdf#page=2"
       },
       {
         "fecha": "2011-11-30",
         "estado": "ACLARACIÓN APROBADA EN EL PLENO",
-        "detalle": "El Pleno aprobó la aclaración que asignó al Poder Ejecutivo la aprobación del reglamento de la ley, en lugar del Consejo Ejecutivo del Poder Judicial.",
-        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29824-TDD.pdf#page=2"
+        "detalle": "El Pleno aprobó la aclaración que asignó al Poder Ejecutivo la aprobación del reglamento de la ley, en lugar del Consejo Ejecutivo del Poder Judicial. Votación: 90 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/748b7de64ddcfad20525795e004cd06e/$FILE/AV0003230112011.pdf#page=2",
+        "votos": {
+          "favor": 90,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2012-01-03",
@@ -4859,15 +5005,48 @@
     "seguimientos": [
       {
         "fecha": "2012-04-19",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó en primera votación y exoneró de segunda votación el texto sustitutorio de los Proyectos 00289/2011-CR (tipifica la posesión de armas, municiones, explosivos y teléfonos en establecimientos penitenciarios), 00553/2011-CR (incorpora los artículos 374, 374-A y 374-B al Código Penal) y 00654/2011-CR (criminaliza la destrucción e inutilización de bloqueadores telefónicos y la vulneración de sistemas de seguridad penitenciarios). El Diario de los Debates identifica los tres números y sufijos; el expediente oficial registra los títulos de cada proyecto.",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "Debate del texto en el Diario de los Debates.",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29867-TDD.pdf#page=2"
+      },
+      {
+        "fecha": "2012-04-19",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 77 votos a favor, 2 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/f15a1aeb9b016fd205257a0100675b15/$FILE/AV0028919042012.pdf#page=2",
+        "votos": {
+          "favor": 77,
+          "contra": 2,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2012-04-19",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 76 votos a favor, 2 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/e2c3ddcda93a92b805257a01006786e4/$FILE/ESV0028919042012.pdf#page=2",
+        "votos": {
+          "favor": 76,
+          "contra": 2,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2012-05-03",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "Debate del texto en el Diario de los Debates.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29867-TDD.pdf#page=24"
       },
       {
         "fecha": "2012-05-03",
         "estado": "ACLARACIÓN APROBADA EN EL PLENO",
-        "detalle": "El Pleno aprobó la aclaración solicitada por la Comisión de Justicia y Derechos Humanos, para excluir un párrafo incorporado por error material en el texto sustitutorio.",
-        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29867-TDD.pdf#page=24"
+        "detalle": "El Pleno aprobó la aclaración solicitada por la Comisión de Justicia y Derechos Humanos, para excluir un párrafo incorporado por error material en el texto sustitutorio. Votación: 80 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/20105c88681da7e405257a01005bed7b/$FILE/AVA0028903052012.pdf#page=2",
+        "votos": {
+          "favor": 80,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2012-05-22",
@@ -4889,21 +5068,59 @@
     "seguimientos": [
       {
         "fecha": "2012-06-14",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó en primera votación y exoneró de segunda votación el texto sustitutorio de los Proyectos 00377/2011-IC (Ley General de las Personas con Discapacidad), 00601/2011-CR (cumplimiento de la cuota de contratación de trabajadores con discapacidad), 00812/2011-CR (desarrollo e inclusión social de las personas con discapacidad) y 00860/2011-CR (subvención económica para personas con discapacidad). El Proyecto 00989/2011-CR, sobre requisitos de la carrera judicial, se acumuló después durante el trámite en el Pleno.",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "Debate del texto en el Diario de los Debates.",
         "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29973_DD_1.pdf#page=49"
       },
       {
+        "fecha": "2012-06-14",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 91 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/9d3a10e4524a47fd05257b8100607de1/$FILE/AV0037714062012.pdf#page=2",
+        "votos": {
+          "favor": 91,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2012-06-14",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 91 votos a favor, 0 en contra y 1 abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/a23830d00bb82b0305257b810060bbe2/$FILE/ESV0037714062012.pdf#page=2",
+        "votos": {
+          "favor": 91,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
         "fecha": "2012-07-04",
-        "estado": "ACLARACIÓN APROBADA EN EL PLENO",
-        "detalle": "El Pleno aprobó una aclaración que rectificó errores materiales del texto sustitutorio.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00377"
+        "estado": "ACLARACIÓN APROBADA EN LA COMISIÓN PERMANENTE",
+        "detalle": "El Pleno aprobó una aclaración que rectificó errores materiales del texto sustitutorio. Votación: 23 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/505c270cf0a7867e05257b81005eac18/$FILE/AVCP0037704072012.pdf#page=2",
+        "votos": {
+          "favor": 23,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2012-12-06",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "Debate del texto en el Diario de los Debates.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29973_DD.pdf#page=76"
       },
       {
         "fecha": "2012-12-06",
         "estado": "INSISTENCIA APROBADA EN EL PLENO",
-        "detalle": "El Pleno aprobó la insistencia en la autógrafa observada, recaída en los Proyectos 00377/2011-IC, 00601/2011-CR, 00812/2011-CR, 00860/2011-CR y 00989/2011-CR. El expediente identifica el Proyecto 00989 como modificación del artículo 4.6 de la Ley de la Carrera Judicial.",
-        "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29973_DD.pdf#page=76"
+        "detalle": "El Pleno aprobó la insistencia en la autógrafa observada, recaída en los Proyectos 00377/2011-IC, 00601/2011-CR, 00812/2011-CR, 00860/2011-CR y 00989/2011-CR. El expediente identifica el Proyecto 00989 como modificación del artículo 4.6 de la Ley de la Carrera Judicial. Votación: 86 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/9bfe7ddca9b67ec705257afe00621fef/$FILE/AV0037706122012.pdf#page=2",
+        "votos": {
+          "favor": 86,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2012-12-24",
@@ -4920,15 +5137,48 @@
     "seguimientos": [
       {
         "fecha": "2012-12-06",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó en primera votación, por unanimidad, y exoneró de segunda votación el texto sustitutorio del Proyecto 00945/2011-PE, que modifica los artículos 239 del Código Procesal Penal y 195 del Nuevo Código Procesal Penal sobre levantamiento de cadáver.",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "Debate del texto en el Diario de los Debates.",
         "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29973_DD.pdf#page=22"
+      },
+      {
+        "fecha": "2012-12-06",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 86 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/5419692f1f46d16f05257afe005c56b7/$FILE/AV0094506122012.pdf#page=2",
+        "votos": {
+          "favor": 86,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2012-12-06",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 76 votos a favor, 5 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/99c430c18adf731f05257afe005c794e/$FILE/ESV0094506122012.pdf#page=2",
+        "votos": {
+          "favor": 76,
+          "contra": 5,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2012-12-13",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "Debate del texto en el Diario de los Debates.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29971_DD.pdf#page=103"
       },
       {
         "fecha": "2012-12-13",
         "estado": "ACLARACIÓN APROBADA EN EL PLENO",
-        "detalle": "El Diario de los Debates registra que el Pleno aprobó una aclaración del texto del Proyecto 00945/2011-PE. La ficha técnica oficial consigna el 13/12/2012 como fecha de aprobación.",
-        "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29971_DD.pdf#page=103"
+        "detalle": "El Diario de los Debates registra que el Pleno aprobó una aclaración del texto del Proyecto 00945/2011-PE. La ficha técnica oficial consigna el 13/12/2012 como fecha de aprobación. Votación: 81 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/19331820cb70494e05257b820076a62a/$FILE/AV0094513122012.pdf#page=2",
+        "votos": {
+          "favor": 81,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2013-01-18",
@@ -4951,9 +5201,31 @@
     "seguimientos": [
       {
         "fecha": "2012-12-13",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó en primera votación y exoneró de segunda votación el texto sustitutorio de los Proyectos 00436/2011-CR, 01018/2011-PE, 01205/2011-CR, 01341/2011-CR, 01427/2012-CR y 01496/2012-CR. El Diario de los Debates identifica a cada iniciativa y registra el texto sobre medidas extraordinarias para personal docente y administrativo implicado en delitos, la creación del registro y la modificación de los artículos 36 y 38 del Código Penal.",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "Debate del texto en el Diario de los Debates.",
         "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29988_DD.pdf#page=81"
+      },
+      {
+        "fecha": "2012-12-13",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 86 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/bca62a0cc87d6abc05257c2e006e1b4d/$FILE/AV0043616122012.pdf#page=2",
+        "votos": {
+          "favor": 86,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2012-12-13",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 82 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/df93761a6644d6b305257c2e006e441d/$FILE/ESV0043613122012.pdf#page=2",
+        "votos": {
+          "favor": 82,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2013-01-18",
@@ -4969,10 +5241,37 @@
     "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/idexpvir/862D93A410EC4D7105257A0C007FC76E",
     "seguimientos": [
       {
+        "fecha": "2012-12-12",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 86 votos a favor, 0 en contra y 1 abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/f59da3b40e54ba7105257bac005e41a9/$FILE/AV0118412122012.pdf#page=2",
+        "votos": {
+          "favor": 86,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
         "fecha": "2013-03-07",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó en primera votación el texto sustitutorio del Proyecto 01184/2011-PE («Ley que reconoce derechos sucesorios entre los miembros de uniones de hecho») y lo exoneró de segunda votación.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/idexpvir/862D93A410EC4D7105257A0C007FC76E"
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 66 votos a favor, 3 en contra y 4 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/15602f4d4eee807605257b39006a62d2/$FILE/AV0118407032013.pdf#page=2",
+        "votos": {
+          "favor": 66,
+          "contra": 3,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2013-03-07",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 58 votos a favor, 9 en contra y 3 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/b1ec811ccc6f06de05257b39006a8cf6/$FILE/ESV0118407032013.pdf#page=2",
+        "votos": {
+          "favor": 58,
+          "contra": 9,
+          "abstencion": 3
+        }
       },
       {
         "fecha": "2013-04-17",
@@ -4988,10 +5287,26 @@
     "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01049",
     "seguimientos": [
       {
+        "fecha": "2013-04-18",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 72 votos a favor, 1 en contra y 8 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/8bf1ab2981b7a77205257b5800595b7a/$FILE/AV0104918042013.pdf#page=2",
+        "votos": {
+          "favor": 72,
+          "contra": 1,
+          "abstencion": 8
+        }
+      },
+      {
         "fecha": "2013-05-09",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "La ficha técnica oficial registra la aprobación en el Pleno del Proyecto 01049/2011-CR, que incorpora el artículo 46-D al Código Penal.",
-        "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/30030-FTE.pdf#page=1"
+        "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en segunda votación por 78 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/34e5958336cee12005257b8e00538dad/$FILE/ESV0104909052013.pdf#page=2",
+        "votos": {
+          "favor": 78,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2013-06-04",
@@ -5021,15 +5336,53 @@
     "seguimientos": [
       {
         "fecha": "2012-11-15",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó en primera votación el texto sustitutorio de proyectos sobre prevención y sanción de violencia en espectáculos deportivos.",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "Debate del texto en el Diario de los Debates.",
         "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/30037_DD_2.pdf#page=55"
       },
       {
+        "fecha": "2012-11-15",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 83 votos a favor, 0 en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/1b082505c9f81f1605257afb0059d5f4/$FILE/AV0027315112012.pdf#page=2",
+        "votos": {
+          "favor": 83,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
         "fecha": "2013-03-07",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó el texto sustitutorio en segunda votación. El Congreso registra una aclaración aprobada el 09/05/2013.",
-        "fuente": "https://www3.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/produccion/produccionlegislativa_2012-2013.pdf#page=9"
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 76 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/84a98bc6053f3f9405257b3900690faf/$FILE/AV0027307032013.pdf#page=2",
+        "votos": {
+          "favor": 76,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2013-03-07",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 65 votos a favor, 6 en contra y 5 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/a7c9ba99ef08143005257ce0006bde9b/$FILE/ESV0027307032013.pdf#page=2",
+        "votos": {
+          "favor": 65,
+          "contra": 6,
+          "abstencion": 5
+        }
+      },
+      {
+        "fecha": "2013-05-09",
+        "estado": "ACLARACIÓN APROBADA EN EL PLENO",
+        "detalle": "El Pleno aprobó la aclaración del texto por 88 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/d2a780c0035a0b2a05257b8a004e201b/$FILE/AV0027309052013.pdf#page=2",
+        "votos": {
+          "favor": 88,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2013-06-07",
@@ -5046,9 +5399,25 @@
     "seguimientos": [
       {
         "fecha": "2013-06-06",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó el Proyecto 02276/2012-PE, «Ley de Promoción del Mercado de Valores», en primera votación y exoneró la segunda votación.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/02276"
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 80 votos a favor, 7 en contra y 5 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/1036d02eb40cbf2205257b8e00706c03/$FILE/AV0227606062013.pdf#page=2",
+        "votos": {
+          "favor": 80,
+          "contra": 7,
+          "abstencion": 5
+        }
+      },
+      {
+        "fecha": "2013-06-06",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 46 votos a favor, 43 en contra y 4 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/121edfa898a554da05257b8e00708df4/$FILE/ESV0227606062013.pdf#page=2",
+        "votos": {
+          "favor": 46,
+          "contra": 43,
+          "abstencion": 4
+        }
       },
       {
         "fecha": "2013-06-26",
@@ -5068,15 +5437,25 @@
     "seguimientos": [
       {
         "fecha": "2013-05-02",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó en primera votación el texto sustitutorio de los Proyectos 00195/2011-CR («Ley que modifica el numeral 5 artículo 108 del Código Penal»), 01632/2012-PE («Ley que agrava penas y restringe beneficios penitenciarios en delitos cometidos contra los efectivos policiales o de las Fuerzas Armadas, Magistrados del Poder Judicial o del Ministerio Público en el ejercicio de sus funciones») y 01937/2012-CR («Ley que modifica el artículo 108 del Código Penal referido al Homicidio Calificado - Asesinato»). El expediente registra la segunda votación el 30/05/2013.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00195"
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 82 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/d54ef26a66c558db05257b7a005c5c87/$FILE/AV0019502052013.pdf#page=2",
+        "votos": {
+          "favor": 82,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2013-05-30",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El expediente registra la segunda votación del texto sustitutorio de los tres proyectos.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00195"
+        "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en segunda votación por 88 votos a favor, 1 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/559347cba583a0f105257b880062cd4d/$FILE/ESV0019530052013.pdf#page=2",
+        "votos": {
+          "favor": 88,
+          "contra": 1,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2013-06-30",
@@ -5098,15 +5477,25 @@
     "seguimientos": [
       {
         "fecha": "2013-05-30",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó en primera votación el texto sustitutorio de los Proyectos 00287/2011-CR («Ley que incorpora el inciso 6 al artículo 108 del Código Penal»), 01323/2011-CR («Ley que precisa la suspensión, extinción o pérdida de patria potestad por la comisión del delito de feminicidio»), 01561/2012-CR («Ley que modifica el artículo 46 del Código de Ejecución Penal, respecto a los beneficios penitenciarios para el delito de parricidio - feminicidio»), 01616/2012-PE («Ley mediante el cual se incorpora el artículo 107 - A al Código Penal, se modifican los artículos 107, 46-B y 46-C del Código Penal y se modifica el artículo 46 del Código de Ejecución Penal, con el objeto de sancionar el feminicidio y brindar mayor protección a las mujeres») y 02307/2012-CR («Ley que modifica el art. 107 e incorpora el artículo 108 - A feminicidio al Código Penal»). El expediente registra la segunda votación el 20/06/2013.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00287"
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 89 votos a favor, 3 en contra y 6 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/e2b339c498398d6105257b8800579e46/$FILE/AV0028730052013.pdf#page=2",
+        "votos": {
+          "favor": 89,
+          "contra": 3,
+          "abstencion": 6
+        }
       },
       {
         "fecha": "2013-06-20",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El expediente registra la segunda votación del texto sustitutorio de los cinco proyectos acumulados.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00287"
+        "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en segunda votación por 71 votos a favor, 3 en contra y 1 abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/dca53bea579d2ab405257ba200710548/$FILE/ESV0028720062013.pdf#page=2",
+        "votos": {
+          "favor": 71,
+          "contra": 3,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2013-07-18",
@@ -5173,9 +5562,25 @@
     "seguimientos": [
       {
         "fecha": "2013-07-16",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó en primera votación y dispensó la segunda votación el texto sustitutorio de 50 proyectos de ley que el informe oficial de producción legislativa identifica como origen de la Ley 30076. Se verificó el número, sufijo y título de cada proyecto contra el cuadro de proyectos del expediente; se excluye el 01937/2012-CR, cuyo retiro del dictamen consta en un oficio del propio expediente.",
-        "fuente": "https://www3.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/produccion/produccionlegislativa_2013-2014.pdf#page=10"
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 73 votos a favor, 14 en contra y 3 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/f65ac91fedc09d2905257bb20060148c/$FILE/AV0008316072013.pdf#page=2",
+        "votos": {
+          "favor": 73,
+          "contra": 14,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2013-07-16",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 63 votos a favor, 16 en contra y 7 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/229ec5d65e078df605257bb2006030a4/$FILE/ESV0008316072013.pdf#page=2",
+        "votos": {
+          "favor": 63,
+          "contra": 16,
+          "abstencion": 7
+        }
       },
       {
         "fecha": "2013-08-19",
@@ -5195,10 +5600,59 @@
     "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01803",
     "seguimientos": [
       {
+        "fecha": "2013-07-16",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 70 votos a favor, 0 en contra y 7 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/2848b4c23de71fce05257bb200608d28/$FILE/AV0180316072013.-.pdf#page=2",
+        "votos": {
+          "favor": 70,
+          "contra": 0,
+          "abstencion": 7
+        }
+      },
+      {
+        "fecha": "2013-07-16",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 61 votos a favor, 3 en contra y 3 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/da943188d4110b9f05257bb20061581b/$FILE/ESV0180316072013.-.pdf#page=2",
+        "votos": {
+          "favor": 61,
+          "contra": 3,
+          "abstencion": 3
+        }
+      },
+      {
         "fecha": "2013-07-17",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El expediente registra los proyectos 01803/2012-CR («Ley que fortalece las normas de protección de la identidad del denunciante en el ámbito de la criminalidad organizada»), 01833/2012-PE («Ley penal contra el crimen organizado»), 01946/2012-CR («Ley que modifica la Ley de 27697, Ley que otorga facultad al Fiscal para la intervención y control de comunicaciones y documentos privados en caso excepcional») y 02167/2012-CR («Ley que promueve la lucha contra la criminalidad corrupta y organizada»). Tras una reconsideración aprobada el 17/07/2013, el Pleno volvió a votar el texto sustitutorio el 17/07/2013 y dispensó la segunda votación.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01803"
+        "estado": "RECONSIDERACIÓN APROBADA EN EL PLENO",
+        "detalle": "El Pleno aprobó la reconsideración de la votación anterior por 96 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/fefad9bd523f84f405257bb3005c1868/$FILE/AVRV0180317072013.pdf#page=2",
+        "votos": {
+          "favor": 96,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2013-07-17",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 92 votos a favor, 1 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/63aad809d98b825405257bb3005ca62d/$FILE/AV0180317072013.pdf#page=2",
+        "votos": {
+          "favor": 92,
+          "contra": 1,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2013-07-17",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 66 votos a favor, 25 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/c3cb1a5debf7f4cd05257bb3005cc369/$FILE/ESV0180317072013.pdf#page=2",
+        "votos": {
+          "favor": 66,
+          "contra": 25,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2013-08-20",
@@ -5215,9 +5669,25 @@
     "seguimientos": [
       {
         "fecha": "2013-08-29",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó el Proyecto 00528/2011-RENIEC, «Modificación del artículo 22 del Código Civil que precisa la conformación del nombre en el caso que un cónyuge adopte el hijo del otro», en primera votación y dispensó la segunda votación.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00528"
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 62 votos a favor, 0 en contra y 1 abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/704871033807ab1e05257bea00534f2a/$FILE/AV0052829082013.pdf#page=2",
+        "votos": {
+          "favor": 62,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2013-08-29",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 35 votos a favor, 22 en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/b5e05468a5da513f05257bea0053974a/$FILE/ESV0052829082013.pdf#page=2",
+        "votos": {
+          "favor": 35,
+          "contra": 22,
+          "abstencion": 2
+        }
       },
       {
         "fecha": "2013-09-22",
@@ -5237,9 +5707,25 @@
     "seguimientos": [
       {
         "fecha": "2013-09-12",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó en primera votación y dispensó la segunda votación el texto sustitutorio de los Proyectos 034/2011-CR («Ley de los Delitos Informáticos»), 307/2011-CR («Ley especial sobre delitos cometidos con el uso de las tecnologías de la información y comunicaciones») y 1136/2011-CR («Ley que modifica el artículo 207-C del Código Penal incorporando el delito de robo de identidad virtual, e incorpora el artículo 207-D, delito informático agravado»). La página del expediente enumera además otras iniciativas, pero el dictamen final de la Comisión de Justicia y el Diario de los Debates identifican estas tres como el texto sustitutorio votado.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00034"
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 79 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/90ab3be910727a0205257bf000540b2a/$FILE/AV0003412092013.pdf#page=2",
+        "votos": {
+          "favor": 79,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2013-09-12",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 57 votos a favor, 19 en contra y 1 abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/1cfd488ba2bb888905257bf000542bd1/$FILE/ESV0003412092013.pdf#page=2",
+        "votos": {
+          "favor": 57,
+          "contra": 19,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2013-10-22",
@@ -5256,9 +5742,25 @@
     "seguimientos": [
       {
         "fecha": "2013-10-17",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó en primera y segunda votación el proyecto 02470/2012-PE. El Congreso describe la iniciativa como modificación de los artículos 382, 384, 387, 388, 389, 393, 393-A, 394, 397-A y 398 del Código Penal para incorporar multa en delitos de corrupción.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/cendocbib/con4_uibd.nsf/C286B7A1AAA2A30805258029005D2C78/$FILE/Reporte_CombateCorrupción_2011-2016.pdf#page=10"
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 84 votos a favor, 0 en contra y 1 abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/377484d26546275005257c1d00506436/$FILE/AV0247017102013.pdf#page=2",
+        "votos": {
+          "favor": 84,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2013-10-17",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 52 votos a favor, 29 en contra y 1 abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/5f23711df371f21405257c1d0050806f/$FILE/ESV0247017102013.pdf#page=2",
+        "votos": {
+          "favor": 52,
+          "contra": 29,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2013-11-26",
@@ -5270,14 +5772,32 @@
   },
   "ley-30124": {
     "proyecto": "01978/2012-PE",
-    "acumulados": [],
-    "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/30124-FTE.pdf#page=1",
+    "acumulados": [
+      "01361/2011-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01361",
     "seguimientos": [
       {
         "fecha": "2013-11-07",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó y dispensó segunda votación al Proyecto 01978/2012-PE, que modifica el artículo 425 del Código Penal sobre el concepto de funcionario o servidor público.",
-        "fuente": "https://www3.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/produccion/produccionlegislativa_2013-2014.pdf#page=24"
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 76 votos a favor, 2 en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/eb40e1bd4fb22a1b05257c2300558a6e/$FILE/AV0197807112013.pdf#page=2",
+        "votos": {
+          "favor": 76,
+          "contra": 2,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2013-11-07",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 49 votos a favor, 25 en contra y 3 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/94391341101ba36405257c230055a5c6/$FILE/ESV0197807112013.pdf#page=2",
+        "votos": {
+          "favor": 49,
+          "contra": 25,
+          "abstencion": 3
+        }
       },
       {
         "fecha": "2013-12-13",
@@ -5296,9 +5816,31 @@
     "seguimientos": [
       {
         "fecha": "2013-06-12",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó la primera votación y dispensó la segunda. El expediente identifica 00196/2011-CR, que modifica el numeral 11 del artículo 20 del Código Penal, y acumulado 00842/2011-CR, sobre condiciones del uso de armas de uso civil en legítima defensa. La reconsideración fue rechazada el 12/12/2013.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00196"
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 69 votos a favor, 1 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/82c7e0763b344d3905257b8e00612ee7/$FILE/AV0019612062013.pdf#page=2",
+        "votos": {
+          "favor": 69,
+          "contra": 1,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2013-06-12",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 68 votos a favor, 4 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/111abad3421d53b105257b8e00615da1/$FILE/ESV0019612062013.pdf#page=2",
+        "votos": {
+          "favor": 68,
+          "contra": 4,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2013-12-12",
+        "estado": "RECONSIDERACIÓN RECHAZADA EN EL PLENO",
+        "detalle": "El Pleno rechazó la reconsideración de la votación por 7 votos a favor, 68 en contra y 9 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/784c8c55bd973aad05257c5a00591ff0/$FILE/AV0019612122013.pdf#page=2"
       },
       {
         "fecha": "2014-01-13",
@@ -5314,10 +5856,26 @@
     "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/02088",
     "seguimientos": [
       {
+        "fecha": "2013-12-05",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 69 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/d99575da99ebfbe305256f2e006d1cf0/ae9d7e7f86c6248505257c580067af43/$FILE/AV0208805122013.pdf#page=2",
+        "votos": {
+          "favor": 69,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
         "fecha": "2014-01-06",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó la segunda votación del Proyecto 02088/2012-CR, Ley de Acogimiento Familiar. La primera votación fue el 05/12/2013.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/02088"
+        "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en segunda votación por 92 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/7c5118c502c5278205257c71006e2eb0/$FILE/ESV0208806012014.pdf#page=2",
+        "votos": {
+          "favor": 92,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2014-01-29",
@@ -5338,8 +5896,19 @@
       {
         "fecha": "2014-02-12",
         "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
-        "detalle": "El informe de producción legislativa registra como origen los Proyectos 02991, 02999 y 03017. El expediente titula 02991 «Ley que modifica la Ley 30096, Ley de Delitos Informáticos»; 02999 «Ley que propone modificar los artículos 2, 3, 4, 5, 7, 9 y 10, lo mismo en la tercera y cuarta disposición complementaria final y en la cuarta disposición complementaria modificatoria en su artículo 162 C. P. y derogatoria de los artículos 6 y 8 de la Ley 30096. Ley de delitos informáticos»; y 03017 «Ley que modifica la Ley N° 30096, Ley de delitos informáticos e incorpora el artículo 183°-B al Código Penal». El expediente también titula 03048 «Ley que modifica la Ley 30096, Ley de delito Informáticos» y 03105 «Ley que modifica la Ley N° 30096, Ley de Delitos Informáticos», pero documenta que se omitió el pedido para acumular estos dos proyectos; no se incluyen como acumulados en este registro.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/LeyesenWeb/772CA8E550A442ED05257C2E007BE3FB"
+        "detalle": "La Comisión Permanente aprobó el texto por 15 votos a favor, 0 en contra y 1 abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/eeac72a6bce6229c05257c9a00545a5a/$FILE/AVCP0299112022014.pdf#page=3",
+        "votos": {
+          "favor": 15,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2014-02-12",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN POR LA JUNTA DE PORTAVOCES",
+        "detalle": "La Junta de Portavoces exoneró el texto de la segunda votación.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/d99575da99ebfbe305256f2e006d1cf0/92456e07af7b13a805257c7d00746921/$FILE/AJP02991120214.pdf"
       },
       {
         "fecha": "2014-03-10",
@@ -5358,9 +5927,25 @@
     "seguimientos": [
       {
         "fecha": "2014-03-13",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó la primera votación y dispensó la segunda para modificar el artículo 2001 del Código Civil. El Congreso registra como origen 00933/2011-CR, que modifica el plazo prescriptorio de la pensión alimenticia para proteger al menor alimentista, y 01902/2012-CR, que modifica el artículo 2001 respecto de la imprescriptibilidad de la pensión alimenticia del incapaz y del menor alimentista.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/comisiones/2011/com2011jusderhum.nsf/regtodos/6E87BCA6572457A505257D1E00805C79/$FILE/MemoriaGestionComisionJusticia-DDHH.pdf#page=17"
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 91 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/f8e8d106d877072405257de3006be16a/$FILE/AV0093313032014.pdf#page=2",
+        "votos": {
+          "favor": 91,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2014-03-13",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 90 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/f5930c65b403818c05257de3006c053a/$FILE/ESV0093313032014.pdf#page=2",
+        "votos": {
+          "favor": 90,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2014-04-06",
@@ -5377,9 +5962,25 @@
     "seguimientos": [
       {
         "fecha": "2014-06-04",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Congreso registró la aprobación y dispensa de segunda votación del Proyecto 02531, que incorpora el artículo 201-A al Código Procesal Penal sobre informes de control de la Contraloría.",
-        "fuente": "https://www3.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/produccion/produccionlegislativa_2013-2014.pdf#page=22"
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 90 votos a favor, 1 en contra y 1 abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/285fd82a9e34c21405257d080071cfbe/$FILE/AV0253104062014.pdf#page=2",
+        "votos": {
+          "favor": 90,
+          "contra": 1,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2014-06-04",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 66 votos a favor, 24 en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/3f4963beaf3dda0405257d080072030d/$FILE/ESV0253104062014.pdf#page=2",
+        "votos": {
+          "favor": 66,
+          "contra": 24,
+          "abstencion": 2
+        }
       },
       {
         "fecha": "2014-06-29",
@@ -5399,14 +6000,30 @@
       {
         "fecha": "2013-06-12",
         "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "El Pleno aprobó en primera votación los Proyectos 01568/2012-CR, que crea y regula el beneficio especial de salida del país y modifica el D. Leg. 703, y 01830/2012-PE, que propone crear y regular ese beneficio para extranjeros que cumplen pena privativa de libertad.",
-        "fuente": "https://www3.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/produccion/produccionlegislativa_2013-2014.pdf#page=9"
+        "detalle": "El Pleno aprobó el texto en primera votación por 51 votos a favor, 23 en contra y 8 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/ff4c70319d89d01f05257b8e0061fa18/$FILE/AV0156812062013.pdf#page=2",
+        "votos": {
+          "favor": 51,
+          "contra": 23,
+          "abstencion": 8
+        }
       },
       {
         "fecha": "2013-06-20",
-        "estado": "SEGUNDA VOTACIÓN",
-        "detalle": "Segunda votación aprobada; el informe del Congreso registra reconsideración el 24/06/2013 y votación sin mayoría el 11/06/2014 antes de la aprobación final de la autógrafa.",
-        "fuente": "https://www3.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/produccion/produccionlegislativa_2013-2014.pdf#page=9"
+        "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en segunda votación por 54 votos a favor, 23 en contra y 8 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/661f88a37fbff46c05257ba20072d977/$FILE/ESV0156820062013.pdf#page=2",
+        "votos": {
+          "favor": 54,
+          "contra": 23,
+          "abstencion": 8
+        }
+      },
+      {
+        "fecha": "2014-06-11",
+        "estado": "RECONSIDERACIÓN RECHAZADA EN EL PLENO",
+        "detalle": "El Pleno rechazó la reconsideración de la votación por 12 votos a favor, 59 en contra y 13 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/ab6f9d5281c4966805257d11006ad99f/$FILE/AVR0156811062014.pdf#page=2"
       },
       {
         "fecha": "2014-07-08",
@@ -5428,8 +6045,13 @@
       {
         "fecha": "2014-07-03",
         "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
-        "detalle": "La Comisión Permanente votó el texto sustitutorio y dispensó la segunda votación. El expediente lista 03666/2013-PE, 03577/2013-CR y 03330/2013-CR, todos sobre la Ley 29783 de seguridad y salud en el trabajo, además de 02895/2013-CR, sobre los artículos 8, 9, 14 y 21 de la Ley 29981 de SUNAFIL. El oficio de acumulación en sala nombra 02895 y 03666; el oficio posterior informa que en la sesión se acumularon 03330 y 03577.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/idexpvir/D0C746F6DE155DAA05257CAE0054B12C"
+        "detalle": "La Comisión Permanente aprobó el texto por 21 votos a favor, 1 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/d11447664496372605257d48005043e9/$FILE/AVCP0366603072017.-.pdf#page=3",
+        "votos": {
+          "favor": 21,
+          "contra": 1,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2014-07-11",
@@ -5447,10 +6069,37 @@
     "fuente": "https://www3.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/produccion/produccionlegislativa_2013-2014.pdf#page=23",
     "seguimientos": [
       {
+        "fecha": "2012-05-24",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación del Proyecto 00107/2011-CR por 63 votos a favor, 28 en contra y 11 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/7f78a9e8c899bdfc05257a140070e986/$FILE/AV0010724052012.pdf#page=2",
+        "votos": {
+          "favor": 63,
+          "contra": 28,
+          "abstencion": 11
+        }
+      },
+      {
+        "fecha": "2012-05-24",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación del Proyecto 00107/2011-CR por 62 votos a favor, 32 en contra y 8 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/7af12f0da48fefcf05257a1400715596/$FILE/ESV0010724052012.pdf#page=2",
+        "votos": {
+          "favor": 62,
+          "contra": 32,
+          "abstencion": 8
+        }
+      },
+      {
         "fecha": "2014-07-03",
         "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
-        "detalle": "La Comisión Permanente aprobó el Proyecto 03627/2013-PE, que establece medidas tributarias, simplificación de procedimientos y permisos para la promoción y dinamización de la inversión, y dispensó segunda votación. El registro de leyes por insistencia identifica también el Proyecto 00107/2011-CR, de igual materia.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/D_v07?Count=1000&Expand=3&OpenForm=&Seq=1&Start=1"
+        "detalle": "La Comisión Permanente aprobó el texto del Proyecto 03627/2013-PE por 11 votos a favor, 3 en contra y 7 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/d160e002718611e105257d48004ba1b7/$FILE/AVCP0362703072014.pdf#page=3",
+        "votos": {
+          "favor": 11,
+          "contra": 3,
+          "abstencion": 7
+        }
       },
       {
         "fecha": "2014-07-12",
@@ -5471,9 +6120,25 @@
     "seguimientos": [
       {
         "fecha": "2014-09-25",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó y dispensó segunda votación el texto sustitutorio sobre trata de personas. El informe del Congreso enumera 03716/2014-PE; 01750/2012-CR, sobre el artículo 153 y la irrelevancia del consentimiento de la víctima; 01839/2012-CR, sobre incorporar el delito de trata como lesa humanidad; y 02982/2013-CR, sobre precisar la tipificación del artículo 153.",
-        "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/30251-FTE.pdf#page=1"
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 80 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/201440224a671e9e05257d71005d30b4/$FILE/AV0175025092014.pdf#page=2",
+        "votos": {
+          "favor": 80,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2014-09-25",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 80 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/12362ef4219e765405257d71005d5ab2/$FILE/ESV0175025092014.pdf#page=2",
+        "votos": {
+          "favor": 80,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2014-10-21",
@@ -5490,9 +6155,25 @@
     "seguimientos": [
       {
         "fecha": "2014-09-25",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Congreso registra la primera votación del Proyecto 01194/2011-CR, que modifica el artículo 108 del Código Penal y el artículo 58 del Código de Ejecución Penal. Fue dispensado de segunda votación.",
-        "fuente": "https://www3.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/indicadores/produccionlegislativa-2014-2015.pdf#page=9"
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 64 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/571045c65a2b074e05257e0b006acf55/$FILE/AV0119425092015.pdf#page=2",
+        "votos": {
+          "favor": 64,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2014-09-25",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 42 votos a favor, 21 en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/225ac401cb3efc0b05257d71006c3f69/$FILE/ESV0119425092014.pdf#page=2",
+        "votos": {
+          "favor": 42,
+          "contra": 21,
+          "abstencion": 2
+        }
       },
       {
         "fecha": "2014-10-24",
@@ -5508,10 +6189,26 @@
     "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/D_v07?Count=1000&Expand=3&OpenForm=&Seq=2&Start=1",
     "seguimientos": [
       {
+        "fecha": "2014-10-30",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 71 votos a favor, 0 en contra y 1 abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/ba75101a33765c2c05257e5400552213/ba0c95d13f2b719405257e9900002525/$FILE/AV0074220141030.pdf#page=2",
+        "votos": {
+          "favor": 71,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
         "fecha": "2014-12-04",
         "estado": "APROBADO EN SEGUNDA VOTACIÓN",
-        "detalle": "El expediente del Proyecto 00742 registra votaciones el 30/10/2014 y 04/12/2014. El proyecto modifica el artículo 92 del Código de los Niños y Adolescentes y el artículo 472 del Código Civil sobre noción de alimentos.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/B8A7D82F30BFAF7305256F260056634D/9837E2C7D7D77B5805257983005833D7"
+        "detalle": "El Pleno aprobó el texto en segunda votación por 62 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/ba75101a33765c2c05257e5400552213/9322b268feb2f5ce05257e990000583b/$FILE/AVSV0074220141204.pdf#page=2",
+        "votos": {
+          "favor": 62,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2014-12-28",
@@ -5537,9 +6234,25 @@
     "seguimientos": [
       {
         "fecha": "2014-12-11",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "Votación del Pleno y exoneración de segunda votación. Expediente: 03717, Ley de regulación de armas, municiones, explosivos, productos pirotécnicos y materiales relacionados de uso civil; acumulados 02825, programa de entrega voluntaria de armas y municiones; 03054, modifica el D. Leg. 1127 sobre vigencia de licencias; 03280, Ley de Armas de Fuego, Municiones, Explosivos y Pirotécnicos de Uso Civil; 03299, deroga la Ley 29954 y modifica la octava disposición del D. Leg. 1127; 03391, modifica la octava disposición del D. Leg. 1127; 03475, Ley de Explosivos de Uso Civil; 03617, crea base de datos de armas y municiones; 03850, restituye los alcances de la Ley 29858 sobre amnistía y regularización de armas.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/tradocestproc/Expvirt_2011.nsf/idexpvir/C1116DF64F83BD2E05257D340052D1F7"
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 81 votos a favor, 2 en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/4373b260f481c5a805257dfd00688f8a/$FILE/AV0282511122014.pdf#page=2",
+        "votos": {
+          "favor": 81,
+          "contra": 2,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2014-12-11",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 75 votos a favor, 3 en contra y 9 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/3c638bd4e63f483c05257dfd0068b597/$FILE/ESV0282511122014.pdf#page=2",
+        "votos": {
+          "favor": 75,
+          "contra": 3,
+          "abstencion": 9
+        }
       },
       {
         "fecha": "2015-01-22",
@@ -5555,10 +6268,37 @@
     "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/30304-FT.pdf#page=1",
     "seguimientos": [
       {
+        "fecha": "2014-06-04",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 70 votos a favor, 10 en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/f5c5533dfe87294305257d08007304ca/$FILE/AV0252904062014.pdf#page=2",
+        "votos": {
+          "favor": 70,
+          "contra": 10,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2014-06-04",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 49 votos a favor, 32 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/2b805a7b4301610805257d080073368b/$FILE/ESV0252904062014.pdf#page=2",
+        "votos": {
+          "favor": 49,
+          "contra": 32,
+          "abstencion": 0
+        }
+      },
+      {
         "fecha": "2015-02-04",
         "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
-        "detalle": "La Comisión Permanente aprobó el Proyecto 2529/2013-CGR, que propone modificar el artículo 57 del Código Penal sobre los requisitos para suspender la ejecución de la pena.",
-        "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/30304-FT.pdf#page=1"
+        "detalle": "La Comisión Permanente aprobó el texto tras las observaciones del Poder Ejecutivo por 19 votos a favor, 2 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/b111622c18dc83b605257e0a00614260/$FILE/AVCP0252904022015.-.pdf#page=3",
+        "votos": {
+          "favor": 19,
+          "contra": 2,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2015-02-28",
@@ -5578,8 +6318,13 @@
       {
         "fecha": "2015-02-04",
         "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
-        "detalle": "Votación de los proyectos 01656/2012-CR, Ley que permite la adopción a los convivientes, y 00294/2011-CR, Ley que permite la adopción por parejas que conforman una unión de hecho. El 11 de febrero se exoneró la segunda votación.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/B8A7D82F30BFAF7305256F260056634D/BEF4705ADD47B0F50525791F006F9552?OpenDocument="
+        "detalle": "La Comisión Permanente aprobó el texto por 18 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/bc35050b4cf84c7705257e0a005d77f1/$FILE/AVCP0029404022015.pdf#page=3",
+        "votos": {
+          "favor": 18,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2015-03-18",
@@ -5604,7 +6349,18 @@
       {
         "fecha": "2015-02-24",
         "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
-        "detalle": "Votación y dispensa de segunda votación el 5 de marzo. Proyectos: 02996/2013-PE, oposición y cancelación registral por suplantación o falsificación; 03029/2013-CR, buena fe registral; 03257/2013-CR, modifica el artículo 4 del D. Leg. 1049; 03350/2013-CR, modifica artículos 54 y 55 del D. Leg. 1049 y artículo 2014 del Código Civil; 03365/2013-CR, modifica artículo 2014 del Código Civil; 03848/2014-CR, modifica artículos 2013 y 2014 del Código Civil y disposiciones del D. Leg. 1049; 03849/2014-CR, modifica prohibiciones aplicables al notario. El expediente de 03848 presenta estos siete proyectos agrupados.",
+        "detalle": "La Comisión Permanente aprobó el texto por 22 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/dff31fef3f6852be05257e22000b22a3/b7ec4c609c01e2f605257eba00784662/$FILE/AVCP0299620150224.pdf#page=2",
+        "votos": {
+          "favor": 22,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2015-03-05",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "Dispensa de la segunda votación registrada en el expediente.",
         "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/0/5677a191658f150f052583850063ae74?Click=&OpenDocument="
       },
       {
@@ -5623,15 +6379,31 @@
     "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/CLProLey2011.nsf/b82580d36391e10405257e1f006236ca/bd511cd2896a7462052583850063b0c3",
     "seguimientos": [
       {
-        "fecha": "2015-05-07",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "Ley 30323"
+        "fecha": "2015-04-09",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 77 votos a favor, 0 en contra y 1 abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/ba75101a33765c2c05257e5400552213/dc4b22b26e6052db05257edc00753eac/$FILE/AV0331320150409.pdf#page=2",
+        "votos": {
+          "favor": 77,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2015-04-09",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "Aprobación en primera votación y dispensa de segunda votación.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/CLProLey2011.nsf/b82580d36391e10405257e1f006236ca/bd511cd2896a7462052583850063b0c3"
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 69 votos a favor, 9 en contra y 1 abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/ba75101a33765c2c05257e5400552213/85cd10b6d60f86a405257edc0075c84b/$FILE/AVESV0331320150409.pdf#page=2",
+        "votos": {
+          "favor": 69,
+          "contra": 9,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2015-05-07",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30323"
       }
     ]
   },
@@ -5642,9 +6414,20 @@
     "seguimientos": [
       {
         "fecha": "2015-05-15",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "Aprobación del Proyecto 3941/2014-PE, Ley de promoción de las inversiones para el crecimiento económico y desarrollo sostenible en las zonas de mayor exclusión social. La ficha técnica atribuye a la Ley 30327 la aprobación del Pleno el 15 de mayo y la modificación de los artículos 204 y 376-B del Código Penal.",
-        "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/30327-FTE.pdf#page=1"
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 56 votos a favor, 12 en contra y 4 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/ba75101a33765c2c05257e5400552213/f5c42584d6a0eaff05257e980083970c/$FILE/AV0394120150515.pdf#page=2",
+        "votos": {
+          "favor": 56,
+          "contra": 12,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2015-05-20",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN POR LA JUNTA DE PORTAVOCES",
+        "detalle": "La Junta de Portavoces exoneró el texto de la segunda votación.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/20b8da011c24607c05257e4c0013ca32/$FILE/AJP0394120150520.PDF"
       },
       {
         "fecha": "2015-05-21",
@@ -5662,6 +6445,7 @@
       "02226/2012-CR",
       "02434/2012-CR",
       "02683/2013-CR",
+      "02859/2013-CR",
       "03227/2013-CR",
       "04033/2014-CR",
       "04139/2014-CR"
@@ -5670,9 +6454,31 @@
     "seguimientos": [
       {
         "fecha": "2015-10-22",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "Votación y exoneración de segunda votación sobre un nuevo texto sustitutorio, después de las observaciones del Ejecutivo. El expediente 04219 registra nueve proyectos: 04219/2014-CR, regula el procedimiento para víctimas de delitos contra la libertad sexual; 04139/2014-CR, crea un registro unificado de víctimas de violencia familiar; 04033/2014-CR, modifica el artículo 29 de la Ley 26260; 03227/2013-CR, amplía causales de indignidad por condenas de violencia familiar; 02683/2013-CR, modifica artículos 377 y 378 del Código Penal; 02434/2012-CR, permite suspender patria potestad en casos de feminicidio; 02226/2012-CR, incorpora inciso al artículo 242 del Código Procesal Penal; 01896/2012-PE, modifica la Ley 26260 y el Código de los Niños y Adolescentes; 01212/2011-CR, propone una ley integral contra la violencia hacia la mujer y la familia. El Diario de Debates registra siete proyectos: 01212/2011-CR, 01896/2012-PE, 02226/2012-CR, 02434/2012-CR, 02683/2013-CR, 02859/2013-CR y 03227/2013-CR. El 02859 modifica el artículo 377 del Código Penal con agravantes por omisión de deberes en situaciones de peligro. La diferencia entre los nueve proyectos del expediente y los siete del Diario queda sin conciliar.",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "Debate del texto en el Diario de los Debates.",
         "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905257EE6000D5367/$FILE/PLO-2015-21.pdf#page=25"
+      },
+      {
+        "fecha": "2015-10-22",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación, nuevo tras las observaciones del Poder Ejecutivo, por 78 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905257EE6000D5367/$FILE/PLO-2015-21.pdf#page=30",
+        "votos": {
+          "favor": 78,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2015-10-22",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 77 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905257EE6000D5367/$FILE/PLO-2015-21.pdf#page=30",
+        "votos": {
+          "favor": 77,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2015-11-23",
@@ -5693,9 +6499,25 @@
     "seguimientos": [
       {
         "fecha": "2015-12-10",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "Votación y dispensa de segunda votación. Expediente 00661/2011-CR, prohíbe castigo corporal y trato humillante; 03654/2013-CR, incorpora el derecho al buen trato; 04303/2014-CR, prohíbe castigo corporal y actos lesivos contra niñas, niños y adolescentes; 04518/2014-CR, prohíbe castigo físico o lesión psíquica a menores y personas con incapacidad.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/tradocestproc/Expvirt_2011.nsf/idexpvir/4AE29F5986CB218E052579720075271A"
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 71 votos a favor, 0 en contra y 1 abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0365420151210..pdf#page=2",
+        "votos": {
+          "favor": 71,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2015-12-10",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 68 votos a favor, 1 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/AVESV0365420151210.pdf#page=2",
+        "votos": {
+          "favor": 68,
+          "contra": 1,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2015-12-30",
@@ -5706,19 +6528,48 @@
     ]
   },
   "ley-30407": {
-    "proyecto": "04666/2014-IC",
-    "acumulados": [],
-    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/04666",
+    "proyecto": "01454/2012-IC",
+    "acumulados": [
+      "03059/2013-CR",
+      "03266/2013-CR",
+      "03371/2013-CR",
+      "03573/2013-CR",
+      "03888/2014-CR",
+      "04100/2014-CR",
+      "04351/2014-CR",
+      "04480/2014-CR",
+      "04666/2014-IC",
+      "04715/2015-CR",
+      "04989/2015-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01454",
     "seguimientos": [
+      {
+        "fecha": "2015-11-19",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 82 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/SV0145420151119.pdf#page=2",
+        "votos": {
+          "favor": 82,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2015-11-19",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 82 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0145420151119.pdf#page=2",
+        "votos": {
+          "favor": 82,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
       {
         "fecha": "2016-01-08",
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "El expediente registra la publicación de la Ley 30407."
-      },
-      {
-        "fecha": "2015-11-19",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "El Pleno aprobó el texto sustitutorio en primera votación y lo exoneró de segunda votación."
       }
     ]
   },
@@ -5728,14 +6579,31 @@
     "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/visbusqptramdoc/04054",
     "seguimientos": [
       {
-        "fecha": "2016-04-21",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "El expediente registra la publicación de la Ley 30424."
+        "fecha": "2016-03-17",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 66 votos a favor, 2 en contra y 5 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/229df384e9a58193052580740045a7fe/$FILE/AV0405420160317.PDF#page=2",
+        "votos": {
+          "favor": 66,
+          "contra": 2,
+          "abstencion": 5
+        }
       },
       {
         "fecha": "2016-03-17",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "El Pleno aprobó el proyecto; el expediente registra también la exoneración de segunda votación ese día."
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 64 votos a favor, 3 en contra y 6 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/c8c04de384f2a8000525807400463bfe/$FILE/ESV0405420160317.PDF#page=2",
+        "votos": {
+          "favor": 64,
+          "contra": 3,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2016-04-21",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "El expediente registra la publicación de la Ley 30424."
       }
     ]
   },
@@ -5745,31 +6613,70 @@
     "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/01917PL20170717.pdf#page=1",
     "seguimientos": [
       {
-        "fecha": "2016-06-29",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "El seguimiento del Proyecto 01917 indica su publicación como Ley 30473."
+        "fecha": "2016-05-26",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 79 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/Docpub/9DDB30AAD28661E6052581600053F2D4/$FILE/AV0191720160526.pdf#page=2",
+        "votos": {
+          "favor": 79,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2016-05-26",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "El Pleno aprobó el nuevo texto sustitutorio en primera votación y dispensó la segunda votación por acuerdo del Pleno."
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 78 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/Docpub/6F59172C01C428F3052581600054153F/$FILE/ESV0191720160526.pdf#page=2",
+        "votos": {
+          "favor": 78,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2016-06-29",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "El seguimiento del Proyecto 01917 indica su publicación como Ley 30473."
       }
     ]
   },
   "ley-30490": {
-    "proyecto": "05140/2015-PE",
-    "acumulados": [],
-    "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/LeyesenWeb/9A3B6882D8DAFF7E05257E0E006F3362",
+    "proyecto": "04339/2014-CR",
+    "acumulados": [
+      "04531/2014-CR",
+      "04603/2014-CR",
+      "05028/2015-CR",
+      "05140/2015-PE"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/04339",
     "seguimientos": [
+      {
+        "fecha": "2016-06-16",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 84 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/a0147414b0991869052581b800484197/$FILE/AV0433920160616.pdf#page=2",
+        "votos": {
+          "favor": 84,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2016-06-16",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 86 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/7ab5fdd74c606dfb052581b800487554/$FILE/ESV0433920160616.pdf#page=2",
+        "votos": {
+          "favor": 86,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
       {
         "fecha": "2016-07-21",
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "El expediente registra la publicación de la Ley 30490."
-      },
-      {
-        "fecha": "2016-06-16",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "El Pleno aprobó el proyecto y lo exoneró de segunda votación."
       }
     ]
   },
@@ -5779,14 +6686,31 @@
     "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/00201PL20170524.PDF#page=1",
     "seguimientos": [
       {
-        "fecha": "2017-04-05",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "El seguimiento del Proyecto 00201 indica su publicación como Ley 30550."
+        "fecha": "2017-03-08",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 102 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0020120170308.PDF#page=2",
+        "votos": {
+          "favor": 102,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2017-03-08",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "El Pleno aprobó el texto sustitutorio en primera votación y dispensó la segunda votación por acuerdo del Pleno."
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 100 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/AVESV0020120170308.PDF#page=2",
+        "votos": {
+          "favor": 100,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2017-04-05",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "El seguimiento del Proyecto 00201 indica su publicación como Ley 30550."
       }
     ]
   },
@@ -5798,14 +6722,31 @@
     "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01249",
     "seguimientos": [
       {
-        "fecha": "2017-04-29",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "El expediente registra la publicación de la Ley 30556."
+        "fecha": "2017-04-25",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 83 votos a favor, 18 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0124920170425.pdf#page=2",
+        "votos": {
+          "favor": 83,
+          "contra": 18,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2017-04-25",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "El Pleno aprobó el texto sustitutorio y lo exoneró de segunda votación. El expediente también identifica el Proyecto 01148 sobre zonas intangibles y prohibiciones de uso, acumulado al 01249."
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 80 votos a favor, 18 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/EV0124920170425.pdf#page=2",
+        "votos": {
+          "favor": 80,
+          "contra": 18,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2017-04-29",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "El expediente registra la publicación de la Ley 30556."
       }
     ]
   },
@@ -5820,14 +6761,31 @@
     "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/00397PL20180906.pdf#page=1",
     "seguimientos": [
       {
-        "fecha": "2017-07-19",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "El seguimiento de los proyectos agrupados 00397, 00611, 00714, 00801 y 01395 registra la publicación de la Ley 30610."
+        "fecha": "2017-06-15",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 70 votos a favor, 9 en contra y 8 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0039720170615.pdf#page=2",
+        "votos": {
+          "favor": 70,
+          "contra": 9,
+          "abstencion": 8
+        }
       },
       {
         "fecha": "2017-06-15",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "El Pleno aprobó el texto sustitutorio y dispensó la segunda votación. Los títulos de 00397, 00611, 00714, 00801 y 01395 se refieren a modificar el artículo 316, incorporar el artículo 316-A o precisar las penas por apología del terrorismo."
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 70 votos a favor, 15 en contra y 2 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0039720170615.pdf#page=2",
+        "votos": {
+          "favor": 70,
+          "contra": 15,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2017-07-19",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "El seguimiento de los proyectos agrupados 00397, 00611, 00714, 00801 y 01395 registra la publicación de la Ley 30610."
       }
     ]
   },
@@ -5846,14 +6804,31 @@
     "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/00982PL20190503.pdf#page=1",
     "seguimientos": [
       {
-        "fecha": "2017-11-17",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "El seguimiento de los proyectos agrupados 00982, 01159, 01393, 01905, 01917, 02014, 02016, 02017 y 02018 registra la publicación de la Ley 30681."
+        "fecha": "2017-10-19",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 66 votos a favor, 4 en contra y 3 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV00982_20171019.pdf#page=2",
+        "votos": {
+          "favor": 66,
+          "contra": 4,
+          "abstencion": 3
+        }
       },
       {
         "fecha": "2017-10-19",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "El Pleno aprobó el texto sustitutorio y dispensó la segunda votación. Los nueve títulos del grupo proponen regular cannabis o su uso medicinal, terapéutico o científico."
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 64 votos a favor, 4 en contra y 3 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV00982_20171019.pdf#page=2",
+        "votos": {
+          "favor": 64,
+          "contra": 4,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2017-11-17",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "El seguimiento de los proyectos agrupados 00982, 01159, 01393, 01905, 01917, 02014, 02016, 02017 y 02018 registra la publicación de la Ley 30681."
       }
     ]
   },
@@ -5865,14 +6840,31 @@
     "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/02009",
     "seguimientos": [
       {
-        "fecha": "2017-12-29",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "El expediente registra la publicación de la Ley 30710."
+        "fecha": "2017-11-15",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 84 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0007220171115.pdf#page=2",
+        "votos": {
+          "favor": 84,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2017-11-15",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "La Comisión de Justicia y Derechos Humanos y la Comisión de Mujer y Familia presentaron el texto sustitutorio en el Pleno; el Pleno aprobó el proyecto y lo dispensó de segunda votación. Los proyectos 00072 y 02009 tratan la suspensión de pena en casos de lesiones leves y violencia contra las mujeres."
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 82 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0007220171115..pdf#page=2",
+        "votos": {
+          "favor": 82,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2017-12-29",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "El expediente registra la publicación de la Ley 30710."
       }
     ]
   },
@@ -5882,14 +6874,31 @@
     "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/02408PL20181226.pdf#page=2",
     "seguimientos": [
       {
-        "fecha": "2018-03-12",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "El seguimiento del Proyecto 02408 registra la publicación de la Ley 30737."
+        "fecha": "2018-03-08",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 79 votos a favor, 24 en contra y 6 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0240820180308.pdf#page=2",
+        "votos": {
+          "favor": 79,
+          "contra": 24,
+          "abstencion": 6
+        }
       },
       {
         "fecha": "2018-03-08",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "El seguimiento registra la aprobación en primera votación del texto sobre pago de reparación civil en casos de corrupción y delitos conexos."
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 70 votos a favor, 23 en contra y 11 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/AVESV0240820180308.pdf#page=2",
+        "votos": {
+          "favor": 70,
+          "contra": 23,
+          "abstencion": 11
+        }
+      },
+      {
+        "fecha": "2018-03-12",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "El seguimiento del Proyecto 02408 registra la publicación de la Ley 30737."
       }
     ]
   },
@@ -5904,14 +6913,42 @@
     "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/00176PL20190530.pdf#page=4",
     "seguimientos": [
       {
-        "fecha": "2018-07-13",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "El seguimiento de 00176 agrupa 00178, 00877, 01026 y 00347. La ley modifica artículos del Código Penal y del Código de los Niños y Adolescentes para ampliar la protección frente a violencia contra mujeres e integrantes del grupo familiar."
+        "fecha": "2018-05-10",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 91 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0017620180510.pdf#page=2",
+        "votos": {
+          "favor": 91,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2018-05-10",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "El Pleno aprobó el texto sustitutorio en primera votación y lo exoneró de segunda votación."
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 91 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0017620180510.pdf#page=2",
+        "votos": {
+          "favor": 91,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-06-07",
+        "estado": "ACLARACIÓN APROBADA EN EL PLENO",
+        "detalle": "El Pleno aprobó la aclaración del texto por 71 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVAC0017620180607.pdf#page=2",
+        "votos": {
+          "favor": 71,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-07-13",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "El seguimiento de 00176 agrupa 00178, 00877, 01026 y 00347. La ley modifica artículos del Código Penal y del Código de los Niños y Adolescentes para ampliar la protección frente a violencia contra mujeres e integrantes del grupo familiar."
       }
     ]
   },
@@ -5923,48 +6960,161 @@
     "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/00350PL20181203.pdf#page=8",
     "seguimientos": [
       {
-        "fecha": "2018-07-19",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "El seguimiento registra la publicación de la Ley 30822. Unas páginas agrupan los proyectos 00350 y 01161; otra menciona la acumulación de 02923. Se registra 01161, que aparece en la línea final de proyectos agrupados, y queda pendiente reconciliar 02923."
+        "fecha": "2018-06-13",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 84 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0035020180613.pdf#page=2",
+        "votos": {
+          "favor": 84,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2018-06-13",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "El Pleno aprobó el dictamen sobre regulación y supervisión de cooperativas de ahorro y crédito y lo exoneró de segunda votación."
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 89 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV00350_20180613.pdf#page=2",
+        "votos": {
+          "favor": 89,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-07-19",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30822"
       }
     ]
   },
   "ley-30838": {
     "proyecto": "00460/2016-CR",
-    "acumulados": [],
+    "acumulados": [
+      "01037/2016-CR",
+      "01069/2016-CR",
+      "01164/2016-CR",
+      "01396/2016-CR",
+      "01602/2016-CR",
+      "01989/2017-CR",
+      "02013/2017-CR",
+      "02070/2017-CR",
+      "02119/2017-CR",
+      "02165/2017-CR",
+      "02174/2017-CR",
+      "02258/2017-CR",
+      "02305/2017-CR",
+      "02316/2017-CR",
+      "02402/2017-CR",
+      "02415/2017-CR",
+      "02416/2017-CR",
+      "02460/2017-CR",
+      "02485/2017-CR",
+      "02536/2017-CR"
+    ],
     "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/00460PL20190603.pdf#page=35",
     "seguimientos": [
       {
-        "fecha": "2018-08-04",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "El seguimiento registra la publicación de la Ley 30838. Las páginas del informe discrepan sobre la lista de proyectos acumulados, incluso sobre si corresponde 02415 o 02416. Se omiten los acumulados hasta reconciliar cada identificador y título."
+        "fecha": "2018-05-17",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación, salvo el segundo párrafo del artículo 173, que se votó aparte por 96 votos a favor, 0 en contra y 0 abstenciones. El segundo párrafo obtuvo 64 votos a favor, 7 en contra y 23 abstenciones. La exoneración de la segunda votación se rechazó: 27 votos a favor, 44 en contra y 22 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0241520180517.1.pdf#page=2",
+        "votos": {
+          "favor": 96,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2018-06-26",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "Tras una votación anterior el 2018-05-17, el Pleno aprobó un nuevo texto sustitutorio el 2018-06-26 y lo exoneró de segunda votación. La ley fortalece la prevención y sanción de delitos contra la libertad e indemnidad sexuales."
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el texto por 27 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVCP0046020180626.pdf#page=2",
+        "votos": {
+          "favor": 27,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-08-04",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30838"
       }
     ]
   },
   "ley-30862": {
     "proyecto": "00062/2016-CR",
-    "acumulados": [],
+    "acumulados": [
+      "00348/2016-CR",
+      "00471/2016-CR",
+      "00473/2016-CR",
+      "00788/2016-CR",
+      "01405/2016-CR",
+      "01728/2017-CR",
+      "03294/2018-CR"
+    ],
     "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/00062PL20190521.pdf#page=15",
     "seguimientos": [
       {
-        "fecha": "2018-10-25",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "El seguimiento registra la publicación de la Ley 30862. El informe da números distintos de proyectos acumulados según la página; no se registra ningún sufijo acumulado hasta reconciliar cada título."
+        "fecha": "2018-03-08",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 101 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0006220180308..pdf#page=2",
+        "votos": {
+          "favor": 101,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-03-08",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 100 votos a favor, 1 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0006220180308..pdf#page=2",
+        "votos": {
+          "favor": 100,
+          "contra": 1,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2018-09-06",
         "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "El Pleno aprobó el texto sustitutorio que fortalece normas para prevenir, sancionar y erradicar la violencia contra las mujeres y los integrantes del grupo familiar, y lo exoneró de segunda votación."
+        "detalle": "El Pleno aprobó el texto en primera votación por 72 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0006220180906.pdf#page=2",
+        "votos": {
+          "favor": 72,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-09-06",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 66 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/AVESV0006220180906.pdf#page=2",
+        "votos": {
+          "favor": 66,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-09-26",
+        "estado": "ACLARACIÓN APROBADA EN EL PLENO",
+        "detalle": "El Pleno aprobó la aclaración del texto por 77 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVA0006220180926..pdf#page=2",
+        "votos": {
+          "favor": 77,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-10-25",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30862"
       }
     ]
   },
@@ -5974,31 +7124,106 @@
     "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/03375PL20190226.pdf#page=1",
     "seguimientos": [
       {
-        "fecha": "2018-11-29",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "El seguimiento del Proyecto 03375 registra la publicación de la Ley 30875, que agrava las penas para delitos graves cometidos por transportistas públicos contra pasajeros."
+        "fecha": "2018-10-03",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 85 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0337520181003..pdf#page=2",
+        "votos": {
+          "favor": 85,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2018-10-30",
         "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "El Pleno aprobó un nuevo texto sustitutorio en primera votación y lo exoneró de segunda votación."
+        "detalle": "El Pleno aprobó el texto en primera votación por 77 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0337520181030.pdf#page=2",
+        "votos": {
+          "favor": 77,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-10-30",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 79 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0337520181030..pdf#page=2",
+        "votos": {
+          "favor": 79,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-11-29",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "El seguimiento del Proyecto 03375 registra la publicación de la Ley 30875, que agrava las penas para delitos graves cometidos por transportistas públicos contra pasajeros."
       }
     ]
   },
   "ley-30901": {
     "proyecto": "00258/2016-CR",
-    "acumulados": [],
+    "acumulados": [
+      "00793/2016-CR",
+      "02072/2017-CR",
+      "02338/2017-CR",
+      "02420/2017-CR",
+      "02451/2017-CR",
+      "02596/2017-CR",
+      "02796/2017-CR"
+    ],
     "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/00258PL20190703.pdf#page=14",
     "seguimientos": [
       {
-        "fecha": "2018-12-29",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "El seguimiento registra la publicación de la Ley 30901. Las páginas del informe discrepan sobre un identificador acumulado (02420 o 02451); se omiten los acumulados hasta reconciliar cada título."
+        "fecha": "2018-05-22",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 83 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0025820180522..pdf#page=2",
+        "votos": {
+          "favor": 83,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-05-22",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 82 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0025820180522..pdf#page=2",
+        "votos": {
+          "favor": 82,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2018-11-22",
         "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "El Pleno aprobó el texto consensuado y lo exoneró de segunda votación. El título establece un subregistro de condenas y la inhabilitación definitiva para actividades de cuidado o vigilancia de niñas, niños y adolescentes."
+        "detalle": "El Pleno aprobó el texto en primera votación por 74 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0025820181122..pdf#page=2",
+        "votos": {
+          "favor": 74,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-11-22",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 74 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0025820181122..pdf#page=2",
+        "votos": {
+          "favor": 74,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-12-29",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30901"
       }
     ]
   },
@@ -6008,14 +7233,42 @@
     "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00742",
     "seguimientos": [
       {
-        "fecha": "2019-03-29",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "El índice de leyes del Congreso identifica el Proyecto 00742 para la Ley 30924, que incorpora la pena de multa al delito de trabajo forzoso y modifica los artículos 168-B y 195 del Código Penal."
+        "fecha": "2019-03-07",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 75 votos a favor, 0 en contra y 4 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0074220190307.pdf#page=2",
+        "votos": {
+          "favor": 75,
+          "contra": 0,
+          "abstencion": 4
+        }
       },
       {
         "fecha": "2019-03-07",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "El registro del Congreso consigna la aprobación del proyecto en el Pleno el 7 de marzo de 2019."
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 71 votos a favor, 2 en contra y 4 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0074220190307.pdf#page=2",
+        "votos": {
+          "favor": 71,
+          "contra": 2,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2019-03-08",
+        "estado": "ACLARACIÓN APROBADA EN EL PLENO",
+        "detalle": "El Pleno aprobó la aclaración del texto que cambia «ni menos» por «ni mayor de doce años» en el artículo 195 por 75 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0074220190308.pdf#page=2",
+        "votos": {
+          "favor": 75,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2019-03-29",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "El índice de leyes del Congreso identifica el Proyecto 00742 para la Ley 30924, que incorpora la pena de multa al delito de trabajo forzoso y modifica los artículos 168-B y 195 del Código Penal."
       }
     ]
   },
@@ -6029,14 +7282,86 @@
     "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/01536PL20191017.pdf#page=5",
     "seguimientos": [
       {
-        "fecha": "2019-06-18",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "El seguimiento agrupa 01536, 02684, 03008 y 03013. Sus títulos tratan sanciones por explotación sexual, reglas procesales para feminicidio, imprescriptibilidad de trata de menores y penas para encubrimiento de delitos sexuales."
+        "fecha": "2018-05-22",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 79 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0153620180522.pdf#page=2",
+        "votos": {
+          "favor": 79,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-05-22",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 78 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0153620180522.pdf#page=2",
+        "votos": {
+          "favor": 78,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2019-03-07",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 84 votos a favor, 0 en contra y 1 abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0153620190307.pdf#page=2",
+        "votos": {
+          "favor": 84,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2019-03-07",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 80 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0153620190307.pdf#page=2",
+        "votos": {
+          "favor": 80,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2019-05-16",
+        "estado": "RECONSIDERACIÓN APROBADA EN EL PLENO",
+        "detalle": "El Pleno aprobó la reconsideración de la votación anterior por 74 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Reconsideracion/RAV0153620190516.pdf#page=2",
+        "votos": {
+          "favor": 74,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2019-05-16",
         "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "Tras la reconsideración del voto del 7 de marzo, el Pleno aprobó un nuevo texto sustitutorio y lo exoneró de segunda votación."
+        "detalle": "El Pleno aprobó el texto en primera votación por 74 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0153620190516.pdf#page=2",
+        "votos": {
+          "favor": 74,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2019-05-16",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 72 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/AVESV0153620190516..pdf#page=2",
+        "votos": {
+          "favor": 72,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2019-06-18",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "El seguimiento agrupa 01536, 02684, 03008 y 03013. Sus títulos tratan sanciones por explotación sexual, reglas procesales para feminicidio, imprescriptibilidad de trata de menores y penas para encubrimiento de delitos sexuales."
       }
     ]
   },
@@ -6055,56 +7380,157 @@
     "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/01866PL20191210.pdf#page=17",
     "seguimientos": [
       {
-        "fecha": "2019-08-27",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "Ley 30997"
+        "fecha": "2018-12-05",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 66 votos a favor, 28 en contra y 6 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0265320181205.pdf#page=2",
+        "votos": {
+          "favor": 66,
+          "contra": 28,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2019-07-11",
+        "estado": "RECONSIDERACIÓN APROBADA EN EL PLENO",
+        "detalle": "El Pleno aprobó la reconsideración de la votación anterior por 93 votos a favor, 0 en contra y 3 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVR0265320190711.pdf#page=2",
+        "votos": {
+          "favor": 93,
+          "contra": 0,
+          "abstencion": 3
+        }
       },
       {
         "fecha": "2019-07-23",
         "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "Aprobación en primera votación; el Pleno dispensó la segunda votación.",
-        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/01866PL20191210.pdf#page=17"
+        "detalle": "El Pleno aprobó el texto en primera votación por 80 votos a favor, 11 en contra y 12 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0186620190723.pdf#page=2",
+        "votos": {
+          "favor": 80,
+          "contra": 11,
+          "abstencion": 12
+        }
+      },
+      {
+        "fecha": "2019-07-23",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 81 votos a favor, 11 en contra y 12 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0186620190723.pdf#page=2",
+        "votos": {
+          "favor": 81,
+          "contra": 11,
+          "abstencion": 12
+        }
+      },
+      {
+        "fecha": "2019-08-27",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30997"
       }
     ]
   },
   "ley-31012": {
-    "proyecto": "03860/2018-CR",
+    "proyecto": "03846/2018-CR",
     "acumulados": [
+      "03860/2018-CR",
+      "03912/2018-CR",
       "04027/2018-CR",
-      "04351/2018-CR",
       "04121/2018-CR",
-      "03912/2018-CR"
+      "04351/2018-CR"
     ],
-    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/03860",
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/03846",
     "seguimientos": [
       {
-        "fecha": "2020-03-28",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "Ley 31012. El expediente registra como agrupados 03860, 04027, 04351, 04121 y 03912. El seguimiento de cada proyecto identifica, respectivamente, propuestas sobre responsabilidad policial y agravantes; protección de la labor policial; protección del accionar policial; arraigo de policías y militares; y límites a la detención de personal policial y militar. El portal también incluye 03846 en un acuerdo de exoneración, y una relación temática lo atribuye a la ley, pero el seguimiento del expediente no lo incluye en la lista de proyectos agrupados. Se deja ese vínculo como una discrepancia de fuente."
+        "fecha": "2019-07-24",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el texto por 17 votos a favor, 3 en contra y 1 abstención.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVCP0384620190724.-.pdf#page=2",
+        "votos": {
+          "favor": 17,
+          "contra": 3,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2019-07-24",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "La Comisión Permanente aprobó el texto en primera votación y lo dispensó de segunda votación.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/03860"
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN POR LA JUNTA DE PORTAVOCES",
+        "detalle": "La Junta de Portavoces exoneró el texto de la segunda votación.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Acuerdos/Junta_Portavoces/AJP0384620190724.pdf"
+      },
+      {
+        "fecha": "2020-03-28",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31012"
       }
     ]
   },
   "ley-31040": {
     "proyecto": "00731/2016-CR",
-    "acumulados": [],
+    "acumulados": [
+      "01105/2016-DP",
+      "01133/2016-CR",
+      "01139/2016-CR",
+      "01165/2016-CR",
+      "01173/2016-CR",
+      "04861/2020-CR",
+      "04920/2020-CR",
+      "05222/2020-CR",
+      "05223/2020-CR",
+      "05231/2020-CR",
+      "05237/2020-CR",
+      "05239/2020-CR",
+      "05256/2020-CR",
+      "05260/2020-CR",
+      "05281/2020-CR",
+      "05282/2020-CR",
+      "05288/2020-MP",
+      "05303/2020-CR",
+      "05308/2020-CR",
+      "05318/2020-CR",
+      "05336/2020-DP",
+      "05346/2020-CR",
+      "05362/2020-CR"
+    ],
     "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00731",
     "seguimientos": [
       {
-        "fecha": "2020-08-29",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "Ley 31040. El expediente identifica el Proyecto 00731, cuya sumilla trata la concertación de precios y conductas anticompetitivas. Registra solicitudes de adhesión a 01105, 01133, 01139, 01165 y 01173. El mismo expediente enumera además iniciativas de 2020, pero no permite determinar cuáles quedaron formalmente acumuladas al texto de insistencia. No se atribuyen esos sufijos a la ley sin esa confirmación."
+        "fecha": "2020-06-04",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 94 votos a favor, 0 en contra y 33 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VN00731-20200604.pdf#page=1",
+        "votos": {
+          "favor": 94,
+          "contra": 0,
+          "abstencion": 33
+        }
+      },
+      {
+        "fecha": "2020-06-04",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 103 votos a favor, 20 en contra y 4 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNESV00731-20200604.pdf#page=1",
+        "votos": {
+          "favor": 103,
+          "contra": 20,
+          "abstencion": 4
+        }
       },
       {
         "fecha": "2020-08-21",
-        "estado": "INSISTENCIA APROBADA",
-        "detalle": "El Congreso registra una votación nominal de insistencia en el texto sustitutorio observado.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00731"
+        "estado": "INSISTENCIA APROBADA EN EL PLENO",
+        "detalle": "El Congreso registra una votación nominal de insistencia en el texto sustitutorio observado. Votación: 107 votos a favor, 0 en contra y 18 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNITS00731-20200821.pdf#page=1",
+        "votos": {
+          "favor": 107,
+          "contra": 0,
+          "abstencion": 18
+        }
+      },
+      {
+        "fecha": "2020-08-29",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31040"
       }
     ]
   },
@@ -6120,34 +7546,72 @@
     "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/04415",
     "seguimientos": [
       {
-        "fecha": "2021-03-30",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "Ley 31146"
+        "fecha": "2021-02-18",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 93 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0248120210218.pdf#page=2",
+        "votos": {
+          "favor": 93,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2021-02-18",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "El Congreso registra la primera votación y la exoneración de segunda votación.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/04415"
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 87 votos a favor, 0 en contra y 1 abstención.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0248120210218.pdf#page=2",
+        "votos": {
+          "favor": 87,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2021-03-30",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31146"
       }
     ]
   },
   "ley-31166": {
     "proyecto": "01095/2016-CR",
-    "acumulados": [],
+    "acumulados": [
+      "02644/2017-CR",
+      "04576/2018-CR",
+      "04611/2018-CR",
+      "04929/2020-CR",
+      "05273/2020-CR"
+    ],
     "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01095",
     "seguimientos": [
       {
-        "fecha": "2021-04-14",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "Ley 31166. El expediente identifica 01095/2016-CR como ‘Ley que modifica el inciso 15) del artículo 3 de la Ley 30077, Ley de Crimen Organizado, y modifica el artículo 307-A del Código Penal’. También enumera los proyectos 02644/2017-CR (‘Ley que modifica el Código Procesal Penal promulgado por el Decreto Legislativo 957, respecto a la investigación a funcionarios del sistema de Justicia por crimen organizado’), 04576/2019-CR (‘Ley que modifica el artículo 3 de la Ley 30077, Ley contra el crimen organizado, incorporando los delitos aduaneros y contra los derechos intelectuales’), 04611/2019-CR (‘Ley que modifica el artículo 3 de la Ley 30077, Ley contra el crimen organizado’), 04929/2020-CR (‘Ley que modifica la Ley contra el crimen organizado’) y 05273/2020-CR (‘Ley que incorpora los delitos aduaneros y delitos contra los derechos intelectuales dentro de los alcances de la Ley 30077, Ley contra el crimen organizado’). El expediente no identifica cuáles de esos proyectos quedaron formalmente acumulados al texto aprobado. Se conservan fuera de acumulados.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/cendocbib/con5_uibd.nsf/CEAFD605354D264E052589BA007955AB/%24FILE/Reporte_Lavado_de_activos_y_crimen_organizado.pdf#page=5"
+        "fecha": "2021-03-11",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 87 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0109520210311.pdf#page=2",
+        "votos": {
+          "favor": 87,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2021-03-11",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "La ficha técnica del Congreso registra aprobación en el Pleno virtual.",
-        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Ficha_Tecnica_Espanol/31166-FTE.pdf#page=1"
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 92 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0109520210311.pdf#page=2",
+        "votos": {
+          "favor": 92,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2021-04-14",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31166",
+        "fuente": "https://www2.congreso.gob.pe/sicr/cendocbib/con5_uibd.nsf/CEAFD605354D264E052589BA007955AB/%24FILE/Reporte_Lavado_de_activos_y_crimen_organizado.pdf#page=5"
       }
     ]
   },
@@ -6158,24 +7622,42 @@
       "04933/2020-CR",
       "04953/2019-CR",
       "04998/2020-CR",
+      "05041/2020-CR",
       "05051/2020-CR",
       "05114/2020-CR",
       "05269/2020-CR",
-      "05389/2020-CR"
+      "05389/2020-CR",
+      "05526/2020-CR"
     ],
     "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05389",
     "seguimientos": [
       {
-        "fecha": "2021-04-28",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "Ley 31178. El expediente titula 01134/2016-CR: ‘Ley que propone sanción penal para los funcionarios y servidores públicos que cometan delitos de corrupción en el contexto de emergencia nacional por efecto de los desastres naturales producidos, modificando los artículos 384, 387 y 388 del Código Penal’. Los títulos de los ocho proyectos agrupados son: 03425/2018-CR, ‘Ley que modifica los artículos 376-A, 383, 384, 387, 388, 389, 393, 394, 395-A, 395-B, 397, 398-A, 399 Y 401 del código Penal, a fin de incorporar como agravante de los delitos cometidos por funcionarios públicos los actos ilícitos realizados en zonas declaradas en estado de emergencia o situación de emergencia’; 04933/2020-CR, ‘Ley que modifica diversos artículos del Código Penal sobre delitos cometidos dentro del periodo de declaratoria de emergencia por catástrofe o de graves circunstancias que afecten la vida de la nació conforme al numeral 1 del artículo 137 de la Constitución Política del Perú’; 04953/2020-CR, ‘Ley que modifica los artículos 384, 388 y 389 del Código Penal, estableciendo agravantes en delitos cometidos por funcionarios y/o servidores públicos, respecto a la ejecución de recursos asignados como consecuencia de la declaratoria de estado de emergencia’; 04998/2020-CR, ‘Ley que sanciona al funcionario o servidor publico que comete actos de Peculado en estado de emergencia decretado por el Presidente de la República’; 05051/2020-CR, ‘Ley que modifica los artículos 384; 387;389 y 399 del Código Penal y establece cadena perpetua para funcionarios o servidores públicos que cometan ilícitos penales en Estado de Emergencia, Pandemias, Fenómenos o Desastre Natural’; 05114/2020-CR, ‘Ley que modifica e incorpora en el Código Penal la inhabilitación perpetua e incrementa la penas ante delitos de corrupción durante emergencias sanitarias o ambientales’; 05269/2020-CR, ‘Ley que sanciona el uso indebido de los recursos destinados para la atención de la población durante la Declaratoria de Estado de Emergencia Nacional’; y 05389/2020-CR, ‘Ley que establece la cadena perpetua para delitos de corrupción de funcionarios y otros delitos cometidos contra la administración pública’. El expediente también lista 05041/2020-CR, ‘Ley que establece modalidades especiales al Delito de Traición a la Patria en periodos de Emergencia Sanitaria’, y 05526/2020-CR, ‘Ley que establece agravante para delitos contra la Administración Pública y crea modalidad delito de traición a la patria en Estado de Emergencia’. Los informes oficiales discrepan sobre cuál de estos dos fue acumulado. Se conservan fuera de acumulados por esa discrepancia.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05389"
+        "fecha": "2021-03-18",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 90 votos a favor, 1 en contra y 13 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV01134-20210318.pdf#page=1",
+        "votos": {
+          "favor": 90,
+          "contra": 1,
+          "abstencion": 13
+        }
       },
       {
         "fecha": "2021-03-18",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "El Pleno virtual aprobó el texto sustitutorio.",
-        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Ficha_Tecnica_Espanol/31178-FTE.pdf#page=1"
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 86 votos a favor, 3 en contra y 12 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/AVESV01134-20210318.pdf#page=1",
+        "votos": {
+          "favor": 86,
+          "contra": 3,
+          "abstencion": 12
+        }
+      },
+      {
+        "fecha": "2021-04-28",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31178",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05389"
       }
     ]
   },
@@ -6185,37 +7667,80 @@
     "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05180",
     "seguimientos": [
       {
+        "fecha": "2021-03-18",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 94 votos a favor, 0 en contra y 4 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0518020210318.pdf#page=2",
+        "votos": {
+          "favor": 94,
+          "contra": 0,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2021-03-18",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 95 votos a favor, 0 en contra y 4 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/AVES0518020210318.pdf#page=2",
+        "votos": {
+          "favor": 95,
+          "contra": 0,
+          "abstencion": 4
+        }
+      },
+      {
         "fecha": "2021-05-02",
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 31182. El informe de gestión de la Comisión de Salud identifica 05180/2020-CR, con la sumilla sobre plomo en pinturas y materiales de revestimiento, como la iniciativa publicada. No se atribuyen otros proyectos sin evidencia de acumulación.",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Informesgestion2011.nsf/Docpub/E05627AEB0247388052588D80075DF04/$FILE/Salud-Informe-Gestion-2020-2021.pdf#page=25"
-      },
-      {
-        "fecha": "2021-03-18",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "La ficha técnica del Congreso registra aprobación en el Pleno virtual.",
-        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Ficha_Tecnica_Espanol/31182-FTE.pdf#page=1"
       }
     ]
   },
   "ley-31204": {
-    "proyecto": "05994/2020-CR",
+    "proyecto": "01240/2016-CR",
     "acumulados": [
-      "01240/2016-CR"
+      "05994/2020-CR"
     ],
     "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01240",
     "seguimientos": [
+      {
+        "fecha": "2021-03-04",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 92 votos a favor, 2 en contra y 7 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0124020210304.pdf#page=2",
+        "votos": {
+          "favor": 92,
+          "contra": 2,
+          "abstencion": 7
+        }
+      },
+      {
+        "fecha": "2021-03-04",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 91 votos a favor, 4 en contra y 6 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0124020210304.pdf#page=2",
+        "votos": {
+          "favor": 91,
+          "contra": 4,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2021-05-14",
+        "estado": "INSISTENCIA APROBADA EN EL PLENO",
+        "detalle": "La ficha técnica del Congreso registra la aprobación del texto por insistencia. Votación: 103 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/IAV0124020210514.pdf#page=2",
+        "votos": {
+          "favor": 103,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
       {
         "fecha": "2021-05-29",
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 31204. El expediente registra 05994/2020-CR, ‘Ley General del Patrimonio Paleontológico de la Nación y de los Yacimientos Paleontológicos’, junto con 01240/2016-CR, ‘Ley de protección y preservación del patrimonio paleontológico de la nación’.",
         "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01240"
-      },
-      {
-        "fecha": "2021-05-14",
-        "estado": "INSISTENCIA APROBADA",
-        "detalle": "La ficha técnica del Congreso registra la aprobación del texto por insistencia.",
-        "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/31204-FTE.pdf#page=1"
       }
     ]
   },
@@ -6225,15 +7750,31 @@
     "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05289",
     "seguimientos": [
       {
-        "fecha": "2021-06-10",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "Ley 31212. El expediente identifica 05289/2020-CR, ‘Ley que propone modificar el artículo 196 del Código Procesal Penal, derogar el artículo 179 del Código de Procedimientos Penales, así como los artículos 239 y 240 del Código Procesal Penal de 1991’. No enumera otros proyectos bajo ese expediente. La ficha técnica atribuye la iniciativa al Ministerio Público.",
-        "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/31212-FTE.pdf#page=1"
+        "fecha": "2021-05-07",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 100 votos a favor, 1 en contra y 1 abstención.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0528920210507.pdf#page=2",
+        "votos": {
+          "favor": 100,
+          "contra": 1,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2021-05-07",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "El Pleno aprobó la iniciativa, según la ficha técnica del Congreso.",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 98 votos a favor, 1 en contra y 0 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0528920210507.pdf#page=2",
+        "votos": {
+          "favor": 98,
+          "contra": 1,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2021-06-10",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31212. El expediente identifica 05289/2020-CR, ‘Ley que propone modificar el artículo 196 del Código Procesal Penal, derogar el artículo 179 del Código de Procedimientos Penales, así como los artículos 239 y 240 del Código Procesal Penal de 1991’. No enumera otros proyectos bajo ese expediente. La ficha técnica atribuye la iniciativa al Ministerio Público.",
         "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/31212-FTE.pdf#page=1"
       }
     ]
@@ -6246,15 +7787,31 @@
     "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/07133",
     "seguimientos": [
       {
-        "fecha": "2021-07-24",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "Ley 31308. El expediente identifica 07133/2021-CR, ‘Ley que modifica los artículos 452 y 453 del Nuevo Código Procesal Penal para adecuarlo a la Ley 31118, Ley de Reforma Constitucional que elimina la Inmunidad Parlamentaria’, y 07607/2021-CR, ‘Ley que garantiza la imparcialidad de las salas penales especiales en los procesos penales especiales por razón de la función’. La ley publicada modifica los artículos 450, 452, 453 y 454 del Código Procesal Penal.",
-        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Ficha_Tecnica_Espanol/31308-FTE.pdf#page=1"
+        "fecha": "2021-06-17",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 96 votos a favor, 1 en contra y 7 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV07133-20210617.pdf#page=2",
+        "votos": {
+          "favor": 96,
+          "contra": 1,
+          "abstencion": 7
+        }
       },
       {
         "fecha": "2021-06-17",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "Aprobación en el Pleno virtual, según la ficha técnica del Congreso.",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 94 votos a favor, 1 en contra y 7 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/AVESV07133-20210617.pdf#page=2",
+        "votos": {
+          "favor": 94,
+          "contra": 1,
+          "abstencion": 7
+        }
+      },
+      {
+        "fecha": "2021-07-24",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31308. El expediente identifica 07133/2021-CR, ‘Ley que modifica los artículos 452 y 453 del Nuevo Código Procesal Penal para adecuarlo a la Ley 31118, Ley de Reforma Constitucional que elimina la Inmunidad Parlamentaria’, y 07607/2021-CR, ‘Ley que garantiza la imparcialidad de las salas penales especiales en los procesos penales especiales por razón de la función’. La ley publicada modifica los artículos 450, 452, 453 y 454 del Código Procesal Penal.",
         "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Ficha_Tecnica_Espanol/31308-FTE.pdf#page=1"
       }
     ]
@@ -6265,16 +7822,32 @@
     "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/B8A7D82F30BFAF7305256F260056634D/3AEB103E03F74AA70525809F007C360E",
     "seguimientos": [
       {
+        "fecha": "2021-07-02",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 91 votos a favor, 7 en contra y 2 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0085020210702.pdf#page=2",
+        "votos": {
+          "favor": 91,
+          "contra": 7,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2021-07-02",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 92 votos a favor, 7 en contra y 2 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0085020210702.pdf#page=2",
+        "votos": {
+          "favor": 92,
+          "contra": 7,
+          "abstencion": 2
+        }
+      },
+      {
         "fecha": "2021-07-24",
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 31309. La ficha técnica identifica la norma de modernización y fortalecimiento de los servicios de SUNARP y sus modificaciones al Código Civil.",
         "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Ficha_Tecnica_Espanol/31309-FTE.pdf#page=1"
-      },
-      {
-        "fecha": "2021-07-02",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "El expediente registra la aprobación en primera votación y la dispensa de segunda votación.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/B8A7D82F30BFAF7305256F260056634D/3AEB103E03F74AA70525809F007C360E"
       }
     ]
   },
@@ -6284,15 +7857,31 @@
     "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/06532",
     "seguimientos": [
       {
-        "fecha": "2021-07-25",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "Ley 31312"
+        "fecha": "2021-07-15",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 100 votos a favor, 0 en contra y 4 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0653220210715.pdf#page=2",
+        "votos": {
+          "favor": 100,
+          "contra": 0,
+          "abstencion": 4
+        }
       },
       {
         "fecha": "2021-07-15",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "El Congreso registra la primera votación y la exoneración de segunda votación.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/06532"
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 98 votos a favor, 1 en contra y 4 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0653220210715.pdf#page=2",
+        "votos": {
+          "favor": 98,
+          "contra": 1,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2021-07-25",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31312"
       }
     ]
   },
@@ -6304,27 +7893,9 @@
     "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/04912",
     "seguimientos": [
       {
-        "fecha": "2021-08-07",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "Ley 31333",
-        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31333-LEY.pdf"
-      },
-      {
-        "fecha": "2021-07-14",
-        "estado": "AUTÓGRAFA",
-        "detalle": "Remitida al Poder Ejecutivo"
-      },
-      {
-        "fecha": "2021-07-09",
-        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
-        "detalle": "Exoneración de segunda votación",
-        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0491220210709.pdf"
-      },
-      {
-        "fecha": "2021-07-09",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "Primera votación",
-        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0491220210709.pdf"
+        "fecha": "2020-03-26",
+        "estado": "PRESENTADO",
+        "detalle": "Proyecto 04912/2020-CR"
       },
       {
         "fecha": "2020-06-16",
@@ -6332,9 +7903,37 @@
         "detalle": "Comisión de Justicia y Derechos Humanos"
       },
       {
-        "fecha": "2020-03-26",
-        "estado": "PRESENTADO",
-        "detalle": "Proyecto 04912/2019-CR"
+        "fecha": "2021-07-09",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 85 votos a favor, 0 en contra y 3 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0491220210709.pdf#page=2",
+        "votos": {
+          "favor": 85,
+          "contra": 0,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2021-07-09",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 86 votos a favor, 0 en contra y 1 abstención.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0491220210709.pdf#page=2",
+        "votos": {
+          "favor": 86,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2021-07-14",
+        "estado": "AUTÓGRAFA",
+        "detalle": "Remitida al Poder Ejecutivo"
+      },
+      {
+        "fecha": "2021-08-07",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31333",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31333-LEY.pdf"
       }
     ]
   },
@@ -6346,10 +7945,31 @@
     "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/CLProLey2016.nsf/641842f7e5d631bd052578e20058a231/0f03fe50e15a868e052580c000526bbb",
     "seguimientos": [
       {
-        "fecha": "2021-08-11",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "Ley 31338",
-        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Ficha_Tecnica_Espanol/31338-FTE.pdf"
+        "fecha": "2018-12-05",
+        "estado": "CON DICTAMEN",
+        "detalle": "Comisión de Justicia y Derechos Humanos"
+      },
+      {
+        "fecha": "2021-07-16",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 95 votos a favor, 0 en contra y 4 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0093720210716.pdf#page=2",
+        "votos": {
+          "favor": 95,
+          "contra": 0,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2021-07-16",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 91 votos a favor, 0 en contra y 4 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0093720210716.pdf#page=2",
+        "votos": {
+          "favor": 91,
+          "contra": 0,
+          "abstencion": 4
+        }
       },
       {
         "fecha": "2021-07-19",
@@ -6357,21 +7977,10 @@
         "detalle": "Sobre 430 remitido al Poder Ejecutivo"
       },
       {
-        "fecha": "2021-07-16",
-        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
-        "detalle": "Dispensa de segunda votación por el Pleno",
-        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM4Nzkz/pdf#page=69"
-      },
-      {
-        "fecha": "2021-07-16",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "Primera votación del texto sustitutorio de la Comisión de Justicia y Derechos Humanos",
-        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM4Nzkz/pdf#page=69"
-      },
-      {
-        "fecha": "2018-12-05",
-        "estado": "CON DICTAMEN",
-        "detalle": "Comisión de Justicia y Derechos Humanos"
+        "fecha": "2021-08-11",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31338",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Ficha_Tecnica_Espanol/31338-FTE.pdf"
       }
     ]
   },
