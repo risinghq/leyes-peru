@@ -439,15 +439,35 @@ class CodigosTest(unittest.TestCase):
                 self.assertEqual(resultado.stdout.count("7. Suspensión o cancelación"), 1)
                 self.assertEqual("9. Incapacidad definitiva" in resultado.stdout, fecha == "2013-01-19")
 
-    def test_el_articulo_279_no_superpone_los_textos_en_disputa(self):
-        norma = ("--norma", "pe-codigo-penal-dl-635")
-        resultado = consulta("ver", "279", *norma, "--fecha", "2016-07-06")
-        posterior = consulta("historial", "279-C", *norma)
+    def test_una_ley_diferida_no_reemplaza_el_texto_de_otra_publicada_despues(self):
+        casos = (
+            ("pe-codigo-penal-dl-635", "279", "2016-07-06", "ley-30299", "decreto-legislativo-1237"),
+            ("pe-codigo-penal-dl-635", "296", "2007-11-20", "ley-29037", "decreto-legislativo-982"),
+        )
+        for norma, articulo, dia, diferida, posterior in casos:
+            with self.subTest(articulo=articulo):
+                historial = consulta("historial", articulo, "--norma", norma)
+                resultado = consulta("ver", articulo, "--norma", norma, "--fecha", dia)
+
+                self.assertIn(f"\t{posterior}\t", historial.stdout)
+                self.assertNotIn(f"\t{diferida}\t", historial.stdout)
+                self.assertIn(f"antes de que {diferida} entrara en vigor", resultado.stderr)
+
+    def test_una_ley_diferida_rige_en_los_numerales_que_nadie_reescribio(self):
+        norma = ("--norma", "pe-codigo-procesal-penal-dl-957")
+        resultado = consulta("ver", "230", *norma, "--fecha", "2014-07-01")
+        articulo_nuevo = consulta("historial", "279-C", "--norma", "pe-codigo-penal-dl-635")
+
+        self.assertIn("6. La interceptación no puede durar más de sesenta", resultado.stdout)
+        self.assertEqual(resultado.stdout.count("4. Los concesionarios de servicios públicos"), 1)
+        self.assertIn("2016-07-06\tley-30299\t", articulo_nuevo.stdout)
+
+    def test_el_articulo_sin_fecha_de_inicio_no_figura_en_el_texto_original(self):
+        resultado = consulta("ver", "29-A", "--norma", "pe-codigo-penal-dl-635", "--fecha", "2000-01-01")
 
         self.assertEqual(resultado.returncode, 0, resultado.stderr)
-        self.assertIn("no se valida la versión mostrada para el intervalo del 6 de julio al 29 de octubre de 2016", resultado.stderr)
-        self.assertEqual(resultado.stdout.count("El que, sin estar debidamente autorizado, fabrica"), 1)
-        self.assertIn("2016-07-06\tley-30299\t", posterior.stdout)
+        self.assertIn("incorporado por ley-29499, sin fecha de vigencia establecida", resultado.stdout)
+        self.assertNotIn("se cumplirá de la siguiente forma", resultado.stdout)
 
     def test_la_incorporacion_condicionada_queda_pendiente(self):
         norma = ("--norma", "pe-codigo-penal-dl-635")

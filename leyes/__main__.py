@@ -122,8 +122,9 @@ def revision(args):
     if args.norma:
         yield normas.cola(args.norma).removesuffix("\n")
         return
+    yield "\t".join(("norma", *normas.ESTADOS_DE_REVISION))
     for clave in compilacion.instrumentos():
-        yield f"{clave}\t{len(compilacion.lectura(clave).pendientes)}"
+        yield "\t".join((clave, *map(str, normas.cuenta_de_revision(clave))))
 
 
 def construir(args):

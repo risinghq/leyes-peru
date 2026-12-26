@@ -50,6 +50,11 @@ def ver(norma, unidad, dia):
     if texto is None:
         primera = registro["versiones"][0]
         return f'{registro["titulo"]} incorporado desde {primera["desde"]} por {primera["actos"][-1]}.\n'
+        if acto := registro.get("incorporacion_pendiente"):
+            return (
+                f'{registro["titulo"]} incorporado por {acto}, sin fecha de vigencia establecida. '
+                f'Primer texto fechado: {primera["desde"]}, por {primera["actos"][-1]}.\n'
+            )
     return texto
 
 
@@ -83,7 +88,7 @@ def historial(norma, unidad):
         estado = [entrada["estado"]] if "estado" in entrada else []
         yield entrada["desde"], ", ".join(entrada["actos"]), entrada["fuente"], *estado
     if acto := registro.get("incorporacion_pendiente"):
-        yield "vigencia pendiente", acto, compilacion.fuente_del_acto(acto, norma)
+        yield "incorporación sin fecha" if registro["versiones"] else "vigencia pendiente", acto, compilacion.fuente_del_acto(acto, norma)
 
 
 def menciones(unidad):

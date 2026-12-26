@@ -40,7 +40,7 @@ def concordancia(clave):
 
 
 def instrumentos():
-    yield "norma", "estado", "desde", "articulos", "unidades", "versiones", "actos", "pendientes", "coincidencia"
+    yield "norma", "estado", "desde", "articulos", "unidades", "versiones", "actos", *normas.ESTADOS_DE_REVISION, "coincidencia"
     for clave, registro in compilacion.instrumentos().items():
         norma = compilacion.lectura(clave)
         numerados = {str(numero) for numero in range(1, registro["articulos"] + 1)}
@@ -53,7 +53,7 @@ def instrumentos():
             len(norma.unidades),
             sum(len(spij.versiones(unidad)) for unidad in norma.unidades),
             len(actos_de(clave)),
-            len(norma.pendientes),
+            *normas.cuenta_de_revision(clave),
             concordancia(clave),
         )
 

@@ -8,6 +8,16 @@ from leyes import gramatica as g
 SIN_FECHAR = "sin-fechar"
 ARTICULO_AGREGADO = re.compile(r"\d+-[A-ZÑ]")
 
+# Un título sustituido entero suprime los artículos que el texto nuevo no repite.
+BLOQUE_SUSTITUIDO = "sustituido"
+
+# Estados de una anotación que la lectura no pudo aplicar sin más.
+POR_REVISAR = "por revisar"
+SIN_FECHA = "sin fecha"
+POR_REGLAMENTAR = "por reglamentar"
+SIN_EFECTO = "sin efecto"
+ESTADO_DE_LA_ACCION = {"sin-fecha": SIN_FECHA, "sin-efecto": SIN_EFECTO}
+
 
 @dataclass
 class Parrafo:
@@ -51,6 +61,7 @@ class Pendiente:
     linea: str
     motivo: str
     anotacion: str
+    estado: str = POR_REVISAR
 
 
 @dataclass
@@ -84,6 +95,7 @@ class Cambio:
     linea: str
     verbo: str
     acto: g.Acto
+    anotacion: str = ""
 
 
 @dataclass
@@ -92,6 +104,10 @@ class Norma:
     pendientes: list
     anotaciones: int
     cambios: list
+
+    @property
+    def por_revisar(self):
+        return [pendiente for pendiente in self.pendientes if pendiente.estado == POR_REVISAR]
 
 
 class Lector:
@@ -270,7 +286,7 @@ class Lector:
         self.cerrar_bloque(nivel, espera.linea, espera.acto)
         self.abrir_cita(espera.acto, "bloque")
 
-    def cerrar_bloque(self, nivel, linea, acto, verbo="sustituido"):
+    def cerrar_bloque(self, nivel, linea, acto, verbo=BLOQUE_SUSTITUIDO):
         ruta = tuple(self.ruta_de_nivel(nivel).items())
         for unidad in self.unidades.values():
             if unidad.ruta[: len(ruta)] != ruta:
@@ -430,10 +446,13 @@ class Lector:
 
     def derogacion_registrada(self, unidad, version):
         return any(
-            cambio.unidad == unidad.id and cambio.verbo == "derogad" and cambio.acto.desde == version["desde"]
-            and self.actos.get(cambio.acto.id, {}).get("clase") == "derogación"
+            cambio.unidad == unidad.id and cambio.acto.desde == version["desde"]
+            and (cambio.verbo == BLOQUE_SUSTITUIDO or self.deroga(cambio))
             for cambio in self.cambios
         )
+
+    def deroga(self, cambio):
+        return cambio.verbo == "derogad" and self.actos.get(cambio.acto.id, {}).get("clase") == "derogación"
 
     def descartar_sin_fecha(self, linea):
         if self.actual is None:
@@ -448,9 +467,9 @@ class Lector:
         self.total_citas += 1
         self.citas.append(Cita(self.total_citas, acto, ambito))
 
-    def pendiente(self, linea, motivo, anotacion):
+    def pendiente(self, linea, motivo, anotacion, estado=POR_REVISAR):
         unidad = self.actual.id if self.actual else "encabezado"
-        self.pendientes.append(Pendiente(unidad, linea, motivo, anotacion[:500]))
+        self.pendientes.append(Pendiente(unidad, linea, motivo, anotacion[:500], estado))
 
     def origen(self):
         for cita in reversed(self.citas):
@@ -562,7 +581,7 @@ class Lector:
         self.cerrar_bloque(g.NIVEL.match(texto), numero, acto)
         self.actual = Unidad("bloque", "nivel", numero)
         self.abrir_cita(acto, "bloque")
-        self.cambios.append(Cambio("bloque", numero, "sustituido", acto))
+        self.cambios.append(Cambio("bloque", numero, BLOQUE_SUSTITUIDO, acto))
 
     def anotar(self, numero, marca, texto, acto):
         if self.actual is not None:
@@ -572,9 +591,9 @@ class Lector:
                 self.fechar_reubicacion(numero, acto)
             resolucion = self.resoluciones.pop((self.actual.id, texto), None)
             if resolucion:
-                if resolucion["accion"] != "omitir-cita":
+                if resolucion["accion"] != "sin-efecto":
                     raise ValueError(f"acción inválida para una mención: {resolucion['unidad']}")
-                self.pendiente(numero, resolucion["motivo"], texto)
+                self.pendiente(numero, resolucion["motivo"], texto, SIN_EFECTO)
                 return
         if acto and g.ANUNCIA_TEXTO.search(texto):
             self.anuncio = Espera(acto, "unidad", marca, texto, numero, True)
@@ -613,9 +632,11 @@ class Lector:
         if not acto.fechado and g.VIGENCIA_POR_DECRETO.search(texto):
             espera = Espera(acto, "vigencia-pendiente", marca, texto, numero, False)
             if incorpora and ambito == "unidad" and not anuncia:
-                self.aplazar_incorporacion(espera, verbo)
+                self.aplazar_incorporacion(espera)
+                self.pendiente(numero, "vigencia pendiente de la publicación del reglamento", texto, POR_REGLAMENTAR)
+                self.cambios.append(Cambio(self.actual.id, numero, verbo, acto))
             else:
-                self.pendiente(numero, "vigencia pendiente de la publicación del decreto supremo", texto)
+                self.pendiente(numero, "vigencia pendiente de la publicación del decreto supremo", texto, POR_REGLAMENTAR)
                 self.espera = espera
             return
         if not acto.fechado:
@@ -625,7 +646,7 @@ class Lector:
             if nivel and tuple(self.ruta_de_nivel(nivel).items()) == tuple(self.ruta.items()):
                 self.cerrar_bloque(nivel, numero, acto, verbo)
                 return
-        self.cambios.append(Cambio(self.actual.id, numero, verbo, acto))
+        self.cambios.append(Cambio(self.actual.id, numero, verbo, acto, texto))
         if numero in self.reincorporaciones_leidas:
             return
         espera = Espera(acto, ambito, marca, texto, numero, not (incorpora or restituye))
@@ -646,7 +667,7 @@ class Lector:
         else:
             self.espera = replace(espera, anunciado=False)
 
-    def aplazar_incorporacion(self, espera, verbo):
+    def aplazar_incorporacion(self, espera):
         unidad = self.actual
         texto = unidad.parrafos[-1] if unidad.parrafos else None
         if not texto or not texto.cita or espera.marca not in texto.marcas:
@@ -654,8 +675,6 @@ class Lector:
 
         unidad.parrafos[:] = [p for p in unidad.parrafos if p.cita != texto.cita]
         unidad.incorporacion_pendiente = espera.acto.id
-        self.pendiente(espera.linea, "vigencia pendiente de la publicación del reglamento", espera.anotacion)
-        self.cambios.append(Cambio(unidad.id, espera.linea, verbo, espera.acto))
 
     def incorporar_bloque(self, espera, encabezado):
         nivel = g.NIVEL.match(encabezado.upper())
@@ -674,13 +693,8 @@ class Lector:
             self.pendiente(espera.linea, "incorporación de un bloque sin delimitar", espera.anotacion)
 
     def aplicar_resolucion(self, resolucion, espera):
-        if resolucion["accion"] == "omitir-cita":
-            self.pendientes[:] = [
-                pendiente for pendiente in self.pendientes
-                if (pendiente.unidad, pendiente.linea) != (self.actual.id, espera.linea)
-            ]
-            self.pendiente(espera.linea, resolucion["motivo"], espera.anotacion)
-            self.espera = replace(espera, ambito="vigencia-pendiente")
+        if resolucion["accion"] in ESTADO_DE_LA_ACCION:
+            self.dejar_sin_aplicar(resolucion, espera)
             return
         if resolucion["accion"] not in {"cerrar", "sustituir"}:
             raise ValueError(f"acción de revisión desconocida: {resolucion['accion']}")
@@ -694,11 +708,24 @@ class Lector:
         if resolucion["accion"] == "sustituir":
             self.espera = replace(espera, sustituye=False)
 
+    def dejar_sin_aplicar(self, resolucion, espera):
+        self.pendientes[:] = [
+            pendiente for pendiente in self.pendientes
+            if (pendiente.unidad, pendiente.linea) != (self.actual.id, espera.linea)
+        ]
+        self.pendiente(espera.linea, resolucion["motivo"], espera.anotacion, ESTADO_DE_LA_ACCION[resolucion["accion"]])
+        if g.ANUNCIA_TEXTO.search(espera.anotacion):
+            self.espera = replace(espera, ambito="vigencia-pendiente")
+        elif resolucion["accion"] == "sin-fecha":
+            self.aplazar_incorporacion(espera)
+
     def vivos(self):
         return [p for p in self.actual.parrafos if p.hasta is None]
 
     def tramo(self, espera, etiqueta):
         vivos = self.vivos()
+        if not vivos and self.actual.incorporacion_pendiente and espera.ambito == "unidad":
+            return [], None
         if not vivos:
             return [], "no queda texto vigente que cambiar"
         if espera.ambito in {"unidad", "bloque"}:
@@ -725,11 +752,43 @@ class Lector:
         tramo, motivo = self.tramo(espera, etiqueta)
         if motivo:
             self.pendiente(espera.linea, motivo, espera.anotacion)
-        if any(parrafo.desde > dia for parrafo in tramo):
+        diferidos = {parrafo.acto for parrafo in tramo if parrafo.desde > dia}
+        if diferidos and not self.desplazar(diferidos, tramo, espera):
             self.pendiente(espera.linea, "cambio anterior al texto que sustituye", espera.anotacion)
             return
         for parrafo in tramo:
             parrafo.hasta, parrafo.acto_fin = dia, espera.acto.id
+
+    def desplazar(self, diferidos, tramo, espera):
+        """Retira el texto de una norma publicada antes y diferida que otra posterior reescribió.
+
+        Rige la norma de publicación posterior, aunque la anterior entre en vigor después:
+        su texto nunca llega a regir. Devuelve False si el orden no se puede establecer.
+        """
+        nuevo, unidad = espera.acto, self.actual
+        cambios = {cambio.acto.id: cambio for cambio in self.cambios if cambio.unidad == unidad.id}
+        if any(clave not in cambios or cambios[clave].acto.publicacion >= nuevo.publicacion for clave in diferidos):
+            return False
+        retirados = [p for p in tramo if p.acto in diferidos]
+        citas = {p.cita for p in retirados}
+        if any(p.cita in citas and p not in retirados for p in self.vivos()):
+            return False
+
+        self.reabrir_sustituidos(retirados[0], diferidos, nuevo)
+        unidad.parrafos[:] = [p for p in unidad.parrafos if p not in retirados]
+        tramo[:] = [p for p in tramo if p not in retirados]
+        for clave in sorted(diferidos):
+            motivo = f"{nuevo.id}, de publicación posterior, reescribió este texto antes de que {clave} entrara en vigor"
+            self.pendiente(cambios[clave].linea, motivo, cambios[clave].anotacion, SIN_EFECTO)
+        return True
+
+    def reabrir_sustituidos(self, primero, diferidos, nuevo):
+        """Prolonga hasta la norma nueva el texto que precede al retirado y que este había cerrado."""
+        anteriores = self.actual.parrafos[:self.actual.parrafos.index(primero)]
+        for parrafo in reversed(anteriores):
+            if parrafo.acto_fin not in diferidos:
+                return
+            parrafo.hasta, parrafo.acto_fin = nuevo.desde, nuevo.id
 
     def fechar(self, espera, detalle):
         vivos = self.vivos()

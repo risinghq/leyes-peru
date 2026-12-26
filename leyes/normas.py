@@ -1,4 +1,5 @@
 import re
+from collections import Counter
 from datetime import date
 from functools import cache
 
@@ -7,7 +8,8 @@ from leyes.compilacion import CONSTITUCION
 from leyes.corpus import ROOT, exigir_https, leer_json
 
 IDENTIFICADOR = re.compile(r"[a-z0-9-]+")
-CAMPOS_DE_REVISION = ("unidad", "linea", "motivo", "anotacion")
+ESTADOS_DE_REVISION = (spij.POR_REVISAR, spij.SIN_FECHA, spij.POR_REGLAMENTAR, spij.SIN_EFECTO)
+CAMPOS_DE_REVISION = ("unidad", "estado", "linea", "motivo", "anotacion")
 
 
 def compilaciones():
@@ -54,7 +56,7 @@ def historia(clave, identificador):
         entrada = {"desde": version["desde"], "actos": version["actos"], "sumilla": version["sumilla"], "texto": version["texto"]}
         if not version["texto"]:
             entrada["estado"] = "derogado"
-        elif posicion == 0 and version["desde"] > compilacion.instrumento(clave)["desde"]:
+        elif posicion == 0 and not hallada.incorporacion_pendiente and version["desde"] > compilacion.instrumento(clave)["desde"]:
             entrada["estado"] = "incorporado"
         evidencia = compilacion.evidencia(norma, hallada, version)
         entradas.append(entrada | compilacion.procedencia(version["actos"][-1], clave, evidencia) | {"evidencia": evidencia})
@@ -82,13 +84,18 @@ def avisos(clave, identificador, dia):
         yield f'La captura llega al {registro["corte"]}. No recoge cambios posteriores.'
     for pendiente in compilacion.lectura(clave).pendientes:
         if pendiente.unidad == identificador:
-            yield f"Anotación por revisar en {pendiente.linea}: {pendiente.motivo}. «{pendiente.anotacion}»"
+            yield f"Anotación {pendiente.estado} en {pendiente.linea}: {pendiente.motivo.rstrip('.')}. «{pendiente.anotacion}»"
+
+
+def cuenta_de_revision(clave):
+    cuentas = Counter(pendiente.estado for pendiente in compilacion.lectura(clave).pendientes)
+    return [cuentas[estado] for estado in ESTADOS_DE_REVISION]
 
 
 def cola(clave):
     filas = ["\t".join(CAMPOS_DE_REVISION)]
     for pendiente in compilacion.lectura(clave).pendientes:
-        campos = (pendiente.unidad, pendiente.linea, pendiente.motivo, pendiente.anotacion)
+        campos = (getattr(pendiente, campo) for campo in CAMPOS_DE_REVISION)
         filas.append("\t".join(" ".join(campo.split()) for campo in campos))
     return "\n".join(filas) + "\n"
 
@@ -155,7 +162,7 @@ def revisar_codigo(clave):
     ausentes = [str(numero) for numero in range(1, registro["articulos"] + 1) if str(numero) not in articulos]
     if ausentes:
         raise ValueError(f"artículos ausentes de {clave}: {ausentes[:5]}")
-    if registro["estado"] == "verificado" and compilacion.lectura(clave).pendientes:
+    if registro["estado"] == "verificado" and compilacion.lectura(clave).por_revisar:
         raise ValueError(f"{clave} figura como verificado y conserva anotaciones sin resolver")
 
     for ruta, contenido in derivados(clave).items():

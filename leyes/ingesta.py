@@ -119,9 +119,9 @@ def comparar_pendientes(anterior, reciente):
         for norma in (anterior, reciente)
     )
     for clave in nuevas.keys() - viejas.keys():
-        yield nuevas[clave].unidad, "", f"anotación por revisar en {nuevas[clave].linea}: {nuevas[clave].motivo}"
+        yield nuevas[clave].unidad, "", f"anotación {nuevas[clave].estado} en {nuevas[clave].linea}: {nuevas[clave].motivo}"
     for clave in viejas.keys() - nuevas.keys():
-        yield viejas[clave].unidad, "", f"anotación por revisar que desaparece: {viejas[clave].motivo}"
+        yield viejas[clave].unidad, "", f"anotación {viejas[clave].estado} que desaparece: {viejas[clave].motivo}"
 
 
 def comparar(anterior, reciente):
@@ -151,10 +151,10 @@ def examinar(captura, contenido):
 
 def exigir_sin_pendientes(clave, norma):
     registro = compilacion.instrumento(clave)
-    if registro["estado"] == "verificado" and norma.pendientes:
+    if registro["estado"] == "verificado" and norma.por_revisar:
         raise ValueError(
             f"{registro['titulo']} figura como texto verificado y no admite anotaciones sin resolver: "
-            f"registre la resolución de {norma.pendientes[0].unidad} en revision/{clave}.json"
+            f"registre la resolución de {norma.por_revisar[0].unidad} en revision/{clave}.json"
         )
 
 
