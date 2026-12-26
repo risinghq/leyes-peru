@@ -16,7 +16,7 @@
         "pdf_sha256": "b55f61d5c83742c175cff07bda2e368f10d4c63acd8009690da658b9fd04ed0d"
       },
       "sha256": "cdcd213d78b00b9384262001c2fe61f64305925a4554c66d3b38fe92870f1dab",
-      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py. Includes the promulgation decree and the code with amendment notes."
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --edicion civil. Includes the promulgation decree and the code with amendment notes."
     },
     {
       "id": "pe-codigo-penal-dl-635",
@@ -49,6 +49,118 @@
       },
       "sha256": "73c59cc5d21ee2401b779f8524f8637cac20d924713a2c0d19cca33df70ddbb5",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --edicion procesal-penal. Includes the promulgation decree and the code with amendment notes."
+    },
+    {
+      "id": "pe-codigo-procesal-constitucional-ley-31307",
+      "title": "Nuevo Código Procesal Constitucional",
+      "instrument": "Ley N.° 31307",
+      "location": "ediciones/fundacionales/pe-codigo-procesal-constitucional-ley-31307.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=7",
+        "format": "application/pdf",
+        "cover_date": "2024-11-05",
+        "text_cutoff_date": "2024-11-05",
+        "pdf_sha256": "24b20c62eb52b116ba30a307fb6ceb3a106bd4aa9539cda72c0e312b0b0a0bb8"
+      },
+      "sha256": "1badf534907414ac7087af8be6e8957a8b85b8564fe80bb0c9616ba3d806f4f3",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 24. Retains amendment notes."
+    },
+    {
+      "id": "pe-codigo-procesal-civil-dl-768",
+      "title": "Código Procesal Civil",
+      "instrument": "Decreto Legislativo N.° 768; TUO aprobado por Resolución Ministerial N.° 010-93-JUS",
+      "location": "ediciones/fundacionales/pe-codigo-procesal-civil-dl-768.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120007",
+        "format": "application/pdf",
+        "cover_date": "2025-06-07",
+        "text_cutoff_date": "2025-06-07",
+        "pdf_sha256": "d7552e506c51e2ca3f48bc2221ae61d21e972c79e4fae387350955df29541e4e"
+      },
+      "sha256": "f51456d22d7dc522556646d48522f5e4a1108e33deddc90b4124512eaa4cd96d",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 98. Retains amendment notes."
+    },
+    {
+      "id": "pe-codigo-tributario-dl-816",
+      "title": "Código Tributario",
+      "instrument": "Decreto Legislativo N.° 816; TUO aprobado por Decreto Supremo N.° 133-2013-EF",
+      "location": "ediciones/fundacionales/pe-codigo-tributario-dl-816.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90009",
+        "format": "application/pdf",
+        "cover_date": "2026-06-25",
+        "text_cutoff_date": "2026-06-25",
+        "pdf_sha256": "63b982b8e89f23ff095d735f306e897954932e287c3046a352b90da38b9abd79"
+      },
+      "sha256": "376d132af43f4526f4980beb09550aea52c9c68c7f668ece54c1d19d5dbf5225",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 137. Retains amendment notes. The tables of infractions, from page 101, use the full width of the page."
+    },
+    {
+      "id": "pe-codigo-ninos-adolescentes-ley-27337",
+      "title": "Código de los Niños y Adolescentes",
+      "instrument": "Ley N.° 27337",
+      "location": "ediciones/fundacionales/pe-codigo-ninos-adolescentes-ley-27337.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=8",
+        "format": "application/pdf",
+        "cover_date": "2026-05-29",
+        "text_cutoff_date": "2026-05-29",
+        "pdf_sha256": "c2457a86ac611bbd0c246af26871488f137b37757f003e60d35315f3e5893a24"
+      },
+      "sha256": "0730a2a7bf7e3307140c8696a68ca0ac313304becc1d620a887eaac68b6c158a",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 26. Retains amendment notes."
+    },
+    {
+      "id": "pe-codigo-ejecucion-penal-dl-654",
+      "title": "Código de Ejecución Penal",
+      "instrument": "Decreto Legislativo N.° 654; TUO aprobado por Decreto Supremo N.° 003-2021-JUS",
+      "location": "ediciones/fundacionales/pe-codigo-ejecucion-penal-dl-654.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120039",
+        "format": "application/pdf",
+        "cover_date": "2026-07-02",
+        "text_cutoff_date": "2026-07-02",
+        "pdf_sha256": "3bbf3f3bad41008e838cf1de5b3be834a3951599f9ea2372249cff976266e3d9"
+      },
+      "sha256": "a016ef0749ef665e3fe387fddc99d9858abcfe9ca6894a87e9cd0800cdc18dee",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 25. Retains amendment notes."
+    },
+    {
+      "id": "pe-codigo-responsabilidad-penal-adolescentes-dl-1348",
+      "title": "Código de Responsabilidad Penal de Adolescentes",
+      "instrument": "Decreto Legislativo N.° 1348",
+      "location": "ediciones/fundacionales/pe-codigo-responsabilidad-penal-adolescentes-dl-1348.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=83",
+        "format": "application/pdf",
+        "cover_date": "2026-02-04",
+        "text_cutoff_date": "2026-02-04",
+        "pdf_sha256": "423725b49271427ad61086ce461d94f70e1138c31bf9b0b65f74cc23ac01de93"
+      },
+      "sha256": "baa6f7053c4c6ddacd8e06e2a60aaf9ab3b9f68bc009f9f4077e8c6f010213a5",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 43. Leaves out the regulation that starts on page 44. Retains amendment notes."
+    },
+    {
+      "id": "pe-codigo-consumidor-ley-29571",
+      "title": "Código de Protección y Defensa del Consumidor",
+      "instrument": "Ley N.° 29571",
+      "location": "ediciones/fundacionales/pe-codigo-consumidor-ley-29571.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=17",
+        "format": "application/pdf",
+        "cover_date": "2026-02-12",
+        "text_cutoff_date": "2026-02-12",
+        "pdf_sha256": "d6f6acd8274b6d54828bf00885f7d0076a83ad6961afbad228beaf1cab4aeb9b"
+      },
+      "sha256": "37a3595d7dddb77836e33418ea224de44521a1a71665094f1acbf5284e2c07e3",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 46. Retains amendment notes."
     },
     {
       "id": "pe-ley-27444-tuo",

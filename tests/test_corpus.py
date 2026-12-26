@@ -126,6 +126,25 @@ class CorpusTest(unittest.TestCase):
         self.assertNotIn("entrada en vigor sin fecha calculable", result.stdout)
         self.assertIn("La Ley 29499 remite el inicio a calendarios", result.stdout)
 
+    def test_la_ley_32153_renumera_los_anexos_de_la_demanda(self):
+        norma = ("--norma", "pe-codigo-procesal-constitucional-ley-31307")
+        before = consulta("ver", "101", *norma, "--fecha", "2024-11-05")
+        after = consulta("ver", "101", *norma, "--fecha", "2024-11-06")
+
+        self.assertEqual(before.returncode, 0, before.stderr)
+        self.assertEqual(after.returncode, 0, after.stderr)
+        self.assertEqual(before.stdout.count("A la demanda se acompañan"), 1)
+        self.assertIn("\n2) certificación de las firmas", before.stdout)
+        self.assertIn("\n4) certificación de las firmas", after.stdout)
+
+    def test_el_codigo_tributario_no_imprime_las_llamadas_de_sus_notas(self):
+        result = consulta("ver", "18", "--norma", "pe-codigo-tributario-dl-816", "--fecha", "2014-01-01")
+
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("*RESPONSABLES SOLIDARIOS*", result.stdout)
+        self.assertNotRegex(result.stdout, r"(?m)^\(\d+\)")
+        self.assertNotIn("publicado el 5 de febrero de 2004", result.stdout)
+
     def test_reforma_enlaza_los_articulos_y_la_evidencia_de_votacion(self):
         result = consulta("reforma", "ley-31988")
 

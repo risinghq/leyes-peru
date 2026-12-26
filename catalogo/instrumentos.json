@@ -500,6 +500,174 @@
       "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"]
     }
   },
+  "pe-codigo-procesal-constitucional-ley-31307": {
+    "titulo": "Nuevo Código Procesal Constitucional",
+    "estado": "en revisión",
+    "inventario": "7",
+    "desde": "2021-07-24",
+    "articulos": 124,
+    "capturas": [
+      {
+        "id": "H1288461",
+        "inicio": "TÍTULO PRELIMINAR",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:",
+        "correcciones": [
+          {
+            "linea": "H1288461:710",
+            "empieza": "EI afectado",
+            "leer": "El afectado",
+            "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31307-LEY.pdf#page=7",
+            "ubicacion": "Artículo 40"
+          },
+          {
+            "linea": "H1288461:1440",
+            "empieza": "A la demanda se acompañan, en su caso:",
+            "leer": "",
+            "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31307-LEY.pdf#page=12",
+            "ubicacion": "Artículo 101, duplicado en la captura"
+          },
+          {
+            "linea": "H1288461:1446",
+            "empieza": "2) certificación de las firmas correspondientes por el oficial mayor del Congreso si los actores son el 25% del número legal de congresistas;",
+            "leer": "",
+            "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31307-LEY.pdf#page=12",
+            "ubicacion": "Artículo 101, duplicado en la captura"
+          }
+        ]
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-codigo-procesal-constitucional-ley-31307",
+      "fecha": "2024-11-06",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)", "^POR TANTO:$[\\s\\S]*\\Z"]
+    }
+  },
+  "pe-codigo-procesal-civil-dl-768": {
+    "titulo": "Código Procesal Civil",
+    "estado": "en revisión",
+    "inventario": "120007",
+    "desde": "1993-07-28",
+    "articulos": 840,
+    "capturas": [
+      {
+        "id": "H682685",
+        "inicio": "TITULO PRELIMINAR",
+        "ocurrencia": 2,
+        "fin": "CUADRO DE MODIFICACIONES DEL TEXTO ÚNICO ORDENADO DEL"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-codigo-procesal-civil-dl-768",
+      "fecha": "2025-06-08",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"]
+    }
+  },
+  "pe-codigo-tributario-dl-816": {
+    "titulo": "Código Tributario",
+    "estado": "en revisión",
+    "inventario": "90009",
+    "desde": "2013-06-23",
+    "articulos": 194,
+    "notas_al_pie": true,
+    "capturas": [
+      {
+        "id": "H682696",
+        "inicio": "TÍTULO PRELIMINAR",
+        "ocurrencia": 1,
+        "fin": "CUADRO DE MODIFICACIONES DEL TUO - CODIGO TRIBUTARIO"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-codigo-tributario-dl-816",
+      "fecha": "2026-06-26",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+        "^\\(\\d{1,3}\\)\\s*[A-ZÁÉÍÓÚ][^.]{0,90}?\\b(?:sustituid|modificad|incorporad|derogad|agregad)[oa]s?\\b[\\s\\S]*?\\.\\s*$",
+        "^\\(\\d{1,3}\\)\\s*(?=[A-ZÁÉÍÓÚ¿\"“]|\\d+\\.|[a-z]\\))"
+      ]
+    }
+  },
+  "pe-codigo-ninos-adolescentes-ley-27337": {
+    "titulo": "Código de los Niños y Adolescentes",
+    "estado": "en revisión",
+    "inventario": "8",
+    "desde": "2000-08-08",
+    "articulos": 252,
+    "capturas": [
+      {
+        "id": "H682689",
+        "inicio": "TÍTULO PRELIMINAR",
+        "ocurrencia": 2,
+        "fin": "Comuníquese al señor Presidente de la República para su promulgación."
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-codigo-ninos-adolescentes-ley-27337",
+      "fecha": "2026-05-30",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"]
+    }
+  },
+  "pe-codigo-ejecucion-penal-dl-654": {
+    "titulo": "Código de Ejecución Penal",
+    "estado": "en revisión",
+    "inventario": "120039",
+    "desde": "2021-02-28",
+    "articulos": 148,
+    "capturas": [
+      {
+        "id": "H682688",
+        "inicio": "TÍTULO PRELIMINAR",
+        "ocurrencia": 1,
+        "fin": "CUADRO DE MODIFICACIONES DEL TEXTO ÚNICO ORDENADO DEL CÓDIGO DE EJECUCIÓN PENAL"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-codigo-ejecucion-penal-dl-654",
+      "fecha": "2026-07-03",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"]
+    }
+  },
+  "pe-codigo-responsabilidad-penal-adolescentes-dl-1348": {
+    "titulo": "Código de Responsabilidad Penal de Adolescentes",
+    "estado": "en revisión",
+    "inventario": "83",
+    "desde": "2017-01-08",
+    "articulos": 183,
+    "capturas": [
+      {
+        "id": "H682687",
+        "inicio": "TÍTULO PRELIMINAR",
+        "ocurrencia": 1,
+        "fin": "CUADRO DE MODIFICACIONES DEL CODIGO DE DE RESPONSABILIDAD PENAL DE ADOLESCENTES"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-codigo-responsabilidad-penal-adolescentes-dl-1348",
+      "fecha": "2026-02-05",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"]
+    }
+  },
+  "pe-codigo-consumidor-ley-29571": {
+    "titulo": "Código de Protección y Defensa del Consumidor",
+    "estado": "en revisión",
+    "inventario": "17",
+    "desde": "2010-10-02",
+    "articulos": 160,
+    "capturas": [
+      {
+        "id": "H682697",
+        "inicio": "TÍTULO PRELIMINAR",
+        "ocurrencia": 2,
+        "fin": "Comuníquese al señor Presidente de la República para su promulgación."
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-codigo-consumidor-ley-29571",
+      "fecha": "2026-02-13",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"]
+    }
+  },
   "pe-ley-27444-tuo": {
     "titulo": "TUO de la Ley del Procedimiento Administrativo General, Decreto Supremo 004-2019-JUS",
     "estado": "verificado",
