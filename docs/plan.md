@@ -23,13 +23,14 @@ python -m leyes check
 | 2. Constitution, procedure | Distinct votes with a list of names                      | 84 of 88       | Open   |
 | 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
 | 3. Four laws, text         | Annotations without a decision                           | 0 open         | Closed |
-| 3. Four laws, text         | Provisions without a known date of commencement          | 7 open         | Open   |
+| 3. Four laws, text         | Differences with the reference edition without a reason  | 0 open         | Closed |
+| 3. Four laws, text         | Provisions without a known date of commencement          | 9 open         | Open   |
 | 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 57 of 57       | Closed |
 | 3. Four laws, procedure    | Amending laws with a bill and a dated approval           | 294 of 302     | Open   |
 | 3. Four laws, procedure    | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure    | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 8 of 12        | Open   |
-| 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
+| 5. National inventory      | Laws verified                                            | 4 of 157       | Open   |
 | 5. National inventory      | Laws with dated text                                     | 5 of 157       | Open   |
 
 ## Milestone 1: text of the Constitution
@@ -58,32 +59,43 @@ needs the legal number of each chamber in `leyes/votaciones.py`.
 
 | Law                     | Articles       | Without a date | Paragraphs that match the reference edition |
 | ----------------------- | -------------- | -------------- | ------------------------------------------- |
-| Civil Code              | 2,122 of 2,122 | 0              | 3,717 of 3,740                              |
-| Penal Code              | 452 of 452     | 4              | 2,056 of 2,112                              |
-| Criminal Procedure Code | 566 of 566     | 3              | 2,429 of 2,490                              |
-| TUO of Ley 27444 (2019) | 265 of 265     | 0              | 1,421 of 1,462                              |
-| TUO of Ley 27444 (2026) | 244 of 244     | 0              | 1,387 of 1,458                              |
+| Civil Code              | 2,122 of 2,122 | 0              | 3,722 of 3,740                              |
+| Penal Code              | 452 of 452     | 6              | 2,091 of 2,113                              |
+| Criminal Procedure Code | 566 of 566     | 3              | 2,456 of 2,490                              |
+| TUO of Ley 27444 (2019) | 265 of 265     | 0              | 1,450 of 1,462                              |
+| TUO of Ley 27444 (2026) | 244 of 244     | 0              | 1,452 of 1,458                              |
 
-A law closes, and takes the state `verificado`, when it has no annotation
-`por revisar`, each paragraph that does not match has a decision, and each
-amending law of Congress has a bill or a recorded gap. An annotation `sin fecha`
-or `por reglamentar` does not block it: the gap is in the sources, and queries
-print it. [How the archive works](architecture.md) defines these states. The
-annotations and the bills meet the rule in all four laws. The comparisons do
-not. Work in this order:
+A law closes, and takes the state `verificado`, when it meets four conditions:
+
+- It has no annotation `por revisar`.
+- Each difference with the reference edition has a decision, in both directions.
+- Each amending law of Congress has a bill or a recorded gap.
+- Its dates follow the commencement that the sources give.
+
+An annotation `sin fecha` or `por reglamentar` does not block it: the gap is in
+the sources, and queries print it. [How the archive works](architecture.md) says
+what the state proves and what it does not.
+
+The Civil Code, the Penal Code and both editions of the TUO are `verificado`.
+The Criminal Procedure Code meets the first three conditions and stays
+`en revisión`. It started by judicial district, and the archive dates it from
+its publication.
+
+Records per law:
 
 1. Criminal Procedure Code. Follow the worklist below.
 2. TUO of Ley 27444: the 2019 edition includes the six amending acts announced
-   in the archived copy between 2020 and 2024. Its 2019 comparison has 41
-   unmatched paragraphs. The 2026 edition has its own numbering and applies the
-   May 13 errata. Its comparison with the July MINJUSDH edition has 71 unmatched
-   paragraphs, including differences in the numeral labels printed in each
-   edition.
-3. Civil Code: the annotation queue is empty. The 23 remaining comparison
-   differences have a [review record](cotejo-codigo-civil.md). Articles 2030
-   through 2035 were repealed on July 13, 1995 and reinstated on April 19, 1996.
+   in the archived copy between 2020 and 2024. The 2026 edition has its own
+   numbering and applies the May 13 errata.
+3. Civil Code: articles 2030 through 2035 were repealed on July 13, 1995 and
+   reinstated on April 19, 1996.
    [Ley 26497, Seventh Final Provision](https://portal.jne.gob.pe/portal_documentos/files/923b709c-99ac-4277-bd88-8986a8fd7462.pdf#page=83),
    [Ley 26589, article 1](https://www.leyes.congreso.gob.pe/documentos/Leyes/26589.pdf#page=1).
+   Article 337 follows ruling 18-96-I/TC, which removes two of its three
+   grounds. Article 557 keeps the original text, because Decreto Ley 26102
+   announced a change and printed no text. Article 718 cites an errata notice of
+   September 7, 1984 that was not found, so its wording follows SPIJ.
+   [Ruling 18-96-I/TC](https://www.tc.gob.pe/jurisprudencia/1997/00018-1996-AI.html).
 4. Penal Code: the 17 transfers under Ley 31146 take effect on March 31, 2021.
    The former article numbers lead to the earlier text, and Article 129-B
    includes the added numeral from that date. The changes to articles 102 and 36
@@ -184,6 +196,17 @@ before D. Leg. 1323 reuses the number.
 [Ley 27939, article 8](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27939.pdf),
 [Ley 30364](https://busquedas.elperuano.pe/dispositivo/NL/1314999-1).
 
+Ruling 00008-2025-PI/TC removes the criminal liability of adolescents from
+articles 20 and 22 on January 24, 2026. D. Leg. 1743 replaces the opening of
+article 20.3 and its items a) and b). Item c) and the closing paragraph stay in
+force. Articles 129-F and 153-F regain their fifth ground, which SPIJ omits.
+Article 46-B has an open question: D. Leg. 1513 limited its own validity, which
+ended on August 23, 2023, and no source says which text returned.
+[Ruling 00008-2025-PI/TC](https://tc.gob.pe/jurisprudencia/2026/00008-2025-AI.pdf),
+[D. Leg. 1743](https://busquedas.elperuano.pe/dispositivo/EX/2572858-1),
+[Ley 30963](https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30963-LEY.pdf#page=4),
+[D. Leg. 1619](https://leyes.congreso.gob.pe/Documentos/2021_2026/Decretos/Legislativos/2023/DL-1619-2023-D.pdf).
+
 The Penal Code and Criminal Procedure Code reference transcriptions read each
 printed column in order. Both editions include the amendments published on their
 cover dates. The archive compares the texts in force on November 9 and December
@@ -195,34 +218,21 @@ for the 11 Penal Code articles changed or added by D. Leg. 1744.
 
 ### Penal Code worklist
 
-The [annotation table](../revision/pe-codigo-penal-dl-635.tsv) has nine entries,
-and none is `por revisar`. Four wait for a date that no source found so far
-gives, and five have no effect on the dated text.
+The [annotation table](../revision/pe-codigo-penal-dl-635.tsv) has 14 entries,
+and none is `por revisar`. Two have no date in any source found so far, four
+wait for a regulation, and eight have no effect on the dated text.
 
 | Rows                                  | Evidence and remaining work                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | ------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 29-A, 52 at H682692:2910 and :3916    | Ley 29499 makes commencement district-specific. The catalog has no district calendar model and `leyes ver` has no district option, so both annotations stay `sin fecha`. Article 29-A appears from the first later act with a known date, and article 52 keeps the wording of Ley 27186. An official district calendar with evidence of implementation would settle them. [Ley 29499](https://busquedas.elperuano.pe/dispositivo/NL/447517-2), [D. S. 013-2010-JUS](https://www2.congreso.gob.pe/sicr/cendocbib/con2_uibd.nsf/E231A21D0B93DE08052577BD006F7FB1/%24FILE/DS_013-2010-JUS.pdf), [R. M. 0163-2016-JUS](https://busquedas.elperuano.pe/dispositivo/NL/1403444-1). |
 | 29-A at H682692:2884                  | Ley 29499 added the article, with no known date. Dated text starts on June 5, 2020 with D. Leg. 1514.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | 271-A, 272-A                          | The December 25, 2026 notice publishes a draft. The effective date awaits the approved regulation named by Ley 32329. [Ley 32329](https://busquedas.elperuano.pe/dispositivo/NL/2398238-3), [R. M. 2024-2026-IN](https://busquedas.elperuano.pe/api/visor_html/2586961-1).                                                                                                                                                                                                                                                                                                                                                                                                   |
+| 296-A, 299                            | Ley 32195 awaits its regulation, and only a draft was published, on August 22, 2025. The prior text stays in force. [Ley 32195](https://busquedas.elperuano.pe/dispositivo/NL/2354079-4), [R. M. 0319-2025-MIDAGRI](https://busquedas.elperuano.pe/dispositivo/NL/2430532-1).                                                                                                                                                                                                                                                                                                                                                                                                |
 | 279                                   | The dates are known: D. Leg. 1237 starts September 27, 2015; Ley 30299 starts July 6, 2016; D. Leg. 1244 starts October 30, 2016. D. Leg. 1237 was published later than Ley 30299, so its text prevails and the Ley 30299 wording has no effect. [Ley 30299](https://busquedas.elperuano.pe/api/visor_html/1191480-1), [D. S. 008-2016-IN](https://busquedas.elperuano.pe/dispositivo/SE/1400743-1), [D. Leg. 1237](https://busquedas.elperuano.pe/dispositivo/NL/1292707-7), [D. Leg. 1244](https://busquedas.elperuano.pe/dispositivo/NL/1447951-1).                                                                                                                       |
 | 296, 297                              | Ley 29037 starts November 20, 2007, after D. Leg. 982 on July 23. D. Leg. 982 was published later and rewrote the same texts, so its wording prevails and the Ley 29037 wording of these two articles has no effect. [Ley 29037](https://www2.congreso.gob.pe/sicr/cendocbib/con4_uibd.nsf/EE5DB1E29B4E030E05257CB30074CB39/%24FILE/13.pdf#page=13), [D. Leg. 982](https://busquedas.elperuano.pe/dispositivo/NL/87526-1), [publication date for D. S. 092-2007-PCM](https://www.sunat.gob.pe/legislacion/resumen/2007/noviembre/nov20.htm).                                                                                                                                 |
 | 52 at H682692:3904                    | D. Leg. 1514 repeals only the second paragraph, which Ley 29499 added. That paragraph never had a date, so the repeal changes no dated text. The first paragraph stays in force.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | Chapter heading under Title XVII, 359 | Ley 30997 renames Chapter Único as Chapter I on August 28, 2019. It leaves article 359's text untouched. The table records this as a heading-level change without effect on dated text. [Ley 30997, article 1](https://busquedas.elperuano.pe/dispositivo/NL/1801519-3), [Congressional technical sheet](https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Ficha_Tecnica_Espanol/30997-FTE.pdf#page=1).                                                                                                                                                                                                                                                                |
 | 307-A                                 | Ley 29263 repeals the earlier article on October 3, 2008. D. Leg. 1102 incorporates the illegal-mining article on March 15, 2012. The interval without an article text is source-backed. [Congressional amendment register](https://www3.congreso.gob.pe/Docs/DGP/DIDP/files/nir_2024-2025/nir_59_modificaciones_al_c%C3%93digo_penal.pdf#page=30), [Ley 29263](https://www.leyes.congreso.gob.pe/Documentos/Leyes/29263.pdf), [D. Leg. 1102](https://busquedas.elperuano.pe/dispositivo/NL/757871-1).                                                                                                                                                                       |
-
-The [comparison queue](../revision/pe-codigo-penal-dl-635-contraste.tsv) holds
-56 paragraphs and headings. The [comparison record](cotejo-codigo-penal.md)
-records an individual decision for every row. Seven rows name a primary-source
-gap; the other rows record their comparison with the last-amending publication.
-Those seven gaps keep the Penal Code in review.
-
-[Ley 32314](https://busquedas.elperuano.pe/dispositivo/NL/2394851-2),
-[Ley 30077](https://www.leyes.congreso.gob.pe/Documentos/Leyes/30077.pdf#page=5),
-[D. Leg. 1513](https://busquedas.elperuano.pe/api/visor_html/1867337-1),
-[Ley 32195](https://busquedas.elperuano.pe/dispositivo/NL/2354079-4),
-[Ley 32615](https://busquedas.elperuano.pe/dispositivo/NL/2519873-1),
-[Ley 32684](https://busquedas.elperuano.pe/api/visor_html/2530996-5),
-[D. Leg. 1744](https://busquedas.elperuano.pe/dispositivo/EX/2572858-2).
 
 ### Criminal Procedure Code worklist
 
@@ -237,7 +247,6 @@ evidence. Check the affected text on both sides of the effective date.
 | Quoting and paragraph boundaries | 222, 472                                                    | The heading and numbered paragraphs are checked separately against D. Leg. 1735.                                                                                                               |
 | Competing histories              | 289, 476-A, Segunda disposición modificatoria y derogatoria | Dated text checked. The first version of 476-A starts on the national commencement date under D. Leg. 1301.                                                                                    |
 | Competing histories              | 230                                                         | Numeral 4 follows the order of publication. Numeral 3 was printed twice from January 31, 2026, and is corrected. See below.                                                                    |
-| Consolidation                    | 61 unmatched comparison paragraphs                          | Classify each mismatch as formatting, version date, source disagreement or missing text. The comparison queue retains the exact paragraphs.                                                    |
 | Territorial commencement         | Judicial districts                                          | The [implementation calendar](vigencia-procesal.md) records the general dates and several exceptions. The archive still needs dated queries by district and the remaining national exceptions. |
 
 The commencement search on December 25, 2026 found no decree implementing the
@@ -288,17 +297,6 @@ an act or from the date of the vote. The year is the first one of the
 parliamentary year, so a bill of March 2009 is a 2008 bill. Before 2006 the
 register prints most numbers without a suffix. The follow-up page of the bill
 then gives its proposer, its legislature and its date.
-
-The Civil Code comparison has a decision record. The Criminal Procedure Code and
-the two TUO editions still need one for their respective queues. In the 2019 TUO
-reference, some paragraphs cross columns that the PDF extraction reads out of
-order. For example, the end of article 14.3 starts in the second column of
-page 6. The July 2026 edition inserts running headings at page breaks and prints
-the uncorrected labels for articles 116, 117 and 143. Remove the extraction
-noise from the comparison and record the remaining differences.
-[2019 TUO, official gazette](https://cdn.www.gob.pe/uploads/document/file/320709/DS_004-2019-JUS.pdf#page=6),
-[2026 TUO, July edition](https://cdn.www.gob.pe/uploads/document/file/10399631/8441836-tuo-ley-27444-ley-procedimiento-administrativo-general-julio-2026-ok.pdf?v=1785866517),
-[2026 TUO errata](https://busquedas.elperuano.pe/dispositivo/EX/2515226-1).
 
 ## Milestone 4: bill registers
 

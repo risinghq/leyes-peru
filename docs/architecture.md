@@ -106,10 +106,33 @@ The Constitution admits no entry `por revisar`. A law with one has the state
 `en revisión`, never `verificado`. The other three states do not block a law:
 they describe the sources, not pending work.
 
-`revision/<law>-contraste.tsv` lists the paragraphs in force that do not match
-the El Peruano compilation. That text was extracted from a PDF with several
-columns, so an entry there can be a difference in the law or a fault in the
-extraction.
+When a ruling strikes down some words of an article, a resolution names them.
+The archive closes the paragraph and opens one without those words. It does not
+repair the grammar of what is left.
+
+## Comparison with a reference edition
+
+[`leyes/contraste.py`](../leyes/contraste.py) compares each law with an official
+consolidated edition, on the date of that edition. It works in both directions:
+
+- Each paragraph in force must appear in the edition.
+- Each passage of the edition must appear in a paragraph in force. This finds
+  text that the archive lost or ended too early.
+
+[`leyes/impreso.py`](../leyes/impreso.py) reads the edition. It ignores spaces,
+accents and punctuation, because a PDF joins and splits words. It reports a
+passage of the edition only from eight words up. Shorter ones are nearly all
+headings and loose numbers, so a lost phrase of seven words or less would not
+appear.
+
+`revision/<law>-contraste.tsv` lists the differences with their class and
+reason. The reasons are in `catalogo/contrastes/<law>.json`.
+[Adding and updating sources](ingestion.md) explains how to decide one.
+
+The state `verificado` means that no annotation is pending and that each of
+these differences has a reason. It covers the current text. Earlier versions
+rest on SPIJ and on the acts it cites: no official edition was compared for each
+past date. A mistake that SPIJ and the edition share does not show either.
 
 ## Reforms, votes and bills
 

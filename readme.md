@@ -15,11 +15,14 @@ The archive needs Python 3.12 and no other package.
 ## Coverage
 
 The 1993 Constitution is verified from its first day in force. It includes the
-36 reforms that Congress indexes, the bills behind them and their votes. The
-Civil Code, the Penal Code, the Criminal Procedure Code and the TUO of Ley 27444
-have dated text that is still under review. A query on those four laws says so,
-and says when no source gives the date of a change. Most votes on the laws that
-changed them since 2001 have the vote of each member.
+36 reforms that Congress indexes, the bills behind them and their votes.
+
+The Civil Code, the Penal Code and the TUO of Ley 27444 are verified: their
+current text was compared with an official edition, and each difference has a
+recorded reason. The Criminal Procedure Code is still under review, because it
+took effect on different days in each judicial district. Queries on it say so. A
+query also says when no source gives the date of a change. Most votes on the
+laws that changed these four since 2001 have the vote of each member.
 
 ```sh
 python -m leyes cobertura

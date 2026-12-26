@@ -92,6 +92,7 @@ in the state `por revisar` needs a decision. There are three outcomes:
   | ------------ | ------------------------------------------------------------------------------------------ |
   | `cerrar`     | Ends the paragraph that starts with the words in `parrafo`                                 |
   | `sustituir`  | Ends the paragraphs that start with the words in `parrafos` and puts the quoted text there |
+  | `suprimir`   | Removes the words in `expresiones` from `parrafo`, when a ruling struck only those words   |
   | `sin-fecha`  | Leaves the change out of the dated text, because no source gives its date                  |
   | `sin-efecto` | Leaves the change out, because it never altered a dated text                               |
 
@@ -313,8 +314,43 @@ response and pass it with `--captura FILE`.
    Use the state `en revisión`.
 3. If El Peruano has a compilation, add it to
    [`catalogo/fundacionales.json`](../catalogo/fundacionales.json) and name it
-   in `contraste`.
+   in `contraste`. Add to `cabeceras` a regular expression for each thing the
+   edition prints around the law, such as page headers and the approving decree.
 4. Run `python -m leyes construir`, then `python -m leyes cobertura`. The count
    of articles must match the official text.
-5. Work through the review entries. The [delivery plan](plan.md) says when a law
-   takes the state `verificado`.
+5. Work through the review entries.
+6. Work through the comparison, as below. The [delivery plan](plan.md) says when
+   a law takes the state `verificado`.
+
+## Decide a difference with the reference edition
+
+`revision/<law>-contraste.tsv` lists each difference. A row marked `por decidir`
+has no reason yet. Find the publication of the act that last changed the text,
+and read it:
+
+- **The archive is wrong and the publication proves it.** Correct it. A fault in
+  the SPIJ capture goes in `correcciones`, in `catalogo/instrumentos.json`. A
+  change that the reader applied wrongly gets a resolution or a fix in the
+  reader. The row then disappears.
+- **The archive is right, or no publication settles it.** Add a decision to
+  `catalogo/contrastes/<law>.json` with `unidad`, `empieza`, `clase` and
+  `detalle`. `empieza` holds the first words of the paragraph.
+
+For a row whose unit is `referencia`, the edition prints a passage that no
+current paragraph contains. It can be text that the archive lost, so look for it
+first. Its decision uses `referencia` as `unidad` and copies the first words as
+the row prints them.
+
+| `clase`                    | Meaning                                                   | Needs `fuentes` |
+| -------------------------- | --------------------------------------------------------- | --------------- |
+| `ajeno a la ley`           | A note or heading of the edition, not of the law          | No              |
+| `errata de la publicación` | The gazette printed the mistake, and the archive keeps it | Yes             |
+| `errata de la referencia`  | The mistake is in the reference edition                   | No              |
+| `errata sin publicación`   | A clear mistake, and the original publication is missing  | No              |
+| `extracción`               | The PDF text is out of order, and the law is the same     | No              |
+| `variante`                 | Two wordings or layouts of the same rule                  | No              |
+| `otra versión`             | The edition prints text from before or after the date     | Yes             |
+| `fondo`                    | The rule itself differs, and a source decides             | Yes             |
+
+The check rejects a decision whose difference no longer exists. It also rejects
+the state `verificado` while a row is `por decidir`.
