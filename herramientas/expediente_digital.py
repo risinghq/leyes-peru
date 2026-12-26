@@ -8,6 +8,7 @@ ENLACE = re.compile(r"\[(https?:\S+)\]\s*([^\[]*)")
 FECHA = re.compile(r"(\d\d)/(\d\d)/(\d\d)")
 NUMERO = re.compile(r"\d{3,5}")
 SERVIDOR = re.compile(r"^http://(?:w2kleg01\.congreso\.net|www2\.congreso\.gob\.pe)/")
+SIN_CIFRAR = re.compile(r"^http://(?=www\.leyes\.congreso\.gob\.pe/)")
 
 VOTACION = re.compile(r"asistencia|votaci|reconsideraci|decreto de votaci|cuesti", re.IGNORECASE)
 DEBATE = re.compile(r"(transcripci|diario de los debates).*(pleno|comisión permanente)", re.IGNORECASE)
@@ -33,7 +34,7 @@ def enlaces(linea, anterior):
         if titulo in ("", "Ver Documento"):
             titulo = "" if anterior.startswith("[") else anterior
         if titulo:
-            yield titulo, SERVIDOR.sub("https://www2.congreso.gob.pe/", url)
+            yield titulo, SIN_CIFRAR.sub("https://", SERVIDOR.sub("https://www2.congreso.gob.pe/", url))
 
 
 def leer(renglones):
@@ -42,7 +43,7 @@ def leer(renglones):
     fecha, numero, anterior, en_proyectos = None, None, "", False
 
     for linea in renglones:
-        if re.fullmatch(r"Proyectos? de Ley", linea):
+        if re.fullmatch(r"Proyectos? de [Ll]ey", linea):
             en_proyectos = True
         elif re.match(r"Document(ación|os) Anex", linea):
             en_proyectos = False

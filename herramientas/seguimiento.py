@@ -15,8 +15,10 @@ SUFIJOS = {
 }
 
 UNID = re.compile(r'<viewentry [^>]*\bunid="(\w+)"')
-NUMERO = re.compile(r"\b(\d{5})\b")
+# La entrada de un proyecto también imprime su sumilla, que puede citar el número de una ley.
+LISTADO = re.compile(r"(?:>|&gt;)(\d{5})(?=[/<])")
 CAMPO = re.compile(r"(Proponente|Legislatura)\s*:[\s.]*([^:]+?)\s*(?=$|\w+\s*:)")
+AGRUPADAS = re.compile(r"^Iniciativas? Agrupadas?\s*:(.*)$")
 PASO = re.compile(r"^(?:Seguimiento\s*:[\s.]*)?(\d\d)/(\d\d)/(\d{4})\s+(.+)$")
 
 APROBACIONES = (
@@ -33,17 +35,19 @@ APROBACIONES = (
 def ubicar(vista, numero, pedir):
     """La dirección de la ficha, o None si el registro no tiene el número."""
     respuesta = pedir(f"{vista}?ReadViewEntries&StartKey={numero:05d}&Count=1").decode("utf-8")
-    hallada, impreso = UNID.search(respuesta), NUMERO.search(respuesta.partition("<entrydata")[2])
+    hallada, impreso = UNID.search(respuesta), LISTADO.search(respuesta)
     if not hallada or not impreso or int(impreso[1]) != numero:
         return None
     return f"{vista}/{hallada[1]}"
 
 
 def leer(renglones):
-    campos, aprobaciones = {}, []
+    campos, agrupados, aprobaciones = {}, [], []
     for renglon in renglones:
         for campo, valor in CAMPO.findall(renglon):
             campos.setdefault(campo, valor)
+        if hallada := AGRUPADAS.match(renglon):
+            agrupados.extend(int(numero) for numero in re.findall(r"\d+", hallada[1]))
         if hallado := PASO.match(renglon):
             dia, mes, anio, paso = hallado.groups()
             estado = next((estado for forma, estado in APROBACIONES if forma.search(paso)), None)
@@ -54,5 +58,6 @@ def leer(renglones):
     return {
         "sufijo": SUFIJOS.get(campos.get("Proponente", "").casefold()),
         "anio": int(anio[0]) if anio else None,
+        "agrupados": agrupados,
         "aprobaciones": aprobaciones,
     }

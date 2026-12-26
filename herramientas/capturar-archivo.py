@@ -76,6 +76,15 @@ def identificador(numero, clave, presentado):
     return f"{numero:05d}/{anio}-{ficha.get('sufijo') or '??'}"
 
 
+def con_agrupados(numeros, documentos, clave):
+    """Los proyectos del expediente y los que agrupa su ficha.
+
+    Un expediente a veces omite proyectos de la ley, incluso el que le da su nombre.
+    """
+    ficha = seguir(principal(numeros, documentos), clave) or {"agrupados": ()}
+    return numeros | {numero: identificador(numero, clave, None) for numero in ficha["agrupados"] if numero not in numeros}
+
+
 def aprobaciones(proyecto, numero, clave):
     ficha = seguir(numero, clave) or {"aprobaciones": ()}
     return [
@@ -107,6 +116,7 @@ def registro(ley, url, hallados, documentos):
     if impresas and ley.removeprefix("ley-") not in impresas:
         raise ValueError(f"el expediente publica otra ley: {', '.join(sorted(impresas))}")
 
+    numeros = con_agrupados(numeros, documentos, clave)
     cabeza = principal(numeros, documentos)
     publicacion = {
         "fecha": expedientes.leyes_modificatorias()[ley],

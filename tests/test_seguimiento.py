@@ -15,7 +15,8 @@ Seguimiento:. 13/09/2006 Decretado a... Justicia y Derechos Humanos - Ac. CONSEJ
 26/04/2007 Dispensado 2da Votación - Ac. Pleno
 17/05/2007 Observado
 07/06/2007 Aprobado - 1ra. votación
-28/06/2007 Promulgado Ley Nº: 29057""".splitlines()
+28/06/2007 Promulgado Ley Nº: 29057
+Iniciativas Agrupadas: 00253, 00514, 01214, 00541""".splitlines()
 
 
 class SeguimientoTest(unittest.TestCase):
@@ -23,6 +24,7 @@ class SeguimientoTest(unittest.TestCase):
         ficha = seguimiento.leer(FICHA)
 
         self.assertEqual((ficha["anio"], ficha["sufijo"]), (2006, "CR"))
+        self.assertEqual(ficha["agrupados"], [253, 514, 1214, 541])
         self.assertEqual(
             [(paso["fecha"], paso["estado"]) for paso in ficha["aprobaciones"]],
             [
@@ -31,6 +33,16 @@ class SeguimientoTest(unittest.TestCase):
                 ("2007-06-07", "APROBADO EN PRIMERA VOTACIÓN"),
             ],
         )
+
+    def test_ubica_el_proyecto_aunque_su_sumilla_cite_una_ley(self):
+        entrada = (
+            '<viewentry position="3900" unid="C91DF2DC" siblings="5420"><entrydata name="$35"><text>'
+            "[&lt;A title=&apos;Modifica el artículo 66 de la Ley 29751, Código&apos;&gt;"
+            "&lt;font size=2&gt;01524/2012-CR&lt;/font&gt;&lt;/A&gt;]</text></entrydata></viewentry>"
+        )
+
+        self.assertEqual(seguimiento.ubicar("vista", 1524, lambda url: entrada.encode()), "vista/C91DF2DC")
+        self.assertIsNone(seguimiento.ubicar("vista", 1523, lambda url: entrada.encode()))
 
     def test_un_proponente_desconocido_deja_el_numero_sin_sufijo(self):
         renglones = [renglon.replace("Proponente: Congreso", "Proponente: Colegio Profesional") for renglon in FICHA]

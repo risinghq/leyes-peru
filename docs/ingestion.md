@@ -206,9 +206,9 @@ bill that Congress published as each law, and the command finds the docket
 there. If the file has no docket for the law, or has several, pass the page with
 `--expediente URL`. The command needs `poppler-utils`. It saves the vote sheets
 as images, the debates as text and a draft `ley-30924.json`. The follow-up sheet
-of the bill gives the draft its year, its suffix and one step for each dated
-approval. If the server fails, repeat the command: it downloads only what is
-missing.
+of the bill gives the draft its year, its suffix, the bills joined to it and one
+step for each dated approval. If the server fails, repeat the command: it
+downloads only what is missing.
 
 Complete the draft by eye. It has the format of
 [`catalogo/expedientes.json`](../catalogo/expedientes.json):
