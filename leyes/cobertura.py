@@ -71,15 +71,16 @@ def actos_de(clave):
 def procedimiento(ley):
     if ley in reformas.tramites():
         registradas = [votaciones.votacion(clave) for clave in reformas.tramite(ley)["votaciones"]]
-        return True, bool(registradas), any("nominal" in registro for registro in registradas)
+        return True, bool(registradas), *(any(campo in registro for registro in registradas) for campo in ("recuentos", "nominal"))
     if ley in expedientes.catalogo():
-        registro = expedientes.expediente(ley)
-        return "proyecto" in registro, bool(expedientes.votaciones(ley)), False
-    return False, False, False
+        aprobaciones = expedientes.aprobaciones(ley)
+        con_recuento = any("votos" in paso for paso in aprobaciones)
+        return "proyecto" in expedientes.expediente(ley), bool(aprobaciones), con_recuento, False
+    return False, False, False, False
 
 
 def periodos():
-    yield "norma", "periodo", "actos", "leyes", "con_proyecto", "con_votacion_fechada", "con_lista_nominal"
+    yield "norma", "periodo", "actos", "leyes", "con_proyecto", "con_votacion_fechada", "con_recuento", "con_lista_nominal"
     for clave in compilacion.instrumentos():
         por_periodo = {}
         for acto, publicacion in actos_de(clave).items():
@@ -92,7 +93,7 @@ def periodos():
 def cuentas_del_periodo(actos):
     leyes = [acto for acto in actos if acto.startswith("ley-")]
     enlaces = [procedimiento(ley) for ley in leyes]
-    cumplidos = (sum(enlace[posicion] for enlace in enlaces) for posicion in range(3))
+    cumplidos = (sum(enlace[posicion] for enlace in enlaces) for posicion in range(4))
     return len(actos), len(leyes), *(proporcion(total, len(leyes)) for total in cumplidos)
 
 

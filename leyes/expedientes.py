@@ -3,14 +3,14 @@ from datetime import date
 from urllib.parse import urlsplit
 
 from leyes import compilacion, normas, proyectos
+from leyes import votaciones as recuentos
 from leyes.corpus import exigir_https, leer_json
 
 ARCHIVO = "catalogo/expedientes.json"
 PERIODO = "2021"
 INICIO_DEL_PERIODO = "2021-07-27"
 PUBLICADA = "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO"
-EN_AGENDA = "PASÓ A LA ORDEN DEL DÍA"
-VOTO = re.compile(r"VOTACI|\bVOTOS?\b|UNANIM|ABSTENCI")
+APROBACION = re.compile(r"\bAPROBAD[OA]\b|^EXONERADO DE SEGUNDA VOTACIÓN")
 
 
 def catalogo():
@@ -52,12 +52,8 @@ def unidades(ley):
             yield clave, list(dict.fromkeys(afectadas))
 
 
-def votaciones(ley):
-    return [
-        paso
-        for paso in expediente(ley)["seguimientos"]
-        if paso["estado"] != EN_AGENDA and VOTO.search(paso["detalle"].upper())
-    ]
+def aprobaciones(ley):
+    return [paso for paso in expediente(ley).get("seguimientos", ()) if APROBACION.search(paso["estado"])]
 
 
 def vinculacion(clave):
@@ -79,8 +75,27 @@ def verificar_fuente(url):
         raise ValueError(f"fuente ajena al Congreso: {url}")
 
 
+def verificar_votos(ley, paso):
+    """Exige un recuento posible, que apruebe lo que el paso da por aprobado y coincida con su detalle.
+
+    Si la fuente no imprime los votos en contra o las abstenciones, el recuento omite esa cifra.
+    """
+    votos = paso["votos"]
+    ajenos = votos.keys() - set(recuentos.SENTIDOS)
+    if not APROBACION.search(paso["estado"]):
+        raise ValueError(f"recuento en un paso que no es una aprobación en {ley}, {paso['fecha']}: {paso['estado']}")
+    if "favor" not in votos or ajenos or any(type(total) is not int or total < 0 for total in votos.values()):
+        raise ValueError(f"recuento mal formado en {ley}, {paso['fecha']}: {votos}")
+    if sum(votos.values()) > recuentos.numero_legal(ley, paso["fecha"]):
+        raise ValueError(f"recuento mayor que el número legal de miembros en {ley}, {paso['fecha']}: {votos}")
+    if votos["favor"] <= votos.get("contra", 0):
+        raise ValueError(f"recuento contrario a la aprobación en {ley}, {paso['fecha']}: {votos}")
+    if not {total for total in votos.values() if total > 1} <= {int(cifra) for cifra in re.findall(r"\d+", paso["detalle"])}:
+        raise ValueError(f"recuento distinto de su detalle en {ley}, {paso['fecha']}: {votos}")
+
+
 def revisar(registros):
-    leyes, registrados = leyes_modificatorias(), proyectos.por_numero(PERIODO)
+    leyes = leyes_modificatorias()
     for ley, registro in registros.items():
         if ley not in leyes:
             raise ValueError(f"expediente de una ley que no modifica ningún código: {ley}")
@@ -95,17 +110,16 @@ def revisar(registros):
                 verificar_fuente(url)
             continue
 
-        legado = "fuente" in registro
-        if legado:
+        if "fuente" in registro:
             verificar_fuente(registro["fuente"])
         for numero in (registro["proyecto"], *registro["acumulados"]):
-            indice = proyectos.numero(numero)
-            if not legado and registrados.get(indice, {}).get("proyecto") != numero:
-                raise ValueError(f"proyecto ausente del registro {PERIODO}: {numero}")
+            proyectos.verificar(numero)
         for paso in registro["seguimientos"]:
             date.fromisoformat(paso["fecha"])
             if "fuente" in paso:
                 verificar_fuente(paso["fuente"])
+            if "votos" in paso:
+                verificar_votos(ley, paso)
         if (leyes[ley] in publicaciones(registro)) == ("diferencia" in registro):
             raise ValueError(f"fecha de publicación sin conciliar entre SPIJ y el Congreso: {ley}")
     return len(registros)

@@ -124,7 +124,8 @@ the source does not print.
 The check compares each result with the votes the Constitution requires for a
 reform: more than two thirds of the legal number of members in each of two
 rounds, or more than half before a referendum (article 206). The legal number
-was 80 until July 1995, 120 until July 2011 and 130 until July 2026.
+was 80 until July 1995, 120 until July 2011 and 130 until July 2026. Before
+December 1992 it is the 180 of the Chamber of Deputies, the larger chamber.
 
 A commit never carries a member of Congress as its author. The history uses the
 identity of the project, and the message links to the list of votes.
@@ -135,6 +136,33 @@ identity of the project, and the message links to the list of votes.
 downloaded from the Congress portal. Each row keeps the state that Congress
 prints. The catalogue maps each state to a class, such as `archivado`,
 `retirado` or `rechazado`. A state without a class fails the check.
+
+The periods 1995 to 2016 come from the historical archive, which has one view
+per Congress. The period 2021 and later come from the current portal. A bill
+belongs to the period that numbered it: the last one that starts on or before
+the year of the bill.
+
+The registers decide the bill numbers of
+[`catalogo/expedientes.json`](../catalogo/expedientes.json). The check looks up
+every bill of every law. It fails when the register has no such bill, or prints
+another year or another proposer. The archive prints many old numbers without a
+suffix. For those, the check compares the year with the date of presentation.
+Nine bills of 2006 contradict their register or are absent from it. `leidos`
+names the PDF of each one, where the number was read.
+
+## Bills and votes of the amending laws
+
+[`catalogo/expedientes.json`](../catalogo/expedientes.json) links each law that
+amends a code to its bill. A law without a known bill has a `brecha` in its
+place. The `estado` of a step decides whether it is an approval. The words of
+`detalle` do not, because committee reports also say "por unanimidad".
+
+An approval holds its tally as numbers in `votos`. The check accepts a tally
+only on an approval. The votes in favor must exceed those against, the sum must
+fit in the legal number, and each number must appear in `detalle`. A source that
+prints no votes against or no abstentions leaves that count out: an absent count
+is not a zero. An approval without `votos` has no printed count, or one that
+nobody has read yet.
 
 ```sh
 python -m leyes proyectos "reforma constitucional" --periodo 2021 --estado "Al Archivo"

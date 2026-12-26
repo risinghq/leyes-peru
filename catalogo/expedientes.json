@@ -264,220 +264,402 @@
     ]
   },
   "ley-26589": {
-    "brecha": {
-      "detalle": "El artículo 1 de la Ley 26589 incorpora nuevamente en el Código Civil el Título IV del Libro IX y los artículos 2030 a 2035 sobre el Registro Personal, después de su derogación por la Ley 26497. La publicación oficial es del 18/04/1996. La búsqueda en el repositorio oficial de debates y actas del Pleno no permitió identificar el proyecto ni una votación nominal.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/documentos/Leyes/26589.pdf",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "00798/1995-PE",
+    "acumulados": [
+      "00381/1995-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/D17AF1544D4990F30525775E00700D5D?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "1996-03-21",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto sustitutorio de los Proyectos de Ley 381/95-CR y 798/95-CR, que restituye los artículos 2030 a 2035 del Código Civil; sin cuenta impresa.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/FF0ECA48220221DC052578160059FBBC/$FILE/SLO-1995-3B.pdf#page=9"
+      },
+      {
+        "fecha": "1996-04-18",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26589",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/894d6bb32df651020525775e006f3703/$FILE/26589-LEY.pdf"
+      }
+    ]
   },
   "ley-26598": {
-    "brecha": {
-      "detalle": "El artículo 1 de la Ley 26598 sustituye el artículo 1236 del Código Civil: el valor de la prestación que debe restituirse se calcula según el valor al día del pago, salvo disposición legal o pacto en contrario. La publicación oficial es del 24/04/1996. La búsqueda en el repositorio oficial de debates y actas del Pleno no permitió identificar el proyecto ni una votación nominal.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/documentos/Leyes/26598.pdf",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "01205/1995-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/CAD7A1DD05429BF1052577490053D54F?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "1996-04-03",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó por 69 votos a favor y 5 en contra el proyecto que sustituye el artículo 1236 del Código Civil.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/EB190B4C9DB9EE40052578160059FBC0/$FILE/SLO-1995-4C.pdf#page=2",
+        "votos": {
+          "favor": 69,
+          "contra": 5
+        }
+      },
+      {
+        "fecha": "1996-04-24",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26598",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/956bf100b50b35390525774900539978/$FILE/L26598.pdf"
+      }
+    ]
   },
   "ley-26619": {
-    "brecha": {
-      "detalle": "La Ley 26619 incorpora el inciso 7 al artículo 297 del Código Penal: agrava el delito cuando intervienen tres o más personas o el agente integra una organización dedicada al tráfico ilícito de drogas nacional o internacional. El Diario Oficial publicó la ley el 09/06/1996. La búsqueda en el repositorio oficial de debates y actas del Pleno no permitió identificar el proyecto ni una votación nominal.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26620.pdf",
-        "https://www.leyes.congreso.gob.pe/DetLeyNume_1p.aspx?xNorma=6&xNumero=26619&xTipoNorma=0",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "00825/1995-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/B56FB3F3A03DF8CD05257759005164F2?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "1996-05-23",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el Proyecto de Ley 825/95-CR, que modifica el artículo 297 del Código Penal; sin cuenta impresa.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/FCEEE5C9FB30E120052578160059FBD0/$FILE/SLO-1995-12A.pdf#page=40"
+      },
+      {
+        "fecha": "1996-06-09",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26619",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/c26f2a05246c439c05257759005115f1/$FILE/L%2026619.pdf"
+      }
+    ]
   },
   "ley-26630": {
-    "brecha": {
-      "detalle": "El artículo 1 de la Ley 26630 sustituye los artículos 152 y 189 del Código Penal, incluidos supuestos agravados de secuestro y robo. El artículo 3 fija su vigencia al día siguiente de la publicación, el 21/06/1996. El registro de modificaciones del Congreso confirma la reforma del artículo 189. La búsqueda en el repositorio oficial de debates y actas del Pleno no permitió identificar el proyecto ni una votación nominal.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26630.pdf",
-        "https://www3.congreso.gob.pe/Docs/DGP/DIDP/files/nir_2024-2025/nir_37_legislacion_penal_procesal_orientada_combatir_crimen_organiz_etc.pdf#page=14",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "01419/1995-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/1258ACB04668C37D0525775E00785EE0?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "1996-06-15",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el Proyecto de Ley Nº 1419/95-CR; rectificada la votación, ratificó el resultado por 63 votos a favor y 18 en contra. La transcripción no informa abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/3C3510F42CCCB3B3052578160059FBDA/$FILE/SLO-1995-15D.pdf#page=56",
+        "votos": {
+          "favor": 63,
+          "contra": 18
+        }
+      },
+      {
+        "fecha": "1996-06-21",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26630",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/156df790c586d9f50525775e00782acc/$FILE/26630-LEY.pdf"
+      }
+    ]
   },
   "ley-26643": {
-    "brecha": {
-      "detalle": "El artículo 1 de la Ley 26643 sustituye los artículos 386, 395, 398 y 398-A del Código Penal, con reglas para peritos, árbitros, funcionarios y abogados en delitos de corrupción. El texto oficial se publicó el 26/06/1996. La búsqueda en el repositorio oficial de debates y actas del Pleno no permitió identificar el proyecto ni una votación nominal.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26643.pdf",
-        "https://www3.congreso.gob.pe/Docs/DGP/DIDP/files/nir_2024-2025/nir_37_legislacion_penal_procesal_orientada_combatir_crimen_organiz_etc.pdf#page=34",
-        "https://www3.congreso.gob.pe/Docs/DGP/DIDP/files/nir_39_modificaciones_al_c%C3%93digo_penal_y_delitos_regulados_por_leyes_penales_especiales.pdf#page=33",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "00991/1995-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/5D218C29AF13F43A0525775700697F64?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "1996-04-25",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó por unanimidad el Proyecto de Ley 991/95-CR; el Diario de los Debates no imprime una cuenta numérica.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/7766AAD6CBF69D8C052578160059FBC6/$FILE/SLO-1995-7A.pdf#page=1"
+      },
+      {
+        "fecha": "1996-06-26",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26643",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/1fb6b3eba8b06a3e05257757006b924b/$FILE/L26643..pdf"
+      }
+    ]
   },
   "ley-26672": {
-    "brecha": {
-      "detalle": "El artículo 5 de la Ley 26672 incorpora el artículo 279-A al Código Penal, que sanciona la producción, desarrollo, comercialización, almacenamiento, venta, adquisición, uso o posesión ilegal de armas químicas. La ley se publicó el 20/10/1996. La búsqueda en el repositorio oficial de debates y actas del Pleno no permitió identificar el proyecto ni una votación nominal.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26672.pdf",
-        "https://www3.congreso.gob.pe/Docs/DGP/DIDP/files/nir_2024-2025/nir_59_modificaciones_al_c%C3%93digo_penal.pdf#page=27",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "01563/1996-PE",
+    "acumulados": [
+      "01660/1996-PE"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/0A66282F0BC3438805257782005C1F3D?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "1996-10-03",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó por unanimidad el texto sustitutorio de la Comisión de Relaciones Exteriores sobre las armas químicas; sin cuenta impresa.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/88B50265267A7B23052578160059BD1D/$FILE/PLO-1996-11.pdf#page=23"
+      },
+      {
+        "fecha": "1996-10-20",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26672",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/bd382a4e68d4336d05257782005d7831/$FILE/26672.pdf"
+      }
+    ]
   },
   "ley-26680": {
-    "brecha": {
-      "detalle": "El artículo 1 de la Ley 26680 sustituye el artículo 830 del Código Civil: si no hay sucesores testamentarios o legales, regula la adjudicación de la masa hereditaria a la Sociedad de Beneficencia u otra entidad indicada y la obligación de pagar las deudas hasta el valor adjudicado. La publicación oficial fue el 08/11/1996. La búsqueda en el repositorio oficial de debates y actas del Pleno no permitió identificar el proyecto ni una votación nominal.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26680.pdf",
-        "https://www2.congreso.gob.pe/Sicr/CenDocBib/cat_uibd.nsf/%24%24ViewTemplate%20for%20ocho?Count=1000&Expand=4343&OpenForm=&Seq=39&Start=3379",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "01084/1995-CR",
+    "acumulados": [
+      "01138/1995-CR",
+      "01579/1996-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/22BE6F1A719F367C05257789005E746C?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "1996-10-24",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó por unanimidad el nuevo texto sustitutorio que modifica el artículo 830 del Código Civil.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/67405FDFEB2F2425052578160059BD22/$FILE/PLO-1996-14.pdf#page=2"
+      },
+      {
+        "fecha": "1996-11-08",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26680",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/f93c6b8d407a13ec05257789005e0c7f/$FILE/L26680.pdf"
+      }
+    ]
   },
   "ley-26682": {
-    "brecha": {
-      "detalle": "El artículo único de la Ley 26682 modifica el inciso 1 del artículo 13 del Código Penal sobre omisión impropia. Aunque el encabezado del Diario Oficial anuncia cambios a los artículos 13 y 49, el texto de esta ley solo modifica el artículo 13; la Ley 26683, publicada en la misma edición, modifica el artículo 49. La publicación fue el 11/11/1996. La búsqueda en el repositorio oficial de debates y actas del Pleno no permitió identificar el proyecto ni una votación nominal.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26683.pdf#page=1",
-        "https://www3.congreso.gob.pe/Docs/DGP/DIDP/files/nir-23-24/nir_82.pdf#page=9",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "01571/1996-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/0E8964B58BDAD8B40525778B005CDDF6?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "1996-10-31",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto sustitutorio del Proyecto de Ley 1571/96-CR, que modifica el inciso 1 del artículo 13 del Código Penal; sin cuenta impresa.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/57AC67FE6528B0E4052578160059BD25/$FILE/PLO-1996-15A.pdf#page=5"
+      },
+      {
+        "fecha": "1996-11-11",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26682",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/cb8c1bd411e60d090525778b0056d81f/$FILE/L26682.pdf"
+      }
+    ]
   },
   "ley-26683": {
-    "brecha": {
-      "detalle": "El artículo único de la Ley 26683 sustituye el artículo 49 del Código Penal sobre delito continuado: eleva en un tercio el máximo cuando las infracciones perjudican a varias personas y excluye la regla para bienes personales de sujetos distintos. La publicación fue el 11/11/1996. La búsqueda en el repositorio oficial de debates y actas del Pleno no permitió identificar el proyecto ni una votación nominal.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26683.pdf#page=2",
-        "https://www3.congreso.gob.pe/Docs/DGP/DIDP/files/nir-23-24/nir_82.pdf#page=9",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "00146/1995-CR",
+    "acumulados": [
+      "00586/1995-CR",
+      "01025/1995-CR",
+      "01998/1996-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/698E9C82238114C80525778B00756675?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "1996-05-23",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó por unanimidad el texto sustitutorio de los Proyectos de Ley Núms. 146/95-CR, 586/95-CR y 1025/95-CR, que incorporaba el delito masa al Código Penal.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/FCEEE5C9FB30E120052578160059FBD0/$FILE/SLO-1995-12A.pdf#page=6"
+      },
+      {
+        "fecha": "1996-10-31",
+        "estado": "APROBADA LA INSISTENCIA",
+        "detalle": "El Pleno aprobó por unanimidad el texto sustitutorio recaído en la observación del Poder Ejecutivo sobre la autógrafa, modificando el artículo 49º del Código Penal e incorporando el delito masa.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/57AC67FE6528B0E4052578160059BD25/$FILE/PLO-1996-15A.pdf#page=4"
+      },
+      {
+        "fecha": "1996-11-11",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26683",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/cb8c1bd411e60d090525778b0056d81f/$FILE/L26682.pdf"
+      }
+    ]
   },
   "ley-26690": {
-    "brecha": {
-      "detalle": "La Ley 26690 sustituye el artículo 228 del Código Penal: sanciona con pena privativa de libertad de tres a ocho años y de 180 a 365 días-multa a quien destruya, altere o extraiga del país bienes prehispánicos del Patrimonio Cultural, o no los retorne conforme a la autorización. La ley se publicó el 30/11/1996. La búsqueda en el repositorio oficial de debates y actas del Pleno no permitió identificar el proyecto ni una votación nominal.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26690.pdf",
-        "https://www3.congreso.gob.pe/Docs/DGP/DIDP/files/nir_39_modificaciones_al_c%C3%93digo_penal_y_delitos_regulados_por_leyes_penales_especiales.pdf",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "00388/1995-CR",
+    "acumulados": [
+      "02151/1996-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/0007133770931A3C05257792007203D4?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "1996-11-07",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el proyecto sustitutorio que modifica el artículo 228 del Código Penal; sin cuenta impresa.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/42FC5E0EFB176C0F052578160059BD26/$FILE/PLO-1996-16.pdf#page=1"
+      },
+      {
+        "fecha": "1996-11-30",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26690",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/6df988d6d4d89a1a052577920071d86f/$FILE/L%2026690.pdf"
+      }
+    ]
   },
   "ley-26707": {
-    "brecha": {
-      "detalle": "La Ley 26707 renombra el Título VII del Libro IX del Código Civil como Registro de Sucesiones Intestadas; sustituye los artículos 2008.6 y 2041; modifica el artículo 833.2 del Código Procesal Civil para ordenar la anotación en el registro de sucesiones intestadas y en los demás registros de bienes o derechos del causante; y modifica la Ley 26366. La publicación oficial fue el 12/12/1996. La búsqueda en el repositorio oficial de debates y actas del Pleno no permitió identificar el proyecto ni una votación nominal.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26707.pdf",
-        "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00768.pdf#page=162",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "02005/1996-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/6B11D90B13C26CAD052577740050C4D2?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "1996-11-28",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el proyecto sustitutorio de la Ley Orgánica del Consejo Nacional de la Magistratura por 68 votos a favor, 7 en contra y 9 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/F300A92D2744F98B052578160059BD2F/$FILE/PLO-1996-21A.pdf#page=36",
+        "votos": {
+          "favor": 68,
+          "contra": 7,
+          "abstencion": 9
+        }
+      },
+      {
+        "fecha": "1996-12-12",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26707",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/8efca58224b1acf005257774005212ef/$FILE/L26707.pdf"
+      }
+    ]
   },
   "ley-26713": {
-    "brecha": {
-      "detalle": "El artículo 1 de la Ley 26713 modifica el numeral 3 del artículo 425 del Código Penal sobre quiénes se consideran funcionarios o servidores públicos. El artículo 2 sustituye el artículo 384 sobre colusión. La publicación oficial fue el 27/12/1996. La búsqueda en el repositorio oficial de debates y actas del Pleno no permitió identificar el proyecto ni una votación nominal.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/documentos/Leyes/26713.pdf",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "02024/1996-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/BD62E01051FAE513052577750052CE38?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "1996-12-12",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto sustitutorio que modifica los artículos 384 y 425 del Código Penal; rectificada la votación, ratificó el resultado por 64 votos a favor y 11 en contra.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/40377076880157ca052580fe00563872/$FILE/PLO-1996-23A.pdf#page=12",
+        "votos": {
+          "favor": 64,
+          "contra": 11
+        }
+      },
+      {
+        "fecha": "1996-12-27",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26713",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/66bb79e1593b3975052577750053f30c/$FILE/L26713.pdf"
+      }
+    ]
   },
   "ley-26714": {
-    "brecha": {
-      "detalle": "El artículo 1 de la Ley 26714 sustituye los artículos 252 a 258 y 261 del Código Penal sobre falsificación de billetes, monedas y valores. Su artículo 3 reconoce al Banco Central de Reserva como agraviado en los delitos de los artículos 252 a 260. La ley se publicó el 27/12/1996. La búsqueda en el repositorio oficial de debates y actas del Pleno no permitió identificar el proyecto ni una votación nominal.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26714.pdf",
-        "https://www3.congreso.gob.pe/Docs/DGP/DIDP/files/nir_39_modificaciones_al_c%C3%93digo_penal_y_delitos_regulados_por_leyes_penales_especiales.pdf#page=26",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "01981/1996-CR",
+    "acumulados": [
+      "02007/1996-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/E2B5447A5F540CC205257775006651FD?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "1996-12-12",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto sustitutorio que modifica los artículos 252 a 258 y 261 del Código Penal, con las sugerencias de Alva Orlandini; sin cuenta impresa.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/3c3aff25a9ab7ef4052580fe0055c6e0/$FILE/PLO-1996-23.pdf#page=47"
+      },
+      {
+        "fecha": "1996-12-27",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26714",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/cb776db2b71ed9e605257775006d6dda/$FILE/L26714.pdf"
+      }
+    ]
   },
   "ley-26741": {
-    "brecha": {
-      "detalle": "La Segunda Disposición Final de la Ley 26741 sustituye el artículo 2010 del Código Civil: la inscripción se hace en virtud de título que conste en instrumento público, salvo disposición contraria. La ley deroga íntegramente el Decreto Legislativo 836, que había permitido el formulario registral. La publicación oficial fue el 11/01/1997. La búsqueda en el repositorio oficial de debates y actas del Pleno no permitió identificar el proyecto ni una votación nominal.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26741.pdf",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "02364/1996-CR",
+    "acumulados": [
+      "02381/1996-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/AAD43D911425207805257777005672D3?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "1996-12-27",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto sustitutorio del Proyecto de Ley Nº 2364/96-CR; rectificada la votación, ratificó el resultado por 47 votos a favor, 6 en contra y 8 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/D4C9DE800D0BE9E9052578160059BD3A/$FILE/PLO-1996-24A.pdf#page=9",
+        "votos": {
+          "favor": 47,
+          "contra": 6,
+          "abstencion": 8
+        }
+      },
+      {
+        "fecha": "1997-01-11",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26741",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/d20ca1b96ba045e40525777700564cb4/$FILE/L%2026741.pdf"
+      }
+    ]
   },
   "ley-26758": {
-    "brecha": {
-      "detalle": "El artículo 1 deroga el Decreto Ley 25662, y el artículo 2 incorpora el artículo 46-A al Código Penal. El artículo 3 permite a las personas condenadas bajo el decreto ley pedir la sustitución de la sanción. La ley se publicó el 14/03/1997. La búsqueda en el repositorio oficial de debates y actas del Pleno no permitió identificar el proyecto ni una votación nominal.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26758.pdf",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "00187/1995-CR",
+    "acumulados": [
+      "00201/1995-CR",
+      "00471/1995-CR",
+      "00488/1995-CR",
+      "02369/1996-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/1A07C31F68AFCC100525777C007744F3?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "1997-02-27",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto sustitutorio de los Proyectos de Ley 187/95-CR y 2369/96-CR; sin cuenta impresa.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/C44CFF73FB2E886F052578160059BD42/$FILE/PLO-1996-29A.pdf#page=1"
+      },
+      {
+        "fecha": "1997-03-14",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26758",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/4d82946d847971130525777c0076e50f/$FILE/L%2026758.pdf"
+      }
+    ]
   },
   "ley-26770": {
-    "proyecto": "02023/1996-CR",
+    "proyecto": "01147/1995-CR",
     "acumulados": [
       "01702/1996-CR",
       "01934/1996-CR",
+      "02023/1996-CR",
       "02184/1996-CR",
       "02280/1996-CR"
     ],
-    "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/CLProLey1995.nsf/e3b9fd5d0eae135805256dec006f5871/62c5f54cae9bbd6e05256ce10069f6d8?Click=&OpenDocument=",
-    "brecha": {
-      "detalle": "El artículo 1 modifica el inciso 3 del artículo 78 del Código Penal: en los casos de acción privada, añade desistimiento y transacción como causas de extinción. El artículo 2 sustituye el artículo 178: prescribe alimentos para la prole, delimita los casos de acción privada y conserva para el artículo 175 la exención por matrimonio con consentimiento. El registro del Congreso identifica el Proyecto 2023/1996-CR, aprobado el 03/04/1997, y agrupa 1702, 1934, 2184 y 2280/1996-CR. No muestra votación nominal ni los títulos individuales de 1702, 2184 y 2280; el testimonio de Beatriz Merino en una publicación del Congreso identifica su autoría del Proyecto 1934 y describe esa propuesta. La publicación de la Ley fue el 15/04/1997.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26770.pdf",
-        "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/CLProLey1995.nsf/e3b9fd5d0eae135805256dec006f5871/62c5f54cae9bbd6e05256ce10069f6d8?Click=&OpenDocument=",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/",
-        "https://www2.congreso.gob.pe/sicr/cendocbib/con_uibd.nsf/F133B7F034D38D66052574AC006C9C67/$FILE/Townsend_Cuotas_Oportunidades.pdf"
-      ]
-    },
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/C4EF7D7C61B73B98052577810072111C?OpenDocument",
     "seguimientos": [
+      {
+        "fecha": "1997-04-03",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el proyecto sustitutorio que modifica los artículos 78, inciso 3, y 178 del Código Penal; el debate no imprime una cuenta de votos; aprobación sin cuenta impresa.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/142973796B05B10505257816005973AC/$FILE/SLO-1996-6.pdf#page=121"
+      },
       {
         "fecha": "1997-04-15",
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 26770",
-        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26770.pdf"
-      },
-      {
-        "fecha": "1997-04-03",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "La ficha del Congreso registra el dictamen favorable de Justicia por mayoría, el pase a Orden del Día y la aprobación del proyecto.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/CLProLey1995.nsf/e3b9fd5d0eae135805256dec006f5871/62c5f54cae9bbd6e05256ce10069f6d8?Click=&OpenDocument="
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/fd114738d476f05a052577810071bc97/$FILE/L26770.pdf"
       }
     ]
   },
   "ley-26788": {
-    "brecha": {
-      "detalle": "El artículo 1 incorpora los artículos 121-A y 122-A al Código Penal, con penas agravadas por lesiones a menores de catorce años y por el vínculo del agente con la víctima, y prevé penas mayores si la víctima muere y el resultado era previsible. El artículo 2 añade al artículo 441 un agravante para lesiones a menores de catorce años por padres, tutores, guardadores o responsables, y deja a criterio judicial los sujetos de la Ley 26260. El Congreso promulgó la ley el 30/04/1997 conforme al artículo 108 de la Constitución; se publicó el 16/05/1997. La consulta del registro de proyectos del Congreso y del repositorio de debates plenarios no permitió identificar el expediente legislativo ni una votación nominal.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26789.pdf#page=1",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/",
-        "https://www2.congreso.gob.pe/sicr/cendocbib/con2_uibd.nsf/771198DA8AB8D48A052577BD006EABC3/$FILE/DLeg_635.pdf#page=43"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "00144/1995-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/8AE5011490E2307A0525778900751FF2?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "1997-03-06",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó con modificaciones el texto sustitutorio del Proyecto de Ley 144/95-CR, que incorpora los artículos 121-A y 122-A al Código Penal; sin cuenta impresa.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/2EEEEE5B47AEDC2705257816005973A5/$FILE/SLO-1996-2A.pdf#page=43"
+      },
+      {
+        "fecha": "1997-05-16",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26788",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/a9e5815282fc0eea052577890074e5fe/$FILE/26788.pdf"
+      }
+    ]
   },
   "ley-26813": {
-    "brecha": {
-      "detalle": "El artículo único sustituye el inciso 2 del artículo 104 del Código Civil. Precisa cuándo el Consejo de Supervigilancia de Fundaciones puede designar o reemplazar administradores, prohíbe nombrar beneficiarios o representantes de beneficiarios en ese supuesto y declara indelegable el cargo. La consulta del registro de proyectos del Congreso y del repositorio de debates plenarios no permitió identificar el expediente legislativo ni una votación nominal. La ley fue promulgada el 19/06/1997 y publicada el 20/06/1997.",
-      "fuentes": [
-        "https://www.leyes.congreso.gob.pe/documentos/Leyes/26813.pdf#page=1",
-        "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/CLProLey1995.nsf/",
-        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/"
-      ]
-    },
-    "seguimientos": []
+    "proyecto": "02535/1996-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/42C2972B3A006DC2052580CE0046D900?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "1997-06-05",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó con modificaciones el texto sustitutorio del Proyecto de Ley 2535/96-CR, que modifica el inciso 2 del artículo 104 del Código Civil; sin cuenta impresa.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/14237976C677A72D05257816005973C6/$FILE/SLO-1996-21.pdf#page=41"
+      },
+      {
+        "fecha": "1997-06-20",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26813",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/6244793fbe6005d505257773007701a7/$FILE/L26813.pdf"
+      }
+    ]
   },
   "ley-26828": {
     "proyecto": "02403/1996-CR",
@@ -572,7 +754,12 @@
         "fecha": "1998-09-24",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El Pleno aprobó el Proyecto 3622/97-CR, Ley de Adopciones Tutelares de Menores de Edad declarados judicialmente en abandono, con 63 votos a favor, 4 en contra y 5 abstenciones.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/6DA4B9E9DD475C4F05256D810053DADD"
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/6DA4B9E9DD475C4F05256D810053DADD",
+        "votos": {
+          "favor": 63,
+          "contra": 4,
+          "abstencion": 5
+        }
       },
       {
         "fecha": "1998-10-03",
@@ -610,7 +797,12 @@
         "fecha": "1998-12-11",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El Pleno aprobó el texto sustitutorio del Proyecto 3869/98-CR, iniciativa del Poder Ejecutivo para modificar el artículo 22 del Código Penal sobre responsabilidad restringida por edad, por 65 votos a favor, 2 en contra y 4 abstenciones.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052566D80007971D/$FILE/PLO-1998-21B.pdf#page=18"
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052566D80007971D/$FILE/PLO-1998-21B.pdf#page=18",
+        "votos": {
+          "favor": 65,
+          "contra": 2,
+          "abstencion": 4
+        }
       },
       {
         "fecha": "1998-12-25",
@@ -632,8 +824,13 @@
       {
         "fecha": "1998-12-22",
         "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó por 54 votos a favor, 6 en contra y 7 abstenciones el texto sustitutorio de los Proyectos 2481, 2588, 2591 y 2708/96-CR sobre prueba biológica, genética u otra de validez científica en la declaración de paternidad y maternidad. El acta identifica a Jorge Salazar Vargas, Lourdes Flores Nano, Edith Mellado Céspedes y Susana Díaz Díaz, respectivamente. La ficha individual localizada corresponde al Proyecto 2708; no se localizaron fichas individuales con sus títulos para los Proyectos 2481, 2588 y 2591.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/7ACD8BB105A6927605256D810053DAEC"
+        "detalle": "El Pleno aprobó por 54 votos a favor, 6 en contra y 7 abstenciones el texto sustitutorio de los Proyectos 2481, 2588, 2591 y 2708/96-CR sobre prueba biológica, genética u otra de validez científica en la declaración de paternidad y maternidad. El acta identifica a Jorge Salazar Vargas, Lourdes Flores Nano, Edith Mellado Céspedes y Susana Díaz Díaz, respectivamente.",
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/7ACD8BB105A6927605256D810053DAEC",
+        "votos": {
+          "favor": 54,
+          "contra": 6,
+          "abstencion": 7
+        }
       },
       {
         "fecha": "1999-01-06",
@@ -662,8 +859,13 @@
       {
         "fecha": "1999-01-13",
         "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó por 75 votos a favor, ninguno en contra y una abstención el texto sustitutorio que modifica los artículos 124 y 274 del Código Penal. El acta de votación identifica los Proyectos 3278, 3414, 3443, 3469, 3472, 3488, 3533 y 3627/1997-CR, y 4053, 4214 y 4250/1998-CR. La Agenda Informativa del 22 de diciembre de 1998 lista diez iniciativas y fecha su trámite; el acta de votación incorpora además el Proyecto 4214/1998-CR. El borrador del Diario de los Debates discrepa en los sufijos de 4214 y 4250. No se localizaron fichas individuales con título propio para los Proyectos 3278, 3414, 3443, 3469, 3472, 3488, 3533, 3627, 4053 y 4250. La Agenda describe el Proyecto 4214/1998-CR como una modificación del Código Procesal Penal sobre homicidio, lesiones culposas y conducción en estado de ebriedad o drogadicción.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/Acta_Pleno/05256D7B00750443052566FB0001D35F"
+        "detalle": "El Pleno aprobó por 75 votos a favor, ninguno en contra y una abstención el texto sustitutorio que modifica los artículos 124 y 274 del Código Penal. El acta de votación identifica los Proyectos 3278, 3414, 3443, 3469, 3472, 3488, 3533 y 3627/1997-CR, y 4053, 4214 y 4250/1998-CR. La Agenda Informativa del 22 de diciembre de 1998 lista diez iniciativas y fecha su trámite; el acta de votación incorpora además el Proyecto 4214/1998-CR. El borrador del Diario de los Debates discrepa en los sufijos de 4214 y 4250. La Agenda describe el Proyecto 4214/1998-CR como una modificación del Código Procesal Penal sobre homicidio, lesiones culposas y conducción en estado de ebriedad o drogadicción.",
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/Acta_Pleno/05256D7B00750443052566FB0001D35F",
+        "votos": {
+          "favor": 75,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "1999-01-23",
@@ -682,7 +884,12 @@
         "fecha": "1999-03-11",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El Pleno aprobó por 60 votos a favor, ninguno en contra y 3 abstenciones el texto sustitutorio del Proyecto 3872/98-CR, que modifica el artículo 397 del Código Penal sobre negociación incompatible con el cargo público.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256732000783B3/$FILE/SLO-1998-3.pdf#page=36"
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256732000783B3/$FILE/SLO-1998-3.pdf#page=36",
+        "votos": {
+          "favor": 60,
+          "contra": 0,
+          "abstencion": 3
+        }
       },
       {
         "fecha": "1999-03-26",
@@ -702,8 +909,13 @@
       {
         "fecha": "1999-04-22",
         "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó el texto sustitutorio de los Proyectos 3991/98-CR y 4185/98-CR con 57 votos a favor, 12 en contra y 19 abstenciones. El acta contiene las listas nominales. El Informe Defensorial 21 identifica a Beatriz Merino Lucero como autora del Proyecto 3991/98-CR y a Ana Elena Townsend Diez Canseco como autora del Proyecto 4185/98-CR; describe que ambos proponían modificar el artículo 178 del Código Penal para que los delitos contra la libertad sexual fueran perseguibles de oficio, con excepción de la seducción. No se localizó el título individual de cada proyecto.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/FDAAC7759A95B60A05256D810053DAF8"
+        "detalle": "El Pleno aprobó el texto sustitutorio de los Proyectos 3991/98-CR y 4185/98-CR con 57 votos a favor, 12 en contra y 19 abstenciones. El acta contiene las listas nominales. El Informe Defensorial 21 identifica a Beatriz Merino Lucero como autora del Proyecto 3991/98-CR y a Ana Elena Townsend Diez Canseco como autora del Proyecto 4185/98-CR; describe que ambos proponían modificar el artículo 178 del Código Penal para que los delitos contra la libertad sexual fueran perseguibles de oficio, con excepción de la seducción.",
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/FDAAC7759A95B60A05256D810053DAF8",
+        "votos": {
+          "favor": 57,
+          "contra": 12,
+          "abstencion": 19
+        }
       },
       {
         "fecha": "1999-05-17",
@@ -721,8 +933,11 @@
       {
         "fecha": "1999-04-08",
         "estado": "APROBADO EN EL PLENO",
-        "detalle": "El acta identifica el Proyecto 3249-98-CR, atribuye la iniciativa a Flores-Araoz Esparza y registra la aprobación por unanimidad, con 69 votos a favor, del texto sustitutorio para modificar los artículos 243 y 248 del Código Civil. El Diario de los Debates de la sesión del 18 de marzo de 1999 lo identifica como Proyecto 3249-97-CR. Se conserva el número consignado en el acta de aprobación.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/4D9E0DC67646C4BC05256D810053DAF6"
+        "detalle": "El acta identifica el Proyecto 3249-98-CR, atribuye la iniciativa a Flores-Araoz Esparza y registra la aprobación por unanimidad, con 69 votos a favor, del texto sustitutorio para modificar los artículos 243 y 248 del Código Civil. El Diario de los Debates de la sesión del 18 de marzo de 1999 lo identifica como Proyecto 3249-97-CR. El registro de proyectos lo fecha el 3 de diciembre de 1997, por lo que se usa ese año.",
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/4D9E0DC67646C4BC05256D810053DAF6",
+        "votos": {
+          "favor": 69
+        }
       },
       {
         "fecha": "1999-05-23",
@@ -741,7 +956,12 @@
         "fecha": "1999-06-03",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El acta identifica el Proyecto 4806-98-CR como remitido por el Poder Ejecutivo y registra la aprobación del texto sustitutorio de la Ley de Fortalecimiento del Sistema de Reestructuración Patrimonial por 82 votos a favor, ninguno en contra y 5 abstenciones.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/1AA40F19C0F95B1005256D810053DB00"
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/1AA40F19C0F95B1005256D810053DB00",
+        "votos": {
+          "favor": 82,
+          "contra": 0,
+          "abstencion": 5
+        }
       },
       {
         "fecha": "1999-06-24",
@@ -762,7 +982,10 @@
         "fecha": "1999-06-10",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El acta atribuye el Proyecto 2029-96-CR a Estrada Choque y el Proyecto 3870-98-CR a Samalvides Dongo. El Pleno aprobó por unanimidad la fórmula que modifica el artículo 389 del Código Penal: 80 votos a favor y 83 congresistas presentes. El acta no desglosa votos en contra ni abstenciones.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/67E9CE5F8B0936D405256D810053DB03"
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/67E9CE5F8B0936D405256D810053DB03",
+        "votos": {
+          "favor": 80
+        }
       },
       {
         "fecha": "1999-07-07",
@@ -809,7 +1032,12 @@
         "fecha": "1999-09-30",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El acta identifica el Proyecto 4607-98-CR, atribuye su autoría a Alva Orlandini y registra la aprobación de la modificación del artículo 458 del Código Civil por 75 votos a favor, ninguno en contra y 3 abstenciones, con 80 congresistas presentes.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/CC9EA286B2659E4705256D810053DB15"
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/CC9EA286B2659E4705256D810053DB15",
+        "votos": {
+          "favor": 75,
+          "contra": 0,
+          "abstencion": 3
+        }
       },
       {
         "fecha": "1999-10-18",
@@ -828,7 +1056,12 @@
         "fecha": "1999-10-07",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El acta atribuye el proyecto a Avendaño Valdez y registra la aprobación de la modificación de los artículos 32 y 52 del Código Penal por 85 votos a favor, ninguno en contra y ninguna abstención.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/E9337135BF8C73C705256D810053DB16"
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/E9337135BF8C73C705256D810053DB16",
+        "votos": {
+          "favor": 85,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "1999-10-20",
@@ -849,7 +1082,12 @@
         "fecha": "1999-11-04",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El acta identifica los Proyectos 3531 y 3561/97-CR y registra la aprobación de la modificación de los artículos 46, 241, 389 y 393 del Código Civil por 62 votos a favor, 6 en contra y 17 abstenciones.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/DDECD10F01BC9EBA05256D810053DB1B"
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/DDECD10F01BC9EBA05256D810053DB1B",
+        "votos": {
+          "favor": 62,
+          "contra": 6,
+          "abstencion": 17
+        }
       },
       {
         "fecha": "1999-11-14",
@@ -868,7 +1106,12 @@
         "fecha": "1999-11-04",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "Al resolver la observación presidencial, el Pleno aprobó con modificaciones el texto sustitutorio del Proyecto 4183/98-CR que incorpora al Código Penal los delitos contra el orden migratorio, por 80 votos a favor, ninguno en contra y una abstención.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/DDECD10F01BC9EBA05256D810053DB1B"
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/DDECD10F01BC9EBA05256D810053DB1B",
+        "votos": {
+          "favor": 80,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "1999-11-15",
@@ -887,7 +1130,12 @@
         "fecha": "1999-12-14",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El acta identifica el Proyecto 5509-99-CR, presentado por el Poder Ejecutivo, para modificar los artículos 296-B y 402 del Código Penal. El Pleno aprobó la redacción final por 68 votos a favor, 16 en contra y 12 abstenciones.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/21DDB99381C6CA5505256D810053DB23"
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/21DDB99381C6CA5505256D810053DB23",
+        "votos": {
+          "favor": 68,
+          "contra": 16,
+          "abstencion": 12
+        }
       },
       {
         "fecha": "1999-12-17",
@@ -909,7 +1157,10 @@
         "fecha": "1999-12-09",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El dictamen y la rúbrica de votación identifican los Proyectos 3856, 4193 y 4233/98-CR para modificar los artículos 228, 230 y 231 del Código Penal; la intervención de apertura del debate escribe 4233/99-CR. El Pleno aprobó por unanimidad el texto sustitutorio con 93 votos a favor.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256843000526C3/$FILE/PLO-1999-21.pdf#page=31"
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256843000526C3/$FILE/PLO-1999-21.pdf#page=31",
+        "votos": {
+          "favor": 93
+        }
       },
       {
         "fecha": "1999-12-26",
@@ -928,7 +1179,12 @@
         "fecha": "2000-05-03",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El acta identifica el Proyecto 2505-96-CR, cuya autógrafa había sido observada por el Ejecutivo. Tras debatir las observaciones y corregir el texto, el Pleno aprobó el proyecto por 52 votos a favor, 3 en contra y 12 abstenciones.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/D0C0BCDAF26C230205256D810053DB27"
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/D0C0BCDAF26C230205256D810053DB27",
+        "votos": {
+          "favor": 52,
+          "contra": 3,
+          "abstencion": 12
+        }
       },
       {
         "fecha": "2000-05-22",
@@ -948,14 +1204,22 @@
       {
         "fecha": "2000-05-04",
         "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó por unanimidad, con 65 votos, el texto sustitutorio de los Proyectos 4173 y 4184/98-CR sobre delitos de discriminación; el texto incorporó al Código Penal el artículo 323.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568D6001517A0/$FILE/SLO-1999-3C.pdf#page=1"
+        "detalle": "El Pleno aprobó por unanimidad, con 65 votos a favor, el texto sustitutorio de los Proyectos 4173 y 4184/98-CR sobre delitos de discriminación; el texto incorporó al Código Penal el artículo 323.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568D6001517A0/$FILE/SLO-1999-3C.pdf#page=1",
+        "votos": {
+          "favor": 65
+        }
       },
       {
         "fecha": "2000-05-10",
         "estado": "RECONSIDERACIÓN APROBADA EN EL PLENO",
         "detalle": "El Pleno aprobó por 69 votos a favor, 2 en contra y 4 abstenciones la reconsideración del artículo 323, para retirar la frase redundante «por su identidad sexual»; el texto publicado no contiene esa frase.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568DB007649D1/$FILE/SLO-1999-4.pdf#page=3"
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568DB007649D1/$FILE/SLO-1999-4.pdf#page=3",
+        "votos": {
+          "favor": 69,
+          "contra": 2,
+          "abstencion": 4
+        }
       },
       {
         "fecha": "2000-05-29",
@@ -974,7 +1238,12 @@
         "fecha": "2000-05-19",
         "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
         "detalle": "La Comisión Permanente aprobó por 13 votos a favor, ninguno en contra y una abstención el Proyecto 4195-98-CR, nueva Ley de Títulos Valores; su cuarta disposición modificatoria ajustó el artículo 215 del Código Penal.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/A2B3B8A4221CC6AA05256D810053DB2C"
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/A2B3B8A4221CC6AA05256D810053DB2C",
+        "votos": {
+          "favor": 13,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2000-06-19",
@@ -992,8 +1261,11 @@
       {
         "fecha": "2000-06-01",
         "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó por unanimidad, con 65 votos, el texto sustitutorio del Proyecto 5650/99-CR sobre medios electrónicos para manifestar voluntad y firma electrónica.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568F200148741/$FILE/SLO-1999-6C.pdf#page=29"
+        "detalle": "El Pleno aprobó por unanimidad, con 65 votos a favor, el texto sustitutorio del Proyecto 5650/99-CR sobre medios electrónicos para manifestar voluntad y firma electrónica.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568F200148741/$FILE/SLO-1999-6C.pdf#page=29",
+        "votos": {
+          "favor": 65
+        }
       },
       {
         "fecha": "2000-06-24",
@@ -1012,7 +1284,12 @@
         "fecha": "2000-06-22",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El Pleno aprobó por 53 votos a favor, 4 en contra y 12 abstenciones el texto sustitutorio del Proyecto 5763/99-CR, Ley modificatoria y complementaria de la Ley de Reestructuración Patrimonial.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256906006FC9C6/$FILE/SLO-1999-9B.pdf#page=20"
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256906006FC9C6/$FILE/SLO-1999-9B.pdf#page=20",
+        "votos": {
+          "favor": 53,
+          "contra": 4,
+          "abstencion": 12
+        }
       },
       {
         "fecha": "2000-06-29",
@@ -1031,7 +1308,12 @@
         "fecha": "2000-06-21",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "Tras las observaciones del Presidente de la República a la autógrafa, el Pleno aprobó el texto sustitutorio final del Proyecto 5071/99-CR por 66 votos a favor, ninguno en contra y ninguna abstención. El Diario de Debates nombra este proyecto y no identifica otros proyectos acumulados.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256906005241AA/$FILE/SLO-1999-9A.pdf#page=21"
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256906005241AA/$FILE/SLO-1999-9A.pdf#page=21",
+        "votos": {
+          "favor": 66,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2000-07-17",
@@ -1060,13 +1342,63 @@
         "fecha": "2000-07-05",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El Pleno aprobó por 75 votos a favor, ninguno en contra y una abstención el texto sustitutorio de los Proyectos 5765, 4318, 5015, 5030, 5032, 5039, 5042, 5619, 5694 y 5695-99-CR. La octava disposición final y transitoria sustituye el artículo 272 del Código Penal.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/E4561950E3822E7005256D810053DB35"
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/E4561950E3822E7005256D810053DB35",
+        "votos": {
+          "favor": 75,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2000-07-31",
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 27335, que modifica diversos artículos del Código Tributario y extingue sanciones tributarias.",
         "fuente": "https://leyes.congreso.gob.pe/Documentos/Leyes/27335.pdf#page=1"
+      }
+    ]
+  },
+  "ley-27420": {
+    "proyecto": "00394/2000-CR",
+    "acumulados": [
+      "00878/2000-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_2000.nsf/LeyesenWeb/170FC13EE88DEF0C052576C7005C9C1F?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2001-01-24",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó con modificaciones el proyecto acumulado por 73 votos a favor, ninguno en contra y una abstención. Una nota manuscrita solicita computar un voto adicional a favor de los Proyectos 394, 878 y 880.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/0/5b883e970a918e7e052576c70073e54e/$FILE/AV0039424012001.pdf#page=2",
+        "votos": {
+          "favor": 73,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2001-02-07",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27420",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/8c811f34b6d3c29805257a9900545ae2/$FILE/27420.pdf"
+      }
+    ]
+  },
+  "ley-27442": {
+    "proyecto": "01026/2000-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_2000.nsf/LeyesenWeb/915EFA38CB30D86D052576C8007A8404?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2001-03-15",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el texto sustitutorio que modifica el artículo 379 del Código Civil; sin cuenta impresa.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/50dd467a5aab1d73052576d50058bfa2/$FILE/TSCP20-A15032001.pdf#page=186"
+      },
+      {
+        "fecha": "2001-04-02",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27442",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/2227630e5ef9442405257a99006d13c7/$FILE/27442.pdf"
       }
     ]
   },
@@ -1098,7 +1430,12 @@
         "fecha": "2001-05-24",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El Pleno aprobó por 58 votos a favor, ninguno en contra y 15 abstenciones el texto sustitutorio del Proyecto 979/2000-CR. El texto modifica el artículo 1 del Decreto Legislativo 896 y restablece, entre otros, los artículos 108, 152, 173, 173-A, 188, 189 y 200 del Código Penal; el acta no identifica proyectos acumulados.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/2C4E478B6E67A75B05256D810053DB7E"
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/2C4E478B6E67A75B05256D810053DB7E",
+        "votos": {
+          "favor": 58,
+          "contra": 0,
+          "abstencion": 15
+        }
       },
       {
         "fecha": "2001-06-05",
@@ -1116,8 +1453,13 @@
       {
         "fecha": "2001-05-24",
         "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó por 72 votos a favor, ninguno en contra y dos abstenciones el texto sustitutorio del Proyecto 643/2000-CR, que modifica el inciso 2 del artículo 135 del Código Penal. El acta nombra el proyecto votado y registra la lista nominal de votos a favor y abstenciones.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/2C4E478B6E67A75B05256D810053DB7E"
+        "detalle": "El Pleno aprobó por 72 votos a favor, ninguno en contra y 2 abstenciones el texto sustitutorio del Proyecto 643/2000-CR, que modifica el inciso 2 del artículo 135 del Código Penal. El acta nombra el proyecto votado y registra la lista nominal de votos a favor y abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/2C4E478B6E67A75B05256D810053DB7E",
+        "votos": {
+          "favor": 72,
+          "contra": 0,
+          "abstencion": 2
+        }
       },
       {
         "fecha": "2001-06-13",
@@ -1139,13 +1481,47 @@
         "fecha": "2001-05-24",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El Pleno aprobó por unanimidad el texto sustitutorio de los Proyectos 582, 1305 y 1816/2000-CR, con 84 votos a favor y 85 congresistas presentes. El artículo 7 incorpora un párrafo al artículo 401 del Código Penal. El encabezado de la lista nominal del acta dice 1806, pero el debate y la ficha oficial del expediente identifican el proyecto acumulado como 1816.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/2C4E478B6E67A75B05256D810053DB7E"
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/2C4E478B6E67A75B05256D810053DB7E",
+        "votos": {
+          "favor": 84
+        }
       },
       {
         "fecha": "2001-06-15",
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 27482, que regula la publicación de la declaración jurada de ingresos y de bienes y rentas de los funcionarios y servidores públicos del Estado.",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27482.pdf#page=1"
+      }
+    ]
+  },
+  "ley-27495": {
+    "proyecto": "00154/2000-CR",
+    "acumulados": [
+      "00171/2000-CR",
+      "00278/2000-CR",
+      "00555/2000-CR",
+      "00565/2000-CR",
+      "00655/2000-CR",
+      "00795/2000-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_2000.nsf/LeyesenWeb/353995E140B871C6052576DA0070F32F?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2001-06-07",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto sustitutorio que incorpora la separación de hecho como causal de separación de cuerpos y divorcio, con modificaciones, por 53 votos a favor, 23 en contra y 2 abstenciones; la transcripción coincide.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/b80fae9fd163ffdd052576d2005e22a9/$FILE/TSP25B070601.pdf#page=61",
+        "votos": {
+          "favor": 53,
+          "contra": 23,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2001-07-07",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27495",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/cbd8d8e4b167350d05257a9a006b6afe/$FILE/27495.pdf"
       }
     ]
   },
@@ -1158,7 +1534,12 @@
         "fecha": "2001-11-21",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El Pleno aprobó por 79 votos a favor, ninguno en contra y ninguna abstención el texto sustitutorio del Proyecto 451/2001-CR, con 84 congresistas presentes; se dejó constancia del voto favorable de Alva Castro. La ley modifica los artículos 254, 255 y 257 e incorpora el artículo 257-A del Código Penal. El Diario de Debates identifica la iniciativa original como presentada por el Banco Central de Reserva del Perú.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/052564B400212FE105256B0C00547716/$FILE/PLO-2001-31.pdf#page=76"
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/052564B400212FE105256B0C00547716/$FILE/PLO-2001-31.pdf#page=76",
+        "votos": {
+          "favor": 79,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2001-12-13",
@@ -1179,7 +1560,12 @@
         "fecha": "2001-12-18",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El Pleno aprobó por 56 votos a favor, 7 en contra y 12 abstenciones el texto sustitutorio de los Proyectos 264 y 615/2001-CR, que incorpora el capítulo de manipulación genética al Código Penal. La ficha del expediente también lista el Proyecto 203/2001-CR, pero el Diario de Debates solo identifica los Proyectos 264 y 615; queda sin conciliar si el 203 fue acumulado al texto votado.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256B3B006D917A"
+        "fuente": "https://www2.congreso.gob.pe/Sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256B3B006D917A",
+        "votos": {
+          "favor": 56,
+          "contra": 7,
+          "abstencion": 12
+        }
       },
       {
         "fecha": "2002-01-16",
@@ -1200,13 +1586,42 @@
         "fecha": "2001-12-19",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El Pleno aprobó con modificaciones el texto sustitutorio recaído en los Proyectos 444 y 1220/2001-CR por 54 votos a favor, ninguno en contra y ninguna abstención, con 57 congresistas presentes. El artículo 2 incorpora el artículo 288-A al Código Penal.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/052564B400212FE105256B280017A200/$FILE/PLO-2001-36F.pdf#page=3"
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/052564B400212FE105256B280017A200/$FILE/PLO-2001-36F.pdf#page=3",
+        "votos": {
+          "favor": 54,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2002-01-23",
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 27645, Ley que regula la Comercialización del Alcohol Metílico.",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27645.pdf#page=1"
+      }
+    ]
+  },
+  "ley-27646": {
+    "proyecto": "00503/2001-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/E1C7A3FCCB325BB5052575B00054AEBC?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2001-12-19",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 50 votos a favor, ninguno en contra y 3 abstenciones; la transcripción confirma el resultado.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/758b99ad7e1c711b052575b000545bbe/$FILE/AV00503191201.pdf#page=2",
+        "votos": {
+          "favor": 50,
+          "contra": 0,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2002-01-23",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27646",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/4794f107d581b1fe052574ab0060afbb/$FILE/L%2027646.pdf"
       }
     ]
   },
@@ -1219,7 +1634,12 @@
         "fecha": "2001-12-18",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El Pleno aprobó por 53 votos a favor, ninguno en contra y una abstención la fórmula sustitutoria del Proyecto 1111-2001-CR, que modifica el Decreto Legislativo 861, Ley del Mercado de Valores. El acta reproduce el texto aprobado, incluida la disposición que incorpora el artículo 243-B al Código Penal; no identifica proyectos acumulados.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256B3B006D917A"
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256B3B006D917A",
+        "votos": {
+          "favor": 53,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2002-01-23",
@@ -1241,8 +1661,13 @@
       {
         "fecha": "2002-03-14",
         "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó con modificaciones por 90 votos a favor, tres en contra y ocho abstenciones el texto sustitutorio de los Proyectos 1964 y 2067/2001-CR, que modifica los artículos 283 y 315 del Código Penal. El registro oficial del Proyecto 1870 agrupa también los Proyectos 1964, 2067 y 2173/2001-CR; el Diario de Debates identifica para el debate y la votación solo los Proyectos 1964 y 2067.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256B7C0073EFDE/$FILE/SLO-2001-3.pdf#page=3"
+        "detalle": "El Pleno aprobó con modificaciones por 90 votos a favor, 3 en contra y 8 abstenciones el texto sustitutorio de los Proyectos 1964 y 2067/2001-CR, que modifica los artículos 283 y 315 del Código Penal. El registro oficial del Proyecto 1870 agrupa también los Proyectos 1964, 2067 y 2173/2001-CR; el Diario de Debates identifica para el debate y la votación solo los Proyectos 1964 y 2067.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256B7C0073EFDE/$FILE/SLO-2001-3.pdf#page=3",
+        "votos": {
+          "favor": 90,
+          "contra": 3,
+          "abstencion": 8
+        }
       },
       {
         "fecha": "2002-03-19",
@@ -1261,7 +1686,12 @@
         "fecha": "2002-04-11",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El Pleno aprobó por 52 votos a favor, 11 en contra y 3 abstenciones el texto sustitutorio del Proyecto 839/2001-CR, que incorpora el artículo 124-A al Código Penal. El Diario de Debates identifica este proyecto y no enumera iniciativas acumuladas.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/052564B400212FE105256B9900649CFC/$FILE/SLO-2001-9A.pdf#page=58"
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/052564B400212FE105256B9900649CFC/$FILE/SLO-2001-9A.pdf#page=58",
+        "votos": {
+          "favor": 52,
+          "contra": 11,
+          "abstencion": 3
+        }
       },
       {
         "fecha": "2002-05-08",
@@ -1280,13 +1710,45 @@
         "fecha": "2002-04-17",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El Pleno aprobó con modificaciones por 80 votos a favor, ninguno en contra y 1 abstención el texto sustitutorio del Proyecto 629/2001-CR, que incorpora el artículo 394-A al Código Penal. El Diario de Debates identifica este proyecto y no enumera iniciativas acumuladas.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256B9F0016BBE2/$FILE/SLO-2001-10.pdf#page=52"
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256B9F0016BBE2/$FILE/SLO-2001-10.pdf#page=52",
+        "votos": {
+          "favor": 80,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2002-05-14",
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 27722, que incorpora el artículo 394-A al Código Penal.",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27722.pdf#page=1"
+      }
+    ]
+  },
+  "ley-27723": {
+    "proyecto": "00492/2001-CR",
+    "acumulados": [
+      "00610/2001-CR",
+      "00947/2001-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/52F9BC0D1D2B13DF052575A2004E4047?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2002-04-18",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el proyecto por 71 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/3ba1fd22f2243885052575a100822893/$FILE/AV00492180402.pdf#page=2",
+        "votos": {
+          "favor": 71,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2002-05-14",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27723",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/ebeed8f529a208ea052574ab006de3ee/$FILE/L27723.pdf"
       }
     ]
   },
@@ -1306,7 +1768,12 @@
         "fecha": "2002-04-30",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El Pleno aprobó por unanimidad, con 93 votos a favor, ninguno en contra y ninguna abstención, el texto sustitutorio sobre delitos contra los derechos intelectuales. La ficha del Proyecto 1259 agrupa seis iniciativas, incluido el 2087. El Diario de Debates menciona además el 1264 al presentar el dictamen, pero su encabezado de votación enumera solo los Proyectos 417, 1064, 1259, 1398, 1612 y 2017. La diferencia entre la ficha y el Diario queda sin conciliar.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/052564B400212FE105256BAB0075E49B/$FILE/SLO-2001-10F.pdf#page=26"
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/052564B400212FE105256BAB0075E49B/$FILE/SLO-2001-10F.pdf#page=26",
+        "votos": {
+          "favor": 93,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2002-05-24",
@@ -1355,8 +1822,13 @@
       {
         "fecha": "2002-05-21",
         "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó la versión definitiva de los proyectos encabezados por el 2673/2001-CR por 86 votos a favor, uno en contra y dos abstenciones. La ficha del Congreso agrupa 2673 con 30 iniciativas. El acta de debate enumera 2673 y 27 acumulados, luego incorpora el 2833; no menciona 2828 ni 2832. Queda sin conciliar esa diferencia con la ficha del expediente.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/A2AE0625272B606905256D810053DBBF"
+        "detalle": "El Pleno aprobó la versión definitiva de los proyectos encabezados por el 2673/2001-CR por 86 votos a favor, uno en contra y 2 abstenciones. La ficha del Congreso agrupa 2673 con 30 iniciativas. El acta de debate enumera 2673 y 27 acumulados, luego incorpora el 2833; no menciona 2828 ni 2832. Queda sin conciliar esa diferencia con la ficha del expediente.",
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/A2AE0625272B606905256D810053DBBF",
+        "votos": {
+          "favor": 86,
+          "contra": 1,
+          "abstencion": 2
+        }
       },
       {
         "fecha": "2002-06-09",
@@ -1378,7 +1850,12 @@
         "fecha": "2002-05-23",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El Pleno aprobó el texto sustitutorio sobre el ejercicio ilegal de la medicina y de la profesión por 52 votos a favor, 25 en contra y 4 abstenciones. La ficha del expediente agrupa los Proyectos 243, 1089 y 1242/2001-CR; el acta del Pleno nombra los Proyectos 243, 1089 y 1272. La diferencia entre 1242 y 1272 queda sin conciliar.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/EB9C536BA9BAD72005256D810053DBC0"
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/EB9C536BA9BAD72005256D810053DBC0",
+        "votos": {
+          "favor": 52,
+          "contra": 25,
+          "abstencion": 4
+        }
       },
       {
         "fecha": "2002-06-14",
@@ -1399,7 +1876,12 @@
         "fecha": "2002-06-20",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El Pleno aprobó por 64 votos a favor, ninguno en contra y ninguna abstención el texto sustitutorio concordado de los Proyectos 1084 y 1931/2001-CR, que propone la Ley Penal contra el Lavado de Activos. La ley deroga los artículos 296-A y 296-B del Código Penal.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256BDF000E8B87/$FILE/SLO-2001-17.pdf#page=35"
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256BDF000E8B87/$FILE/SLO-2001-17.pdf#page=35",
+        "votos": {
+          "favor": 64,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2002-06-27",
@@ -1418,13 +1900,65 @@
         "fecha": "2002-06-20",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El Pleno aprobó con modificaciones, por 74 votos a favor, ninguno en contra y una abstención, el texto sustitutorio del Proyecto 1886/2001-CR, que dispone la coloración del combustible líquido producido en la Amazonía para evitar su contrabando.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256BE200677F84"
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256BE200677F84",
+        "votos": {
+          "favor": 74,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2002-07-09",
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 27776, que modifica el artículo 237 del Código Penal.",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27776.pdf#page=1"
+      }
+    ]
+  },
+  "ley-27809": {
+    "proyecto": "00141/2001-CR",
+    "acumulados": [
+      "01113/2001-CR",
+      "01969/2001-CR",
+      "02291/2001-CR",
+      "02579/2001-CR",
+      "03155/2001-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/FAF2D7573807963405257592005102B4?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2002-07-18",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el texto sustitutorio de la Ley General del Sistema Concursal, con excepción de los numerales 59.1 y 88.3, por 10 votos a favor, ninguno en contra y 6 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/4bb57223a0cd14000525747c005e9d4f/$FILE/TSCP13-G180702.pdf#page=28",
+        "votos": {
+          "favor": 10,
+          "contra": 0,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2002-07-18",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "Al completar el texto, la Comisión Permanente aprobó la propuesta de Economía para suprimir el numeral 59.1: 9 votos por suprimirlo, 2 por mantenerlo y 6 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/4bb57223a0cd14000525747c005e9d4f/$FILE/TSCP13-G180702.pdf#page=30",
+        "votos": {
+          "favor": 9,
+          "contra": 2,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2002-07-18",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el numeral 88.3 por votación a mano alzada; la transcripción no da una cuenta numérica.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/4bb57223a0cd14000525747c005e9d4f/$FILE/TSCP13-G180702.pdf#page=31"
+      },
+      {
+        "fecha": "2002-08-08",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27809",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/f872ec45504838cc052574ac00568e11/$FILE/LL27809.pdf"
       }
     ]
   },
@@ -1458,7 +1992,12 @@
         "fecha": "2002-10-24",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El Pleno aprobó el Proyecto 3204/2001-CR, que modifica el artículo 63 del Código Penal para establecer el Registro de Sentencias con Reserva de Fallo Condenatorio, por 86 votos a favor, uno en contra y una abstención.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256C6000733974"
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256C6000733974",
+        "votos": {
+          "favor": 86,
+          "contra": 1,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2002-11-20",
@@ -1477,7 +2016,12 @@
         "fecha": "2003-01-27",
         "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
         "detalle": "La Comisión Permanente aprobó con una modificación el proyecto de Ley de condiciones del ejercicio de la legítima defensa por 19 votos a favor, uno en contra y una abstención. El texto modifica el artículo 20, inciso 3, literal b), e incluye disposiciones sobre evaluación de la legítima defensa y medida cautelar.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256CB800508124"
+        "fuente": "https://www2.congreso.gob.pe/Sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256CB800508124",
+        "votos": {
+          "favor": 19,
+          "contra": 1,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2003-02-12",
@@ -1496,7 +2040,10 @@
         "fecha": "2003-01-27",
         "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
         "detalle": "La Comisión Permanente aprobó por unanimidad el proyecto 4404, con 18 parlamentarios a favor. La ley modifica los artículos 366 y 367 del Código Penal. El acta identifica el proyecto como iniciativa del Poder Ejecutivo.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256CB800508124"
+        "fuente": "https://www2.congreso.gob.pe/Sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256CB800508124",
+        "votos": {
+          "favor": 18
+        }
       },
       {
         "fecha": "2003-02-12",
@@ -1515,7 +2062,10 @@
         "fecha": "2003-01-27",
         "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
         "detalle": "La Comisión Permanente aprobó por unanimidad, con 17 votos a favor, el texto sustitutorio del Proyecto 4400/2002-CR, del Poder Ejecutivo, que establece el procedimiento en casos de faltas y modifica los artículos 440, 441 y 444 del Código Penal.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256CB800508124"
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256CB800508124",
+        "votos": {
+          "favor": 17
+        }
       },
       {
         "fecha": "2003-02-12",
@@ -1543,7 +2093,12 @@
         "fecha": "2003-01-31",
         "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
         "detalle": "La Comisión Permanente aprobó el texto sustitutorio para modificar el artículo 249 del Código Penal por 15 votos a favor, uno en contra y una abstención. El acta enumera los proyectos 2039 y 2486/2001-CR y 4378, 4919, 4954, 5039, 5089 y 5158/2002-CR; la ficha del Proyecto 5158 enumera entre sus iniciativas agrupadas el Proyecto 5332 en lugar del 5158. Se conserva esta diferencia entre fuentes oficiales.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/69E8FFB83D9EBD4C05256E35005BAC92"
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/69E8FFB83D9EBD4C05256E35005BAC92",
+        "votos": {
+          "favor": 15,
+          "contra": 1,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2003-02-26",
@@ -1568,8 +2123,13 @@
       {
         "fecha": "2003-04-30",
         "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó por 66 votos a favor, ninguno en contra y dos abstenciones el texto sustitutorio que deroga el artículo 374 del Código Penal. El Diario de Debates identifica los proyectos 938, 1052, 1685 y 3270/2001-CR y 3420, 3573 y 4054/2002-CR.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256D2F00538D69/$FILE/SLO-2002-24A.pdf#page=40"
+        "detalle": "El Pleno aprobó por 66 votos a favor, ninguno en contra y 2 abstenciones el texto sustitutorio que deroga el artículo 374 del Código Penal. El Diario de Debates identifica los proyectos 938, 1052, 1685 y 3270/2001-CR y 3420, 3573 y 4054/2002-CR.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256D2F00538D69/$FILE/SLO-2002-24A.pdf#page=40",
+        "votos": {
+          "favor": 66,
+          "contra": 0,
+          "abstencion": 2
+        }
       },
       {
         "fecha": "2003-05-29",
@@ -1592,8 +2152,13 @@
       {
         "fecha": "2003-04-30",
         "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó con modificaciones el texto sustitutorio de los Proyectos 4209, 4402, 4483, 4569 y 5378/2002-CR, que modifica los artículos 296 al 299 del Código Penal en materia de tráfico ilícito de drogas, por 56 votos a favor, dos en contra y 29 abstenciones.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256D3A0056B747/$FILE/SLO-2002-24.pdf#page=47"
+        "detalle": "El Pleno aprobó con modificaciones el texto sustitutorio de los Proyectos 4209, 4402, 4483, 4569 y 5378/2002-CR, que modifica los artículos 296 al 299 del Código Penal en materia de tráfico ilícito de drogas, por 56 votos a favor, 2 en contra y 29 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256D3A0056B747/$FILE/SLO-2002-24.pdf#page=47",
+        "votos": {
+          "favor": 56,
+          "contra": 2,
+          "abstencion": 29
+        }
       },
       {
         "fecha": "2003-06-17",
@@ -1612,7 +2177,12 @@
         "fecha": "2003-11-13",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El Pleno aprobó el Proyecto 8029/2003-CR por 93 votos a favor, ninguno en contra y una abstención. La propuesta modifica, entre otras disposiciones, el artículo 80 del Código Penal.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256DE100733450"
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256DE100733450",
+        "votos": {
+          "favor": 93,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2003-12-10",
@@ -1633,7 +2203,12 @@
         "fecha": "2003-12-10",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El Pleno aprobó por 79 votos a favor, ninguno en contra y ninguna abstención el texto sustitutorio de los Proyectos 2391/2001-CR y 6510/2002-CR, que modifica el artículo 309 del Código Penal. La agenda plenaria también listó el Proyecto 6580; el Diario de Debates identifica para la votación los proyectos 2391 y 6510.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256DF90016F690/$FILE/PLO-2003-36.pdf#page=36"
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256DF90016F690/$FILE/PLO-2003-36.pdf#page=36",
+        "votos": {
+          "favor": 79,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2004-01-07",
@@ -1659,19 +2234,61 @@
       "07196/2002-CR",
       "07533/2002-CR"
     ],
-    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/01425",
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/CC35894347F4FB48052574D4006E101B?OpenDocument",
     "seguimientos": [
       {
         "fecha": "2003-12-12",
         "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó por 50 votos a favor, siete en contra y 12 abstenciones el nuevo texto sustitutorio de los Proyectos 1425 y 3003/2001-CR; y 3487, 4450, 5527, 5848, 5965, 6526, 6834, 6888, 7073, 7196 y 7533/2002-CR. La Sétima Disposición Final modifica los artículos 376 y 392 del Código Penal.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/b41de9ea57007485052574860057ab09/$FILE/TSP38121203.pdf"
+        "detalle": "El Pleno aprobó el texto sustitutorio por 50 votos a favor, 7 en contra y 12 abstenciones; ese día rechazó la reconsideración.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c4e5612351cb6c04052574d4006d05fd/$FILE/AV01425121203.pdf#page=2",
+        "votos": {
+          "favor": 50,
+          "contra": 7,
+          "abstencion": 12
+        }
       },
       {
         "fecha": "2004-01-10",
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "Ley 28165, que modifica e incorpora diversos artículos a la Ley de Procedimiento de Ejecución Coactiva 26979; su Sétima Disposición Final modifica los artículos 376 y 392 del Código Penal.",
-        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28165.pdf#page=1"
+        "detalle": "Ley 28165",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/b9c74726382b538b052574a200522026/$FILE/L%2028165.pdf"
+      }
+    ]
+  },
+  "ley-28189": {
+    "proyecto": "01329/2001-PE",
+    "acumulados": [
+      "03532/2002-CR",
+      "04170/2002-CR",
+      "04283/2002-CR",
+      "04781/2002-CR",
+      "05085/2002-CR",
+      "05213/2002-CR",
+      "05640/2002-CR",
+      "05646/2002-CR",
+      "05647/2002-CR",
+      "05779/2002-CR",
+      "05917/2002-CR",
+      "06492/2002-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/9DA2F5F0430D37BB052574C80066C104?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2004-02-18",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó por unanimidad, con 22 votos a favor, el texto de consenso, excepto el inciso 1 del artículo 10; ese inciso se aprobó con 15 votos a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/fed128272327c3f2052574c80073420d/$FILE/DV01329180204.pdf#page=1",
+        "votos": {
+          "favor": 22,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2004-03-18",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28189",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/421a4c65be5631ee052574a200551cc9/$FILE/28189.pdf"
       }
     ]
   },
@@ -1694,6 +2311,148 @@
       }
     ]
   },
+  "ley-28251": {
+    "proyecto": "00287/2001-CR",
+    "acumulados": [
+      "00643/2001-CR",
+      "01407/2001-CR",
+      "01408/2001-CR",
+      "01409/2001-CR",
+      "01453/2001-CR",
+      "01592/2001-CR",
+      "02125/2001-CR",
+      "02270/2001-CR",
+      "02296/2001-CR",
+      "02557/2001-CR",
+      "02825/2001-CR",
+      "02870/2001-CR",
+      "03370/2001-PE",
+      "03418/2002-CR",
+      "03492/2002-CR",
+      "03570/2002-CR",
+      "03867/2002-CR",
+      "03880/2002-CR",
+      "04218/2002-CR",
+      "04302/2002-CR",
+      "04427/2002-CR",
+      "04498/2002-CR",
+      "04833/2002-CR",
+      "05057/2002-CR",
+      "05059/2002-CR",
+      "05063/2002-CR",
+      "05065/2002-CR",
+      "05304/2002-CR",
+      "05521/2002-CR",
+      "05535/2002-CR",
+      "05557/2002-CR",
+      "05589/2002-CR",
+      "05624/2002-CR",
+      "05716/2002-CR",
+      "05738/2002-CR",
+      "05778/2002-CR",
+      "05822/2002-CR",
+      "05901/2002-CR",
+      "05906/2002-CR",
+      "05978/2002-CR",
+      "05992/2002-CR",
+      "06156/2002-CR",
+      "06344/2002-CR",
+      "06379/2002-CR",
+      "06416/2002-CR",
+      "06468/2002-CR",
+      "06472/2002-CR",
+      "06473/2002-CR",
+      "06483/2002-CR",
+      "06530/2002-CR",
+      "06782/2002-CR",
+      "06946/2002-CR",
+      "07337/2002-CR",
+      "07394/2002-CR",
+      "07400/2002-CR",
+      "07543/2002-CR",
+      "07608/2002-CR",
+      "08361/2003-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/DC7766EB9A218585052574BA005D8B66?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2004-05-12",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto sustitutorio, con excepción del artículo 179-A, por 74 votos a favor, ninguno en contra y una abstención; se dejó constancia de 2 votos orales a favor. El debate consigna 74-0-1, coincidente con la hoja.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/b5a9e589de43a460052574be005437ab/$FILE/AV00287120504.pdf#page=2",
+        "votos": {
+          "favor": 74,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2004-06-08",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28251",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/7ead4d1974b879f5052574a2005b17b4/$FILE/L%2028251.pdf"
+      }
+    ]
+  },
+  "ley-28289": {
+    "proyecto": "09283/2003-CR",
+    "acumulados": [
+      "04980/2002-CR",
+      "05010/2002-CR",
+      "06171/2002-CR",
+      "07455/2002-CR",
+      "07538/2002-CR",
+      "07967/2003-CR",
+      "09938/2003-CR",
+      "10428/2003-CR",
+      "10522/2003-CR",
+      "10762/2003-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/61495F4FA246B766052574BE00614EA0?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2004-06-23",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó por 59 votos a favor, ninguno en contra y ninguna abstención; se dejó constancia del voto favorable de Ramos Cuya.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c718b30f0afeae58052574be00613124/$FILE/AV09283230604.pdf#page=2",
+        "votos": {
+          "favor": 59,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2004-07-20",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28289",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/79a86e902a61011a052574a2005e228b/$FILE/L28289.pdf"
+      }
+    ]
+  },
+  "ley-28353": {
+    "proyecto": "08574/2003-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/39FF305479C904BF052574AC005763DD?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2004-09-15",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el proyecto por 87 votos a favor, ninguno en contra y 7 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/ce51671ea6443884052574ac0056becf/$FILE/AV08574150904.pdf#page=2",
+        "votos": {
+          "favor": 87,
+          "contra": 0,
+          "abstencion": 7
+        }
+      },
+      {
+        "fecha": "2004-10-06",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28353",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/485570d08eb30669052574a200649be0/$FILE/28353.pdf"
+      }
+    ]
+  },
   "ley-28355": {
     "proyecto": "04851/2002-MP",
     "acumulados": [
@@ -1713,14 +2472,1187 @@
       {
         "fecha": "2004-09-16",
         "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó con modificaciones el texto sustitutorio de los Proyectos 4851/2002-CR, 3007/2001-CR, 3737, 5407 y 5810/2002-CR, y 7872, 7878, 8130, 8462, 8695 y 9102/2003-CR, sobre modificaciones al Código Penal y a la Ley Penal contra el Lavado de Activos, por 89 votos a favor, ninguno en contra y tres abstenciones.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256F15004F7256"
+        "detalle": "El Pleno aprobó con modificaciones el texto sustitutorio de los Proyectos 4851/2002-CR, 3007/2001-CR, 3737, 5407 y 5810/2002-CR, y 7872, 7878, 8130, 8462, 8695 y 9102/2003-CR, sobre modificaciones al Código Penal y a la Ley Penal contra el Lavado de Activos, por 89 votos a favor, ninguno en contra y 3 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256F15004F7256",
+        "votos": {
+          "favor": 89,
+          "contra": 0,
+          "abstencion": 3
+        }
       },
       {
         "fecha": "2004-10-06",
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 28355, que modifica diversos artículos del Código Penal y de la Ley Penal contra el Lavado de Activos.",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28355.pdf#page=1"
+      }
+    ]
+  },
+  "ley-28376": {
+    "proyecto": "07755/2003-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/F0C23D266C826F10052574A300599A2B?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2004-10-14",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 76 votos a favor, uno en contra y ninguna abstención; la hoja deja constancia de un voto oral adicional a favor de Iberico Núñez.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/9829cb211c68af12052574a3005becc6/$FILE/AV07755141004.pdf#page=2",
+        "votos": {
+          "favor": 76,
+          "contra": 1,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2004-11-10",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28376",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/334ddffbe5bc4bc2052574a20065da13/$FILE/28376.pdf"
+      }
+    ]
+  },
+  "ley-28384": {
+    "proyecto": "04460/2002-CR",
+    "acumulados": [
+      "06037/2002-CR",
+      "06849/2002-CR",
+      "07544/2002-CR",
+      "07941/2003-CR",
+      "09326/2003-CR",
+      "10927/2003-CR",
+      "10976/2003-CR",
+      "11240/2004-CR",
+      "11241/2004-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/455EB9420FCADB100525749C005183A4?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2004-10-20",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 55 votos a favor, 14 en contra y 11 abstenciones; se dejó constancia de un voto oral a favor. El Diario de los Debates confirma el resultado 55–14–11.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/d9afffbccd0642dc0525749c0050fc14/$FILE/AV04460201004.pdf#page=2",
+        "votos": {
+          "favor": 55,
+          "contra": 14,
+          "abstencion": 11
+        }
+      },
+      {
+        "fecha": "2004-11-13",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28384",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/6c9f0a4450e264fc0525749c0051594e/$FILE/L28384.pdf"
+      }
+    ]
+  },
+  "ley-28395": {
+    "proyecto": "11244/2004-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/ED1D8F7B273B49F9052574A3005C81F4?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2004-10-28",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 80 votos a favor, ninguno en contra y ninguna abstención; la hoja deja constancia de 3 votos orales a favor. El debate coincide con el total impreso.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/0c09039bc5f325bc052574a3005c237d/$FILE/AV11244281004.pdf#page=2",
+        "votos": {
+          "favor": 80,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2004-11-23",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28395",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/65da16c32e1c09d80525749c007ca848/$FILE/L%2028395.pdf"
+      }
+    ]
+  },
+  "ley-28413": {
+    "proyecto": "10259/2003-CR",
+    "acumulados": [
+      "11245/2004-PE",
+      "11565/2004-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/D67C0B43078A69B7052574A300771D63?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2004-06-30",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el proyecto por 88 votos a favor, 5 en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/19ae6e1e386ce98a052574a30076666a/$FILE/AV10259300604.pdf#page=2",
+        "votos": {
+          "favor": 88,
+          "contra": 5,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2004-11-11",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó en primera votación por 94 votos a favor, ninguno en contra y una abstención; se dejó constancia de un voto favorable adicional.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/de634f6068164c0e052574a30076da43/$FILE/AV10259111104.pdf#page=2",
+        "votos": {
+          "favor": 94,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2004-11-24",
+        "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó en segunda votación por 92 votos a favor, ninguno en contra y ninguna abstención; se dejó constancia del voto favorable de Pastor Valdivieso.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/b690166aed0e68e6052574a30076e9aa/$FILE/AV10259241104.pdf#page=2",
+        "votos": {
+          "favor": 92,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2004-12-11",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28413",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/aeca2bc13ef468250525749c007e311a/$FILE/L%2028413.pdf"
+      }
+    ]
+  },
+  "ley-28439": {
+    "proyecto": "04683/2002-CR",
+    "acumulados": [
+      "04938/2002-CR",
+      "07958/2003-CR",
+      "08480/2003-CR",
+      "08657/2003-CR",
+      "08811/2003-CR",
+      "09247/2003-CR",
+      "09825/2003-CR",
+      "09986/2003-CR",
+      "10926/2003-CR",
+      "10974/2003-CR",
+      "11084/2004-CR",
+      "11301/2004-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/FE57C9B62D4E128C0525748A005535A9?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2004-12-02",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el proyecto en primera votación por 63 votos a favor, uno en contra y una abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/392c94888e2030a70525748a00546c5d/$FILE/AV11048021204.pdf#page=2",
+        "votos": {
+          "favor": 63,
+          "contra": 1,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2004-12-28",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28439",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/f2a5ff8fd37b6e080525748a0054ed46/$FILE/28439.pdf"
+      }
+    ]
+  },
+  "ley-28457": {
+    "proyecto": "00060/2001-CR",
+    "acumulados": [
+      "01455/2001-CR",
+      "01594/2001-CR",
+      "02983/2001-CR",
+      "03618/2002-CR",
+      "04866/2002-CR",
+      "05099/2002-CR",
+      "05781/2002-CR",
+      "07471/2002-CR",
+      "08408/2003-CR",
+      "08837/2003-CR",
+      "09844/2003-CR",
+      "10312/2003-CR",
+      "10772/2003-CR",
+      "10919/2003-CR",
+      "11536/2004-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/D724C9EAA66D07AD05257498006C9634?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2004-12-13",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 88 votos a favor, ninguno en contra y ninguna abstención; la hoja deja constancia de un voto oral adicional a favor de Alvarado Dodero.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/4398f4ac2a9390b8052574980072671f/$FILE/AV00060131204.pdf#page=2",
+        "votos": {
+          "favor": 88,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2005-01-08",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28457",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c6332ae5f52bd3510525748900641dbf/$FILE/L28457.pdf"
+      }
+    ]
+  },
+  "ley-28460": {
+    "proyecto": "11767/2004-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/B8D6966AB7B82F6605257498006E7512?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2004-12-14",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el nuevo texto del proyecto por 85 votos a favor, 4 en contra y 5 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/650fa35bfaa8eb0e052574980072b53c/$FILE/AV11767141204.pdf#page=2",
+        "votos": {
+          "favor": 85,
+          "contra": 4,
+          "abstencion": 5
+        }
+      },
+      {
+        "fecha": "2005-01-11",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28460",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/e1a3366a1b7948ba0525749800728296/$FILE/28460.pdf"
+      }
+    ]
+  },
+  "ley-28492": {
+    "proyecto": "03227/2001-CR",
+    "acumulados": [
+      "03701/2002-CR",
+      "05629/2002-CR",
+      "07136/2002-CR",
+      "07933/2003-CR",
+      "07952/2003-CR",
+      "11362/2004-CR",
+      "11571/2004-CR",
+      "12575/2004-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/1FA588F7D915F3EF0525747B006FB752?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2005-03-17",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto sustitutorio sobre el delito de prevaricato por 40 votos a favor, 16 en contra y 8 abstenciones. La hoja deja constancia de una abstención adicional de Flores-Aráoz; el debate consultado no registra una cifra para esta aprobación.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/463068745d6611e70525747b006f6698/$FILE/AV03227170305.pdf#page=2",
+        "votos": {
+          "favor": 40,
+          "contra": 16,
+          "abstencion": 8
+        }
+      },
+      {
+        "fecha": "2005-04-12",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28492",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/0a9887c808d5f1580525747b006f95ff/$FILE/28492.pdf"
+      }
+    ]
+  },
+  "ley-28513": {
+    "proyecto": "02639/2001-CR",
+    "acumulados": [
+      "06386/2002-CR",
+      "09717/2003-CR",
+      "11808/2004-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/346E2EB356AC42230525747F00505703?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2005-05-05",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó por 61 votos a favor, ninguno en contra y ninguna abstención; se dejó constancia de 2 votos favorables adicionales.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c8dbd94ad905d08d0525747f005020f3/$FILE/AV02639050505.pdf#page=2",
+        "votos": {
+          "favor": 61,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2005-05-23",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28513",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/67f3e3dbb9f0b83d0525747f004ef390/$FILE/28513.pdf"
+      }
+    ]
+  },
+  "ley-28516": {
+    "proyecto": "10383/2003-CR",
+    "acumulados": [
+      "11787/2004-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/C3F1E2A3E05F6B880525747F007AF02D?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2005-05-05",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el proyecto por 69 votos a favor, ninguno en contra y una abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/2b8665a6bd57bfab0525747f007a71f1/$FILE/AV10383050505.pdf#page=2",
+        "votos": {
+          "favor": 69,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2005-05-23",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28516",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/69955dbdd085e0910525747f007aaf75/$FILE/28516.pdf"
+      }
+    ]
+  },
+  "ley-28538": {
+    "proyecto": "04001/2002-CR",
+    "acumulados": [
+      "05369/2002-CR",
+      "05471/2002-CR",
+      "05490/2002-CR",
+      "05642/2002-CR",
+      "08242/2003-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/8BE80BE488BDD62B0525748F005E5396?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2004-05-20",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 72 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/9e58839e4cb77f8a0525748f005cfbe7/$FILE/AV04001200504.pdf#page=2",
+        "votos": {
+          "favor": 72,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2005-06-02",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el allanamiento a las observaciones del Poder Ejecutivo por 68 votos a favor, ninguno en contra y ninguna abstención; la transcripción deja constancia de un voto oral adicional a favor de Rodrich Ackerman.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/f1da650ce1843cde0525748f005c9545/$FILE/AVA04001020605.pdf#page=2",
+        "votos": {
+          "favor": 68,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2005-06-07",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28538",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/dd1c2d862a8f61bd052574890065b047/$FILE/28538.pdf"
+      }
+    ]
+  },
+  "ley-28567": {
+    "proyecto": "12500/2004-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/C1709E738E0CC3AF0525746D0053DA98?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2005-06-09",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó la fórmula sustitutoria por 59 votos a favor, ninguno en contra y 2 abstenciones; se dejó constancia de 2 votos orales a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/95fd972ee87fb4b40525746d00548c18/$FILE/AV12500090605.pdf#page=2",
+        "votos": {
+          "favor": 59,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2005-07-02",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28567",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/6865bc683b8d55b30525746d0054a3a6/$FILE/28567.pdf"
+      }
+    ]
+  },
+  "ley-28568": {
+    "proyecto": "12952/2004-CR",
+    "acumulados": [
+      "12445/2004-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/1282DBFDF83785600525746D005F043B?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2005-06-08",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 57 votos a favor, ninguno en contra y 5 abstenciones; la hoja deja constancia de votos orales a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c853dd1b370c3f360525746d0068f1de/$FILE/AV12952080605.pdf#page=2",
+        "votos": {
+          "favor": 57,
+          "contra": 0,
+          "abstencion": 5
+        }
+      },
+      {
+        "fecha": "2005-07-03",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28568",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/2eb8c1e069aed2b30525746d006893ef/$FILE/28568.pdf"
+      }
+    ]
+  },
+  "ley-28627": {
+    "proyecto": "04413/2002-PE",
+    "acumulados": [
+      "06016/2002-CR",
+      "06339/2002-CR",
+      "06446/2002-CR",
+      "12437/2004-PE"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/299E365F4D10EE9B0525745F004DD388?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2005-10-27",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó con modificaciones por 79 votos a favor, ninguno en contra y 3 abstenciones; la hoja deja constancia del voto favorable de Serna de la Fuente.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/507a151d9fb871c70525745f0059787b/$FILE/AV04413271005.pdf#page=2",
+        "votos": {
+          "favor": 79,
+          "contra": 0,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2005-11-22",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28627",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/bbf1b9fd09ad548f0525745f005a66d4/$FILE/28627.pdf"
+      }
+    ]
+  },
+  "ley-28671": {
+    "proyecto": "14223/2005-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/C456CE8A341A0C200525745500577EC4?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2006-01-25",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el proyecto por 14 votos a favor, ninguno en contra y ninguna abstención; la transcripción confirma el resultado.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/875f8e4a1b079877052574c6004e165e/$FILE/DV14223250106.pdf#page=1",
+        "votos": {
+          "favor": 14,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2006-01-31",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28671",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/8b4f0c758aa4f3da05257a360058902b/$FILE/28671.pdf"
+      }
+    ]
+  },
+  "ley-28677": {
+    "proyecto": "06911/2002-CR",
+    "acumulados": [
+      "09388/2003-PE"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/54200A74D7060B8805257458006B7C2B?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2006-02-09",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó en nueva votación el texto sustitutorio por 13 votos a favor, ninguno en contra y 2 abstenciones. La transcripción explica que la votación anterior del 2 de febrero quedó nula por falta de quórum; no se cuenta como aprobación.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/4143ddd5c82e26e4052574cf0058057d/$FILE/DV06911090206.pdf#page=1",
+        "votos": {
+          "favor": 13,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2006-03-01",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28677",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/f12282c18b761b6705257a36005aa6bd/$FILE/28677.pdf"
+      }
+    ]
+  },
+  "ley-28697": {
+    "proyecto": "13710/2005-CGR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/5AADAF79972D4E0205257451006E6855?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2006-02-23",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el proyecto por unanimidad; la hoja no imprime el total y deja constancia del voto a favor de 14 congresistas.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/546a58133a2d1e1b052574c6006eea97/$FILE/DV13710230206.pdf#page=1"
+      },
+      {
+        "fecha": "2006-03-22",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28697",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/e93e56b1130c666005257a36006f7d57/$FILE/28697.pdf"
+      }
+    ]
+  },
+  "ley-28704": {
+    "proyecto": "12494/2004-CR",
+    "acumulados": [
+      "13247/2004-CR",
+      "13390/2004-CR",
+      "13475/2005-CR",
+      "13483/2005-CR",
+      "13508/2005-CR",
+      "13543/2005-CR",
+      "13570/2005-CR",
+      "13602/2005-CR",
+      "13642/2005-CR",
+      "13655/2005-CR",
+      "13679/2005-CR",
+      "13681/2005-CR",
+      "13694/2005-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/59B15597E40AA5E105257457005D8038?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2006-03-09",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el artículo 1 por 38 votos a favor, ninguno en contra y 15 abstenciones; se dejó constancia de 2 votos orales a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/e7bc543479698aca052577fa005662f2/$FILE/AV12494090306.pdf#page=2",
+        "votos": {
+          "favor": 38,
+          "contra": 0,
+          "abstencion": 15
+        }
+      },
+      {
+        "fecha": "2006-03-09",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el artículo 2 por 40 votos a favor, ninguno en contra y 14 abstenciones; se dejó constancia del voto oral a favor de Chávez Trujillo.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/4c5acb585b497d82052577fa0056a947/$FILE/AV12494090306..pdf#page=2",
+        "votos": {
+          "favor": 40,
+          "contra": 0,
+          "abstencion": 14
+        }
+      },
+      {
+        "fecha": "2006-03-09",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el artículo 3 por 37 votos a favor, ninguno en contra y 15 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/e15ecd223cac6a06052577fa0056e4eb/$FILE/AV12494090306...pdf#page=2",
+        "votos": {
+          "favor": 37,
+          "contra": 0,
+          "abstencion": 15
+        }
+      },
+      {
+        "fecha": "2006-03-09",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el artículo 4 por 45 votos a favor, ninguno en contra y 11 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/51fd36c631e4f95b052577fa0057f133/$FILE/AV12494090306....pdf#page=2",
+        "votos": {
+          "favor": 45,
+          "contra": 0,
+          "abstencion": 11
+        }
+      },
+      {
+        "fecha": "2006-04-05",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28704",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/10b0f3e405f4c17205257a360072090a/$FILE/28704.pdf"
+      }
+    ]
+  },
+  "ley-28720": {
+    "proyecto": "02412/2001-CR",
+    "acumulados": [
+      "03421/2002-CR",
+      "03471/2002-CR",
+      "06683/2002-CR",
+      "07478/2002-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/EF3CF1D5A27C14A30525745000745DF0?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2006-03-30",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó con modificaciones por 29 votos a favor, 10 en contra y 11 abstenciones; la hoja registra 4 votos favorables adicionales. La transcripción anuncia 30 a favor, 19 en contra y 3 abstenciones, que difiere de la hoja.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/0ea5cef088747b8d052574500073ed92/$FILE/AV-02412300306.pdf#page=2",
+        "votos": {
+          "favor": 29,
+          "contra": 10,
+          "abstencion": 11
+        }
+      },
+      {
+        "fecha": "2006-04-25",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28720",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/c65f18c88eba0dfe05257a3800524c84/$FILE/28720.pdf"
+      }
+    ]
+  },
+  "ley-28726": {
+    "proyecto": "04757/2002-MP",
+    "acumulados": [
+      "05650/2002-CR",
+      "05892/2002-CR",
+      "07817/2003-CR",
+      "08135/2003-CR",
+      "08176/2003-CR",
+      "08488/2003-CR",
+      "08544/2003-CR",
+      "10737/2003-PE",
+      "11094/2004-CR",
+      "11217/2004-CR",
+      "11626/2004-CR",
+      "11957/2004-CR",
+      "12028/2004-GL",
+      "12036/2004-CR",
+      "12076/2004-CR",
+      "12100/2004-CR",
+      "12141/2004-CR",
+      "12298/2004-CR",
+      "12450/2004-CR",
+      "12594/2004-CR",
+      "13078/2004-CR",
+      "13395/2004-CR",
+      "13455/2005-CR",
+      "13478/2005-CR",
+      "13514/2005-CR",
+      "13535/2005-CR",
+      "13541/2005-CR",
+      "13542/2005-CR",
+      "13545/2005-CR",
+      "13625/2005-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/53157B8AC6DCCF3705257448005F0E44?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2005-10-06",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el proyecto por 78 votos a favor, uno en contra y 10 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/e9d0e71a0a40232205257448005d872f/$FILE/AV04757061005.pdf#page=2",
+        "votos": {
+          "favor": 78,
+          "contra": 1,
+          "abstencion": 10
+        }
+      },
+      {
+        "fecha": "2006-05-04",
+        "estado": "APROBADA LA INSISTENCIA",
+        "detalle": "El Pleno aprobó la insistencia por 68 votos a favor, 2 en contra y 9 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/12e6232f67d115df05257448005dcf06/$FILE/AV04757040506.pdf#page=2",
+        "votos": {
+          "favor": 68,
+          "contra": 2,
+          "abstencion": 9
+        }
+      },
+      {
+        "fecha": "2006-05-09",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28726",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/2267d5d970a0e3f605257a38005a87b0/$FILE/28726.pdf"
+      }
+    ]
+  },
+  "ley-28730": {
+    "proyecto": "07103/2002-CR",
+    "acumulados": [
+      "08498/2003-CR",
+      "08828/2003-CR",
+      "13454/2005-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/A00C8AA94B19C4D805257442006B4E55?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2006-04-19",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó con modificaciones el texto sustitutorio por 64 votos a favor, 2 en contra y 12 abstenciones; la transcripción confirma el resultado y registra 3 votos orales adicionales a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/fc97d1d02c1f679405257442006ada7c/$FILE/AV07103190406.pdf#page=2",
+        "votos": {
+          "favor": 64,
+          "contra": 2,
+          "abstencion": 12
+        }
+      },
+      {
+        "fecha": "2006-05-13",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28730",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/cd10a4085a65123a05257442006b2ba5/$FILE/L%2028730.pdf"
+      }
+    ]
+  },
+  "ley-28755": {
+    "proyecto": "04622/2002-PE",
+    "acumulados": [
+      "09465/2003-PE"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/67EF13E95866E2200525744300577163?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2006-05-18",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 71 votos a favor, uno en contra y ninguna abstención; la hoja deja constancia manuscrita del voto oral a favor de Mufarech.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/d90d6d6ba183caa505257443005c4fad/$FILE/AV04622180506.pdf#page=2",
+        "votos": {
+          "favor": 71,
+          "contra": 1,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2006-06-06",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28755",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/c7563570761616d805257a39006efa1f/$FILE/28755.pdf"
+      }
+    ]
+  },
+  "ley-28760": {
+    "proyecto": "03906/2002-CR",
+    "acumulados": [
+      "03990/2002-CR",
+      "04410/2002-CR",
+      "08453/2003-CR",
+      "08457/2003-CR",
+      "08513/2003-CR",
+      "08543/2003-CR",
+      "08579/2003-CR",
+      "08660/2003-CR",
+      "08721/2003-CR",
+      "08885/2003-CR",
+      "09169/2003-CR",
+      "10336/2003-CR",
+      "12386/2004-CR",
+      "13195/2004-CR",
+      "13504/2005-CR",
+      "14427/2005-CR",
+      "14553/2005-CR",
+      "14561/2005-CR",
+      "14585/2005-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/64E4463C3D6692D40525744400620994?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2006-05-18",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 66 votos a favor, ninguno en contra y 2 abstenciones; la hoja deja constancia de votos orales favorables.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/515801e3d90784900525744400718398/$FILE/AV03906180506.pdf#page=2",
+        "votos": {
+          "favor": 66,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2006-06-14",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28760",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/0e8b640ef2b36fc405257a39006fbac6/$FILE/28760.pdf"
+      }
+    ]
+  },
+  "ley-28774": {
+    "proyecto": "13855/2005-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/610E77067BE5715C0525743B00752AD4?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2006-06-08",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó por 62 votos a favor, ninguno en contra y ninguna abstención; se dejó constancia de votos orales favorables.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/dfec186f63db4126052574400055798a/$FILE/AV13855080606.pdf#page=2",
+        "votos": {
+          "favor": 62,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2006-07-07",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28774",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/f683ca3d52034d3005257a390073dff7/$FILE/28774.pdf"
+      }
+    ]
+  },
+  "ley-28820": {
+    "proyecto": "14780/2005-CR",
+    "acumulados": [
+      "14781/2005-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/3015ECA391E54C4605257434007B0D79?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2006-07-05",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el proyecto por 50 votos a favor, 14 en contra y 5 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/2e1495411c786e3805257434007a9255/$FILE/AV1480050706.pdf#page=2",
+        "votos": {
+          "favor": 50,
+          "contra": 14,
+          "abstencion": 5
+        }
+      },
+      {
+        "fecha": "2006-07-22",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28820",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/c78cc3a994f698ed05257a3a005a89d1/$FILE/28820.pdf"
+      }
+    ]
+  },
+  "ley-28824": {
+    "proyecto": "11994/2004-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/00CE11ACEC068FBC05257435005239FC?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2006-07-06",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 72 votos a favor, ninguno en contra y ninguna abstención; la transcripción confirma el resultado y registra 8 votos orales adicionales a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/16aa1d5bb9aa275b052574350051d420/$FILE/AV11994060706.pdf#page=2",
+        "votos": {
+          "favor": 72,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2006-07-22",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28824",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/f82ececdc82ff8e905257a3a005be85a/$FILE/28824.pdf"
+      }
+    ]
+  },
+  "ley-28839": {
+    "proyecto": "02100/2001-CR",
+    "acumulados": [
+      "02942/2001-CR",
+      "03239/2001-CR",
+      "03299/2001-CR",
+      "03382/2001-CR",
+      "03404/2001-CR",
+      "03569/2002-CR",
+      "03759/2002-CR",
+      "03835/2002-CR",
+      "03960/2002-CR",
+      "04882/2002-CR",
+      "05045/2002-CR",
+      "05221/2002-CR",
+      "05380/2002-CR",
+      "05381/2002-CR",
+      "05472/2002-CR",
+      "07481/2002-CR",
+      "07919/2003-CR",
+      "08062/2003-CR",
+      "08776/2003-CR",
+      "10015/2003-CR",
+      "12587/2004-CR",
+      "13088/2004-CR",
+      "13304/2004-CR",
+      "13332/2004-CR",
+      "13334/2004-CR",
+      "13344/2004-CR",
+      "13345/2004-CR",
+      "13349/2004-CR",
+      "13382/2004-CR",
+      "13407/2004-CR",
+      "13426/2005-CR",
+      "13457/2005-CR",
+      "13459/2005-CR",
+      "13469/2005-CR",
+      "13659/2005-CR",
+      "13674/2005-GR",
+      "13683/2005-CR",
+      "13702/2005-CR",
+      "13706/2005-CR",
+      "13718/2005-CR",
+      "13784/2005-CR",
+      "13813/2005-CR",
+      "14451/2005-CR",
+      "14466/2005-CR",
+      "14611/2005-GL"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/ED5C178334BB0967052574360078EC28?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2006-06-15",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 58 votos a favor, 7 en contra y 10 abstenciones; la hoja deja constancia manuscrita de 5 votos orales a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/3173029efdac7a3405257439006d972b/$FILE/AV03299150606.pdf#page=2",
+        "votos": {
+          "favor": 58,
+          "contra": 7,
+          "abstencion": 10
+        }
+      },
+      {
+        "fecha": "2006-07-13",
+        "estado": "APROBADA LA INSISTENCIA",
+        "detalle": "El Pleno aprobó la insistencia por 63 votos a favor, 6 en contra y 10 abstenciones; la hoja deja constancia manuscrita de 8 votos orales a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/1d71b912899af5be052574390073288b/$FILE/AV03299130706.pdf#page=2",
+        "votos": {
+          "favor": 63,
+          "contra": 6,
+          "abstencion": 10
+        }
+      },
+      {
+        "fecha": "2006-07-24",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28839",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/27054a81cfebe9fc05257a3a006b1898/$FILE/28839.pdf"
+      }
+    ]
+  },
+  "ley-28842": {
+    "proyecto": "14005/2005-PE",
+    "acumulados": [
+      "00946/2001-CR",
+      "13746/2005-CR",
+      "14019/2005-CR",
+      "14280/2005-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/6DF79C4C852D493205257434004EB286?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2006-07-06",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 65 votos a favor, 2 en contra y 9 abstenciones; la votación nominal impresa registra esos totales.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c285cadd65e39877052574340004600a/$FILE/AV14005060706.pdf#page=2",
+        "votos": {
+          "favor": 65,
+          "contra": 2,
+          "abstencion": 9
+        }
+      },
+      {
+        "fecha": "2006-07-26",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28842",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/cda03610f927c2b605257a3a006ba24e/$FILE/28842.pdf"
+      }
+    ]
+  },
+  "ley-28867": {
+    "proyecto": "01866/2001-CR",
+    "acumulados": [
+      "02398/2001-CR",
+      "03372/2001-CR",
+      "03468/2002-CR",
+      "04024/2002-CR",
+      "04199/2002-CR",
+      "07628/2002-CR",
+      "11236/2004-CR",
+      "12261/2004-CR",
+      "13489/2005-CR",
+      "14231/2005-CR",
+      "14510/2005-CR",
+      "14671/2005-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/76F761566327B84705257432004C8BDC?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2006-07-12",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó con modificaciones por 57 votos a favor, 2 en contra y 6 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/5e6740023761ce83052574780074a631/$FILE/TSP20-A120706.pdf#page=2",
+        "votos": {
+          "favor": 57,
+          "contra": 2,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2006-08-09",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28867",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/6b3ced5dead216bc0525732500600a95/$FILE/28867.pdf"
+      }
+    ]
+  },
+  "ley-28878": {
+    "proyecto": "05261/2002-CR",
+    "acumulados": [
+      "05883/2002-CR",
+      "12451/2004-CR",
+      "12932/2004-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/10616E6AC6B589A6052574300007AB65?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2006-07-21",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el proyecto por 14 votos a favor, ninguno en contra y ninguna abstención; la transcripción confirma el resultado.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/b1f62816fbb355f70525743000072543/$FILE/AV05261210706.pdf#page=1",
+        "votos": {
+          "favor": 14,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2006-08-17",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28878",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/377950c21ffeeb41052573250060eed6/$FILE/28878.pdf"
+      }
+    ]
+  },
+  "ley-28924": {
+    "proyecto": "00366/2006-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/C49A76EC0ACBB5A50525722E007639DF?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2006-11-30",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el proyecto en primera votación por 80 votos a favor, ninguno en contra y ninguna abstención; la hoja deja constancia manuscrita de otros votos a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/f672b93a2bc8ddce052572370056c97d/$FILE/AV00366301106.pdf#page=2",
+        "votos": {
+          "favor": 80,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2006-12-05",
+        "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó el proyecto en segunda votación por 79 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/93e5f4b78185ee1305257242006acbf6/$FILE/AVSV00366051206.pdf#page=2",
+        "votos": {
+          "favor": 79,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2006-12-08",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28924",
+        "fuente": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/28924-LEY.pdf"
+      }
+    ]
+  },
+  "ley-28950": {
+    "proyecto": "00108/2006-CR",
+    "acumulados": [
+      "00314/2006-MP",
+      "00513/2006-PE"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/20841568E1A938100525722F0057AB54?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2007-01-11",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 64 votos a favor, ninguno en contra y ninguna abstención; se dejó constancia de 4 votos orales a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/d72be764ce73afb40525729200558805/$FILE/AV00108110107.pdf#page=2",
+        "votos": {
+          "favor": 64,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2007-01-11",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó la dispensa de segunda votación por 68 votos a favor, ninguno en contra y ninguna abstención; se dejó constancia de un voto oral a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/a88b9d8142b1bbfa05257296005121a1/$FILE/AVDSV00108110107.pdf#page=2",
+        "votos": {
+          "favor": 68,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2007-01-16",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28950",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/53e0cb4e6d3d7b40052573290062d915/$FILE/28950.pdf"
+      }
+    ]
+  },
+  "ley-28963": {
+    "proyecto": "00231/2006-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/BEF458406830B5F60525724B007D81A6?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2007-01-11",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el proyecto por 80 votos a favor, ninguno en contra y una abstención; la hoja deja constancia de un voto oral a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/ec5f2780fe07078d052572920055bd48/$FILE/AV00231S110107.pdf#page=2",
+        "votos": {
+          "favor": 80,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2007-01-17",
+        "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó el proyecto por 67 votos a favor, ninguno en contra y ninguna abstención; la hoja deja constancia de votos orales a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/75c4790a71e9fd5f0525729500517dcf/$FILE/AVSV00231170107.pdf#page=2",
+        "votos": {
+          "favor": 67,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2007-01-24",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28963",
+        "fuente": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/28963-LEY.pdf"
+      }
+    ]
+  },
+  "ley-29032": {
+    "proyecto": "00291/2006-CR",
+    "acumulados": [
+      "00520/2006-CR",
+      "00553/2006-CR",
+      "00651/2006-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/82E9984B41015C4A05257276004F608B?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2007-05-30",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó por 85 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/390164097d571a99052572fb007504c6/$FILE/AV00291300507.pdf#page=2",
+        "votos": {
+          "favor": 85,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2007-05-30",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "Se exoneró de segunda votación por 79 votos a favor, uno en contra y ninguna abstención; se dejó constancia manuscrita de votos favorables.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/cf14924740e4c849052572fb0075502a/$FILE/AVSV00291300507.pdf#page=2",
+        "votos": {
+          "favor": 79,
+          "contra": 1,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2007-06-05",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29032",
+        "fuente": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29032-LEY.pdf"
       }
     ]
   },
@@ -1733,7 +3665,12 @@
         "fecha": "2007-05-31",
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El Pleno aprobó en primera votación, con modificaciones, el texto sustitutorio del Proyecto 1243/2006-CR, que modifica la Ley 28305 y los artículos 296 y 297 e incorpora el artículo 296-B del Código Penal, por 62 votos a favor, ninguno en contra y una abstención.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B00750443052572ED00670A36"
+        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B00750443052572ED00670A36",
+        "votos": {
+          "favor": 62,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2007-06-12",
@@ -1762,6 +3699,106 @@
       }
     ]
   },
+  "ley-29177": {
+    "proyecto": "00813/2006-PE",
+    "acumulados": [
+      "00832/2006-CR",
+      "01057/2006-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/59F5D907108947B50525727B004E435A?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2007-12-13",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el proyecto en primera votación por 71 votos a favor, 10 en contra y una abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/2ecaabd13dffe5c9052573e00056cf87/$FILE/AV00813131207.pdf#page=2",
+        "votos": {
+          "favor": 71,
+          "contra": 10,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2007-12-13",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó la exoneración de segunda votación por 48 votos a favor, 23 en contra y 3 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/5e87aa920bd81fad052573e000572a5c/$FILE/AVSV00813131207.pdf#page=2",
+        "votos": {
+          "favor": 48,
+          "contra": 23,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2008-01-03",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29177",
+        "fuente": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29177-LEY.pdf"
+      }
+    ]
+  },
+  "ley-29194": {
+    "proyecto": "01070/2006-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/3166AA060CE8A70B052572A4004976BE?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2008-01-23",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el proyecto en primera votación por 15 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/867dc4d79d8187b8052573de005084b4/$FILE/AV01070230108.pdf#page=1",
+        "votos": {
+          "favor": 15,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2008-01-25",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29194",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/009f58625b68f4ba0525742800505fac/$FILE/29194.pdf"
+      }
+    ]
+  },
+  "ley-29227": {
+    "proyecto": "00392/2006-CR",
+    "acumulados": [
+      "00922/2006-CR",
+      "01000/2006-PE"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/881436F5DC8046190525727900581C88?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2008-03-13",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el proyecto por 59 votos a favor, 8 en contra y 11 abstenciones; se dejó constancia de 2 votos orales a favor y una abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/eff3c490c4148b030525743500509473/$FILE/AV00392130308.pdf#page=2",
+        "votos": {
+          "favor": 59,
+          "contra": 8,
+          "abstencion": 11
+        }
+      },
+      {
+        "fecha": "2008-05-07",
+        "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó el proyecto en segunda votación por 57 votos a favor, 28 en contra y 7 abstenciones; se dejó constancia de un voto oral en contra.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/0a34f999dee828f60525744800760b19/$FILE/AVSV00392070508.pdf#page=2",
+        "votos": {
+          "favor": 57,
+          "contra": 28,
+          "abstencion": 7
+        }
+      },
+      {
+        "fecha": "2008-05-16",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29227",
+        "fuente": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29227-LEY.pdf"
+      }
+    ]
+  },
   "ley-29263": {
     "proyecto": "00728/2006-CR",
     "acumulados": [
@@ -1787,9 +3824,311 @@
       },
       {
         "fecha": "2008-09-04",
-        "estado": "SESIÓN DEL PLENO",
+        "estado": "APROBADO EN EL PLENO",
         "detalle": "Votación del proyecto en la sesión del Pleno. El informe fecha su aprobación el 4 de septiembre de 2008.",
         "fuente": "https://www3.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/produccion/produccionlegislativa_2008-2009.pdf#page=18"
+      }
+    ]
+  },
+  "ley-29282": {
+    "proyecto": "00155/2006-CR",
+    "acumulados": [
+      "00311/2006-CR",
+      "00542/2006-CR",
+      "01614/2007-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/B7A77CC3ACB40D210525724A0007D8CE?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2008-11-13",
+        "estado": "APROBADA LA INSISTENCIA",
+        "detalle": "El Pleno aprobó el allanamiento a las observaciones por 80 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/bdcb6f397d52c27e05257555006b5f7c/$FILE/AV00155131108.pdf#page=2",
+        "votos": {
+          "favor": 80,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2008-11-27",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29282",
+        "fuente": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29282-LEY.pdf"
+      }
+    ]
+  },
+  "ley-29287": {
+    "proyecto": "00202/2006-CR",
+    "acumulados": [
+      "00519/2006-CR",
+      "00660/2006-JNE",
+      "00774/2006-JNE"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/0906E77928BA648F0525724B000DF630?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2008-11-27",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó por 72 votos a favor, ninguno en contra y ninguna abstención; la transcripción confirma 72, 0 y 0.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/5dcd1253cbdca2dd05257687005c7e69/$FILE/AV00202271108.pdf#page=2",
+        "votos": {
+          "favor": 72,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2008-11-27",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "Se aprobó la exoneración por 59 votos a favor, 3 en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/747bb3b8a827e74505257687005d8251/$FILE/AVSV00202271108.pdf#page=2",
+        "votos": {
+          "favor": 59,
+          "contra": 3,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2008-12-06",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29287",
+        "fuente": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29287-LEY.pdf"
+      }
+    ]
+  },
+  "ley-29305": {
+    "proyecto": "02191/2007-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/1683E956E402E4EF0525740500772C07?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2008-12-11",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el proyecto en primera votación por 77 votos a favor, uno en contra y ninguna abstención; con los votos orales, el debate registra 84 a favor y uno en contra.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/8979ab179de4545005257559006aaca6/$FILE/AV02191111208.pdf#page=2",
+        "votos": {
+          "favor": 77,
+          "contra": 1,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2008-12-11",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó la exoneración de segunda votación por 70 votos a favor, uno en contra y ninguna abstención; con los votos orales, el debate registra 80 a favor y uno en contra.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/7b729f71c3dbefd105257559006acf73/$FILE/AVSV02191111208.pdf#page=2",
+        "votos": {
+          "favor": 70,
+          "contra": 1,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2008-12-22",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29305",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/05f57b334431902705257554006d6afe/$FILE/29305.pdf"
+      }
+    ]
+  },
+  "ley-29307": {
+    "proyecto": "01332/2006-CR",
+    "acumulados": [
+      "02225/2007-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/BA0F2C4F68AF13B0052572E6005A4132?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2008-12-04",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el proyecto en primera votación por 76 votos a favor, ninguno en contra y una abstención; la hoja deja constancia manuscrita de otros votos a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/5924e364e860d41f0525755b00635b9a/$FILE/AV01332041208.pdf#page=2",
+        "votos": {
+          "favor": 76,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2008-12-04",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó la exoneración de segunda votación por 68 votos a favor, ninguno en contra y una abstención; la hoja deja constancia manuscrita de otros votos a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/7b1f1cf39320e7550525755b0063815b/$FILE/AVSV01332041208.pdf#page=2",
+        "votos": {
+          "favor": 68,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2008-12-31",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29307",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/be4c0795957142dd05257a16007372f9/$FILE/29307.pdf"
+      }
+    ]
+  },
+  "ley-29316": {
+    "proyecto": "02959/2008-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/74268A9BCF63D0F505257538006B1834?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2009-01-13",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el proyecto por 61 votos a favor, 29 en contra y 6 abstenciones; la hoja consigna votos orales manuscritos.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/947a3f228f667c62052575550059d416/$FILE/AV02959130109.pdf#page=2",
+        "votos": {
+          "favor": 61,
+          "contra": 29,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2009-01-13",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó la exoneración por 60 votos a favor, 32 en contra y 3 abstenciones; la hoja consigna votos orales manuscritos.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/94890bb23aec6a57052575550059f4cd/$FILE/AVSV02959130109.pdf#page=2",
+        "votos": {
+          "favor": 60,
+          "contra": 32,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2009-01-14",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29316",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/7159f515c4fe783005257554006e25e8/$FILE/29316.pdf"
+      }
+    ]
+  },
+  "ley-29372": {
+    "proyecto": "02030/2007-GL",
+    "acumulados": [
+      "02155/2007-PE",
+      "02793/2008-CR",
+      "03220/2008-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/1F6E1E37729F8547052573CA005F3021?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2009-05-14",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó por 56 votos a favor, 18 en contra y una abstención; la hoja deja constancia de votos orales adicionales a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/211be61d41d47724052575bb005591c2/$FILE/AV02030140509.-.pdf#page=2",
+        "votos": {
+          "favor": 56,
+          "contra": 18,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2009-05-14",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "La exoneración se aprobó por 50 votos a favor, 16 en contra y 2 abstenciones; la hoja consigna votos orales adicionales a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/703e16eeb1d5eb09052575bb0055ac1f/$FILE/AVSV02030140509.pdf#page=2",
+        "votos": {
+          "favor": 50,
+          "contra": 16,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2009-06-09",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29372",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/facb3d6816f08a9a052575d300592574/$FILE/L29372.-.pdf"
+      }
+    ]
+  },
+  "ley-29407": {
+    "proyecto": "00174/2006-CR",
+    "acumulados": [
+      "00323/2006-CR",
+      "01350/2006-CR",
+      "01690/2007-CR",
+      "01893/2007-PE",
+      "01935/2007-CR",
+      "01937/2007-CR",
+      "01951/2007-CR",
+      "02289/2007-CR",
+      "02936/2008-PE",
+      "03081/2008-CR",
+      "03101/2008-PE",
+      "03119/2008-CR",
+      "03152/2008-CR",
+      "03170/2008-CR",
+      "03240/2008-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/9FDC75F7C18ACDB80525724A000FDEE9?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2009-07-16",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el proyecto por 16 votos a favor, 8 en contra y ninguna abstención; la transcripción confirma el resultado.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/fd70b47fb68be79e052578bf006801b4/$FILE/AVCP00174160709.pdf#page=1",
+        "votos": {
+          "favor": 16,
+          "contra": 8,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2009-09-10",
+        "estado": "APROBADA LA INSISTENCIA",
+        "detalle": "El Pleno aprobó la insistencia por 77 votos a favor, 5 en contra y ninguna abstención; se dejó constancia manuscrita de votos orales favorables.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/af76e6403c56715a05257633006fd31f/$FILE/AV00174100909.pdf#page=2",
+        "votos": {
+          "favor": 77,
+          "contra": 5,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2009-09-18",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29407",
+        "fuente": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29407-LEY.pdf"
+      }
+    ]
+  },
+  "ley-29408": {
+    "proyecto": "02257/2007-CR",
+    "acumulados": [
+      "02366/2007-GL",
+      "02422/2007-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/C66E8C211C5398890525741E00699720?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2009-09-10",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el proyecto en primera votación por 61 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/c539e0d0de501fed05257634004ef2e9/$FILE/AV02257100909.pdf#page=2",
+        "votos": {
+          "favor": 61,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2009-09-10",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó la exoneración de segunda votación por 60 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/8bc9d2b535edb0a405257634004f0f12/$FILE/AVSV02257100909.pdf#page=2",
+        "votos": {
+          "favor": 60,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2009-09-18",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29408",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/8c93d880a616df7205257639005ceca7/$FILE/29408.pdf"
       }
     ]
   },
@@ -1806,15 +4145,596 @@
     "seguimientos": [
       {
         "fecha": "2009-10-29",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó en primera votación el texto sustitutorio de los Proyectos 3132, 3167, 3207, 3239 y 3468/2009-CR por 55 votos a favor, 7 en contra y 11 abstenciones. Aprobó la exoneración de segunda votación por 36 votos a favor, 33 en contra y 7 abstenciones. El expediente también registra el Proyecto 765/2006-CR; el Diario del debate menciona ocho iniciativas acumuladas, pero su sumilla solo enumera cinco y el expediente enlazado muestra seis. La relación completa queda sin conciliar.",
-        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/cf4e6e84dc22a782052576640055c5ad/$FILE/TSP12A291009.pdf#page=35"
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó en primera votación el texto sustitutorio de los Proyectos 3132, 3167, 3207, 3239 y 3468/2009-CR por 55 votos a favor, 7 en contra y 11 abstenciones. El expediente también registra el Proyecto 765/2006-CR; el Diario del debate menciona ocho iniciativas acumuladas, pero su sumilla solo enumera cinco y el expediente enlazado muestra seis. La relación completa queda sin conciliar.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/cf4e6e84dc22a782052576640055c5ad/$FILE/TSP12A291009.pdf#page=35",
+        "votos": {
+          "favor": 55,
+          "contra": 7,
+          "abstencion": 11
+        }
+      },
+      {
+        "fecha": "2009-10-29",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó la exoneración de segunda votación por 36 votos a favor, 33 en contra y 7 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/cf4e6e84dc22a782052576640055c5ad/$FILE/TSP12A291009.pdf#page=36",
+        "votos": {
+          "favor": 36,
+          "contra": 33,
+          "abstencion": 7
+        }
       },
       {
         "fecha": "2009-11-19",
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 29439, que modifica el artículo 36, inciso 7, y otros artículos del Código Penal, e incorpora disposiciones relacionadas con conducción en estado de ebriedad o drogadicción.",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2006_2011/ADLP/Normas_Legales/29439-LEY.pdf#page=1"
+      }
+    ]
+  },
+  "ley-29460": {
+    "proyecto": "02102/2007-CR",
+    "acumulados": [
+      "02449/2007-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/26D468502D2DCF24052573E700621933?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2009-11-05",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el proyecto en primera votación por 55 votos a favor, ninguno en contra y ninguna abstención; la hoja deja constancia manuscrita de otros votos a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/6118a9688fd0a9ce0525766c0050cc29/$FILE/AV02102051109.pdf#page=2",
+        "votos": {
+          "favor": 55,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2009-11-05",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó la exoneración de segunda votación por 53 votos a favor, ninguno en contra y una abstención; la hoja deja constancia manuscrita de otros votos a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/7fdf56e538eb45c10525766c0050ec31/$FILE/AVSV02102051109.pdf#page=2",
+        "votos": {
+          "favor": 53,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2009-11-27",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29460",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/bfaa481e3da08f810525767e006102b3/$FILE/L29460.pdf"
+      }
+    ]
+  },
+  "ley-29472": {
+    "proyecto": "03551/2009-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/8053998C520FE2FD05257646006214E5?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2009-12-03",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el proyecto por 62 votos a favor, 16 en contra y ninguna abstención; la hoja deja constancia manuscrita de 5 votos orales a favor y 3 en contra.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/71938e34e7f0bda50525768f00618c08/$FILE/AV03551031209.pdf#page=2",
+        "votos": {
+          "favor": 62,
+          "contra": 16,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2009-12-03",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó la exoneración por 62 votos a favor, 15 en contra y ninguna abstención; la hoja también consigna votos orales manuscritos.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/f3963d299d89bae20525768f0061aee9/$FILE/AVSV03551031209.pdf#page=2",
+        "votos": {
+          "favor": 62,
+          "contra": 15,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2009-12-14",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29472",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/4ea6e606a9fa553b0525768f0061cd0c/$FILE/29472.pdf"
+      }
+    ]
+  },
+  "ley-29499": {
+    "proyecto": "03683/2009-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/09795AE6594F9593052576740069B425?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2010-01-14",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el proyecto por 17 votos a favor, 9 en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/cd4ce666ede27a7a0525787f006a5565/$FILE/AVP0368314012010.pdf#page=1",
+        "votos": {
+          "favor": 17,
+          "contra": 9,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2010-01-19",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29499",
+        "fuente": "https://www2.congreso.gob.pe/Documentos/2006_2011/ADLP/Normas_Legales/29499-LEY.pdf"
+      }
+    ]
+  },
+  "ley-29519": {
+    "proyecto": "02060/2007-JNE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/FFB8E61197C8102C052573D2005955D2?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2010-04-08",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó por 44 votos a favor, 14 en contra y ninguna abstención; la hoja contiene una nota manuscrita de constancias de votos.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/1a277540ec50b10e052577060051a83a/$FILE/AV0206008042010.pdf#page=2",
+        "votos": {
+          "favor": 44,
+          "contra": 14,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2010-04-08",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "Se exoneró de segunda votación por 43 votos a favor, 14 en contra y ninguna abstención; la hoja contiene una nota manuscrita de constancias de votos.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/42976b181ad402e2052577060051ccbf/$FILE/AV0206008042010..pdf#page=2",
+        "votos": {
+          "favor": 43,
+          "contra": 14,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2010-04-16",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29519",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/40cb8d9f7b1667830525770c0072f2d5/$FILE/29519.pdf"
+      }
+    ]
+  },
+  "ley-29569": {
+    "proyecto": "03685/2009-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/35B0C49C8F5030B805257674006B17EE?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2010-08-19",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el proyecto en primera votación por 84 votos a favor, ninguno en contra y ninguna abstención; la hoja deja constancia manuscrita de otros votos a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/ed94d1cfd8abdb620525779600532f40/$FILE/AV0368519082010.pdf#page=2",
+        "votos": {
+          "favor": 84,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2010-08-19",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó la exoneración de segunda votación por 76 votos a favor, ninguno en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/0d05afe668500ea9052577960053a695/$FILE/AV0368519082010-.pdf#page=2",
+        "votos": {
+          "favor": 76,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2010-08-25",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29569",
+        "fuente": "https://www2.congreso.gob.pe/Documentos/2006_2011/ADLP/Normas_Legales/29569-LEY.pdf"
+      }
+    ]
+  },
+  "ley-29570": {
+    "proyecto": "00173/2006-CR",
+    "acumulados": [
+      "00207/2006-CR",
+      "00735/2006-PE",
+      "00865/2006-CR",
+      "01055/2006-CR",
+      "04198/2010-CR",
+      "04215/2010-CR",
+      "04223/2010-CR",
+      "04227/2010-CR",
+      "04228/2010-CR",
+      "04237/2010-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/601B9141372F1AD70525724A000F6F93?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2010-08-19",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el proyecto en primera votación por 81 votos a favor, ninguno en contra y ninguna abstención; la hoja deja constancia manuscrita de otros votos a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/a7eb8dac00670c200525779600560e93/$FILE/AV0017319082010.pdf#page=2",
+        "votos": {
+          "favor": 81,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2010-08-19",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó la exoneración de segunda votación por 68 votos a favor, ninguno en contra y ninguna abstención; la hoja deja constancia manuscrita de otros votos a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/b225a8e6a834ccd70525779600563a23/$FILE/AV0017319082010-.pdf#page=2",
+        "votos": {
+          "favor": 68,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2010-08-25",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29570",
+        "fuente": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29570-LEY.pdf"
+      }
+    ]
+  },
+  "ley-29574": {
+    "proyecto": "04002/2009-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/FC3083FC8C7AD35C05257716000995DF?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2010-06-10",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el proyecto por 72 votos a favor, 27 en contra y 3 abstenciones; la hoja deja constancia manuscrita de votos orales adicionales.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/dd04be1ae83768f205257745005055a9/$FILE/AV0400210062010..pdf#page=2",
+        "votos": {
+          "favor": 72,
+          "contra": 27,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2010-06-10",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó la exoneración por 69 votos a favor, 33 en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/91beabe33cf6114805257745005013ed/$FILE/AV0400210062010.pdf#page=2",
+        "votos": {
+          "favor": 69,
+          "contra": 33,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2010-09-02",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el proyecto por 65 votos a favor, ninguno en contra y 2 abstenciones; la hoja deja constancia manuscrita de otros votos a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/5b76e4ca6babe4fb0525779d0073743c/$FILE/AV0400202092010.pdf#page=2",
+        "votos": {
+          "favor": 65,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2010-09-17",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29574",
+        "fuente": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29574-LEY.pdf"
+      }
+    ]
+  },
+  "ley-29583": {
+    "proyecto": "00952/2006-CR",
+    "acumulados": [
+      "02328/2007-CR",
+      "02715/2008-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/3FE525F4B7E3103B05257276007A6C54?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2010-09-02",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 45 votos a favor, 23 en contra y ninguna abstención; se dejaron constancias de votos orales a favor y en contra.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/15a2d950e05b93750525779d005f5003/$FILE/AV0095202092010.pdf#page=2",
+        "votos": {
+          "favor": 45,
+          "contra": 23,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2010-09-02",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "La exoneración se aprobó por 44 votos a favor, 24 en contra y ninguna abstención; se dejaron constancias de votos orales a favor y en contra.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/2ea7dbc67cd5bc2b0525779d006036a6/$FILE/AV0095202092010-.pdf#page=2",
+        "votos": {
+          "favor": 44,
+          "contra": 24,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2010-09-18",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29583",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/3fba700a570c662f052577a5006d749e/$FILE/29583.pdf"
+      }
+    ]
+  },
+  "ley-29632": {
+    "proyecto": "04036/2009-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/1B0475848CE4396C0525772300707E45?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2010-12-02",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó por 52 votos a favor, ninguno en contra y 2 abstenciones; se dejó constancia de 6 votos orales a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/476a5620729c731f052577ff0075aeec/$FILE/AV04036021210.pdf#page=2",
+        "votos": {
+          "favor": 52,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2010-12-02",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "Se exoneró de segunda votación por 50 votos a favor, uno en contra y 2 abstenciones; la hoja deja constancia adicional de votos favorables.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/86688cf99acf3052052577ff0075c2a2/$FILE/AVE04036021210.pdf#page=2",
+        "votos": {
+          "favor": 50,
+          "contra": 1,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2010-12-17",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29632",
+        "fuente": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29632-LEY.pdf"
+      }
+    ]
+  },
+  "ley-29633": {
+    "proyecto": "02361/2007-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/2C25E8A0AC56CDB105257439005D4CAC?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2010-12-02",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el proyecto en primera votación por 56 votos a favor, ninguno en contra y ninguna abstención; la hoja deja constancia manuscrita de otros votos a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/d9dc8838f4e0a91c052577ff005c436d/$FILE/AV02361021210.pdf#page=2",
+        "votos": {
+          "favor": 56,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2010-12-02",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó la exoneración de segunda votación por 53 votos a favor, ninguno en contra y ninguna abstención; el Presidente dejó constancia de otros votos a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/6d258225dae0c975052577ff005c1265/$FILE/AVE02361021210.pdf#page=2",
+        "votos": {
+          "favor": 53,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2010-12-17",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29633",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/d894b3a280fc9c44052577ff004d6537/$FILE/29633.pdf"
+      }
+    ]
+  },
+  "ley-29648": {
+    "proyecto": "04441/2010-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/735308206F277D88052577D3000515C3?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2010-12-28",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el texto por 10 votos a favor, 7 en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/1a3cd7ca35bffbbd0525782b005a0a39/$FILE/VCP04441281210.pdf#page=1",
+        "votos": {
+          "favor": 10,
+          "contra": 7,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2011-01-01",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29648",
+        "fuente": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29648-LEY.pdf"
+      }
+    ]
+  },
+  "ley-29660": {
+    "proyecto": "04170/2009-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/18C96CAE1930D2B20525776C006033BB?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2011-01-27",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó en primera votación por 21 votos a favor, ninguno en contra y una abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/4f8b7c9996339d9005257864005228df/$FILE/AVP00417027012011.pdf#page=2",
+        "votos": {
+          "favor": 21,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2011-02-04",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29660",
+        "fuente": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29660-LEY.pdf"
+      }
+    ]
+  },
+  "ley-29675": {
+    "proyecto": "01509/2007-PE",
+    "acumulados": [
+      "01753/2007-CR",
+      "01916/2007-CR",
+      "01940/2007-CR",
+      "02231/2007-CR",
+      "02390/2007-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/EE6C8981AD1ECCEF0525733F0076B872?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2011-03-24",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 78 votos a favor, 2 en contra y una abstención; la Presidencia dejó constancia del voto oral a favor de la congresista Vilca Achata.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/02b57ddc1b2de77e0525786100601c4d/$FILE/AV0150924032011.pdf#page=2",
+        "votos": {
+          "favor": 78,
+          "contra": 2,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2011-03-24",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó la exoneración de segunda votación por 73 votos a favor, 2 en contra y 4 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/0a54da29a171fc500525786100605500/$FILE/AV0150924032011.-.pdf#page=2",
+        "votos": {
+          "favor": 73,
+          "contra": 2,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2011-04-12",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29675",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/5b3dd4e930a1c96e05257a070058ef16/$FILE/29675.pdf"
+      }
+    ]
+  },
+  "ley-29699": {
+    "proyecto": "04390/2010-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/CF5194AC6A62805A052577C8006F8930?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2011-05-12",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó por 70 votos a favor, ninguno en contra y ninguna abstención; la hoja deja constancia adicional de votos favorables.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/5d15f8cde716e39d0525789b006c8b22/$FILE/AV0439012052011.pdf#page=2",
+        "votos": {
+          "favor": 70,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2011-05-12",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "Se exoneró de segunda votación por 70 votos a favor, ninguno en contra y ninguna abstención; la hoja deja constancia adicional de votos favorables.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/1282c79ae2b9dfa50525789b006cbc9a/$FILE/AV0439012052011.-.pdf#page=2",
+        "votos": {
+          "favor": 70,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2011-06-04",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29699",
+        "fuente": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29699-LEY.pdf"
+      }
+    ]
+  },
+  "ley-29703": {
+    "proyecto": "04187/2010-PJ",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/66E70D88A24BF86205257774005C90B7?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2011-05-19",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el proyecto en primera votación por 64 votos a favor, ninguno en contra y ninguna abstención; la hoja deja constancia manuscrita de otros votos a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/419078d82712b8380525789d005b15ac/$FILE/AV0418719052011.pdf#page=2",
+        "votos": {
+          "favor": 64,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2011-05-19",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó la exoneración de segunda votación por 63 votos a favor, ninguno en contra y ninguna abstención; la hoja deja constancia manuscrita de otros votos a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/9de7c73cbc2ae09205257964006cbd3c/$FILE/AV0418719052011.pdf#page=2",
+        "votos": {
+          "favor": 63,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2011-06-10",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29703",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/54d172182b480a0e05257a060070adae/$FILE/29703.pdf"
+      }
+    ]
+  },
+  "ley-29758": {
+    "proyecto": "04878/2010-CR",
+    "acumulados": [
+      "04881/2010-CR",
+      "04885/2010-CR",
+      "04886/2010-CR",
+      "04892/2010-PE"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/EAE68C8783425F54052578AE007123E4?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2011-07-06",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 40 votos a favor, 17 en contra y 8 abstenciones; la hoja deja constancia de 2 votos orales en contra.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/07193a1acc5627af052578ee004ebc77/$FILE/AV0487806072011.pdf#page=2",
+        "votos": {
+          "favor": 40,
+          "contra": 17,
+          "abstencion": 8
+        }
+      },
+      {
+        "fecha": "2011-07-06",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto sustitutorio de segunda votación por 39 votos a favor, 21 en contra y 3 abstenciones; la hoja deja constancia de un voto oral a favor y 2 en contra.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/99ae2b8470033074052578ee004ee4d6/$FILE/AV0487806072011.-.pdf#page=2",
+        "votos": {
+          "favor": 39,
+          "contra": 21,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2011-07-21",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29758",
+        "fuente": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29758-LEY.pdf"
       }
     ]
   },
@@ -1902,14 +4822,24 @@
       {
         "fecha": "2012-04-11",
         "estado": "APROBADO EN EL PLENO",
-        "detalle": "El Pleno aprobó en primera votación el texto sustitutorio del Proyecto 00103/2011-CR, con 96 votos a favor, ninguno en contra y nueve abstenciones. El informe de gestión registra el título de la propuesta como incorporación del artículo 137-A sobre marcaje o reglaje; el texto sustitutorio aprobado incorporó el artículo 317-A.",
-        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29859-TDD.pdf#page=15"
+        "detalle": "El Pleno aprobó en primera votación el texto sustitutorio del Proyecto 00103/2011-CR, con 96 votos a favor, ninguno en contra y 9 abstenciones. El informe de gestión registra el título de la propuesta como incorporación del artículo 137-A sobre marcaje o reglaje; el texto sustitutorio aprobado incorporó el artículo 317-A.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29859-TDD.pdf#page=15",
+        "votos": {
+          "favor": 96,
+          "contra": 0,
+          "abstencion": 9
+        }
       },
       {
         "fecha": "2012-04-11",
         "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
-        "detalle": "El Pleno acordó la exoneración por 89 votos a favor, ninguno en contra y ocho abstenciones.",
-        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29859-TDD.pdf#page=16"
+        "detalle": "El Pleno acordó la exoneración por 89 votos a favor, ninguno en contra y 8 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29859-TDD.pdf#page=16",
+        "votos": {
+          "favor": 89,
+          "contra": 0,
+          "abstencion": 8
+        }
       },
       {
         "fecha": "2012-05-03",
@@ -2579,7 +5509,7 @@
     "seguimientos": [
       {
         "fecha": "2014-12-04",
-        "estado": "SEGUNDA VOTACIÓN",
+        "estado": "APROBADO EN SEGUNDA VOTACIÓN",
         "detalle": "El expediente del Proyecto 00742 registra votaciones el 30/10/2014 y 04/12/2014. El proyecto modifica el artículo 92 del Código de los Niños y Adolescentes y el artículo 472 del Código Civil sobre noción de alimentos.",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/B8A7D82F30BFAF7305256F260056634D/9837E2C7D7D77B5805257983005833D7"
       },
@@ -2902,7 +5832,7 @@
     ]
   },
   "ley-30681": {
-    "proyecto": "00982/2016-CR",
+    "proyecto": "00982/2016-PE",
     "acumulados": [
       "01159/2016-CR",
       "01393/2016-CR",
@@ -3056,7 +5986,7 @@
     ]
   },
   "ley-30901": {
-    "proyecto": "00258/2017-CR",
+    "proyecto": "00258/2016-CR",
     "acumulados": [],
     "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/00258PL20190703.pdf#page=14",
     "seguimientos": [
@@ -3183,7 +6113,7 @@
     "acumulados": [
       "02481/2017-CR",
       "02949/2017-PE",
-      "04415/2018-CR",
+      "04415/2018-PE",
       "05050/2020-CR",
       "05557/2020-CR"
     ],
@@ -3226,7 +6156,7 @@
     "acumulados": [
       "03425/2018-CR",
       "04933/2020-CR",
-      "04953/2020-CR",
+      "04953/2019-CR",
       "04998/2020-CR",
       "05051/2020-CR",
       "05114/2020-CR",
@@ -3290,7 +6220,7 @@
     ]
   },
   "ley-31212": {
-    "proyecto": "05289/2020-CR",
+    "proyecto": "05289/2020-MP",
     "acumulados": [],
     "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05289",
     "seguimientos": [
@@ -3309,9 +6239,9 @@
     ]
   },
   "ley-31308": {
-    "proyecto": "07133/2021-CR",
+    "proyecto": "07133/2020-CR",
     "acumulados": [
-      "07607/2021-CR"
+      "07607/2020-CR"
     ],
     "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/07133",
     "seguimientos": [
@@ -3367,7 +6297,7 @@
     ]
   },
   "ley-31333": {
-    "proyecto": "04912/2019-CR",
+    "proyecto": "04912/2020-CR",
     "acumulados": [
       "04833/2019-CR"
     ],
@@ -3462,13 +6392,23 @@
         "fecha": "2021-07-14",
         "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
         "detalle": "Exoneración de segunda votación: 90 a favor, 0 en contra, 13 abstenciones",
-        "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/files/diario-debates/clo-2020-4.pdf#page=169"
+        "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/files/diario-debates/clo-2020-4.pdf#page=169",
+        "votos": {
+          "favor": 90,
+          "contra": 0,
+          "abstencion": 13
+        }
       },
       {
         "fecha": "2021-07-14",
         "estado": "APROBADO EN PRIMERA VOTACIÓN",
         "detalle": "Primera votación: 92 a favor, 0 en contra, 11 abstenciones",
-        "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/files/diario-debates/clo-2020-4.pdf#page=168"
+        "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/files/diario-debates/clo-2020-4.pdf#page=168",
+        "votos": {
+          "favor": 92,
+          "contra": 0,
+          "abstencion": 11
+        }
       },
       {
         "fecha": "2021-07-14",

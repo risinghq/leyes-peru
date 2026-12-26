@@ -15,7 +15,8 @@ RONDAS = {"primera votación", "segunda votación", "votación previa al referé
 ETAPAS = RONDAS | {"cuestión previa", "reconsideración", "remisión a referéndum", "acuerdo de trámite"}
 SENTIDOS = ("favor", "contra", "abstencion")
 ROTULOS = {"favor": "a favor", "contra": "en contra", "abstencion": "de abstención"}
-NUMERO_LEGAL = (("1995-07-26", 80), ("2011-07-26", 120), ("2026-07-26", 130))
+# Hasta 1992 el tope es el de la cámara mayor, la de Diputados.
+NUMERO_LEGAL = (("1992-12-30", 180), ("1995-07-26", 80), ("2011-07-26", 120), ("2026-07-26", 130))
 
 
 def catalogo():

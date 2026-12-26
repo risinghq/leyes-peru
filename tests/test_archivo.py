@@ -340,11 +340,39 @@ class ExpedientesTest(ConCopia):
         self.assertEqual(aceptado.returncode, 0, aceptado.stderr)
         self.assertEqual(self.leer("catalogo/expedientes.json"), anteriores | {"ley-25291": registro})
 
-    def test_la_cobertura_cuenta_las_votaciones_y_no_la_agenda(self):
+    def test_incorporar_rechaza_un_proyecto_que_su_registro_contradice(self):
+        publicada = {"fecha": "2008-11-27", "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO", "detalle": "Ley 29282"}
+        fuente = "https://www2.congreso.gob.pe/ley/29282"
+        registro = {"proyecto": "00155/2006-CR", "acumulados": [], "fuente": fuente, "seguimientos": [publicada]}
+
+        otro_anio = self.incorporar(registro | {"proyecto": "00155/2008-CR"})
+        omitido = self.incorporar(registro | {"acumulados": ["00030/2006-CR"]})
+
+        self.assertIn("proyecto distinto del registro 2006: 00155/2008-CR, impreso 00155/2006-CR", otro_anio.stderr)
+        self.assertIn("proyecto ausente del registro 2006: 00030/2006-CR", omitido.stderr)
+
+    def test_incorporar_rechaza_un_recuento_que_no_aprueba_o_no_es_el_de_su_detalle(self):
+        publicada = {"fecha": "2008-11-27", "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO", "detalle": "Ley 29282"}
+        fuente = "https://www2.congreso.gob.pe/ley/29282"
+        registro = {"proyecto": "00155/2006-CR", "acumulados": [], "fuente": fuente}
+        casos = {
+            "recuento contrario a la aprobación": {"favor": 20, "contra": 44, "abstencion": 0},
+            "recuento mayor que el número legal": {"favor": 99, "contra": 20, "abstencion": 2},
+            "recuento distinto de su detalle": {"favor": 65, "contra": 0, "abstencion": 0},
+            "recuento mal formado": {"contra": 2, "abstencion": 0},
+        }
+
+        for motivo, votos in casos.items():
+            with self.subTest(motivo):
+                paso = {"fecha": "2008-11-06", "estado": "APROBADO EN PRIMERA VOTACIÓN", "detalle": "56 a favor", "votos": votos}
+                resultado = self.incorporar(registro | {"seguimientos": [paso, publicada]})
+                self.assertIn(motivo, resultado.stderr)
+
+    def test_la_cobertura_cuenta_las_aprobaciones_y_no_los_dictamenes(self):
         registros = self.leer("catalogo/expedientes.json")
         for ley, estado, detalle in [
             ("ley-25291", "APROBADO EN EL PLENO", "El Pleno aprobó el texto por unanimidad."),
-            ("ley-25372", "PASÓ A LA ORDEN DEL DÍA", "El acta no registra una votación ese día."),
+            ("ley-25372", "CON DICTAMEN", "Justicia · Por unanimidad, después de la votación."),
         ]:
             paso = {"fecha": "1990-11-29", "estado": estado, "detalle": detalle}
             registros[ley] = {"proyecto": "00263/1990-CR", "acumulados": [], "seguimientos": [paso]}

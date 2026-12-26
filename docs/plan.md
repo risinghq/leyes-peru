@@ -24,8 +24,9 @@ python -m leyes check
 | 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
 | 3. Four laws, text         | Annotations without a decision                           | 15 open        | Open   |
 | 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 57 of 57       | Closed |
-| 3. Four laws, procedure    | Amending laws with a bill and a dated vote               | 176 of 302     | Open   |
-| 4. Bills                   | Parliamentary periods since 1980 with a register         | 2 of 12        | Open   |
+| 3. Four laws, procedure    | Amending laws with a bill and a dated approval           | 277 of 302     | Open   |
+| 3. Four laws, procedure    | Amending laws with a tally as numbers                    | 126 of 302     | Open   |
+| 4. Bills                   | Parliamentary periods since 1980 with a register         | 8 of 12        | Open   |
 | 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
 | 5. National inventory      | Laws with dated text                                     | 5 of 157       | Open   |
 
@@ -264,151 +265,23 @@ districts, then rerun `mise run check` and the coverage report.
 
 ### Congressional links and coverage
 
-All 57 amending laws published since July 27, 2021 have a bill and a dated vote.
-The bills for Ley 31333, Ley 31338 and Ley 31347 come from the 2016–2021
-Congress. For Ley 31960, the bill page gives December 19, 2023 and the
-publication register gives December 18. The archive records both dates and uses
-December 18 as the publication date. The archive also links Leyes 27153, 29263,
-29783, 29819, 29824, 29859, 29867, 29973, 29986, 29988, 30007, 30030, 30037,
-30050, 30054, 30068, 30076, 30077, 30084, 30096, 30111, 30124, 30151, 30162,
-30171, 30179, 30214, 30219, 30222, 30230, 30251, 30253, 30292, 30299, 30304,
-30311, 30313, 30323, 30327, 30364, 30403, 30997, 31146 and 31312 to Congress
-records with dated votes. Ley 27024 links to Executive Project 3869/98-PE; the
-December 11 plenary record confirms its individual title and vote count. Ley
-26993 links to Executive Project 3875/98-PE; the Justice Committee record gives
-its proposed article 78 wording and the November 5 plenary record confirms
-unanimous approval. Ley 26981 links to Project 3622/97-PE, whose own Congress
-dossier gives the bill title and whose plenary record reports the September 24,
-1998 vote. Ley 26926 links to Projects 1167/95-CR, 2640/96-CR, 2641/96-CR,
-2644/96-CR, 2666/96-CR, 2668/96-CR, 2680/96-CR and 2950/97-CR; the January 28,
-1998 plenary record names the individual proposal for each project and records
-unanimous approval of the substitute text. Ley 26572 links to
-[Project 640/95-CR, approved by unanimous vote on December 7, 1995](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/8E42873B977293D705257816005A1BFC/$FILE/PLO-1995-19A.pdf#page=77).
-Ley 27048 links to Project 2708/96-CR. Its Congress dossier gives the project
-title and lists Projects 2481, 2588 and 2591 as grouped initiatives. The
-December 22, 1998 plenary record gives the four project numbers, their authors,
-the collective subject and a vote of 54–6–7. Individual Congress dossiers with
-the titles of Projects 2481/96-CR, 2588/96-CR and 2591/96-CR were not located;
-the docket gap is recorded with the vote. Of the 302 distinct amending laws, 73
-still need bill links or individual gap records. Ley 27054 links to Project
-3278/97-CR and ten grouped initiatives. The official voting act identifies
-Projects 3414, 3443, 3469, 3472, 3488, 3533 and 3627/97-CR, and Projects 4053,
-4214 and 4250/98-CR. It records 75 votes in favor, none against and one
-abstention on January 13, 1999. The December 22 agenda lists ten projects and
-their authors, then separately records the request to include 4214/98-CR. The
-plenary draft gives inconsistent suffixes for 4214 and 4250. No individual
-project title records were located for Projects 3278, 3414, 3443, 3469, 3472,
-3488, 3533, 3627, 4053 and 4250. The diary gives their collective subject. The
-agenda describes 4214/98-CR as a proposal to modify the Code of Criminal
-Procedure on homicide, negligent injuries and driving while intoxicated or
-drugged.
-[January 13 voting act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/Acta_Pleno/05256D7B00750443052566FB0001D35F),
-[December 22 agenda](https://www2.congreso.gob.pe/sicr/apoycomisiones/agendaO.nsf/Agant/0394972c6e2c53f8052566e20004c4b7?Click=&OpenDocument=),
-and
-[plenary draft](https://www2.congreso.gob.pe/sicr/diariodebates/Publicad.nsf/2b66b8a68552546d05256f1000575a5c/05256d6e0073dfe9052576ce005e64d8?Click=&OpenDocument=).
-Ley 27074 links to Project 3872/98-CR. The March 11, 1999 plenary record gives
-its individual article 397 subject and records approval by 60–0–3.
-[Plenary record](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256732000783B3/$FILE/SLO-1998-3.pdf#page=36).
-Ley 27115 links to Projects 3991/98-CR and 4185/98-CR. The April 22 plenary act
-records 57 votes in favor, 12 against and 19 abstentions. The Defensoría del
-Pueblo identifies Beatriz Merino Lucero and Ana Elena Townsend Diez Canseco as
-the respective authors and describes the proposals' shared subject. The
-individual project titles were not located; the record names that gap.
-[April 22 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/FDAAC7759A95B60A05256D810053DAF8),
-[Informe Defensorial 21](https://www.defensoria.gob.pe/modules/Downloads/informes/defensoriales/informe_21.pdf#page=107),
-[Congress law record](https://www.leyes.congreso.gob.pe/DetLeyNume_1p.aspx?xNorma=6&xNumero=27115&xTipoNorma=0).
-Ley 27118 links to Project 3249/1997-CR. The April 8 plenary act attributes the
-initiative to Flores-Araoz Esparza and records unanimous approval with 69 votes
-in favor. The act prints 3249/1998-CR; the archive uses the number of the bill's
-own page, December 1997, which the March 1999 plenary transcript also gives. The
-law was published on May 23, 1999.
-[April 8 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/4D9E0DC67646C4BC05256D810053DAF6),
-[March 18, 1999 plenary transcript](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256739005AE169/$FILE/SLO-1998-4.pdf#page=2),
-[Law 27118](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27118.pdf). Ley
-27146 links to Project 4806/1998-PE, a proposal from the Executive. The June 3,
-1999 plenary act records approval of the substitute text with 82 votes in favor,
-none against and five abstentions. The law was published on June 24.
-[June 3 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/1AA40F19C0F95B1005256D810053DB00),
-[Law 27146](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27146.pdf). Ley
-27151 links Projects 2029/96-CR and 3870/98-CR, attributed in the act to Estrada
-Choque and Samalvides Dongo. The June 10 plenary act records unanimous approval
-with 80 votes in favor and 83 members present; it gives no separate against or
-abstention count. The law was published on July 7.
-[June 10 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/67E9CE5F8B0936D405256D810053DB03),
-[Law 27151](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27151.pdf). None
-of the 302 has a nominal vote list transcribed in the archive. Ley 27184 links
-Project 4607/98-CR, attributed in the plenary act to Alva Orlandini. On
-September 30, 1999, the Pleno approved the article 458 amendment by 75–0–3, with
-80 members present. The law was published on October 18.
-[September 30 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/CC9EA286B2659E4705256D810053DB15),
-[Law 27184](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27184.pdf). None
-of the 302 has a nominal vote list transcribed in the archive. Ley 27186 links
-Project 4877/98-CR, whose author Avendaño Valdez is named in the October 7
-plenary act. The Pleno approved the amendments to articles 32 and 52 by 85–0–0.
-The law was published on October 20.
-[October 7 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/E9337135BF8C73C705256D810053DB16),
-[Law 27186](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27186.pdf). Ley
-27201 links Projects 3531 and 3561/97-CR. The November 4 plenary act records
-approval of the Civil Code amendments by 62–6–17. The law was published on
-November 14.
-[November 4 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/DDECD10F01BC9EBA05256D810053DB1B),
-[Law 27201](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27201.pdf). Ley
-27202 links Project 4183/98-CR. On November 4, the Pleno resolved the
-presidential observation and approved a modified substitute text by 80–0–1. The
-law was published on November 15.
-[November 4 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/DDECD10F01BC9EBA05256D810053DB1B),
-[Law 27202](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27202.pdf). Ley
-27225 links Project 5509/99-PE, presented by the Poder Ejecutivo. On December
-14, the Pleno approved the final wording to amend articles 296-B and 402 by
-68–16–12. The law was published on December 17.
-[December 14 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/21DDB99381C6CA5505256D810053DB23),
-[official law record](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27224.pdf).
-Ley 27244 links Projects 3856, 4193 and 4233/98-CR. The vote heading uses
-4233/98-CR, while the debate introduction says 4233/99-CR. On December 9, the
-Pleno approved the substitute text on cultural heritage offenses unanimously,
-with 93 votes in favor. The law was published on December 26.
-[December 9 Diario de Debates](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256843000526C3/$FILE/PLO-1999-21.pdf#page=31),
-[Law 27244](https://www2.congreso.gob.pe/sicr/cendocbib/con2_uibd.nsf/A9FC1BA552AFDE11052577E30074E77F/$FILE/7Ley27244.pdf#page=1),
-[official Penal Code publication note](https://www2.congreso.gob.pe/sicr/cendocbib/con5_uibd.nsf/930F1C21337D6263052586F40028372A/$FILE/CODIGOPENAL.pdf#page=158).
-Ley 27265 links Project 2505/96-CR. After the Executive observed the autógrafa,
-the Pleno approved the corrected text on May 3, 2000, by 52–3–12. The law was
-published on May 22, 2000.
-[May 3 plenary act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/D0C0BCDAF26C230205256D810053DB27),
-[Law 27265](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27265.pdf). Ley
-27270 links Projects 4173 and 4184/98-CR. On May 4, the Pleno approved their
-substitute text unanimously, with 65 votes. On May 10, it approved a
-reconsideration by 69–2–4 to remove the redundant phrase “por su identidad
-sexual” from article 323; the published law excludes that phrase. The law was
-published on May 29.
-[May 4 Diario de Debates](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568D6001517A0/$FILE/SLO-1999-3C.pdf#page=1),
-[May 10 Diario de Debates](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568DB007649D1/$FILE/SLO-1999-4.pdf#page=3),
-[Law 27270](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27270.pdf#page=1).
-Ley 27287 links Project 4195/98-PE. On May 19, the Comisión Permanente approved
-the new Law of Negotiable Instruments by 13–0–1 under delegated authority. Its
-fourth modifying provision amended Penal Code article 215. The law was published
-on June 19.
-[May 19 Comisión Permanente act](https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/A2B3B8A4221CC6AA05256D810053DB2C),
-[Law 27287](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27287.pdf). None
-Ley 27291 links Project 5650/99-CR. On June 1, the Pleno unanimously approved
-the substitute text with 65 votes. The law was published on June 24.
-[June 1 Diario de Debates](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568F200148741/$FILE/SLO-1999-6C.pdf#page=29),
-[Law 27291](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27291.pdf). Ley
-27295 links Project 5763/99-CR. On June 22, the Pleno approved the substitute
-text by 53–4–12. The law, which also amended Penal Code articles 209 and 211,
-was published on June 29.
-[June 22 Diario de Debates](https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256906006FC9C6/$FILE/SLO-1999-9B.pdf#page=20),
-[Law 27295](https://www.leyes.congreso.gob.pe/Documentos/Leyes/27295.pdf). None
-of the 302 has a nominal vote list transcribed in the archive. The period totals
-in `python -m leyes cobertura` count law links per instrument, so a law
-modifying two instruments appears in both totals. Use
-`expedientes.leyes_modificatorias()` for the distinct denominator.
-[2016–2021 law register](https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/D_v07?Count=1000&Expand=2&OpenForm=&Seq=1&Start=1),
-[2023–2024 publication register](https://www3.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/publicaciones-24/leyes-2023-2024.pdf#page=7).
+Of the 302 amending laws, 278 have a bill, 277 a dated approval and 126 a tally.
+[`catalogo/expedientes.json`](../catalogo/expedientes.json) holds the facts, the
+sources and the doubts of each law. This plan does not repeat them.
+`python -m leyes expediente ley-<number>` prints one law. The coverage counts
+links per instrument, so a law that amends two instruments counts twice there.
 
-The laws sourced so far are linked in `catalogo/expedientes.json`. Continue with
-older laws in Congress registers and record a gap by law when no bill or dated
-vote can be sourced. Use `python -m leyes expediente ley-<number>` to inspect a
-link and `python -m leyes cobertura` to check the distinct-law denominator.
+What is missing:
+
+- **Bills.** Leyes 29274 and 29604 have no record. Another 22 laws, from 1990 to
+  1995, have a recorded gap: no register before 1995 is in the archive.
+- **Approval.** Ley 26832 has a bill and no approval found.
+- **Tallies, 2011-2021.** The Congress server that holds these vote sheets was
+  down on December 26, 2026. Read them when it answers.
+- **Tallies, 2021-2026.** The portal links a vote sheet per step.
+- **Tallies before 2011.** The Diario prints no count for the approvals whose
+  `detalle` says so. They stay without `votos`.
+- **Lists of names.** None of the 302 laws has a transcribed list.
 
 Take the year and suffix of a bill from the register of its Congress, never from
 an act or from the date of the vote. The year is the first one of the
@@ -430,9 +303,9 @@ noise from the comparison and record the remaining differences.
 ## Milestone 4: bill registers
 
 Closes when each period since 1980 has a register or a statement that none
-exists. The periods 2021-2026 and 2026-2031 are complete, with 16,174 bills, and
-keep rejected, archived and withdrawn bills. The older bills are in other
-systems of Congress. Start with 2016-2021, which contains 15 of the 36 reforms.
+exists. The eight periods since 1995 are complete, with 57,026 bills, and keep
+rejected, archived and withdrawn bills. The four periods from 1980 to 1995 are
+open: the historical archive of Congress has no view of them.
 
 ## Milestone 5: national backlog
 
