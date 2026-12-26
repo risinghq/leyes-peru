@@ -124,12 +124,12 @@
     ]
   },
   {
-    "unidad": "ley-31988",
-    "detalle": "El portal del Congreso fecha las primeras votaciones de 2023 el 9 de junio. Los registros de votación dicen 8 de junio.",
-    "resolucion": "Se conserva la fecha de los registros, 2023-06-08.",
+    "unidad": "ley-31751",
+    "detalle": "El portal del Congreso rotula como aprobada la reconsideración del 11 de mayo de 2023. El registro de votación imprime 24 votos a favor, 80 en contra y 1 abstención.",
+    "resolucion": "La reconsideración fue rechazada. El paso conserva el rótulo del portal y no lleva recuento.",
     "fuentes": [
-      "https://wb2server.congreso.gob.pe/spley-portal/#/expediente/2021/3744",
-      "https://www3.congreso.gob.pe/diariodebates/leyesrefconstit/ley31988"
+      "https://wb2server.congreso.gob.pe/spley-portal/#/expediente/2021/3991",
+      "https://api.congreso.gob.pe/spley-portal-service/archivo/MTAyMTM0/pdf"
     ]
   },
   {

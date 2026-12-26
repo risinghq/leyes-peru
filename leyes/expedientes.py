@@ -123,6 +123,6 @@ def revisar(registros):
                 verificar_fuente(paso["fuente"])
             if "votos" in paso:
                 verificar_votos(ley, paso)
-        if (leyes[ley] in publicaciones(registro)) == ("diferencia" in registro):
+        if leyes[ley] not in publicaciones(registro):
             raise ValueError(f"fecha de publicación sin conciliar entre SPIJ y el Congreso: {ley}")
     return len(registros)

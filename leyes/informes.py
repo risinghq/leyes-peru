@@ -241,8 +241,8 @@ def expediente(ley):
         yield f'Proyectos acumulados · {", ".join(registro["acumulados"])}'
     for norma, unidades in expedientes.unidades(ley):
         yield f'{norma} · {", ".join(unidades)}'
-    if "diferencia" in registro:
-        yield f'Diferencia · {registro["diferencia"]}'
+    for _, detalle, resolucion, *_ in lista_de_discrepancias(ley):
+        yield f"Discrepancia · {detalle} {resolucion}"
     yield ""
     for paso in registro["seguimientos"]:
         campos = [paso["fecha"], paso["estado"], paso["detalle"]]

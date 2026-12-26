@@ -1,7 +1,9 @@
 import argparse
+import json
 import re
 import sys
-from datetime import datetime
+from base64 import b64encode
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -9,48 +11,59 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from leyes import expedientes
 from leyes.corpus import ROOT, a_json
 
-PROYECTO = re.compile(r"^PROYECTO DE LEY N° (\d{5}/\d{4}-\w+)$", re.MULTILINE)
-SEGUIMIENTOS = re.compile(
-    r"^SEGUIMIENTOS\n[^\n]*\n(.*?)(?=^PROYECTOS ACUMULADOS|^DOCUMENTACIÓN ANEXA|^ESTUDIO EN COMISIONES)", re.MULTILINE | re.DOTALL
-)
-ACUMULADOS = re.compile(
-    r"^PROYECTOS ACUMULADOS\n(.*?)(?=^DOCUMENTACIÓN ANEXA|^ESTUDIO EN COMISIONES)", re.MULTILINE | re.DOTALL
-)
-PASO = re.compile(r"^(\d{2}/\d{2}/\d{4})\t([^\t\n]+)", re.MULTILINE)
-PUBLICADA = "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO"
+DOCUMENTO = "https://api.congreso.gob.pe/spley-portal-service/archivo/{}/pdf"
 LEY = re.compile(r"^(?:LEY\s+N[^\d]{0,6})?(\d{5})\b(?!.*ERRATAS)")
+LIMA = timezone(timedelta(hours=-5))
 
 
-def en_iso(fecha):
-    return datetime.strptime(fecha, "%d/%m/%Y").date().isoformat()
+def enlace(documento):
+    return DOCUMENTO.format(b64encode(str(documento["proyectoArchivoId"]).encode()).decode())
 
 
-def leer_pasos(tabla):
-    marcas = list(PASO.finditer(tabla))
-    finales = [marca.start() for marca in marcas[1:]] + [len(tabla)]
-    for marca, fin in zip(marcas, finales):
-        detalle = " · ".join(" ".join(linea.split()) for linea in tabla[marca.end() : fin].splitlines() if linea.strip())
-        yield {"fecha": en_iso(marca[1]), "estado": marca[2].strip(), "detalle": detalle}
+def leer_detalle(seguimiento):
+    comisiones = (seguimiento["desComisiones"] or "").split(";")
+    partes = [*comisiones, *(seguimiento["detalle"] or "").splitlines()]
+    return " · ".join(" ".join(parte.split()) for parte in partes if parte.strip())
 
 
-def leer_expediente(texto):
-    proyecto, seguimientos = PROYECTO.search(texto), SEGUIMIENTOS.search(texto)
-    if proyecto is None or seguimientos is None:
-        raise ValueError("página de expediente incompleta")
-    pasos = list(leer_pasos(seguimientos[1]))
-    tabla = ACUMULADOS.search(texto)
-    acumulados = re.findall(r"^(\d{5}/\d{4}-\w+)\t", tabla[1], re.MULTILINE) if tabla else []
-    leyes = {hallazgo[1] for paso in pasos if paso["estado"] == PUBLICADA and (hallazgo := LEY.match(paso["detalle"]))}
-    return {"proyecto": proyecto[1], "acumulados": sorted(acumulados), "seguimientos": pasos}, leyes
+def leer_paso(seguimiento, recuentos):
+    """Un paso del portal. Si ya se leyó el recuento de una de sus hojas de votación, conserva esa lectura."""
+    paso = {
+        "fecha": datetime.fromisoformat(seguimiento["fecha"]).astimezone(LIMA).date().isoformat(),
+        "estado": seguimiento["desEstado"].strip().upper(),
+        "detalle": leer_detalle(seguimiento),
+    }
+    hojas = [enlace(documento) for documento in seguimiento["archivos"] or [] if documento["publico"]]
+    if not hojas or not expedientes.APROBACION.search(paso["estado"]):
+        return paso
+    return paso | next((recuentos[hoja] for hoja in hojas if hoja in recuentos), {"fuente": hojas[0]})
 
 
-def reunir(directorio, vinculables):
+def leer_expediente(datos, recuentos):
+    pasos = [leer_paso(seguimiento, recuentos) for seguimiento in datos["seguimientos"]]
+    publicaciones = [paso["detalle"] for paso in pasos if paso["estado"] == expedientes.PUBLICADA]
+    expediente = {
+        "proyecto": datos["general"]["proyectoLey"],
+        "acumulados": sorted(acumulado["proyectoLey"] for acumulado in datos["acumulados"] or []),
+        "seguimientos": pasos,
+    }
+    return expediente, {hallazgo[1] for detalle in publicaciones if (hallazgo := LEY.match(detalle))}
+
+
+def recuentos_leidos(registros):
+    """Lo que se leyó en cada hoja de votación: su recuento y el detalle que lo cita."""
+    return {
+        paso["fuente"]: {campo: paso[campo] for campo in ("detalle", "fuente", "votos")}
+        for registro in registros.values()
+        for paso in registro.get("seguimientos", ())
+        if "votos" in paso
+    }
+
+
+def reunir(directorio, vinculables, recuentos):
     porley = {}
-    for ruta in sorted(directorio.glob("*.txt")):
-        try:
-            expediente, leyes = leer_expediente(ruta.read_text(encoding="utf-8"))
-        except ValueError as error:
-            sys.exit(f"Error: {ruta.name}: {error}")
+    for ruta in sorted(directorio.glob("*.json")):
+        expediente, leyes = leer_expediente(json.loads(ruta.read_text(encoding="utf-8")), recuentos)
         for ley in leyes:
             if f"ley-{ley}" in vinculables:
                 porley.setdefault(f"ley-{ley}", []).append(expediente)
@@ -75,11 +88,11 @@ def unir(anterior, hallados):
 
 def main():
     analizador = argparse.ArgumentParser(description="Vincular leyes con los expedientes capturados del portal del Congreso.")
-    analizador.add_argument("directorio", type=Path, help="Carpeta con el texto de cada página de expediente.")
+    analizador.add_argument("directorio", type=Path, help="Carpeta con los datos de cada expediente.")
     directorio = analizador.parse_args().directorio
 
     anteriores = expedientes.catalogo() if (ROOT / expedientes.ARCHIVO).is_file() else {}
-    hallados = reunir(directorio, expedientes.leyes_modificatorias())
+    hallados = reunir(directorio, expedientes.leyes_modificatorias(), recuentos_leidos(anteriores))
     nuevos = {ley: unir(anteriores.get(ley), candidatos) for ley, candidatos in hallados.items()}
     unidos = dict(sorted((anteriores | nuevos).items()))
     (ROOT / expedientes.ARCHIVO).write_text(a_json(unidos), encoding="utf-8")

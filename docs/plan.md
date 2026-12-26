@@ -5,7 +5,7 @@ official source, and every amendment by Congress leads to its bill and its
 votes. A milestone closes when its measure reaches its denominator. An example
 never closes one.
 
-The figures here are from 25 December 2026. These commands print the current
+The figures here are from 26 December 2026. These commands print the current
 ones:
 
 ```sh
@@ -25,7 +25,7 @@ python -m leyes check
 | 3. Four laws, text         | Annotations without a decision                           | 15 open        | Open   |
 | 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 57 of 57       | Closed |
 | 3. Four laws, procedure    | Amending laws with a bill and a dated approval           | 280 of 302     | Open   |
-| 3. Four laws, procedure    | Amending laws with a tally as numbers                    | 200 of 302     | Open   |
+| 3. Four laws, procedure    | Amending laws with a tally as numbers                    | 254 of 302     | Open   |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 8 of 12        | Open   |
 | 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
 | 5. National inventory      | Laws with dated text                                     | 5 of 157       | Open   |
@@ -265,7 +265,7 @@ districts, then rerun `mise run check` and the coverage report.
 
 ### Congressional links and coverage
 
-Of the 302 amending laws, 280 have a bill and a dated approval, and 200 a tally.
+Of the 302 amending laws, 280 have a bill and a dated approval, and 254 a tally.
 [`catalogo/expedientes.json`](../catalogo/expedientes.json) holds the facts, the
 sources and the doubts of each law. This plan does not repeat them.
 `python -m leyes expediente ley-<number>` prints one law. The coverage counts
@@ -275,7 +275,6 @@ What is missing:
 
 - **Bills.** 22 laws, from 1990 to 1995, have a recorded gap: no register before
   1995 is in the archive.
-- **Tallies, 2021-2026.** 54 laws. The portal links a vote sheet per step.
 - **Tallies before 2007.** 26 laws. The Diario prints no count for the approvals
   whose `detalle` says so. They stay without `votos`.
 - **Lists of names.** None of the 302 laws has a transcribed list.

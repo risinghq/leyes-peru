@@ -6,6 +6,7 @@ import time
 ENVOLTURA_INICIAL = "--- AGENT_BROWSER_PAGE_CONTENT"
 ENVOLTURA_FINAL = "--- END_AGENT_BROWSER_PAGE_CONTENT"
 LIMITE_DE_SALIDA = "20000000"
+SOLICITUDES = "performance.getEntriesByType('resource').map(recurso => recurso.name).join(' ')"
 INTENTOS = 40
 
 
@@ -26,15 +27,28 @@ def texto_visible():
     )
 
 
-def capturar(direccion, extraer):
+def lecturas(direccion, leer):
+    """Abre la página y entrega una lectura por segundo, hasta que quien llama encuentra lo que busca."""
     navegar("open", direccion)
     navegar("reload")
 
-    anterior = None
     for _ in range(INTENTOS):
         time.sleep(1)
-        reciente = extraer(texto_visible())
+        yield leer()
+    raise PaginaSinCargar(f"{direccion} no terminó de cargar en {INTENTOS} intentos")
+
+
+def capturar(direccion, extraer):
+    anterior = None
+    for pagina in lecturas(direccion, texto_visible):
+        reciente = extraer(pagina)
         if reciente and reciente == anterior:
             return reciente
         anterior = reciente
-    raise PaginaSinCargar(f"{direccion} no terminó de cargar en {INTENTOS} intentos")
+
+
+def solicitud(direccion, patron):
+    """La dirección que cumple el patrón, entre las que pide la página al cargar."""
+    for pedidas in lecturas(direccion, lambda: navegar("eval", SOLICITUDES)):
+        if hallada := patron.search(pedidas):
+            return hallada[0]

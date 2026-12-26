@@ -13,12 +13,6 @@ CAPTURA_PENAL = "H682692"
 EPIGRAFE = '"Artículo 108-B.- Feminicidio'
 ATRIBUCION = f"Ley N° 30819, publicada el\u00a013 julio 2018, cuyo texto es el siguiente:\n\n\u00a0 \u00a0 \u00a0\u00a0{EPIGRAFE}"
 RONDA = "votaciones/31988-2023-06-08"
-EXPEDIENTE = """PROYECTO DE LEY N° 06505/2023-CR
-SEGUIMIENTOS
-FECHA\tESTADO\tDETALLE
-13/05/2025\tPUBLICADA EN EL DIARIO OFICIAL EL PERUANO\tLEY N° 32331
-DOCUMENTACIÓN ANEXA
-"""
 PARRAFO = "La forma del matrimonio y las causas de separación y de disolución son reguladas por la ley."
 ANOTACION = """{parrafo}(*)
 
@@ -309,16 +303,44 @@ class IngestaTest(ConDirectorio):
 
 
 class ExpedientesTest(ConCopia):
-    def test_la_pagina_de_un_acumulado_conserva_el_expediente_registrado(self):
-        anterior = self.leer("catalogo/expedientes.json")["ley-32331"]
-        paginas = self.directorio / "paginas"
-        paginas.mkdir()
-        (paginas / "06505.txt").write_text(EXPEDIENTE, encoding="utf-8")
+    def importar(self, proyecto, *pasos):
+        """Importa un expediente del portal. Cada paso es (fecha, estado, detalle, archivos)."""
+        campos = ("fecha", "desEstado", "detalle", "archivos")
+        seguimientos = [{"desComisiones": None} | dict(zip(campos, paso)) for paso in pasos]
+        datos = {"general": {"proyectoLey": proyecto}, "acumulados": None, "seguimientos": seguimientos}
+        capturas = self.directorio / "capturas"
+        capturas.mkdir()
+        (capturas / "expediente.json").write_text(json.dumps(datos), encoding="utf-8")
 
-        resultado = ejecutar(self.copia, "herramientas/importar-expedientes.py", str(paginas))
+        resultado = ejecutar(self.copia, "herramientas/importar-expedientes.py", str(capturas))
 
         self.assertEqual(resultado.returncode, 0, resultado.stderr)
-        self.assertEqual(self.leer("catalogo/expedientes.json")["ley-32331"], anterior)
+        return self.leer("catalogo/expedientes.json")
+
+    def test_importar_un_acumulado_conserva_el_expediente_registrado(self):
+        anteriores = self.leer("catalogo/expedientes.json")
+
+        publicada = ("2025-05-12T09:00:00.000-05:00", "Publicada en el Diario Oficial El Peruano", "LEY N° 32331", None)
+
+        self.assertEqual(self.importar("06505/2023-CR", publicada), anteriores)
+
+    def test_importar_fecha_en_lima_y_conserva_el_recuento_leido(self):
+        anterior = self.leer("catalogo/expedientes.json")["ley-31751"]["seguimientos"]
+        leida, sin_leer = ({"proyectoArchivoId": numero, "publico": True} for numero in (95251, 1))
+
+        registros = self.importar(
+            "03991/2022-CR",
+            ("2023-05-25T09:00:00.000-05:00", "Publicada en el Diario Oficial El Peruano", "LEY N° 31751", None),
+            ("2023-05-11T01:30:00.000+00:00", "Aprobado 1era. votación", "ASISTENCIA Y VOTACIÓN", [sin_leer]),
+            ("2023-04-14T01:30:00.000+00:00", "Aprobado 1era. votación", "ASISTENCIA Y VOTACIÓN", [sin_leer, leida]),
+        )
+
+        _, nuevo, releido = registros["ley-31751"]["seguimientos"]
+        self.assertEqual(nuevo["fecha"], "2023-05-10")
+        self.assertTrue(nuevo["fuente"].endswith("/archivo/MQ==/pdf"))
+        self.assertNotIn("votos", nuevo)
+        self.assertEqual(releido["votos"], {"favor": 76, "contra": 19, "abstencion": 2})
+        self.assertIn(releido, anterior)
 
     def incorporar(self, registro, ley="ley-25291"):
         (self.directorio / f"{ley}.json").write_text(json.dumps(registro), encoding="utf-8")

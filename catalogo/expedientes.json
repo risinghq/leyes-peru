@@ -8108,12 +8108,24 @@
       {
         "fecha": "2022-03-31",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 100 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM1Mjk=/pdf",
+        "votos": {
+          "favor": 100,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2022-03-31",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 100 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM1MzA=/pdf",
+        "votos": {
+          "favor": 100,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2022-03-31",
@@ -8169,12 +8181,24 @@
       {
         "fecha": "2022-06-02",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 115 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjk4NDg=/pdf",
+        "votos": {
+          "favor": 115,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2022-06-02",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 116 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjk4NDc=/pdf",
+        "votos": {
+          "favor": 116,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2022-06-02",
@@ -8223,22 +8247,34 @@
         "detalle": "SOBRE N° 27 - LEY QUE MODIFICA EL CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, EN LO RELACIONADO CON LA CONDENA DEL ABSUELTO, PARA GARANTIZAR EL DERECHO A LA PLURALIDAD DE INSTANCIA DEL CONDENADO."
       },
       {
-        "fecha": "2022-09-23",
+        "fecha": "2022-09-22",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 99 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTUxMDQ=/pdf",
+        "votos": {
+          "favor": 99,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
-        "fecha": "2022-09-23",
+        "fecha": "2022-09-22",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 102 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTUxMDU=/pdf",
+        "votos": {
+          "favor": 102,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
-        "fecha": "2022-09-23",
+        "fecha": "2022-09-22",
         "estado": "EN AGENDA DEL PLENO",
         "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA Y DERECHOS HUMANNOS"
       },
       {
-        "fecha": "2022-09-15",
+        "fecha": "2022-09-14",
         "estado": "EN AGENDA DEL PLENO",
         "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE SETIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
       },
@@ -8284,17 +8320,29 @@
         "detalle": "SOBRE N° 35 - LEY QUE MODIFICA EL ARTÍCULO 207 DE LA LEY 27444, LEY DEL PROCEDIMIENTO ADMINISTRATIVO GENERAL, A FIN DE REDUCIR EL PLAZO PARA RESOLVER EL RECURSO DE RECONSIDERACIÓN"
       },
       {
-        "fecha": "2022-10-07",
+        "fecha": "2022-10-06",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 92 votos a favor, 3 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTg1Mzk=/pdf",
+        "votos": {
+          "favor": 92,
+          "contra": 3,
+          "abstencion": 3
+        }
       },
       {
-        "fecha": "2022-10-07",
+        "fecha": "2022-10-06",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 92 votos a favor, 6 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTg1NDM=/pdf",
+        "votos": {
+          "favor": 92,
+          "contra": 6,
+          "abstencion": 2
+        }
       },
       {
-        "fecha": "2022-09-15",
+        "fecha": "2022-09-14",
         "estado": "EN AGENDA DEL PLENO",
         "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE SETIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
       },
@@ -8343,9 +8391,15 @@
         "detalle": "LEY QUE MODIFICA LOS ARTÍCULOS 308-B, 308-D Y 309 DEL CÓDIGO PENAL, CON LA FINALIDAD DE FORTALECER LA PERSECUCIÓN PENAL DE LOS DELITOS CONTRA LOS RECURSOS NATURALES (ALLANAMIENTO)"
       },
       {
-        "fecha": "2022-11-04",
+        "fecha": "2022-11-03",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - ALLANAMIENTO A LAS OBSERVACIONES FORMULADAS POR EL PRESIDENTE DE LA REPÚBLICA A LA AUTÓGRAFA"
+        "detalle": "ASISTENCIA Y VOTACIÓN - ALLANAMIENTO A LAS OBSERVACIONES FORMULADAS POR EL PRESIDENTE DE LA REPÚBLICA A LA AUTÓGRAFA · 93 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Njc1NDk=/pdf",
+        "votos": {
+          "favor": 93,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2022-11-02",
@@ -8380,15 +8434,27 @@
       {
         "fecha": "2022-06-16",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 111 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE3Nzc=/pdf",
+        "votos": {
+          "favor": 111,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2022-06-16",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 111 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE3NzQ=/pdf",
+        "votos": {
+          "favor": 111,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
-        "fecha": "2022-06-16",
+        "fecha": "2022-06-15",
         "estado": "EN AGENDA DEL PLENO",
         "detalle": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
       },
@@ -8441,45 +8507,52 @@
       {
         "fecha": "2022-11-03",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN DE LA SEGUNDA VOTACIÓN (RECHAZADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN DE LA SEGUNDA VOTACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjQwMDQ=/pdf"
       },
       {
-        "fecha": "2022-09-02",
+        "fecha": "2022-09-01",
         "estado": "EN RECONSIDERACIÓN",
         "detalle": "RECONSIDERACIÓN A LA VOTACIÓN PRESENTADA POR EL CONGRESISTA HECTOR ACUÑA PERALTA"
       },
       {
-        "fecha": "2022-09-02",
+        "fecha": "2022-09-01",
         "estado": "EN RECONSIDERACIÓN",
         "detalle": "RECONSIDERACIÓN A LA VOTACIÓN PRESENTADA POR EL CONGRESISTA VALER PINTO"
       },
       {
-        "fecha": "2022-09-02",
+        "fecha": "2022-09-01",
         "estado": "EN RECONSIDERACIÓN",
         "detalle": "RECONSIDERACIÓN A LA VOTACIÓN PRESENTADA POR LA CONGRESISTA RUIZ RODRÍGUEZ"
       },
       {
-        "fecha": "2022-09-02",
+        "fecha": "2022-09-01",
         "estado": "EN RECONSIDERACIÓN",
         "detalle": "RECONSIDERACIÓN A LA VOTACIÓN PRESENTADA POR EL CONGRESISTA CRUZ MAMANI"
       },
       {
-        "fecha": "2022-09-02",
+        "fecha": "2022-09-01",
         "estado": "EN RECONSIDERACIÓN",
         "detalle": "RECONSIDERACIÓN A LA VOTACIÓN PRESENTADA POR EL CONGRESISTA MARTÍNEZ TALAVERA"
       },
       {
-        "fecha": "2022-09-02",
+        "fecha": "2022-09-01",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 56 votos a favor, 55 en contra y 5 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDQyNDU=/pdf",
+        "votos": {
+          "favor": 56,
+          "contra": 55,
+          "abstencion": 5
+        }
       },
       {
-        "fecha": "2022-09-02",
+        "fecha": "2022-09-01",
         "estado": "EN AGENDA DEL PLENO",
         "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA (RECHAZADA)"
       },
       {
-        "fecha": "2022-06-03",
+        "fecha": "2022-06-02",
         "estado": "EN RECONSIDERACIÓN",
         "detalle": "RECONSIDERACIÓN A LA VOTACIÓN PRESENTADA POR EL CONGRESISTA MUÑANTE BARRIOS"
       },
@@ -8491,7 +8564,13 @@
       {
         "fecha": "2022-06-02",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 58 votos a favor, 49 en contra y 5 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjk4NDQ=/pdf",
+        "votos": {
+          "favor": 58,
+          "contra": 49,
+          "abstencion": 5
+        }
       },
       {
         "fecha": "2022-06-02",
@@ -8536,7 +8615,7 @@
         "detalle": "31673- FE DE ERRATAS"
       },
       {
-        "fecha": "2023-01-19",
+        "fecha": "2023-01-18",
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "LEY N° 31673 - LEY QUE MODIFICA LA LEY 31622, CON LA FINALIDAD DE DESPENALIZAR LA PESCA ARTESANAL Y CAPTURAS INCIDENTALES"
       },
@@ -8551,14 +8630,26 @@
         "detalle": "SOBRE N° 102 - LEY QUE MODIFICA LA LEY 31622, CON LA FINALIDAD DE DESPENALIZAR LA PESCA ARTESANAL Y CAPTURAS INCIDENTALES"
       },
       {
-        "fecha": "2022-12-22",
+        "fecha": "2022-12-21",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 98 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzE3MjE=/pdf",
+        "votos": {
+          "favor": 98,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
-        "fecha": "2022-12-22",
+        "fecha": "2022-12-21",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 103 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzQ0NDM=/pdf",
+        "votos": {
+          "favor": 103,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2022-12-21",
@@ -8581,12 +8672,11 @@
         "detalle": "LEY QUE SUSPENDE LA APLICACIÓN DE LA LEY N° 31622, LEY QUE MODIFICA LOS ARTÍCULOS 308-B, 308-D Y 309 DEL CÓDIGO PENAL, CON LA FINALIDAD DE FORTALECER LA PERSECUCIÓN DE LOS DELITOS CONTRA · LOS RECURSOS NATURALES"
       },
       {
-        "fecha": "2022-11-25",
+        "fecha": "2022-11-24",
         "estado": "EN AGENDA DEL PLENO",
         "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 24 DE NOVIEMBRE DE 2022, ACORDÓ LA EXONERACIÓN DEL TRÁMITE DE ENVÍO A COMISIÓN Y LA AMPLIACIÓN DE AGENDA"
       }
-    ],
-    "diferencia": "El portal del Congreso fecha la publicación el 19 de enero de 2023; SPIJ, en la anotación de los artículos modificados, el 18 de enero de 2023. No se cotejó el diario impreso."
+    ]
   },
   "ley-31676": {
     "proyecto": "00839/2021-CR",
@@ -8605,19 +8695,31 @@
         "detalle": "LEY N° 31676"
       },
       {
-        "fecha": "2023-01-13",
+        "fecha": "2023-01-12",
         "estado": "AUTÓGRAFA",
         "detalle": "SOBRE N° 127 - LEY QUE MODIFICA EL CÓDIGO PENAL, CON LA FINALIDAD DE REPRIMIR LAS CONDUCTAS QUE AFECTAN LOS PRINCIPIOS DE MÉRITO, IDONEIDAD Y LEGALIDAD PARA EL ACCESO A LA FUNCIÓN PÚBLICA"
       },
       {
         "fecha": "2022-12-29",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 94 votos a favor, 3 en contra y 9 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjgyNzc=/pdf",
+        "votos": {
+          "favor": 94,
+          "contra": 3,
+          "abstencion": 9
+        }
       },
       {
         "fecha": "2022-12-28",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 92 votos a favor, 3 en contra y 8 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjgyNzY=/pdf",
+        "votos": {
+          "favor": 92,
+          "contra": 3,
+          "abstencion": 8
+        }
       },
       {
         "fecha": "2022-12-28",
@@ -8625,7 +8727,7 @@
         "detalle": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 3625 AL DICTAMEN DE LA COMISIÓN DE JUSTICIA RECAÍDO EN EL PROYECTO DE LEY 839"
       },
       {
-        "fecha": "2022-11-25",
+        "fecha": "2022-11-24",
         "estado": "EN CUARTO INTERMEDIO",
         "detalle": "TEXTO SUSTITUTORIO PRESENTADO POR LA COMISIÓN DE JUSTICIA Y DERECHOS HUMANOS"
       },
@@ -8678,10 +8780,16 @@
       {
         "fecha": "2023-03-23",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA (APROBADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA (APROBADA) · 112 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA0NzY5/pdf",
+        "votos": {
+          "favor": 112,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
-        "fecha": "2023-03-23",
+        "fecha": "2023-03-22",
         "estado": "EN AGENDA DEL PLENO",
         "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 22 DE MARZO DE 2023, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE DEFENSA DEL CONSUMIDOR Y LA AMPLIACIÓN DE AGENDA."
       },
@@ -8706,17 +8814,29 @@
         "detalle": "SOBRE N° 74 - LEY QUE PROMUEVE EL REGISTRO DE SIGNOS DISTINTIVOS ESTABLECIENDO LA REDUCCIÓN DEL DERECHO DE TRAMITACIÓN PARA LA MICRO Y PEQUEÑA EMPRESA (MYPE)"
       },
       {
-        "fecha": "2022-11-04",
+        "fecha": "2022-11-03",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 103 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTczODc=/pdf",
+        "votos": {
+          "favor": 103,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
-        "fecha": "2022-11-04",
+        "fecha": "2022-11-03",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 104 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTczODY=/pdf",
+        "votos": {
+          "favor": 104,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
-        "fecha": "2022-11-04",
+        "fecha": "2022-11-03",
         "estado": "EN AGENDA DEL PLENO",
         "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DEFENSA DEL CONSUMIDOR"
       },
@@ -8762,29 +8882,42 @@
         "detalle": "SOBRE N° 241 - LEY QUE MODIFICA EL CÓDIGO PENAL Y EL NUEVO CO´DIGO PROCESAL PENAL PARA MODIFICAR LA SUSPENSIÓN DEL PLAZO DE PRESCRIPCIÓN"
       },
       {
-        "fecha": "2023-05-12",
+        "fecha": "2023-05-11",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 87 votos a favor, 12 en contra y 5 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI0MTcw/pdf",
+        "votos": {
+          "favor": 87,
+          "contra": 12,
+          "abstencion": 5
+        }
       },
       {
-        "fecha": "2023-05-12",
+        "fecha": "2023-05-11",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN DEL TEXTO SUSTITUTORIO (APROBADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN DEL TEXTO SUSTITUTORIO (APROBADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTAyMTM0/pdf"
       },
       {
-        "fecha": "2023-04-14",
+        "fecha": "2023-04-13",
         "estado": "EN RECONSIDERACIÓN",
         "detalle": "RECONSIDERACIÓN A LA VOTACIÓN, PRESENTADA POR LA CONGRESISTA LUQUE IBARRA"
       },
       {
-        "fecha": "2023-04-14",
+        "fecha": "2023-04-13",
         "estado": "PENDIENTE 2DA. VOTACIÓN",
         "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
       },
       {
-        "fecha": "2023-04-14",
+        "fecha": "2023-04-13",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 76 votos a favor, 19 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTUyNTE=/pdf",
+        "votos": {
+          "favor": 76,
+          "contra": 19,
+          "abstencion": 2
+        }
       },
       {
         "fecha": "2023-03-30",
@@ -8840,12 +8973,24 @@
       {
         "fecha": "2023-05-04",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 104 votos a favor, 0 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTAwMjcy/pdf",
+        "votos": {
+          "favor": 104,
+          "contra": 0,
+          "abstencion": 3
+        }
       },
       {
         "fecha": "2023-05-04",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO CONSENSUADO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO CONSENSUADO · 103 votos a favor, 0 en contra y 4 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTAwMjcx/pdf",
+        "votos": {
+          "favor": 103,
+          "contra": 0,
+          "abstencion": 4
+        }
       },
       {
         "fecha": "2023-05-04",
@@ -8868,7 +9013,7 @@
         "detalle": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, A FIN DE FORTALECER LA LABOR DEL INSTITUTO NACIONAL DE DEFENSA DE LA COMPETENCIA Y DE LA PROTECCIÓN DE LA PROPIEDAD INTELECTUAL (INDECOPI) Y DEL ORGANISMO SUPERVISOR DE INVERSIÓN PRIVADA EN TELECOMUNICACIONES (OSIPTEL) PARA COMBATIR PRÁCTICAS ANTICOMPETITIVAS"
       },
       {
-        "fecha": "2022-11-29",
+        "fecha": "2022-11-28",
         "estado": "EN COMISIÓN",
         "detalle": "Justicia y Derechos Humanos · Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
       },
@@ -8905,12 +9050,24 @@
       {
         "fecha": "2023-05-11",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 83 votos a favor, 9 en contra y 6 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTE4NjI0/pdf",
+        "votos": {
+          "favor": 83,
+          "contra": 9,
+          "abstencion": 6
+        }
       },
       {
         "fecha": "2023-05-11",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 80 votos a favor, 10 en contra y 7 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTE4NjI4/pdf",
+        "votos": {
+          "favor": 80,
+          "contra": 10,
+          "abstencion": 7
+        }
       },
       {
         "fecha": "2023-05-11",
@@ -8954,14 +9111,26 @@
         "detalle": "SOBRE N° 273 - LEY QUE MODIFICA LA LEY 31557, LEY QUE REGULA LA EXPLOTACIÓN DE LOS JUEGOS A DISTANCIA Y APUESTAS DEPORTIVAS A DISTANCIA, PARA PRECISAR CONCEPTOS Y SUS ALCANCES"
       },
       {
-        "fecha": "2023-05-26",
+        "fecha": "2023-05-25",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 100 votos a favor, 0 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIxODA3/pdf",
+        "votos": {
+          "favor": 100,
+          "contra": 0,
+          "abstencion": 3
+        }
       },
       {
-        "fecha": "2023-05-26",
+        "fecha": "2023-05-25",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 102 votos a favor, 0 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIxODA4/pdf",
+        "votos": {
+          "favor": 102,
+          "contra": 0,
+          "abstencion": 2
+        }
       },
       {
         "fecha": "2023-05-24",
@@ -8997,7 +9166,7 @@
         "detalle": "LEY N° 31823 - LEY QUE MODIFICA EL ARTÍCULO 190 DEL CÓDIGO PENAL, PROMULGADO POR EL DECRETO LEGISLATIVO 635, PARA SANCIONAR EN MATERIA DE SEGURIDAD SOCIAL"
       },
       {
-        "fecha": "2023-07-08",
+        "fecha": "2023-07-07",
         "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
         "detalle": "LEY N° 31823"
       },
@@ -9007,12 +9176,18 @@
         "detalle": "LEY QUE MODIFICA EL ARTÍCULO 190 DEL CÓDIGO PENAL, PROMULGADO POR EL DECRETO LEGISLATIVO 635, PARA SANCIONAR EN MATERIA DE SEGURIDAD SOCIAL (ALLANAMIENTO)"
       },
       {
-        "fecha": "2023-06-23",
+        "fecha": "2023-06-22",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - ALLANAMIENTO A LAS OBSERVACIONES FORMULADAS"
+        "detalle": "ASISTENCIA Y VOTACIÓN - ALLANAMIENTO A LAS OBSERVACIONES FORMULADAS · 106 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM3NTcz/pdf",
+        "votos": {
+          "favor": 106,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
-        "fecha": "2023-06-16",
+        "fecha": "2023-06-15",
         "estado": "EN AGENDA DEL PLENO",
         "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 15 DE JUNIO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
       },
@@ -9039,12 +9214,24 @@
       {
         "fecha": "2023-01-16",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 96 votos a favor, 7 en contra y 14 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzYzMjA=/pdf",
+        "votos": {
+          "favor": 96,
+          "contra": 7,
+          "abstencion": 14
+        }
       },
       {
         "fecha": "2023-01-16",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 111 votos a favor, 5 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzYzMjM=/pdf",
+        "votos": {
+          "favor": 111,
+          "contra": 5,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2023-01-12",
@@ -9092,12 +9279,24 @@
       {
         "fecha": "2023-11-02",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 103 votos a favor, 0 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc2NzMw/pdf",
+        "votos": {
+          "favor": 103,
+          "contra": 0,
+          "abstencion": 3
+        }
       },
       {
         "fecha": "2023-11-02",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 106 votos a favor, 0 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc3Nzg3/pdf",
+        "votos": {
+          "favor": 106,
+          "contra": 0,
+          "abstencion": 3
+        }
       },
       {
         "fecha": "2023-11-02",
@@ -9149,10 +9348,9 @@
   "ley-31960": {
     "proyecto": "03442/2022-CR",
     "acumulados": [],
-    "diferencia": "El expediente indica 19/12/2023. El registro de leyes publicadas del Congreso confirma 18/12/2023: https://www3.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/publicaciones-24/leyes-2023-2024.pdf#page=7",
     "seguimientos": [
       {
-        "fecha": "2023-12-19",
+        "fecha": "2023-12-18",
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "LEY N° 31960 - LEY QUE MODIFICA EL TEXTO ÚNICO ORDENADO DEL CÓDIGO PROCESAL CIVIL, RESOLUCIÓN MINISTERIAL 010-93-JUS, Y EL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, A FIN DE GARANTIZAR LA PRESTACIÓN EFECTIVA DE LA OBLIGACIÓN A LA ASISTENCIA FAMILIAR"
       },
@@ -9169,12 +9367,24 @@
       {
         "fecha": "2023-11-09",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 107 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc1NTQx/pdf",
+        "votos": {
+          "favor": 107,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2023-11-09",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 109 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc1NTQy/pdf",
+        "votos": {
+          "favor": 109,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2023-09-13",
@@ -9227,14 +9437,26 @@
         "detalle": "SOBRE N° 134 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL DECRETO LEGISLATIVO 1393, DECRETO LEGISLATIVO QUE REGULA LA INTERDICCIÓN EN LAS ACTIVIDADES ILEGALES EN PESCA, A FIN DE INCORPORAR Y REGULAR EL DELITO DE CONSTRUCCIÓN O MODIFICACIÓN ILEGAL DE EMBARCACIÓN PESQUERA"
       },
       {
-        "fecha": "2023-12-15",
+        "fecha": "2023-12-14",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE SEGUNDA VOTACIÓN · 92 votos a favor, 6 en contra y 6 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTYwNzAz/pdf",
+        "votos": {
+          "favor": 92,
+          "contra": 6,
+          "abstencion": 6
+        }
       },
       {
-        "fecha": "2023-12-15",
+        "fecha": "2023-12-14",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUORIO · 94 votos a favor, 7 en contra y 4 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTYwNzA3/pdf",
+        "votos": {
+          "favor": 94,
+          "contra": 7,
+          "abstencion": 4
+        }
       },
       {
         "fecha": "2023-12-11",
@@ -9280,17 +9502,24 @@
       {
         "fecha": "2024-03-13",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTczMDY5/pdf"
       },
       {
-        "fecha": "2023-12-15",
+        "fecha": "2023-12-14",
         "estado": "EN RECONSIDERACIÓN",
         "detalle": "RECONSIDERACIÓN A LA VOTACIÓN DE LA INSISTENCIA, PRESENTADA POR LOS CONGRESISTAS LUQUE IBARRA Y SÁNCHEZ PALOMINO"
       },
       {
-        "fecha": "2023-12-15",
+        "fecha": "2023-12-14",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA"
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA · 88 votos a favor, 15 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTczMDcz/pdf",
+        "votos": {
+          "favor": 88,
+          "contra": 15,
+          "abstencion": 2
+        }
       },
       {
         "fecha": "2023-12-11",
@@ -9298,7 +9527,7 @@
         "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE DICIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
       },
       {
-        "fecha": "2023-12-05",
+        "fecha": "2023-12-04",
         "estado": "ORDEN DEL DÍA",
         "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 4 DE DICIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
       },
@@ -9323,17 +9552,29 @@
         "detalle": "SOBRE N° 308 - LEY QUE MODIFICA LOS ARTÍCULOS 473, 476-A Y 481-A DEL NUEVO CÓDIGO PROCESAL PENAL, A FIN DE FORTALECER EL PROCESO ESPECIAL POR COLABORACIÓN EFICAZ"
       },
       {
-        "fecha": "2023-06-23",
+        "fecha": "2023-06-22",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 79 votos a favor, 23 en contra y 5 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI3NDQ0/pdf",
+        "votos": {
+          "favor": 79,
+          "contra": 23,
+          "abstencion": 5
+        }
       },
       {
-        "fecha": "2023-06-23",
+        "fecha": "2023-06-22",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 83 votos a favor, 27 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI3NDQ4/pdf",
+        "votos": {
+          "favor": 83,
+          "contra": 27,
+          "abstencion": 3
+        }
       },
       {
-        "fecha": "2023-06-23",
+        "fecha": "2023-06-22",
         "estado": "EN DEBATE - PLENO",
         "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA Y DERECHOS HUMANOS"
       },
@@ -9343,17 +9584,17 @@
         "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN DEL TEXTO SUSTITUTORIO"
       },
       {
-        "fecha": "2022-10-07",
+        "fecha": "2022-10-06",
         "estado": "EN RECONSIDERACIÓN",
         "detalle": "RECONSIDERACIÓN A LA VOTACIÓN PRESENTADA POR EL CONGRESISTA AMERICO GONZA CASTILLO"
       },
       {
-        "fecha": "2022-10-07",
+        "fecha": "2022-10-06",
         "estado": "AL ARCHIVO",
         "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO (NO APROBADO)"
       },
       {
-        "fecha": "2022-10-07",
+        "fecha": "2022-10-06",
         "estado": "EN DEBATE - PLENO",
         "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA Y DERECHOS HUMANOS"
       },
@@ -9373,7 +9614,7 @@
         "detalle": "Justicia y Derechos Humanos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LOS ARTÍCULOS 473, 476-A Y 481-A DEL CÓDIGO PROCESAL PENAL Y EL ARTÍCULO 409-B DEL CÓDIGO PENAL, A FIN DE FORTALECER EL PROCESO ESPECIAL POR COLABORACIÓN EFICAZ (EN RELATORÍA 24/01/2022)"
       },
       {
-        "fecha": "2021-11-04",
+        "fecha": "2021-11-03",
         "estado": "EN COMISIÓN",
         "detalle": "Justicia y Derechos Humanos"
       },
@@ -9406,7 +9647,13 @@
       {
         "fecha": "2024-04-18",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN – INSISTENCIA"
+        "detalle": "ASISTENCIA Y VOTACIÓN – INSISTENCIA · 86 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjgxMzgx/pdf",
+        "votos": {
+          "favor": 86,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2024-04-16",
@@ -9434,22 +9681,34 @@
         "detalle": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTE DE LA REPÚBLICA"
       },
       {
-        "fecha": "2023-05-18",
+        "fecha": "2023-05-17",
         "estado": "AUTÓGRAFA",
         "detalle": "SOBRE N° 222 - LEY QUE MODIFICA EL CÓDIGO PROCESAL CIVIL, RESPECTO AL ACCESO DE OFICIO A INFORMACIÓN EN LÍNEA SOBRE LA CAPACIDAD ECONÓMICA DEL DEMANDADO"
       },
       {
         "fecha": "2023-04-14",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 98 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIxMzcw/pdf",
+        "votos": {
+          "favor": 98,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2023-04-14",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 85 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTUzMDA=/pdf",
+        "votos": {
+          "favor": 85,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
-        "fecha": "2023-03-31",
+        "fecha": "2023-03-30",
         "estado": "EN AGENDA DEL PLENO",
         "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 30 DE MARZO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
       },
@@ -9502,7 +9761,13 @@
       {
         "fecha": "2024-05-09",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - ALLANAMIENTO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - ALLANAMIENTO · 76 votos a favor, 18 en contra y 5 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ4MjA3/pdf",
+        "votos": {
+          "favor": 76,
+          "contra": 18,
+          "abstencion": 5
+        }
       },
       {
         "fecha": "2024-05-07",
@@ -9532,7 +9797,13 @@
       {
         "fecha": "2023-10-18",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN – TEXTO SUSTITUTORIO (ACLARACIÓN)"
+        "detalle": "ASISTENCIA Y VOTACIÓN – TEXTO SUSTITUTORIO (ACLARACIÓN) · 81 votos a favor, 11 en contra y 4 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3OTc3/pdf",
+        "votos": {
+          "favor": 81,
+          "contra": 11,
+          "abstencion": 4
+        }
       },
       {
         "fecha": "2023-10-16",
@@ -9542,7 +9813,8 @@
       {
         "fecha": "2023-09-21",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA EXONERACIÓN DE LA SEGUNDA VOTACIÓN (RECHAZADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA EXONERACIÓN DE LA SEGUNDA VOTACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3OTM3/pdf"
       },
       {
         "fecha": "2023-09-21",
@@ -9552,12 +9824,24 @@
       {
         "fecha": "2023-09-21",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 78 votos a favor, 19 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ4MTYx/pdf",
+        "votos": {
+          "favor": 78,
+          "contra": 19,
+          "abstencion": 2
+        }
       },
       {
         "fecha": "2023-09-21",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 79 votos a favor, 19 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ4MTIx/pdf",
+        "votos": {
+          "favor": 79,
+          "contra": 19,
+          "abstencion": 2
+        }
       },
       {
         "fecha": "2023-09-21",
@@ -9615,12 +9899,24 @@
       {
         "fecha": "2024-05-02",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 80 votos a favor, 0 en contra y 5 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTgyODIz/pdf",
+        "votos": {
+          "favor": 80,
+          "contra": 0,
+          "abstencion": 5
+        }
       },
       {
         "fecha": "2024-05-02",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 76 votos a favor, 1 en contra y 4 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTgyODIw/pdf",
+        "votos": {
+          "favor": 76,
+          "contra": 1,
+          "abstencion": 4
+        }
       },
       {
         "fecha": "2024-05-02",
@@ -9633,7 +9929,7 @@
         "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 30 DE ABRIL DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA."
       },
       {
-        "fecha": "2024-02-28",
+        "fecha": "2024-02-27",
         "estado": "ORDEN DEL DÍA",
         "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 27 DE FEBRERO DE 2024, ACORDÓ QUE LOS DICTÁMENES PASEN AL ORDEN DEL DÍA"
       },
@@ -9683,12 +9979,24 @@
       {
         "fecha": "2024-05-10",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 84 votos a favor, 15 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTg4ODMz/pdf",
+        "votos": {
+          "favor": 84,
+          "contra": 15,
+          "abstencion": 2
+        }
       },
       {
         "fecha": "2024-05-10",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 83 votos a favor, 14 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTg4ODMx/pdf",
+        "votos": {
+          "favor": 83,
+          "contra": 14,
+          "abstencion": 2
+        }
       },
       {
         "fecha": "2024-05-10",
@@ -9716,7 +10024,7 @@
         "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE OPTIMIZA LA DEMOCRACIA REPRESENTATIVA Y ESTABLECE MEDIDAS PARA LA LUCHA CONTRA LA CORRUPCIÓN EN LAS ORGANIZACIONES POLÍTICAS"
       },
       {
-        "fecha": "2023-10-07",
+        "fecha": "2023-10-06",
         "estado": "EN COMISIÓN",
         "detalle": "Constitución y Reglamento · Justicia y Derechos Humanos"
       },
@@ -9749,12 +10057,24 @@
       {
         "fecha": "2024-05-31",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 102 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ4OTky/pdf",
+        "votos": {
+          "favor": 102,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2024-05-31",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN · 105 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ4OTk0/pdf",
+        "votos": {
+          "favor": 105,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2024-05-14",
@@ -9813,9 +10133,10 @@
         "detalle": "SOBRE N° 268 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635; LA LEY 30077, LEY CONTRA EL CRIMEN ORGANIZADO; Y LA LEY 27379, LEY DE PROCEDIMIENTO PARA ADOPTAR MEDIDAS EXCEPCIONALES DE LIMITACIÓN DE DERECHOS EN INVESTIGACIONES PRELIMINARES, A FIN DE DETERMINAR LAS CARACTERÍSTICAS CONCURRENTES PARA LA TIPICIDAD DE UNA ORGANIZACIÓN CRIMINAL"
       },
       {
-        "fecha": "2024-07-05",
+        "fecha": "2024-07-04",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjAyODY2/pdf"
       },
       {
         "fecha": "2024-07-04",
@@ -9825,12 +10146,24 @@
       {
         "fecha": "2024-07-04",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · Comisión Permanente: 12 votos a favor, 3 en contra y 9 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM1MjQ2/pdf",
+        "votos": {
+          "favor": 12,
+          "contra": 3,
+          "abstencion": 9
+        }
       },
       {
-        "fecha": "2024-05-31",
+        "fecha": "2024-05-30",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 43 votos a favor, 13 en contra y 32 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc2MjY5/pdf",
+        "votos": {
+          "favor": 43,
+          "contra": 13,
+          "abstencion": 32
+        }
       },
       {
         "fecha": "2024-05-30",
@@ -9916,9 +10249,15 @@
         "detalle": "SOBRE N° 018 - LEY QUE MODIFICA EL CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, PARA FORTALECER LA INVESTIGACIÓN DEL DELITO COMO FUNCIÓN DE LA POLICÍA NACIONAL DEL PERÚ Y AGILIZAR LOS PROCESOS PENALES"
       },
       {
-        "fecha": "2024-09-19",
+        "fecha": "2024-09-18",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN (APROBADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN (APROBADA) · 70 votos a favor, 18 en contra y 5 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg3MDE3/pdf",
+        "votos": {
+          "favor": 70,
+          "contra": 18,
+          "abstencion": 5
+        }
       },
       {
         "fecha": "2024-09-12",
@@ -9928,7 +10267,13 @@
       {
         "fecha": "2024-09-04",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 71 votos a favor, 24 en contra y 5 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg2OTg0/pdf",
+        "votos": {
+          "favor": 71,
+          "contra": 24,
+          "abstencion": 5
+        }
       },
       {
         "fecha": "2024-09-04",
@@ -9938,7 +10283,8 @@
       {
         "fecha": "2024-08-22",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg2OTYy/pdf"
       },
       {
         "fecha": "2024-08-22",
@@ -9948,7 +10294,13 @@
       {
         "fecha": "2024-08-22",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 71 votos a favor, 29 en contra y 4 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg2OTQw/pdf",
+        "votos": {
+          "favor": 71,
+          "contra": 29,
+          "abstencion": 4
+        }
       },
       {
         "fecha": "2024-08-22",
@@ -10025,12 +10377,24 @@
       {
         "fecha": "2024-10-16",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 70 votos a favor, 20 en contra y 15 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYzNzM0/pdf",
+        "votos": {
+          "favor": 70,
+          "contra": 20,
+          "abstencion": 15
+        }
       },
       {
         "fecha": "2024-10-16",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 75 votos a favor, 21 en contra y 8 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYzNzQx/pdf",
+        "votos": {
+          "favor": 75,
+          "contra": 21,
+          "abstencion": 8
+        }
       },
       {
         "fecha": "2024-10-16",
@@ -10068,12 +10432,12 @@
         "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA RESPECTO DE LOS PROYECTOS DE LEY 9055, 9100, 9114, 9178 Y 9180 - LEY QUE MODIFICA EL CODIGO PENAL, DECRETO LEGISLATIVO 635; LA LEY 30077, LEY CONTRA EL CRIMEN ORGANIZADO; LA LEY 27379, LEY DE PROCEDIMIENTO PARA ADOPTAR MEDIDAS EXCEPCIONALES DE LIMITACIÓN DE DERECHOS EN INVESTIGACIONES PRELIMINARES; Y EL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, PARA PRECISAR LOS PROCEDIMIENTOS Y CARACTERÍSTICAS CONCURRENTES HACIA LA LUCHA FRONTAL CONTRA EL CRIMEN ORGANIZADO"
       },
       {
-        "fecha": "2024-10-12",
+        "fecha": "2024-10-11",
         "estado": "EN CUARTO INTERMEDIO",
         "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA RESPECTO DE LOS PROYECTOS DE LEY 9100, 9178 Y 9180 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635; LA LEY 30077, LEY CONTRA EL CRIMEN ORGANIZADO; LA LEY 27379, LEY DE PROCEDIMIENTO PARA ADOPTAR MEDIDAS EXCEPCIONALES DE LIMITACIÓN DE DERECHOS EN INVESTIGACIONES PRELIMINARES; Y EL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, PARA PRECISAR LOS PROCEDIMIENTOS Y CARACTERÍSTICAS CONCURRENTES HACIA LA LUCHA FRONTAL CONTRA EL CRIMEN ORGANIZADO"
       },
       {
-        "fecha": "2024-10-12",
+        "fecha": "2024-10-11",
         "estado": "EN CUARTO INTERMEDIO",
         "detalle": "PASÓ A UN CUARTO INTERMEDIO"
       },
@@ -10123,12 +10487,24 @@
       {
         "fecha": "2024-10-17",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 88 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYzODE5/pdf",
+        "votos": {
+          "favor": 88,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2024-10-17",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - ARTÍCULOS 1 Y 3 DEL TEXTO SUSTITUORIO (APROBADO); Y ARTÍCULO 2 DEL TEXTO SUSTITUTORIO (RECHAZADO)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - ARTÍCULOS 1 Y 3 DEL TEXTO SUSTITUORIO (APROBADO); Y ARTÍCULO 2 DEL TEXTO SUSTITUTORIO (RECHAZADO) · Artículos 1 y 3: 93 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYzODI2/pdf",
+        "votos": {
+          "favor": 93,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2024-10-17",
@@ -10196,12 +10572,24 @@
       {
         "fecha": "2024-11-06",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 94 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM2OTAz/pdf",
+        "votos": {
+          "favor": 94,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2024-11-06",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 95 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjMzMDQ5/pdf",
+        "votos": {
+          "favor": 95,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2024-11-06",
@@ -10260,7 +10648,8 @@
       {
         "fecha": "2024-11-06",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjY2MDQ5/pdf"
       },
       {
         "fecha": "2024-11-06",
@@ -10270,12 +10659,24 @@
       {
         "fecha": "2024-11-06",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 79 votos a favor, 18 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjY2MDUy/pdf",
+        "votos": {
+          "favor": 79,
+          "contra": 18,
+          "abstencion": 2
+        }
       },
       {
         "fecha": "2024-11-06",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 80 votos a favor, 16 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjY2MDY3/pdf",
+        "votos": {
+          "favor": 80,
+          "contra": 16,
+          "abstencion": 3
+        }
       },
       {
         "fecha": "2024-11-06",
@@ -10333,7 +10734,13 @@
       {
         "fecha": "2024-11-06",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA) · 78 votos a favor, 22 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYzNDYz/pdf",
+        "votos": {
+          "favor": 78,
+          "contra": 22,
+          "abstencion": 2
+        }
       },
       {
         "fecha": "2024-11-06",
@@ -10348,12 +10755,14 @@
       {
         "fecha": "2024-10-31",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (RECHAZADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYzNDY3/pdf"
       },
       {
         "fecha": "2024-10-16",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYzNDY5/pdf"
       },
       {
         "fecha": "2024-10-15",
@@ -10361,22 +10770,29 @@
         "detalle": "RECONSIDERACIÓN A LA VOTACIÓN DE LA EXONERACIÓN DE LA SEGUNDA VOTACIÓN PRESENTADA POR EL CONGRESISTA MUÑANTE BARRIOS"
       },
       {
-        "fecha": "2024-10-12",
+        "fecha": "2024-10-11",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (RECHAZADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYzNDcx/pdf"
       },
       {
-        "fecha": "2024-10-12",
+        "fecha": "2024-10-11",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN – TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN – TEXTO SUSTITUTORIO · 71 votos a favor, 20 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYzNDcz/pdf",
+        "votos": {
+          "favor": 71,
+          "contra": 20,
+          "abstencion": 2
+        }
       },
       {
-        "fecha": "2024-10-12",
+        "fecha": "2024-10-11",
         "estado": "EN CUARTO INTERMEDIO",
         "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA LA LEY 30483, LEY DE LA CARRERA FISCAL; LA LEY 29277, LEY DE LA CARRERA JUDICIAL; EL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957; Y EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA OPTIMIZAR LA ADMINISTRACIÓN DE JUSTICIA EN LA LUCHA CONTRA LA CRIMINALIDAD ORGANIZADA"
       },
       {
-        "fecha": "2024-10-12",
+        "fecha": "2024-10-11",
         "estado": "EN CUARTO INTERMEDIO",
         "detalle": "PASÓ A UN CUARTO INTERMEDIO"
       },
@@ -10432,17 +10848,29 @@
         "detalle": "SOBRE N° 75 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA INCORPORAR LA MODALIDAD DE PRÉSTAMOS EXTORSIVOS EN EL TIPO PENAL DE EXTORSIÓN"
       },
       {
-        "fecha": "2024-11-07",
+        "fecha": "2024-11-06",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 90 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM1NjIz/pdf",
+        "votos": {
+          "favor": 90,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
-        "fecha": "2024-11-07",
+        "fecha": "2024-11-06",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 93 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjMzMDMx/pdf",
+        "votos": {
+          "favor": 93,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
-        "fecha": "2024-11-07",
+        "fecha": "2024-11-06",
         "estado": "EN AGENDA DEL PLENO",
         "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - (HORAS 20:10) - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA INCORPORAR LA MODALIDAD DE PRÉSTAMOS EXTORSIVOS EN EL TIPO PENAL DE EXTORSIÓN"
       },
@@ -10496,7 +10924,7 @@
         "detalle": "LEY N° 32195 - LEY DEL DESARROLLO AGRÍCOLA DEL CÁÑAMO PARA SU USO INDUSTRIAL"
       },
       {
-        "fecha": "2024-12-14",
+        "fecha": "2024-12-13",
         "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
         "detalle": "LEY N° 32195"
       },
@@ -10508,7 +10936,13 @@
       {
         "fecha": "2024-12-11",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA APROBADA"
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA APROBADA · 82 votos a favor, 4 en contra y 6 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEzOTA0/pdf",
+        "votos": {
+          "favor": 82,
+          "contra": 4,
+          "abstencion": 6
+        }
       },
       {
         "fecha": "2024-11-18",
@@ -10521,7 +10955,7 @@
         "detalle": "Agraria · Producción, Micro y Pequeña Empresa y Cooperativas · EN MAYORÍA - INSISTENCIA - DICTAMEN CONJUNTO DE LAS COMISIONES AGRARIA Y DE PRODUCCIÓN - LEY DEL DESARROLLO AGRÍCOLA DEL CÁÑAMO PARA SU USO INDUSTRIAL (EN RELATORÍA 25/10/2024)"
       },
       {
-        "fecha": "2024-08-14",
+        "fecha": "2024-08-13",
         "estado": "EN COMISIÓN",
         "detalle": "Agraria · Producción, Micro y Pequeña Empresa y Cooperativas"
       },
@@ -10538,7 +10972,13 @@
       {
         "fecha": "2024-07-18",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN (APROBADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN (APROBADA) · Comisión Permanente: 28 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEzOTMw/pdf",
+        "votos": {
+          "favor": 28,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2024-06-28",
@@ -10546,22 +10986,34 @@
         "detalle": "ACLARACIÓN AL TEXTO SUSTITUTORIO APROBADO EN LA SESIÓN DEL PLENO DEL 5 DE JUNIO DE 2024, PRESENTADA POR LOS PRESIDENTES DE LAS COMISIONES AGRARIA Y DE PRODUCCIÓN (EN RELATORÍA 28/06/2024)"
       },
       {
-        "fecha": "2024-06-06",
+        "fecha": "2024-06-05",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 98 votos a favor, 3 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEzOTM0/pdf",
+        "votos": {
+          "favor": 98,
+          "contra": 3,
+          "abstencion": 3
+        }
       },
       {
-        "fecha": "2024-06-06",
+        "fecha": "2024-06-05",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 98 votos a favor, 6 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTk4Mzg5/pdf",
+        "votos": {
+          "favor": 98,
+          "contra": 6,
+          "abstencion": 2
+        }
       },
       {
-        "fecha": "2024-06-06",
+        "fecha": "2024-06-05",
         "estado": "EN AGENDA DEL PLENO",
         "detalle": "TEXTO SUSTITUTORIO CONJUNTO DE LAS COMISIONES AGRARIA Y DE PRODUCCIÓN (19:26 HORAS)"
       },
       {
-        "fecha": "2024-06-06",
+        "fecha": "2024-06-05",
         "estado": "EN AGENDA DEL PLENO",
         "detalle": "TEXTO SUSTITUTORIO CONJUNTO DE LAS COMISIONES AGRARIA Y DE PRODUCCIÓN (19:22 HORAS)"
       },
@@ -10586,7 +11038,7 @@
         "detalle": "Producción, Micro y Pequeña Empresa y Cooperativas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY DEL DESARROLLO AGRÍCOLA E INDUSTRIAL Y USO DEL CULTIVO DEL CÁÑAMO (EN RELATORÍA 11/10/2023)"
       },
       {
-        "fecha": "2023-06-21",
+        "fecha": "2023-06-20",
         "estado": "CON DICTAMEN",
         "detalle": "Agraria · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY DEL DESARROLLO AGRÍCOLA E INDUSTRIAL Y USO DEL CULTIVO DEL CÁÑAMO"
       },
@@ -10624,12 +11076,24 @@
       {
         "fecha": "2024-12-04",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 87 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjY2NDc5/pdf",
+        "votos": {
+          "favor": 87,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2024-12-04",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 91 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjY2NDgz/pdf",
+        "votos": {
+          "favor": 91,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2024-12-02",
@@ -10682,14 +11146,26 @@
         "detalle": "SOBRE N° 161 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA FORTALECER LA LUCHA CONTRA EL TRÁFICO ILÍCITO DE DROGAS"
       },
       {
-        "fecha": "2024-12-12",
+        "fecha": "2024-12-11",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 92 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYxNzUw/pdf",
+        "votos": {
+          "favor": 92,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
-        "fecha": "2024-12-12",
+        "fecha": "2024-12-11",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 97 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYxNzU3/pdf",
+        "votos": {
+          "favor": 97,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2024-12-02",
@@ -10702,12 +11178,12 @@
         "detalle": "Justicia y Derechos Humanos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA FORTALECER LA LUCHA CONTRA EL TRÁFICO ILÍCITO DE DROGAS (EN RELATORÍA 19/11/2024)"
       },
       {
-        "fecha": "2023-06-27",
+        "fecha": "2023-06-26",
         "estado": "CON DICTAMEN",
         "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · POR UNANIMIDAD - INHIBICIÓN - LEY QUE MODIFICA EL ARTICULO 297° DEL CÓDIGO PENAL, EN FAVOR DE LAS COMUNIDADES NATIVAS, PUEBLOS INDÍGENAS, ORIGINARIOS O NO CONTACTADOS"
       },
       {
-        "fecha": "2023-03-14",
+        "fecha": "2023-03-13",
         "estado": "EN COMISIÓN",
         "detalle": "Justicia y Derechos Humanos · Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
       },
@@ -10740,15 +11216,27 @@
       {
         "fecha": "2024-12-13",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 64 votos a favor, 13 en contra y 5 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc4NzU3/pdf",
+        "votos": {
+          "favor": 64,
+          "contra": 13,
+          "abstencion": 5
+        }
       },
       {
         "fecha": "2024-12-05",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 56 votos a favor, 12 en contra y 6 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc4NzYy/pdf",
+        "votos": {
+          "favor": 56,
+          "contra": 12,
+          "abstencion": 6
+        }
       },
       {
-        "fecha": "2024-12-05",
+        "fecha": "2024-12-04",
         "estado": "EN AGENDA DEL PLENO",
         "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 4 DE DICIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
       },
@@ -10792,22 +11280,29 @@
         "detalle": "LEY QUE RESTITUYE Y MODIFICA EL LITERAL A) DEL NUMERAL 1 DEL ARTÍCULO 261 DEL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, REFERIDO A LA DETENCIÓN PRELIMINAR JUDICIAL EN CASOS DE NO FLAGRANCIA (INSISTENCIA)"
       },
       {
-        "fecha": "2025-03-07",
+        "fecha": "2025-03-06",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE5Nzgy/pdf"
       },
       {
-        "fecha": "2025-03-07",
+        "fecha": "2025-03-06",
         "estado": "EN RECONSIDERACIÓN",
         "detalle": "LA CONGRESISTA AGÜERO GUTIÉRREZ PRESENTÓ RECONSIDERACIÓN A LA VOTACIÓN DE LA INSISTENCIA"
       },
       {
-        "fecha": "2025-03-07",
+        "fecha": "2025-03-06",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA (APROBADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA (APROBADA) · 79 votos a favor, 6 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjY1NDc0/pdf",
+        "votos": {
+          "favor": 79,
+          "contra": 6,
+          "abstencion": 0
+        }
       },
       {
-        "fecha": "2025-03-07",
+        "fecha": "2025-03-06",
         "estado": "EN AGENDA DEL PLENO",
         "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 6 DE MARZO DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
       },
@@ -10834,12 +11329,24 @@
       {
         "fecha": "2024-12-14",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 73 votos a favor, 6 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE5Nzg5/pdf",
+        "votos": {
+          "favor": 73,
+          "contra": 6,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2024-12-14",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 73 votos a favor, 7 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYzMTA0/pdf",
+        "votos": {
+          "favor": 73,
+          "contra": 7,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2024-12-14",
@@ -10847,7 +11354,7 @@
         "detalle": "DURANTE LA SESIÓN DEL PLENO SE ACUMULARON LOS PROYECTOS DE LEY 9760 Y 9764 AL TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA RECAÍDO EN EL PROYECTO DE LEY 9733"
       },
       {
-        "fecha": "2024-12-14",
+        "fecha": "2024-12-13",
         "estado": "EN COMISIÓN",
         "detalle": "Justicia y Derechos Humanos"
       },
@@ -10875,20 +11382,33 @@
       {
         "fecha": "2025-02-19",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA) · Comisión Permanente: 10 votos a favor, 1 en contra y 8 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc4Nzgx/pdf",
+        "votos": {
+          "favor": 10,
+          "contra": 1,
+          "abstencion": 8
+        }
       },
       {
-        "fecha": "2024-10-12",
+        "fecha": "2024-10-11",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (RECHAZADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc4Nzg3/pdf"
       },
       {
-        "fecha": "2024-10-12",
+        "fecha": "2024-10-11",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 81 votos a favor, 12 en contra y 5 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjI1MTgx/pdf",
+        "votos": {
+          "favor": 81,
+          "contra": 12,
+          "abstencion": 5
+        }
       },
       {
-        "fecha": "2024-10-12",
+        "fecha": "2024-10-11",
         "estado": "EN CUARTO INTERMEDIO",
         "detalle": "PASÓ A UN CUARTO INTERMEDIO"
       },
@@ -10903,7 +11423,7 @@
         "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 10 DE OCTUBRE DE 2024, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE JUSTICIA Y LA AMPLIACIÓN DE AGENDA."
       },
       {
-        "fecha": "2024-10-01",
+        "fecha": "2024-09-30",
         "estado": "EN COMISIÓN",
         "detalle": "Justicia y Derechos Humanos"
       },
@@ -10935,12 +11455,24 @@
       {
         "fecha": "2025-04-16",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 80 votos a favor, 3 en contra y 4 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE1MTky/pdf",
+        "votos": {
+          "favor": 80,
+          "contra": 3,
+          "abstencion": 4
+        }
       },
       {
         "fecha": "2025-04-16",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 90 votos a favor, 3 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg1ODgw/pdf",
+        "votos": {
+          "favor": 90,
+          "contra": 3,
+          "abstencion": 3
+        }
       },
       {
         "fecha": "2025-04-16",
@@ -10991,12 +11523,24 @@
       {
         "fecha": "2025-04-10",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 78 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzA5Mjcy/pdf",
+        "votos": {
+          "favor": 78,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2025-04-10",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 81 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjgxNzMz/pdf",
+        "votos": {
+          "favor": 81,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2025-04-07",
@@ -11009,7 +11553,7 @@
         "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE AUTORIZA LA FABRICACIÓN Y LA COMERCIALIZACIÓN DE UNIFORMES DE LA POLICÍA NACIONAL DEL PERÚ A PROVEEDORES REGISTRADOS (EN RELATORÍA 08/04/2025)"
       },
       {
-        "fecha": "2024-07-16",
+        "fecha": "2024-07-15",
         "estado": "EN COMISIÓN",
         "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · Justicia y Derechos Humanos · LEY QUE REGULA LA PROVISIÓN, DISTRIBUCIÓN Y VENTA DE UNIFORMES DE LA POLICÍA NACIONAL DEL PERÚ"
       },
@@ -11041,7 +11585,8 @@
       {
         "fecha": "2025-04-10",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE4OTU4/pdf"
       },
       {
         "fecha": "2024-11-07",
@@ -11051,15 +11596,27 @@
       {
         "fecha": "2024-11-07",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA) · 39 votos a favor, 22 en contra y 19 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE4OTYy/pdf",
+        "votos": {
+          "favor": 39,
+          "contra": 22,
+          "abstencion": 19
+        }
       },
       {
-        "fecha": "2024-10-18",
+        "fecha": "2024-10-17",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 56 votos a favor, 29 en contra y 7 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE4OTY3/pdf",
+        "votos": {
+          "favor": 56,
+          "contra": 29,
+          "abstencion": 7
+        }
       },
       {
-        "fecha": "2024-10-18",
+        "fecha": "2024-10-17",
         "estado": "EN DEBATE - PLENO",
         "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA (RECHAZADA)"
       },
@@ -11097,7 +11654,7 @@
     ],
     "seguimientos": [
       {
-        "fecha": "2025-05-13",
+        "fecha": "2025-05-12",
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "LEY N° 32331 - LEY QUE FORTALECE EL DERECHO A LA INDEMNIDAD SEXUAL DE LOS NIÑOS Y LOS ADOLESCENTES"
       },
@@ -11109,12 +11666,24 @@
       {
         "fecha": "2025-04-02",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 89 votos a favor, 4 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzA5MjIw/pdf",
+        "votos": {
+          "favor": 89,
+          "contra": 4,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2025-04-02",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 92 votos a favor, 5 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzA5MjI0/pdf",
+        "votos": {
+          "favor": 92,
+          "contra": 5,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2025-04-01",
@@ -11136,8 +11705,7 @@
         "estado": "PRESENTADO",
         "detalle": "LEY QUE FORTALECE LOS DERECHOS A LA LIBERTAD E INDEMNIDAD SEXUAL DE LOS NIÑOS Y ADOLESCENTES"
       }
-    ],
-    "diferencia": "El portal del Congreso fecha la publicación el 13 de mayo de 2025; SPIJ, en la anotación de los numerales incorporados, el 12 de mayo de 2025. No se cotejó el diario impreso."
+    ]
   },
   "ley-32332": {
     "proyecto": "10488/2024-CR",
@@ -11156,22 +11724,34 @@
         "detalle": "SOBRE N° 259 - LEY QUE IMPLEMENTA LA PLATAFORMA DENUNCIA DIGITAL PARA EL REGISTRO DE DENUNCIAS DIGITALES POR DELITOS CONTRA EL PATRIMONIO"
       },
       {
-        "fecha": "2025-04-11",
+        "fecha": "2025-04-10",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 76 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzA5OTYz/pdf",
+        "votos": {
+          "favor": 76,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
-        "fecha": "2025-04-11",
+        "fecha": "2025-04-10",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 77 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjgzMTc1/pdf",
+        "votos": {
+          "favor": 77,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
-        "fecha": "2025-04-11",
+        "fecha": "2025-04-10",
         "estado": "EN AGENDA DEL PLENO",
         "detalle": "EN SESIÓN DEL PLENO DEL 10 DE ABRIL DE 2025, SE ACUMULÓ EL PROYECTO DE LEY 6010 AL PROYECTO DE LEY 10488"
       },
       {
-        "fecha": "2025-04-11",
+        "fecha": "2025-04-10",
         "estado": "EN AGENDA DEL PLENO",
         "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA (19:25 HORAS) - LEY QUE IMPLEMENTA LA PLATAFORMA DENUNCIA DIGITAL PARA EL REGISTRO DE DENUNCIAS DIGITALES POR DELITOS CONTRA EL PATRIMONIO"
       },
@@ -11219,17 +11799,29 @@
         "detalle": "SOBRE N° 272 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA INCORPORAR EL DELITO DE CAPTACIÓN DE MENORES DE EDAD PARA LA COMISIÓN DE DELITOS"
       },
       {
-        "fecha": "2025-04-11",
+        "fecha": "2025-04-10",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 79 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE0OTY5/pdf",
+        "votos": {
+          "favor": 79,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
-        "fecha": "2025-04-11",
+        "fecha": "2025-04-10",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 78 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjgxNzUz/pdf",
+        "votos": {
+          "favor": 78,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
-        "fecha": "2025-04-11",
+        "fecha": "2025-04-10",
         "estado": "EN DEBATE - PLENO",
         "detalle": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 9266 AL TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA RECAÍDO EN EL PROYECTO DE LEY 10361"
       },
@@ -11284,12 +11876,24 @@
       {
         "fecha": "2025-04-16",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 77 votos a favor, 0 en contra y 7 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE1MTI2/pdf",
+        "votos": {
+          "favor": 77,
+          "contra": 0,
+          "abstencion": 7
+        }
       },
       {
         "fecha": "2025-04-16",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 83 votos a favor, 0 en contra y 7 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg1ODMx/pdf",
+        "votos": {
+          "favor": 83,
+          "contra": 0,
+          "abstencion": 7
+        }
       },
       {
         "fecha": "2025-04-15",
@@ -11297,12 +11901,12 @@
         "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE CREA EL SISTEMA NACIONAL DE JUSTICIA ESPECIALIZADO EN FLAGRANCIA DELICTIVA E IMPLEMENTA LAS UNIDADES DE FLAGRANCIA DELICTIVA A NIVEL NACIONAL"
       },
       {
-        "fecha": "2025-04-11",
+        "fecha": "2025-04-10",
         "estado": "EN CUARTO INTERMEDIO",
         "detalle": "SE INICIÓ EL DEBATE Y PASÓ A UN CUARTO INTERMEDIO"
       },
       {
-        "fecha": "2025-04-10",
+        "fecha": "2025-04-09",
         "estado": "EN AGENDA DEL PLENO",
         "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE CREA EL SISTEMA NACIONAL DE JUSTICIA ESPECIALIZADO EN FLAGRANCIA DELICTIVA E IMPLEMENTA LAS UNIDADES DE FLAGRANCIA DELICTIVA A NIVEL NACIONAL"
       },
@@ -11339,12 +11943,24 @@
       {
         "fecha": "2024-05-02",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 82 votos a favor, 1 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM5NDQ5/pdf",
+        "votos": {
+          "favor": 82,
+          "contra": 1,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2024-05-02",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 83 votos a favor, 0 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM5NDQ3/pdf",
+        "votos": {
+          "favor": 83,
+          "contra": 0,
+          "abstencion": 2
+        }
       },
       {
         "fecha": "2024-05-02",
@@ -11362,7 +11978,7 @@
         "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE FORTALECE EL SISTEMA DE JUSTICIA EN CASOS DE FLAGRANCIA DELICTIVA"
       },
       {
-        "fecha": "2024-04-19",
+        "fecha": "2024-04-18",
         "estado": "EN AGENDA DEL PLENO",
         "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA"
       },
@@ -11382,7 +11998,7 @@
         "detalle": "LEY QUE FORTALECE EL SISTEMA DE JUSTICIA EN CASOS DE FLAGRANCIA DELICTIVA"
       },
       {
-        "fecha": "2023-12-07",
+        "fecha": "2023-12-06",
         "estado": "EN COMISIÓN",
         "detalle": "Justicia y Derechos Humanos · ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA (APROBADA)"
       }
@@ -11415,12 +12031,24 @@
       {
         "fecha": "2025-05-14",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 92 votos a favor, 4 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIwNTQz/pdf",
+        "votos": {
+          "favor": 92,
+          "contra": 4,
+          "abstencion": 2
+        }
       },
       {
         "fecha": "2025-05-14",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - NUEVO TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - NUEVO TEXTO SUSTITUTORIO · 92 votos a favor, 2 en contra y 5 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjkxMDU5/pdf",
+        "votos": {
+          "favor": 92,
+          "contra": 2,
+          "abstencion": 5
+        }
       },
       {
         "fecha": "2025-04-10",
@@ -11458,9 +12086,15 @@
         "detalle": "SOBRE N° 313 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635; EL CÓDIGO DE EJECUCIÓN PENAL, DECRETO LEGISLATIVO 654; Y EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, PARA FACILITAR LA EXPULSIÓN DE EXTRANJEROS Y FORTALECER LA SEGURIDAD CIUDADANA"
       },
       {
-        "fecha": "2023-06-23",
+        "fecha": "2023-06-22",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 91 votos a favor, 15 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI3NTI0/pdf",
+        "votos": {
+          "favor": 91,
+          "contra": 15,
+          "abstencion": 2
+        }
       },
       {
         "fecha": "2023-06-22",
@@ -11468,14 +12102,20 @@
         "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 22 DE JUNIO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
       },
       {
-        "fecha": "2023-06-15",
+        "fecha": "2023-06-14",
         "estado": "PENDIENTE 2DA. VOTACIÓN",
         "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (NO ALCANZÓ LA VOTACIÓN REQUERIDA)"
       },
       {
-        "fecha": "2023-06-15",
+        "fecha": "2023-06-14",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 80 votos a favor, 14 en contra y 18 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI3NTQy/pdf",
+        "votos": {
+          "favor": 80,
+          "contra": 14,
+          "abstencion": 18
+        }
       },
       {
         "fecha": "2023-06-14",
@@ -11503,12 +12143,12 @@
         "detalle": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635; EL CÓDIGO DE EJECUCIÓN PENAL, DECRETO LEGISLATIVO 654; Y EL DECRETO LEGISLATIVO 1350, DE MIGRACIONES; PARA FACILITAR LA EXPULSIÓN DE EXTRANJEROS Y FORTALECER LA SEGURIDAD CIUDADANA (EN RELATORÍA 11/05/2023)"
       },
       {
-        "fecha": "2023-05-05",
+        "fecha": "2023-05-04",
         "estado": "EN COMISIÓN",
         "detalle": "Justicia y Derechos Humanos · ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN RESPECTO DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSITICIA (RECHAZADA)"
       },
       {
-        "fecha": "2023-05-05",
+        "fecha": "2023-05-04",
         "estado": "EN RECONSIDERACIÓN",
         "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635; EL CÓDIGO DE EJECUCIÓN PENAL, DECRETO LEGISLATIVO 654; Y EL DECRETO LEGISLATIVO 1350, DE MIGRACIONES, PARA FACILITAR LA EXPULSIÓN DE EXTRANJEROS Y FORTALECER LA SEGURIDAD CIUDADANA"
       },
@@ -11533,12 +12173,12 @@
         "detalle": "DURANTE LA SESIÓN DEL PLENO, FUE DESACUMULADO EL PROYECTO DE LEY 4776 DEL DICTAMEN DE LA COMISIÓN DE JUSTICIA, A SOLICITUD DE SU PRESIDENTE, EN RAZÓN A QUE DICHA PROPOSICIÓN NO HABÍA SIDO DECRETADA AL REFERIDO ÓRGANO PARLAMENTARIO"
       },
       {
-        "fecha": "2023-04-28",
+        "fecha": "2023-04-27",
         "estado": "EN AGENDA DEL PLENO",
         "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 27 DE ABRIL DE 2023, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DEFENSA NACIONAL RESPECTO DE LOS PROYECTOS DE LEY 4376 Y 4776, LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE JUSTICIA, Y LA AMPLIACIÓN DE AGENDA"
       },
       {
-        "fecha": "2023-04-28",
+        "fecha": "2023-04-27",
         "estado": "CON DICTAMEN",
         "detalle": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635; EL CÓDIGO DE EJECUCIÓN PENAL, DECRETO LEGISLATIVO 654; Y EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, PARA ESTABLECER MEDIDAS CORRECTIVAS EN TORNO A LA EXPULSIÓN INMEDIATA DE EXTRANJEROS Y AL FORTALECIMIENTO DE LA SEGURIDAD CIUDADANA (EN RELATORÍA 27/04/2023)"
       },
@@ -11548,7 +12188,7 @@
         "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · POR UNANIMIDAD - INHIBICIÓN - INHIBICIÓN"
       },
       {
-        "fecha": "2022-08-24",
+        "fecha": "2022-08-23",
         "estado": "EN COMISIÓN",
         "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · Justicia y Derechos Humanos"
       },
@@ -11584,12 +12224,24 @@
       {
         "fecha": "2025-05-14",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 96 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIzMzc3/pdf",
+        "votos": {
+          "favor": 96,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
-        "fecha": "2025-04-11",
+        "fecha": "2025-04-10",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 62 votos a favor, 0 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIzMzgx/pdf",
+        "votos": {
+          "favor": 62,
+          "contra": 0,
+          "abstencion": 2
+        }
       },
       {
         "fecha": "2025-04-03",
@@ -11645,9 +12297,15 @@
         "detalle": "SOBRE N° 17 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA INCORPORAR EL DELITO DE CRIMINALIDAD SISTEMÁTICA"
       },
       {
-        "fecha": "2025-09-04",
+        "fecha": "2025-09-03",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 75 votos a favor, 26 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzYzNjAx/pdf",
+        "votos": {
+          "favor": 75,
+          "contra": 26,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2025-08-18",
@@ -11662,7 +12320,13 @@
       {
         "fecha": "2024-10-16",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 65 votos a favor, 15 en contra y 15 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzYzNjM5/pdf",
+        "votos": {
+          "favor": 65,
+          "contra": 15,
+          "abstencion": 15
+        }
       },
       {
         "fecha": "2024-10-16",
@@ -11685,12 +12349,12 @@
         "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA INCORPORAR EL DELITO DE CRIMINALIDAD SISTEMÁTICA (EN RELATORÍA 14/10/2024)"
       },
       {
-        "fecha": "2024-10-12",
+        "fecha": "2024-10-11",
         "estado": "EN CUARTO INTERMEDIO",
         "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA (22:58 HORAS) - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA INCORPORAR EL DELITO DE CRIMINALIDAD SISTEMÁTICA"
       },
       {
-        "fecha": "2024-10-12",
+        "fecha": "2024-10-11",
         "estado": "EN CUARTO INTERMEDIO",
         "detalle": "PASÓ A UN CUARTO INTERMEDIO"
       },
@@ -11700,7 +12364,7 @@
         "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA (RECHAZADA)"
       },
       {
-        "fecha": "2024-10-11",
+        "fecha": "2024-10-10",
         "estado": "EN CUARTO INTERMEDIO",
         "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA (19:22 HORAS) - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA ELEVAR LAS PENAS DE LOS DELITOS DE ALTA INCIDENCIA COMO MEDIDA FRONTAL CONTRA LA INSEGURIDAD CIUDADANA"
       },
@@ -11715,17 +12379,17 @@
         "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA ELEVAR LAS PENAS DE LOS DELITOS DE ALTA INCIDENCIA COMO MEDIDA FRONTAL CONTRA LA INSEGURIDAD"
       },
       {
-        "fecha": "2024-10-04",
+        "fecha": "2024-10-03",
         "estado": "EN CUARTO INTERMEDIO",
         "detalle": "PASÓ A UN CUARTO INTERMEDIO"
       },
       {
-        "fecha": "2024-10-04",
+        "fecha": "2024-10-03",
         "estado": "EN DEBATE - PLENO",
         "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA (RECHAZADA)"
       },
       {
-        "fecha": "2024-10-04",
+        "fecha": "2024-10-03",
         "estado": "EN DEBATE - PLENO",
         "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN DE ORDEN PARA QUE SE DEBATA EL TEXTO SUSTITUTORIO CONTENIDO EN EL DICTAMEN DE LA COMISIÓN DE JUSTICIA (APROBADA)"
       },
@@ -11779,22 +12443,34 @@
         "detalle": "SOBRE N° 27 - LEY QUE MODIFICA LA LEY 30096, LEY DE DELITOS INFORMÁTICOS, Y EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, RESPECTO A LA ACTIVACIÓN ILEGAL DE LÍNEAS DE SERVICIOS MÓVILES Y A LA POSESIÓN ILEGAL DE SIM CARD (NUEVO TEXTO)"
       },
       {
-        "fecha": "2025-08-21",
+        "fecha": "2025-08-20",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 87 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzUzMjE2/pdf",
+        "votos": {
+          "favor": 87,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
-        "fecha": "2025-08-21",
+        "fecha": "2025-08-20",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO (COMISIÓN DE JUSTICIA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO (COMISIÓN DE JUSTICIA) · 96 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIwNjQx/pdf",
+        "votos": {
+          "favor": 96,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
-        "fecha": "2025-08-21",
+        "fecha": "2025-08-20",
         "estado": "EN AGENDA DEL PLENO",
         "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - (20:17 HORAS) LEY QUE MODIFICA LA LEY 30096, LEY DE DELITOS INFORMÁTICOS, Y EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, RESPECTO A LA ACTIVACIÓN ILEGAL DE LÍNEAS DE SERVICIOS MÓVILES Y A LA POSESIÓN ILEGAL DE SIM CARD"
       },
       {
-        "fecha": "2025-08-21",
+        "fecha": "2025-08-20",
         "estado": "EN AGENDA DEL PLENO",
         "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA LA LEY 30096, LEY DE DELITOS INFORMÁTICOS, Y EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, RESPECTO A LA ACTIVACIÓN ILEGAL DE LÍNEAS DE SERVICIOS MÓVILES Y A LA POSESIÓN ILEGAL DE SIM CARD"
       },
@@ -11831,12 +12507,24 @@
       {
         "fecha": "2025-04-10",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 84 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzA4ODQ0/pdf",
+        "votos": {
+          "favor": 84,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2025-04-10",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 87 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjgxNzQ4/pdf",
+        "votos": {
+          "favor": 87,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2025-04-10",
@@ -11854,7 +12542,7 @@
         "detalle": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 30096, LEY DE DELITOS INFORMÁTICOS, Y EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, RESPECTO A LA ACTIVACIÓN ILEGAL DE LINEAS DE SERVICIOS MOVILES Y A LA POSESIÓN ILEGAL DE SIM CARD (EN RELATORÍA 08/04/2025)"
       },
       {
-        "fecha": "2024-10-18",
+        "fecha": "2024-10-17",
         "estado": "EN COMISIÓN",
         "detalle": "Justicia y Derechos Humanos"
       },
@@ -11885,12 +12573,24 @@
       {
         "fecha": "2025-09-10",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 85 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzUxMzE3/pdf",
+        "votos": {
+          "favor": 85,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2025-09-10",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 95 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzI0NTIz/pdf",
+        "votos": {
+          "favor": 95,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2025-09-08",
@@ -11908,7 +12608,7 @@
         "detalle": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA FORTALECER LA LUCHA CONTRA LOS DELITOS DE SICARIATO Y DE CONSPIRACIÓN Y OFRECIMIENTO PARA EL DELITO DE SICARIATO (EN RELATORÍA 20/05/2025)"
       },
       {
-        "fecha": "2024-10-11",
+        "fecha": "2024-10-10",
         "estado": "EN COMISIÓN",
         "detalle": "Justicia y Derechos Humanos"
       },
@@ -11936,12 +12636,24 @@
       {
         "fecha": "2025-11-19",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 89 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzUyMTAz/pdf",
+        "votos": {
+          "favor": 89,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2025-11-19",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 89 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzUyMTAy/pdf",
+        "votos": {
+          "favor": 89,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2025-11-19",
@@ -11959,7 +12671,7 @@
         "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 19 DE AGOSTO DE 2025, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
       },
       {
-        "fecha": "2025-06-10",
+        "fecha": "2025-06-09",
         "estado": "CON DICTAMEN",
         "detalle": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA TIPIFICAR EL DELITO DE EXPOSICIÓN AL PELIGRO POR ARROJO DE RESIDUOS SÓLIDOS EN CAUCES NATURALES (EN RELATORÍA 10/06/2025)"
       },
@@ -11994,12 +12706,24 @@
       {
         "fecha": "2026-04-30",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 68 votos a favor, 17 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzkyMzQ5/pdf",
+        "votos": {
+          "favor": 68,
+          "contra": 17,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2026-04-30",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO CONSENSUADO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO CONSENSUADO · 68 votos a favor, 16 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzkyMzQ3/pdf",
+        "votos": {
+          "favor": 68,
+          "contra": 16,
+          "abstencion": 2
+        }
       },
       {
         "fecha": "2026-04-30",
@@ -12032,7 +12756,7 @@
         "detalle": "Constitución y Reglamento · EL CONSEJO DIRECTIVO, CON FECHA 7 DE ABRIL DE 2025, ACORDÓ PASE A ESTUDIO DE LA COMISIÓN DE CONSTITUCIÓN, COMO TERCERA COMISIÓN, POR EXCEPCIÓN"
       },
       {
-        "fecha": "2025-03-14",
+        "fecha": "2025-03-13",
         "estado": "EN COMISIÓN",
         "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · Justicia y Derechos Humanos"
       },
@@ -12064,7 +12788,13 @@
       {
         "fecha": "2026-05-14",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA (APROBADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA (APROBADA) · 81 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk2NDI5/pdf",
+        "votos": {
+          "favor": 81,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2026-05-07",
@@ -12094,17 +12824,30 @@
       {
         "fecha": "2025-11-06",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA) · 61 votos a favor, 0 en contra y 14 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzQ5NTM1/pdf",
+        "votos": {
+          "favor": 61,
+          "contra": 0,
+          "abstencion": 14
+        }
       },
       {
         "fecha": "2025-10-23",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (NO ALCANZÓ EL NÚMERO DE VOTOS)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (NO ALCANZÓ EL NÚMERO DE VOTOS)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzQ1MjE4/pdf"
       },
       {
         "fecha": "2025-10-23",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 75 votos a favor, 0 en contra y 10 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzQ1MjE0/pdf",
+        "votos": {
+          "favor": 75,
+          "contra": 0,
+          "abstencion": 10
+        }
       },
       {
         "fecha": "2025-10-23",
@@ -12181,12 +12924,24 @@
       {
         "fecha": "2026-05-21",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 88 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk4Njg3/pdf",
+        "votos": {
+          "favor": 88,
+          "contra": 0,
+          "abstencion": 0
+        }
       },
       {
         "fecha": "2026-05-21",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 92 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk4Njgx/pdf",
+        "votos": {
+          "favor": 92,
+          "contra": 0,
+          "abstencion": 1
+        }
       },
       {
         "fecha": "2026-05-21",
@@ -12194,7 +12949,7 @@
         "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, EL CÓDIGO DE DECUCIÓN PENAL, DECRETO LEGISLATIVO 654 Y EL DECRETO LEGISLATIVO 1688, PARA FORTALECER LA LUCHA CONTRA LA CRIMINALIDAD ORGANIZADA EN ESTABLECIMIENTOS PENITENCIARIOS Y CENTROS JUVENILES"
       },
       {
-        "fecha": "2026-05-15",
+        "fecha": "2026-05-14",
         "estado": "EN AGENDA DEL PLENO",
         "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 14 DE MAYO DE 2026, ACORDÓ LA AMPLIACIÓN DE AGENDA"
       },
@@ -12209,7 +12964,7 @@
         "detalle": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, EL CÓDIGO DE EJECUCIÓN PENAL, DECRETO LEGISLATIVO 654, Y EL DECRETO LEGISLATIVO 1688, PARA FORTALECER LA LUCHA CONTRA LA CRIMINALIDAD ORGANIZADA EN ESTABLECIMIENTOS PENITENCIARIOS Y CENTROS JUVENILES"
       },
       {
-        "fecha": "2025-05-07",
+        "fecha": "2025-05-06",
         "estado": "EN COMISIÓN",
         "detalle": "Justicia y Derechos Humanos"
       },
@@ -12248,7 +13003,8 @@
       {
         "fecha": "2026-06-23",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEwMDE3/pdf"
       },
       {
         "fecha": "2026-06-23",
@@ -12258,7 +13014,13 @@
       {
         "fecha": "2026-06-23",
         "estado": "APROBADO",
-        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA) · 48 votos a favor, 37 en contra y 4 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEwMDEx/pdf",
+        "votos": {
+          "favor": 48,
+          "contra": 37,
+          "abstencion": 4
+        }
       },
       {
         "fecha": "2026-06-23",
@@ -12268,7 +13030,8 @@
       {
         "fecha": "2026-06-12",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)"
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDA2NjA0/pdf"
       },
       {
         "fecha": "2026-06-12",
@@ -12278,7 +13041,13 @@
       {
         "fecha": "2026-06-12",
         "estado": "APROBADO 1ERA. VOTACIÓN",
-        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 51 votos a favor, 30 en contra y 9 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDA2NTk3/pdf",
+        "votos": {
+          "favor": 51,
+          "contra": 30,
+          "abstencion": 9
+        }
       },
       {
         "fecha": "2026-06-12",
@@ -12301,7 +13070,7 @@
         "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · EN MAYORÍA - LEY QUE MODIFICA EL CÓDIGO PENAL MILITAR POLICIAL, DECRETO LEGISLATIVO 1094, Y EL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, PARA PRECISAR EL DELITO DE FUNCIÓN, FORTALECER LA FUNCIÓN MILITAR POLICIAL Y ESTABLECER SANCIONES A MILITARES Y POLICÍAS QUE PARTICIPEN EN BANDAS U ORGANIZACIONES CRIMINALES"
       },
       {
-        "fecha": "2025-05-23",
+        "fecha": "2025-05-22",
         "estado": "EN COMISIÓN",
         "detalle": "Justicia y Derechos Humanos · Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
       },

@@ -148,7 +148,7 @@ of its PDF to `leidos` in the period. The check then takes the number as read.
 
 ## Link a law to its bill
 
-Find the candidate bills, capture their pages and import them:
+Find the candidate bills, capture their data and import it:
 
 ```sh
 python -m leyes proyectos "código penal" --disposicion publicado --periodo 2021
@@ -156,12 +156,26 @@ python herramientas/capturar-expedientes.py capturas/expedientes 1011 2280
 python herramientas/importar-expedientes.py capturas/expedientes
 ```
 
-The importer links a bill only when its page says that it was published as a law
+The capture saves, for each bill, the JSON data that the portal page loads. Each
+step has its exact time there. The importer turns it into the date in Lima: an
+evening vote read in UTC falls on the next day.
+
+The importer links a bill only when its data says that it was published as a law
 that changed one of the codes. It keeps the links it already had. For a law that
 is already linked, the main bill stays the same: its steps change only when you
-import the page of that same bill, and the page of another bill adds to the
-joined bills. For a new law, the main bill is the one with the most steps, so
-import the pages of all its bills together.
+import that same bill, and another bill adds to the joined bills. For a new law,
+the main bill is the one with the most steps, so import all its bills together.
+
+The importer gives each approval the first document of its step as `fuente`.
+That document is usually the vote sheet, an image that you read by eye:
+
+1. Write the printed result in `votos`, and add the same numbers to `detalle`.
+2. If the step has several documents, set `fuente` to the sheet you read.
+3. If the sheet contradicts the label of the portal, leave out `votos` and
+   record the case in
+   [`catalogo/discrepancias.json`](../catalogo/discrepancias.json).
+
+A later import of the same bill keeps these readings.
 
 For a law of 1995-2021, capture its docket from the historical archive:
 

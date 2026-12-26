@@ -85,7 +85,8 @@ def metadatos():
 
 
 def revisar_metadatos():
-    conocidos = compilacion.actos().keys() | {unidad.id for unidad in compilacion.lectura(CONSTITUCION).unidades}
+    unidades = {unidad.id for unidad in compilacion.lectura(CONSTITUCION).unidades}
+    conocidos = unidades | compilacion.actos().keys() | leer_json("catalogo/expedientes.json").keys()
     for entrada in metadatos():
         if entrada["unidad"] not in conocidos or not entrada["fuentes"]:
             raise ValueError(f"discrepancia sin norma o sin fuente: {entrada['unidad']}")
