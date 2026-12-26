@@ -30,8 +30,12 @@ python -m leyes check
 | 3. Four laws, procedure    | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure    | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 8 of 12        | Open   |
-| 5. National inventory      | Laws verified                                            | 5 of 157       | Open   |
-| 5. National inventory      | Laws with dated text                                     | 5 of 157       | Open   |
+| 5. National inventory      | Laws verified                                            | 12 of 157      | Open   |
+| 5. National inventory      | Laws with dated text                                     | 12 of 157      | Open   |
+| 5. First wave, text        | Codes verified                                           | 7 of 7         | Closed |
+| 5. First wave, text        | Provisions without a known date of commencement          | 12 open        | Open   |
+| 5. First wave, procedure   | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
+| 5. First wave, procedure   | Other amending laws with a tally as numbers              | 0 of 97        | Open   |
 
 ## Milestone 1: text of the Constitution
 
@@ -63,7 +67,7 @@ needs the legal number of each chamber in `leyes/votaciones.py`.
 | Penal Code              | 452 of 452     | 6              | 2,091 of 2,113                              |
 | Criminal Procedure Code | 566 of 566     | 3              | 2,456 of 2,490                              |
 | TUO of Ley 27444 (2019) | 265 of 265     | 0              | 1,450 of 1,462                              |
-| TUO of Ley 27444 (2026) | 244 of 244     | 0              | 1,452 of 1,458                              |
+| TUO of Ley 27444 (2026) | 244 of 244     | 0              | 1,451 of 1,457                              |
 
 A law closes, and takes the state `verificado`, when it meets four conditions:
 
@@ -267,9 +271,10 @@ the Ley 30171 wording in 2016, which agrees with that rule.
 
 ### Congressional links and coverage
 
-Of the 302 amending laws, 294 have a bill and a dated approval, and 256 a tally.
-[`catalogo/expedientes.json`](../catalogo/expedientes.json) holds the facts, the
-sources and the doubts of each law. This plan does not repeat them.
+Of the 302 laws that amend these four, 294 have a bill and a dated approval, and
+256 a tally. The 97 laws that amend only the codes of milestone 5 are counted
+there. [`catalogo/expedientes.json`](../catalogo/expedientes.json) holds the
+facts, the sources and the doubts of each law. This plan does not repeat them.
 `python -m leyes expediente ley-<number>` prints one law. The coverage counts
 links per instrument, so a law that amends two instruments counts twice there.
 
@@ -328,8 +333,54 @@ waves, and finish the open annotations of a wave before the next one:
 3. **The other subjects**, by number of pending rows: Laboral (28),
    Administrativo, Medio Ambiente, Familia and the rest.
 
-Codes come first because many other laws refer to them. The reader was built on
-SPIJ's annotations of three codes, so it should need the fewest changes there.
+Codes come first because many other laws refer to them.
+
+### First wave: the seven codes
+
+The seven texts are `verificado` under the conditions of milestone 3.
+
+| Code                                | Articles   | Without a date | Paragraphs that match the reference edition |
+| ----------------------------------- | ---------- | -------------- | ------------------------------------------- |
+| Procesal Constitucional             | 124 of 124 | 0              | 493 of 493                                  |
+| Procesal Civil                      | 840 of 840 | 0              | 2,311 of 2,333                              |
+| Tributario                          | 194 of 194 | 1              | 1,985 of 1,998                              |
+| Niños y Adolescentes                | 252 of 252 | 0              | 545 of 545                                  |
+| Ejecución Penal                     | 148 of 148 | 9              | 591 of 608                                  |
+| Responsabilidad de Adolescentes     | 183 of 183 | 2              | 994 of 997                                  |
+| Protección y Defensa del Consumidor | 160 of 160 | 0              | 822 of 822                                  |
+
+What is missing:
+
+- **Tallies.** The 97 laws that amend only these codes have a bill and dated
+  approvals. Nobody has read their vote sheets yet.
+- **Tributario.** The SPIJ capture lacks the tables of infractions and sanctions
+  I, II and III. The change to article 39 waits for the decree that D. Leg. 1533
+  names.
+  [D. Leg. 1533](https://busquedas.elperuano.pe/dispositivo/NL/2049959-3).
+- **Ejecución Penal.** Nine changes wait for the adaptation of its regulation,
+  D. S. 015-2003-JUS.
+- **Procesal Civil.** D. Leg. 1070 changed the rules on conciliation by
+  district. The archive uses August 27, 2008, the date of Lima, Trujillo,
+  Arequipa and Cono Norte, and queries say so. The other districts follow
+  official calendars that the archive does not hold.
+  [D. Leg. 1070, First Final Provision](https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01070.pdf).
+- **Computed dates.** Two laws that amend the Código Procesal Civil give a
+  number of days and no date. The archive counted them: Ley 30293 starts on
+  February 10, 2015, except its change to article 167, which starts on June
+  19, 2015. Ley 30201 starts on August 1, 2014.
+  [Ley 30293](https://busquedas.elperuano.pe/dispositivo/NL/1182576-2),
+  [Ley 30201](https://busquedas.elperuano.pe/dispositivo/NL/1088754-2).
+
+SPIJ omitted text or printed it wrong in the Código Procesal Civil. The catalog
+corrects it from the gazette:
+
+- Ley 27524 rewrote two closing paragraphs of article 122, and D. Leg. 1384 the
+  opening of article 827. SPIJ records neither.
+- The ruling that struck numeral 1 of article 648 is 006-96-AI/TC. SPIJ prints
+  006-97.
+  [Ruling 006-96-AI/TC](https://tc.gob.pe/jurisprudencia/1997/00006-1996-AI.html).
+- Articles 519 to 532 have their first text from the gazette, because SPIJ keeps
+  only the text of Ley 27117.
 
 ## Routine work
 

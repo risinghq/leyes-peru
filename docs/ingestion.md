@@ -80,7 +80,7 @@ entry that says the commencement date cannot be calculated.
 ## Resolve a review entry
 
 Read the entry in `revision/<law>.tsv` and find the amending law. Only an entry
-in the state `por revisar` needs a decision. There are four outcomes:
+in the state `por revisar` needs a decision. There are five outcomes:
 
 - **The annotation needs a decision.** Add a resolution to
   `revision/<law>.json`, as in
@@ -97,9 +97,19 @@ in the state `por revisar` needs a decision. There are four outcomes:
   | `por-reglamentar` | Leaves the change out until the act that starts it is published                            |
   | `sin-efecto`      | Leaves the change out, because it never altered a dated text                               |
 
+  An annotation that only mentions a ruling accepts `cerrar`, `suprimir` and
+  `sin-efecto`. There, `cerrar` takes a list in `parrafos`.
+
 - **The date is known but SPIJ does not print it.** Add `vigencia` to the act.
   If only some articles start on that day, list them in `vigencia.unidades`. The
-  others keep the ordinary date of the act.
+  others keep the ordinary date of the act. If the act gives a second date to
+  other articles, add that clause to `vigencia.aparte` with its own `unidades`.
+  If the date applies only in some districts, name them in `territorio` and
+  explain the others in `resto`.
+- **SPIJ omits a change that the gazette prints.** Add a correction to the law
+  in [`catalogo/instrumentos.json`](../catalogo/instrumentos.json). Its `leer`
+  repeats the line, then adds the missing annotation and the new text after
+  `\n`. Give the gazette as `fuente`.
 - **A repealed article still applies in some judicial districts.** Add it to
   [`catalogo/ultractividad.json`](../catalogo/ultractividad.json) with the
   clause that keeps it and the law whose calendar replaces it.

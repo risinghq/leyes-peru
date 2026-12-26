@@ -67,6 +67,13 @@ that defers it, the source of the date and the rule used to reach it. A query
 for a day between publication and commencement shows the text still in force and
 prints a notice.
 
+One act can have several dates. `unidades` limits a date to the articles that
+its clause names, and `aparte` holds the clauses that give other articles
+another date. A date for a named article prevails over the one that SPIJ prints.
+
+When an act starts by district, `territorio` names the places where the date
+applies and `resto` says what happens elsewhere. Queries print both.
+
 For the codes, the reader applies the commencement clause that SPIJ quotes when
 it gives a date or a number of days. When it gives neither, the archive counts
 from the day after publication and queues the change for review.
