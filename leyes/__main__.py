@@ -6,6 +6,7 @@ from leyes import (
     cobertura,
     compilacion,
     constitucion,
+    contraste,
     ediciones,
     historia,
     informes,
@@ -78,10 +79,10 @@ def norma(args):
         yield from listar_compilaciones(args.buscar)
         return
 
-    registro = normas.compilada(args.identificador)
+    registro = contraste.compilada(args.identificador)
     origen = registro["source"]
     yield f'{registro["title"]} · {origen["text_cutoff_date"]} · {origen["url"]}'
-    texto = normas.texto_compilado(args.identificador)
+    texto = contraste.texto_compilado(args.identificador)
     if args.buscar is None:
         yield texto.removesuffix("\n")
     else:
@@ -89,9 +90,9 @@ def norma(args):
 
 
 def listar_compilaciones(consulta):
-    catalogo = normas.compilaciones()
+    catalogo = contraste.compilaciones()
     if consulta is not None:
-        return filas(coincidencias(consulta, ((clave, normas.texto_compilado(clave)) for clave in catalogo)))
+        return filas(coincidencias(consulta, ((clave, contraste.texto_compilado(clave)) for clave in catalogo)))
     return filas(
         (clave, registro["title"], registro["source"]["text_cutoff_date"]) for clave, registro in catalogo.items()
     )

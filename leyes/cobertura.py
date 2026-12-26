@@ -1,6 +1,17 @@
 from collections import Counter
 
-from leyes import compilacion, expedientes, hojas, inventario, normas, proyectos, reformas, spij, votaciones
+from leyes import (
+    compilacion,
+    contraste,
+    expedientes,
+    hojas,
+    inventario,
+    normas,
+    proyectos,
+    reformas,
+    spij,
+    votaciones,
+)
 from leyes.compilacion import CONSTITUCION
 
 SIN_CONGRESO = "1992, sin Congreso"
@@ -35,12 +46,17 @@ def proporcion(parte, total):
 def concordancia(clave):
     if clave == CONSTITUCION:
         return "véase «check»"
-    iguales, distintos = normas.acuerdo(clave)
+    iguales, distintos = contraste.acuerdo(clave)
     return proporcion(iguales, iguales + len(distintos))
 
 
+def diferencias_por_decidir(clave):
+    return 0 if clave == CONSTITUCION else contraste.por_decidir(clave)
+
+
 def instrumentos():
-    yield "norma", "estado", "desde", "articulos", "unidades", "versiones", "actos", *normas.ESTADOS_DE_REVISION, "coincidencia"
+    medidas = ("articulos", "unidades", "versiones", "actos")
+    yield "norma", "estado", "desde", *medidas, *normas.ESTADOS_DE_REVISION, "coincidencia", contraste.POR_DECIDIR
     for clave, registro in compilacion.instrumentos().items():
         norma = compilacion.lectura(clave)
         numerados = {str(numero) for numero in range(1, registro["articulos"] + 1)}
@@ -55,6 +71,7 @@ def instrumentos():
             len(actos_de(clave)),
             *normas.cuenta_de_revision(clave),
             concordancia(clave),
+            diferencias_por_decidir(clave),
         )
 
 

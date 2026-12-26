@@ -19,8 +19,10 @@ CITA_DE_NORMA = re.compile(
     r"PROYECTO|Convenio|Convención|RTF|Sentencia|Pleno|Anexo|Reglamento)[^a-z]*\b.*(?:N\s*[°º.]|\d)"
 )
 
-MARCA = r"\((?:\*+|\d{1,2})\)"
+MARCA = r"\((?:\*+|\s?\d{1,2})\)"
 MARCAS_FINALES = re.compile(rf"\s*((?:{MARCA}\s*\.?\s*)+)$")
+# El SPIJ también intercala su llamada junto a la palabra que comenta: no es texto de la ley.
+LLAMADA_INTERCALADA = re.compile(r"\s*\(\*+\)")
 ANOTACION = re.compile(rf"^\s*({MARCA})\s*(\S.*)$", re.DOTALL)
 NOTA = re.compile(
     r"^(De conformidad|De acuerdo|Para efectos|Confrontar|Mediante|Por medio|Hacer Click|NOTA|La referencia|Ver|"
@@ -46,6 +48,7 @@ REUBICACION_EN_DESTINO = re.compile(
     re.IGNORECASE,
 )
 INCONSTITUCIONAL = re.compile(r"((?:Ley|Decreto Legislativo)\s*N?\s*[°º]?\s*\d+)\s+fue\s+DECLARAD[OA]\s+INCONSTITUCIONAL")
+FALLO_EN_UNA_MENCION = re.compile(r"\binconstitucional", re.IGNORECASE)
 ANUNCIA_TEXTO = re.compile(
     r"(:|siguiente|siguientes|siguiente texto|siguiente manera|siguientes términos|términos siguientes)\s*\.?\s*$",
     re.IGNORECASE,
@@ -56,7 +59,9 @@ ARTICULO_COMPLETO = re.compile(r"quedando redactado el artículo", re.IGNORECASE
 NUMERAL_COMPLETO = re.compile(r"quedando redactado el numeral", re.IGNORECASE)
 NUMERAL_CON_CITA = re.compile(r'^\d+\.\s+["“«]\s*Art[íi]culo\b', re.IGNORECASE)
 
-ACLARACION_EDITORIAL = re.compile(r"\s*\(\*\)\s*NOTA SPIJ,?")
+ACLARACION_EN_NORMA = re.compile(r"\s*\(\*\)\s*NOTA SPIJ")
+"""La coma que sigue a la marca es de la norma. En una anotación es de la marca."""
+ACLARACION_EN_ANOTACION = re.compile(rf"{ACLARACION_EN_NORMA.pattern},?")
 MARCADOR_DE_ENLACE = re.compile(r"\$\{MP_\d+_\d+\}\$")
 RECTIFICACION = re.compile(
     r"\s*\(\*\)\s*(RECTIFICADO POR FE DE ERRATAS)\b(?:\s*[.:]?\s*(?=$|\(\*)|(?=\s*[\w,]))", re.IGNORECASE
@@ -150,7 +155,7 @@ def separar_marcas(texto):
     hallazgo = MARCAS_FINALES.search(texto)
     if hallazgo is None:
         return texto, ()
-    return texto[: hallazgo.start()].rstrip(), tuple(re.findall(MARCA, hallazgo[1]))
+    return texto[: hallazgo.start()].rstrip(), tuple(marca.replace(" ", "") for marca in re.findall(MARCA, hallazgo[1]))
 
 
 def separar_comillas(texto):

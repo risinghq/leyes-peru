@@ -1,0 +1,132 @@
+[
+  {
+    "unidad": "173",
+    "empieza": "Pendiente la condición",
+    "clase": "variante",
+    "detalle": "El corpus dice «adquiriente» y la referencia «adquirente»."
+  },
+  {
+    "unidad": "197",
+    "empieza": "La declaración de ineficacia",
+    "clase": "variante",
+    "detalle": "El corpus dice «subadquirientes» y la referencia «subadquirentes»."
+  },
+  {
+    "unidad": "337",
+    "empieza": "La injuria grave son apreciadas",
+    "clase": "otra versión",
+    "detalle": "La referencia trae el texto anterior a la sentencia 18-96-I/TC, que retira la sevicia y la conducta deshonrosa. El corpus conserva las palabras que la sentencia deja, sin corregir su concordancia.",
+    "fuentes": ["https://www.tc.gob.pe/jurisprudencia/1997/00018-1996-AI.html"]
+  },
+  {
+    "unidad": "557",
+    "empieza": "El menor que ha cumplido",
+    "clase": "variante",
+    "detalle": "La referencia imprime la sumilla sin texto. El corpus conserva el original: el Decreto Ley 26102 anunció un cambio, pero no publicó el texto nuevo."
+  },
+  {
+    "unidad": "658",
+    "empieza": "El consejo de familia",
+    "clase": "errata sin publicación",
+    "detalle": "El corpus dice «los mismo casos» y la referencia «los mismos casos». La copia de 1984 disponible solo trae el decreto."
+  },
+  {
+    "unidad": "665",
+    "empieza": "La acción reinvicatoria",
+    "clase": "errata sin publicación",
+    "detalle": "El corpus dice «reinvicatoria» y la referencia «reivindicatoria». La copia de 1984 disponible solo trae el decreto."
+  },
+  {
+    "unidad": "665",
+    "empieza": "Si se trata de",
+    "clase": "errata sin publicación",
+    "detalle": "El corpus dice «reinvidicar» y la referencia «reivindicar». La copia de 1984 disponible solo trae el decreto."
+  },
+  {
+    "unidad": "696",
+    "empieza": "3. Que el notario",
+    "clase": "errata de la referencia",
+    "detalle": "La referencia omite «de medios», que la Ley 31338 sí publica.",
+    "fuentes": ["https://busquedas.elperuano.pe/dispositivo/NL/1980772-2"]
+  },
+  {
+    "unidad": "718",
+    "empieza": "Si antes de regresar",
+    "clase": "variante",
+    "detalle": "El corpus dice «capitán de la nave» y la referencia «capitán del buque». Ambas ediciones citan una fe de erratas, que la referencia fecha el 7 de setiembre de 1984. No hay copia de ese aviso para decidir entre las dos."
+  },
+  {
+    "unidad": "850",
+    "empieza": "El juez puede ordenar",
+    "clase": "errata sin publicación",
+    "detalle": "El corpus dice «del vencimientos» y la referencia «del vencimiento». La copia de 1984 disponible solo trae el decreto."
+  },
+  {
+    "unidad": "886",
+    "empieza": "6.- Los derechos",
+    "clase": "otra versión",
+    "detalle": "La referencia trae el texto que rige desde el 3 de marzo de 2025. El contraste es al 23 de enero de 2025.",
+    "fuentes": ["https://busquedas.elperuano.pe/dispositivo/NL/2364343-1"]
+  },
+  {
+    "unidad": "970",
+    "empieza": "Las cuotas de los",
+    "clase": "variante",
+    "detalle": "El corpus dice «propietarios» y la referencia «copropietarios». La copia de 1984 disponible solo trae el decreto y no permite decidir."
+  },
+  {
+    "unidad": "999",
+    "empieza": "El usufructo puede",
+    "clase": "errata sin publicación",
+    "detalle": "El corpus dice «los artículo» y la referencia «los artículos». La copia de 1984 disponible solo trae el decreto."
+  },
+  {
+    "unidad": "libro-v-seccion-cuarta-titulo-i-capitulo-tercero",
+    "empieza": "Prenda sobre Créditos",
+    "clase": "variante",
+    "detalle": "La referencia omite el epígrafe porque la Ley 28677 derogó los artículos 1055 a 1090."
+  },
+  {
+    "unidad": "libro-v-seccion-cuarta-titulo-i-capitulo-cuarto",
+    "empieza": "Extinción de la Prenda",
+    "clase": "variante",
+    "detalle": "La referencia omite el epígrafe porque la Ley 28677 derogó los artículos 1055 a 1090."
+  },
+  {
+    "unidad": "1196",
+    "empieza": "Los actos mediante",
+    "clase": "errata sin publicación",
+    "detalle": "El corpus dice «interrrumpe» y la referencia «interrumpe». La copia de 1984 disponible solo trae el decreto."
+  },
+  {
+    "unidad": "1268",
+    "empieza": "Queda exento",
+    "clase": "errata de la referencia",
+    "detalle": "La referencia omite «contra» antes de «el verdadero deudor»."
+  },
+  {
+    "unidad": "1749",
+    "empieza": "Si los herederos del",
+    "clase": "errata sin publicación",
+    "detalle": "El corpus dice «reinvindicatoria» y la referencia «reivindicatoria». La copia de 1984 disponible solo trae el decreto."
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "inexigibilidad de colacionar el seguro",
+    "clase": "errata sin publicación",
+    "detalle": "Sumilla del artículo 838. El corpus dice «lnexigibilidad», con ele. La copia de 1984 disponible solo trae el decreto."
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "con excepcion de los casos de adjudicacion",
+    "clase": "otra versión",
+    "detalle": "Artículo 1130. La referencia trae el texto que rige desde el 3 de marzo de 2025. El contraste es al 23 de enero de 2025.",
+    "fuentes": ["https://busquedas.elperuano.pe/dispositivo/NL/2364343-1"]
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "del deudor a uno de los acreedores solidarios",
+    "clase": "errata sin publicación",
+    "detalle": "Sumilla del artículo 1185. El corpus dice «solidaridarios». La copia de 1984 disponible solo trae el decreto."
+  }
+]

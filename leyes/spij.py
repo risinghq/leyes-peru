@@ -1,5 +1,6 @@
 import re
 from dataclasses import dataclass, field, replace
+from datetime import date
 from itertools import pairwise
 
 from leyes import gramatica as g
@@ -133,6 +134,7 @@ class Lector:
         self.espera = None
         self.anuncio = None
         self.bloque_incorporado = None
+        self.apartados = []
 
         self.ruta = {}
         self.seccion = None
@@ -414,6 +416,8 @@ class Lector:
             cita = self.citas.pop()
             if cita.acto is not None and cita.ambito != "unidad":
                 self.pendiente(linea, "comillas sin cierre en el texto incorporado", cita.acto.id)
+        if self.apartados:
+            self.reponer()
         self.descartar_sin_fecha(linea)
         self.revisar_origen()
 
@@ -489,7 +493,7 @@ class Lector:
         if self.actual is None:
             return
         texto, marcas = g.separar_marcas(self.separar_rectificacion(numero, crudo))
-        cuerpo, abre, cierra = g.separar_comillas(texto)
+        cuerpo, abre, cierra = g.separar_comillas(g.LLAMADA_INTERCALADA.sub("", texto))
         if inicio:
             cuerpo = g.ARTICULO.sub("", cuerpo)
 
@@ -522,13 +526,14 @@ class Lector:
             self.actual.parrafos[-1].marcas += marcas
         if cierra and self.citas:
             self.citas.pop()
+            self.reponer()
 
     def separar_rectificacion(self, numero, texto):
         hallazgo = g.RECTIFICACION.search(texto)
         if hallazgo:
             self.actual.notas.append(Nota(numero, hallazgo[1], None))
         texto = g.MARCADOR_DE_ENLACE.sub("", texto)
-        return g.ACLARACION_EDITORIAL.sub("", g.RECTIFICACION.sub("", texto)).strip()
+        return g.ACLARACION_EN_NORMA.sub("", g.RECTIFICACION.sub("", texto)).strip()
 
     def empezar_sustitucion(self, cuerpo, abre):
         espera, self.espera = self.espera, None
@@ -558,7 +563,7 @@ class Lector:
 
     def leer_anotacion(self, numero, marca, texto):
         self.anotaciones += 1
-        texto = g.ACLARACION_EDITORIAL.sub("", texto)
+        texto = g.ACLARACION_EN_ANOTACION.sub("", texto)
         acto = g.leer_acto(texto, self.vigencias)
         fallo = g.INCONSTITUCIONAL.search(texto)
         cambio = g.CAMBIO.match(texto)
@@ -591,16 +596,45 @@ class Lector:
                 self.fechar_reubicacion(numero, acto)
             resolucion = self.resoluciones.pop((self.actual.id, texto), None)
             if resolucion:
-                if resolucion["accion"] != "sin-efecto":
-                    raise ValueError(f"acción inválida para una mención: {resolucion['unidad']}")
-                self.pendiente(numero, resolucion["motivo"], texto, SIN_EFECTO)
+                self.resolver_mencion(resolucion, numero, texto, acto)
                 return
+        if g.FALLO_EN_UNA_MENCION.search(texto):
+            self.pendiente(numero, "sentencia que declara inconstitucional un texto que la anotación no delimita", texto)
+            return
         if acto and g.ANUNCIA_TEXTO.search(texto):
             self.anuncio = Espera(acto, "unidad", marca, texto, numero, True)
         if not g.NOTA.match(texto):
             self.pendiente(numero, "anotación sin forma reconocida", texto)
         elif g.CAMBIO_ANUNCIADO.search(texto):
             self.pendiente(numero, "modificación anunciada sin su texto", texto)
+
+    def resolver_mencion(self, resolucion, numero, texto, acto):
+        if resolucion["accion"] == "sin-efecto":
+            self.pendiente(numero, resolucion["motivo"], texto, SIN_EFECTO)
+            return
+        if resolucion["accion"] != "suprimir":
+            raise ValueError(f"acción inválida para una mención: {resolucion['unidad']}")
+
+        fallo = self.acto_registrado(resolucion["acto"]) if "acto" in resolucion else acto
+        self.cambios.append(Cambio(self.actual.id, numero, "inconstitucional", fallo, texto))
+        self.suprimir(resolucion, fallo)
+
+    def acto_registrado(self, clave):
+        publicacion = date.fromisoformat(self.actos[clave]["publicacion"])
+        return g.Acto(clave, publicacion, self.vigencias.get(clave) or g.vigencia_ordinaria(publicacion))
+
+    def suprimir(self, resolucion, fallo):
+        """Quita del párrafo las expresiones que una sentencia declaró inconstitucionales."""
+        anterior = self.parrafo_vigente(resolucion, resolucion["parrafo"])
+        texto = anterior.texto
+        for expresion in resolucion["expresiones"]:
+            if texto.count(expresion) != 1:
+                raise ValueError(f"la expresión no figura una sola vez: {resolucion['unidad']}, {expresion}")
+            texto = texto.replace(expresion, "")
+
+        posterior = replace(anterior, texto=texto, desde=fallo.desde, acto=fallo.id)
+        anterior.hasta, anterior.acto_fin = fallo.desde, fallo.id
+        self.actual.parrafos.insert(self.actual.parrafos.index(anterior) + 1, posterior)
 
     def fechar_reubicacion(self, linea, acto):
         dia = acto.desde
@@ -631,10 +665,10 @@ class Lector:
 
         if not acto.fechado and g.VIGENCIA_POR_DECRETO.search(texto):
             espera = Espera(acto, "vigencia-pendiente", marca, texto, numero, False)
+            self.cambios.append(Cambio(self.actual.id, numero, verbo, acto))
             if incorpora and ambito == "unidad" and not anuncia:
                 self.aplazar_incorporacion(espera)
                 self.pendiente(numero, "vigencia pendiente de la publicación del reglamento", texto, POR_REGLAMENTAR)
-                self.cambios.append(Cambio(self.actual.id, numero, verbo, acto))
             else:
                 self.pendiente(numero, "vigencia pendiente de la publicación del decreto supremo", texto, POR_REGLAMENTAR)
                 self.espera = espera
@@ -696,17 +730,36 @@ class Lector:
         if resolucion["accion"] in ESTADO_DE_LA_ACCION:
             self.dejar_sin_aplicar(resolucion, espera)
             return
+        if resolucion["accion"] == "suprimir":
+            self.suprimir(resolucion, espera.acto)
+            return
         if resolucion["accion"] not in {"cerrar", "sustituir"}:
             raise ValueError(f"acción de revisión desconocida: {resolucion['accion']}")
 
         prefijos = resolucion["parrafos"] if resolucion["accion"] == "sustituir" else [resolucion["parrafo"]]
         for prefijo in prefijos:
-            cerrados = [p for p in self.vivos() if p.texto.startswith(prefijo)]
-            if len(cerrados) != 1:
-                raise ValueError(f"la resolución no señala un único párrafo vigente: {resolucion['unidad']}, {prefijo}")
-            cerrados[0].hasta, cerrados[0].acto_fin = espera.acto.desde, espera.acto.id
+            cerrado = self.parrafo_vigente(resolucion, prefijo)
+            cerrado.hasta, cerrado.acto_fin = espera.acto.desde, espera.acto.id
         if resolucion["accion"] == "sustituir":
+            self.apartar(cerrado)
             self.espera = replace(espera, sustituye=False)
+
+    def apartar(self, sustituido):
+        """El texto vigente que sigue al sustituido va después del texto nuevo, que la captura imprime más abajo."""
+        parrafos = self.actual.parrafos
+        posteriores = parrafos[parrafos.index(sustituido) + 1:]
+        self.apartados = [p for p in posteriores if p.hasta is None]
+        self.actual.parrafos = [p for p in parrafos if not any(p is apartado for apartado in self.apartados)]
+
+    def reponer(self):
+        self.actual.parrafos.extend(self.apartados)
+        self.apartados = []
+
+    def parrafo_vigente(self, resolucion, prefijo):
+        hallados = [p for p in self.vivos() if p.texto.startswith(prefijo)]
+        if len(hallados) != 1:
+            raise ValueError(f"la resolución no señala un único párrafo vigente: {resolucion['unidad']}, {prefijo}")
+        return hallados[0]
 
     def dejar_sin_aplicar(self, resolucion, espera):
         self.pendientes[:] = [

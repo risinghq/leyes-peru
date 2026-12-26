@@ -1,6 +1,7 @@
 from leyes import (
     congresistas,
     constitucion,
+    contraste,
     cotejo,
     ediciones,
     expedientes,
@@ -19,7 +20,7 @@ def del_texto():
     yield f"Fuentes archivadas con su sha256. Capturas: {fuentes.revisar()}."
     for clave, articulos in ediciones.revisar():
         yield f"Edición {clave}. Artículos: {articulos}."
-    yield f"Compilaciones fundacionales. Normas: {normas.revisar_compilaciones()}."
+    yield f"Compilaciones fundacionales. Normas: {contraste.revisar_compilaciones()}."
 
     unidades, versiones = constitucion.revisar()
     yield f"Constitución reproducida desde la captura. Unidades: {unidades}. Versiones: {versiones}."
@@ -34,6 +35,12 @@ def del_cotejo():
         iguales, total = (sum(columna) for columna in zip(*pares))
         yield f"Cotejo de la Constitución, {grupo}. Coinciden: {iguales} de {total}."
     yield f"Diferencias del cotejo registradas: {registradas}. De metadatos: {len(cotejo.metadatos())}."
+    for clave in normas.codigos():
+        distintos, ausentes = len(contraste.acuerdo(clave)[1]), len(contraste.ausentes(clave))
+        yield (
+            f"Contraste de {clave}. Párrafos distintos: {distintos}. Tramos solo en la referencia: {ausentes}. "
+            f"Por decidir: {contraste.por_decidir(clave)}."
+        )
 
 
 def del_procedimiento():

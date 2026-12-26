@@ -498,6 +498,62 @@ class CodigosTest(unittest.TestCase):
                 self.assertNotIn("pena privativa", vigente.stdout)
                 self.assertIn("vigencia pendiente\tley-32329\thttps://busquedas.elperuano.pe/dispositivo/NL/2398238-3", historial.stdout)
 
+    def test_la_modificacion_condicionada_conserva_el_texto_vigente(self):
+        for articulo in ("296-A", "299"):
+            with self.subTest(articulo=articulo):
+                norma = ("--norma", "pe-codigo-penal-dl-635")
+                vigente = consulta("ver", articulo, *norma)
+                historial = consulta("historial", articulo, *norma)
+
+                self.assertIn("por reglamentar", vigente.stderr)
+                self.assertNotIn("ley-32195", historial.stdout)
+
+        expediente = consulta("expediente", "ley-32195")
+        self.assertIn("pe-codigo-penal-dl-635 · 296-A, 299", expediente.stdout)
+
+    def test_la_coma_que_sigue_a_una_aclaracion_editorial_es_de_la_ley(self):
+        resultado = consulta("ver", "303", "--norma", "pe-codigo-procesal-penal-dl-957")
+
+        self.assertIn("contracatuela, cuando corresponde, será", resultado.stdout)
+
+    def test_solo_el_codigo_en_revision_lleva_el_aviso_de_texto_sin_verificar(self):
+        for norma, avisa in (("pe-codigo-penal-dl-635", False), ("pe-codigo-procesal-penal-dl-957", True)):
+            with self.subTest(norma=norma):
+                resultado = consulta("ver", "1", "--norma", norma)
+
+                self.assertEqual(resultado.returncode, 0, resultado.stderr)
+                self.assertEqual("no verificado" in resultado.stderr, avisa)
+
+    def test_una_sentencia_retira_solo_las_palabras_inconstitucionales(self):
+        for norma, articulo, fecha, contiene, omite in (
+            ("pe-codigo-penal-dl-635", "20", "2026-01-23", "con excepción de los adolescentes", "2. El menor de dieciocho años.\n"),
+            ("pe-codigo-penal-dl-635", "20", "2026-01-24", "2. El menor de dieciocho años.\n", "adolescentes"),
+            ("pe-codigo-penal-dl-635", "22", "2026-01-23", "entre dieciséis y menos de veintiún", "cuando el agente tenga menos"),
+            ("pe-codigo-penal-dl-635", "22", "2026-01-24", "cuando el agente tenga menos de veintiún", "entre dieciséis"),
+            ("pe-codigo-civil-dl-295", "337", "1996-01-01", "La sevicia, la injuria grave y", "La injuria grave son"),
+            ("pe-codigo-civil-dl-295", "337", "2000-01-01", "La injuria grave son apreciadas", "La sevicia, la injuria"),
+        ):
+            with self.subTest(articulo=articulo, fecha=fecha):
+                resultado = consulta("ver", articulo, "--norma", norma, "--fecha", fecha)
+
+                self.assertEqual(resultado.returncode, 0, resultado.stderr)
+                self.assertIn(contiene, resultado.stdout)
+                self.assertNotIn(omite, resultado.stdout)
+
+    def test_la_sustitucion_parcial_deja_despues_lo_que_no_cambia(self):
+        resultado = consulta("ver", "20", "--norma", "pe-codigo-penal-dl-635", "--fecha", "2026-12-25")
+
+        sustituido = resultado.stdout.index("b) Necesidad racional del medio")
+        conservado = resultado.stdout.index("c) Falta de provocación suficiente")
+        siguiente = resultado.stdout.index("4. El que, ante un peligro actual")
+        self.assertLess(sustituido, conservado)
+        self.assertLess(conservado, siguiente)
+
+    def test_el_numeral_que_la_captura_omite_se_recupera_de_la_publicacion(self):
+        resultado = consulta("ver", "129-F", "--norma", "pe-codigo-penal-dl-635", "--fecha", "2026-12-25")
+
+        self.assertIn("5. La víctima tenga discapacidad, sea adulta mayor", resultado.stdout)
+
     def test_la_reubicacion_conserva_el_texto_bajo_el_numero_anterior(self):
         norma = ("--norma", "pe-codigo-penal-dl-635")
         anterior = consulta("ver", "153-A", "--fecha", "2021-03-30", *norma)
@@ -580,16 +636,43 @@ class OpcionesTest(unittest.TestCase):
                 self.assertNotEqual(consulta(*argumentos).returncode, 0)
 
 
-class EstadoTest(ConCopia):
-    def test_un_codigo_verificado_no_lleva_el_aviso_de_texto_sin_verificar(self):
+class ContrasteTest(ConCopia):
+    DECISIONES = "catalogo/contrastes/pe-codigo-penal-dl-635.json"
+
+    def test_un_codigo_verificado_no_admite_diferencias_por_decidir(self):
+        decisiones = self.leer(self.DECISIONES)
+        for lado, omitida in (("párrafo", decisiones[0]), ("referencia", decisiones[-1])):
+            with self.subTest(lado=lado):
+                self.escribir(self.DECISIONES, [decision for decision in decisiones if decision != omitida])
+                consulta("construir", raiz=self.copia)
+
+                resultado = consulta("check", raiz=self.copia)
+
+                self.assertNotEqual(resultado.returncode, 0)
+                self.assertIn("conserva diferencias por decidir", resultado.stderr)
+
+    def test_lo_que_falta_en_el_corpus_aparece_desde_la_referencia(self):
         instrumentos = self.leer("catalogo/instrumentos.json")
-        instrumentos["pe-codigo-penal-dl-635"]["estado"] = "verificado"
+        for captura in instrumentos["pe-codigo-penal-dl-635"]["capturas"]:
+            captura["correcciones"] = [
+                correccion for correccion in captura.get("correcciones", ()) if "5. La víctima tenga discapacidad" not in correccion["leer"]
+            ]
         self.escribir("catalogo/instrumentos.json", instrumentos)
 
-        resultado = consulta("ver", "1", "--norma", "pe-codigo-penal-dl-635", raiz=self.copia)
+        consulta("construir", raiz=self.copia)
 
-        self.assertEqual(resultado.returncode, 0, resultado.stderr)
-        self.assertNotIn("no verificado", resultado.stdout + resultado.stderr)
+        cola = (self.copia / "revision/pe-codigo-penal-dl-635-contraste.tsv").read_text(encoding="utf-8")
+        self.assertIn("referencia\tpor decidir\t\t5 la victima tenga discapacidad sea adulta mayor", cola)
+
+    def test_una_decision_sin_su_diferencia_se_rechaza(self):
+        decisiones = self.leer(self.DECISIONES)
+        decisiones[0]["empieza"] = "Texto que el código no contiene"
+        self.escribir(self.DECISIONES, decisiones)
+
+        resultado = consulta("check", raiz=self.copia)
+
+        self.assertNotEqual(resultado.returncode, 0)
+        self.assertIn("la decisión no corresponde a una sola diferencia", resultado.stderr)
 
 
 class VotosTest(ConCopia):
