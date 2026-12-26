@@ -24,8 +24,8 @@ python -m leyes check
 | 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
 | 3. Four laws, text         | Annotations without a decision                           | 15 open        | Open   |
 | 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 57 of 57       | Closed |
-| 3. Four laws, procedure    | Amending laws with a bill and a dated approval           | 277 of 302     | Open   |
-| 3. Four laws, procedure    | Amending laws with a tally as numbers                    | 126 of 302     | Open   |
+| 3. Four laws, procedure    | Amending laws with a bill and a dated approval           | 280 of 302     | Open   |
+| 3. Four laws, procedure    | Amending laws with a tally as numbers                    | 200 of 302     | Open   |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 8 of 12        | Open   |
 | 5. National inventory      | Laws verified                                            | 1 of 157       | Open   |
 | 5. National inventory      | Laws with dated text                                     | 5 of 157       | Open   |
@@ -265,7 +265,7 @@ districts, then rerun `mise run check` and the coverage report.
 
 ### Congressional links and coverage
 
-Of the 302 amending laws, 278 have a bill, 277 a dated approval and 126 a tally.
+Of the 302 amending laws, 280 have a bill and a dated approval, and 200 a tally.
 [`catalogo/expedientes.json`](../catalogo/expedientes.json) holds the facts, the
 sources and the doubts of each law. This plan does not repeat them.
 `python -m leyes expediente ley-<number>` prints one law. The coverage counts
@@ -273,14 +273,11 @@ links per instrument, so a law that amends two instruments counts twice there.
 
 What is missing:
 
-- **Bills.** Leyes 29274 and 29604 have no record. Another 22 laws, from 1990 to
-  1995, have a recorded gap: no register before 1995 is in the archive.
-- **Approval.** Ley 26832 has a bill and no approval found.
-- **Tallies, 2011-2021.** The Congress server that holds these vote sheets was
-  down on December 26, 2026. Read them when it answers.
-- **Tallies, 2021-2026.** The portal links a vote sheet per step.
-- **Tallies before 2011.** The Diario prints no count for the approvals whose
-  `detalle` says so. They stay without `votos`.
+- **Bills.** 22 laws, from 1990 to 1995, have a recorded gap: no register before
+  1995 is in the archive.
+- **Tallies, 2021-2026.** 54 laws. The portal links a vote sheet per step.
+- **Tallies before 2007.** 26 laws. The Diario prints no count for the approvals
+  whose `detalle` says so. They stay without `votos`.
 - **Lists of names.** None of the 302 laws has a transcribed list.
 
 Take the year and suffix of a bill from the register of its Congress, never from

@@ -150,6 +150,11 @@ suffix. For those, the check compares the year with the date of presentation.
 Nine bills of 2006 contradict their register or are absent from it. `leidos`
 names the PDF of each one, where the number was read.
 
+[`proyectos/leyes-1995-2021.csv`](../proyectos/leyes-1995-2021.csv) holds the
+bill that Congress published as each law of 1995-2021. `leyes/vinculos.py` reads
+it, and the check fails when the record of a law leaves that bill out. The page
+of a docket can have another number than its bill, so the file keeps both.
+
 ## Bills and votes of the amending laws
 
 [`catalogo/expedientes.json`](../catalogo/expedientes.json) links each law that

@@ -163,19 +163,44 @@ import the page of that same bill, and the page of another bill adds to the
 joined bills. For a new law, the main bill is the one with the most steps, so
 import the pages of all its bills together.
 
-For a bill in a historical Congress archive, write one `ley-NNNNN.json` per law,
-with the bills, the official `fuente` and the dated steps, as
-[`catalogo/expedientes.json`](../catalogo/expedientes.json) holds them. A step
-can link its own `fuente`, such as the Diario de los Debates or a voting report.
+For a law of 1995-2021, capture its docket from the historical archive:
+
+```sh
+python herramientas/capturar-archivo.py capturas/registros ley-30924
+```
+
+[`proyectos/leyes-1995-2021.csv`](../proyectos/leyes-1995-2021.csv) holds the
+bill that Congress published as each law, and the command finds the docket
+there. If the file has no docket for the law, or has several, pass the page with
+`--expediente URL`. The command needs `poppler-utils`. It saves the vote sheets
+as images, the debates as text and a draft `ley-30924.json`. If the server
+fails, repeat the command: it downloads only what is missing.
+
+Complete the draft by eye. It has the format of
+[`catalogo/expedientes.json`](../catalogo/expedientes.json):
+
+- A bill number that ends in `??` has no official suffix in the register. Read
+  it on the first page of the bill.
+- Add one step per vote, with the sheet and its page as `fuente`. `votos` is the
+  result printed on the sheet. It leaves out the votes stated aloud afterwards.
+- A rejected motion has no `votos`. Its count goes in `detalle`.
+- A sheet can cover several bills. Check that it names the bill of this law, and
+  whether the Pleno or the Comisión Permanente voted.
+
 Then add the folder to the catalog and read the result:
 
 ```sh
 python herramientas/incorporar-expedientes.py capturas/registros
-python -m leyes expediente ley-31333
+python -m leyes expediente ley-30924
 ```
 
 The command replaces the record of a law that already has one. It writes nothing
-when a record breaks a rule of `python -m leyes check`.
+when a record breaks a rule of `python -m leyes check`. One of those rules
+requires each law to include the bill that Congress published as that law, as
+its main bill or as a joined one.
+
+`python herramientas/importar-vinculos.py` downloads the list of published bills
+again. The list is closed: the archive ends in 2021.
 
 When the historical indexes do not identify a bill, omit `proyecto` and record
 `brecha.detalle` with the search result and `brecha.fuentes` with the official

@@ -85,6 +85,7 @@
     "1995": {
       "vista": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso",
       "pagina": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/",
+      "expedientes": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital",
       "camaras": {
         "C": {
           "archivo": "proyectos/registro-1995.csv",
@@ -96,6 +97,7 @@
     "2000": {
       "vista": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso",
       "pagina": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso/",
+      "expedientes": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2000.nsf/ProyectosExpDigital",
       "camaras": {
         "C": {
           "archivo": "proyectos/registro-2000.csv",
@@ -107,6 +109,7 @@
     "2001": {
       "vista": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso",
       "pagina": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/",
+      "expedientes": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital",
       "camaras": {
         "C": {
           "archivo": "proyectos/registro-2001.csv",
@@ -118,6 +121,7 @@
     "2006": {
       "vista": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa",
       "pagina": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/",
+      "expedientes": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital",
       "leidos": {
         "00311/2006-CR": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/fad2db7d7e8627a3052571f60003eb67/$FILE/00311.PDF",
         "01935/2007-CR": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/5a48e19d33952073052573a80055cafb/$FILE/01935.PDF",
@@ -141,6 +145,7 @@
     "2011": {
       "vista": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso",
       "pagina": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/",
+      "expedientes": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc",
       "camaras": {
         "C": {
           "archivo": "proyectos/registro-2011.csv",
@@ -152,6 +157,7 @@
     "2016": {
       "vista": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso",
       "pagina": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/",
+      "expedientes": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621",
       "camaras": {
         "C": {
           "archivo": "proyectos/registro-2016.csv",

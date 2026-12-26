@@ -10,6 +10,8 @@ A_LA_VEZ = 4
 
 ENTRADA = re.compile(r"<viewentry .*?</viewentry>", re.DOTALL)
 COLUMNA = re.compile(r"<entrydata [^>]*>\s*<(text|datetime)>(.*?)</\1>", re.DOTALL)
+CAMPO = re.compile(r'<entrydata [^>]*name="(\w+)"[^>]*>\s*<text>(.*?)</text>', re.DOTALL)
+PROYECTO = re.compile(r"\d{5}\b")
 TOTAL = re.compile(r'toplevelentries="(\d+)"')
 
 
@@ -37,13 +39,36 @@ def leer_fila(entrada):
     }
 
 
-def descargar(vista):
+def entradas(vista):
     primera = pedir(vista, 1)
     total = int(TOTAL.search(primera)[1])
     with ThreadPoolExecutor(A_LA_VEZ) as grupo:
         resto = list(grupo.map(lambda inicio: pedir(vista, inicio), range(POR_PAGINA + 1, total + 1, POR_PAGINA)))
 
-    filas = [leer_fila(entrada) for pagina in (primera, *resto) for entrada in ENTRADA.findall(pagina)]
-    if len(filas) != total or len({fila["proyecto"] for fila in filas}) != total:
-        raise ValueError(f"la descarga contiene filas duplicadas o faltantes: {vista}")
+    halladas = [entrada for pagina in (primera, *resto) for entrada in ENTRADA.findall(pagina)]
+    # Una vista puede dar más filas que las que anuncia, nunca menos.
+    if len(halladas) < total:
+        raise ValueError(f"la descarga contiene {len(halladas)} filas y la vista anuncia {total}: {vista}")
+    return halladas
+
+
+def descargar(vista):
+    filas = [leer_fila(entrada) for entrada in entradas(vista)]
+    if len({fila["proyecto"] for fila in filas}) != len(filas):
+        raise ValueError(f"la descarga contiene filas duplicadas: {vista}")
     return sorted(filas, key=lambda fila: fila["proyecto"])
+
+
+def leer_vinculo(entrada):
+    """El expediente, su proyecto y su ley, o None si la fila no es de un proyecto publicado como ley."""
+    campos = {nombre: plano(valor) for nombre, valor in CAMPO.findall(entrada)}
+    expediente = PROYECTO.match(campos.get("numexp", ""))
+    # El expediente puede llevar un número errado: el 00692 de 2001 es del proyecto 00629.
+    proyecto = PROYECTO.match(campos.get("num", "")) or expediente
+    # La misma columna guarda resoluciones legislativas, como "006-2016-2017-CR".
+    ley = re.fullmatch(r"\d{5}", campos.get("numley", ""))
+    return (expediente[0], proyecto[0], ley[0]) if expediente and ley else None
+
+
+def descargar_vinculos(vista):
+    return sorted({vinculo for entrada in entradas(vista) if (vinculo := leer_vinculo(entrada))})

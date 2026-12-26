@@ -320,8 +320,8 @@ class ExpedientesTest(ConCopia):
         self.assertEqual(resultado.returncode, 0, resultado.stderr)
         self.assertEqual(self.leer("catalogo/expedientes.json")["ley-32331"], anterior)
 
-    def incorporar(self, registro):
-        (self.directorio / "ley-25291.json").write_text(json.dumps(registro), encoding="utf-8")
+    def incorporar(self, registro, ley="ley-25291"):
+        (self.directorio / f"{ley}.json").write_text(json.dumps(registro), encoding="utf-8")
         return ejecutar(self.copia, "herramientas/incorporar-expedientes.py", str(self.directorio))
 
     def test_incorporar_agrega_un_registro_valido_y_rechaza_uno_sin_conciliar(self):
@@ -345,11 +345,13 @@ class ExpedientesTest(ConCopia):
         fuente = "https://www2.congreso.gob.pe/ley/29282"
         registro = {"proyecto": "00155/2006-CR", "acumulados": [], "fuente": fuente, "seguimientos": [publicada]}
 
-        otro_anio = self.incorporar(registro | {"proyecto": "00155/2008-CR"})
-        omitido = self.incorporar(registro | {"acumulados": ["00030/2006-CR"]})
+        otro_anio = self.incorporar(registro | {"proyecto": "00155/2008-CR"}, "ley-29282")
+        omitido = self.incorporar(registro | {"acumulados": ["00030/2006-CR"]}, "ley-29282")
+        ajeno = self.incorporar(registro | {"proyecto": "00311/2006-CR"}, "ley-29282")
 
         self.assertIn("proyecto distinto del registro 2006: 00155/2008-CR, impreso 00155/2006-CR", otro_anio.stderr)
         self.assertIn("proyecto ausente del registro 2006: 00030/2006-CR", omitido.stderr)
+        self.assertIn("proyecto 00155 del período 2006 ausente del registro de ley-29282", ajeno.stderr)
 
     def test_incorporar_rechaza_un_recuento_que_no_aprueba_o_no_es_el_de_su_detalle(self):
         publicada = {"fecha": "2008-11-27", "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO", "detalle": "Ley 29282"}

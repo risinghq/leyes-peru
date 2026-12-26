@@ -8,6 +8,7 @@ from leyes import (
     normas,
     proyectos,
     reformas,
+    vinculos,
     votaciones,
 )
 
@@ -39,6 +40,7 @@ def del_procedimiento():
     yield f"Reformas constitucionales con proyecto y votación: {reformas.revisar()}."
     for periodo, camara, total in proyectos.revisar_registros():
         yield f"Registro de proyectos {periodo}, {camara}. Expedientes: {total}."
+    yield f"Proyectos publicados como ley, 1995-2021: {vinculos.revisar()}."
     yield f"Reformas constitucionales frustradas: {proyectos.revisar_fichas(votaciones.catalogo())}."
     yield f"Leyes que modifican códigos, con expediente: {expedientes.revisar(expedientes.catalogo())}."
     yield f"Inventario nacional. Normas: {inventario.revisar()}."

@@ -3707,10 +3707,26 @@
     "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B007504430525734F0007DACE",
     "seguimientos": [
       {
-        "fecha": "2007-09-20",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "El resumen oficial del acta registra que el Proyecto 1315 fue aprobado en primera votación y exonerado de segunda votación. El resumen no consigna el resultado numérico. El Diario de los Debates de la sesión matinal del 27/09/2007 (p. 54) dice que el debate del mismo proyecto quedó al voto para la sesión vespertina; la fecha del voto queda sin conciliar entre estos registros: https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/D737E6E87E422A0505257364005DD193/$FILE/PLO-2007-9G.pdf#page=54",
-        "fuente": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B007504430525734F0007DACE"
+        "fecha": "2007-09-27",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 49 votos a favor, 0 en contra y 5 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/cff1d57e5e77a6890525737100790fef/$FILE/AV01315270907.pdf#page=2",
+        "votos": {
+          "favor": 49,
+          "contra": 0,
+          "abstencion": 5
+        }
+      },
+      {
+        "fecha": "2007-09-27",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 48 votos a favor, 0 en contra y 5 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/2c2a29cf1044b4680525737100791f78/$FILE/AVSV01315270907.pdf#page=2",
+        "votos": {
+          "favor": 48,
+          "contra": 0,
+          "abstencion": 5
+        }
       },
       {
         "fecha": "2007-10-18",
@@ -3838,15 +3854,31 @@
     "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_expdig_2006.nsf/D_v07",
     "seguimientos": [
       {
-        "fecha": "2008-10-02",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "Ley 29263",
-        "fuente": "https://www3.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/produccion/produccionlegislativa_2008-2009.pdf#page=18"
+        "fecha": "2008-09-04",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 72 votos a favor, 0 en contra y 4 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/2b2edd95c2bdfed4052574c1005ae63c/$FILE/AV02275040908.pdf#page=2",
+        "votos": {
+          "favor": 72,
+          "contra": 0,
+          "abstencion": 4
+        }
       },
       {
         "fecha": "2008-09-04",
-        "estado": "APROBADO EN EL PLENO",
-        "detalle": "Votación del proyecto en la sesión del Pleno. El informe fecha su aprobación el 4 de septiembre de 2008.",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 57 votos a favor, 10 en contra y 5 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/b8aafd578249fa7d052574c1005b10e3/$FILE/AVSV02275040908.pdf#page=2",
+        "votos": {
+          "favor": 57,
+          "contra": 10,
+          "abstencion": 5
+        }
+      },
+      {
+        "fecha": "2008-10-02",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29263",
         "fuente": "https://www3.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/produccion/produccionlegislativa_2008-2009.pdf#page=18"
       }
     ]
@@ -4837,15 +4869,31 @@
     "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/1a2c115721957e3a05256cdf006c92c0/98427ce8c3405de8052577820054eebe?Click=&OpenDocument=",
     "seguimientos": [
       {
-        "fecha": "2011-08-20",
-        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
-        "detalle": "Ley 29783"
+        "fecha": "2011-05-12",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 54 votos a favor, 0 en contra y 14 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/487cfb237553129c0525789b006d727a/$FILE/AV0420812052011.pdf#page=2",
+        "votos": {
+          "favor": 54,
+          "contra": 0,
+          "abstencion": 14
+        }
       },
       {
         "fecha": "2011-05-12",
-        "estado": "APROBADO EN PRIMERA VOTACIÓN",
-        "detalle": "El Pleno aprobó el proyecto en primera votación y lo dispensó de segunda votación.",
-        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/1a2c115721957e3a05256cdf006c92c0/98427ce8c3405de8052577820054eebe?Click=&OpenDocument="
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 54 votos a favor, 0 en contra y 11 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/05f060bb6dfa26af0525789b006ddf3f/$FILE/AV0420812052011.-.pdf#page=2",
+        "votos": {
+          "favor": 54,
+          "contra": 0,
+          "abstencion": 11
+        }
+      },
+      {
+        "fecha": "2011-08-20",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29783"
       }
     ]
   },

@@ -2,7 +2,7 @@ import re
 from datetime import date
 from urllib.parse import urlsplit
 
-from leyes import compilacion, normas, proyectos
+from leyes import compilacion, normas, proyectos, vinculos
 from leyes import votaciones as recuentos
 from leyes.corpus import exigir_https, leer_json
 
@@ -108,12 +108,15 @@ def revisar(registros):
                 raise ValueError(f"ley sin proyecto con pasos de seguimiento: {ley}")
             for url in brecha["fuentes"]:
                 verificar_fuente(url)
+            vinculos.verificar(ley, ())
             continue
 
         if "fuente" in registro:
             verificar_fuente(registro["fuente"])
-        for numero in (registro["proyecto"], *registro["acumulados"]):
+        numeros = (registro["proyecto"], *registro["acumulados"])
+        for numero in numeros:
             proyectos.verificar(numero)
+        vinculos.verificar(ley, numeros)
         for paso in registro["seguimientos"]:
             date.fromisoformat(paso["fecha"])
             if "fuente" in paso:
