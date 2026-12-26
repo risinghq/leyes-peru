@@ -15,5 +15,14 @@
       "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2022/sesi%C3%B3n_26_-_plo_2021_(21-1-2022).pdf#page=73"
     }
   ],
-  "brecha": "El Diario no imprime la lista nominal de esta votación."
+  "nominal": {
+    "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIyOTc=/pdf#page=2",
+    "localizador": "Reporte digital de votación",
+    "metodo": "OCR",
+    "recuento": {
+      "favor": 83,
+      "contra": 26,
+      "abstencion": 5
+    }
+  }
 }

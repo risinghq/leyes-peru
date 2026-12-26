@@ -15,5 +15,14 @@
       "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2021/sesi%C3%B3n_26_-_tlo_2020_(31-5-2021).pdf#page=107"
     }
   ],
-  "brecha": "El Diario no imprime la lista nominal de esta votación."
+  "nominal": {
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0564320210531.pdf#page=2",
+    "localizador": "Reporte digital de votación",
+    "metodo": "OCR",
+    "recuento": {
+      "favor": 111,
+      "contra": 1,
+      "abstencion": 2
+    }
+  }
 }

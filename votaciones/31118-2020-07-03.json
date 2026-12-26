@@ -15,5 +15,14 @@
       "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2020/sesion_14_-_plo_2020_(3-7-2020).pdf#page=382"
     }
   ],
-  "brecha": "La votación se hizo por voceros de los grupos parlamentarios; el Diario no imprime la lista nominal."
+  "nominal": {
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VN04855-20200703.pdf#page=1",
+    "localizador": "Votación nominal (artículo 27-A del Reglamento)",
+    "metodo": "lectura visual",
+    "recuento": {
+      "favor": 82,
+      "contra": 14,
+      "abstencion": 25
+    }
+  }
 }

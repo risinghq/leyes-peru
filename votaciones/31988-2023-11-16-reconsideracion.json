@@ -22,7 +22,16 @@
       "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM4OTU1/pdf#page=2"
     }
   ],
-  "brecha": "El reporte digital publicado no es legible nombre por nombre; solo se registran los totales.",
+  "nominal": {
+    "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM4OTU1/pdf#page=2",
+    "localizador": "Reporte digital de votación",
+    "metodo": "OCR",
+    "recuento": {
+      "favor": 32,
+      "contra": 69,
+      "abstencion": 3
+    }
+  },
   "constancias": {
     "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM4OTU1/pdf#page=2",
     "localizador": "Al pie del reporte digital",

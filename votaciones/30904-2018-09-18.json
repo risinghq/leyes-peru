@@ -15,7 +15,16 @@
       "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2018/sesi%C3%B3n_8a_-_plo_2018_(18-9-2018).pdf#page=122"
     }
   ],
-  "brecha": "El Diario no imprime la lista nominal de esta votación.",
+  "nominal": {
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0095520180918.pdf#page=2",
+    "localizador": "Reporte digital de votación",
+    "metodo": "OCR",
+    "recuento": {
+      "favor": 109,
+      "contra": 0,
+      "abstencion": 0
+    }
+  },
   "constancias": {
     "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2018/sesi%C3%B3n_8a_-_plo_2018_(18-9-2018).pdf#page=122",
     "localizador": "Anuncio del resultado",

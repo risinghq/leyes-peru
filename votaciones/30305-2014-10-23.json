@@ -15,7 +15,16 @@
       "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2014/sesi%C3%B3n_14a_-_plo_2014_(23-10-2014).pdf#page=118"
     }
   ],
-  "brecha": "El Diario no imprime la lista nominal de esta votación.",
+  "nominal": {
+    "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/21c01da4fcf770ac05257da400597cf8/$FILE/AV0029223102014.pdf#page=2",
+    "localizador": "Reporte digital de votación",
+    "metodo": "OCR",
+    "recuento": {
+      "favor": 93,
+      "contra": 0,
+      "abstencion": 9
+    }
+  },
   "constancias": {
     "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2014/sesi%C3%B3n_14a_-_plo_2014_(23-10-2014).pdf#page=118",
     "localizador": "Anuncio del resultado",

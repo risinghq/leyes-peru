@@ -15,7 +15,16 @@
       "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2015/sesi%C3%B3n_2_-_slo_2014_(5-3-2015).pdf#page=55"
     }
   ],
-  "brecha": "El Diario no imprime la lista nominal de esta votación.",
+  "nominal": {
+    "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/32015d0196d41e6405257e6f0078a021/$FILE/AV0029220150305.pdf#page=2",
+    "localizador": "Reporte digital de votación",
+    "metodo": "OCR",
+    "recuento": {
+      "favor": 91,
+      "contra": 5,
+      "abstencion": 9
+    }
+  },
   "constancias": {
     "fuente": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2015/sesi%C3%B3n_2_-_slo_2014_(5-3-2015).pdf#page=55",
     "localizador": "Anuncio del resultado",
