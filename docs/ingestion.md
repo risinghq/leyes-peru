@@ -98,6 +98,8 @@ in the state `por revisar` needs a decision. There are four outcomes:
   | `sin-efecto`      | Leaves the change out, because it never altered a dated text                               |
 
 - **The date is known but SPIJ does not print it.** Add `vigencia` to the act.
+  If only some articles start on that day, list them in `vigencia.unidades`. The
+  others keep the ordinary date of the act.
 - **A repealed article still applies in some judicial districts.** Add it to
   [`catalogo/ultractividad.json`](../catalogo/ultractividad.json) with the
   clause that keeps it and the law whose calendar replaces it.
@@ -333,8 +335,11 @@ response and pass it with `--captura FILE`.
 6. Work through the comparison, as below. The [delivery plan](plan.md) says when
    a law takes the state `verificado`.
 
-Three captures need one more key in `catalogo/instrumentos.json`:
+Some captures need one more key in `catalogo/instrumentos.json`:
 
+- `edicion: true`: the law enters the archive as a consolidated edition, so its
+  first text already holds articles that an earlier act added. The check then
+  accepts an article with a letter that no act in the archive adds.
 - `notas_al_pie: true`: the capture prints its amendments as numbered notes at
   the end of the text.
 - `incorporaciones`: the capture prints an added heading and leaves its

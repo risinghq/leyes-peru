@@ -370,7 +370,7 @@ class Lector:
 
         reincorporacion = self.reincorporaciones.get(numero) if mismo and not self.vivos() else None
         acto = reincorporacion[1] if reincorporacion else None
-        self.abrir(clave, "articulo", numero, f"Artículo {articulo}", sumilla, citado, acto)
+        self.abrir(clave, "articulo", numero, f"{g.denominacion(texto)} {articulo}", sumilla, citado, acto)
         if reincorporacion:
             self.reincorporaciones_leidas.add(reincorporacion[0])
         self.agregar_resto(numero, texto, inicio)
@@ -405,6 +405,7 @@ class Lector:
 
     def abrir(self, clave, clase, linea, encabezado, sumilla="", cita=None, acto=None):
         self.cerrar_unidad(linea)
+        self.olvidar_anuncio(clave)
         ruta = tuple(self.ruta.items())
         if clave in self.unidades:
             self.reabrir(self.unidades[clave], linea, sumilla, ruta)
@@ -443,6 +444,11 @@ class Lector:
         self.descartar_sin_fecha(linea)
         self.revisar_origen()
 
+    def olvidar_anuncio(self, clave):
+        """Un texto anunciado y no reconocido es de su artículo: no puede pasar al siguiente."""
+        if self.actual is not None and self.actual.id != clave:
+            self.anuncio = None
+
     def revisar_origen(self):
         if self.edicion or self.actual is None or not ARTICULO_AGREGADO.match(self.actual.id):
             return
@@ -462,13 +468,36 @@ class Lector:
         parrafos = [p for p in parrafos_en(unidad, version["desde"]) if not p.es_sumilla and not g.CREDITO.match(p.texto)]
         etiquetas = [g.etiqueta(p.texto) for p in parrafos if not p.dentro_de_numeral]
         numerales = [e for e in etiquetas if e and e.isdigit()]
-        if len(parrafos) != len({(p.texto, p.cita if p.dentro_de_numeral else 0) for p in parrafos}):
+        if self.repite_un_parrafo(parrafos):
             return "versión con un párrafo repetido"
         if any(una == otra for una, otra in pairwise(numerales)):
             return "versión con un numeral repetido"
         if not parrafos and any(p.desde > version["desde"] for p in unidad.parrafos) and not self.derogacion_registrada(unidad, version):
             return "intervalo sin texto vigente"
         return None
+
+    def repite_un_parrafo(self, parrafos):
+        """La ley puede repetir un inciso en dos listas, o un párrafo bajo dos incisos.
+
+        No puede repetir un párrafo dentro del mismo inciso. Si las copias son de
+        normas distintas, falta cerrar la anterior.
+        """
+        vistos, actos = set(), {}
+        lista, inciso = ("", ""), ""
+        for parrafo in parrafos:
+            texto = parrafo.texto
+            rotulado = g.etiqueta(texto) is not None
+            copia = texto, parrafo.cita if parrafo.dentro_de_numeral else 0, lista if rotulado else inciso
+            acto = actos.setdefault(copia[:2], parrafo.acto)
+            if copia in vistos or not rotulado and acto != parrafo.acto:
+                return True
+
+            vistos.add(copia)
+            if texto.endswith(":"):
+                lista = texto, inciso
+            if rotulado:
+                inciso = texto
+        return False
 
     def derogacion_registrada(self, unidad, version):
         return any(
@@ -571,7 +600,7 @@ class Lector:
         if espera.ambito == "extremo" and self.reescribe_el_parrafo(espera, cuerpo):
             espera = replace(espera, ambito="parrafo")
         if espera.sustituye:
-            self.cerrar(espera, g.etiqueta(cuerpo))
+            self.cerrar(espera, g.etiqueta(cuerpo), cuerpo)
             if espera.ambito == "unidad":
                 self.actual.ultimo_total = espera.acto
         if espera.ambito == "bloque":
@@ -596,7 +625,7 @@ class Lector:
     def leer_anotacion(self, numero, marca, texto):
         self.anotaciones += 1
         texto = g.compactar(g.ACLARACION_EN_ANOTACION.sub(" ", texto))
-        acto = g.leer_acto(texto, self.vigencias)
+        acto = self.con_comienzo_propio(g.leer_acto(texto, self.vigencias))
         fallo = g.INCONSTITUCIONAL.search(texto)
         cambio = g.CAMBIO.match(texto)
         delimitado = self.actual is not None and (self.actual.id, texto) in self.resoluciones
@@ -656,6 +685,15 @@ class Lector:
         fallo = self.acto_registrado(resolucion["acto"]) if "acto" in resolucion else acto
         self.cambios.append(Cambio(self.actual.id, numero, "inconstitucional", fallo, texto))
         self.suprimir(resolucion, fallo)
+
+    def con_comienzo_propio(self, acto):
+        """Fecha con el catálogo el cambio que su norma pone en vigor aparte y solo en ciertas unidades."""
+        if acto is None or acto.fechado or self.actual is None:
+            return acto
+        vigencia = self.actos.get(acto.id, {}).get("vigencia", {})
+        if self.actual.id not in vigencia.get("unidades", ()):
+            return acto
+        return replace(acto, desde=vigencia["desde"], fechado=True)
 
     def acto_registrado(self, clave):
         return g.acto_registrado(clave, self.actos[clave]["publicacion"], self.vigencias.get(clave))
@@ -806,7 +844,19 @@ class Lector:
     def vivos(self):
         return [p for p in self.actual.parrafos if p.hasta is None]
 
-    def tramo(self, espera, etiqueta):
+    def parrafo_con_incisos(self, vivos, nuevo):
+        """El párrafo que introduce una lista la lleva consigo: el texto nuevo repite cómo empieza y trae sus incisos."""
+        comienzo = nuevo.lower().split()[:5]
+        if vivos[-1].texto.lower().split()[:5] == comienzo:
+            return vivos[-1:]
+
+        for posicion in range(len(vivos) - 1, -1, -1):
+            texto = vivos[posicion].texto.lower()
+            if comienzo and texto.endswith(":") and texto.split()[:5] == comienzo:
+                return vivos[posicion:]
+        return vivos[-1:]
+
+    def tramo(self, espera, etiqueta, nuevo=""):
         vivos = self.vivos()
         if not vivos and self.actual.incorporacion_pendiente and espera.ambito == "unidad":
             return [], None
@@ -817,7 +867,7 @@ class Lector:
         if espera.marca not in vivos[-1].marcas:
             return [], "el texto anterior no lleva la marca de la anotación"
         if espera.ambito == "parrafo":
-            return vivos[-1:], None
+            return self.parrafo_con_incisos(vivos, nuevo), None
         if espera.ambito == "epigrafe":
             return [p for p in vivos if p.es_sumilla], None
 
@@ -831,9 +881,9 @@ class Lector:
                 return vivos[posicion:], None
         return [], f"no hay un texto vigente con la etiqueta {etiqueta}"
 
-    def cerrar(self, espera, etiqueta):
+    def cerrar(self, espera, etiqueta, nuevo=""):
         dia = espera.acto.desde
-        tramo, motivo = self.tramo(espera, etiqueta)
+        tramo, motivo = self.tramo(espera, etiqueta, nuevo)
         if motivo:
             self.pendiente(espera.linea, motivo, espera.anotacion)
         diferidos = {parrafo.acto for parrafo in tramo if parrafo.desde > dia}
@@ -898,8 +948,22 @@ class Lector:
         else:
             tramo = self.tramo_incorporado(espera, vivos)
 
-        for parrafo in tramo:
-            parrafo.desde, parrafo.acto = espera.acto.desde, espera.acto.id
+        for parrafo in tramo + self.ya_sustituidos(tramo, espera.acto.desde):
+            if parrafo.desde <= espera.acto.desde or parrafo.acto == SIN_FECHAR:
+                parrafo.desde, parrafo.acto = espera.acto.desde, espera.acto.id
+
+    def ya_sustituidos(self, tramo, dia):
+        """Los párrafos originales que otra norma sustituyó después de ese día.
+
+        Solo cuentan los de una cita que el tramo abarca entera: la nota de un
+        numeral no fecha a sus vecinos.
+        """
+        ajenas = {parrafo.cita for parrafo in self.vivos() if all(parrafo is not propio for propio in tramo)}
+        citas = {parrafo.cita for parrafo in tramo if parrafo.cita} - ajenas
+        return [
+            p for p in self.actual.parrafos
+            if p.hasta and p.hasta > dia and p.acto == self.acto_base and p.cita in citas
+        ]
 
     def tramo_incorporado(self, espera, vivos):
         if espera.ambito == "parrafo":

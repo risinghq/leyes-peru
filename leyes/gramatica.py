@@ -12,14 +12,15 @@ MESES = {
 SIN_TILDE = str.maketrans("áéíóúüÁÉÍÓÚÜ", "aeiouuAEIOUU")
 
 ROTULO_EDITORIAL = re.compile(
-    r"^(CONCORDANCIAS?\b|JURISPRUDENCIA\b|PROCESOS CONSTITUCIONALES|LINK DE ACCESO|Enlace Web)", re.IGNORECASE
+    r"^(CONCORDANCIAS?\b|JURISPRUDENCIA\b|PROCESOS CONSTITUCIONALES|LINK DE ACCESO|Enlace Web|Casaci[óo]n\s+N\s*[°º.])",
+    re.IGNORECASE,
 )
 CITA_DE_NORMA = re.compile(
     r"^(?:[A-Z]{1,5}\.|Ley|LEY|Res|Acuerdo|Directiva|DIRECTIVA|Decreto|Ordenanza|Oficio|Casaci|Exp|EXP|STC|Fe de|TUO|"
     r"PROYECTO|Convenio|Convención|RTF|Sentencia|Pleno|Anexo|Reglamento)[^a-z]*\b.*(?:N\s*[°º.]|\d)"
 )
 
-MARCA = r"\((?:\*+|\s?\d{1,2})\)"
+MARCA = r"\(\s?(?:\*+|\d{1,2})\)"
 MARCAS_FINALES = re.compile(rf"\s*((?:{MARCA}\s*\.?\s*)+)$")
 MARCA_ANTES_DEL_CIERRE = re.compile(rf"({MARCA})\s*([\"”])\s*$")
 # El SPIJ también intercala su llamada junto a la palabra que comenta: no es texto de la ley.
@@ -30,11 +31,13 @@ NOTA = re.compile(
     r"Posteriormente|Vigencia|El presente art[íi]culo entr|RECTIFICADO|Rectificad|Extracto|Expresi|Texto del|Entra|Nota)",
     re.IGNORECASE,
 )
+ORDINAL_SIMPLE = r"(?:Primero?|Segundo|Tercero?|Cuarto|Quinto|Sexto|S[eé]p?timo|Octavo|Noveno|[ÚU]ltimo|Pen[úu]ltimo)"
+ORDINAL = rf"(?:(?:D[ée]cimo|Vig[ée]simo)(?:\s+{ORDINAL_SIMPLE})?|{ORDINAL_SIMPLE})"
 UNIDAD = (
-    r"(?:(?:Primer|Primero|Segundo|Tercer|Tercero|Cuarto|Quinto|Sexto|S[eé]p?timo|Octavo|[ÚU]ltimo|Pen[úu]ltimo)\s+)?"
-    r"(?:Art[íi]culos?|Incisos?|Numeral(?:es)?|Literal(?:es)?|Acápites?|P[áa]rrafos?|Extremo|Encabezado|Ep[íi]grafe|"
-    r"Denominaci[óo]n|Subt[íi]tulo|Sumilla|T[íi]tulo|Cap[íi]tulo|Secci[óo]n|Libro|Texto|Disposici[óo]n(?:es)?|"
-    r"Definici[óo]n|Rubro|Nombre\s+del\s+(?:T[íi]tulo|Cap[íi]tulo))"
+    rf"(?:{ORDINAL}(?:\s+y\s+{ORDINAL})?\s+)?"
+    r"(?:Art[íi]culos?|Norma|Incisos?|Numeral(?:es)?|Literal(?:es)?|Acápites?|P[áa]rrafos?|Extremo|Encabezado|Ep[íi]grafe|"
+    r"Denominaci[óo]n|Subt[íi]tulo|Sumilla|T[íi]tulo|Cap[íi]tulo|Secci[óo]n|Libro|Texto(?:\s+introductorio)?|Disposici[óo]n(?:es)?|"
+    r"Definici[óo]n|Rubro|Nombre(?:\s+del\s+(?:T[íi]tulo|Cap[íi]tulo))?)"
 )
 CAMBIO = re.compile(
     rf"^({UNIDAD})\b(.{{0,120}}?)\s+(modificad|sustituid|incorporad|restituid|agregad|adicionad|a[ñn]adid|derogad|suprimid|"
@@ -89,8 +92,10 @@ ACTO = re.compile(
     re.IGNORECASE,
 )
 
+# El Título Preliminar del Código Tributario llama «Norma I: …» a sus artículos.
+NORMA = re.compile(r"^\s*[\"“”«']?\s*Norma\s+[IVXL]+\s*:", re.IGNORECASE)
 ARTICULO = re.compile(
-    r"^\s*[\"“”«']?\s*Art[íi]culo\s+(\d+(?:\s*-\s*[A-ZÑ]{1,2}(?![A-Za-záéíóúñ])|\s*\.\s*-\s*[A-Z](?=\s*\.\s*-)|\s+[A-Z](?=\s*\.\s*-))?|[IVXL]+)(?:\s*[°º]|o\b)?"
+    r"^\s*[\"“”«']?\s*(?:Art[íi]culo|Norma(?=\s+[IVXL]+\s*:))\s+(\d+(?:\s*-\s*[A-ZÑ]{1,2}(?![A-Za-záéíóúñ])|\s*\.\s*-\s*[A-Z](?=\s*\.\s*-)|\s+[A-Z](?=\s*\.\s*-))?|[IVXL]+)(?:\s*[°º]|o\b)?"
     r"(?:\s*\(art[^)]{1,40}\))?\s*(?:\.\s*-|[.:]|-|–|(?=\s(?-i:[A-ZÁÉÍÓÚ])[^\s.;:]{1,}))\s*",
     re.IGNORECASE,
 )
@@ -125,7 +130,7 @@ SECCION_DE_DISPOSICIONES = re.compile(
 )
 DISPOSICION = re.compile(
     r"^\s*[\"“]?\s*((?:PRIMERA|SEGUNDA|TERCERA|CUARTA|QUINTA|SEXTA|S[EÉ]P?TIMA|OCTAVA|NOVENA|D[EÉ]CIMO?A?|UND[EÉ]CIMA|"
-    r"DUOD[EÉ]CIMA|VIG[EÉ]SIMO?A?|[ÚU]NICA)(?:\s*(?:PRIMERA|SEGUNDA|TERCERA|CUARTA|QUINTA|SEXTA|S[EÉ]P?TIMA|OCTAVA|"
+    r"DUOD[EÉ]CIMA|(?:VI|TRI|CUADRA|QUINCUA|SEXA|SEPTUA)G[EÉ]SIM[OA]|[ÚU]NICA)(?:\s*(?:PRIMERA|SEGUNDA|TERCERA|CUARTA|QUINTA|SEXTA|S[EÉ]P?TIMA|OCTAVA|"
     r"NOVENA))?)\s*(?:\.\s*-|[.:]|-|–)\s*",
     re.IGNORECASE,
 )
@@ -134,6 +139,8 @@ ETIQUETA = re.compile(
     r"|^\s*[\"“”']?\s*(\d{1,2}|[a-zñ]{1,2}|[IVX]{1,5})\s*(?:\)|\.\s*-|\.(?!\d)|-)\s*\S"
 )
 ETIQUETA_CITADA = re.compile(r"\b(\d{1,2}(?:\.\d{1,2})?|[a-zñ])\b\s*\)?")
+INCISO_CITADO = re.compile(r"\b(?:incisos?|literal(?:es)?|numeral(?:es)?)\s+(?:\w{1,3}\)(?:,|\s+[yeo]\b)?\s*)+", re.IGNORECASE)
+"""El paréntesis de «inciso d)» no cierra ninguno."""
 OMISION = re.compile(r"\.\.\.|…")
 COMILLAS = re.compile(r"[\"“”«»]")
 APERTURA = re.compile(r"^\s*[\"“”«]\s*")
@@ -158,8 +165,9 @@ def identificador(texto):
 
 
 def continua_una_cita(texto):
+    sin_remisiones = INCISO_CITADO.sub("", texto)
     return etiqueta(texto) is None and not ARTICULO.match(texto) and (
-        texto[0].islower() or texto.count(")") > texto.count("(")
+        texto[0].islower() or sin_remisiones.count(")") > sin_remisiones.count("(")
     )
 
 
@@ -242,6 +250,10 @@ def numero_de_articulo(texto):
     return re.sub(r"(?<=\d)(?=[A-ZÑ])", "-", numero)
 
 
+def denominacion(texto):
+    return "Norma" if NORMA.match(texto) else "Artículo"
+
+
 def etiqueta(texto):
     hallazgo = ETIQUETA.match(texto)
     return (hallazgo[1] or hallazgo[2]).lower() if hallazgo else None
@@ -253,13 +265,13 @@ def es_rotulo(texto):
 
 def ambito(unidad):
     plano = unidad.translate(SIN_TILDE).lower()
-    if re.search(r"parrafo|encabezado", plano):
+    if re.search(r"parrafo|encabezado|introductorio", plano):
         return "parrafo"
     if re.search(r"inciso|numeral|literal|acapite", plano):
         return "etiqueta"
     if re.search(r"extremo|definicion", plano):
         return "extremo"
-    if re.search(r"epigrafe|sumilla|rubro", plano):
+    if re.search(r"epigrafe|sumilla|rubro|^nombre$", plano):
         return "epigrafe"
     if plano.startswith("nombre"):
         return "unidad"

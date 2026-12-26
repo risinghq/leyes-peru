@@ -506,6 +506,47 @@ class CodigosTest(unittest.TestCase):
         self.assertEqual(resultado.stdout.count("4. Los concesionarios de servicios públicos"), 1)
         self.assertIn("2016-07-06\tley-30299\t", articulo_nuevo.stdout)
 
+    def test_el_codigo_tributario_usa_sus_propios_nombres_de_unidad(self):
+        for unidad, texto in (
+            ("TP-IV", "# Norma IV del Título Preliminar"),
+            ("finales-septuagesimo-cuarta", "La mención a convenios internacionales"),
+        ):
+            with self.subTest(unidad=unidad):
+                resultado = consulta("ver", unidad, "--norma", "pe-codigo-tributario-dl-816")
+
+                self.assertEqual(resultado.returncode, 0, resultado.stderr)
+                self.assertIn(texto, resultado.stdout)
+
+    def test_un_numeral_incorporado_conserva_la_fecha_de_cada_cambio_posterior(self):
+        norma = ("--norma", "pe-codigo-tributario-dl-816")
+        antes = consulta("ver", "87", *norma, "--fecha", "2018-08-02").stdout
+        despues = consulta("ver", "87", *norma, "--fecha", "2018-08-03").stdout
+        previo = consulta("ver", "87", *norma, "--fecha", "2016-12-31").stdout
+
+        self.assertNotIn("asistencia administrativa mutua, para lo cual", previo)
+        self.assertIn("para lo cual los administrados deben:", antes)
+        self.assertIn("15.2 Concurrir a las oficinas de la SUNAT", antes)
+        self.assertNotIn("15.4 Realizar", antes)
+        self.assertIn("para lo cual los administrados, entre otros, deben:", despues)
+        self.assertIn("15.4 Realizar", despues)
+
+    def test_una_ley_rige_mas_tarde_solo_en_los_articulos_que_su_clausula_nombra(self):
+        for articulo, inicio in (("87", "2022-02-19"), ("106", "2023-03-01")):
+            with self.subTest(articulo=articulo):
+                historial = consulta("historial", articulo, "--norma", "pe-codigo-tributario-dl-816")
+
+                self.assertIn(f"{inicio}\tdecreto-legislativo-1523\t", historial.stdout)
+
+    def test_una_lista_de_concordancias_no_absorbe_el_parrafo_que_cita_un_inciso(self):
+        for norma, articulo, texto in (
+            ("pe-codigo-tributario-dl-816", "29", "La SUNAT podrá establecer cronogramas de pagos"),
+            ("pe-codigo-procesal-penal-dl-957", "2", "Tratándose de los supuestos previstos en el numeral 6)"),
+        ):
+            with self.subTest(norma=norma):
+                resultado = consulta("ver", articulo, "--norma", norma, "--fecha", "2013-07-01")
+
+                self.assertIn(texto, resultado.stdout)
+
     def test_el_articulo_sin_fecha_de_inicio_no_figura_en_el_texto_original(self):
         resultado = consulta("ver", "29-A", "--norma", "pe-codigo-penal-dl-635", "--fecha", "2000-01-01")
 

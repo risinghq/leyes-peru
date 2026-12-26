@@ -565,7 +565,8 @@
   },
   "pe-codigo-tributario-dl-816": {
     "titulo": "Código Tributario",
-    "estado": "en revisión",
+    "aviso": "Faltan las tablas de infracciones y sanciones I, II y III: la captura del SPIJ no las trae.",
+    "estado": "verificado",
     "inventario": "90009",
     "desde": "2013-06-23",
     "articulos": 194,
@@ -575,15 +576,35 @@
         "id": "H682696",
         "inicio": "TÍTULO PRELIMINAR",
         "ocurrencia": 1,
-        "fin": "CUADRO DE MODIFICACIONES DEL TUO - CODIGO TRIBUTARIO"
+        "fin": "CUADRO DE MODIFICACIONES DEL TUO - CODIGO TRIBUTARIO",
+        "correcciones": [
+          {
+            "linea": "H682696:2306",
+            "empieza": "(*) Úlitmo párrafo incorporado",
+            "leer": "(*) Último párrafo incorporado",
+            "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30296.pdf",
+            "ubicacion": "Ley 30296, artículo 6"
+          },
+          {
+            "linea": "H682696:4179",
+            "empieza": "\" 1 5.4 Realizar",
+            "leer": "\" 15.4 Realizar",
+            "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01372.pdf",
+            "ubicacion": "Decreto Legislativo 1372, segunda disposición complementaria modificatoria"
+          }
+        ]
       }
     ],
+    "edicion": true,
+    "enmiendas": "catalogo/enmiendas-tributario.json",
     "contraste": {
       "compilacion": "pe-codigo-tributario-dl-816",
       "fecha": "2026-06-26",
       "cabeceras": [
         "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
-        "^\\(\\d{1,3}\\)\\s*[A-ZÁÉÍÓÚ][^.]{0,90}?\\b(?:sustituid|modificad|incorporad|derogad|agregad)[oa]s?\\b[\\s\\S]*?\\.\\s*$",
+        "^“TABLA I$[\\s\\S]*\\Z",
+        "Notas? de llamadas?\\s*\\([^)]*\\)\\s*eli[\\s\\S]{0,40}?ificaci[oó]n\\.",
+        "^\\(\\d{1,3}\\)\\s*[A-ZÁÉÍÓÚ][^.(]{0,90}?\\b(?:sustituid|modificad|incorporad|derogad|agregad|incluid)[oa]s?\\b[\\s\\S]*?(?:\\.\\s*$|(?=^\\(\\d{1,3}\\)\\s*[A-ZÁÉÍÓÚ]))",
         "^\\(\\d{1,3}\\)\\s*(?=[A-ZÁÉÍÓÚ¿\"“]|\\d+\\.|[a-z]\\))"
       ]
     }

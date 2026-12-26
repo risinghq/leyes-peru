@@ -1041,5 +1041,85 @@
     "captura": "congreso-ley-32209",
     "clase": "otra norma",
     "norma": "pe-codigo-ejecucion-penal-dl-654"
+  },
+  "ley-32335": {
+    "titulo": "Ley 32335. Cursos de capacitación como medida preventiva para las microempresas",
+    "publicacion": "2025-05-16",
+    "captura": "congreso-ley-32335",
+    "clase": "reforma",
+    "norma": "pe-codigo-tributario-dl-816"
+  },
+  "ley-31962": {
+    "titulo": "Ley 31962. Intereses por devoluciones de pagos indebidos o en exceso y actualización de multas",
+    "publicacion": "2023-12-19",
+    "clase": "reforma",
+    "norma": "pe-codigo-tributario-dl-816",
+    "fuente": "https://leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31962-TXM.pdf",
+    "vigencia": {
+      "desde": "2024-01-01",
+      "no_antes": "2023-12-20",
+      "clausula": "entra en vigor a partir del primer día calendario del mes siguiente al de su publicación",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31962-TXM.pdf",
+      "criterio": "Segunda disposición complementaria final. La ley se publicó el 19 de diciembre de 2023."
+    }
+  },
+  "decreto-legislativo-1523": {
+    "titulo": "Decreto Legislativo 1523. Modifica el Código Tributario",
+    "publicacion": "2022-02-18",
+    "clase": "reforma",
+    "norma": "pe-codigo-tributario-dl-816",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2040462-1",
+    "vigencia": {
+      "desde": "2023-03-01",
+      "no_antes": "2022-02-19",
+      "clausula": "Primera disposición complementaria final, vigencia de los cambios en los artículos 104 y 106.",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2040462-1",
+      "criterio": "La disposición fija el 1 de marzo de 2023 para esos dos artículos. El resto del decreto rige desde el día siguiente de su publicación.",
+      "unidades": ["104", "106"]
+    }
+  },
+  "decreto-legislativo-1420": {
+    "titulo": "Decreto Legislativo 1420. Modifica el Código Tributario",
+    "publicacion": "2018-09-13",
+    "clase": "reforma",
+    "norma": "pe-codigo-tributario-dl-816",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1691026-9",
+    "vigencia": {
+      "desde": "2020-01-03",
+      "no_antes": "2018-09-14",
+      "clausula": "al día siguiente de la entrada en vigencia de la resolución de superintendencia que apruebe la tabla",
+      "fuente": "https://www.sunat.gob.pe/legislacion/superin/2019/226-2019.pdf",
+      "criterio": "La Resolución de Superintendencia 226-2019/SUNAT aprueba la tabla y rige desde el 2 de enero de 2020.",
+      "unidades": ["174", "183"]
+    }
+  },
+  "ley-30524": {
+    "titulo": "Ley 30524. Prórroga del pago del impuesto general a las ventas para la micro y pequeña empresa",
+    "publicacion": "2016-12-13",
+    "clase": "reforma",
+    "norma": "pe-codigo-tributario-dl-816",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30524.pdf",
+    "vigencia": {
+      "desde": "2017-03-01",
+      "no_antes": "2016-12-14",
+      "clausula": "a partir del primer día calendario del mes siguiente a la fecha de publicación, en el diario oficial El Peruano, del decreto supremo",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1486525-6",
+      "criterio": "El Decreto Supremo 026-2017-EF, que reglamenta la ley, se publicó el 16 de febrero de 2017."
+    }
+  },
+  "ley-30296": {
+    "titulo": "Ley 30296. Promueve la reactivación de la economía",
+    "publicacion": "2014-12-31",
+    "clase": "reforma",
+    "norma": "pe-codigo-tributario-dl-816",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30296.pdf",
+    "vigencia": {
+      "desde": "2015-06-24",
+      "no_antes": "2015-01-01",
+      "clausula": "a los 120 días hábiles computados a partir de la entrada en vigencia de la citada Ley",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30296.pdf",
+      "criterio": "Quinta disposición complementaria final, numeral 4. Fecha calculada: 120 días hábiles desde el 1 de enero de 2015, sin contar el 2 de enero, que el Decreto Supremo 073-2014-PCM declaró no laborable para el sector público, aunque lo considera hábil para fines tributarios.",
+      "unidades": ["92", "95-A"]
+    }
   }
 }

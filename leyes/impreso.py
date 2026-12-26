@@ -9,7 +9,8 @@ from leyes import cotejo
 
 NOTA_DE_EDICION = re.compile(r"\(\*+\)(?=\s*[A-ZÁÉÍÓÚ])[^\n]*?(?:\n[^\n]*?)*?\.\s*?(?:\n|\Z)")
 DIVISION = re.compile(
-    r"^ *(?:LIBRO|SECCIÓN|TÍTULO|CAPÍTULO|SUB-?CAPÍTULO|DISPOSICION(?:ES)?)\b[^\n]*\n(?:\s*\n)?(?:(?!Art[íi]culo)[^\n]+\n){0,4}",
+    r"^ *(?:LIBRO|SECCIÓN|TÍTULO|CAPÍTULO|SUB-?CAPÍTULO|DISPOSICION(?:ES)?)\b[^\n]*\n(?:\s*\n)?"
+    r"(?:(?!Art[íi]culo|(?:Primera|Única)\.-)[^\n]+\n){0,4}",
     re.MULTILINE,
 )
 ROTULO = re.compile(r"^[ \"“]*Art[íi]culo\s+(?:\d+[°º]?(?:-[A-ZÑ])?|[IVXL]+)\b\s*(?:\.|-|–|$)[.\-–]*", re.MULTILINE)
