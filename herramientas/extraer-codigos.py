@@ -1,6 +1,13 @@
 import argparse
+import re
 import subprocess
 from pathlib import Path
+
+PALABRA = re.compile(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="[\d.]+">(.*?)</word>')
+CABECERA = 70
+PIE_MAS_ALTO = 700
+ANCHO = 489
+CENTRO = range(225, 266)
 
 
 def columna(pdf, pagina, inicio, ancho, alto=696):
@@ -59,14 +66,53 @@ def procesal_penal(pdf):
     return "\n".join(partes) + "\n"
 
 
+def leer_palabras(pdf, pagina):
+    plano = subprocess.run(
+        ["pdftotext", "-bbox", "-f", str(pagina), "-l", str(pagina), str(pdf), "-"],
+        check=True, capture_output=True, text=True,
+    ).stdout
+    return [(*map(float, medidas), palabra) for *medidas, palabra in PALABRA.findall(plano)]
+
+
+def borde_del_pie(palabras):
+    """La altura donde empieza el pie: el título del código y el enlace «Inicio»."""
+    enlaces = [arriba for _, arriba, _, palabra in palabras if palabra == "Inicio" and arriba > PIE_MAS_ALTO]
+    if not enlaces:
+        raise ValueError("la página no tiene el enlace «Inicio» en el pie")
+    return int(min(enlaces)) - 1
+
+
+def corredor(palabras, pie):
+    """El centro del corredor sin palabras entre las dos columnas, o None si la página va a una sola."""
+    cuerpo = [(izquierda, derecha) for izquierda, arriba, derecha, _ in palabras if CABECERA < arriba < pie]
+    libres = [x for x in CENTRO if not any(izquierda < x < derecha for izquierda, derecha in cuerpo)]
+    return libres[len(libres) // 2] if libres else None
+
+
+def codigo(pdf, primera, ultima):
+    partes = []
+    for pagina in range(primera, ultima + 1):
+        palabras = leer_palabras(pdf, pagina)
+        pie = borde_del_pie(palabras)
+        separacion = corredor(palabras, pie)
+        cortes = [(0, separacion), (separacion, ANCHO - separacion)] if separacion else [(0, ANCHO)]
+
+        partes += [columna(pdf, pagina, inicio, ancho, alto=pie - CABECERA) for inicio, ancho in cortes]
+    return "\n".join(partes) + "\n"
+
+
 def main():
     ediciones = {"civil": civil, "penal": penal, "procesal-penal": procesal_penal}
     argumentos = argparse.ArgumentParser(description="Transcribir los códigos publicados por El Peruano.")
     argumentos.add_argument("pdf", type=Path)
     argumentos.add_argument("destino", type=Path)
-    argumentos.add_argument("--edicion", choices=ediciones, default="civil")
+    modo = argumentos.add_mutually_exclusive_group(required=True)
+    modo.add_argument("--edicion", choices=ediciones)
+    modo.add_argument("--paginas", type=int, nargs=2, metavar=("PRIMERA", "ULTIMA"))
     opciones = argumentos.parse_args()
-    opciones.destino.write_text(ediciones[opciones.edicion](opciones.pdf), encoding="utf-8")
+
+    texto = codigo(opciones.pdf, *opciones.paginas) if opciones.paginas else ediciones[opciones.edicion](opciones.pdf)
+    opciones.destino.write_text(texto, encoding="utf-8")
 
 
 if __name__ == "__main__":
