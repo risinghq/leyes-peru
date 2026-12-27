@@ -645,6 +645,14 @@ class CodigosTest(unittest.TestCase):
                 self.assertNotIn(retirado, texto)
                 self.assertEqual(texto.count("Desarrollar programas de educación electoral"), 1)
 
+    def test_una_ley_no_rige_antes_de_publicarse_aunque_nombre_un_dia_anterior(self):
+        defensoria = ("ver", "9-A", "--norma", "pe-ley-organica-defensoria-pueblo-ley-26520", "--fecha")
+        vigente = consulta(*defensoria, "2015-12-23").stdout
+
+        self.assertIn("incorporado desde 2015-12-23 por ley-30394", consulta(*defensoria, "2015-12-22").stdout)
+        self.assertIn("implementa y ejecuta el Mecanismo", vigente)
+        self.assertNotIn("INICIACION DE LA INVESTIGACION", vigente)
+
     def test_la_fe_de_errata_legal_corrige_el_decreto_derogado(self):
         menores = ("ver", "complementarias-primera", "--norma", "pe-codigo-ninos-adolescentes-ley-27337", "--fecha")
 
