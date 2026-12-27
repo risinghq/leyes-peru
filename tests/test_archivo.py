@@ -535,6 +535,32 @@ class CodigosTest(unittest.TestCase):
         self.assertNotIn("deben ser como mínimo el 75 %", antes)
         self.assertIn("deben ser como mínimo el 75 %", despues)
 
+    def test_la_ley_de_gobiernos_regionales_separa_la_undecima_de_la_duodecima(self):
+        norma = ("--norma", "pe-ley-organica-gobiernos-regionales-ley-27867")
+        undecima = consulta("ver", "transitorias-complementarias-y-finales-undecima", *norma).stdout
+        duodecimo = consulta("ver", "transitorias-complementarias-y-finales-duodecimo", *norma).stdout
+
+        self.assertIn("eligen entre ellos a un Consejero Delegado", undecima)
+        self.assertNotIn("Direcciones Regionales Sectoriales", undecima)
+        self.assertIn("Direcciones Regionales Sectoriales", duodecimo)
+
+    def test_una_ley_cambia_tambien_lo_que_la_captura_omite_en_su_nota(self):
+        norma = ("--norma", "pe-ley-organica-gobiernos-regionales-ley-27867")
+        antes = consulta("ver", "21", *norma, "--fecha", "2022-03-06").stdout
+        despues = consulta("ver", "21", *norma, "--fecha", "2022-03-07").stdout
+
+        self.assertIn("El Presidente Regional tiene las siguientes atribuciones:", antes)
+        self.assertIn("El Gobernador Regional tiene las siguientes atribuciones:", despues)
+        self.assertNotIn("El Presidente Regional tiene", despues)
+
+    def test_una_ley_que_espera_un_reglamento_rige_desde_que_este_se_aprueba(self):
+        norma = ("--norma", "pe-ley-organica-gobiernos-regionales-ley-27867")
+        antes = consulta("ver", "48", *norma, "--fecha", "2013-08-07").stdout
+        despues = consulta("ver", "48", *norma, "--fecha", "2013-08-08").stdout
+
+        self.assertNotIn("respecto de las microempresas", antes)
+        self.assertIn("respecto de las microempresas", despues)
+
     def test_una_ley_cambia_solo_el_apartado_que_cita(self):
         norma = ("--norma", "pe-ley-organica-municipalidades-ley-27972")
         antes = consulta("ver", "73", *norma, "--fecha", "2018-04-18").stdout

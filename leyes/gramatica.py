@@ -51,7 +51,7 @@ UNIDAD = (
 CAMBIO = re.compile(
     rf"^({UNIDAD})\b(.{{0,120}}?)\s+(modificad|sustitu[íi]d|incorporad|restituid|agregad|adicionad|a[ñn]adid|derogad|suprimid|"
     r"reubicad|declarad)[oa]s?\s+(?:y\s+(?:renumerad|modificad|reformad)[oa]s?\s+|INCONSTITUCIONAL(?:ES)?\s+|"
-    r"al\s+agregarse\s+[^,.]{1,40}?\s+)?(?:por|mediante|de\s+conformidad\s+con)\b",
+    r"al\s+agregarse\s+[^,.]{1,40}?\s+)?(?:por|mediante|con|de\s+conformidad\s+con)\b",
     re.IGNORECASE | re.DOTALL,
 )
 DEROGACION_DEL_NIVEL = re.compile(r"^DEROGADO por\b")
@@ -143,7 +143,7 @@ SECCION_DE_DISPOSICIONES = re.compile(
 )
 UNIDAD_DE_DISPOSICION = r"(?:PRIMERA|SEGUNDA|TERCERA|CUARTA|QUINTA|SEXTA|S[EÉ]P?TIMA|OCTAVA|NOVENA)"
 ORDINAL_DE_DISPOSICION = (
-    rf"(?:{UNIDAD_DE_DISPOSICION}|D[EÉ]CIMO?A?|UND[EÉ]CIMA|DUOD[EÉ]CIMA|"
+    rf"(?:{UNIDAD_DE_DISPOSICION}|D[EÉ]CIMO?A?|UND[EÉ]CIM[OA]|DUOD[EÉ]CIM[OA]|"
     rf"(?:VI|TRI|CUADRA|QUINCUA|SEXA|SEPTUA)G[EÉ]SIM[OA]|[ÚU]NICA)(?:\s*{UNIDAD_DE_DISPOSICION})?"
 )
 DISPOSICION = re.compile(rf"^\s*[\"“]?\s*({ORDINAL_DE_DISPOSICION})\s*(?:\.\s*-|[.:]|-|–)\s*", re.IGNORECASE)
