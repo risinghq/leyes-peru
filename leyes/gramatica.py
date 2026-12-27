@@ -14,7 +14,7 @@ SIN_TILDE = str.maketrans("áéíóúüÁÉÍÓÚÜ", "aeiouuAEIOUU")
 
 ROTULO_EDITORIAL = re.compile(
     r"^(CONCORDANCIAS?\b|(?:J\s+)?JURISPRUDENCIA\b|PROCESOS CONSTITUCIONALES|LINK DE ACCESO|(?:Enlace|Gr[áa]fico) Web|"
-    r"Casaci[óo]n\s+N\s*[°º.]|Nota\.-\s+Posteriormente\b)",
+    r"Casaci[óo]n\s+N\s*[°º.]|R\.PRES\.\s+N\s*[°º.]|Nota\.-\s+Posteriormente\b)",
     re.IGNORECASE,
 )
 CITA_DE_NORMA = re.compile(
@@ -44,7 +44,7 @@ ORDINAL_SIMPLE = r"(?:Primero?|Segundo|Tercero?|Cuarto|Quinto|Sexto|S[eé]p?timo
 ORDINAL = rf"(?:(?:D[ée]cimo|Vig[ée]simo)(?:\s+{ORDINAL_SIMPLE})?|{ORDINAL_SIMPLE})"
 UNIDAD = (
     rf"(?:(?:{ORDINAL}(?:\s+y\s+{ORDINAL})?|(?:Dos|Tres)\s+[úu]ltimos)\s+)?"
-    r"(?:Art[íi]culos?|Norma|Incisos?|Numeral(?:es)?|Literal(?:es)?|Acápites?|P[áa]rrafos?|Extremo|Encabezado|Ep[íi]grafe|"
+    r"(?:Art[íi]culos?|Norma|Incisos?|Numeral(?:es)?|Literal(?:es)?|Acápites?|Apartados?|P[áa]rrafos?|Extremo|Encabezado|Ep[íi]grafe|"
     r"Denominaci[óo]n|Subt[íi]tulo|Sumilla|T[íi]tulo|(?:Sub[\s-]*)?Cap[íi]tulo|Secci[óo]n|Libro|Texto(?:\s+introductorio)?|Disposici[óo]n(?:es)?|"
     r"Definici[óo]n|Rubro|Nombre(?:\s+del\s+(?:T[íi]tulo|Cap[íi]tulo))?)"
 )
@@ -297,7 +297,7 @@ def ambito(unidad):
     plano = unidad.translate(SIN_TILDE).lower()
     if re.search(r"parrafo|encabezado|introductorio", plano):
         return "parrafo"
-    if re.search(r"inciso|numeral|literal|acapite", plano):
+    if re.search(r"inciso|numeral|literal|acapite|apartado", plano):
         return "etiqueta"
     if re.search(r"extremo|definicion", plano):
         return "extremo"

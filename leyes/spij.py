@@ -31,6 +31,7 @@ class Parrafo:
     es_sumilla: bool = False
     linea: str = ""
     dentro_de_numeral: bool = False
+    abre_cita: bool = False
     aviso: str = ""
 
 
@@ -611,7 +612,7 @@ class Lector:
                 cierra = True
             self.actual.parrafos.append(
                 Parrafo(cuerpo, desde, acto, marcas=marcas, cita=cita, linea=numero,
-                        es_sumilla=es_sumilla, dentro_de_numeral=dentro_de_numeral)
+                        es_sumilla=es_sumilla, dentro_de_numeral=dentro_de_numeral, abre_cita=bool(abre))
             )
         elif marcas and self.actual.parrafos:
             self.actual.parrafos[-1].marcas += marcas
@@ -999,13 +1000,26 @@ class Lector:
             if motivo:
                 self.pendiente(espera.linea, motivo, espera.anotacion)
         elif ultimo.cita:
-            tramo = [p for p in vivos if p.cita == ultimo.cita]
+            tramo = self.tramo_citado(espera, [p for p in vivos if p.cita == ultimo.cita])
         else:
             tramo = self.tramo_incorporado(espera, vivos)
 
         for parrafo in tramo + self.ya_sustituidos(tramo, espera.acto.desde):
             if parrafo.desde <= espera.acto.desde or parrafo.acto == SIN_FECHAR:
                 parrafo.desde, parrafo.acto = espera.acto.desde, espera.acto.id
+
+    def tramo_citado(self, espera, citados):
+        """Los párrafos que la nota fecha dentro de una cita.
+
+        Una ley puede agregar párrafos al texto que otra ya había sustituido: los
+        agregados empiezan en la última comilla que se abre dentro de esa cita.
+        """
+        if espera.ambito != "parrafo":
+            return citados
+        for posicion in range(len(citados) - 1, 0, -1):
+            if citados[posicion].abre_cita and citados[posicion - 1].acto not in {self.acto_base, SIN_FECHAR}:
+                return citados[posicion:]
+        return citados
 
     def agregar_extremo(self, parrafo, agregado, acto):
         """Separa el párrafo en dos: el anterior, sin la frase citada, y el que la suma."""

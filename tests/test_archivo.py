@@ -524,6 +524,27 @@ class CodigosTest(unittest.TestCase):
         self.assertNotIn(titulo, consulta("ver", "3", *norma).stdout)
         self.assertIn(titulo, consulta("ver", "4", *norma).stdout)
 
+    def test_los_parrafos_agregados_a_un_texto_sustituido_no_fechan_a_sus_vecinos(self):
+        norma = ("--norma", "pe-ley-organica-municipalidades-ley-27972")
+        antes = consulta("ver", "133", *norma, "--fecha", "2025-06-16").stdout
+        despues = consulta("ver", "133", *norma, "--fecha", "2025-06-17").stdout
+
+        for texto in (antes, despues):
+            self.assertEqual(texto.count("Son recursos de la municipalidad de centro poblado"), 1)
+            self.assertEqual(texto.count("4. Otros recursos que resulten de convenios"), 1)
+        self.assertNotIn("deben ser como mínimo el 75 %", antes)
+        self.assertIn("deben ser como mínimo el 75 %", despues)
+
+    def test_una_ley_cambia_solo_el_apartado_que_cita(self):
+        norma = ("--norma", "pe-ley-organica-municipalidades-ley-27972")
+        antes = consulta("ver", "73", *norma, "--fecha", "2018-04-18").stdout
+        despues = consulta("ver", "73", *norma, "--fecha", "2018-04-19").stdout
+
+        self.assertNotIn("frente al cambio climático", antes)
+        self.assertIn("frente al cambio climático", despues)
+        self.assertEqual(despues.count("Formular, aprobar, ejecutar y monitorear los planes"), 1)
+        self.assertIn("3.2. Proponer la creación de áreas", despues)
+
     def test_un_numeral_incorporado_conserva_la_fecha_de_cada_cambio_posterior(self):
         norma = ("--norma", "pe-codigo-tributario-dl-816")
         antes = consulta("ver", "87", *norma, "--fecha", "2018-08-02").stdout
