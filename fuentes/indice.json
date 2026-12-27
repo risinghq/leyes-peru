@@ -831,6 +831,16 @@
     "captura": "2026-12-26",
     "sha256": "7d712b137ab32e8636758a3e5c13c943ee9953ab2f4752cf4780614fbd0c6162"
   },
+  "congreso-ley-30742": {
+    "archivo": "fuentes/congreso/ley-30742.txt",
+    "titulo": "Ley 30742. Ley de fortalecimiento de la Contraloría General de la República y del Sistema Nacional de Control",
+    "editor": "Congreso de la República, Archivo Digital de la Legislación del Perú",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Texto_Consolidado/30742-TXM.pdf",
+    "oficial": true,
+    "publicacion": "2018-03-28",
+    "captura": "2026-12-27",
+    "sha256": "9e3bcb828d271ae1c8827e914040a858770cc7be2819d3cd2948351a3cce6c8c"
+  },
   "congreso-ley-31433": {
     "archivo": "fuentes/congreso/ley-31433.txt",
     "titulo": "Ley 31433. Modifica la Ley Orgánica de Municipalidades y la Ley Orgánica de Gobiernos Regionales",

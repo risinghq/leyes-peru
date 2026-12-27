@@ -10,7 +10,7 @@ NUMERO_SUELTO = re.compile(r"^\s*[\"“]?\s*\d+-[A-ZÑ]\.\s*")
 
 def aplicar(norma, enmiendas, actos):
     unidades = {unidad.id: unidad for unidad in norma.unidades}
-    atendidas = set()
+    atendidas, fallos_leidos = set(), set()
     for enmienda in enmiendas:
         clave = enmienda["acto"]
         if "tras" in enmienda:
@@ -20,6 +20,7 @@ def aplicar(norma, enmiendas, actos):
 
         if "suprimir" in enmienda:
             acto = registrado(clave, actos[clave])
+            fallos_leidos.add(enmienda["nota"])
         elif enmienda.get("sin_nota"):
             acto = acto_posterior(norma, clave, actos[clave])
         elif enmienda.get("nota_parcial"):
@@ -30,7 +31,11 @@ def aplicar(norma, enmiendas, actos):
 
         for linea, verbo in efectuar(norma, unidad, enmienda, acto, actos[clave]):
             norma.cambios.append(spij.Cambio(unidad.id, linea, verbo, acto))
-    norma.pendientes[:] = [p for p in norma.pendientes if p.motivo != SIN_TEXTO or p.anotacion not in atendidas]
+    norma.pendientes[:] = [
+        p for p in norma.pendientes
+        if not (p.motivo == SIN_TEXTO and p.anotacion in atendidas)
+        and not (p.motivo == spij.FALLO_SIN_DELIMITAR and p.linea in fallos_leidos)
+    ]
 
 
 def efectuar(norma, unidad, enmienda, acto, registro):
@@ -39,8 +44,11 @@ def efectuar(norma, unidad, enmienda, acto, registro):
         supresion = enmienda["suprimir"]
         vigentes = spij.parrafos_en(unidad, acto.desde)
         parrafo = vigentes[posicion(vigentes, supresion["parrafo"])]
-        spij.suprimir_expresiones(unidad, parrafo, supresion["expresiones"], acto, supresion["aviso"])
-        return [(linea_de_la_nota(norma, enmienda["nota"], acto.id), "inconstitucional")]
+        if "expresiones" in supresion:
+            spij.suprimir_expresiones(unidad, parrafo, supresion["expresiones"], acto, supresion.get("aviso", ""))
+        else:
+            cerrar([parrafo], acto)
+        return [(linea_de_la_nota(norma, enmienda["nota"], acto.id), spij.INCONSTITUCIONAL)]
 
     impreso = publicacion(acto.id, registro)
     if "por_reglamentar" in enmienda:

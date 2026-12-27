@@ -720,6 +720,42 @@ class CodigosTest(unittest.TestCase):
                 self.assertNotIn(retirada, despues)
                 self.assertIn(conservada, despues)
 
+    def test_la_ley_de_la_contraloria_sigue_las_sentencias_y_la_ley_que_reescribe(self):
+        contraloria = ("--norma", "pe-ley-organica-contraloria-ley-27785", "--fecha")
+        for articulo, fecha, contiene, omite in (
+            ("11", "2024-08-01", "señalados en las normas reglamentarias", "que se hayan considerado.\n"),
+            ("11", "2024-08-02", "que se hayan considerado.\n", "señalados en las normas reglamentarias"),
+            ("46", "2019-04-26", "Constituyen conductas infractoras graves", "Declarado inconstitucional"),
+            ("46", "2019-04-27", "Declarado inconstitucional, sin efecto desde 2019-04-27", "Derogado"),
+            ("46", "2024-08-01", "6. El incumplimiento funcional, en situaciones de emergencia", "Declarado inconstitucional"),
+            ("46", "2024-08-02", "Si el perjuicio es económico, la infracción es muy grave.", "grave afectación al servicio público"),
+            ("46", "2024-08-02", "7. Actuar sin diligencia debida", "6. El incumplimiento funcional"),
+            ("29", "2018-03-28", "g) Haber sido durante", "h) Mantener afiliación"),
+            ("29", "2018-03-29", "h) Mantener afiliación", "\ny) "),
+            ("22", "2018-03-29", "de la Contraloría General de la República, las siguientes:", "COMUNICADO"),
+            ("17", "2018-03-29", "El Titular de la entidad tiene la obligación", "COMUNICADO"),
+        ):
+            with self.subTest(articulo=articulo, fecha=fecha):
+                resultado = consulta("ver", articulo, *contraloria, fecha)
+
+                self.assertEqual(resultado.returncode, 0, resultado.stderr)
+                self.assertIn(contiene, resultado.stdout)
+                self.assertNotIn(omite, resultado.stdout)
+
+    def test_un_parrafo_entre_comillas_no_cierra_el_bloque_que_lo_cita(self):
+        for articulo in ("45", "47", "60"):
+            with self.subTest(articulo=articulo):
+                resultado = consulta("historial", articulo, "--norma", "pe-ley-organica-contraloria-ley-27785")
+
+                self.assertTrue(resultado.stdout.startswith("2011-04-06\tley-29622\t"), resultado.stdout)
+
+    def test_un_encabezado_reescrito_no_fecha_los_articulos_que_siguen(self):
+        for articulo in ("50", "52", "55"):
+            with self.subTest(articulo=articulo):
+                resultado = consulta("historial", articulo, "--norma", "pe-codigo-tributario-dl-816")
+
+                self.assertTrue(resultado.stdout.startswith("2013-06-23\t"), resultado.stdout)
+
     def test_una_anotacion_sobre_los_dos_ultimos_parrafos_fecha_ambos(self):
         electoral = ("ver", "113", "--norma", "pe-ley-organica-elecciones-ley-26859", "--fecha")
         antes, despues = (consulta(*electoral, dia).stdout for dia in ("2018-01-09", "2018-01-10"))

@@ -19,7 +19,7 @@ ROTULO_EDITORIAL = re.compile(
 )
 CITA_DE_NORMA = re.compile(
     r"^(?:[A-Z]{1,5}\.|R\s+N[°º]|Ley|LEY|Res|Acuerdo|Directiva|DIRECTIVA|Decreto|Ordenanza|Oficio|Casaci|Exp|EXP|STC|Fe de|TUO|"
-    r"PROYECTO|Convenio|Convención|RTF|Sentencia|Pleno|Anexo|Reglamento)[^a-z]*\b.*(?:N\s*[°º.]|\d)"
+    r"PROYECTO|Comunicado|COMUNICADO|Convenio|Convención|RTF|Sentencia|Pleno|Anexo|Reglamento)[^a-z]*\b.*(?:N\s*[°º.]|\d)"
 )
 
 MARCA = r"\(\s?(?:\*+|\d{1,2})\)"
@@ -157,7 +157,8 @@ ETIQUETA = re.compile(
     r"^\s*[\"“”']?\s*(\d+(?:-[A-ZÑ])?(?:\.\d+)+)(?:\.\s*-?\s*|\s+)(?=\S)"
     r"|^\s*[\"“”']?\s*(\d{1,2}|[a-zñ]{1,2}|[IVX]{1,5})\s*(?:\)|\.\s*-|\.(?!\d)|-)\s*\S"
 )
-ETIQUETA_CITADA = re.compile(r"\b(\d{1,2}(?:\.\d{1,2})?|[a-zñ])\b\s*\)?")
+# «Literales y párrafo» no cita el literal y.
+ETIQUETA_CITADA = re.compile(r"\b(?!y\s+p[áa]rrafo)(\d{1,2}(?:\.\d{1,2})?|[a-zñ])\b\s*\)?")
 INCISO_CITADO = re.compile(r"\b(?:incisos?|literal(?:es)?|numeral(?:es)?)\s+(?:\w{1,3}\)(?:,|\s+[yeo]\b)?\s*)+", re.IGNORECASE)
 """El paréntesis de «inciso d)» no cierra ninguno."""
 OMISION = re.compile(r"\.\.\.|…")

@@ -392,7 +392,7 @@ add it to `catalogo/actos.json` and write one entry per article in the
 | `entero`          | The passages replace the whole article                                                                |
 | `tras`, `nivel`   | The unit is new and goes after `tras`. `nivel` makes it a chapter or other heading                    |
 | `derogar`         | The act repeals the article. `linea` is the line that proves it                                       |
-| `suprimir`        | A ruling removes `expresiones` from `parrafo` and leaves `aviso` on it                                |
+| `suprimir`        | A ruling removes `expresiones` from `parrafo`, or all of it, and may leave `aviso` on it              |
 | `por_reglamentar` | The change waits for another act. The value says which one, and `linea` is the line that proves it    |
 | `renumerar`       | The number the act cites and the number the archive uses                                              |
 | `nota`            | The line of the annotation that announces the change, when it is not in the article                   |

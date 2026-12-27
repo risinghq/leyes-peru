@@ -41,7 +41,9 @@ def historia(clave, identificador):
 
 
 def texto_de(registro, entrada):
-    cuerpo = entrada["texto"] or f'Derogado desde {entrada["desde"]} por [{entrada["actos"][-1]}]({entrada["fuente"]}).'
+    acto = entrada["actos"][-1]
+    cese = "Declarado inconstitucional, sin efecto" if acto.startswith("expediente-") else "Derogado"
+    cuerpo = entrada["texto"] or f'{cese} desde {entrada["desde"]} por [{acto}]({entrada["fuente"]}).'
     sumilla = f'*{entrada["sumilla"]}*\n\n' if entrada["sumilla"] else ""
     return f'# {registro["titulo"]}\n\n{sumilla}{cuerpo}\n'
 

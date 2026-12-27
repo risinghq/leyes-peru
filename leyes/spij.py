@@ -10,6 +10,11 @@ ARTICULO_AGREGADO = re.compile(r"\d+-[A-ZÑ]")
 
 # Un título sustituido entero suprime los artículos que el texto nuevo no repite.
 BLOQUE_SUSTITUIDO = "sustituido"
+INCONSTITUCIONAL = "inconstitucional"
+# «Declarado inconstitucional por» se lee como cualquier otro cambio, con el verbo cortado en su raíz.
+ANULA = frozenset({INCONSTITUCIONAL, "declarad"})
+
+FALLO_SIN_DELIMITAR = "sentencia que declara inconstitucional un texto que la anotación no delimita"
 
 # Estados de una anotación que la lectura no pudo aplicar sin más.
 POR_REVISAR = "por revisar"
@@ -288,6 +293,10 @@ class Lector:
         if nivel and self.espera is None:
             self.volcar_previa()
             self.abrir_nivel(numero, texto, nivel)
+            _, abre, cierra = g.separar_comillas(sin_marcas)
+            if abre and cierra and self.citas:
+                # La norma reescribe solo el encabezado: los artículos que siguen conservan su origen.
+                self.citas.pop()
             return True
 
         articulo = g.numero_de_articulo(texto)
@@ -540,7 +549,7 @@ class Lector:
     def derogacion_registrada(self, unidad, version):
         return any(
             cambio.unidad == unidad.id and cambio.acto.desde == version["desde"]
-            and (cambio.verbo == BLOQUE_SUSTITUIDO or self.deroga(cambio))
+            and (cambio.verbo in {BLOQUE_SUSTITUIDO, *ANULA} or self.deroga(cambio))
             for cambio in self.cambios
         )
 
@@ -596,7 +605,8 @@ class Lector:
             cuerpo = self.empezar_sustitucion(cuerpo, abre)
         elif self.actual.clase == "disposicion" and g.NUMERAL_CON_CITA.match(texto):
             self.abrir_cita(None, "numeral-citado")
-        elif abre and not self.citas:
+        elif abre and (not self.citas or cierra and self.citas[-1].ambito == "bloque"):
+            # Un párrafo con sus propias comillas dentro de un bloque citado no cierra el bloque.
             self.abrir_cita(None)
 
         if cuerpo:
@@ -703,7 +713,7 @@ class Lector:
                 self.resolver_mencion(resolucion, numero, texto, acto)
                 return
         if g.FALLO_EN_UNA_MENCION.search(texto):
-            self.pendiente(numero, "sentencia que declara inconstitucional un texto que la anotación no delimita", texto)
+            self.pendiente(numero, FALLO_SIN_DELIMITAR, texto)
             return
         if acto and self.actual and self.actual.clase == "nivel" and g.DEROGACION_DEL_NIVEL.match(texto):
             self.derogaciones_anunciadas[tuple(self.ruta.items())] = (self.actual.id, numero, texto)
@@ -725,7 +735,7 @@ class Lector:
             raise ValueError(f"acción inválida para una mención: {resolucion['unidad']}")
 
         fallo = self.acto_registrado(resolucion["acto"]) if "acto" in resolucion else acto
-        self.cambios.append(Cambio(self.actual.id, numero, "inconstitucional", fallo, texto))
+        self.cambios.append(Cambio(self.actual.id, numero, INCONSTITUCIONAL, fallo, texto))
         if resolucion["accion"] == "suprimir":
             self.suprimir(resolucion, fallo)
         else:
@@ -891,7 +901,7 @@ class Lector:
         self.pendiente(espera.linea, resolucion["motivo"], espera.anotacion, ESTADO_DE_LA_ACCION[resolucion["accion"]])
         if g.ANUNCIA_TEXTO.search(espera.anotacion):
             self.espera = replace(espera, ambito="vigencia-pendiente")
-        elif resolucion["accion"] != "sin-efecto":
+        elif resolucion["accion"] != "sin-efecto" and not espera.sustituye:
             self.aplazar_incorporacion(espera)
 
     def vivos(self):
@@ -911,7 +921,7 @@ class Lector:
 
     def tramo(self, espera, etiqueta, nuevo=""):
         vivos = self.vivos()
-        if not vivos and self.actual.incorporacion_pendiente and espera.ambito == "unidad":
+        if not vivos and espera.ambito == "unidad" and (self.actual.incorporacion_pendiente or self.anulada_entera()):
             return [], None
         if not vivos:
             return [], "no queda texto vigente que cambiar"
@@ -933,6 +943,17 @@ class Lector:
             if not parrafo.dentro_de_numeral and g.etiqueta(parrafo.texto) == etiqueta:
                 return vivos[posicion:], None
         return [], f"no hay un texto vigente con la etiqueta {etiqueta}"
+
+    def anulada_entera(self):
+        """Una sentencia dejó la unidad sin texto: una ley posterior puede escribirla de nuevo."""
+        cierres = {parrafo.acto_fin for parrafo in self.actual.parrafos if parrafo.hasta == self.ultimo_cierre()}
+        return any(
+            cambio.unidad == self.actual.id and cambio.verbo in ANULA and cambio.acto.id in cierres
+            for cambio in self.cambios
+        )
+
+    def ultimo_cierre(self):
+        return max((parrafo.hasta for parrafo in self.actual.parrafos if parrafo.hasta), default=None)
 
     def cerrar(self, espera, etiqueta, nuevo=""):
         dia = espera.acto.desde
@@ -1063,7 +1084,7 @@ class Lector:
             return
         anulada = g.identificar_acto(*g.ACTO.search(norma).groups())
         dia = fallo.desde
-        self.cambios.append(Cambio(self.actual.id, numero, "inconstitucional", fallo))
+        self.cambios.append(Cambio(self.actual.id, numero, INCONSTITUCIONAL, fallo))
         self.actual.notas.append(Nota(numero, texto, fallo.id))
 
         anulados = [p for p in self.actual.parrafos if p.acto == anulada and p.hasta is None]
