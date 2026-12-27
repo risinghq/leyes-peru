@@ -294,6 +294,11 @@ class Lector:
             self.leer_articulo(numero, texto, articulo)
             return True
 
+        titulada = g.DISPOSICION_TITULADA.match(sin_marcas)
+        if titulada:
+            self.leer_disposicion_titulada(numero, texto, titulada)
+            return True
+
         disposicion = g.DISPOSICION.match(texto) if self.seccion else None
         if disposicion and self.espera is None:
             sumilla = self.tomar_sumilla()
@@ -302,6 +307,17 @@ class Lector:
             self.agregar_resto(numero, texto, disposicion.end())
             return True
         return False
+
+    def leer_disposicion_titulada(self, numero, texto, titulada):
+        seccion = g.PLURAL_DE_DISPOSICION[titulada[2].lower()]
+        clave = f"{seccion}-{g.identificador(titulada[1])}"
+        if self.espera is not None and self.actual is not None and self.actual.id == clave:
+            self.agregar(numero, texto[: titulada.start(1)])
+            return
+
+        sumilla = self.tomar_sumilla()
+        self.seccion = seccion
+        self.abrir(clave, "disposicion", numero, titulada[1], sumilla, g.APERTURA.match(texto))
 
     def sustituir_bloque(self, nivel):
         espera, self.espera = self.espera, None

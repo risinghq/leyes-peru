@@ -609,6 +609,40 @@ class CodigosTest(unittest.TestCase):
                 self.assertIn(antes, consulta(*procesal, vispera).stdout)
                 self.assertIn(despues, consulta(*procesal, inicio).stdout)
 
+    def test_cada_disposicion_con_rotulo_propio_es_una_unidad_con_su_fecha(self):
+        electoral = ("--norma", "pe-ley-organica-elecciones-ley-26859", "--fecha")
+        original = consulta("ver", "transitorias-decimoctava", *electoral, "2025-01-15").stdout
+        sustituida = consulta("ver", "transitorias-decimoctava", *electoral, "2025-01-16").stdout
+        titulo = consulta("ver", "titulo-xvii", *electoral, "2026-05-16").stdout
+
+        self.assertIn("La convocatoria a Elecciones Generales 2026", original)
+        self.assertNotIn("porcentaje de libre designación", original)
+        self.assertIn("porcentaje de libre designación", sustituida)
+        self.assertNotIn("La convocatoria a Elecciones Generales 2026", titulo)
+
+    def test_las_sentencias_electorales_retiran_solo_la_frase_inconstitucional(self):
+        for articulo, vispera, inicio, retirada, conservada in (
+            ("107", "2022-12-03", "2022-12-04", "violación de la libertad sexual; el impedimento", "violación de la libertad sexual."),
+            ("113", "2022-12-03", "2022-12-04", "violación de la libertad sexual; el impedimento", "violación de la libertad sexual."),
+            ("191", "2001-04-05", "2001-04-06", "sólo se pueden difundir proyecciones", "En caso de incumplimiento, se sancionará"),
+        ):
+            with self.subTest(articulo=articulo):
+                electoral = ("ver", articulo, "--norma", "pe-ley-organica-elecciones-ley-26859", "--fecha")
+                despues = consulta(*electoral, inicio).stdout
+
+                self.assertIn(retirada, consulta(*electoral, vispera).stdout)
+                self.assertNotIn(retirada, despues)
+                self.assertIn(conservada, despues)
+
+    def test_una_anotacion_sobre_los_dos_ultimos_parrafos_fecha_ambos(self):
+        electoral = ("ver", "113", "--norma", "pe-ley-organica-elecciones-ley-26859", "--fecha")
+        antes, despues = (consulta(*electoral, dia).stdout for dia in ("2018-01-09", "2018-01-10"))
+
+        for parrafo in ("No pueden ser candidatos a los cargos de Congresista", "Tampoco pueden ser candidatos a los cargos"):
+            with self.subTest(parrafo=parrafo):
+                self.assertNotIn(parrafo, antes)
+                self.assertIn(parrafo, despues)
+
     def test_una_exigencia_que_rige_por_territorio_se_avisa(self):
         resultado = consulta("ver", "491", "--norma", "pe-codigo-procesal-civil-dl-768", "--fecha", "2026-12-01")
 
@@ -624,6 +658,11 @@ class CodigosTest(unittest.TestCase):
                 resultado = consulta("ver", articulo, "--norma", norma, "--fecha", "2013-07-01")
 
                 self.assertIn(texto, resultado.stdout)
+
+        electoral = consulta("ver", "192", "--norma", "pe-ley-organica-elecciones-ley-26859", "--fecha", "2026-05-16")
+
+        self.assertIn("A partir de la convocatoria de las elecciones", electoral.stdout)
+        self.assertNotIn("0304-2015-JNE", electoral.stdout)
 
     def test_el_articulo_sin_fecha_de_inicio_no_figura_en_el_texto_original(self):
         resultado = consulta("ver", "29-A", "--norma", "pe-codigo-penal-dl-635", "--fecha", "2000-01-01")

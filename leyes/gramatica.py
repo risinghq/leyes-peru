@@ -18,7 +18,7 @@ ROTULO_EDITORIAL = re.compile(
     re.IGNORECASE,
 )
 CITA_DE_NORMA = re.compile(
-    r"^(?:[A-Z]{1,5}\.|Ley|LEY|Res|Acuerdo|Directiva|DIRECTIVA|Decreto|Ordenanza|Oficio|Casaci|Exp|EXP|STC|Fe de|TUO|"
+    r"^(?:[A-Z]{1,5}\.|R\s+N[°º]|Ley|LEY|Res|Acuerdo|Directiva|DIRECTIVA|Decreto|Ordenanza|Oficio|Casaci|Exp|EXP|STC|Fe de|TUO|"
     r"PROYECTO|Convenio|Convención|RTF|Sentencia|Pleno|Anexo|Reglamento)[^a-z]*\b.*(?:N\s*[°º.]|\d)"
 )
 
@@ -43,7 +43,7 @@ SUSPENSION = re.compile(
 ORDINAL_SIMPLE = r"(?:Primero?|Segundo|Tercero?|Cuarto|Quinto|Sexto|S[eé]p?timo|Octavo|Noveno|[ÚU]ltimo|Pen[úu]ltimo)"
 ORDINAL = rf"(?:(?:D[ée]cimo|Vig[ée]simo)(?:\s+{ORDINAL_SIMPLE})?|{ORDINAL_SIMPLE})"
 UNIDAD = (
-    rf"(?:{ORDINAL}(?:\s+y\s+{ORDINAL})?\s+)?"
+    rf"(?:(?:{ORDINAL}(?:\s+y\s+{ORDINAL})?|(?:Dos|Tres)\s+[úu]ltimos)\s+)?"
     r"(?:Art[íi]culos?|Norma|Incisos?|Numeral(?:es)?|Literal(?:es)?|Acápites?|P[áa]rrafos?|Extremo|Encabezado|Ep[íi]grafe|"
     r"Denominaci[óo]n|Subt[íi]tulo|Sumilla|T[íi]tulo|(?:Sub[\s-]*)?Cap[íi]tulo|Secci[óo]n|Libro|Texto(?:\s+introductorio)?|Disposici[óo]n(?:es)?|"
     r"Definici[óo]n|Rubro|Nombre(?:\s+del\s+(?:T[íi]tulo|Cap[íi]tulo))?)"
@@ -141,12 +141,18 @@ SECCION_DE_DISPOSICIONES = re.compile(
     r"^\s*[\"“]?\s*(DISPOSICI(?:ONES|[ÓO]N)\s+(?:COMPLEMENTARIAS?|FINAL(?:ES)?|TRANSITORIAS?|"
     r"ESPECIAL(?:ES)?|MODIFICATORIAS?|DEROGATORIAS?)[A-ZÁÉÍÓÚÑ ,]*)$"
 )
-DISPOSICION = re.compile(
-    r"^\s*[\"“]?\s*((?:PRIMERA|SEGUNDA|TERCERA|CUARTA|QUINTA|SEXTA|S[EÉ]P?TIMA|OCTAVA|NOVENA|D[EÉ]CIMO?A?|UND[EÉ]CIMA|"
-    r"DUOD[EÉ]CIMA|(?:VI|TRI|CUADRA|QUINCUA|SEXA|SEPTUA)G[EÉ]SIM[OA]|[ÚU]NICA)(?:\s*(?:PRIMERA|SEGUNDA|TERCERA|CUARTA|QUINTA|SEXTA|S[EÉ]P?TIMA|OCTAVA|"
-    r"NOVENA))?)\s*(?:\.\s*-|[.:]|-|–)\s*",
+UNIDAD_DE_DISPOSICION = r"(?:PRIMERA|SEGUNDA|TERCERA|CUARTA|QUINTA|SEXTA|S[EÉ]P?TIMA|OCTAVA|NOVENA)"
+ORDINAL_DE_DISPOSICION = (
+    rf"(?:{UNIDAD_DE_DISPOSICION}|D[EÉ]CIMO?A?|UND[EÉ]CIMA|DUOD[EÉ]CIMA|"
+    rf"(?:VI|TRI|CUADRA|QUINCUA|SEXA|SEPTUA)G[EÉ]SIM[OA]|[ÚU]NICA)(?:\s*{UNIDAD_DE_DISPOSICION})?"
+)
+DISPOSICION = re.compile(rf"^\s*[\"“]?\s*({ORDINAL_DE_DISPOSICION})\s*(?:\.\s*-|[.:]|-|–)\s*", re.IGNORECASE)
+DISPOSICION_TITULADA = re.compile(
+    rf"^\s*[\"“]?\s*({ORDINAL_DE_DISPOSICION})\s+DISPOSICI[ÓO]N\s+(TRANSITORIA|FINAL|COMPLEMENTARIA)\s*$",
     re.IGNORECASE,
 )
+"""«Quinta Disposición Transitoria», sola en su línea: la clase va en cada rótulo y no en un título común."""
+PLURAL_DE_DISPOSICION = {"transitoria": "transitorias", "final": "finales", "complementaria": "complementarias"}
 ETIQUETA = re.compile(
     r"^\s*[\"“”']?\s*(\d+(?:-[A-ZÑ])?(?:\.\d+)+)(?:\.\s*-?\s*|\s+)(?=\S)"
     r"|^\s*[\"“”']?\s*(\d{1,2}|[a-zñ]{1,2}|[IVX]{1,5})\s*(?:\)|\.\s*-|\.(?!\d)|-)\s*\S"
