@@ -1211,6 +1211,34 @@
       "criterio": "Cuarta disposición complementaria final. Fecha calculada: 180 días calendario desde la publicación."
     }
   },
+  "ley-26636": {
+    "titulo": "Ley 26636. Ley Procesal del Trabajo",
+    "publicacion": "1996-06-24",
+    "clase": "reforma",
+    "norma": "pe-ley-organica-poder-judicial-tuo-ds-017-93-jus",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26636.pdf",
+    "vigencia": {
+      "desde": "1996-09-22",
+      "no_antes": "1996-06-25",
+      "clausula": "La Presente Ley entra en vigencia a los noventa (90) días de su publicación.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26636.pdf",
+      "criterio": "Segunda disposición transitoria. Fecha calculada: 90 días calendario desde la publicación."
+    }
+  },
+  "expediente-00004-2006-pi-tc": {
+    "titulo": "Sentencia del Tribunal Constitucional sobre la Ley 28665, justicia militar policial",
+    "publicacion": "2006-04-21",
+    "clase": "sentencia",
+    "norma": "pe-ley-organica-poder-judicial-tuo-ds-017-93-jus",
+    "fuente": "https://www.tc.gob.pe/jurisprudencia/2006/00004-2006-AI.pdf",
+    "vigencia": {
+      "desde": "2007-01-01",
+      "no_antes": "2006-04-22",
+      "clausula": "dispuso una vacatio sententiae que vencía el 31 de diciembre de 2006",
+      "fuente": "https://tc.gob.pe/jurisprudencia/2008/00005-2007-AI.html",
+      "criterio": "La sentencia difirió sus efectos seis meses. La aclaración del 13 de junio de 2006 los contó desde su notificación, cuya fecha no se halló. La sentencia 00005-2007-PI/TC fija el final del plazo en el 31 de diciembre de 2006."
+    }
+  },
   "ley-29497": {
     "titulo": "Ley 29497. Nueva Ley Procesal del Trabajo",
     "publicacion": "2010-01-15",

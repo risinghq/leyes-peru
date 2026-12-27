@@ -1,4 +1,5 @@
 from leyes import (
+    compilacion,
     congresistas,
     constitucion,
     contraste,
@@ -18,6 +19,7 @@ from leyes import (
 
 def del_texto():
     yield f"Fuentes archivadas con su sha256. Capturas: {fuentes.revisar()}."
+    yield f"Archivos de correcciones y decisiones: {compilacion.revisar_decisiones()}."
     for clave, articulos in ediciones.revisar():
         yield f"Edición {clave}. Artículos: {articulos}."
     yield f"Compilaciones fundacionales. Normas: {contraste.revisar_compilaciones()}."

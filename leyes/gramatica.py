@@ -71,7 +71,7 @@ ANUNCIA_TEXTO = re.compile(
     re.IGNORECASE,
 )
 CAMBIO_ANUNCIADO = re.compile(
-    r"\b(?:modific|incorpor|deroga)\w+.*\bcorrespondiendo al\b"
+    r"\b(?:modific|incorpor|deroga)\w*.*\bcorrespondiendo al\b"
     r"|\bse\s+(?:modifican?|incorporan?)\s+(?:(?:el|los)\s+art[íi]culos?\s+(?:\d|[IVX]+\b)|un\s+\w+\s+p[áa]rrafo\s+en\b)"
     r"|\bincorporando\s+el\s+art[íi]culo\s+\d"
     r"|\bse\s+dispone\s+la\s+derogaci[óo]n\s+del\s+art[íi]culo\s+\d",

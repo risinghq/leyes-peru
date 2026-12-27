@@ -107,10 +107,12 @@ in the state `por revisar` needs a decision. There are five outcomes:
   If it defers a single paragraph, add its first words as `parrafo`. If the date
   applies only in some districts, name them in `territorio` and explain the
   others in `resto`.
-- **SPIJ omits a change that the gazette prints.** Add a correction to the law
-  in [`catalogo/instrumentos.json`](../catalogo/instrumentos.json). Its `leer`
-  repeats the line, then adds the missing annotation and the new text after
-  `\n`. Give the gazette as `fuente`.
+- **SPIJ omits a change that the gazette prints.** Add a correction to
+  `catalogo/correcciones/<capture>.json`. Its `leer` repeats the line, then adds
+  the missing annotation and the new text after `\n`. Give the gazette as
+  `fuente`. `leer` takes the place of the words in `empieza` and keeps the rest
+  of the line. Add `"linea_completa": true` to replace the whole line, or to
+  remove it with an empty `leer`.
 - **A repealed article still applies in some judicial districts.** Add it to
   [`catalogo/ultractividad.json`](../catalogo/ultractividad.json) with the
   clause that keeps it and the law whose calendar replaces it.
@@ -411,9 +413,9 @@ has no reason yet. Find the publication of the act that last changed the text,
 and read it:
 
 - **The archive is wrong and the publication proves it.** Correct it. A fault in
-  the SPIJ capture goes in `correcciones`, in `catalogo/instrumentos.json`. A
-  change that the reader applied wrongly gets a resolution or a fix in the
-  reader. The row then disappears.
+  the SPIJ capture goes in `catalogo/correcciones/<capture>.json`. A change that
+  the reader applied wrongly gets a resolution or a fix in the reader. The row
+  then disappears.
 - **The archive is right, or no publication settles it.** Add a decision to
   `catalogo/contrastes/<law>.json` with `unidad`, `empieza`, `clase` and
   `detalle`. `empieza` holds the first words of the paragraph.

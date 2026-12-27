@@ -566,6 +566,29 @@ class CodigosTest(unittest.TestCase):
 
                 self.assertIn(f"Derogado desde {inicio} por [{acto}]", resultado.stdout)
 
+    def test_la_ley_judicial_fecha_las_derogaciones_que_la_captura_calla_o_ubica_mal(self):
+        judicial = ("--norma", "pe-ley-organica-poder-judicial-tuo-ds-017-93-jus", "--fecha")
+        for articulo, inicio, acto in (
+            ("69", "2001-10-26", "ley-27539"),
+            ("111", "1996-04-12", "ley-26586"),
+            ("223", "1994-12-08", "ley-26397"),
+            ("254", "1996-04-12", "ley-26586"),
+        ):
+            with self.subTest(articulo=articulo):
+                self.assertIn(f"Derogado desde {inicio} por [{acto}]", consulta("ver", articulo, *judicial, inicio).stdout)
+
+        self.assertIn("Para ser Secretario de Juzgado", consulta("ver", "252", *judicial, "2026-01-01").stdout)
+
+    def test_la_ley_judicial_cambia_solo_la_materia_que_cada_ley_transcribe(self):
+        judicial = ("ver", "57", "--norma", "pe-ley-organica-poder-judicial-tuo-ds-017-93-jus", "--fecha")
+        original, laboral, alimentos = (consulta(*judicial, dia).stdout for dia in ("1996-09-21", "1996-09-22", "2004-12-29"))
+
+        self.assertIn("2.- De las acciones individuales sobre cese de hostilidad;", original)
+        self.assertNotIn("cese de hostilidad", laboral)
+        self.assertIn("con la cuantía y los requisitos señalados por el Consejo Ejecutivo", laboral)
+        self.assertNotIn("con la cuantía y los requisitos señalados por el Consejo Ejecutivo", alimentos)
+        self.assertIn("4. De los procesos referidos al derecho alimentario", alimentos)
+
     def test_la_sentencia_mencionada_cierra_el_inciso_y_conserva_los_demas(self):
         procesal = ("--norma", "pe-codigo-procesal-civil-dl-768")
         antes = consulta("ver", "648", *procesal, "--fecha", "1997-03-07").stdout
@@ -865,17 +888,32 @@ class ContrasteTest(ConCopia):
                 self.assertIn("conserva diferencias por decidir", resultado.stderr)
 
     def test_lo_que_falta_en_el_corpus_aparece_desde_la_referencia(self):
-        instrumentos = self.leer("catalogo/instrumentos.json")
-        for captura in instrumentos["pe-codigo-penal-dl-635"]["capturas"]:
-            captura["correcciones"] = [
-                correccion for correccion in captura.get("correcciones", ()) if "5. La víctima tenga discapacidad" not in correccion["leer"]
-            ]
-        self.escribir("catalogo/instrumentos.json", instrumentos)
+        correcciones = "catalogo/correcciones/H682692.json"
+        self.escribir(correcciones, [
+            correccion for correccion in self.leer(correcciones) if "5. La víctima tenga discapacidad" not in correccion["leer"]
+        ])
 
         consulta("construir", raiz=self.copia)
 
         cola = (self.copia / "revision/pe-codigo-penal-dl-635-contraste.tsv").read_text(encoding="utf-8")
         self.assertIn("referencia\tpor decidir\t\t5 la victima tenga discapacidad sea adulta mayor", cola)
+
+    def test_una_derogacion_anunciada_en_otra_numeracion_queda_por_revisar(self):
+        correcciones = "catalogo/correcciones/H759647.json"
+        self.escribir(correcciones, [c for c in self.leer(correcciones) if c["linea"] != "H759647:3692"])
+
+        consulta("construir", raiz=self.copia)
+
+        cola = (self.copia / "revision/pe-ley-organica-poder-judicial-tuo-ds-017-93-jus.tsv").read_text(encoding="utf-8")
+        self.assertIn("223\tpor revisar\tH759647:3692\tmodificación anunciada sin su texto", cola)
+
+    def test_las_correcciones_de_una_captura_desconocida_se_rechazan(self):
+        (self.copia / "catalogo/correcciones/H759647.json").rename(self.copia / "catalogo/correcciones/H75964.json")
+
+        resultado = consulta("check", raiz=self.copia)
+
+        self.assertNotEqual(resultado.returncode, 0)
+        self.assertIn("decisiones sin su norma o su captura en catalogo/correcciones: ['H75964']", resultado.stderr)
 
     def test_una_decision_sin_su_diferencia_se_rechaza(self):
         decisiones = self.leer(self.DECISIONES)

@@ -1,7 +1,7 @@
 from functools import cache
 
 from leyes import enmiendas, fuentes, gramatica, notas_al_pie, spij
-from leyes.corpus import ROOT, exigir_https, leer_json
+from leyes.corpus import exigir_https, leer_json, leer_lista, registros
 
 CONSTITUCION = "constitucion-1993"
 ROTULOS = {
@@ -71,7 +71,8 @@ def corregir_lectura(renglones, correcciones):
         for posicion in reversed(posiciones):
             numero, renglon = renglones[posicion]
             cuerpo = gramatica.compactar(renglon)
-            lectura = correccion["leer"] + cuerpo[len(esperado):]
+            resto = "" if correccion.get("linea_completa") else cuerpo[len(esperado):]
+            lectura = correccion["leer"] + resto
             renglones[posicion:posicion + 1] = [(numero, parte) for parte in lectura.split("\n")]
 
 
@@ -92,7 +93,7 @@ def renglones(registro, textos=None):
         propios = fuentes.lineas(parte["id"], (textos or {}).get(parte["id"]))
         fin = ubicar(propios, parte["fin"], parte.get("ocurrencia_fin", 1)) if "fin" in parte else len(propios)
         acotados = propios[ubicar(propios, parte["inicio"], parte["ocurrencia"]):fin]
-        corregir_lectura(acotados, parte.get("correcciones", ()))
+        corregir_lectura(acotados, leer_lista(f"catalogo/correcciones/{parte['id']}.json"))
         leidos += reemplazar_referencias(acotados, parte.get("sustituciones", ()))
     for inserto in registro.get("insertos", ()):
         posicion = ubicar(leidos, inserto["antes_de"], 1)
@@ -115,8 +116,21 @@ def quitar_punto_a_titulos(lineas, excepciones):
 
 
 def resoluciones(clave):
-    ruta = f"revision/{clave}.json"
-    return leer_json(ruta) if (ROOT / ruta).is_file() else []
+    return leer_lista(f"revision/{clave}.json")
+
+
+def revisar_decisiones():
+    """Un archivo con el nombre equivocado no se leería, y sus decisiones faltarían sin aviso."""
+    capturas = {parte["id"] for registro in instrumentos().values() for parte in registro["capturas"]}
+    duenos = {"catalogo/correcciones": capturas, "catalogo/contrastes": instrumentos().keys(), "revision": instrumentos().keys()}
+
+    archivos = 0
+    for directorio, claves in duenos.items():
+        decididas = registros(directorio).keys()
+        if ajenas := decididas - claves:
+            raise ValueError(f"decisiones sin su norma o su captura en {directorio}: {sorted(ajenas)}")
+        archivos += len(decididas)
+    return archivos
 
 
 def incorporaciones(registro, lineas):
