@@ -10494,6 +10494,381 @@
       }
     ]
   },
+  "ley-31354": {
+    "proyecto": "00136/2021-CR",
+    "acumulados": [
+      "00113/2021-CR",
+      "00128/2021-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2021-10-01",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31354 - LEY QUE INCORPORA DISPOSICIÓN TRANSITORIA A LA LEY ORGÁNICA DE ELECCIONES"
+      },
+      {
+        "fecha": "2021-10-01",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31354"
+      },
+      {
+        "fecha": "2021-09-30",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 6 - LEY QUE INCORPORA DISPOSICIÓN TRANSITORIA A LA LEY ORGÁNICA DE ELECCIONES"
+      },
+      {
+        "fecha": "2021-09-29",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 93 votos a favor, 15 en contra y 5 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTQ1MDY=/pdf",
+        "votos": {
+          "favor": 93,
+          "contra": 15,
+          "abstencion": 5
+        }
+      },
+      {
+        "fecha": "2021-09-16",
+        "estado": "RECHAZADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN"
+      },
+      {
+        "fecha": "2021-09-16",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "CONGRESISTA GUERRA GARCÍA"
+      },
+      {
+        "fecha": "2021-09-16",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - PRIMERA VOTACIÓN (DICTAMEN EN MINORÍA) · 68 votos a favor, 33 en contra y 14 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTQ1NTk=/pdf",
+        "votos": {
+          "favor": 68,
+          "contra": 33,
+          "abstencion": 14
+        }
+      },
+      {
+        "fecha": "2021-09-16",
+        "estado": "RECHAZADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - PRIMERA VOTACIÓN (DICTAMEN EN MAYORÍA)"
+      },
+      {
+        "fecha": "2021-09-16",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN"
+      },
+      {
+        "fecha": "2021-09-16",
+        "estado": "RECHAZADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA"
+      },
+      {
+        "fecha": "2021-09-16",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · EN MINORÍA - FÓRMULA SUSTITUTORIA - (EN RELATORÍA 16/09/21)"
+      },
+      {
+        "fecha": "2021-09-16",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE ESTABLECE REGLAS ELECTORALES APLICABLES EN LAS ELECCIONES REGIONALES Y MUNICIPALES DEL AÑO 2022 (EN RELATORÍA 16/09/21)"
+      },
+      {
+        "fecha": "2021-09-08",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento"
+      },
+      {
+        "fecha": "2021-09-06",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE INCORPORA LA UNDÉCIMA DISPOSICIÓN TRANSITORIA DE LA LEY 26859, LEY ORGÁNICA DE ELECCIONES"
+      }
+    ]
+  },
+  "ley-31357": {
+    "proyecto": "00296/2021-JNE",
+    "acumulados": [
+      "00285/2021-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2021-10-31",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31357 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, Y LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, CON LA FINALIDAD DE ASEGURAR EL DESARROLLO DE LAS ELECCIONES REGIONALES Y MUNICIPALES DEL AÑO 2022 EN EL MARCO DE LA LUCHA CONTRA LA COVID-19"
+      },
+      {
+        "fecha": "2021-10-30",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31357"
+      },
+      {
+        "fecha": "2021-10-30",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 8 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, Y LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, CON LA FINALIDAD DE ASEGURAR EL DESARROLLO DE LAS ELECCIONES REGIONALES Y MUNICIPALES DEL AÑO 2022 EN EL MARCO DE LA LUCHA CONTRA LA COVID-19"
+      },
+      {
+        "fecha": "2021-10-28",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN NOMINAL - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 80 votos a favor, 34 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTUwODc=/pdf",
+        "votos": {
+          "favor": 80,
+          "contra": 34,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2021-10-28",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN NOMINAL - RECONSIDERACIÓN DE LA VOTACIÓN DE LA EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 79 votos a favor, 33 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTg3NA==/pdf",
+        "votos": {
+          "favor": 79,
+          "contra": 33,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2021-10-28",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN A LA VOTACIÓN DE LA EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+      },
+      {
+        "fecha": "2021-10-28",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTg3Mg==/pdf"
+      },
+      {
+        "fecha": "2021-10-28",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN DE LA UNDÉCIMA DISPOSICIÓN TRANSITORIA DEL ART. 3 DEL TEXTO SUSTITUTORIO (RECHAZADA)"
+      },
+      {
+        "fecha": "2021-10-28",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUARTA DISPOSICIÓN TRANSITORIA DEL ART. 2 DEL TEXTO SUSTITUTORIO"
+      },
+      {
+        "fecha": "2021-10-28",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN A LA VOTACIÓN DE LA UNDÉCIMA DISPOSICIÓN TRANSITORIA DEL ARTÍCULO 3 DEL TEXTO SUSTITUTORIO"
+      },
+      {
+        "fecha": "2021-10-28",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUARTA DISPOSICIÓN TRANSITORIA DEL ART. 2 DEL TEXTO SUSTITUTORIO · 53 votos a favor, 30 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTg3NQ==/pdf",
+        "votos": {
+          "favor": 53,
+          "contra": 30,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2021-10-28",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - UNDÉCIMA DISPOSICIÓN TRANSITORIA DEL ART. 3 DEL TEXTO SUSTITUTORIO (RECHAZADA)"
+      },
+      {
+        "fecha": "2021-10-28",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN A LA VOTACIÓN DE LA CUARTA DISPOSICIÓN TRANSITORIA DEL ARTÍCULO 2 DEL TEXTO SUSTITUTORIO"
+      },
+      {
+        "fecha": "2021-10-28",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUARTA DISPOSICIÓN TRANSITORIA DEL ART. 2 DEL TEXTO SUSTITUTORIO (RECHAZADA)"
+      },
+      {
+        "fecha": "2021-10-28",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO CON EXCEPCIÓN DE LA CUARTA DISPOSICIÓN TRANSITORIA DEL ARTÍCULO 2 Y LA UNDÉCIMA DISPOSICIÓN TRANSITORIA DE ARTÍCULO 3 · 61 votos a favor, 21 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTg2Nw==/pdf",
+        "votos": {
+          "favor": 61,
+          "contra": 21,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2021-10-28",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA VOTAR POR SEPARADO LA 4TA. DISPOSICIÓN TRANSITORIA (APROBADA)"
+      },
+      {
+        "fecha": "2021-10-28",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "NUEVO TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN"
+      },
+      {
+        "fecha": "2021-10-27",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN Y REGLAMENTO"
+      },
+      {
+        "fecha": "2021-10-21",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN Y REGLAMENTO"
+      },
+      {
+        "fecha": "2021-10-11",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE INCENTIVA LA PARTICIPACIÓN DE MIEMBROS DE MESA Y ESTABLECE REGLAS ELECTORALES APLICABLES EN LAS ELECCIONES REGIONALES Y MUNICIPALES DEL AÑO 2022 (EN RELATORÍA 12/10/21)"
+      },
+      {
+        "fecha": "2021-09-29",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento"
+      },
+      {
+        "fecha": "2021-09-28",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE ESTABLECE NORMAS TRANSITORIAS EN LA LEGISLACIÓN ELECTORAL PARA LAS ELECCIONES REGIONALES Y MUNICIPALES DEL AÑO 2022, EN EL MARCO DE LA EMERGENCIA NACIONAL SANITARIA OCASIONADA POR EL COVID-19"
+      }
+    ]
+  },
+  "ley-31432": {
+    "proyecto": "00426/2021-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2022-03-05",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31432 - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA PROMOVER EL DESARROLLO DE PROYECTOS NACIONALES E INTERNACIONALES DE CIENCIA, TECNOLOGÍA E INNOVACIÓN, Y DECLARA DE INTERÉS NACIONAL LA CONSTRUCCIÓN DEL OBSERVATORIO DE RAYOS GAMMA DE CAMPO AMPLIO DEL HEMISFERIO SUR (SWGO) EN EL SUR DEL PAÍS"
+      },
+      {
+        "fecha": "2022-03-04",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA PROMOVER EL DESARROLLO DE PROYECTOS NACIONALES E INTERNACIONALES DE CIENCIA, TECNOLOGÍA E INNOVACIÓN, Y DECLARA DE INTERÉS NACIONAL LA CONSTRUCCIÓN DEL OBSERVATORIO DE RAYOS GAMMA DE CAMPO AMPLIO DEL HEMISFERIO SUR (SWGO) EN EL SUR DEL PAÍS (PROMULGACIÓN)"
+      },
+      {
+        "fecha": "2022-03-03",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31432"
+      },
+      {
+        "fecha": "2022-02-08",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 90 - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA PROMOVER EL DESARROLLO DE PROYECTOS NACIONALES E INTERNACIONALES DE CIENCIA, TECNOLOGÍA E INNOVACIÓN, Y DECLARA DE INTERÉS NACIONAL LA CONSTRUCCIÓN DEL OBSERVATORIO DE RAYOS GAMMA DE CAMPO AMPLIO DEL HEMISFERIO SUR (SWGO) EN EL SUR DEL PAÍS"
+      },
+      {
+        "fecha": "2022-02-02",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE 2DA. VOTACIÓN · 103 votos a favor, 5 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTI5MTY=/pdf",
+        "votos": {
+          "favor": 103,
+          "contra": 5,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2022-02-02",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN · 101 votos a favor, 5 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTI5MTg=/pdf",
+        "votos": {
+          "favor": 101,
+          "contra": 5,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2021-12-21",
+        "estado": "CON DICTAMEN",
+        "detalle": "Ciencia, Innovación y Tecnología · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA PROMOVER EL DESARROLLO DE PROYECTOS NACIONALES E INTERNACIONALES DE CIENCIA, TECNOLOGÍA E INNOVACIÓN, Y DECLARA DE INTERÉS NACIONAL LA CONSTRUCCIÓN DEL OBSERVATORIO DE RAYOS GAMMA DE CAMPO AMPLIO DEL HEMISFERIO SUR (SWGO) EN EL SUR DEL PAÍS (EN RELATORÍA 21/12/21)"
+      },
+      {
+        "fecha": "2021-10-18",
+        "estado": "EN COMISIÓN",
+        "detalle": "Ciencia, Innovación y Tecnología"
+      },
+      {
+        "fecha": "2021-10-12",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE DECLARA DE INTERÉS NACIONAL Y NECESIDAD PÚBLICA LA CONSTRUCCIÓN DEL OBSERVATORIO DE RAYOS GAMMA EN EL DISTRITO DE PITUMARCA EN EL DEPARTAMENTO DEL CUSCO, PARA PROMOVER LA CIENCIA, TECNOLOGÍA E INNOVACIÓN"
+      }
+    ]
+  },
+  "ley-31433": {
+    "proyecto": "00627/2021-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2022-03-06",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31433 - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, Y LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, RESPECTO A LAS ATRIBUCIONES Y RESPONSABILIDADES DE CONCEJOS MUNICIPALES Y CONCEJOS REGIONALES, PARA FORTALECER EL EJERCICIO DE SU FUNCIÓN DE FISCALIZACIÓN"
+      },
+      {
+        "fecha": "2022-03-04",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, Y LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, RESPECTO A LAS ATRIBUCIONES Y RESPONSABILIDADES DE CONCEJOS MUNICIPALES Y CONSEJOS REGIONALES, PARA FORTALECER EL EJERCICIO DE SU FUNCIÓN DE FISCALIZACIÓN (PROMULGACIÓN)"
+      },
+      {
+        "fecha": "2022-03-03",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31433"
+      },
+      {
+        "fecha": "2022-02-08",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 95 - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, Y LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, RESPECTO A LAS ATRIBUCIONES Y RESPONSABILIDADES DE CONCEJOS MUNICIPALES Y CONSEJOS REGIONALES, PARA FORTALECER EL EJERCICIO DE SU FUNCIÓN DE FISCALIZACIÓN"
+      },
+      {
+        "fecha": "2022-02-02",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE 2DA. VOTACIÓN · 107 votos a favor, 0 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ2MTM=/pdf",
+        "votos": {
+          "favor": 107,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2022-02-02",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN · 106 votos a favor, 2 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ2MTU=/pdf",
+        "votos": {
+          "favor": 106,
+          "contra": 2,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2022-02-02",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE PASE A LA COMISIÓN DE CONSTITUCIÓN (RECHAZADA)"
+      },
+      {
+        "fecha": "2022-02-01",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE SALUD - LEY QUE FORTALECE EL EJERCICIO DE LA FUNCIÓN DE FISCALIZACIÓN EN CONCEJOS MUNICIPALES Y CONSEJOS REGIONALES"
+      },
+      {
+        "fecha": "2022-01-10",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA PARA INCLUIR EL DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN"
+      },
+      {
+        "fecha": "2021-12-13",
+        "estado": "CON DICTAMEN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE FORTALECE EL EJERCICIO DE LA FUNCIÓN DE FISCALIZACIÓN EN CONCEJOS MUNICIPALES Y CONSEJOS REGIONALES"
+      },
+      {
+        "fecha": "2021-11-08",
+        "estado": "EN COMISIÓN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+      },
+      {
+        "fecha": "2021-11-04",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE FORTALECE LA FUNCIÓN FISCALIZADORA DE LOS CONSEJOS REGIONALES Y CONSEJO MUNICIPALES"
+      }
+    ]
+  },
   "ley-31435": {
     "proyecto": "00157/2021-CR",
     "acumulados": [],
@@ -10585,6 +10960,234 @@
         "fecha": "2021-09-08",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE REDUCE EL PLAZO DE RESPUESTA A LOS RECLAMOS QUE PRESENTAN LOS CONSUMIDORES"
+      }
+    ]
+  },
+  "ley-31439": {
+    "proyecto": "01073/2021-CR",
+    "acumulados": [
+      "00668/2021-PE",
+      "01321/2021-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2022-04-07",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31439 - LEY QUE MODIFICA LA LEY 30364, LEY PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES Y LOS INTEGRANTES DEL GRUPO FAMILIAR, CON LA FINALIDAD DE FORTALECER LAS INSTANCIAS DE CONCERTACIÓN, SEAN ESTAS REGIONALES, PROVINCIALES O DISTRITALES"
+      },
+      {
+        "fecha": "2022-04-06",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31439"
+      },
+      {
+        "fecha": "2022-03-21",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 105 - LEY QUE MODIFICA LA LEY 30364, LEY PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES Y LOS INTEGRANTES DEL GRUPO FAMILIAR, CON LA FINALIDAD DE FORTALECER LAS INSTANCIAS DE CONCERTACIÓN, SEAN ESTAS REGIONALES, PROVINCIALES O DISTRITALES"
+      },
+      {
+        "fecha": "2022-03-08",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN PRESENTADA POR LOS CONGRESISTAS ELERA GARCÍA Y ALCARRAZ AGÜERO"
+      },
+      {
+        "fecha": "2022-03-08",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN RECHAZADA",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ2ODM=/pdf"
+      },
+      {
+        "fecha": "2022-03-08",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "SE ACUMULÓ EL PROYECTO 1321 AL DICTAMEN DE LA COMISIÓN DE MUJER RECAÍDO EN LOS PROYECTOS 668 Y 1073"
+      },
+      {
+        "fecha": "2022-03-08",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE 2DA. VOTACIÓN · 110 votos a favor, 3 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ2OTA=/pdf",
+        "votos": {
+          "favor": 110,
+          "contra": 3,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2022-03-08",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN · 114 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ2ODc=/pdf",
+        "votos": {
+          "favor": 114,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2022-03-07",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE MARZO DE 2022, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE LA MUJER Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-03-02",
+        "estado": "CON DICTAMEN",
+        "detalle": "Mujer y Familia · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 30364, LEY PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES Y LOS INTEGRANTES DEL GRUPO FAMILIAR, CON LA FINALIDAD DE FORTALECER LAS INSTANCIAS DE CONCERTACIÓN, SEAN ESTAS REGIONALES, PROVINCIALES O DISTRITALES (EN RELATORÍA 02/03/22)"
+      },
+      {
+        "fecha": "2022-01-04",
+        "estado": "EN COMISIÓN",
+        "detalle": "Mujer y Familia"
+      },
+      {
+        "fecha": "2021-12-28",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY N° 30364, LEY PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES Y LOS INTEGRANTES DEL GRUPO FAMILIAR, PARA ESTABLECER LA OBLIGACIÓN A GOBERNADORES REGIONALES Y ALCALDES DE CREAR, INSTALAR, CONVOCAR Y DIRIGIR LAS INSTANCIAS DE CONCERTACIÓN"
+      }
+    ]
+  },
+  "ley-31457": {
+    "proyecto": "00051/2021-DP",
+    "acumulados": [
+      "00005/2021-CR",
+      "00037/2021-CR",
+      "00048/2021-CR",
+      "00055/2021-CR",
+      "00491/2021-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2022-04-22",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31457 - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, CON LA FINALIDAD DE ESTABLECER PROCEDIMIENTOS PARA EL NOMBRAMIENTO DE MINISTROS Y VICEMINISTROS, Y ATRIBUCIONES DEL CONSEJO DE MINISTROS"
+      },
+      {
+        "fecha": "2022-04-13",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31457"
+      },
+      {
+        "fecha": "2022-04-13",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, CON LA FINALIDAD DE ESTABLECER PROCEDIMIENTOS PARA EL NOMBRAMIENTO DE MINISTROS Y VICEMINISTROS, Y ATRIBUCIONES DEL CONSEJO DE MINISTROS (INSISTENCIA)"
+      },
+      {
+        "fecha": "2022-04-07",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO CONTENIDO EN EL DICTAMEN DE INSISTENCIA (COMISIÓN DE CONSTITUCIÓN) · 70 votos a favor, 31 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjAzODY=/pdf",
+        "votos": {
+          "favor": 70,
+          "contra": 31,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2022-04-07",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA (RECHAZADA)"
+      },
+      {
+        "fecha": "2022-04-07",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE ABRIL DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-03-24",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · EN MAYORÍA - INSISTENCIA - INSISTENCIA PARCIAL Y ALLANAMIENTO PARCIAL (EN RELATORÍA 24/03/2022)"
+      },
+      {
+        "fecha": "2022-03-18",
+        "estado": "CON DICTAMEN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · EN MAYORÍA - INSISTENCIA - INSISTENCIA EN LA AUTÓGRAFA DE LEY (EN RELATORÍA 18/03/22)"
+      },
+      {
+        "fecha": "2022-03-02",
+        "estado": "EN COMISIÓN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · Constitución y Reglamento"
+      },
+      {
+        "fecha": "2022-03-01",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA OBSERVADA POR EL SEÑOR PRESIDENTE DE LA REPÚBLICA"
+      },
+      {
+        "fecha": "2022-02-08",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 94 - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, CON LA FINALIDAD DE ESTABLECER PROCEDIMIENTOS PARA EL NOMBRAMIENTO DE MINISTROS Y VICEMINISTROS, Y ATRIBUCIONES DEL CONSEJO DE MINISTROS"
+      },
+      {
+        "fecha": "2022-02-02",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN – RECONSIDERACIÓN RECHAZADA",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTYwMzA=/pdf"
+      },
+      {
+        "fecha": "2022-01-13",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "RECONSIDERACIÓN A LA VOTACIÓN - CONGRESISTA WALDEMAR CERRÓN ROJAS"
+      },
+      {
+        "fecha": "2022-01-13",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - 2DA. VOTACIÓN · 75 votos a favor, 43 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM4MDQ=/pdf",
+        "votos": {
+          "favor": 75,
+          "contra": 43,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2021-12-17",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO CONSENSUADO · 73 votos a favor, 28 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTY2OA==/pdf",
+        "votos": {
+          "favor": 73,
+          "contra": 28,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2021-12-17",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA VOTAR POR SEPARADO EL ART. 16 DEL T.S. (RECHAZADA)"
+      },
+      {
+        "fecha": "2021-12-17",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE DESCENTRALIZACIÓN Y DE CONSTITUCIÓN"
+      },
+      {
+        "fecha": "2021-12-07",
+        "estado": "ACUERDO DE COMISIÓN",
+        "detalle": "Constitución y Reglamento · DESACUMULACIÒN DEL PROYECTO DE LEY 184/2021-CR DEL DICTAMEN RECAÍDO EN LOS PROYECTOS DE LEY 048/2021-CR, 051/2021-CR, 055/2021-CR Y 184/2021-CR."
+      },
+      {
+        "fecha": "2021-10-27",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, PARA FORTALECER LAS CAPACIDADES DE GESTIÓN DE LOS MINISTROS DE ESTADO (EL PL Nº 51 AGRUPA ADEMAS A LOS PROYECTOS 5 Y 37) (EN RELATORÍA 27/10/21)"
+      },
+      {
+        "fecha": "2021-10-21",
+        "estado": "CON DICTAMEN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE INCORPORA LOS ARTÍCULOS 15-A Y 26-A EN LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, ACERCA DEL NOMBRAMIENTO DE MINISTROS DE ESTADO Y VICEMINISTROS"
+      },
+      {
+        "fecha": "2021-10-13",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, PARA FORTALECER LAS CAPACIDADES DE GESTIÓN DE LOS MINISTROS DE ESTADO (RETIRADO)"
+      },
+      {
+        "fecha": "2021-08-27",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento · Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+      },
+      {
+        "fecha": "2021-08-24",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE REGULA LOS DEBERES DE IDONEIDAD Y GARANTÍA DE LOS DERECHOS HUMANOS DE LOS MINISTROS Y MINISTRAS DE ESTADO"
       }
     ]
   },
@@ -10943,6 +11546,84 @@
         "fecha": "2022-02-16",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA LA LEY N° 29571 – CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR"
+      }
+    ]
+  },
+  "ley-31560": {
+    "proyecto": "00869/2021-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2022-08-13",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31560 - LEY QUE OTORGA FUNCIONES COMPARTIDAS A LOS GOBIERNOS LOCALES EN LOS PROCESOS DE FORMALIZACIÓN DE LA PROPIEDAD INFORMAL"
+      },
+      {
+        "fecha": "2022-08-12",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31560"
+      },
+      {
+        "fecha": "2022-08-12",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE OTORGA FUNCIONES COMPARTIDAS A LOS GOBIERNOS LOCALES EN LOS PROCESOS DE FORMALIZACIÓN DE LA PROPIEDAD INFORMAL (PROMULGACIÓN)"
+      },
+      {
+        "fecha": "2022-07-22",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 221 - LEY QUE OTORGA FUNCIONES COMPARTIDAS A LOS GOBIERNOS LOCALES EN LOS PROCESOS DE FORMALIZACIÓN DE LA PROPIEDAD INFORMAL"
+      },
+      {
+        "fecha": "2022-07-07",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 100 votos a favor, 2 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTYxMDk=/pdf",
+        "votos": {
+          "favor": 100,
+          "contra": 2,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2022-06-17",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 76 votos a favor, 8 en contra y 6 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE5NzY=/pdf",
+        "votos": {
+          "favor": 76,
+          "contra": 8,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2022-06-17",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DESCENTRALIZACIÓN"
+      },
+      {
+        "fecha": "2022-06-09",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-05-23",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 23 DE MAYO DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2022-05-10",
+        "estado": "CON DICTAMEN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE OTORGA FUNCIONES COMPARTIDAS A LOS GOBIERNOS LOCALES EN LOS PROCESOS DE FORMALIZACIÓN DE LA PROPIEDAD INFORMAL (EN RELATORÍA 10/05/22)"
+      },
+      {
+        "fecha": "2021-12-01",
+        "estado": "EN COMISIÓN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+      },
+      {
+        "fecha": "2021-11-30",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY N°27972, LEY ORGÁNICA DE MUNICIPALIDADES Y OTORGA FUNCIONES COMPARTIDAS A LAS MUNICIPALIDADES DISTRITALES RESPECTO A LOS PROCESOS DE TITULACIÓN DE PREDIOS URBANOS"
       }
     ]
   },
@@ -11498,6 +12179,79 @@
       }
     ]
   },
+  "ley-31621": {
+    "proyecto": "01317/2021-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2022-11-15",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31621 - LEY QUE PROMUEVE SERVICIOS DE PROTECCIÓN TEMPORAL PARA VÍCTIMAS DE VIOLENCIA FAMILIAR Y SEXUAL"
+      },
+      {
+        "fecha": "2022-11-14",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31621"
+      },
+      {
+        "fecha": "2022-10-24",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 52 - LEY QUE PROMUEVE SERVICIOS DE PROTECCIÓN TEMPORAL PARA VÍCTIMAS DE VIOLENCIA FAMILIAR Y SEXUAL"
+      },
+      {
+        "fecha": "2022-10-13",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 100 votos a favor, 2 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTk1NjY=/pdf",
+        "votos": {
+          "favor": 100,
+          "contra": 2,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2022-10-13",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 106 votos a favor, 5 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTk4NTU=/pdf",
+        "votos": {
+          "favor": 106,
+          "contra": 5,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2022-10-13",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DESCENTRALIZACIÓN"
+      },
+      {
+        "fecha": "2022-09-14",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE SETIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-06-16",
+        "estado": "CON DICTAMEN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE PROMUEVE SERVICIOS DE PROTECCIÓN TEMPORAL PARA VÍCTIMAS DE VIOLENCIA FAMILIAR Y SEXUAL (EN RELATORÍA 16/06/22)"
+      },
+      {
+        "fecha": "2022-06-08",
+        "estado": "CON DICTAMEN",
+        "detalle": "Mujer y Familia · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE IMPLEMENTA HOGARES DE REFUGIO TEMPORAL"
+      },
+      {
+        "fecha": "2022-02-21",
+        "estado": "EN COMISIÓN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · Mujer y Familia"
+      },
+      {
+        "fecha": "2022-02-17",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE PROMUEVE SERVICIOS DE PROTECCIÓN PARA LAS SOBREVIVIENTES DE VIOLENCIA CONTRA LA MUJER COMO PREVENCIÓN DEL FEMINICIDIO"
+      }
+    ]
+  },
   "ley-31622": {
     "proyecto": "00993/2021-CR",
     "acumulados": [
@@ -11888,6 +12642,138 @@
       }
     ]
   },
+  "ley-31718": {
+    "proyecto": "00836/2021-MP",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2023-03-24",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31718 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 52, LEY ORGÁNICA DEL MINISTERIO PÚBLICO, PARA ASEGURAR EL FUNCIONAMIENTO PERMANENTE DE LA JUNTA DE FISCALES SUPREMOS"
+      },
+      {
+        "fecha": "2023-03-23",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31718"
+      },
+      {
+        "fecha": "2023-03-09",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 168 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 52, LEY ORGÁNICA DEL MINISTERIO PÚBLICO, PARA ASEGURAR EL FUNCIONAMIENTO PERMANENTE DE LA JUNTA DE FISCALES SUPREMOS"
+      },
+      {
+        "fecha": "2023-03-03",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN AL TEXTO SUSTITUTORIO APROBADO · 94 votos a favor, 4 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA1NzY4/pdf",
+        "votos": {
+          "favor": 94,
+          "contra": 4,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2023-03-03",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN RESPECTO DE LA ACLARACIÓN AL TEXTO SUSTITUTORIO APROBADO · 86 votos a favor, 10 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/ODMwNDY=/pdf",
+        "votos": {
+          "favor": 86,
+          "contra": 10,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2023-02-17",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACÍON A LA VOTACIÓN DE LA ACLARACIÓN, PRESENTADA POR EL CONGRESISTA GONZA CASTILLO"
+      },
+      {
+        "fecha": "2023-02-17",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN AL TEXTO SUSTITUTORIO APROBADO · 87 votos a favor, 3 en contra y 6 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA1Nzgx/pdf",
+        "votos": {
+          "favor": 87,
+          "contra": 3,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2023-01-26",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN AL TEXTO SUSTITUTORIO APROBADO · 107 votos a favor, 1 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA1Nzc2/pdf",
+        "votos": {
+          "favor": 107,
+          "contra": 1,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2023-01-19",
+        "estado": "ACLARACIÓN",
+        "detalle": "ACLARACIÓN PRESENTADA POR EL PRESIDENTE DE LA COMISIÓN DE JUSTICIA, CONGRESISTA GONZA CASTILLO"
+      },
+      {
+        "fecha": "2023-01-12",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 91 votos a favor, 6 en contra y 16 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA1Nzg4/pdf",
+        "votos": {
+          "favor": 91,
+          "contra": 6,
+          "abstencion": 16
+        }
+      },
+      {
+        "fecha": "2023-01-12",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 92 votos a favor, 5 en contra y 16 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA1Nzg5/pdf",
+        "votos": {
+          "favor": 92,
+          "contra": 5,
+          "abstencion": 16
+        }
+      },
+      {
+        "fecha": "2023-01-12",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA- LEY QUE MODIFICA EL DECRETO LEGISLATIVO 52, LEY ORGÁNICA DEL MINISTERIO PÚBLICO, PARA ASEGURAR EL FUNCIONAMIENTO PERMANENTE DE LA JUNTA DE FISCALES SUPREMOS"
+      },
+      {
+        "fecha": "2022-11-03",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 3 DE NOVIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-10-11",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 11 DE OCTUBRE DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2022-05-26",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · POR UNANIMIDAD - INHIBICIÓN - INHIBICIÓN (EN RELATORÍA 26/05/22)"
+      },
+      {
+        "fecha": "2022-04-11",
+        "estado": "CON DICTAMEN",
+        "detalle": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LOS ARTÍCULOS 29, 37, 62, 65 Y 97 DEL DECRETO LEGISLATIVO 52, LEY ORGÁNICA DEL MINISTERIO PÚBLICO, Y LOS ARTÍCULOS 64 Y 65 DE LA LEY 30483, LEY DE LA CARRERA FISCAL, CON LA FINALIDAD DE MANTENER EL FUNCIONAMIENTO DE LA JUNTA DE FISCALES SUPREMOS"
+      },
+      {
+        "fecha": "2021-11-29",
+        "estado": "EN COMISIÓN",
+        "detalle": "Justicia y Derechos Humanos · Constitución y Reglamento"
+      },
+      {
+        "fecha": "2021-11-24",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE HABILITA EL RÉGIMEN DE SUPLENCIA PARA RESOLVER LOS CASOS DE PROCEDIMIENTOS ADMINISTRATIVOS DISCIPLINARIOS QUE RESUELVE LA JUNTA DE FISCALES SUPREMOS CON LA FINALIDAD DE EVITAR LA IMPUNIDAD"
+      }
+    ]
+  },
   "ley-31724": {
     "proyecto": "02095/2021-CR",
     "acumulados": [],
@@ -11989,6 +12875,120 @@
         "fecha": "2022-05-24",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE PROMUEVE EL REGISTRO DE SIGNOS DISTINTIVOS ANTE EL INDECOPI"
+      }
+    ]
+  },
+  "ley-31733": {
+    "proyecto": "01157/2021-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2023-05-03",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31733 - LEY DEL INSTITUTO GEOFÍSICO DEL PERÚ"
+      },
+      {
+        "fecha": "2023-05-02",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31733"
+      },
+      {
+        "fecha": "2023-05-02",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY DEL INSTITUTO GEOFÍSICO DEL PERÚ (INSISTENCIA)"
+      },
+      {
+        "fecha": "2023-04-13",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 95 votos a favor, 1 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA2MTM0/pdf",
+        "votos": {
+          "favor": 95,
+          "contra": 1,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-04-11",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE ABRIL DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-03-28",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 24 DE MARZO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2022-12-19",
+        "estado": "CON DICTAMEN",
+        "detalle": "Ciencia, Innovación y Tecnología · POR UNANIMIDAD - INSISTENCIA - LEY DEL INSTITUTO GEOFÍSICO DEL PERÚ"
+      },
+      {
+        "fecha": "2022-08-17",
+        "estado": "EN COMISIÓN",
+        "detalle": "Ciencia, Innovación y Tecnología"
+      },
+      {
+        "fecha": "2022-08-17",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO"
+      },
+      {
+        "fecha": "2022-07-25",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 254 - LEY DEL INSTITUTO GEOFÍSICO DEL PERÚ"
+      },
+      {
+        "fecha": "2022-07-14",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 106 votos a favor, 1 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDA2MzE=/pdf",
+        "votos": {
+          "favor": 106,
+          "contra": 1,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2022-07-14",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 106 votos a favor, 1 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDA2MzA=/pdf",
+        "votos": {
+          "favor": 106,
+          "contra": 1,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2022-07-13",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CIENCIA"
+      },
+      {
+        "fecha": "2022-07-06",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-05-23",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 23 DE MAYO DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2022-05-03",
+        "estado": "CON DICTAMEN",
+        "detalle": "Ciencia, Innovación y Tecnología · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY DEL INSTITUTO GEOFÍSICO DEL PERÚ"
+      },
+      {
+        "fecha": "2022-01-21",
+        "estado": "EN COMISIÓN",
+        "detalle": "Ciencia, Innovación y Tecnología"
+      },
+      {
+        "fecha": "2022-01-18",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE PROMUEVE EL FORTALECIMIENTO DEL INSTITUTO GEOFÍSICO DEL PERÚ - IGP"
       }
     ]
   },
@@ -12154,6 +13154,104 @@
       }
     ]
   },
+  "ley-31764": {
+    "proyecto": "03312/2022-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2023-06-04",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31764 - LEY QUE INCORPORA EL TÍTULO PRELIMINAR A LA LEY 26859, LEY ORGÁNICA DE ELECCIONES"
+      },
+      {
+        "fecha": "2023-06-02",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31764"
+      },
+      {
+        "fecha": "2023-05-18",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 239 - LEY QUE INCORPORA EL TÍTULO PRELIMINAR A LA LEY 26859, LEY ORGÁNICA DE ELECCIONES"
+      },
+      {
+        "fecha": "2023-05-11",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 87 votos a favor, 22 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTAyMDQ1/pdf",
+        "votos": {
+          "favor": 87,
+          "contra": 22,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2023-05-11",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO (APROBADA)"
+      },
+      {
+        "fecha": "2023-04-13",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN A LA VOTACIÓN, PRESENTADA POR EL CONGRESISTA GUERRA GARCÍA CAMPOS"
+      },
+      {
+        "fecha": "2023-04-13",
+        "estado": "AL ARCHIVO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO"
+      },
+      {
+        "fecha": "2023-01-26",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "EN LA SESIÓN DEL PLENO DEL 26 DE ENERO DE 2023, SE INICIÓ EL DEBATE"
+      },
+      {
+        "fecha": "2023-01-12",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 72 votos a favor, 37 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI0NzI4/pdf",
+        "votos": {
+          "favor": 72,
+          "contra": 37,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-01-12",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE PASE A LA COMISIÓN DE DESCENTRALIZACIÓN (RECHAZADA)"
+      },
+      {
+        "fecha": "2023-01-12",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE INCORPORA EL TÍTULO PRELIMINAR A LA LEY 26859, LEY ORGÁNICA DE ELECCIONES"
+      },
+      {
+        "fecha": "2023-01-12",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE SE POSTERGUE LA VOTACIÓN (RECHAZADA)"
+      },
+      {
+        "fecha": "2023-01-10",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 10 DE ENERO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-11-14",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE INCORPORA EL TÍTULO PRELIMINAR A LA LEY 26859, LEY ORGÁNICA DE ELECCIONES (EN RELATORÍA 14/11/2022)"
+      },
+      {
+        "fecha": "2022-10-17",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento"
+      },
+      {
+        "fecha": "2022-10-14",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE INCORPORA EL TITULO PRELIMINAR A LA LEY 26859, LEY ORGÁNICA DE ELECCIONES"
+      }
+    ]
+  },
   "ley-31775": {
     "proyecto": "03669/2022-CR",
     "acumulados": [],
@@ -12294,6 +13392,110 @@
       }
     ]
   },
+  "ley-31802": {
+    "proyecto": "01963/2021-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2023-06-24",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31802 - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, A FIN DE ESTABLECER LA PUBLICACIÓN DE LAS AGENDAS Y LAS ACTAS DE LAS SESIONES DEL CONSEJO DE MINISTROS"
+      },
+      {
+        "fecha": "2023-06-23",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31802"
+      },
+      {
+        "fecha": "2023-06-23",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, A FIN DE ESTABLECER LA PUBLICACIÓN DE LAS AGENDAS Y LAS ACTAS DE LAS SESIONES DEL CONSEJO DE MINISTROS (INSISTENCIA)"
+      },
+      {
+        "fecha": "2023-06-20",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 94 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM0ODc4/pdf",
+        "votos": {
+          "favor": 94,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2023-06-14",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 14 DE JUNIO DE 2023, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-06-08",
+        "estado": "CON DICTAMEN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - INSISTENCIA - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, A FIN DE ESTABLECER LA PUBLICACIÓN DE LAS AGENDAS Y LAS ACTAS DE LAS SESIONES DEL CONSEJO DE MINISTROS (EN RELATORÍA 08/06/2023)"
+      },
+      {
+        "fecha": "2023-05-18",
+        "estado": "EN COMISIÓN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+      },
+      {
+        "fecha": "2023-05-18",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTE DE LA REPÚBLICA"
+      },
+      {
+        "fecha": "2023-04-25",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 195 - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, A FIN DE ESTABLECER LA PUBLICACIÓN DE LAS AGENDAS Y LAS ACTAS DE LAS SESIONES DEL CONSEJO DE MINISTROS"
+      },
+      {
+        "fecha": "2023-04-12",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 93 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM0ODg3/pdf",
+        "votos": {
+          "favor": 93,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-04-12",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 95 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM0ODg2/pdf",
+        "votos": {
+          "favor": 95,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-04-12",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE ABRIL DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-03-28",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 24 DE MARZO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2023-03-16",
+        "estado": "CON DICTAMEN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, A FIN DE ESTABLECER LA PUBLICACIÓN DE LAS AGENDAS Y LAS ACTAS DE LAS SESIONES DEL CONSEJO DE MINISTROS (EN RELATORÍA 16/03/2023)"
+      },
+      {
+        "fecha": "2022-05-10",
+        "estado": "EN COMISIÓN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+      },
+      {
+        "fecha": "2022-05-05",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE DISPONE LA PUBLICIDAD DE LAS SESIONES DEL CONSEJO DE MINISTROS"
+      }
+    ]
+  },
   "ley-31806": {
     "proyecto": "03595/2022-CR",
     "acumulados": [],
@@ -12354,6 +13556,217 @@
         "fecha": "2022-11-21",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA LA LEY 31557, LEY QUE REGULA LA EXPLOTACIÓN DE LOS JUEGOS A DISTANCIA Y APUESTAS DEPORTIVAS A DISTANCIA, PARA ASEGURAR LA RECAUDACIÓN TRIBUTARIA"
+      }
+    ]
+  },
+  "ley-31810": {
+    "proyecto": "04985/2022-PE",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2023-06-29",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31810 - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, RESPECTO AL ENCARGO DEL DESPACHO DE LA PRESIDENCIA DE LA REPÚBLICA Y DE SU GESTIÓN A TRAVÉS DE TECNOLOGÍAS DIGITALES"
+      },
+      {
+        "fecha": "2023-06-28",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31810"
+      },
+      {
+        "fecha": "2023-06-22",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 300 - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, RESPECTO AL ENCARGO DEL DESPACHO DE LA PRESIDENCIA DE LA REPÚBLICA Y DE SU GESTIÓN A TRAVÉS DE TECNOLOGÍAS DIGITALES"
+      },
+      {
+        "fecha": "2023-06-21",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 69 votos a favor, 39 en contra y 5 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI1NzE5/pdf",
+        "votos": {
+          "favor": 69,
+          "contra": 39,
+          "abstencion": 5
+        }
+      },
+      {
+        "fecha": "2023-06-08",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 65 votos a favor, 37 en contra y 9 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI1NzIw/pdf",
+        "votos": {
+          "favor": 65,
+          "contra": 37,
+          "abstencion": 9
+        }
+      },
+      {
+        "fecha": "2023-06-08",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, RESPECTO AL ENCARGO DEL DESPACHO DE LA PRESIDENCIA DE LA REPÚBLICA Y DE SU GESTIÓN A TRAVÉS DE TECNOLOGÍAS DIGITALES"
+      },
+      {
+        "fecha": "2023-06-06",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 6 DE JUNIO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN LA AGENDA DEL PLENO"
+      },
+      {
+        "fecha": "2023-05-22",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, RESPECTO AL ENCARGO DEL DESPACHO DE LA PRESIDENCIA DE LA REPÚBLICA O SU GESTIÓN REMOTA (EN RELATORÍA 22/05/2023)"
+      },
+      {
+        "fecha": "2023-05-15",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento"
+      },
+      {
+        "fecha": "2023-05-15",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY ORGÁNICA DEL PODER EJECUTIVO PARA DESARROLLAR EL ENCARGO Y GESTIÓN REMOTA DEL DESPACHO DE LA PRESIDENCIA DE LA REPÚBLICA"
+      }
+    ]
+  },
+  "ley-31812": {
+    "proyecto": "02466/2021-CR",
+    "acumulados": [
+      "01450/2021-GR",
+      "01636/2021-GR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2023-07-05",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31812 - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, Y LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA ASEGURAR EL FINANCIAMIENTO DEL EJERCICIO DE LA FUNCIÓN FISCALIZADORA DE LOS CONSEJOS REGIONALES Y CONSEJOS MUNICIPALES"
+      },
+      {
+        "fecha": "2023-07-04",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, Y LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA ASEGURAR EL FINANCIAMIENTO DEL EJERCICIO DE LA FUNCIÓN FISCALIZADORA DE LOS CONSEJOS REGIONALES Y CONCEJOS MUNICIPALES (INSISTENCIA)"
+      },
+      {
+        "fecha": "2023-07-03",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31812"
+      },
+      {
+        "fecha": "2023-06-22",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 92 votos a favor, 1 en contra y 12 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM1ODAw/pdf",
+        "votos": {
+          "favor": 92,
+          "contra": 1,
+          "abstencion": 12
+        }
+      },
+      {
+        "fecha": "2023-06-22",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RATIFICACIÓN DEL ACUERDO DE JUNTA DE PORTAVOCES (APROBADO)"
+      },
+      {
+        "fecha": "2023-06-22",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 22 DE JUNIO DE 2023, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE PRESUPUESTO Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-06-20",
+        "estado": "CON DICTAMEN",
+        "detalle": "Presupuesto y Cuenta General de la República · EN MAYORÍA - INSISTENCIA - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, Y LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA ASEGURAR EL FINANCIAMIENTO DEL EJERCICIO DE LA FUNCIÓN FISCALIZADORA DE LOS CONSEJOS REGIONALES Y CONCEJOS MUNICIPALES (EN RELATORÍA 20/06/2023)"
+      },
+      {
+        "fecha": "2023-06-08",
+        "estado": "CON DICTAMEN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - INSISTENCIA - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, Y LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA ASEGURAR EL FINANCIAMIENTO DEL EJERCICIO DE LA FUNCIÓN FISCALIZADORA DE LOS CONSEJOS REGIONALES Y CONCEJOS MUNICIPALES"
+      },
+      {
+        "fecha": "2023-05-18",
+        "estado": "EN COMISIÓN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · Presupuesto y Cuenta General de la República"
+      },
+      {
+        "fecha": "2023-05-18",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTE DE LA REPÚBLICA"
+      },
+      {
+        "fecha": "2023-04-25",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 194 - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, Y LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA ASEGURAR EL FINANCIAMIENTO DEL EJERCICIO DE LA FUNCIÓN FISCALIZADORA DE LOS CONSEJOS REGIONALES Y CONCEJOS MUNICIPALES"
+      },
+      {
+        "fecha": "2023-04-13",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN DEL TEXTO SUSTITUTORIO APROBADO · 88 votos a favor, 0 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM1ODA3/pdf",
+        "votos": {
+          "favor": 88,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2023-04-12",
+        "estado": "ACLARACIÓN",
+        "detalle": "ACLARACIÓN AL TEXTO APROBADO, PRESENTADA POR LA PRESIDENTA DE LA COMISIÓN DE DESCENTRALIZACIÓN, CONGRESISTA DELGADO GONZALES (EN RELATORÍA 12/04/2023)"
+      },
+      {
+        "fecha": "2023-03-29",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 82 votos a favor, 0 en contra y 8 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA3MTQ5/pdf",
+        "votos": {
+          "favor": 82,
+          "contra": 0,
+          "abstencion": 8
+        }
+      },
+      {
+        "fecha": "2023-03-29",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 81 votos a favor, 1 en contra y 8 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA3MTUy/pdf",
+        "votos": {
+          "favor": 81,
+          "contra": 1,
+          "abstencion": 8
+        }
+      },
+      {
+        "fecha": "2023-03-29",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DESCENTRALIZACIÓN - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, Y LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA ASEGURAR EL FINANCIAMIENTO DEL EJERCICIO DE LA FUNCIÓN FISCALIZADORA DE LOS CONSEJOS REGIONALES Y CONCEJOS MUNICIPALES"
+      },
+      {
+        "fecha": "2023-03-29",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 29 DE MARZO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-03-28",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 24 DE MARZO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2023-03-14",
+        "estado": "CON DICTAMEN",
+        "detalle": "Presupuesto y Cuenta General de la República · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY ORGÁNICA DE GOBIERNOS REGIONALES"
+      },
+      {
+        "fecha": "2022-10-20",
+        "estado": "CON DICTAMEN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE ASEGURA FINANCIAMIENTO PARA EL EJERCICIO DE LA FUNCIÓN DE FISCALIZACIÓN DE LOS CONSEJOS REGIONALES Y CONCEJOS MUNICIPALES (EN RELATORÍA 14/03/2023)"
+      },
+      {
+        "fecha": "2022-07-04",
+        "estado": "EN COMISIÓN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · Presupuesto y Cuenta General de la República"
+      },
+      {
+        "fecha": "2022-06-30",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY ORGÁNICA DE GOBIERNOS REGIONALES"
       }
     ]
   },
@@ -12455,6 +13868,372 @@
         "fecha": "2022-10-12",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA EL ARTÍCULO 190 DEL CÓDIGO PENAL PARA SANCIONAR LA APROPIACIÓN ILICITA DE LAS RETENCIONES PREVISIONALES Y SOCIALES DE LOS TRABAJADORES"
+      }
+    ]
+  },
+  "ley-31894": {
+    "proyecto": "00397/2021-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2023-10-11",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31894 - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, CON LA FINALIDAD ACTUALIZAR LA DENOMINACIÓN DE LOS MINISTERIOS"
+      },
+      {
+        "fecha": "2023-10-10",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31894"
+      },
+      {
+        "fecha": "2023-09-25",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 27 - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, CON LA FINALIDAD DE ACTUALIZAR LA DENOMINACIÓN DE LOS MINISTERIOS"
+      },
+      {
+        "fecha": "2023-09-07",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 105 votos a favor, 2 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTUzNjI1/pdf",
+        "votos": {
+          "favor": 105,
+          "contra": 2,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2023-09-07",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 102 votos a favor, 2 en contra y 4 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTUzNjI2/pdf",
+        "votos": {
+          "favor": 102,
+          "contra": 2,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2023-08-31",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DESCENTRALIZACIÓN - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, CON LA FINALIDAD DE ACTUALIZAR LA DENOMINACIÓN DE LOS MINISTERIOS"
+      },
+      {
+        "fecha": "2023-08-29",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 29 DE AGOSTO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-09-14",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE SETIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-07-14",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-05-23",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 23 DE MAYO DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2022-04-07",
+        "estado": "CON DICTAMEN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO (EN RELATORÍA 07/04/22)"
+      },
+      {
+        "fecha": "2021-10-18",
+        "estado": "EN COMISIÓN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+      },
+      {
+        "fecha": "2021-10-06",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA PRIMERA DISPOSICIÓN FINAL DE LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO"
+      }
+    ]
+  },
+  "ley-31909": {
+    "proyecto": "04301/2022-CR",
+    "acumulados": [
+      "01760/2021-CR",
+      "03971/2022-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2023-10-26",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31909 - LEY QUE CONDONA Y REDUCE LAS MULTAS DERIVADAS DE LAS ELECCIONES LLEVADAS A CABO DURANTE LA EMERGENCIA SANITARIA POR LA PANDEMIA DE LA COVID-19 Y DICTA DISPOSICIONES SOBRE LA ELIMINACIÓN DE LA CONSTANCIA DE SUFRAGIO"
+      },
+      {
+        "fecha": "2023-10-25",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31909"
+      },
+      {
+        "fecha": "2023-10-25",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE CONDONA Y REDUCE LAS MULTAS DERIVADAS DE LAS ELECCIONES LLEVADAS A CABO DURANTE LA EMERGENCIA SANITARIA POR LA PANDEMIA DE LA COVID-19 Y DICTA DISPOSICIONES SOBRE LA ELIMINACIÓN DE LA CONSTANCIA DE SUFRAGIO (ALLANAMIENTO)"
+      },
+      {
+        "fecha": "2023-10-18",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN – AUTÓGRAFA OBSERVADA (ALLANAMIENTO) · 95 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc1ODkx/pdf",
+        "votos": {
+          "favor": 95,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-10-17",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 17 DE OCTUBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-10-10",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 10 DE OCTUBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2023-09-20",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · POR UNANIMIDAD - ALLANAMIENTO - LEY QUE CONDONA Y REDUCE LAS MULTAS DERIVADAS DE LAS ELECCIONES LLEVADAS A CABO DURANTE LA EMERGENCIA SANITARIA POR LA PANDEMIA DE LA COVID-19 Y DICTA DISPOSICIONES SOBRE LA ELIMINACIÓN DE LA CONSTANCIA DE SUFRAGIO"
+      },
+      {
+        "fecha": "2023-07-31",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento"
+      },
+      {
+        "fecha": "2023-07-31",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTE DE LA REPÚBLICA"
+      },
+      {
+        "fecha": "2023-07-07",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 319 - LEY QUE CONDONA Y REDUCE LAS MULTAS DERIVADAS DE LAS ELECCIONES LLEVADAS A CABO DURANTE LA EMERGENCIA SANITARIA POR LA PANDEMIA DE LA COVID-19 Y DICTA DISPOSICIONES SOBRE LA ELIMINACIÓN DE LA CONSTANCIA DE SUFRAGIO"
+      },
+      {
+        "fecha": "2023-06-20",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 112 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI1OTk1/pdf",
+        "votos": {
+          "favor": 112,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-06-20",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 111 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI1OTk4/pdf",
+        "votos": {
+          "favor": 111,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-06-20",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE CONDONA Y REDUCE LAS MULTAS DERIVADAS DE LAS ELECCIONES LLEVADAS A CABO DURANTE LA EMERGENCIA SANITARIA POR LA PANDEMIA DE LA COVID-19 Y DICTA DISPOSICIONES SOBRE LA ELIMINACIÓN DE LA CONSTANCIA DE SUFRAGIO"
+      },
+      {
+        "fecha": "2023-05-24",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 23 DE MAYO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-04-21",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE CONDONA Y REDUCE LAS MULTAS DERIVADAS DE LAS ELECCIONES LLEVADAS A CABO DURANTE LA EMERGENCIA SANITARIA POR LA PANDEMIA DE LA COVID-19 Y DICTA DISPOSICIONES SOBRE LA ELIMINACIÓN DE LA CONSTANCIA DE SUFRAGIO (EN RELATORÍA 24/04/2023)"
+      },
+      {
+        "fecha": "2023-02-22",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento"
+      },
+      {
+        "fecha": "2023-02-20",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE CONDONA LAS MULTAS POR OMISIÓN AL SUFRAGIO EN LAS ELECCIONES GENERALES-2021, REGIONALES Y MUNICIPALES-2022"
+      }
+    ]
+  },
+  "ley-31913": {
+    "proyecto": "01122/2021-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2023-10-28",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31913 - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, CON LA FINALIDAD DE CREAR LA GERENCIA REGIONAL DE GESTIÓN DEL RIESGO DE DESASTRES"
+      },
+      {
+        "fecha": "2023-10-27",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31913"
+      },
+      {
+        "fecha": "2023-10-12",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 44 - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, CON LA FINALIDAD DE CREAR LA GERENCIA REGIONAL DE GESTIÓN DEL RIESGO DE DESASTRES"
+      },
+      {
+        "fecha": "2023-10-04",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO (SEGUNDA VOTACIÓN) · 87 votos a favor, 2 en contra y 6 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQ1Njk2/pdf",
+        "votos": {
+          "favor": 87,
+          "contra": 2,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2023-08-31",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 76 votos a favor, 9 en contra y 21 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQ1Njk0/pdf",
+        "votos": {
+          "favor": 76,
+          "contra": 9,
+          "abstencion": 21
+        }
+      },
+      {
+        "fecha": "2023-08-31",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "SE INICIÓ EL DEBATE"
+      },
+      {
+        "fecha": "2023-08-31",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DESCENTRALIZACIÓN"
+      },
+      {
+        "fecha": "2023-08-29",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 29 DE AGOSTO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-11-23",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 23 DE NOVIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-11-15",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": ""
+      },
+      {
+        "fecha": "2022-06-15",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 15 DE JUNIO DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-05-23",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 23 DE MAYO DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2022-05-10",
+        "estado": "CON DICTAMEN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, CON LA FINALIDAD DE CREAR LA GERENCIA REGIONAL DE GESTIÓN DEL RIESGO DE DESASTRES (EN RELATORÍA 10/05/22)"
+      },
+      {
+        "fecha": "2022-01-14",
+        "estado": "EN COMISIÓN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · PROYECTO DE LEY QUE MODIFICA LA LEY ORGÁNICA DE GOBIERNOS REGIONALES, CREANDO LA GERENCIA DE GESTIÓN DE RIESGOS DE DESASTRES"
+      },
+      {
+        "fecha": "2022-01-12",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY ORGÁNICA DE GOBIERNOS REGIONALES, CREANDO LA GERENCIA DE GESTIÓN DE RIESGOS DE DESASTRES"
+      }
+    ]
+  },
+  "ley-31914": {
+    "proyecto": "04952/2022-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2023-10-28",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31914 - LEY QUE MODIFICA LA LEY 28976, LEY MARCO DE LICENCIA DE FUNCIONAMIENTO, PARA REGULAR LOS SUPUESTOS DE CLAUSURA DE ESTABLECIMIENTOS"
+      },
+      {
+        "fecha": "2023-10-27",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31914"
+      },
+      {
+        "fecha": "2023-10-13",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 46 - LEY QUE MODIFICA LA LEY 28976, LEY MARCO DE LICENCIA DE FUNCIONAMIENTO, PARA REGULAR LOS SUPUESTOS DE CLAUSURA DE ESTABLECIMIENTOS"
+      },
+      {
+        "fecha": "2023-10-05",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 85 votos a favor, 19 en contra y 11 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM0MDU4/pdf",
+        "votos": {
+          "favor": 85,
+          "contra": 19,
+          "abstencion": 11
+        }
+      },
+      {
+        "fecha": "2023-10-05",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE CONSTITUCIÓN Y REGLAMENTO · 86 votos a favor, 22 en contra y 9 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM0MDU3/pdf",
+        "votos": {
+          "favor": 86,
+          "contra": 22,
+          "abstencion": 9
+        }
+      },
+      {
+        "fecha": "2023-10-05",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE CONSTITUCIÓN (RECHAZADA)"
+      },
+      {
+        "fecha": "2023-10-05",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LAS COMISIONES DE CONSTITUCIÓN Y DE DESCENTRALIZACIÓN - LEY QUE MODIFICA LA LEY 28976, LEY MARCO DE LICENCIA DE FUNCIONAMIENTO, PARA REGULAR LOS SUPUESTOS DE CLAUSURA DE ESTABLECIMIENTOS"
+      },
+      {
+        "fecha": "2023-10-04",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 4 DE OCTUBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-09-21",
+        "estado": "CON DICTAMEN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28976, LEY MARCO DE LICENCIA DE FUNCIONAMIENTO, PARA REGULAR LOS SUPUESTOS DE CLAUSURA DE ESTABLECIMIENTOS"
+      },
+      {
+        "fecha": "2023-06-22",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE FORTALECE LAS LIBERTADES DE EMPRESA Y COMERCIO RECONOCIDAS EN EL ARTÍCULO 59 DE LA CONSTITUCIÓN POLÍTICA DEL PERÚ AL PRECISAR LAS CAUSALES DE CLAUSURA MUNICIPAL DE ESTABLECIMIENTOS"
+      },
+      {
+        "fecha": "2023-05-15",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento · Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+      },
+      {
+        "fecha": "2023-05-10",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE FORTALECE EL ARTÍCULO 59° DE LA CONSTITUCIÓN POLÍTICA DEL PERÚ Y LAS LIBERTADES DE EMPRESA Y COMERCIO."
       }
     ]
   },
@@ -12584,6 +14363,81 @@
         "fecha": "2021-09-02",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE PROTEGE A LOS USUARIOS EN LOS PROCEDIMIENTOS DE RECLAMOS ANTE LAS EMPRESAS PRESTADORAS DE SERVICIO PÚBLICO DE ELECTRICIDAD"
+      }
+    ]
+  },
+  "ley-31943": {
+    "proyecto": "04084/2022-JNE",
+    "acumulados": [
+      "01227/2021-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2023-11-25",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31943 - LEY QUE MODIFICA LA LEY 26859, LEY ORGANICA DE ELECCIONES, RESPECTO DE LA DEPURACIÓN PERIODICA DE LOS FALLECIDOS LUEGO DE APROBADO EL PADRÓN ELECTORAL, Y LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, RESPECTO DE LA REMISIÓN DEL PADRÓN DE AFILIADOS"
+      },
+      {
+        "fecha": "2023-11-24",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31943"
+      },
+      {
+        "fecha": "2023-11-07",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 75 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, RESPECTO DE LA DEPURACIÓN PERIÓDICA DE LOS FALLECIDOS LUEGO DE APROBADO EL PADRÓN ELECTORAL, Y LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, RESPECTO DE LA REMISIÓN DEL PADRÓN DE AFILIADOS"
+      },
+      {
+        "fecha": "2023-11-02",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 105 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3MzIz/pdf",
+        "votos": {
+          "favor": 105,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-11-02",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 108 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQyMTYx/pdf",
+        "votos": {
+          "favor": 108,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-11-02",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, RESPECTO DE LA DEPURACIÓN PERIÓDICA DE LOS FALLECIDOS · LUEGO DE APROBADO EL PADRÓN ELECTORAL, Y LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, RESPECTO DE LA REMISIÓN DEL PADRÓN DE AFILIADOS"
+      },
+      {
+        "fecha": "2023-08-29",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 29 DE AGOSTO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-06-06",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 6 DE JUNIO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN LA AGENDA DEL PLENO"
+      },
+      {
+        "fecha": "2023-04-27",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL ARTÍCULO 202 DE LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, RESPECTO DE LA DEPURACIÓN PERIÓDICA DE LOS FALLECIDOS LUEGO DE APROBADO EL PADRÓN ELECTORAL, Y EL ARTÍCULO 7 DE LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, RESPECTO DE LA REMISIÓN DEL PADRÓN DE AFILIADOS (EN RELATORÍA 27/04/2023)"
+      },
+      {
+        "fecha": "2023-02-01",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento"
+      },
+      {
+        "fecha": "2023-01-27",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA EL ARTÍCULO 202° DE LA LEY N° 26859, LEY ORGÁNICA DE ELECCIONES"
       }
     ]
   },
@@ -12947,6 +14801,102 @@
         "fecha": "2021-12-07",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA EL ARTÍCULO 506 DEL CÓDIGO PROCESAL CIVIL SOBRE NOTIFICACIÓN A LOS COPROPIETARIOS"
+      }
+    ]
+  },
+  "ley-31981": {
+    "proyecto": "06155/2023-CR",
+    "acumulados": [
+      "03125/2022-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2024-01-18",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31981 - LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, SOBRE ELECCIONES PRIMARIAS"
+      },
+      {
+        "fecha": "2024-01-17",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31981"
+      },
+      {
+        "fecha": "2023-12-27",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 128 - LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, SOBRE ELECCIONES PRIMARIAS"
+      },
+      {
+        "fecha": "2023-12-14",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE SEGUNDA VOTACIÓN · 79 votos a favor, 34 en contra y 4 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU1MDky/pdf",
+        "votos": {
+          "favor": 79,
+          "contra": 34,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2023-12-14",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU1MDg1/pdf"
+      },
+      {
+        "fecha": "2023-12-14",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN PRESENTADA POR EL CONGRESISTA BERMEJO ROJAS"
+      },
+      {
+        "fecha": "2023-12-14",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUORIO · 70 votos a favor, 35 en contra y 12 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU1MDgz/pdf",
+        "votos": {
+          "favor": 70,
+          "contra": 35,
+          "abstencion": 12
+        }
+      },
+      {
+        "fecha": "2023-12-14",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, SOBRE ELECCIONES PRIMARIAS"
+      },
+      {
+        "fecha": "2023-12-14",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTÓN PREVIA PARA QUE PASE A LA COMISIÓN DE JUSTICIA (RECHAZADA)"
+      },
+      {
+        "fecha": "2023-12-14",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTÓN PREVIA PARA QUE RETORNE A COMISIÓN (RECHAZADA)"
+      },
+      {
+        "fecha": "2023-12-11",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE DICIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-12-04",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 4 DE DICIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2023-11-23",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, SOBRE ELECCIONES PRIMARIAS (EN RELATORÍA 23/11/2023)"
+      },
+      {
+        "fecha": "2023-10-18",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento"
+      },
+      {
+        "fecha": "2023-10-17",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, SOBRE ELECCIONES PRIMARIAS"
       }
     ]
   },
@@ -13412,6 +15362,87 @@
       }
     ]
   },
+  "ley-32028": {
+    "proyecto": "06202/2023-DP",
+    "acumulados": [
+      "02358/2021-CR",
+      "03190/2022-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2024-05-17",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32028 - LEY QUE MODIFICA LA LEY 26520, LEY ORGÁNICA DE LA DEFENSORÍA DEL PUEBLO, PARA PROMOVER SU FORTALECIMIENTO INSTITUCIONAL"
+      },
+      {
+        "fecha": "2024-05-16",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 32028"
+      },
+      {
+        "fecha": "2024-04-30",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 175 - LEY QUE MODIFICA LA LEY 26520, LEY ORGÁNICA DE LA DEFENSORÍA DEL PUEBLO, PARA PROMOVER SU FORTALECIMIENTO INSTITUCIONAL"
+      },
+      {
+        "fecha": "2024-04-17",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 84 votos a favor, 14 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM5NzU1/pdf",
+        "votos": {
+          "favor": 84,
+          "contra": 14,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2024-04-04",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN – TEXTO SUSTITUTORIO · 72 votos a favor, 23 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM5NzQ4/pdf",
+        "votos": {
+          "favor": 72,
+          "contra": 23,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2024-04-04",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 26520, LEY ORGÁNICA DE LA DEFENSORÍA DEL PUEBLO, PARA PROMOVER SU FORTALECIMIENTO INSTITUCIONAL"
+      },
+      {
+        "fecha": "2024-04-04",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "DURANTE LA SESIÓN DEL PLENO SE DESACUMULÓ EL PROYECTO DE LEY 3461 DEL DICTAMEN DE LA COMISIÓN DE CONSTITUCIÓN RECAÍDO EN EL PROYECTO DE LEY 2358 Y OTROS"
+      },
+      {
+        "fecha": "2024-04-02",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 2 DE ABRIL DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA."
+      },
+      {
+        "fecha": "2023-12-04",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 4 DE DICIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2023-11-23",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 26520, LEY ORGÁNICA DE LA DEFENSORÍA DEL PUEBLO PARA PROMOVER SU FORTALECIMIENTO INSTITUCIONAL (EN RELATORÍA 23/11/2023)"
+      },
+      {
+        "fecha": "2023-10-23",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento"
+      },
+      {
+        "fecha": "2023-10-20",
+        "estado": "PRESENTADO",
+        "detalle": "LEY DE FORTALECIMIENTO INSTITUCIONAL DE LA DEFENSORÍA DEL PUEBLO"
+      }
+    ]
+  },
   "ley-32029": {
     "proyecto": "04900/2022-CR",
     "acumulados": [
@@ -13565,6 +15596,84 @@
       }
     ]
   },
+  "ley-32035": {
+    "proyecto": "01173/2021-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2024-05-25",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32035 - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, Y LA LEY 26979, LEY DE PROCEDIMIENTO DE EJECUCIÓN COACTIVA, PARA AGILIZAR LOS PROCESOS DE DEMOLICIÓN"
+      },
+      {
+        "fecha": "2024-05-24",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 32035"
+      },
+      {
+        "fecha": "2024-05-08",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 184 - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, Y LA LEY 26979, LEY DE PROCEDIMIENTO DE EJECUCIÓN COACTIVA, PARA AGILIZAR LOS PROCESOS DE DEMOLICIÓN"
+      },
+      {
+        "fecha": "2024-05-02",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 82 votos a favor, 3 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU1Njcw/pdf",
+        "votos": {
+          "favor": 82,
+          "contra": 3,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2024-05-02",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 84 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTgyODI5/pdf",
+        "votos": {
+          "favor": 84,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2024-05-02",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DESCENTRALIZACIÓN - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, Y LA LEY 26979, LEY DE PROCEDIMIENTO DE EJECUCIÓN COACTIVA, PARA AGILIZAR LOS PROCESOS DE DEMOLICIÓN"
+      },
+      {
+        "fecha": "2024-04-30",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 30 DE ABRIL DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA."
+      },
+      {
+        "fecha": "2024-04-16",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 16 DE ABRIL DE 2024, TOMÓ CONOCIMIENTO DE LOS DICTÁMENES Y LOS INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2024-04-03",
+        "estado": "CON DICTAMEN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, Y LA LEY 26979, LEY DE PROCEDIMIENTO DE EJECUCIÓN COACTIVA, PARA AGILIZAR LOS PROCESOS DE DEMOLICIÓN (EN RELATORÍA 04/04/2024)"
+      },
+      {
+        "fecha": "2023-04-11",
+        "estado": "CON DICTAMEN",
+        "detalle": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, Y LA LEY 26979, LEY DE PROCEDIMIENTO DE EJECUCIÓN COACTIVA, RESPECTO A LOS PROCEDIMIENTOS PARA EJECUTAR EL DESCERRAJE Y DEMOLICIÓN DE INMUEBLES O EDIFICACIONES"
+      },
+      {
+        "fecha": "2022-01-21",
+        "estado": "EN COMISIÓN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · Justicia y Derechos Humanos"
+      },
+      {
+        "fecha": "2022-01-19",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, RESPECTO A LA CLAUSURA, RETIRO O DEMOLICIÓN Y MODIFICA LA LEY DE PROCEDIMIENTO DE EJECUCIÓN COACTIVA"
+      }
+    ]
+  },
   "ley-32054": {
     "proyecto": "06084/2023-CR",
     "acumulados": [
@@ -13645,6 +15754,105 @@
       }
     ]
   },
+  "ley-32058": {
+    "proyecto": "07353/2023-JNE",
+    "acumulados": [
+      "04086/2022-JNE",
+      "04123/2022-JNE",
+      "06198/2023-CR",
+      "06918/2023-CR",
+      "07142/2023-JNE",
+      "07145/2023-JNE",
+      "07352/2023-JNE",
+      "07398/2023-CR",
+      "07715/2023-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2024-06-14",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32058 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, Y LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, A FIN DE ESTABLECER MEDIDAS PARA LA OPTIMIZACIÓN DEL PROCESO ELECTORAL"
+      },
+      {
+        "fecha": "2024-06-13",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 32058"
+      },
+      {
+        "fecha": "2024-06-13",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, Y LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, A FIN DE ESTABLECER MEDIDAS PARA LA OPTIMIZACIÓN DEL PROCESO ELECTORAL (PROMULGACIÓN)"
+      },
+      {
+        "fecha": "2024-05-17",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 195 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, Y LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, A FIN DE ESTABLECER MEDIDAS PARA LA OPTIMIZACIÓN DEL PROCESO ELECTORAL"
+      },
+      {
+        "fecha": "2024-05-10",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTg4Njky/pdf"
+      },
+      {
+        "fecha": "2024-05-10",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN PRESENTADA POR LOS CONGRESISTAS BELLIDO UGARTE, ARAGÓN CARREÑO Y YARROW LUMBRERAS A LA VOTACIÓN DE LA EXONERACIÓN DE SEGUNDA VOTACIÓN"
+      },
+      {
+        "fecha": "2024-05-10",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 73 votos a favor, 19 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTg4Njgx/pdf",
+        "votos": {
+          "favor": 73,
+          "contra": 19,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2024-05-10",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 72 votos a favor, 20 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTg4Njcy/pdf",
+        "votos": {
+          "favor": 72,
+          "contra": 20,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2024-05-10",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, Y LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, A FIN DE ESTABLECER MEDIDAS PARA LA OPTIMIZACIÓN DEL PROCESO ELECTORAL"
+      },
+      {
+        "fecha": "2024-05-10",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "DURANTE LA SESIÓN DEL PLENO SE ACUMULARON LOS PROYECTOS DE LEY 6918, 7398 Y 7715 AL TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN RECAÍDO EN EL PROYECTO DE LEY 4086 Y OTROS"
+      },
+      {
+        "fecha": "2024-05-07",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE MAYO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-05-02",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE DISPONE MEDIDAS PARA LA OPTIMIZACIÓN DEL PROCESO ELECTORAL"
+      },
+      {
+        "fecha": "2024-03-21",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento"
+      },
+      {
+        "fecha": "2024-03-20",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY N.° 28094, LEY DE ORGANIZACIONES POLÍTICAS, CON RELACIÓN A LAS EXCLUSIONES POR INFORMACIÓN EN LA DECLARACIÓN JURADA DE HOJA DE VIDA DEL CANDIDATO Y POR CONDUCTA · PROHIBIDA EN PROPAGANDA ELECTORAL"
+      }
+    ]
+  },
   "ley-32068": {
     "proyecto": "06427/2023-CR",
     "acumulados": [],
@@ -13710,6 +15918,124 @@
         "fecha": "2023-11-15",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE PROMUEVE LAS NOTIFICACIONES ELECTRONICAS EN EL PROCESO PENAL Y GARANTIZA EL ACCESO DE LAS ACTUACIONES INSERTAS EN LA CARPETA FISCAL Y EXPEDIENTE JUDICIAL A TRAVES DE LA EXPEDICION DE COPIAS DIGITALES Y GRATUITAS"
+      }
+    ]
+  },
+  "ley-32073": {
+    "proyecto": "05170/2022-CR",
+    "acumulados": [
+      "03523/2022-CR",
+      "04674/2022-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2024-06-25",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32073 - LEY QUE MODIFICA LA LEY 27785, LEY ORGÁNICA DEL SISTEMA NACIONAL DE CONTROL Y DE LA CONTRALORÍA GENERAL DE LA REPÚBLICA, PARA DISPONER LA CONTINUIDAD EN FUNCIONES DEL CONTRALOR GENERAL DE LA REPÚBLICA HASTA LA DESIGNACIÓN DE UNO NUEVO POR EL CONGRESO DE LA REPÚBLICA"
+      },
+      {
+        "fecha": "2024-06-22",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 32073"
+      },
+      {
+        "fecha": "2024-06-05",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 208 - LEY QUE MODIFICA LA LEY 27785, LEY ORGÁNICA DEL SISTEMA NACIONAL DE CONTROL Y DE LA CONTRALORÍA GENERAL DE LA REPÚBLICA, PARA DISPONER LA CONTINUIDAD EN FUNCIONES DEL CONTRALOR GENERAL DE LA REPÚBLICA HASTA LA DESIGNACIÓN DE UNO NUEVO POR EL CONGRESO DE LA REPÚBLICA"
+      },
+      {
+        "fecha": "2024-05-29",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 71 votos a favor, 31 en contra y 4 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjkwNjA3/pdf",
+        "votos": {
+          "favor": 71,
+          "contra": 31,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2024-04-17",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN · 65 votos a favor, 27 en contra y 6 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjkwNjEx/pdf",
+        "votos": {
+          "favor": 65,
+          "contra": 27,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2024-04-17",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (APROBADA)"
+      },
+      {
+        "fecha": "2023-12-14",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN PRESENTADA POR EL CONGRESISTA VALER PINTO A LA VOTACIÓN DE LOS PROYECTOS DE LEY 3523 Y 4674"
+      },
+      {
+        "fecha": "2023-12-14",
+        "estado": "NO APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjkwNjE3/pdf"
+      },
+      {
+        "fecha": "2023-12-14",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN APROBADA"
+      },
+      {
+        "fecha": "2023-12-14",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIONES A LA VOTACIÓN DEL PROYECTO DE LEY, PRESENTADAS POR LOS CONGRESISTAS FLORES RUIZ Y JERÍ ORÉ"
+      },
+      {
+        "fecha": "2023-12-14",
+        "estado": "NO APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjkwNjkz/pdf"
+      },
+      {
+        "fecha": "2023-12-14",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 5170 AL DICTAMEN DE LA COMISIÓN DE CONSTITUCIÓN RECAÍDO EN LOS PROYECTOS DE LEY 3523 Y 4674"
+      },
+      {
+        "fecha": "2023-12-11",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE DICIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-12-05",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento · ACUERDO DE LA COMISIÓN DE CONSTITUCIÓN RESPECTO DE LA DESACUMULACIÓN DEL PROYECTO DE LEY 5170 DEL DICTAMEN RECAÍDO EN EL PROYECTO DE LEY 3523 Y OTROS"
+      },
+      {
+        "fecha": "2023-08-29",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": ""
+      },
+      {
+        "fecha": "2023-06-21",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 21 DE JUNIO DE 2023, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE FISCALIZACIÓN RESPECTO DEL PROYECTO DE LEY 5170, LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE CONSTITUCIÓN Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-06-14",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27785, LEY ORGÁNICA DEL SISTEMA NACIONAL DE CONTROL Y DE LA CONTRALORÍA GENERAL DE LA REPÚBLICA, PARA DISPONER LA CONTINUIDAD EN FUNCIONES DEL · CONTRALOR GENERAL DE LA REPÚBLICA HASTA LA DESIGNACIÓN DE UNO NUEVO POR EL CONGRESO DE LA REPÚBLICA (CON FECHA 5 DE DICIEMBRE DE 2023, LA COMISIÓN DE CONSTITUCIÓN ACORDÓ LA DESACUMULACIÓN DEL PROYECTO DE LEY 5170 DEL DICTAMEN RECAÍDO EN LOS PROYECTOS DE LEY 3523 Y 4674) (EN RELATORÍA 21/06/2023)"
+      },
+      {
+        "fecha": "2023-05-26",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento · Fiscalización y Contraloría"
+      },
+      {
+        "fecha": "2023-05-25",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA EL ARTÍCULO 26 DE LA LEY N° 27785, LEY ORGÁNICA DEL SISTEMA NACIONAL DE CONTROL Y DE LA CONTRALORÍA GENERAL DE LA REPÚBLICA"
       }
     ]
   },
@@ -13819,6 +16145,83 @@
         "fecha": "2023-06-21",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE RESTABLECE EL CORRECTO FUNCIONAMIENTO DE LA PUBLICIDAD DIGITAL."
+      }
+    ]
+  },
+  "ley-32096": {
+    "proyecto": "07606/2023-CR",
+    "acumulados": [
+      "04225/2022-CR",
+      "04451/2022-CR",
+      "06837/2023-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2024-07-20",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32096 - LEY QUE MODIFICA LA LAEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, Y LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, CON LA FINALIDAD DE AMPLIAR FUNCIONES EN MATERIA PESQUERA"
+      },
+      {
+        "fecha": "2024-07-19",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 32096"
+      },
+      {
+        "fecha": "2024-07-01",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 248 - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, Y LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, CON LA FINALIDAD DE AMPLIAR FUNCIONES EN MATERIA PESQUERA"
+      },
+      {
+        "fecha": "2024-06-13",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 89 votos a favor, 2 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjUwMTcz/pdf",
+        "votos": {
+          "favor": 89,
+          "contra": 2,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2024-06-13",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 93 votos a favor, 2 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTk5NjMy/pdf",
+        "votos": {
+          "favor": 93,
+          "contra": 2,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2024-06-13",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE PRODUCCIÓN, DE DESCENTRALIZACIÓN Y DE PRESUPUESTO - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, Y LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, CON LA FINALIDAD DE AMPLIAR FUNCIONES EN MATERIA PESQUERA (EN RELATORÍA 13/06/2024)"
+      },
+      {
+        "fecha": "2024-06-11",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE JUNIO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-05-28",
+        "estado": "CON DICTAMEN",
+        "detalle": "Presupuesto y Cuenta General de la República · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, Y LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, CON LA FINALIDAD DE AMPLIAR FUNCIONES EN MATERIA PESQUERA (EN RELATORÍA 29/05/2024)"
+      },
+      {
+        "fecha": "2024-05-20",
+        "estado": "CON DICTAMEN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, PARA AUTORIZAR LA EJECUCIÓN DE INVERSIONES EN MATERIA DE ACUICULTURA Y DESEMBARCADEROS PESQUEROS ARTESANALES"
+      },
+      {
+        "fecha": "2024-04-19",
+        "estado": "EN COMISIÓN",
+        "detalle": "Presupuesto y Cuenta General de la República · Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+      },
+      {
+        "fecha": "2024-04-17",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE FOMENTA LAS INVERSIONES EN PESCA Y ACUICULTURA EN LOS GOBIERNOS REGIONALES Y LOCALES"
       }
     ]
   },
@@ -14292,6 +16695,84 @@
         "fecha": "2023-05-25",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA EL ARTÍCULO 24 DE LA LEY 31307, NUEVO CÓDIGO PROCESAL CONSTITUCIONAL, PARA RESTABLECER LA PROCEDIBILIDAD DEL RECURSO DE AGRAVIO CONSTITUCIONAL SOBRE RESOLUCIONES ESTIMATORIAS EN SEGUNDO GRADO, RELATIVAS A DELITOS DE TRÁFICO ILÍCITO DE DROGAS, LAVADO DE ACTIVOS Y TERRORISMO."
+      }
+    ]
+  },
+  "ley-32166": {
+    "proyecto": "05729/2023-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2024-11-21",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32166 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, CON EL FIN DE AMPLIAR LOS LOCALES DE VOTACIÓN Y EL HORARIO DE LA JORNADA ELECTORAL, ASÍ COMO DE PROMOVER EL SUFRAGIO DEL PERSONAL ACTIVO DE LAS FUERZAS ARMADAS Y DE LA POLICÍA NACIONAL DEL PERÚ"
+      },
+      {
+        "fecha": "2024-11-20",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 32166"
+      },
+      {
+        "fecha": "2024-10-28",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 47 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, CON EL FIN DE AMPLIAR LOS LOCALES DE VOTACIÓN Y EL HORARIO DE LA JORNADA ELECTORAL, ASÍ COMO DE PROMOVER EL SUFRAGIO DEL PERSONAL ACTIVO DE LAS FUERZAS ARMADAS Y DE LA POLICÍA NACIONAL DEL PERÚ"
+      },
+      {
+        "fecha": "2024-10-16",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 72 votos a favor, 5 en contra y 8 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM3MTY1/pdf",
+        "votos": {
+          "favor": 72,
+          "contra": 5,
+          "abstencion": 8
+        }
+      },
+      {
+        "fecha": "2024-10-16",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 74 votos a favor, 8 en contra y 7 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjI2NDU2/pdf",
+        "votos": {
+          "favor": 74,
+          "contra": 8,
+          "abstencion": 7
+        }
+      },
+      {
+        "fecha": "2024-10-16",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, CON EL FIN DE AMPLIAR LOS LOCALES DE VOTACIÓN Y EL HORARIO DE LA JORNADA ELECTORAL, ASÍ COMO DE PROMOVER EL SUFRAGIO DEL PERSONAL ACTIVO DE LAS FUERZAS ARMADAS Y DE LA POLICÍA NACIONAL DEL PERÚ"
+      },
+      {
+        "fecha": "2024-10-16",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "SE INICIÓ EL DEBATE Y PASÓ A UN CUARTO INTERMEDIO"
+      },
+      {
+        "fecha": "2024-10-14",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE OCTUBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-12-04",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 4 DE DICIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2023-11-13",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, CON EL FIN DE AMPLIAR LOS LOCALES DE VOTACIÓN Y LA DURACIÓN DE LA JORNADA ELECTORAL, ASÍ COMO PROMOVER EL SUFRAGIO DEL PERSONAL ACTIVO DE LAS FUERZAS ARMADAS Y DE LA POLICIA NACIONAL DEL PERÚ (EN RELATORÍA 13/11/2023)"
+      },
+      {
+        "fecha": "2023-08-21",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento"
+      },
+      {
+        "fecha": "2023-08-17",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LOS ARTÍCULOS 65 Y 239 E INCORPORA EL ARTÍCULO 263-A A LA LEY N° 26859, LEY ORGÁNICA DE ELECCIONES A FIN DE REGULAR EL VOTO DEL PERSONAL ACTIVO DE LAS FUERZAS ARMADAS Y DE LA POLICÍA NACIONAL, ASÍ COMO AMPLIAR EL HORARIO DE LAS ELECCIONES"
       }
     ]
   },
@@ -15145,6 +17626,87 @@
       }
     ]
   },
+  "ley-32213": {
+    "proyecto": "09597/2024-CR",
+    "acumulados": [
+      "07462/2023-CR",
+      "08899/2024-CR",
+      "09259/2024-CR",
+      "09294/2024-CR",
+      "09393/2024-CR",
+      "09554/2024-CR",
+      "09579/2024-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2024-12-27",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32213 - LEY QUE ESTABLECE LA RECTORÍA Y LA AMPLIACIÓN DEL PLAZO DEL PROCESO DE FORMALIZACIÓN MINERA INTEGRAL DE LA ACTIVIDAD EN LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL"
+      },
+      {
+        "fecha": "2024-12-26",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 32213"
+      },
+      {
+        "fecha": "2024-12-04",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 110 - LEY QUE ESTABLECE LA RECTORÍA Y LA AMPLIACIÓN DEL PLAZO DEL PROCESO DE FORMALIZACIÓN MINERA INTEGRAL DE LA ACTIVIDAD EN LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL"
+      },
+      {
+        "fecha": "2024-11-29",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 79 votos a favor, 17 en contra y 12 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjcyNjQ5/pdf",
+        "votos": {
+          "favor": 79,
+          "contra": 17,
+          "abstencion": 12
+        }
+      },
+      {
+        "fecha": "2024-11-29",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 84 votos a favor, 18 en contra y 12 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQwOTg3/pdf",
+        "votos": {
+          "favor": 84,
+          "contra": 18,
+          "abstencion": 12
+        }
+      },
+      {
+        "fecha": "2024-11-29",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A COMISIÓN (RECHAZADA)"
+      },
+      {
+        "fecha": "2024-11-29",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RATIFICACIÓN DEL ACUERDO DE JUNTA DE PORTAVOCES (APROBADA)"
+      },
+      {
+        "fecha": "2024-11-29",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 29 DE NOVIEMBRE DE 2024, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE ENERGÍA Y MINAS Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-11-29",
+        "estado": "CON DICTAMEN",
+        "detalle": "Energía y Minas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE ESTABLECE LA RECTORÍA Y LA AMPLIACIÓN DEL PLAZO DEL PROCESO DE FORMALIZACIÓN MINERA INTEGRAL DE LA ACTIVIDAD EN LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL (EN RELATORÍA 29/11/2024)"
+      },
+      {
+        "fecha": "2024-11-26",
+        "estado": "EN COMISIÓN",
+        "detalle": "Energía y Minas"
+      },
+      {
+        "fecha": "2024-11-25",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA EL ARTÍCULO 6° DEL DECRETO LEGISLATIVO N° 1293, CON LA FINALIDAD DE AMPLIAR EL PLAZO DE VIGENCIA DEL PROCESO DE FORMALIZACIÓN MINERA INTEGRAL DE LAS ACTIVIDADES DE LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL PARA REESTRUCTURAR Y SINCERAR EL REGISTRO INTEGRAL DE FORMALIZACIÓN MINERA - REINFO"
+      }
+    ]
+  },
   "ley-32228": {
     "proyecto": "07491/2023-CR",
     "acumulados": [],
@@ -15273,6 +17835,354 @@
         "fecha": "2024-09-27",
         "estado": "PRESENTADO",
         "detalle": "\"LEY QUE FORTALECE EL SISTEMA DE ALERTAS DE CONSUMO\"."
+      }
+    ]
+  },
+  "ley-32231": {
+    "proyecto": "04567/2022-CR",
+    "acumulados": [
+      "04248/2022-JNE"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2025-01-09",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32231 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, A FIN DE OTORGAR INCENTIVOS PARA EL CUMPLIMIENTO DE LA LABOR DE MIEMBRO DE MESA"
+      },
+      {
+        "fecha": "2025-01-08",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 32231"
+      },
+      {
+        "fecha": "2024-12-12",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 121 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, A FIN DE OTORGAR INCENTIVOS PARA EL CUMPLIMIENTO DE LA LABOR DE MIEMBRO DE MESA"
+      },
+      {
+        "fecha": "2024-12-04",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 90 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjcwODIz/pdf",
+        "votos": {
+          "favor": 90,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2024-12-04",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 88 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ2ODcy/pdf",
+        "votos": {
+          "favor": 88,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2024-12-04",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN (11:29 HORAS) - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, A FIN DE OTORGAR INCENTIVOS PARA EL CUMPLIMIENTO DE LA LABOR DE MIEMBRO DE MESA"
+      },
+      {
+        "fecha": "2024-12-04",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, A FIN DE OTORGAR INCENTIVOS PARA EL CUMPLIMIENTO DE LA LABOR DE MIEMBRO DE MESA"
+      },
+      {
+        "fecha": "2024-12-02",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 2 DE DICIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-08-29",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "POR CULMINACIÓN DE LEGISLATURA 2022-2023"
+      },
+      {
+        "fecha": "2023-06-21",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 21 DE JUNIO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-06-06",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 6 DE JUNIO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2023-05-26",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, PARA OTORGAR INCENTIVOS PARA EL CUMPLIMIENTO DE LA LABOR DE MIEMBRO DE MESA (EN RELATORÍA 26/05/2023)"
+      },
+      {
+        "fecha": "2023-03-28",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento"
+      },
+      {
+        "fecha": "2023-03-24",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, OTORGANDO INCENTIVOS A LOS MIEMBROS DE MESA"
+      }
+    ]
+  },
+  "ley-32243": {
+    "proyecto": "01964/2021-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2025-01-14",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32243 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, PARA OPTIMIZAR MECANISMOS DE TRANSPARENCIA DE RESULTADOS EN PROCESOS ELECTORALES"
+      },
+      {
+        "fecha": "2025-01-13",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 32243"
+      },
+      {
+        "fecha": "2024-12-20",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 157 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, PARA OPTIMIZAR MECANISMOS DE TRANSPARENCIA DE RESULTADOS EN PROCESOS ELECTORALES"
+      },
+      {
+        "fecha": "2024-12-12",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 79 votos a favor, 17 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjkwNDAw/pdf",
+        "votos": {
+          "favor": 79,
+          "contra": 17,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2024-12-12",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 83 votos a favor, 17 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ3MDcw/pdf",
+        "votos": {
+          "favor": 83,
+          "contra": 17,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2024-12-12",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "DURANTE LA SESIÓN DEL PLENO SE PROCEDIÓ A DESACUMULAR EL PROYECTO DE LEY 3955 DEL DICTAMEN DE LA COMISIÓN DE CONSTITUCIÓN RECAÍDO EN LOS PROYECTOS DE LEY 1964 Y 3955"
+      },
+      {
+        "fecha": "2024-12-12",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (APROBADA)"
+      },
+      {
+        "fecha": "2024-12-05",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "LOS CONGRESISTAS ROSPIGLIOSI CAPURRO Y ZEBALLOS APONTE PRESENTARON RECONSIDERACIÓN A LA VOTACIÓN"
+      },
+      {
+        "fecha": "2024-12-05",
+        "estado": "NO ALCANZÓ Nº DE VOTOS",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO"
+      },
+      {
+        "fecha": "2024-12-05",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, PARA OPTIMIZAR MECANISMOS DE TRANSPARENCIA DE RESULTADOS EN PROCESOS ELECTORALES"
+      },
+      {
+        "fecha": "2024-11-26",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)"
+      },
+      {
+        "fecha": "2024-10-31",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "PASÓ A UN CUARTO INTERMEDIO"
+      },
+      {
+        "fecha": "2024-10-31",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "EL CONGRESISTA SÁNCHEZ PALOMINO PRESENTÓ RECONSIDERACIÓN A LA VOTACIÓN DE LA CUESTIÓN PREVIA"
+      },
+      {
+        "fecha": "2024-10-31",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A COMISIÓN (RECHAZADA)"
+      },
+      {
+        "fecha": "2024-10-31",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, PARA OPTIMIZAR MECANISMOS DE TRANSPARENCIA DE RESULTADOS EN PROCESOS ELECTORALES"
+      },
+      {
+        "fecha": "2024-10-28",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 28 DE OCTUBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-07-31",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "POR CULMINACIÓN DE LEGISLATURA 2023-2024"
+      },
+      {
+        "fecha": "2023-01-26",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, PARA OPTIMIZAR MECANISMOS DE TRANSPARENCIA DE RESULTADOS EN PROCESOS ELECTORALES"
+      },
+      {
+        "fecha": "2022-09-15",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "EN LA SESIÓN DEL PLENO DEL 15 DE SETIEMBRE DE 2022 SE INICIÓ EL DEBATE Y SE PASÓ A UN CUARTO INTERMEDIO"
+      },
+      {
+        "fecha": "2022-09-15",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE CONSTITUCIÓN (RECHAZADA)"
+      },
+      {
+        "fecha": "2022-09-15",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "TEXTO SUSTITUTORIO PRESENTADO POR LA COMISIÓN DE CONSTITUCIÓN"
+      },
+      {
+        "fecha": "2022-09-15",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN A LA VOTACIÓN DE LA CUESTIÓN PREVIA PRESENTADA POR LA CONGRESISTA PORTALATINO ÁVALOS"
+      },
+      {
+        "fecha": "2022-09-15",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISÍON DE CONSTITUCIÓN (RECHAZADA)"
+      },
+      {
+        "fecha": "2022-07-14",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-07-05",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LOS ARTÍCULOS 279 Y 300 DE LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, PARA OPTIMIZAR MECANISMOS DE TRANSPARENCIA DE RESULTADOS EN PROCESOS ELECTORALES (EN RELATORÍA 05/07/22)"
+      },
+      {
+        "fecha": "2022-05-10",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento"
+      },
+      {
+        "fecha": "2022-05-05",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA EL ARTÍCULO 300° DE LA LEY 26859, LEY ORGÁNICA DE ELECCIONES"
+      }
+    ]
+  },
+  "ley-32245": {
+    "proyecto": "09488/2024-CR",
+    "acumulados": [
+      "01662/2021-CR",
+      "04042/2022-CR",
+      "08014/2023-CR",
+      "08024/2023-CR",
+      "08145/2023-CR",
+      "08267/2023-CR",
+      "08336/2023-JNE",
+      "08761/2024-CR",
+      "08850/2024-CR",
+      "09009/2024-CR",
+      "09078/2024-CR",
+      "09182/2024-CR",
+      "09213/2024-CR",
+      "09412/2024-CR",
+      "09420/2024-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2025-01-15",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32245 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES; LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS; Y LEY 28360, LEY DE ELECCIONES DE REPRESENTANTES ANTE EL PARLAMENTO ANDINO, PARA ADECUAR LA NORMATIVA ELECTORAL AL PROCESO DE ELECCIONES DEL CONGRESO BICAMERAL"
+      },
+      {
+        "fecha": "2025-01-15",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 32245"
+      },
+      {
+        "fecha": "2024-12-17",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 136 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES; LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS; Y LEY 28360, LEY DE ELECCIONES DE REPRESENTANTES ANTE EL PARLAMENTO ANDINO, PARA ADECUAR LA NORMATIVA ELECTORAL AL PROCESO DE ELECCIONES DEL CONGRESO BICAMERAL"
+      },
+      {
+        "fecha": "2024-12-11",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 73 votos a favor, 30 en contra y 8 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU3Njcy/pdf",
+        "votos": {
+          "favor": 73,
+          "contra": 30,
+          "abstencion": 8
+        }
+      },
+      {
+        "fecha": "2024-12-11",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RATIFICACIÓN DEL ACUERDO DE JUNTA DE PORTAVOCES (APROBADO)"
+      },
+      {
+        "fecha": "2024-12-11",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 11 DE DICIEMBRE DE 2024, ACORDÓ LA EXONERACIÓN DE PLAZO PARA REALIZAR LA SEGUNDA VOTACIÓN",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU3NzE0/pdf"
+      },
+      {
+        "fecha": "2024-12-04",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 61 votos a favor, 25 en contra y 10 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU3NzM5/pdf",
+        "votos": {
+          "favor": 61,
+          "contra": 25,
+          "abstencion": 10
+        }
+      },
+      {
+        "fecha": "2024-12-04",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN (12:54 HORAS) - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES; LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS; Y LEY 28360, LEY DE ELECCIONES DE REPRESENTANTES ANTE EL PARLAMENTO ANDINO, PARA ADECUAR LA NORMATIVA ELECTORAL AL PROCESO DE ELECCIONES DEL CONGRESO BICAMERAL"
+      },
+      {
+        "fecha": "2024-12-04",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "PASÓ A UN CUARTO INTERMEDIO"
+      },
+      {
+        "fecha": "2024-12-04",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES; LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS; Y LEY 28360, LEY DE · ELECCIONES DE REPRESENTANTES ANTE EL PARLAMENTO ANDINO, PARA ADECUAR LA NORMATIVA ELECTORAL AL PROCESO DE ELECCIONES DEL CONGRESO BICAMERAL"
+      },
+      {
+        "fecha": "2024-12-02",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 2 DE DICIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA. DE CONFORMIDAD CON EL ARTÍCULO 78 DEL REGLAMENTO DEL CONGRESO, EL DICTAMEN SE PUEDE DEBATIR Y VOTAR A PARTIR DEL 4 DE DICIEMBRE DE 2024"
+      },
+      {
+        "fecha": "2024-11-26",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES; LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS; Y LEY 28360, LEY DE ELECCIONES DE REPRESENTANTES ANTE EL PARLAMENTO ANDINO, PARA ADECUAR LA NORMATIVA ELECTORAL AL PROCESO DE ELECCIONES DEL CONGRESO BICAMERAL (EN RELATORÍA 26/11/2024)"
+      },
+      {
+        "fecha": "2024-11-13",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento"
+      },
+      {
+        "fecha": "2024-11-12",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE ESTABLECE EL PLAZO MÁXIMO DE AFILIACIÓN PARA PARTICIPAR EN LAS ELECCIONES GENERALES, REGIONALES Y MUNICIPALES, CON AJUSTES EXCEPCIONALES EN LOS PLAZOS DE AFILIACIÓN"
       }
     ]
   },
@@ -15588,6 +18498,81 @@
       }
     ]
   },
+  "ley-32264": {
+    "proyecto": "10473/2024-CR",
+    "acumulados": [
+      "03274/2022-CR",
+      "10003/2024-CR",
+      "10155/2024-CR",
+      "10187/2024-CR",
+      "10366/2024-CR",
+      "10462/2024-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2025-03-20",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32264 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, Y LA LEY 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, A FIN DE ESTABLECER MEDIDAS PARA LA SIMPLIFICACIÓN DEL DESARROLLO DE LAS ELECCIONES GENERALES 2026 Y DICTA OTRAS DISPOSICIONES"
+      },
+      {
+        "fecha": "2025-03-20",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 215 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, Y LA LEY 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, A FIN DE ESTABLECER MEDIDAS PARA LA SIMPLIFICACIÓN DEL DESARROLLO DE LAS ELECCIONES GENERALES 2026 Y DICTA OTRAS DISPOSICIONES"
+      },
+      {
+        "fecha": "2025-03-20",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 82 votos a favor, 11 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEwMjIz/pdf",
+        "votos": {
+          "favor": 82,
+          "contra": 11,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2025-03-20",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 82 votos a favor, 11 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjcxOTcx/pdf",
+        "votos": {
+          "favor": 82,
+          "contra": 11,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2025-03-20",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN (12:43 HORAS) - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, Y LA 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, A FIN DE ESTABLECER MEDIDAS PARA LA SIMPLIFICACIÓN DEL DESARROLLO DE LAS ELECCIONES GENERALES 2026 Y DICTA OTRAS DISPOSICIONES"
+      },
+      {
+        "fecha": "2025-03-20",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, Y LA 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, A FIN DE ESTABLECER MEDIDAS PARA LA SIMPLIFICACIÓN DEL DESARROLLO DE LAS ELECCIONES GENERALES 2026 Y DICTA OTRAS DISPOSICIONES"
+      },
+      {
+        "fecha": "2025-03-18",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES , EN SESIÓN DEL 18 DE MARZO DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA. DE CONFORMIDAD CON EL ARTÍCULO 78 DEL REGLAMENTO DEL CONGRESO, EL DICTAMEN SE PUEDE DEBATIR Y VOTAR A PARTIR DEL 20 DE MARZO DE 2025"
+      },
+      {
+        "fecha": "2025-03-12",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, Y LA LEY 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, A FIN DE ESTABLECER MEDIDAS PARA LA SIMPLIFICACIÓN DEL DESARROLLO DE LAS ELECCIONES GENERALES 2026 Y OTRAS DISPOSICIONES (EN RELATORÍA 12/03/2025)"
+      },
+      {
+        "fecha": "2025-03-11",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento"
+      },
+      {
+        "fecha": "2025-03-11",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE FORTALECE LAS ALIANZAS ELECTORALES Y MEJORA EL DESARROLLO DEL PROCESO ELECTORAL"
+      }
+    ]
+  },
   "ley-32266": {
     "proyecto": "05266/2022-CR",
     "acumulados": [
@@ -15655,6 +18640,209 @@
         "fecha": "2023-06-07",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE INCORPORA EL NUMERAL 9 AL ARTICULO 561 DEL CÓDIGO PROCESAL CIVIL, A FIN DE GARANTIZAR LA DEBIDA REPRESENTACIÓN Y EL PRINCIPIO DEL INTERÉS SUPERIOR DEL NIÑO"
+      }
+    ]
+  },
+  "ley-32269": {
+    "proyecto": "06894/2023-CR",
+    "acumulados": [
+      "01198/2021-GL",
+      "02874/2022-CR",
+      "04437/2022-CR",
+      "04948/2022-CR",
+      "06603/2023-CR",
+      "07500/2023-CR",
+      "07598/2023-CR",
+      "08206/2023-CR",
+      "09282/2024-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2025-03-22",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32269 - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA ESTABLECER PRECISIONES SOBRE LA DIETA DE LOS REGIDORES"
+      },
+      {
+        "fecha": "2025-03-21",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA ESTABLECER PRECISIONES SOBRE LA DIETA DE LOS REGIDORES (INSISTENCIA)"
+      },
+      {
+        "fecha": "2025-03-20",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA (APROBADA) · 91 votos a favor, 0 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEzOTU5/pdf",
+        "votos": {
+          "favor": 91,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2025-03-20",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 20 DE MARZO DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2025-03-10",
+        "estado": "CON DICTAMEN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · EN MAYORÍA - INSISTENCIA - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA ESTABLECER PRECISIONES SOBRE LA DIETA DE LOS REGIDORES (EN RELATORÍA 10/3/2025)"
+      },
+      {
+        "fecha": "2025-01-20",
+        "estado": "EN COMISIÓN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+      },
+      {
+        "fecha": "2025-01-20",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+      },
+      {
+        "fecha": "2024-12-20",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 159 - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA ESTABLECER PRECISIONES SOBRE LA DIETA DE LOS REGIDORES"
+      },
+      {
+        "fecha": "2024-12-12",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 90 votos a favor, 1 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEzOTkw/pdf",
+        "votos": {
+          "favor": 90,
+          "contra": 1,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2024-12-12",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 92 votos a favor, 1 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE0MDAw/pdf",
+        "votos": {
+          "favor": 92,
+          "contra": 1,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2024-12-12",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DESCENTRALIZACIÓN - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA ESTABLECER PRECISIONES SOBRE LA DIETA DE LOS REGIDORES"
+      },
+      {
+        "fecha": "2024-12-12",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 4948 AL TEXTO SUSTITUTORIO DE LA COMISIÓN DE DESCENTRALIZACIÓN RECAÍDO EN EL PROYECTO DE LEY 1198 Y OTROS"
+      },
+      {
+        "fecha": "2024-12-12",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RATIFICACIÓN DEL ACUERDO DE JUNTA DE PORTAVOCES"
+      },
+      {
+        "fecha": "2024-12-11",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 11 DE DICIEMBRE DE 2024, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE CONSTITUCIÓN RESPECTO DEL PROYECTO DE LEY 1198, LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN RESPECTO DEL PROYECTO DE LEY 6603, LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE PRESUPUESTO RESPECTO DE LOS PROYECTOS DE LEY 7500, 7598, 8206 Y 9282, Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-11-29",
+        "estado": "CON DICTAMEN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL ARTÍCULO 12 DE LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA ESTABLECER PRECISIONES SOBRE LA DIETA DE LOS REGIDORES (EN RELATORÍA 11/12/2024)"
+      },
+      {
+        "fecha": "2024-07-03",
+        "estado": "CON DICTAMEN",
+        "detalle": "Presupuesto y Cuenta General de la República · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA DEFINIR LA DIETA DEL REGIDOR MUNICIPAL"
+      },
+      {
+        "fecha": "2024-01-30",
+        "estado": "EN COMISIÓN",
+        "detalle": "Presupuesto y Cuenta General de la República · Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+      },
+      {
+        "fecha": "2024-01-29",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE DEFINE LA DIETA DEL REGIDOR MUNCIPAL PARA MEJORAR EL DESEMPEÑO DE SUS COMPETENCIAS Y FUNCIONES EN TODO EL TERRITORIO DE LA REPUBLICA"
+      }
+    ]
+  },
+  "ley-32270": {
+    "proyecto": "09359/2024-CR",
+    "acumulados": [
+      "01663/2021-CR",
+      "03007/2022-CR",
+      "05879/2023-CR",
+      "09689/2024-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2025-03-24",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32270 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, A FIN DE INCORPORAR EL VOTO DIGITAL"
+      },
+      {
+        "fecha": "2025-03-21",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 219 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, A FIN DE INCORPORAR EL VOTO DIGITAL"
+      },
+      {
+        "fecha": "2025-03-20",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE0ODUy/pdf"
+      },
+      {
+        "fecha": "2025-03-20",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "LOS CONGRESISTAS LUQUE IBARRA Y CUETO ASERVI PRESENTARON RECONSIDERACIÓN A LA EXONERACIÓN DE SEGUNDA VOTACIÓN"
+      },
+      {
+        "fecha": "2025-03-20",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 78 votos a favor, 15 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjcxOTM4/pdf",
+        "votos": {
+          "favor": 78,
+          "contra": 15,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2025-03-19",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 67 votos a favor, 9 en contra y 11 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE0ODU3/pdf",
+        "votos": {
+          "favor": 67,
+          "contra": 9,
+          "abstencion": 11
+        }
+      },
+      {
+        "fecha": "2025-03-19",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, A FIN DE INCORPORAR EL VOTO DIGITAL"
+      },
+      {
+        "fecha": "2025-03-19",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 19 DE MARZO DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2025-03-06",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE INCORPORA EL CAPÍTULO 5 AL TÍTULO IX DE LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, A FIN DE REGULAR EL VOTO DIGITAL (EN RELATORÍA 7/3/2025)"
+      },
+      {
+        "fecha": "2024-10-30",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento"
+      },
+      {
+        "fecha": "2024-10-30",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE FACULTA EL VOTO ELECTRÓNICO SEMIPRESENCIAL EN EL DISTRITO ELECTORAL 27 \"PERUANOS EN EL EXTRANJERO\""
       }
     ]
   },
@@ -15799,6 +18987,82 @@
         "fecha": "2023-02-17",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA EL EPÍGRAFE DEL CAPÍTULO VII, INCORPORA EL ARTÍCULO 19-A Y MODIFICA EL ARTÍCULO 20 DE LA LEY N° 27728, LEY DEL MARTILLERO PÚBLICO"
+      }
+    ]
+  },
+  "ley-32299": {
+    "proyecto": "10324/2024-JNE",
+    "acumulados": [
+      "09952/2024-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2025-04-11",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32299 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, PARA REGULAR EL RECUENTO DE VOTOS."
+      },
+      {
+        "fecha": "2025-04-07",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 236 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, PARA REGULAR EL RECUENTO DE VOTOS"
+      },
+      {
+        "fecha": "2025-04-02",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA) · 70 votos a favor, 22 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEwMDU0/pdf",
+        "votos": {
+          "favor": 70,
+          "contra": 22,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2025-03-20",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (NO ALCANZÓ EL NÚMERO DE VOTOS)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEwMDY3/pdf"
+      },
+      {
+        "fecha": "2025-03-20",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 69 votos a favor, 26 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEwMDY5/pdf",
+        "votos": {
+          "favor": 69,
+          "contra": 26,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2025-03-20",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE CONSTITUCIÓN (RECHAZADA)"
+      },
+      {
+        "fecha": "2025-03-20",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, PARA REGULAR EL RECUENTO DE VOTOS"
+      },
+      {
+        "fecha": "2025-03-20",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 20 DE MARZO DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2025-03-12",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, PARA REGULAR EL RECUENTO DE VOTOS (EN RELATORÍA 12/03/2025)"
+      },
+      {
+        "fecha": "2025-02-25",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento"
+      },
+      {
+        "fecha": "2025-02-25",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, PARA GARANTIZAR LA INTEGRIDAD DEL VOTO"
       }
     ]
   },
@@ -17329,6 +20593,128 @@
       }
     ]
   },
+  "ley-32387": {
+    "proyecto": "09293/2024-CR",
+    "acumulados": [
+      "04498/2022-CR",
+      "06207/2023-CR",
+      "06242/2023-CR",
+      "06260/2023-CR",
+      "06261/2023-CR",
+      "06272/2023-CR",
+      "06339/2023-GL",
+      "06489/2023-CR",
+      "06909/2023-CR",
+      "07535/2023-CR",
+      "07585/2023-CR",
+      "07605/2023-CR",
+      "08169/2023-CR",
+      "08278/2023-CR",
+      "08367/2023-CR",
+      "08537/2024-CR",
+      "08684/2024-CR",
+      "08755/2024-CR",
+      "08808/2024-CR",
+      "08901/2024-CR",
+      "09056/2024-CR",
+      "09086/2024-CR",
+      "09327/2024-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2025-06-16",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32387 - LEY QUE PROMUEVE LA DESCENTRALIZACIÓN FISCAL PARA INCENTIVAR EL DESARROLLO DE LOS GOBIERNOS LOCALES FORTALECIENDO EL FONDO DE COMPENSACIÓN MUNICIPAL (FONCOMUN)"
+      },
+      {
+        "fecha": "2025-05-26",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 319 - LEY QUE PROMUEVE LA DESCENTRALIZACIÓN FISCAL PARA INCENTIVAR EL DESARROLLO DE LOS GOBIERNOS LOCALES FORTALECIENDO EL FONDO DE COMPENSACIÓN MUNICIPAL (FONCOMUN)"
+      },
+      {
+        "fecha": "2025-05-21",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 98 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE1MjM1/pdf",
+        "votos": {
+          "favor": 98,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2025-05-21",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 98 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjk0Mzg0/pdf",
+        "votos": {
+          "favor": 98,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2025-05-21",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE ECONOMÍA Y DE DESCENTRALIZACIÓN (18:18 HORAS) - LEY QUE PROMUEVE LA DESCENTRALIZACIÓN FISCAL PARA INCENTIVAR EL DESARROLLO DE LOS GOBIERNOS LOCALES FORTALECIENDO EL FONDO DE COMPENSACIÓN MUNICIPAL (FONCOMUN)"
+      },
+      {
+        "fecha": "2025-05-21",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE ECONOMÍA Y DE DESCENTRALIZACIÓN (16:58 HORAS) - LEY QUE PROMUEVE LA DESCENTRALIZACIÓN FISCAL PARA INCENTIVAR EL · DESARROLLO DE LOS GOBIERNOS LOCALES FORTALECIENDO EL FONDO DE COMPENSACIÓN MUNICIPAL (FONCOMUN)"
+      },
+      {
+        "fecha": "2025-05-21",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE ECONOMÍA Y DE DESCENTRALIZACIÓN - LEY QUE PROMUEVE LA DESCENTRALIZACIÓN FISCAL PARA INCENTIVAR EL DESARROLLO DE LOS GOBIERNOS LOCALES FORTALECIENDO EL FONDO DE COMPENSACIÓN MUNICIPAL (FONCOMUN)"
+      },
+      {
+        "fecha": "2025-05-15",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE ECONOMÍA Y DE DESCENTRALIZACIÓN - LEY QUE PROMUEVE LA DESCENTRALIZACIÓN FISCAL PARA INCENTIVAR EL DESARROLLO DE LOS GOBIERNOS LOCALES FORTALECIENDO EL FONDO DE COMPENSACIÓN MUNICIPAL (FONCOMUN)"
+      },
+      {
+        "fecha": "2025-05-08",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE ECONOMÍA Y DE DESCENTRALIZACIÓN (20:52 HORAS) - LEY QUE PROMUEVE LA DESCENTRALIZACIÓN FISCAL PARA INCENTIVAR EL · DESARROLLO DE LOS GOBIERNOS LOCALES FORTALECIENDO EL FONDO DE COMPENSACIÓN MUNICIPAL (FONCOMUN)"
+      },
+      {
+        "fecha": "2025-05-08",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE ECONOMÍA Y DE DESCENTRALIZACIÓN - LEY QUE PROMUEVE LA DESCENTRALIZACIÓN FISCAL PARA INCENTIVAR EL DESARROLLO DE LOS GOBIERNOS LOCALES FORTALECIENDO EL FONDO DE COMPENSACIÓN MUNICIPAL (FONCOMUN)"
+      },
+      {
+        "fecha": "2025-04-16",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE ECONOMÍA Y DE DESCENTRALIZACIÓN - LEY QUE PROMUEVE LA DESCENTRALIZACIÓN FISCAL PARA INCENTIVAR EL DESARROLLO DE LOS GOBIERNOS LOCALES FORTALECIENDO EL FONDO DE COMPENSACIÓN MUNICIPAL (FONCOMUN)"
+      },
+      {
+        "fecha": "2025-04-14",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE ABRIL DE 2025, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE ECONOMÍA RESPECTO DEL PROYECTO DE LEY 6489; LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE PRESUPUESTO RESPECTO DEL PROYECTO DE LEY 7535, Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-11-20",
+        "estado": "CON DICTAMEN",
+        "detalle": "Economía, Banca, Finanzas e Inteligencia Financiera · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE PROMUEVE LA DESCENTRALIZACIÓN FISCAL PARA INCENTIVAR EL DESARROLLO DE LOS GOBIERNOS LOCALES FORTALECIENDO EL FONDO DE COMPENSACIÓN MUNICIPAL (FONCOMUN) (EN RELATORÍA 14/4/2025)"
+      },
+      {
+        "fecha": "2024-11-07",
+        "estado": "CON DICTAMEN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE FORTALECE LA PARTICIPACIÓN DE LOS GOBIERNOS LOCALES EN LA INVERSIÓN PÚBLICA DESCENTRALIZADA A TRAVÉS DEL FONDO DE COMPENSACIÓN MUNICIPAL – FONCOMUN"
+      },
+      {
+        "fecha": "2024-10-25",
+        "estado": "EN COMISIÓN",
+        "detalle": "Economía, Banca, Finanzas e Inteligencia Financiera · Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+      },
+      {
+        "fecha": "2024-10-24",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE PROPONE FORTACELER EL FONDO DE COMPENSACIÓN MUNICIPAL- FONCOMUN, A TRAVÉS DE LA DESCENTRALIZACIÓN DEL PRESUPUESTO PARA EL DESARROLLO DE LOS GOBIERNOS LOCALES"
+      }
+    ]
+  },
   "ley-32446": {
     "proyecto": "05838/2023-CR",
     "acumulados": [
@@ -17617,6 +21003,74 @@
       }
     ]
   },
+  "ley-32462": {
+    "proyecto": "10708/2024-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2025-10-03",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32462 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, ESTABLECIENDO MEDIDAS PARA LA SIMPLIFICACIÓN DEL DESARROLLO DE LAS ELECCIONES REGIONALES Y MUNICIPALES 2026"
+      },
+      {
+        "fecha": "2025-09-25",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 44 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, ESTABLECIENDO MEDIDAS PARA LA SIMPLIFICACIÓN DEL DESARROLLO DE LAS ELECCIONES REGIONALES Y MUNICIPALES 2026"
+      },
+      {
+        "fecha": "2025-09-10",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 79 votos a favor, 9 en contra y 11 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzUwODQ4/pdf",
+        "votos": {
+          "favor": 79,
+          "contra": 9,
+          "abstencion": 11
+        }
+      },
+      {
+        "fecha": "2025-09-10",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 86 votos a favor, 8 en contra y 10 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzI0NTMy/pdf",
+        "votos": {
+          "favor": 86,
+          "contra": 8,
+          "abstencion": 10
+        }
+      },
+      {
+        "fecha": "2025-09-10",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, ESTABLECIENDO MEDIDAS PARA LA SIMPLIFICACIÓN DEL DESARROLLO DE LAS ELECCIONES REGIONALES Y MUNICIPALES 2026"
+      },
+      {
+        "fecha": "2025-09-08",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 8 DE SETIEMBRE DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2025-08-19",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 19 DE AGOSTO DE 2025, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2025-06-09",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, ESTABLECIENDO MEDIDAS PARA LA SIMPLIFICACIÓN DEL DESARROLLO DE LAS ELECCIONES REGIONALES Y MUNICIPALES 2026 (EN RELATORÍA 09/06/2025)"
+      },
+      {
+        "fecha": "2025-04-03",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento"
+      },
+      {
+        "fecha": "2025-04-03",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES Y LEY N° 28094, LEY DE ORGANIZACIONES POLITICAS, A FIN DE ESTABLECER MEDIDAS PARA LA SIMPLIFICACION DEL DESARROLLO DE LAS ELECCIONES REGIONALES Y MUNICIPALES 2026, EVITAR EL USO ARBITRARIO DE LA DECLARATORIA DE ILEGALIDAD POR CONDUCTA ANTIDEMOCRATICAS Y OTRAS DISPOSICIONES PARA OPTIMIZAR EL SISTEMA DEMOCRATICO"
+      }
+    ]
+  },
   "ley-32468": {
     "proyecto": "09149/2024-CR",
     "acumulados": [
@@ -17847,6 +21301,176 @@
         "fecha": "2023-10-19",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE INCORPORA EL ARTÍCULO 125°- A AL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, QUE TIPIFICA EL DELITO DE EXPOSICIÓN AL PELIGRO POR DESASTRES NATURALES"
+      }
+    ]
+  },
+  "ley-32536": {
+    "proyecto": "12258/2025-CR",
+    "acumulados": [
+      "10564/2024-CR",
+      "11281/2024-CR",
+      "11295/2024-CR",
+      "11302/2024-CR",
+      "11485/2024-CR",
+      "12141/2025-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2025-12-25",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32536 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, A FIN DE AMPLIAR EL PERÍODO DE AFILIACIÓN PARA PARTICIPAR EN LAS ELECCIONES REGIONALES Y MUNICIPALES 2026"
+      },
+      {
+        "fecha": "2025-12-12",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 118 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, A FIN DE AMPLIAR EL PERÍODO DE AFILIACIÓN PARA PARTICIPAR EN LAS ELECCIONES REGIONALES Y MUNICIPALES 2026"
+      },
+      {
+        "fecha": "2025-12-04",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzYwMjIx/pdf"
+      },
+      {
+        "fecha": "2025-12-04",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "LA CONGRESISTA ZEGARRA SABOYA SOLICITA RECONSIDERACIÓN A LA VOTACIÓN DE LA SEGUNDA VOTACIÓN"
+      },
+      {
+        "fecha": "2025-12-04",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA) · 75 votos a favor, 22 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzYwMjE0/pdf",
+        "votos": {
+          "favor": 75,
+          "contra": 22,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2025-11-20",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzUyNTM3/pdf"
+      },
+      {
+        "fecha": "2025-11-20",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "EL CONGRESISTA SALHUANA CAVIDES PLANTEÓ RECONSIDERACIÓN A LA VOTACIÓN DE LA PRIMERA VOTACIÓN"
+      },
+      {
+        "fecha": "2025-11-20",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 67 votos a favor, 23 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzUyNTI1/pdf",
+        "votos": {
+          "favor": 67,
+          "contra": 23,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2025-11-20",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 11485 AL TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN RECAÍDO EN EL PROYECTO DE LEY 10564 Y OTROS"
+      },
+      {
+        "fecha": "2025-11-20",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, A FIN DE AMPLIAR EL PERÍODO DE AFILIACIÓN PARA PARTICIPAR EN LAS ELECCIONES REGIONALES Y MUNICIPALES 2026"
+      },
+      {
+        "fecha": "2025-10-23",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "SE INICIÓ EL DEBATE Y PASÓ A UN CUARTO INTERMEDIO"
+      },
+      {
+        "fecha": "2025-10-23",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, A FIN DE AMPLIAR EL PERÍODO DE AFILIACIÓN PARA PARTICIPAR EN LAS ELECCIONES REGIONALES Y MUNICIPALES 2026"
+      },
+      {
+        "fecha": "2025-10-01",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 1 DE OCTUBRE DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2025-09-15",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, A FIN AMPLIAR EL PERIODO DE AFILIACIÓN PARA PARTICIPAR EN LAS ELECCIONES REGIONALES Y MUNICIPALES 2026 (DERIVADO A RELATORÍA 15/9/2025)"
+      },
+      {
+        "fecha": "2025-09-02",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento · PROYECTO DE LEY QUE MODIFICA LA LEY Nº26859, LEY ORGÁNICA DE ELECCIONES"
+      },
+      {
+        "fecha": "2025-09-01",
+        "estado": "PRESENTADO",
+        "detalle": "PROYECTO DE LEY QUE MODIFICA LA LEY Nº26859, LEY ORGÁNICA DE ELECCIONES"
+      }
+    ]
+  },
+  "ley-32594": {
+    "proyecto": "14251/2025-DP",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2026-05-15",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32594 - LEY QUE MODIFICA EL ARTÍCULO 65 DE LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, Y ESTABLECE EL USO DE INSTITUCIONES EDUCATIVAS Y UNIVERSIDADES, PÚBLICAS O PRIVADAS, PARA LA INSTALACIÓN DE MESAS DE SUFRAGIO"
+      },
+      {
+        "fecha": "2026-05-15",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 186 - LEY QUE MODIFICA EL ARTÍCULO 65 DE LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, Y ESTABLECE EL USO DE INSTITUCIONES EDUCATIVAS Y UNIVERSIDADES, PÚBLICAS O PRIVADAS, PARA LA INSTALACIÓN DE MESAS DE SUFRAGIO"
+      },
+      {
+        "fecha": "2026-05-14",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 86 votos a favor, 0 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk2NTQ5/pdf",
+        "votos": {
+          "favor": 86,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2026-05-14",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 91 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk2NTQ4/pdf",
+        "votos": {
+          "favor": 91,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2026-05-14",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 14 DE MAYO DE 2026, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2026-04-27",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 27 DE ABRIL DE 2026, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2026-04-14",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL ARTÍCULO 65 DE LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, Y ESTABLECE EL USO DE INSTITUCIONES EDUCATIVAS Y UNIVERSIDADES, PÚBLICAS O PRIVADAS, PARA LA INSTALACIÓN DE MESAS DE SUFRAGIO (DERIVADO A RELATORÍA 14/04/2026)"
+      },
+      {
+        "fecha": "2026-03-18",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento · PROYECTO DE LEY QUE MODIFICA LA LEY N.º 26859, LEY ORGÁNICA DE ELECCIONES"
+      },
+      {
+        "fecha": "2026-03-16",
+        "estado": "PRESENTADO",
+        "detalle": "PROYECTO DE LEY QUE MODIFICA LA LEY N.º 26859, LEY ORGÁNICA DE ELECCIONES"
       }
     ]
   },
