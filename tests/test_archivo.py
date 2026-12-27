@@ -70,7 +70,7 @@ class ConCopia(ConDirectorio):
     def setUp(self):
         super().setUp()
         self.copia = self.directorio / "copia"
-        ignorados = shutil.ignore_patterns(".git", "__pycache__")
+        ignorados = shutil.ignore_patterns(".git", "__pycache__", "capturas")
         shutil.copytree(ROOT, self.copia, ignore=ignorados)
 
     def leer(self, archivo):
