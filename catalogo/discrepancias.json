@@ -158,6 +158,69 @@
     ]
   },
   {
+    "unidad": "ley-31590",
+    "detalle": "El portal del Congreso rotula como aprobada la reconsideración del 13 de octubre de 2022. El registro de votación imprime 38 votos a favor, 64 en contra y 7 abstenciones.",
+    "resolucion": "La reconsideración fue rechazada. El paso conserva el rótulo del portal y no lleva recuento.",
+    "fuentes": [
+      "https://wb2server.congreso.gob.pe/spley-portal/#/expediente/2021/1120",
+      "https://api.congreso.gob.pe/spley-portal-service/archivo/NTkwMzI=/pdf"
+    ]
+  },
+  {
+    "unidad": "ley-31962",
+    "detalle": "El portal del Congreso rotula como aprobada la reconsideración del 14 de setiembre de 2023. El registro de votación imprime 31 votos a favor, 69 en contra y 6 abstenciones.",
+    "resolucion": "La reconsideración fue rechazada. El paso conserva el rótulo del portal y no lleva recuento.",
+    "fuentes": [
+      "https://wb2server.congreso.gob.pe/spley-portal/#/expediente/2021/3678",
+      "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU4NTQy/pdf"
+    ]
+  },
+  {
+    "unidad": "ley-31967",
+    "detalle": "El portal del Congreso rotula como aprobada la exoneración de la segunda votación del 18 de octubre de 2023. El registro de votación imprime 62 votos a favor, 6 en contra y 35 abstenciones.",
+    "resolucion": "La exoneración no alcanzó los votos requeridos. El paso conserva el rótulo del portal y no lleva recuento.",
+    "fuentes": [
+      "https://wb2server.congreso.gob.pe/spley-portal/#/expediente/2021/909",
+      "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3NDE5/pdf"
+    ]
+  },
+  {
+    "unidad": "ley-32153",
+    "detalle": "El portal del Congreso rotula como aprobada la reconsideración del 9 de octubre de 2024. El registro de votación imprime 32 votos a favor, 58 en contra y 12 abstenciones.",
+    "resolucion": "La reconsideración fue rechazada. El paso conserva el rótulo del portal y no lleva recuento.",
+    "fuentes": [
+      "https://wb2server.congreso.gob.pe/spley-portal/#/expediente/2021/5172",
+      "https://api.congreso.gob.pe/spley-portal-service/archivo/MjgyOTM0/pdf"
+    ]
+  },
+  {
+    "unidad": "ley-32191",
+    "detalle": "El portal del Congreso rotula como aprobada la reconsideración del 20 de noviembre de 2024. El registro de votación imprime 8 votos a favor, 85 en contra y 2 abstenciones.",
+    "resolucion": "La reconsideración fue rechazada. El paso conserva el rótulo del portal y no lleva recuento.",
+    "fuentes": [
+      "https://wb2server.congreso.gob.pe/spley-portal/#/expediente/2021/1978",
+      "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEwMDg5/pdf"
+    ]
+  },
+  {
+    "unidad": "ley-32191",
+    "detalle": "El archivo de la exoneración de la segunda votación del 27 de abril de 2023 repite la hoja de la primera votación.",
+    "resolucion": "La exoneración no lleva recuento, porque el portal no publica su hoja.",
+    "fuentes": [
+      "https://wb2server.congreso.gob.pe/spley-portal/#/expediente/2021/1978",
+      "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIyMjI2/pdf"
+    ]
+  },
+  {
+    "unidad": "ley-32335",
+    "detalle": "El portal del Congreso rotula como aprobada la reconsideración del 4 de abril de 2024. El registro de votación imprime 39 votos a favor, 37 en contra y 6 abstenciones.",
+    "resolucion": "La reconsideración fue rechazada. El paso conserva el rótulo del portal y no lleva recuento.",
+    "fuentes": [
+      "https://wb2server.congreso.gob.pe/spley-portal/#/expediente/2021/343",
+      "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYyNzEz/pdf"
+    ]
+  },
+  {
     "unidad": "expediente-00019-2021-pi-tc",
     "detalle": "El apéndice fecha la sentencia el 11 de noviembre de 2021, día de su expedición. La publicación oficial es del 26 de noviembre.",
     "resolucion": "Los efectos se cuentan desde el día siguiente a la publicación, 2021-11-27.",

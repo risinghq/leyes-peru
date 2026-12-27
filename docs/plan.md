@@ -35,7 +35,7 @@ python -m leyes check
 | 5. First wave, text        | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text        | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure   | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
-| 5. First wave, procedure   | Other amending laws with a tally as numbers              | 0 of 97        | Open   |
+| 5. First wave, procedure   | Other amending laws with a tally, or a reason            | 97 of 97       | Closed |
 
 ## Milestone 1: text of the Constitution
 
@@ -349,10 +349,12 @@ The seven texts are `verificado` under the conditions of milestone 3.
 | Responsabilidad de Adolescentes     | 183 of 183 | 2              | 994 of 997                                  |
 | Protección y Defensa del Consumidor | 160 of 160 | 0              | 822 of 822                                  |
 
+Of the 97 laws that amend only these codes, 83 have a tally. For the other 14
+the record of the session prints no count, and `detalle` says so. 70 laws have
+at least one list of names, in 163 lists.
+
 What is missing:
 
-- **Tallies.** The 97 laws that amend only these codes have a bill and dated
-  approvals. Nobody has read their vote sheets yet.
 - **Tributario.** The SPIJ capture lacks the tables of infractions and sanctions
   I, II and III. The change to article 39 waits for the decree that D. Leg. 1533
   names.
