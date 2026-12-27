@@ -2,7 +2,7 @@
 
 import re
 from difflib import SequenceMatcher
-from itertools import combinations, groupby
+from itertools import groupby
 
 from leyes.votaciones import identidad
 
@@ -57,12 +57,16 @@ def completar_por_orden(leidos, nombres, orden):
 
 def ubicar(leidos, faltan):
     """La asignación en orden más parecida, o ninguna si algún nombre no se parece a nadie."""
-    asignaciones = (
-        ([semejanza_directa(leido, nombre) for leido, nombre in zip(leidos, elegidos)], elegidos)
-        for elegidos in combinations(faltan, len(leidos))
-    )
-    posibles = [(sum(notas), elegidos) for notas, elegidos in asignaciones if min(notas) >= PARECIDO_EN_SU_LUGAR]
-    return list(max(posibles)[1]) if posibles else [None] * len(leidos)
+    # mejores[n]: la mejor asignación de los primeros n leídos con los nombres vistos hasta ahora.
+    mejores = [(0, [])] + [None] * len(leidos)
+    for nombre in faltan:
+        for cuantos in range(len(leidos), 0, -1):
+            nota = semejanza_directa(leidos[cuantos - 1], nombre) if mejores[cuantos - 1] else 0
+            if nota >= PARECIDO_EN_SU_LUGAR:
+                suma, elegidos = mejores[cuantos - 1]
+                opciones = [mejores[cuantos], (suma + nota, [*elegidos, nombre])]
+                mejores[cuantos] = max(filter(None, opciones))
+    return mejores[-1][1] if mejores[-1] else [None] * len(leidos)
 
 
 def semejanza_directa(leido, nombre):

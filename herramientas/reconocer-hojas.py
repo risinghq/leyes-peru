@@ -26,7 +26,7 @@ from leyes import hojas
 
 def pendientes():
     fuentes = (paso["fuente"].partition("#")[0] for _, paso in hojas.pasos_sin_lista())
-    return {hojas.documento(fuente): fuente for fuente in fuentes if fuente.lower().endswith(".pdf")}
+    return {hojas.documento(fuente): fuente for fuente in fuentes if fuente.lower().endswith((".pdf", "/pdf"))}
 
 
 def paginas(pdf):

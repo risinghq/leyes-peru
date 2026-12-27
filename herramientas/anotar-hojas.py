@@ -32,6 +32,8 @@ def leer(ruta):
 
 def buscar(corto, miembros):
     hallados = [nombre for nombre in miembros if palabras(corto) <= palabras(nombre)]
+    por_apellido = [nombre for nombre in hallados if identidad(nombre).startswith(identidad(corto))]
+    hallados = por_apellido or hallados
     if len(hallados) != 1:
         raise ValueError(f"{corto!r} corresponde a {hallados or 'nadie'}")
     return hallados[0]
