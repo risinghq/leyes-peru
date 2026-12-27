@@ -10,10 +10,13 @@ from leyes import cotejo
 NOTA_DE_EDICION = re.compile(r"\(\*+\)(?=\s*[A-ZÁÉÍÓÚ])[^\n]*?(?:\n[^\n]*?)*?\.\s*?(?:\n|\Z)")
 DIVISION = re.compile(
     r"^ *(?:LIBRO|SECCIÓN|TÍTULO|CAPÍTULO|SUB-?CAPÍTULO|DISPOSICION(?:ES)?)\b[^\n]*\n(?:\s*\n)?"
-    r"(?:(?![\"“]?\s*(?:Art[íi]culo|(?:Primera|Única)\.-))[^\n]+\n){0,4}",
+    r"(?:(?![\"“]?\s*(?:Art[íi]culo|(?:Primera|Única)(?: +Disposición +\w+)?\.-))[^\n]+\n){0,4}",
     re.MULTILINE,
 )
 ROTULO = re.compile(r"^[ \"“]*Art[íi]culo\s+(?:\d+[°º]?(?:-[A-ZÑ])?|[IVXL]+)\b\s*(?:\.|-|–|$)[.\-–]*", re.MULTILINE)
+
+SIC = re.compile(r"\[\s*sic\s*\]", re.IGNORECASE)
+"""La edición señala así una errata de la publicación que conserva."""
 
 LETRAS_DE_UNA_PIEZA = 4
 PALABRAS_DE_UN_BLOQUE = 3
@@ -27,7 +30,7 @@ class Corrido:
     """El texto impreso sin espacios: la extracción de un PDF une y separa palabras."""
 
     def __init__(self, impreso):
-        self.palabras = cotejo.palabras(impreso)
+        self.palabras = cotejo.palabras(SIC.sub("", impreso))
         self.letras = "".join(self.palabras)
         self.inicios = [0, *accumulate(map(len, self.palabras))]
         self.limites = set(self.inicios)

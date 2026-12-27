@@ -295,7 +295,7 @@ class Lector:
             return True
 
         titulada = g.DISPOSICION_TITULADA.match(sin_marcas)
-        if titulada:
+        if titulada and not self.modifica_otras_normas():
             self.leer_disposicion_titulada(numero, texto, titulada)
             return True
 
@@ -308,16 +308,26 @@ class Lector:
             return True
         return False
 
+    def modifica_otras_normas(self):
+        """Las disposiciones modificatorias transcriben rótulos que son de otra norma."""
+        return "modificatorias" in (self.seccion or "")
+
     def leer_disposicion_titulada(self, numero, texto, titulada):
-        seccion = g.PLURAL_DE_DISPOSICION[titulada[2].lower()]
-        clave = f"{seccion}-{g.identificador(titulada[1])}"
-        if self.espera is not None and self.actual is not None and self.actual.id == clave:
-            self.agregar(numero, texto[: titulada.start(1)])
+        ordinal = g.identificador(titulada[1])
+        if self.espera is not None and self.actual is not None and self.actual.id.endswith(f"-{ordinal}"):
+            self.agregar(numero, texto[: titulada.start(1)] + texto[titulada.end():])
             return
 
         sumilla = self.tomar_sumilla()
-        self.seccion = seccion
-        self.abrir(clave, "disposicion", numero, titulada[1], sumilla, g.APERTURA.match(texto))
+        self.seccion = g.PLURAL_DE_DISPOSICION[titulada[2].lower()]
+        self.abrir(f"{self.seccion}-{ordinal}", "disposicion", numero, titulada[1], sumilla, g.APERTURA.match(texto))
+        self.agregar_resto(numero, texto, titulada.end())
+
+    def abrir_disposicion_unica(self, numero):
+        """«DISPOSICIÓN COMPLEMENTARIA ÚNICA» es a la vez el título de la sección y el rótulo de su única unidad."""
+        clave = self.seccion
+        self.seccion = clave.removesuffix("-unica")
+        self.abrir(clave, "disposicion", numero, "Única")
 
     def sustituir_bloque(self, nivel):
         espera, self.espera = self.espera, None
@@ -569,6 +579,8 @@ class Lector:
         return comienzo, self.acto_base
 
     def agregar(self, numero, crudo, inicio=0):
+        if self.actual is None and self.seccion and self.seccion.endswith("-unica"):
+            self.abrir_disposicion_unica(numero)
         if self.actual is None:
             return
         texto, marcas = g.separar_marcas(self.separar_rectificacion(numero, crudo))

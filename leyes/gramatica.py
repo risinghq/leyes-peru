@@ -148,10 +148,10 @@ ORDINAL_DE_DISPOSICION = (
 )
 DISPOSICION = re.compile(rf"^\s*[\"“]?\s*({ORDINAL_DE_DISPOSICION})\s*(?:\.\s*-|[.:]|-|–)\s*", re.IGNORECASE)
 DISPOSICION_TITULADA = re.compile(
-    rf"^\s*[\"“]?\s*({ORDINAL_DE_DISPOSICION})\s+DISPOSICI[ÓO]N\s+(TRANSITORIA|FINAL|COMPLEMENTARIA)\s*$",
+    rf"^\s*[\"“]?\s*({ORDINAL_DE_DISPOSICION})\s+DISPOSICI[ÓO]N\s+(TRANSITORIA|FINAL|COMPLEMENTARIA)\s*(?:$|\.\s*-\s*)",
     re.IGNORECASE,
 )
-"""«Quinta Disposición Transitoria», sola en su línea: la clase va en cada rótulo y no en un título común."""
+"""«Quinta Disposición Transitoria»: la clase va en cada rótulo y no solo en un título común."""
 PLURAL_DE_DISPOSICION = {"transitoria": "transitorias", "final": "finales", "complementaria": "complementarias"}
 ETIQUETA = re.compile(
     r"^\s*[\"“”']?\s*(\d+(?:-[A-ZÑ])?(?:\.\d+)+)(?:\.\s*-?\s*|\s+)(?=\S)"

@@ -620,6 +620,37 @@ class CodigosTest(unittest.TestCase):
         self.assertIn("porcentaje de libre designación", sustituida)
         self.assertNotIn("La convocatoria a Elecciones Generales 2026", titulo)
 
+    def test_las_disposiciones_del_jurado_electoral_se_leen_con_sus_fechas(self):
+        jurado = ("--norma", "pe-ley-organica-jurado-nacional-elecciones-ley-26486", "--fecha")
+        original = consulta("ver", "transitorias-tercera", *jurado, "1995-07-06").stdout
+        sustituida = consulta("ver", "transitorias-tercera", *jurado, "1995-07-07").stdout
+        unica = consulta("ver", "complementaria-unica", *jurado, "1995-07-06").stdout
+
+        self.assertIn("la Oficina General de Racionalización", original)
+        self.assertNotIn("la Oficina General de Racionalización", sustituida)
+        self.assertIn("La renovación alternada de los miembros", unica)
+
+    def test_cada_ley_deja_un_solo_literal_de_educacion_electoral(self):
+        jurado = ("ver", "5", "--norma", "pe-ley-organica-jurado-nacional-elecciones-ley-26486", "--fecha")
+
+        for dia, vigente, retirado in (
+            ("2005-07-20", "no será ejercida durante los procesos", "permanente e ininterrumpida"),
+            ("2005-07-21", "permanente e ininterrumpida sin perjuicio", "no será ejercida durante los procesos"),
+            ("2011-05-21", "Escuela Electoral y de Gobernabilidad", "permanente e ininterrumpida sin perjuicio"),
+        ):
+            with self.subTest(dia=dia):
+                texto = consulta(*jurado, dia).stdout
+
+                self.assertIn(vigente, texto)
+                self.assertNotIn(retirado, texto)
+                self.assertEqual(texto.count("Desarrollar programas de educación electoral"), 1)
+
+    def test_la_fe_de_errata_legal_corrige_el_decreto_derogado(self):
+        menores = ("ver", "complementarias-primera", "--norma", "pe-codigo-ninos-adolescentes-ley-27337", "--fecha")
+
+        self.assertIn("Nº 044-99-JUS", consulta(*menores, "2001-06-06").stdout)
+        self.assertIn("Nº 004-99-JUS", consulta(*menores, "2001-06-07").stdout)
+
     def test_las_sentencias_electorales_retiran_solo_la_frase_inconstitucional(self):
         for articulo, vispera, inicio, retirada, conservada in (
             ("107", "2022-12-03", "2022-12-04", "violación de la libertad sexual; el impedimento", "violación de la libertad sexual."),
