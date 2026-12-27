@@ -5,11 +5,14 @@ Uso: python3 herramientas/reconocer-hojas.py --pendientes
 
 --pendientes imprime "DOCUMENTO URL" por cada hoja que falta leer. Descarga cada
 URL como PDFS/DOCUMENTO.pdf desde una red a la que responda el Congreso. La
-lectura de cada página queda en LECTURAS/DOCUMENTO-PÁGINA.tsv.
+lectura de cada página queda en LECTURAS/DOCUMENTO-PÁGINA.tsv. Las páginas ya
+leídas no se repiten: usa otra carpeta de LECTURAS para leer con otros --ppp.
 """
 
 import argparse
 import os
+import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -26,14 +29,32 @@ def pendientes():
     return {hojas.documento(fuente): fuente for fuente in fuentes if fuente.lower().endswith(".pdf")}
 
 
-def reconocer(imagen, lecturas):
-    # Cada tesseract usa un solo hilo: las páginas ya se leen en paralelo.
-    subprocess.run(
-        ["tesseract", imagen, lecturas / imagen.stem, "-l", "spa", "--psm", "6", "tsv"],
-        env=os.environ | {"OMP_THREAD_LIMIT": "1"},
-        stderr=subprocess.DEVNULL,
-        check=True,
-    )
+def paginas(pdf):
+    ficha = subprocess.run(["pdfinfo", pdf], capture_output=True, text=True, check=True).stdout
+    return range(1, int(re.search(r"^Pages:\s+(\d+)", ficha, re.MULTILINE)[1]) + 1)
+
+
+def reconocer(pdf, pagina, lecturas, ppp):
+    lectura = lecturas / f"{pdf.stem}-{pagina}.tsv"
+    if lectura.exists():
+        return
+
+    with tempfile.TemporaryDirectory() as temporal:
+        hoja = Path(temporal) / "hoja"
+        recorte = ["-f", str(pagina), "-l", str(pagina), "-singlefile"]
+        subprocess.run(["pdftoppm", "-r", str(ppp), "-gray", "-png", *recorte, pdf, hoja], check=True)
+        # Cada tesseract usa un solo hilo: las páginas ya se leen en paralelo.
+        subprocess.run(
+            ["tesseract", hoja.with_suffix(".png"), hoja, "-l", "spa", "--psm", "6", "tsv"],
+            env=os.environ | {"OMP_THREAD_LIMIT": "1"},
+            stderr=subprocess.DEVNULL,
+            check=True,
+        )
+
+        # La lectura recibe su nombre solo cuando está completa: así una interrupción no deja una a medias.
+        parcial = lectura.with_suffix(".parcial")
+        shutil.copyfile(hoja.with_suffix(".tsv"), parcial)
+        parcial.replace(lectura)
 
 
 def main():
@@ -52,13 +73,10 @@ def main():
         analizador.error("faltan PDFS y LECTURAS, o --pendientes")
 
     opciones.lecturas.mkdir(parents=True, exist_ok=True)
-    with tempfile.TemporaryDirectory() as temporal:
-        for pdf in sorted(opciones.pdfs.glob("*.pdf")):
-            subprocess.run(["pdftoppm", "-r", str(opciones.ppp), "-gray", "-png", pdf, Path(temporal) / pdf.stem], check=True)
-        imagenes = sorted(Path(temporal).glob("*.png"))
-        with ThreadPoolExecutor(os.cpu_count()) as lectores:
-            list(lectores.map(lambda imagen: reconocer(imagen, opciones.lecturas), imagenes))
-    print(f"{len(imagenes)} páginas leídas", file=sys.stderr)
+    hojas_en_pdf = [(pdf, pagina) for pdf in sorted(opciones.pdfs.glob("*.pdf")) for pagina in paginas(pdf)]
+    with ThreadPoolExecutor(os.cpu_count()) as lectores:
+        list(lectores.map(lambda hoja: reconocer(*hoja, opciones.lecturas, opciones.ppp), hojas_en_pdf))
+    print(f"{len(hojas_en_pdf)} páginas leídas", file=sys.stderr)
 
 
 if __name__ == "__main__":
