@@ -1,4 +1,5 @@
 import re
+from calendar import monthrange
 from dataclasses import dataclass
 from datetime import date, timedelta
 
@@ -29,9 +30,16 @@ LLAMADA_INTERCALADA = re.compile(r"\s*\(\*+\)")
 ANOTACION = re.compile(rf"^\s*({MARCA})\s*(\S.*)$", re.DOTALL)
 NOTA = re.compile(
     r"^(De conformidad|De acuerdo|Para efectos|Confrontar|Mediante|Por medio|Hacer Click|NOTA|La referencia|Ver|"
-    r"Posteriormente|Vigencia|El presente art[íi]culo entr|RECTIFICADO|Rectificad|Extracto|Expresi|Texto del|Entra|Nota)",
+    r"Posteriormente|Vigencia|El presente art[íi]culo entr|RECTIFICADO|Rectificad|Extracto|Expresi|Texto del|Entra|Nota|"
+    r"Art[íi]culo (?:suspendido|dejado en suspenso) por)",
     re.IGNORECASE,
 )
+SUSPENSION = re.compile(
+    r"^(?:Art[íi]culo (?:suspendido|dejado en suspenso)|Vigencia suspendida) por\b"
+    r"|\bquedan? (?:suspendido (?:el presente art[íi]culo|el \w+ p[áa]rrafo)|en suspenso)\b",
+    re.IGNORECASE,
+)
+"""No abarca las notas sobre otro asunto: una sanción, un plazo o la entrada en vigencia que se suspenden."""
 ORDINAL_SIMPLE = r"(?:Primero?|Segundo|Tercero?|Cuarto|Quinto|Sexto|S[eé]p?timo|Octavo|Noveno|[ÚU]ltimo|Pen[úu]ltimo)"
 ORDINAL = rf"(?:(?:D[ée]cimo|Vig[ée]simo)(?:\s+{ORDINAL_SIMPLE})?|{ORDINAL_SIMPLE})"
 UNIDAD = (
@@ -110,11 +118,12 @@ ENTRADA_EN_VIGENCIA = re.compile(
     r"entr[óa]\s+en\s+vig(?:encia|or)[^,.;(]{0,40}?\s(\d{1,2})\s*de\s+([a-z]+)\s+del?\s+(\d{4})", re.IGNORECASE
 )
 PLAZO_DE_VIGENCIA = re.compile(
-    r"en\s+vig(?:encia|or)\b[^.;(]{0,40}?\s+a\s+(?:partir\s+de\s+)?los\s+"
+    r"en\s+vig(?:encia|or)\b[^.;(]{0,40}?\s+(?:a\s+(?:partir\s+de\s+)?los|en\s+un\s+plazo\s+de)\s+"
     r"(?:[a-z ]*\((\d+)\)|(\d+)(?:\s*\([a-z ]+\))?|(quince|treinta|sesenta|noventa))\s+d[íi]as(?!\s+h[áa]biles)"
     r"[^.;]{0,60}?\s+(?:de|desde|a)\s+(?:su|la(?:\s+fecha\s+de)?(?:\s+su)?)\s+publicaci[óo]n",
     re.IGNORECASE,
 )
+PLAZO_EN_MESES = re.compile(r"en\s+vig(?:encia|or)\s+a\s+los\s+[a-z]+\s+\((\d+)\)\s+meses\s+de\s+publicada\b", re.IGNORECASE)
 PLAZOS = {"quince": 15, "treinta": 30, "sesenta": 60, "noventa": 90}
 VIGENCIA_ORDINARIA = re.compile(r"d[íi]a\s+siguiente\s+(?:de|a)\s+su\s+publicaci[óo]n", re.IGNORECASE)
 MENCION_DE_VIGENCIA = re.compile(r"\bentr(?:a|ó|ará|an|aron|arán|en)\s+en\s+vig(?:encia|or)\b|\ben\s+vigencia\s+desde\b", re.IGNORECASE)
@@ -149,6 +158,8 @@ OMISION = re.compile(r"\.\.\.|…")
 COMILLAS = re.compile(r"[\"“”«»]")
 APERTURA = re.compile(r"^\s*[\"“”«]\s*")
 CIERRE = re.compile(r"\s*[\"”“»]\s*([.;]?)\s*$")
+EXTREMO_CITADO = re.compile(r"(?<=\S)\s+[\"“]([^\"“”]+)[\"”]\s*$")
+"""El final de un párrafo que otra norma agregó, entre comillas propias."""
 
 
 @dataclass(frozen=True)
@@ -221,7 +232,16 @@ def vigencia_anunciada(texto, publicacion):
     if plazo:
         dias = int(plazo[1] or plazo[2] or PLAZOS[plazo[3].lower()])
         return (publicacion + timedelta(days=dias)).isoformat()
-    return None
+
+    plazo = PLAZO_EN_MESES.search(texto)
+    return sumar_meses(publicacion, int(plazo[1])).isoformat() if plazo else None
+
+
+def sumar_meses(dia, meses):
+    """El mismo día del mes de destino, o el último si ese mes es más corto."""
+    anios, mes = divmod(dia.month - 1 + meses, 12)
+    anio, mes = dia.year + anios, mes + 1
+    return date(anio, mes, min(dia.day, monthrange(anio, mes)[1]))
 
 
 def vigencia_ordinaria(publicacion):

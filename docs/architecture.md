@@ -70,6 +70,14 @@ prints a notice.
 One act can have several dates. `unidades` limits a date to the articles that
 its clause names, and `aparte` holds the clauses that give other articles
 another date. A date for a named article prevails over the one that SPIJ prints.
+In `aparte`, `parrafo` limits the date to the one paragraph that starts with
+those words.
+
+A law can also suspend an article for a time. The text does not change, so the
+versions do not show it.
+[`catalogo/suspensiones.json`](../catalogo/suspensiones.json) records the law
+that suspended it, the act that ended the suspension and both dates. A query for
+a day in that period shows the suspended text and prints a notice.
 
 When an act starts by district, `territorio` names the places where the date
 applies and `resto` says what happens elsewhere. Queries print both.

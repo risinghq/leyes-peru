@@ -165,6 +165,7 @@ class Lector:
             self.leer_linea(numero, texto)
         self.volcar_previa()
         self.cerrar_unidad(None)
+        self.diferir_parrafos()
         self.revisar_versiones()
         self.revisar_publicaciones()
         for unidad, linea, anotacion in self.derogaciones_anunciadas.values():
@@ -324,9 +325,17 @@ class Lector:
         """El acto con la fecha que su norma fija solo para esa unidad, si fija alguna."""
         vigencia = self.actos.get(acto.id, {}).get("vigencia", {})
         for clausula in (vigencia, *vigencia.get("aparte", ())):
-            if unidad in clausula.get("unidades", ()):
+            if unidad in clausula.get("unidades", ()) and "parrafo" not in clausula:
                 return replace(acto, desde=clausula["desde"], fechado=True)
         return acto
+
+    def diferir_parrafos(self):
+        """Fecha los párrafos que su norma pone en vigor después que el resto del artículo."""
+        for unidad in self.unidades.values():
+            for clave in {parrafo.acto for parrafo in unidad.parrafos}:
+                for clausula in self.actos.get(clave, {}).get("vigencia", {}).get("aparte", ()):
+                    if "parrafo" in clausula and unidad.id in clausula["unidades"]:
+                        diferir(unidad, clave, clausula)
 
     def clase_de_nivel(self, nivel):
         return g.identificador(nivel[1]).replace("sub-capitulo", "subcapitulo")
@@ -946,6 +955,9 @@ class Lector:
             return
 
         ultimo = vivos[-1]
+        if espera.ambito == "extremo" and (agregado := g.EXTREMO_CITADO.search(ultimo.texto)):
+            self.agregar_extremo(ultimo, agregado, espera.acto)
+            return
         sueltos = [p for p in vivos if p.acto == SIN_FECHAR]
         if sueltos and espera.ambito == "unidad":
             self.cerrar_texto_repetido(espera, sueltos)
@@ -966,6 +978,13 @@ class Lector:
         for parrafo in tramo + self.ya_sustituidos(tramo, espera.acto.desde):
             if parrafo.desde <= espera.acto.desde or parrafo.acto == SIN_FECHAR:
                 parrafo.desde, parrafo.acto = espera.acto.desde, espera.acto.id
+
+    def agregar_extremo(self, parrafo, agregado, acto):
+        """Separa el párrafo en dos: el anterior, sin la frase citada, y el que la suma."""
+        previo = parrafo.texto[:agregado.start()]
+        posterior = replace(parrafo, texto=f"{previo} {agregado[1].strip()}", desde=acto.desde, acto=acto.id)
+        parrafo.texto, parrafo.hasta, parrafo.acto_fin = previo, acto.desde, acto.id
+        self.actual.parrafos.insert(self.actual.parrafos.index(parrafo) + 1, posterior)
 
     def ya_sustituidos(self, tramo, dia):
         """Los párrafos originales que otra norma sustituyó después de ese día.
@@ -1018,6 +1037,13 @@ class Lector:
         self.actual.parrafos.extend(
             replace(p, desde=dia, acto=fallo.id, hasta=None, acto_fin=None, marcas=()) for p in restituidos
         )
+
+
+def diferir(unidad, clave, clausula):
+    hallados = [p for p in unidad.parrafos if p.acto == clave and p.texto.startswith(clausula["parrafo"])]
+    if len(hallados) != 1 or hallados[0].hasta and hallados[0].hasta <= clausula["desde"]:
+        raise ValueError(f"la cláusula de {clave} no señala un único párrafo vigente: {unidad.id}")
+    hallados[0].desde = clausula["desde"]
 
 
 def suprimir_expresiones(unidad, anterior, expresiones, fallo, aviso=""):

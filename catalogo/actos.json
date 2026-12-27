@@ -1196,5 +1196,112 @@
       "territorio": "los distritos conciliatorios de Lima, Trujillo y Arequipa y en el Distrito Judicial del Cono Norte de Lima, salvo la provincia de Canta",
       "resto": "En los demás distritos conciliatorios rige desde la fecha que fija el Calendario Oficial aprobado por decreto supremo."
     }
+  },
+  "ley-29277": {
+    "titulo": "Ley 29277. Ley de la Carrera Judicial",
+    "publicacion": "2008-11-07",
+    "clase": "reforma",
+    "norma": "pe-ley-organica-poder-judicial-tuo-ds-017-93-jus",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29277.pdf",
+    "vigencia": {
+      "desde": "2009-05-06",
+      "no_antes": "2008-11-08",
+      "clausula": "La presente Ley entra en vigencia en un plazo de ciento ochenta (180) días contados desde su publicación.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29277.pdf",
+      "criterio": "Cuarta disposición complementaria final. Fecha calculada: 180 días calendario desde la publicación."
+    }
+  },
+  "ley-29497": {
+    "titulo": "Ley 29497. Nueva Ley Procesal del Trabajo",
+    "publicacion": "2010-01-15",
+    "clase": "reforma",
+    "norma": "pe-ley-organica-poder-judicial-tuo-ds-017-93-jus",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29497.pdf",
+    "vigencia": {
+      "desde": "2010-07-15",
+      "no_antes": "2010-01-16",
+      "clausula": "La presente Ley entra en vigencia a los seis (6) meses de publicada en el Diario Oficial El Peruano",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29497.pdf",
+      "criterio": "Novena disposición complementaria."
+    }
+  },
+  "ley-29622": {
+    "titulo": "Ley 29622. Modifica la Ley 27785 y amplía las facultades en el proceso para sancionar en materia de responsabilidad administrativa funcional",
+    "publicacion": "2010-12-07",
+    "clase": "reforma",
+    "norma": "pe-ley-organica-contraloria-ley-27785",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29622.pdf",
+    "vigencia": {
+      "desde": "2011-04-06",
+      "no_antes": "2010-12-08",
+      "clausula": "La presente Ley entra en vigencia en un plazo de ciento veinte (120) días a partir del día siguiente de su publicación.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29622.pdf",
+      "criterio": "Primera disposición complementaria final. Fecha calculada: 120 días calendario, contados desde el 8 de diciembre de 2010 inclusive."
+    }
+  },
+  "ley-29688": {
+    "titulo": "Ley 29688. Modifica la Ley Orgánica de Elecciones y la Ley Orgánica del Jurado Nacional de Elecciones",
+    "publicacion": "2011-05-20",
+    "clase": "reforma",
+    "norma": "pe-ley-organica-elecciones-ley-26859",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29688.pdf",
+    "vigencia": {
+      "desde": "2011-07-04",
+      "no_antes": "2011-05-21",
+      "clausula": "entra en vigencia a partir del día siguiente de la culminación de las elecciones municipales complementarias del 3 de julio del año 2011",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29688.pdf",
+      "criterio": "Disposición complementaria final única. Se cuenta desde las elecciones del 3 de julio, que la cláusula nombra. El Jurado Nacional de Elecciones declaró concluido el proceso el 5 de agosto de 2011, en la Resolución 0674-2011-JNE.",
+      "aparte": [
+        {
+          "unidades": ["5"],
+          "desde": "2011-05-21",
+          "no_antes": "2011-05-21",
+          "clausula": "con excepción de la modificación del literal x) del artículo 5 de la Ley 26486",
+          "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29688.pdf",
+          "criterio": "Rige desde el día siguiente de la publicación."
+        }
+      ]
+    }
+  },
+  "ley-30682": {
+    "titulo": "Ley 30682. Modifica los artículos 4 y 79 de la Ley Orgánica de Elecciones",
+    "publicacion": "2017-11-18",
+    "clase": "reforma",
+    "norma": "pe-ley-organica-elecciones-ley-26859",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30682.pdf",
+    "vigencia": {
+      "unidades": ["4"],
+      "desde": "2018-12-29",
+      "no_antes": "2017-11-19",
+      "clausula": "vigencia el día siguiente de la culminación de los procesos de elecciones regionales y municipales 2018",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1726389-2",
+      "criterio": "Día siguiente de la publicación de las Resoluciones 3591-2018-JNE y 3594-2018-JNE, que declararon concluidos los dos procesos. El artículo 79 rige desde el día siguiente de la publicación de la ley."
+    }
+  },
+  "ley-32245": {
+    "titulo": "Ley 32245. Adecúa la normativa electoral al proceso de elecciones del Congreso bicameral",
+    "publicacion": "2025-01-15",
+    "clase": "reforma",
+    "norma": "pe-ley-organica-elecciones-ley-26859",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/32245.pdf",
+    "vigencia": {
+      "unidades": ["21"],
+      "desde": "2025-01-16",
+      "no_antes": "2025-01-16",
+      "clausula": "La presente ley entra en vigor al día siguiente de su publicación",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/32245.pdf",
+      "criterio": "Disposición complementaria final única. El párrafo cuarto del artículo 21 tiene su propia fecha.",
+      "aparte": [
+        {
+          "unidades": ["21"],
+          "parrafo": "De conformidad con lo dispuesto por el artículo 90",
+          "desde": "2026-08-02",
+          "no_antes": "2025-01-16",
+          "clausula": "con excepción de lo dispuesto en el párrafo cuarto del artículo 21 de la Ley 26859, Ley Orgánica de Elecciones, disposición que entra en vigor luego de culminado el proceso de Elecciones Generales 2026",
+          "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2538887-1",
+          "criterio": "Día siguiente de la publicación de la Resolución 2181-2026-JNE, que declaró concluido el proceso. Cada inciso pertenece al párrafo que lo introduce, así que el cuarto párrafo es el último."
+        }
+      ]
+    }
   }
 }

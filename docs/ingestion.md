@@ -104,8 +104,9 @@ in the state `por revisar` needs a decision. There are five outcomes:
   If only some articles start on that day, list them in `vigencia.unidades`. The
   others keep the ordinary date of the act. If the act gives a second date to
   other articles, add that clause to `vigencia.aparte` with its own `unidades`.
-  If the date applies only in some districts, name them in `territorio` and
-  explain the others in `resto`.
+  If it defers a single paragraph, add its first words as `parrafo`. If the date
+  applies only in some districts, name them in `territorio` and explain the
+  others in `resto`.
 - **SPIJ omits a change that the gazette prints.** Add a correction to the law
   in [`catalogo/instrumentos.json`](../catalogo/instrumentos.json). Its `leer`
   repeats the line, then adds the missing annotation and the new text after
@@ -113,6 +114,11 @@ in the state `por revisar` needs a decision. There are five outcomes:
 - **A repealed article still applies in some judicial districts.** Add it to
   [`catalogo/ultractividad.json`](../catalogo/ultractividad.json) with the
   clause that keeps it and the law whose calendar replaces it.
+- **A law suspended the article.** Add the period to
+  [`catalogo/suspensiones.json`](../catalogo/suspensiones.json) with the clause
+  that suspends it and the one that ends it. Read both laws, because SPIJ's
+  annotations leave out some articles and overstate others. If the law suspends
+  only part of an article, name the part in `partes`.
 - **The reader does not know the form of the annotation.** Extend the grammar in
   `leyes/gramatica.py` or the reader in `leyes/spij.py`, and check every version
   that the change moves.

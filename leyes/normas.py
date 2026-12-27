@@ -1,6 +1,6 @@
 from collections import Counter
 
-from leyes import calendario, compilacion, contraste, spij, ultractividad
+from leyes import calendario, compilacion, contraste, spij, suspensiones, ultractividad
 from leyes.compilacion import CONSTITUCION
 from leyes.corpus import ROOT
 
@@ -59,6 +59,7 @@ def avisos(clave, identificador, dia):
     hallada = unidad(clave, identificador)
     yield from spij.lecturas_en(hallada, dia)
     yield from compilacion.avisos_territoriales(actos_en(hallada, dia))
+    yield from suspensiones.avisos(clave, identificador, dia)
     for pendiente in compilacion.lectura(clave).pendientes:
         if pendiente.unidad == identificador:
             yield f"Anotación {pendiente.estado} en {pendiente.linea}: {pendiente.motivo.rstrip('.')}. «{pendiente.anotacion}»"
@@ -115,6 +116,7 @@ def revisar_codigo(clave):
         raise ValueError(f"{clave} figura como verificado y conserva diferencias por decidir")
     calendario.revisar(clave, articulos)
     ultractividad.revisar(clave, lambda identificador: spij.versiones(unidad(clave, identificador)))
+    suspensiones.revisar(clave, compilacion.lectura(clave).unidades)
 
     for ruta, contenido in derivados(clave).items():
         if not al_dia(ruta, contenido):

@@ -693,6 +693,36 @@ class CodigosTest(unittest.TestCase):
                 self.assertIn(aviso, resultado.stderr)
                 self.assertIn(texto, resultado.stdout)
 
+    def test_un_articulo_suspendido_lo_avisa_solo_mientras_dura_la_suspension(self):
+        judicial = "pe-ley-organica-poder-judicial-tuo-ds-017-93-jus"
+        fiscal = "pe-ley-organica-ministerio-publico-dl-52"
+        for norma, articulo, fecha, aviso in (
+            (judicial, "72", "1999-01-01", "Artículo en suspenso desde 1998-12-06 por ley-27009"),
+            (judicial, "72", "2001-01-01", None),
+            (fiscal, "30", "1997-01-01", "Segundo párrafo en suspenso desde 1996-06-20 por ley-26623"),
+        ):
+            with self.subTest(norma=norma, articulo=articulo, fecha=fecha):
+                resultado = consulta("ver", articulo, "--norma", norma, "--fecha", fecha)
+
+                self.assertEqual(resultado.returncode, 0, resultado.stderr)
+                if aviso:
+                    self.assertIn(aviso, resultado.stderr)
+                else:
+                    self.assertNotIn("en suspenso", resultado.stderr)
+
+    def test_un_parrafo_diferido_aparece_solo_desde_su_fecha(self):
+        parrafo = "De conformidad con lo dispuesto por el artículo 90"
+        elecciones = ("--norma", "pe-ley-organica-elecciones-ley-26859")
+
+        antes = consulta("ver", "21", *elecciones, "--fecha", "2026-08-01")
+        self.assertIn("El Senado está compuesto", antes.stdout)
+        self.assertNotIn(parrafo, antes.stdout)
+        self.assertIn("ley-32245 se publicó antes de esta fecha y rige desde 2026-08-02", antes.stderr)
+
+        despues = consulta("ver", "21", *elecciones, "--fecha", "2026-08-02")
+        self.assertIn("El Senado está compuesto", despues.stdout)
+        self.assertIn(parrafo, despues.stdout)
+
     def test_un_distrito_desconocido_o_una_norma_sin_calendario_es_un_error(self):
         for norma, distrito, motivo in (
             ("pe-codigo-procesal-penal-dl-957", "Narnia", "distrito judicial desconocido"),
