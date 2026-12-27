@@ -90,7 +90,7 @@ def renglones(registro, textos=None):
     leidos = []
     for parte in registro["capturas"]:
         propios = fuentes.lineas(parte["id"], (textos or {}).get(parte["id"]))
-        fin = ubicar(propios, parte["fin"], 1) if "fin" in parte else len(propios)
+        fin = ubicar(propios, parte["fin"], parte.get("ocurrencia_fin", 1)) if "fin" in parte else len(propios)
         acotados = propios[ubicar(propios, parte["inicio"], parte["ocurrencia"]):fin]
         corregir_lectura(acotados, parte.get("correcciones", ()))
         leidos += reemplazar_referencias(acotados, parte.get("sustituciones", ()))
@@ -99,6 +99,19 @@ def renglones(registro, textos=None):
         ajenos = fuentes.lineas(inserto["id"])
         leidos[posicion:posicion] = ajenos[ubicar(ajenos, inserto["inicio"], 1):ubicar(ajenos, inserto["fin"], 1)]
     return leidos
+
+
+def quitar_punto_a_titulos(lineas, excepciones):
+    """Unas capturas cierran con punto el título impreso sobre su artículo, y así parece el final del artículo anterior."""
+    lineas = [(numero, texto) for numero, texto in lineas if gramatica.compactar(texto)]
+    if ajenas := set(excepciones) - {numero for numero, _ in lineas}:
+        raise ValueError(f"excepciones de títulos que la captura no contiene: {sorted(ajenas)}")
+
+    for (numero, texto), (_, siguiente) in zip(lineas, [*lineas[1:], ("", "")]):
+        titulo = gramatica.compactar(texto).removesuffix(".").rstrip()
+        encabeza = gramatica.ARTICULO.match(siguiente) or gramatica.DISPOSICION.match(siguiente)
+        es_titulo = encabeza and numero not in excepciones and gramatica.es_rotulo(titulo)
+        yield numero, titulo if es_titulo else texto
 
 
 def resoluciones(clave):
@@ -150,6 +163,8 @@ def leer(clave, textos=None):
     lineas = renglones(registro, textos)
     if registro.get("notas_al_pie"):
         lineas = list(notas_al_pie.separar(lineas, registro["desde"], vigencias()))
+    if "titulos_con_punto" in registro:
+        lineas = list(quitar_punto_a_titulos(lineas, registro["titulos_con_punto"]["salvo"]))
     lector = spij.Lector(
         registro["desde"], registro.get("acto_base", clave), vigencias(),
         registro.get("secciones", ()), resoluciones(clave), edicion=registro.get("edicion", False), actos=actos(),

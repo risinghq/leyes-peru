@@ -517,6 +517,13 @@ class CodigosTest(unittest.TestCase):
                 self.assertEqual(resultado.returncode, 0, resultado.stderr)
                 self.assertIn(texto, resultado.stdout)
 
+    def test_un_titulo_con_punto_es_del_articulo_que_sigue(self):
+        norma = ("--norma", "pe-ley-organica-poder-judicial-tuo-ds-017-93-jus")
+        titulo = "Carácter vinculante de las decisiones judiciales"
+
+        self.assertNotIn(titulo, consulta("ver", "3", *norma).stdout)
+        self.assertIn(titulo, consulta("ver", "4", *norma).stdout)
+
     def test_un_numeral_incorporado_conserva_la_fecha_de_cada_cambio_posterior(self):
         norma = ("--norma", "pe-codigo-tributario-dl-816")
         antes = consulta("ver", "87", *norma, "--fecha", "2018-08-02").stdout

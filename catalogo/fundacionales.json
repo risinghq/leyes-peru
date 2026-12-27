@@ -176,6 +176,198 @@
       },
       "sha256": "203caa4c3bcfb3ddbad0d6168a081573dd44e6558e297dae5dff5cf0388326f3",
       "text_method": "pdftotext (Poppler default reading order); covers, contents, running headers, and clearly bounded non-operative material removed; amendment annotations retained."
+    },
+    {
+      "id": "pe-ley-organica-poder-ejecutivo-ley-29158",
+      "title": "Ley Orgánica del Poder Ejecutivo",
+      "instrument": "Ley N.° 29158",
+      "location": "ediciones/fundacionales/pe-ley-organica-poder-ejecutivo-ley-29158.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=6",
+        "format": "application/pdf",
+        "cover_date": "2023-10-11",
+        "text_cutoff_date": "2023-10-11",
+        "pdf_sha256": "e1395199c84ebc326d329370534b356e82e9bc9f1f5c9aca43892dc6a6bf4564"
+      },
+      "sha256": "38b6873b9c6f991d75b40f43994c86acec1dd7aba9a9d9b16e10b9d8d126b16e",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 14. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-organica-poder-judicial-tuo-ds-017-93-jus",
+      "title": "Texto Único Ordenado de la Ley Orgánica del Poder Judicial",
+      "instrument": "Decreto Legislativo N.° 767; TUO aprobado por Decreto Supremo N.° 017-93-JUS",
+      "location": "ediciones/fundacionales/pe-ley-organica-poder-judicial-tuo-ds-017-93-jus.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=71",
+        "format": "application/pdf",
+        "cover_date": "2022-10-26",
+        "text_cutoff_date": "2022-10-26",
+        "pdf_sha256": "5f47e4f0e46d99bfac977d69c58ba195fa173ee395fe689a1d50a4d320a8b3dc"
+      },
+      "sha256": "cec00f282e96ed9c987bdcbb27d9f51b5fe632588bf042c1b1d7974c8358ff37",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 6 42. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-organica-ministerio-publico-dl-52",
+      "title": "Ley Orgánica del Ministerio Público",
+      "instrument": "Decreto Legislativo N.° 52",
+      "location": "ediciones/fundacionales/pe-ley-organica-ministerio-publico-dl-52.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=72",
+        "format": "application/pdf",
+        "cover_date": "2023-03-24",
+        "text_cutoff_date": "2023-03-24",
+        "pdf_sha256": "8dd020b8eb1d0f92cffbeacdbaa3f53aef2021f412cef2b05a938bcc8edb1d50"
+      },
+      "sha256": "03bd8b6f6b335a9a0110c968b5f1043e8dc9009006d22bd17a17a12c78820412",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 14 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-organica-elecciones-ley-26859",
+      "title": "Ley Orgánica de Elecciones",
+      "instrument": "Ley N.° 26859",
+      "location": "ediciones/fundacionales/pe-ley-organica-elecciones-ley-26859.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=5",
+        "format": "application/pdf",
+        "cover_date": "2026-05-15",
+        "text_cutoff_date": "2026-05-15",
+        "pdf_sha256": "8c50c0b48347da9d1288951493960cac289abd6c12ac3938c811c1ae25c07606"
+      },
+      "sha256": "f0eee5f1ceb0440a4f085205b1b1dd2f53599b2e49544c9df9c41bdd75dea1d9",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 53. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-organica-jurado-nacional-elecciones-ley-26486",
+      "title": "Ley Orgánica del Jurado Nacional de Elecciones",
+      "instrument": "Ley N.° 26486",
+      "location": "ediciones/fundacionales/pe-ley-organica-jurado-nacional-elecciones-ley-26486.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=70005",
+        "format": "application/pdf",
+        "cover_date": "2021-05-15",
+        "text_cutoff_date": "2021-05-15",
+        "pdf_sha256": "e4f8e924709a87323cc26a1990313ff59a4e40eee1e68f464062a8a4d807386e"
+      },
+      "sha256": "5189708598e171e216037b524aa4fe3fa85ebbf768a16eee6ce1e630412a9e9d",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 8. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-organica-municipalidades-ley-27972",
+      "title": "Ley Orgánica de Municipalidades",
+      "instrument": "Ley N.° 27972",
+      "location": "ediciones/fundacionales/pe-ley-organica-municipalidades-ley-27972.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=28",
+        "format": "application/pdf",
+        "cover_date": "2024-07-20",
+        "text_cutoff_date": "2024-07-20",
+        "pdf_sha256": "114890fcc05264215594b2a09f8cc1702079634acdc560f6e08c52d999425ccb"
+      },
+      "sha256": "dfb58371643706af84fb234d043ebca5bc32790a9f19711dd2e0ebc867dacaf7",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 36. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-organica-gobiernos-regionales-ley-27867",
+      "title": "Ley Orgánica de Gobiernos Regionales",
+      "instrument": "Ley N.° 27867",
+      "location": "ediciones/fundacionales/pe-ley-organica-gobiernos-regionales-ley-27867.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=33",
+        "format": "application/pdf",
+        "cover_date": "2024-07-20",
+        "text_cutoff_date": "2024-07-20",
+        "pdf_sha256": "d63d4a14c3144360fa9e5dc9ffabced682e3da1c75b4535b6647b3d7565f53bc"
+      },
+      "sha256": "a5f51b1c72ec7e25339819c25433ab1fa478f9cbac7f995f3ecf13873226a20d",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 26. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-organica-defensoria-pueblo-ley-26520",
+      "title": "Ley Orgánica de la Defensoría del Pueblo",
+      "instrument": "Ley N.° 26520",
+      "location": "ediciones/fundacionales/pe-ley-organica-defensoria-pueblo-ley-26520.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90012",
+        "format": "application/pdf",
+        "cover_date": "2024-05-17",
+        "text_cutoff_date": "2024-05-17",
+        "pdf_sha256": "70169aec4bcf952ae6ab1e9f2c2c67716ea942fffdd45ab10f771c2d433f71bb"
+      },
+      "sha256": "e1ea7258c888dc114ce65c88e5b449bea597bd3d866653c0ce6b545110ec15b0",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 6. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-organica-contraloria-ley-27785",
+      "title": "Ley Orgánica del Sistema Nacional de Control y de la Contraloría General de la República",
+      "instrument": "Ley N.° 27785",
+      "location": "ediciones/fundacionales/pe-ley-organica-contraloria-ley-27785.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=24",
+        "format": "application/pdf",
+        "cover_date": "2024-06-25",
+        "text_cutoff_date": "2024-06-25",
+        "pdf_sha256": "95df9a95a98c54b9518ec3969b487a100c02e4c635625c96abb6898f92f7e54d"
+      },
+      "sha256": "cb78f11ba9686e4ab03ce79710db27b581ef19320c0f0318a62a863f455aa4a5",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 21. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-congreso-rlc-004-2025-2026-cr",
+      "title": "Reglamento del Congreso de la República",
+      "instrument": "Resolución Legislativa del Congreso N.° 004-2025-2026-CR",
+      "location": "ediciones/fundacionales/pe-reglamento-congreso-rlc-004-2025-2026-cr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120045",
+        "format": "application/pdf",
+        "cover_date": "2025-11-13",
+        "text_cutoff_date": "2025-11-13",
+        "pdf_sha256": "e1a6fec184b5ac5ddb2e1edbcbf5a163838c443cca82843742a0d85770c4bae5"
+      },
+      "sha256": "e66ece35a304d845c4722b79dbb86af097edc767b514b27da8705979e3cef5f6",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 35. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-camara-diputados-rlc-005-2025-2026-cr",
+      "title": "Reglamento de la Cámara de Diputados",
+      "instrument": "Resolución Legislativa del Congreso N.° 005-2025-2026-CR",
+      "location": "ediciones/fundacionales/pe-reglamento-camara-diputados-rlc-005-2025-2026-cr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120045",
+        "format": "application/pdf",
+        "cover_date": "2025-11-13",
+        "text_cutoff_date": "2025-11-13",
+        "pdf_sha256": "e1a6fec184b5ac5ddb2e1edbcbf5a163838c443cca82843742a0d85770c4bae5"
+      },
+      "sha256": "c13f3d74c284ac7d190a2d85de0572cc26dc805cd80d680f34d2f45c7577c2cb",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 39 73. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-senado-rlc-006-2025-2026-cr",
+      "title": "Reglamento del Senado",
+      "instrument": "Resolución Legislativa del Congreso N.° 006-2025-2026-CR",
+      "location": "ediciones/fundacionales/pe-reglamento-senado-rlc-006-2025-2026-cr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120045",
+        "format": "application/pdf",
+        "cover_date": "2025-11-13",
+        "text_cutoff_date": "2025-11-13",
+        "pdf_sha256": "e1a6fec184b5ac5ddb2e1edbcbf5a163838c443cca82843742a0d85770c4bae5"
+      },
+      "sha256": "ec2093b9329f35179c21f619e313fe1e6b528ae2559c8d8dae0bb75defb08252",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 77 112. Retains amendment notes."
     }
   ]
 }

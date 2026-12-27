@@ -6,6 +6,7 @@ from pathlib import Path
 PALABRA = re.compile(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="[\d.]+">(.*?)</word>')
 CABECERA = 70
 PIE_MAS_ALTO = 700
+FIN_DE_PAGINA = 779
 ANCHO = 489
 CENTRO = range(225, 266)
 
@@ -89,11 +90,11 @@ def corredor(palabras, pie):
     return libres[len(libres) // 2] if libres else None
 
 
-def codigo(pdf, primera, ultima):
+def codigo(pdf, primera, ultima, con_pie=True):
     partes = []
     for pagina in range(primera, ultima + 1):
         palabras = leer_palabras(pdf, pagina)
-        pie = borde_del_pie(palabras)
+        pie = borde_del_pie(palabras) if con_pie else FIN_DE_PAGINA
         separacion = corredor(palabras, pie)
         cortes = [(0, separacion), (separacion, ANCHO - separacion)] if separacion else [(0, ANCHO)]
 
@@ -109,9 +110,13 @@ def main():
     modo = argumentos.add_mutually_exclusive_group(required=True)
     modo.add_argument("--edicion", choices=ediciones)
     modo.add_argument("--paginas", type=int, nargs=2, metavar=("PRIMERA", "ULTIMA"))
+    argumentos.add_argument("--sin-pie", action="store_true", help="La edición no imprime un pie en sus páginas.")
     opciones = argumentos.parse_args()
 
-    texto = codigo(opciones.pdf, *opciones.paginas) if opciones.paginas else ediciones[opciones.edicion](opciones.pdf)
+    if opciones.paginas:
+        texto = codigo(opciones.pdf, *opciones.paginas, con_pie=not opciones.sin_pie)
+    else:
+        texto = ediciones[opciones.edicion](opciones.pdf)
     opciones.destino.write_text(texto, encoding="utf-8")
 
 

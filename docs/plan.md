@@ -31,7 +31,7 @@ python -m leyes check
 | 3. Four laws, procedure    | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 8 of 12        | Open   |
 | 5. National inventory      | Laws verified                                            | 12 of 157      | Open   |
-| 5. National inventory      | Laws with dated text                                     | 12 of 157      | Open   |
+| 5. National inventory      | Laws with dated text                                     | 22 of 157      | Open   |
 | 5. First wave, text        | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text        | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure   | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
@@ -383,6 +383,25 @@ corrects it from the gazette:
   [Ruling 006-96-AI/TC](https://tc.gob.pe/jurisprudencia/1997/00006-1996-AI.html).
 - Articles 519 to 532 have their first text from the gazette, because SPIJ keeps
   only the text of Ley 27117.
+
+### Second wave: the organic laws of the State
+
+Twelve texts entered the archive as `en revisión`: nine organic laws, and the
+rules of the Congress and of each chamber, which El Peruano prints as one row.
+All their articles are present. Their annotations, the differences with the
+reference edition and the bills of their amending laws are still open.
+
+Two first days in force needed a decision:
+
+- **Rules of the Senate and the Chamber of Deputies.** They start on the day
+  after the official results of the 2026 elections are published. The archive
+  uses June 25, 2026, the day after the results for the Senate appeared, because
+  the rules of the Congress speak of the results "de las elecciones para el
+  Congreso". The presidential results came out on July 5.
+  [Resolución 1412-2026-JNE](https://busquedas.elperuano.pe/dispositivo/NL/2528732-1).
+- **Texto Único Ordenado of the judicial law.** D. S. 017-93-JUS appeared on
+  June 2, 1993 without the text. The text appeared on July 20, so the archive
+  starts it on July 21.
 
 ## Routine work
 

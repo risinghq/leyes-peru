@@ -21,16 +21,19 @@ def filas():
 
 
 def cubiertas():
-    return {
-        registro["inventario"]: (clave, registro["estado"]) for clave, registro in compilacion.instrumentos().items()
-    }
+    """Los instrumentos de cada fila: el Diario Oficial reúne varios en una sola edición."""
+    por_fila = {}
+    for clave, registro in compilacion.instrumentos().items():
+        por_fila.setdefault(registro["inventario"], {})[clave] = registro["estado"]
+    return por_fila
 
 
 def estados():
     ingeridas = cubiertas()
     for fila in filas():
-        clave, estado = ingeridas.get(fila["id"], ("", "pendiente"))
-        yield fila, estado, clave
+        propios = ingeridas.get(fila["id"], {})
+        estado = max(propios.values(), key=ESTADOS.index, default="pendiente")
+        yield fila, estado, ", ".join(propios)
 
 
 def comparar(anteriores, nuevas):

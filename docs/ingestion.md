@@ -328,15 +328,24 @@ response and pass it with `--captura FILE`.
 
 ## Add a law
 
-1. Capture it from SPIJ, store the file in `fuentes/spij/` and add it to
-   `fuentes/indice.json`.
+1. Capture it from SPIJ and store it in the archive. The name of the file is its
+   SPIJ identifier:
+
+   ```sh
+   python herramientas/capturar-spij.py H767998 capturas/H767998.txt
+   python herramientas/registrar-fuente.py captura capturas/H767998.txt --titulo "Ley Orgánica de Municipalidades"
+   ```
+
 2. Add it to `catalogo/instrumentos.json` with its inventory row, its first day
    in force, its number of articles, and the first and last lines of its text.
    Use the state `en revisión`. If the law puts some articles in force on
    another day, list them in `comienzos` with that day, the clause and its
    source.
-3. If El Peruano has a compilation, add it to
-   [`catalogo/fundacionales.json`](../catalogo/fundacionales.json) and name it
+3. If El Peruano has a compilation, extract the pages of the law from the PDF
+   with `herramientas/extraer-codigos.py`, into a file with the key of the law
+   as its name. Use `--sin-pie` when its pages have no footer. Then run
+   `python herramientas/registrar-fuente.py edicion`, which adds it to
+   [`catalogo/fundacionales.json`](../catalogo/fundacionales.json), and name it
    in `contraste`. Add to `cabeceras` a regular expression for each thing the
    edition prints around the law, such as page headers and the approving decree.
 4. Run `python -m leyes construir`, then `python -m leyes cobertura`. The count
@@ -356,6 +365,11 @@ Some captures need one more key in `catalogo/instrumentos.json`:
   annotation somewhere else. The key gives the line of the heading, the line of
   the annotation and the act.
 - `enmiendas`: the capture announces amendments without their text.
+- `titulos_con_punto`: the capture prints the title of an article on the line
+  above it and ends it with a period. `salvo` lists the lines that look like a
+  title and are the end of the previous article.
+- `ocurrencia_fin`: in an entry of `capturas`, the closing line in `fin` appears
+  more than once, and the number says which one ends the law.
 
 ## Amendments announced without their text
 

@@ -99,7 +99,7 @@ ACTO = re.compile(
 # El Título Preliminar del Código Tributario llama «Norma I: …» a sus artículos.
 NORMA = re.compile(r"^\s*[\"“”«']?\s*Norma\s+[IVXL]+\s*:", re.IGNORECASE)
 ARTICULO = re.compile(
-    r"^\s*[\"“”«']?\s*(?:Art[íi]culo|Norma(?=\s+[IVXL]+\s*:))\s+(\d+(?:\s*-\s*[A-ZÑ]{1,2}(?![A-Za-záéíóúñ])|\s*\.\s*-\s*[A-Z](?=\s*\.\s*-)|\s+[A-Z](?=\s*\.\s*-))?|[IVXL]+)(?:\s*[°º]|o\b)?"
+    r"^\s*[\"“”«']?\s*(?:Art[íi]culo(?:\s+|(?=\d))|Norma\s+(?=[IVXL]+\s*:))(\d+(?:\s*-\s*[A-ZÑ]{1,2}(?![A-Za-záéíóúñ])|\s*\.\s*-\s*[A-Z](?=\s*\.\s*-)|\s+[A-Z](?=\s*\.\s*-))?|[IVXL]+)(?:\s*[°º]|o\b)?"
     r"(?:\s*\(art[^)]{1,40}\))?\s*(?:\.\s*-|[.:]|-|–|(?=\s(?-i:[A-ZÁÉÍÓÚ])[^\s.;:]{1,}))\s*",
     re.IGNORECASE,
 )
