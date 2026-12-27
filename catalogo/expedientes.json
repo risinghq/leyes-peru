@@ -1,4 +1,37 @@
 {
+  "ley-23506": {
+    "brecha": {
+      "detalle": "El Archivo del Congreso publica índices de proyectos desde 1985 y el Diario de los Debates en línea empieza después de 1982. Ninguna fuente oficial en línea identifica el proyecto de esta ley.",
+      "fuentes": [
+        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/23506.pdf"
+      ]
+    },
+    "seguimientos": [
+      {
+        "fecha": "1982-12-08",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 23506",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/23506.pdf"
+      }
+    ]
+  },
+  "ley-25037": {
+    "brecha": {
+      "detalle": "El índice de la Cámara de Diputados del Archivo del Congreso identifica el Proyecto 2077, presentado el 25/10/1988 por Flavio Núñez Izaga y otros, para modificar el artículo 12 del Decreto Legislativo 052. Esa es la materia de la Ley 25037, pero el índice no dice si el proyecto fue aprobado ni si originó esa ley. El vínculo legislativo queda sin confirmar.",
+      "fuentes": [
+        "https://www3.congreso.gob.pe/Docs/Archivo/files/c%C3%A1mara_de_diputados_1985-1990.pdf#page=404",
+        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25037.pdf"
+      ]
+    },
+    "seguimientos": [
+      {
+        "fecha": "1989-06-13",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 25037",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25037.pdf"
+      }
+    ]
+  },
   "ley-25291": {
     "brecha": {
       "detalle": "El índice del Archivo del Congreso identifica el Proyecto del Senado 263, presentado el 30/10/1985 por Gastón Acurio Velarde, para modificar los artículos 1776 y 1781 del Código Civil. Esos artículos coinciden con la materia de la Ley 25291, pero el índice no documenta que el proyecto fuera aprobado ni que originara esa ley. El vínculo legislativo queda sin confirmar.",
@@ -109,6 +142,23 @@
       ]
     },
     "seguimientos": []
+  },
+  "ley-26270": {
+    "brecha": {
+      "detalle": "El Diario de los Debates en línea no tiene ninguna sesión entre noviembre de 1993 y enero de 1994, cuando se aprobó y publicó esta ley. El archivo de proyectos del Congreso empieza en 1995. Ninguna fuente oficial en línea identifica su proyecto.",
+      "fuentes": [
+        "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno",
+        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26270.pdf"
+      ]
+    },
+    "seguimientos": [
+      {
+        "fecha": "1994-01-01",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26270",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26270.pdf"
+      }
+    ]
   },
   "ley-26293": {
     "proyecto": "01386/1993-CCD",
@@ -324,6 +374,63 @@
       }
     ]
   },
+  "ley-26373": {
+    "proyecto": "02134/1994-CCD",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/AA520E9D57CA0DC605257816005A98BD/$FILE/PLO-1994-13A.pdf#page=32",
+    "seguimientos": [
+      {
+        "fecha": "1994-10-26",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26373",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26373.pdf"
+      },
+      {
+        "fecha": "1994-10-05",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó con votación calificada el Proyecto de Ley 2134/94, sobre la elección del Presidente de la Corte Suprema y de los Presidentes de las Cortes Superiores por sus pares, con 49 votos a favor y 8 en contra.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/AA520E9D57CA0DC605257816005A98BD/$FILE/PLO-1994-13A.pdf#page=39",
+        "votos": {
+          "favor": 49,
+          "contra": 8,
+          "abstencion": 0
+        }
+      }
+    ]
+  },
+  "ley-26397": {
+    "proyecto": "01080/1993-CCD",
+    "acumulados": [
+      "01205/1993-CCD",
+      "02283/1994-CCD"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/A16FD59205D5E67405257816005A98C3/$FILE/PLO-1994-16A.pdf#page=13",
+    "seguimientos": [
+      {
+        "fecha": "1994-12-07",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26397",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26397.pdf"
+      },
+      {
+        "fecha": "1994-11-16",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó por unanimidad, con votación calificada, las disposiciones transitorias y finales, tomadas del Proyecto de Ley 2283/94 del Colegio de Abogados de Lima, con 45 votos a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/4B68E595215FF98805257816005A98CB/$FILE/PLO-1994-20A.pdf#page=44",
+        "votos": {
+          "favor": 45,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "1994-10-25",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó por unanimidad la Ley Orgánica del Consejo Nacional de la Magistratura, con excepción de sus disposiciones transitorias y finales. El Diario de los Debates no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/A16FD59205D5E67405257816005A98C3/$FILE/PLO-1994-16A.pdf#page=37"
+      }
+    ]
+  },
   "ley-26447": {
     "brecha": {
       "detalle": "La Ley 26447 sustituye el numeral 2 del artículo 20 del Código Penal para declarar exento de responsabilidad penal al menor de 18 años. El número del proyecto se leyó en la sesión matinal del 18/04/1995, que el Diario de los Debates en línea no incluye. En la sesión de la tarde, que sí se publica, solo se nombra el Proyecto de Ley 1482, de Róger Cáceres Velásquez, como uno de los que la Comisión de Justicia tuvo en cuenta.",
@@ -391,6 +498,30 @@
       }
     ]
   },
+  "ley-26494": {
+    "proyecto": "02851/1995-CCD",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/4A856F04B2420A1805257816005A64CE/$FILE/SLO-SC-1994-2C.pdf#page=48",
+    "seguimientos": [
+      {
+        "fecha": "1995-07-06",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26494",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26494.pdf"
+      },
+      {
+        "fecha": "1995-07-05",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó por unanimidad el proyecto de Martha Chávez Cossío que modifica las Disposiciones Transitorias de las leyes orgánicas del Jurado Nacional de Elecciones y de la Oficina Nacional de Procesos Electorales, con 60 votos a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/4A856F04B2420A1805257816005A64CE/$FILE/SLO-SC-1994-2C.pdf#page=48",
+        "votos": {
+          "favor": 60,
+          "contra": 0,
+          "abstencion": 0
+        }
+      }
+    ]
+  },
   "ley-26497": {
     "proyecto": "02800/1995-CCD",
     "acumulados": [],
@@ -410,6 +541,54 @@
         "votos": {
           "favor": 48,
           "contra": 13
+        }
+      }
+    ]
+  },
+  "ley-26514": {
+    "proyecto": "02861/1995-CCD",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/37D85DB9AD09E68005257816005A64D2/$FILE/SLO-SC-1994-2G.pdf#page=6",
+    "seguimientos": [
+      {
+        "fecha": "1995-08-04",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26514",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26514.pdf"
+      },
+      {
+        "fecha": "1995-07-18",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó por unanimidad el Proyecto de Ley 2861/95-CCD, que sustituye el inciso b) del artículo 33 de la Ley 26486, Ley Orgánica del Jurado Nacional de Elecciones, con 56 votos a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/37D85DB9AD09E68005257816005A64D2/$FILE/SLO-SC-1994-2G.pdf#page=6",
+        "votos": {
+          "favor": 56,
+          "contra": 0,
+          "abstencion": 0
+        }
+      }
+    ]
+  },
+  "ley-26520": {
+    "proyecto": "01338/1993-CCD",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/F3F0473AE3EC41EA05257816005A64D1/$FILE/SLO-SC-1994-2F.pdf#page=22",
+    "seguimientos": [
+      {
+        "fecha": "1995-08-08",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26520",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26520.pdf"
+      },
+      {
+        "fecha": "1995-07-13",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el nuevo texto sustitutorio de la Ley Orgánica de la Defensoría del Pueblo con 49 votos a favor y 1 en contra. El Diario de los Debates cita el proyecto como 1338/95-CCD. El año se deduce de los números vecinos: el 1326 es de 1993 y el 1385, de 1994.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/F3F0473AE3EC41EA05257816005A64D1/$FILE/SLO-SC-1994-2F.pdf#page=22",
+        "votos": {
+          "favor": 49,
+          "contra": 1,
+          "abstencion": 0
         }
       }
     ]
@@ -2088,6 +2267,46 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 27352",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/14a649d5df95430c052576bf008311be/$FILE/L27352.pdf"
+      }
+    ]
+  },
+  "ley-27387": {
+    "proyecto": "00809/2000-CR",
+    "acumulados": [
+      "00906/2000-CR",
+      "00982/2000-CR",
+      "00986/2000-CR",
+      "00993/2000-CR",
+      "01013/2000-CR",
+      "01033/2000-CR",
+      "01037/2000-CR",
+      "01059/2000-CR",
+      "01074/2000-CR",
+      "01078/2000-CR",
+      "01082/2000-CR",
+      "01096/2000-CR",
+      "01100/2000-CR",
+      "01115/2000-CR",
+      "01129/2000-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/052564B400212FE1052569C2007B7353/$FILE/SLO-2000-13.pdf#page=2",
+    "seguimientos": [
+      {
+        "fecha": "2000-12-29",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27387",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27387.pdf"
+      },
+      {
+        "fecha": "2000-12-27",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto sustitutorio del dictamen en mayoría de la Comisión de Constitución, que modifica la Ley 26859, Ley Orgánica de Elecciones, con 69 votos a favor, 9 en contra y 20 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/052564B400212FE1052569C30017666E/$FILE/SLO-2000-13A.pdf#page=53",
+        "votos": {
+          "favor": 69,
+          "contra": 9,
+          "abstencion": 20
+        }
       }
     ]
   },
