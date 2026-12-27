@@ -1,6 +1,7 @@
 import csv
 from collections import Counter
 from datetime import date
+from functools import cache
 
 from leyes import gramatica
 from leyes.corpus import ROOT, exigir_https, registros
@@ -19,6 +20,7 @@ ROTULOS = {"favor": "a favor", "contra": "en contra", "abstencion": "de abstenci
 NUMERO_LEGAL = (("1992-12-30", 180), ("1995-07-26", 80), ("2011-07-26", 120), ("2026-07-26", 130))
 
 
+@cache
 def catalogo():
     return registros("votaciones")
 
