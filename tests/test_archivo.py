@@ -673,6 +673,16 @@ class CodigosTest(unittest.TestCase):
 
                 self.assertIn(f"{inicio}\t{acto}\t", historial.stdout)
 
+    def test_un_parrafo_diferido_espera_su_fecha_y_el_resto_del_articulo_ya_rige(self):
+        igualdad = ("--norma", "pe-ley-igualdad-oportunidades-ley-32535")
+        antes = consulta("ver", "11", *igualdad, "--fecha", "2026-07-05").stdout
+        despues = consulta("ver", "11", *igualdad, "--fecha", "2026-07-06").stdout
+
+        for texto in (antes, despues):
+            self.assertIn("a) El Ministerio de la Mujer", texto)
+        self.assertNotIn("b) La Presidencia del Consejo de Ministros", antes)
+        self.assertIn("b) La Presidencia del Consejo de Ministros", despues)
+
     def test_el_parrafo_final_del_inciso_diferido_espera_la_fecha_de_su_ley(self):
         tributario = ("--norma", "pe-codigo-tributario-dl-816")
         texto = "cuya ejecución sólo pueda realizarse de forma presencial"

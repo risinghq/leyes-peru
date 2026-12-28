@@ -391,7 +391,8 @@ response and pass it with `--captura FILE`.
    in force, its number of articles, and the first and last lines of its text.
    Use the state `en revisión`. If the law puts some articles in force on
    another day, list them in `comienzos` with that day, the clause and its
-   source.
+   source. When the clause delays one paragraph and not the whole article, add
+   `parrafo` with the first words of that paragraph.
 3. If El Peruano has a compilation, extract the pages of the law from the PDF
    with `herramientas/extraer-codigos.py`, into a file with the key of the law
    as its name. Use `--sin-pie` when its pages have no footer. Then run

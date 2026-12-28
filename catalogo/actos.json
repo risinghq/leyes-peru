@@ -2800,5 +2800,86 @@
         }
       ]
     }
+  },
+  "decreto-supremo-002-2021-in": {
+    "titulo": "Decreto supremo que modifica el Reglamento de la Ley de Nacionalidad",
+    "norma": "pe-reglamento-nacionalidad-ds-004-97-in",
+    "publicacion": "2021-03-24",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1937631-1",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2021-07-05",
+      "no_antes": "2021-03-25",
+      "clausula": "al día siguiente de publicado el Texto Único de Procedimientos Administrativos de la Superintendencia Nacional de Migraciones",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1969207-1",
+      "criterio": "El Decreto Supremo 006-2021-IN, publicado el 4 de julio de 2021, aprueba ese texto único."
+    }
+  },
+  "decreto-supremo-004-2023-in": {
+    "titulo": "Decreto supremo que modifica el Reglamento de la Ley de Nacionalidad",
+    "norma": "pe-reglamento-nacionalidad-ds-004-97-in",
+    "publicacion": "2023-04-28",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2173389-5",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2023-10-23",
+      "no_antes": "2023-04-29",
+      "clausula": "al día siguiente de publicado el Decreto Supremo que actualiza el Texto Único de Procedimientos Administrativos de la Superintendencia Nacional de Migraciones",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2227334-1",
+      "criterio": "El Decreto Supremo 008-2023-IN, publicado el 22 de octubre de 2023, actualiza ese texto único."
+    }
+  },
+  "ley-29571": {
+    "titulo": "Código de Protección y Defensa del Consumidor",
+    "norma": "pe-ley-represion-competencia-desleal-dleg-1044",
+    "publicacion": "2010-09-02",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29571.pdf",
+    "clase": "otra norma",
+    "vigencia": {
+      "desde": "2010-10-02",
+      "no_antes": "2010-09-03",
+      "clausula": "a los treinta (30) días calendario contados a partir del día siguiente de su publicación en el Diario Oficial El Peruano",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29571.pdf"
+    }
+  },
+  "ley-31699": {
+    "titulo": "Ley que optimiza el recurso de casación en los procesos judiciales laborales",
+    "norma": "pe-nueva-ley-procesal-trabajo-ley-29497",
+    "publicacion": "2023-03-01",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31699-TXM.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2023-04-30",
+      "no_antes": "2023-03-02",
+      "clausula": "La presente ley entra en vigencia a los sesenta (60) días contados desde su publicación en el diario oficial El Peruano.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31699-TXM.pdf"
+    }
+  },
+  "ley-32069": {
+    "titulo": "Ley General de Contrataciones Públicas",
+    "norma": "pe-ley-arbitraje-dleg-1071",
+    "publicacion": "2024-06-24",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32069-TXM.pdf",
+    "clase": "otra norma",
+    "vigencia": {
+      "desde": "2025-04-22",
+      "no_antes": "2024-06-25",
+      "clausula": "La presente norma entra en vigor a los noventa días calendario contados a partir del día siguiente a la publicación de su reglamento",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32069-TXM.pdf",
+      "criterio": "El reglamento, el Decreto Supremo 009-2025-EF, se publicó el 22 de enero de 2025."
+    }
+  },
+  "ley-32327": {
+    "titulo": "Ley que modifica la Ley 28587 sobre la información de los clientes en la Central de Riesgos",
+    "norma": "pe-ley-proteccion-consumidor-servicios-financieros-ley-28587",
+    "publicacion": "2025-05-10",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32327-TXM.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2025-08-08",
+      "no_antes": "2025-05-11",
+      "clausula": "Los artículos incorporados por el artículo 1 de la presente ley entrarán en vigor a los noventa días calendario contados a partir del día siguiente de su publicación en el diario oficial El Peruano",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32327-TXM.pdf"
+    }
   }
 }

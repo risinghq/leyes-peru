@@ -30,8 +30,8 @@ python -m leyes check
 | 3. Four laws, procedure       | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure       | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                      | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
-| 5. National inventory         | Laws verified                                            | 96 of 157      | Open   |
-| 5. National inventory         | Laws with dated text                                     | 96 of 157      | Open   |
+| 5. National inventory         | Laws verified                                            | 113 of 157     | Open   |
+| 5. National inventory         | Laws with dated text                                     | 113 of 157     | Open   |
 | 5. First wave, text           | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text           | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure      | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
@@ -47,6 +47,7 @@ python -m leyes check
 | 5. Third wave, Penal          | Inventory rows verified                                  | 5 of 5         | Closed |
 | 5. Third wave, Tributario     | Inventory rows verified                                  | 4 of 5         | Open   |
 | 5. Third wave, Digital        | Inventory rows verified                                  | 5 of 5         | Closed |
+| 5. Third wave, short texts    | Inventory rows verified                                  | 17 of 17       | Closed |
 
 ## Milestone 1: text of the Constitution
 
@@ -607,6 +608,35 @@ commercial e-mail, broadband, personal data and digital government.
   its publication. A notice of El Peruano says March 31.
 - **Annex.** The archive leaves out the glossary of D. S. 029-2021-PCM, and the
   text says so.
+
+### Third wave: short texts of other subjects
+
+Seventeen rows are verified, 26 texts in total. They are prior consultation,
+equal opportunities, reading and books, rondas campesinas, non-contentious
+notarial matters, nationality, cemeteries, citizen participation, port work,
+arbitration, unfair competition, bureaucratic barriers, the use of force by the
+armed forces and by the police, justices of the peace, labor procedure, and
+consumers of financial services.
+
+- **Citizen participation.** Law 27520 repeals Laws 26592 and 26670 and restores
+  the text of Law 26300. SPIJ only mentions it, so the archive takes the
+  restored articles from the original law.
+- **Equal opportunities.** One paragraph of article 11 of Law 32535 starts on
+  July 6, 2026, the day after the results of the elections were proclaimed. The
+  rest of the law follows the ordinary date.
+- **Nationality.** Law 32421 repeals Law 26574 on the day after its regulation
+  is published. No regulation was found on December 28, 2026, so Law 26574 is
+  still in force.
+- **Prior consultation.** A ruling on a popular action annulled the fifteenth
+  final provision of D. S. 001-2012-MC with retroactive effect.
+- **Reading and books.** The printed edition also has Law 31893, D. S.
+  003-2024-MC and D. S. 058-2024-EF. The row names only Law 31053, so the
+  archive has that law and its regulation.
+- **Annexes.** The archive leaves out the glossaries of Law 31053, D. S.
+  03-94-SA and Law 29824, and the texts say so.
+- **Votes without names.** The record of the Permanent Committee on Law 28710,
+  of February 2, 2006, and the record of the first vote on Law 31699 give only
+  the total.
 
 ### Start clauses
 

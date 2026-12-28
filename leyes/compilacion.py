@@ -166,11 +166,29 @@ def comienzos(registro):
     inicios = {}
     for comienzo in registro.get("comienzos", ()):
         exigir_https(comienzo["fuente"])
+        if "parrafo" in comienzo:
+            continue
         for unidad in comienzo["unidades"]:
             if unidad in inicios:
                 raise ValueError(f"unidad con dos fechas de inicio: {unidad}")
             inicios[unidad] = comienzo["desde"]
     return inicios
+
+
+def fechar_parrafos(norma, registro):
+    """La cláusula de vigencia puede retrasar un solo párrafo de un artículo que ya rige."""
+    unidades = {unidad.id: unidad for unidad in norma.unidades}
+    for comienzo in registro.get("comienzos", ()):
+        if "parrafo" not in comienzo:
+            continue
+        for unidad in comienzo["unidades"]:
+            hallados = [
+                parrafo for parrafo in unidades[unidad].parrafos
+                if parrafo.desde == registro["desde"] and parrafo.texto.startswith(comienzo["parrafo"])
+            ]
+            if len(hallados) != 1:
+                raise ValueError(f"la fecha de inicio no señala un único párrafo: {unidad}, {comienzo['parrafo']}")
+            hallados[0].desde = comienzo["desde"]
 
 
 def leer(clave, textos=None):
@@ -188,6 +206,7 @@ def leer(clave, textos=None):
         sin_punto_final=registro.get("sin_punto_final", ()),
     )
     norma = lector.leer(lineas)
+    fechar_parrafos(norma, registro)
     if "enmiendas" in registro:
         enmiendas.aplicar(norma, leer_json(registro["enmiendas"]), actos())
     return norma

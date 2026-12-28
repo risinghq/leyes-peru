@@ -2896,6 +2896,422 @@
       },
       "sha256": "a7cda9e8c8f201279401948f52c06562a6a5ea8852ad738b339f8788d164b806",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 8 93. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-consulta-previa-ley-29785",
+      "title": "Ley del Derecho a la Consulta Previa a los Pueblos Indígenas u Originarios",
+      "instrument": "Ley N.° 29785",
+      "location": "ediciones/fundacionales/pe-ley-consulta-previa-ley-29785.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120036",
+        "format": "application/pdf",
+        "cover_date": "2022-01-14",
+        "text_cutoff_date": "2022-01-14",
+        "pdf_sha256": "29e1aa0f562a261883f588b96f1d2d2c85886960942dffab2c14150af999e211"
+      },
+      "sha256": "5a71d139c76043e9120f76c84c442a574bd2f019da0b5a223eaaeb06ab5b41c0",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 5 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-consulta-previa-ds-001-2012-mc",
+      "title": "Reglamento de la Ley del Derecho a la Consulta Previa",
+      "instrument": "Decreto Supremo N.° 001-2012-MC",
+      "location": "ediciones/fundacionales/pe-reglamento-consulta-previa-ds-001-2012-mc.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120036",
+        "format": "application/pdf",
+        "cover_date": "2022-01-14",
+        "text_cutoff_date": "2022-01-14",
+        "pdf_sha256": "29e1aa0f562a261883f588b96f1d2d2c85886960942dffab2c14150af999e211"
+      },
+      "sha256": "5afc1e8ad427f63e83954f016a1a6d2162ff6104aa9107fb09cdfc9bdce60d1e",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 15 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-igualdad-oportunidades-ley-32535",
+      "title": "Ley de Igualdad de Oportunidades entre Mujeres y Hombres",
+      "instrument": "Ley N.° 32535",
+      "location": "ediciones/fundacionales/pe-ley-igualdad-oportunidades-ley-32535.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120033",
+        "format": "application/pdf",
+        "cover_date": "2025-12-24",
+        "text_cutoff_date": "2025-12-24",
+        "pdf_sha256": "e8d4ff113588578103b7f0eeb100934a9f115260e2bbec6d4a0e1540f1fba423"
+      },
+      "sha256": "b09df61cfa3382af2ef7f43622969d7354b62c14745f240d590c30fc59612c63",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 5. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-lectura-libro-ley-31053",
+      "title": "Ley que reconoce y fomenta el derecho a la lectura y promueve el libro",
+      "instrument": "Ley N.° 31053",
+      "location": "ediciones/fundacionales/pe-ley-lectura-libro-ley-31053.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120042",
+        "format": "application/pdf",
+        "cover_date": "2026-02-14",
+        "text_cutoff_date": "2026-02-14",
+        "pdf_sha256": "dc6ea6cf3970b3f907af1d59fd659369584917c6486e247c4bf42d6e9c4b2721"
+      },
+      "sha256": "f93d80c6ccdb02023f37a4be3e3f812a2056187e9e96b1521de7e87faad8b690",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 12. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-lectura-libro-ds-018-2021-mc",
+      "title": "Reglamento de la Ley que reconoce y fomenta el derecho a la lectura y promueve el libro",
+      "instrument": "Decreto Supremo N.° 018-2021-MC",
+      "location": "ediciones/fundacionales/pe-reglamento-lectura-libro-ds-018-2021-mc.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120042",
+        "format": "application/pdf",
+        "cover_date": "2026-02-14",
+        "text_cutoff_date": "2026-02-14",
+        "pdf_sha256": "dc6ea6cf3970b3f907af1d59fd659369584917c6486e247c4bf42d6e9c4b2721"
+      },
+      "sha256": "a09f709206d44649bea88e7773897bfa6b259bd64fdba5f6fe8fb889ecc2e9bb",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 13 19. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-rondas-campesinas-ley-27908",
+      "title": "Ley de Rondas Campesinas",
+      "instrument": "Ley N.° 27908",
+      "location": "ediciones/fundacionales/pe-ley-rondas-campesinas-ley-27908.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=60001",
+        "format": "application/pdf",
+        "cover_date": "2008-08-10",
+        "text_cutoff_date": "2008-08-10",
+        "pdf_sha256": "e73bf0e69c670274245f59708b4a7aa693dc6c68d29fd23c0561d22123ed705f"
+      },
+      "sha256": "ac9ab8b04341c5d3a33045afc9701861577b76727bd85f7cac147f10a18a0337",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 3. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-rondas-campesinas-ds-025-2003-jus",
+      "title": "Reglamento de la Ley de Rondas Campesinas",
+      "instrument": "Decreto Supremo N.° 025-2003-JUS",
+      "location": "ediciones/fundacionales/pe-reglamento-rondas-campesinas-ds-025-2003-jus.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=60001",
+        "format": "application/pdf",
+        "cover_date": "2008-08-10",
+        "text_cutoff_date": "2008-08-10",
+        "pdf_sha256": "e73bf0e69c670274245f59708b4a7aa693dc6c68d29fd23c0561d22123ed705f"
+      },
+      "sha256": "e37627c0a0c7f98123f0a8b741839462dd1f3ec5a65329eee51c28b11b9b4d05",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 7. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-competencia-notarial-ley-26662",
+      "title": "Ley de Competencia Notarial en Asuntos No Contenciosos",
+      "instrument": "Ley N.° 26662",
+      "location": "ediciones/fundacionales/pe-ley-competencia-notarial-ley-26662.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120008",
+        "format": "application/pdf",
+        "cover_date": "2025-06-07",
+        "text_cutoff_date": "2025-06-07",
+        "pdf_sha256": "df1a8ad420d943772439760924251e3da4fc8a75791454ea09139af5a6f84c3e"
+      },
+      "sha256": "7c6c3e3d3031c64e535d321dca096fcbf885a9d2a857b7977b646c84576ba7f7",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 7. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-nacionalidad-ley-26574",
+      "title": "Ley de Nacionalidad",
+      "instrument": "Ley N.° 26574",
+      "location": "ediciones/fundacionales/pe-ley-nacionalidad-ley-26574.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=62",
+        "format": "application/pdf",
+        "cover_date": "2024-05-26",
+        "text_cutoff_date": "2024-05-26",
+        "pdf_sha256": "824ad6c873971b968204f9c91411e4d8081cb43cf8b6b2a1bc2e15e581b5e999"
+      },
+      "sha256": "f2efc7af8174725993100799ec293d9554ec4c9ba1da36d311766c44ebda93ac",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 3. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-nacionalidad-ds-004-97-in",
+      "title": "Reglamento de la Ley de Nacionalidad",
+      "instrument": "Decreto Supremo N.° 004-97-IN",
+      "location": "ediciones/fundacionales/pe-reglamento-nacionalidad-ds-004-97-in.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=62",
+        "format": "application/pdf",
+        "cover_date": "2024-05-26",
+        "text_cutoff_date": "2024-05-26",
+        "pdf_sha256": "824ad6c873971b968204f9c91411e4d8081cb43cf8b6b2a1bc2e15e581b5e999"
+      },
+      "sha256": "93152d4651edb2f969b7fafc682efd9ce02e130d4eef1e920de56c12acc65ff0",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 19. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-cementerios-ley-26298",
+      "title": "Ley de Cementerios y Servicios Funerarios",
+      "instrument": "Ley N.° 26298",
+      "location": "ediciones/fundacionales/pe-ley-cementerios-ley-26298.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90",
+        "format": "application/pdf",
+        "cover_date": "2023-09-30",
+        "text_cutoff_date": "2023-09-30",
+        "pdf_sha256": "f581a05714b4b6e2f698bb570f5483a940cc88eb01c805f872f3038d1b80198b"
+      },
+      "sha256": "fb32b04ac15b421df9c0555f0d88613b0e425bc2749d214d4c40310138ca4aa9",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 4. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-cementerios-ds-03-94-sa",
+      "title": "Reglamento de la Ley de Cementerios y Servicios Funerarios",
+      "instrument": "Decreto Supremo N.° 03-94-SA",
+      "location": "ediciones/fundacionales/pe-reglamento-cementerios-ds-03-94-sa.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90",
+        "format": "application/pdf",
+        "cover_date": "2023-09-30",
+        "text_cutoff_date": "2023-09-30",
+        "pdf_sha256": "f581a05714b4b6e2f698bb570f5483a940cc88eb01c805f872f3038d1b80198b"
+      },
+      "sha256": "c2f23a608c6aeead469cf7f1d5621eba0cec67da27db03a1b3af8377bd1f4a06",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 16. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-participacion-control-ciudadanos-ley-26300",
+      "title": "Ley de los Derechos de Participación y Control Ciudadanos",
+      "instrument": "Ley N.° 26300",
+      "location": "ediciones/fundacionales/pe-ley-participacion-control-ciudadanos-ley-26300.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=66",
+        "format": "application/pdf",
+        "cover_date": "2022-01-30",
+        "text_cutoff_date": "2022-01-30",
+        "pdf_sha256": "cb3cee2e6a68d3e9f8871d3115893977cff7d8c49a85c7ce923146a429b851c7"
+      },
+      "sha256": "20fa10c6e3c14f9bb504c556a13bcce3c82cb219e92d10e366e75ce5bc95ee0e",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 5 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-trabajo-portuario-ley-27866",
+      "title": "Ley del Trabajo Portuario",
+      "instrument": "Ley N.° 27866",
+      "location": "ediciones/fundacionales/pe-ley-trabajo-portuario-ley-27866.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120021",
+        "format": "application/pdf",
+        "cover_date": "2018-06-13",
+        "text_cutoff_date": "2018-06-13",
+        "pdf_sha256": "c5b802ae8672d8ebe06561f728bea210d6996cde97115f75061b0098ee11cb3f"
+      },
+      "sha256": "417e48e1af9383dee93bf726b2a262790756b66636f4ec3945b5b93cb927aa51",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 4. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-trabajo-portuario-ds-013-2004-tr",
+      "title": "Texto Único Ordenado del Reglamento de la Ley del Trabajo Portuario",
+      "instrument": "Decreto Supremo N.° 013-2004-TR",
+      "location": "ediciones/fundacionales/pe-reglamento-trabajo-portuario-ds-013-2004-tr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120021",
+        "format": "application/pdf",
+        "cover_date": "2018-06-13",
+        "text_cutoff_date": "2018-06-13",
+        "pdf_sha256": "c5b802ae8672d8ebe06561f728bea210d6996cde97115f75061b0098ee11cb3f"
+      },
+      "sha256": "98a7ccbb8c5918a29d3a59481b57d8aeb5137d7b38e0bc3f2c3e40dd8eb3bbf2",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 10. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-arbitraje-dleg-1071",
+      "title": "Decreto Legislativo que norma el Arbitraje",
+      "instrument": "Decreto Legislativo N.° 1071",
+      "location": "ediciones/fundacionales/pe-ley-arbitraje-dleg-1071.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=40001",
+        "format": "application/pdf",
+        "cover_date": "2024-09-21",
+        "text_cutoff_date": "2024-09-21",
+        "pdf_sha256": "e3858939d6cf88222d85b6a02467da80ba27e60cce56887445ce175387637222"
+      },
+      "sha256": "7abe7b4feb1cbe27c6b34629eca53322d30e5b8eb1fcda2d2500313796568e0c",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 22. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-represion-competencia-desleal-dleg-1044",
+      "title": "Ley de Represión de la Competencia Desleal",
+      "instrument": "Decreto Legislativo N.° 1044",
+      "location": "ediciones/fundacionales/pe-ley-represion-competencia-desleal-dleg-1044.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90014",
+        "format": "application/pdf",
+        "cover_date": "2026-05-08",
+        "text_cutoff_date": "2026-05-08",
+        "pdf_sha256": "923d9313a40e935e06d4debf4155c701529f4f63cb38382eb7bfd82a9ac02611"
+      },
+      "sha256": "6b658b05cacde1be707ce4bf0084c4c409a32279f9f2820779833d74c28fe6e6",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 18. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-barreras-burocraticas-dleg-1256",
+      "title": "Ley de Prevención y Eliminación de Barreras Burocráticas",
+      "instrument": "Decreto Legislativo N.° 1256",
+      "location": "ediciones/fundacionales/pe-ley-barreras-burocraticas-dleg-1256.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90013",
+        "format": "application/pdf",
+        "cover_date": "2026-05-08",
+        "text_cutoff_date": "2026-05-08",
+        "pdf_sha256": "3b9457cb049a3b2f5f1c5027fd8b5d3b0d8e763ad8f654b3255e666f953ffca5"
+      },
+      "sha256": "7171bfce7d1c770661d44fd241515e7cd068270db32a9d1bf798aa1de7bc7ee8",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 15. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-uso-fuerza-ffaa-dleg-1095",
+      "title": "Reglas de Empleo y Uso de la Fuerza por parte de las Fuerzas Armadas en el Territorio Nacional",
+      "instrument": "Decreto Legislativo N.° 1095",
+      "location": "ediciones/fundacionales/pe-ley-uso-fuerza-ffaa-dleg-1095.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100007",
+        "format": "application/pdf",
+        "cover_date": "2026-04-02",
+        "text_cutoff_date": "2026-04-02",
+        "pdf_sha256": "c7f7f89772c00f8e0d2527e0111dfc8ae339dba7a04a53122bd28bc3433deb35"
+      },
+      "sha256": "43d8c1cfc0e94ba46e2e40e6de51693e545ba487f90bd8b5f27d885a369a058e",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 9. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-uso-fuerza-ffaa-ds-003-2020-de",
+      "title": "Reglamento del Decreto Legislativo 1095, Reglas de Empleo y Uso de la Fuerza por parte de las Fuerzas Armadas",
+      "instrument": "Decreto Supremo N.° 003-2020-DE",
+      "location": "ediciones/fundacionales/pe-reglamento-uso-fuerza-ffaa-ds-003-2020-de.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100007",
+        "format": "application/pdf",
+        "cover_date": "2026-04-02",
+        "text_cutoff_date": "2026-04-02",
+        "pdf_sha256": "c7f7f89772c00f8e0d2527e0111dfc8ae339dba7a04a53122bd28bc3433deb35"
+      },
+      "sha256": "f487572033448a2f260bdc3890364f67b83d6536a20abf044baa454475869f51",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 10 25. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-uso-fuerza-pnp-dleg-1186",
+      "title": "Decreto Legislativo que regula el Uso de la Fuerza por parte de la Policía Nacional del Perú",
+      "instrument": "Decreto Legislativo N.° 1186",
+      "location": "ediciones/fundacionales/pe-ley-uso-fuerza-pnp-dleg-1186.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=10002",
+        "format": "application/pdf",
+        "cover_date": "2025-12-31",
+        "text_cutoff_date": "2025-12-31",
+        "pdf_sha256": "e2c74b150c49ec5a9da4b9e3fdaab2525ec057617b7cbf155bafeb0f4be2d80e"
+      },
+      "sha256": "07863588851efe2792158cd01c1d1e757b5e704621d924f56bdde194ac3c3c6a",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 5. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-uso-fuerza-pnp-ds-012-2016-in",
+      "title": "Reglamento del Decreto Legislativo que regula el Uso de la Fuerza por parte de la Policía Nacional del Perú",
+      "instrument": "Decreto Supremo N.° 012-2016-IN",
+      "location": "ediciones/fundacionales/pe-reglamento-uso-fuerza-pnp-ds-012-2016-in.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=10002",
+        "format": "application/pdf",
+        "cover_date": "2025-12-31",
+        "text_cutoff_date": "2025-12-31",
+        "pdf_sha256": "e2c74b150c49ec5a9da4b9e3fdaab2525ec057617b7cbf155bafeb0f4be2d80e"
+      },
+      "sha256": "8c6bb6eddc957569387d4cd8ccc36f85765ed01414e69d985db7347b1277e909",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 6 12. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-justicia-paz-ley-29824",
+      "title": "Ley de Justicia de Paz",
+      "instrument": "Ley N.° 29824",
+      "location": "ediciones/fundacionales/pe-ley-justicia-paz-ley-29824.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120014",
+        "format": "application/pdf",
+        "cover_date": "2018-10-25",
+        "text_cutoff_date": "2018-10-25",
+        "pdf_sha256": "5a877d18d255eaf1688e82ac6f6c766902047d506c84365a2d015cb9e80a9908"
+      },
+      "sha256": "67c45d614c0b10494ae43318cb8bca8974376fa24fd8c8f1c245c21551c9bbad",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 14. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-justicia-paz-ds-007-2013-jus",
+      "title": "Reglamento de la Ley de Justicia de Paz",
+      "instrument": "Decreto Supremo N.° 007-2013-JUS",
+      "location": "ediciones/fundacionales/pe-reglamento-justicia-paz-ds-007-2013-jus.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120014",
+        "format": "application/pdf",
+        "cover_date": "2018-10-25",
+        "text_cutoff_date": "2018-10-25",
+        "pdf_sha256": "5a877d18d255eaf1688e82ac6f6c766902047d506c84365a2d015cb9e80a9908"
+      },
+      "sha256": "c8e004b51679e0ae3e39461edc5a359ef13653aa5f183a19bb7d70a33d73b846",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 15 25. Retains amendment notes."
+    },
+    {
+      "id": "pe-nueva-ley-procesal-trabajo-ley-29497",
+      "title": "Nueva Ley Procesal del Trabajo",
+      "instrument": "Ley N.° 29497",
+      "location": "ediciones/fundacionales/pe-nueva-ley-procesal-trabajo-ley-29497.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=48",
+        "format": "application/pdf",
+        "cover_date": "2026-01-24",
+        "text_cutoff_date": "2026-01-24",
+        "pdf_sha256": "88c2169df83edee21e5c28198bc9ef4364b0422c4663a93da3715823eb4fc314"
+      },
+      "sha256": "5e97fff78ca9c7a0dfe4780b0f6b674723c18e7a2e80eb4ac667781ee1e7ab84",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 18. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-proteccion-consumidor-servicios-financieros-ley-28587",
+      "title": "Ley Complementaria a la Ley de Protección al Consumidor en Materia de Servicios Financieros",
+      "instrument": "Ley N.° 28587",
+      "location": "ediciones/fundacionales/pe-ley-proteccion-consumidor-servicios-financieros-ley-28587.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=18",
+        "format": "application/pdf",
+        "cover_date": "2025-05-10",
+        "text_cutoff_date": "2025-05-10",
+        "pdf_sha256": "3867fb42cd2de3e46854425d3161ec9d47a9f96351448bd49f1743e24ddeacb3"
+      },
+      "sha256": "2ee9f1f7fe49ed1c899d74e918a60bb09571035c5975500cdc2c2359690d5054",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 4 --sin-pie. Retains amendment notes."
     }
   ]
 }

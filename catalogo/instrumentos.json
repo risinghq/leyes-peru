@@ -4441,5 +4441,574 @@
     },
     "edicion": true,
     "aviso": "Falta el anexo, un glosario de términos."
+  },
+  "pe-ley-consulta-previa-ley-29785": {
+    "titulo": "Ley del Derecho a la Consulta Previa a los Pueblos Indígenas u Originarios",
+    "estado": "verificado",
+    "inventario": "120036",
+    "desde": "2011-12-06",
+    "articulos": 20,
+    "capturas": [
+      {
+        "id": "H1039114",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-consulta-previa-ley-29785",
+      "fecha": "2022-01-15",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^Comun[íi][qc][\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-reglamento-consulta-previa-ds-001-2012-mc": {
+    "titulo": "Reglamento de la Ley del Derecho a la Consulta Previa",
+    "estado": "verificado",
+    "inventario": "120036",
+    "desde": "2012-04-03",
+    "articulos": 30,
+    "capturas": [
+      {
+        "id": "H1052522",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-consulta-previa-ds-001-2012-mc",
+      "fecha": "2022-01-15",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)"]
+    },
+    "edicion": true
+  },
+  "pe-ley-igualdad-oportunidades-ley-32535": {
+    "titulo": "Ley de Igualdad de Oportunidades entre Mujeres y Hombres",
+    "estado": "verificado",
+    "inventario": "120033",
+    "desde": "2025-12-25",
+    "articulos": 12,
+    "capturas": [
+      {
+        "id": "H1425519",
+        "inicio": "Artículo 1. Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-igualdad-oportunidades-ley-32535",
+      "fecha": "2025-12-25",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^Artículo 1\\. Objeto)", "^Comun[íi][qc][\\s\\S]*\\Z"]
+    },
+    "edicion": true,
+    "comienzos": [
+      {
+        "desde": "2026-07-06",
+        "unidades": ["11"],
+        "parrafo": "b) La Presidencia del Consejo de Ministros",
+        "clausula": "El literal b) del artículo 11 de la presente ley entra en vigor a partir del día siguiente de la publicación en el diario oficial El Peruano de los resultados de las Elecciones Generales 2026 que proclame el Jurado Nacional de Elecciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/Boletin_de_Normas_Legales/2026/NL20260705.pdf",
+        "criterio": "La Resolución 1625-2026-JNE, publicada el 5 de julio de 2026, proclama los resultados."
+      }
+    ]
+  },
+  "pe-ley-lectura-libro-ley-31053": {
+    "titulo": "Ley que reconoce y fomenta el derecho a la lectura y promueve el libro",
+    "estado": "verificado",
+    "inventario": "120042",
+    "desde": "2020-10-16",
+    "articulos": 31,
+    "capturas": [
+      {
+        "id": "H1268412",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-lectura-libro-ley-31053",
+      "fecha": "2026-02-15",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^DISPOSICIONES GENERALES\\s+Artículo 1\\. Finalidad)", "^Comun[íi][qc][\\s\\S]*\\Z"]
+    },
+    "edicion": true,
+    "aviso": "Falta el anexo, un glosario de términos. Los beneficios tributarios de los artículos 29 y 30 duraban tres años y vencieron en octubre de 2023; la Ley 31893, que no está archivada, fija los posteriores."
+  },
+  "pe-reglamento-lectura-libro-ds-018-2021-mc": {
+    "titulo": "Reglamento de la Ley que reconoce y fomenta el derecho a la lectura y promueve el libro",
+    "estado": "verificado",
+    "inventario": "120042",
+    "desde": "2021-07-27",
+    "articulos": 21,
+    "capturas": [
+      {
+        "id": "H1288765",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-lectura-libro-ds-018-2021-mc",
+      "fecha": "2026-02-15",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)"]
+    },
+    "edicion": true
+  },
+  "pe-ley-rondas-campesinas-ley-27908": {
+    "titulo": "Ley de Rondas Campesinas",
+    "estado": "verificado",
+    "inventario": "60001",
+    "desde": "2003-01-08",
+    "articulos": 9,
+    "capturas": [
+      {
+        "id": "H838562",
+        "inicio": "Artículo 1.- Personalidad jurídica",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-rondas-campesinas-ley-27908",
+      "fecha": "2008-08-11",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^Artículo 1\\.- Personalidad)", "^Comun[íi][qc][\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-reglamento-rondas-campesinas-ds-025-2003-jus": {
+    "titulo": "Reglamento de la Ley de Rondas Campesinas",
+    "estado": "verificado",
+    "inventario": "60001",
+    "desde": "2003-12-31",
+    "articulos": 23,
+    "capturas": [
+      {
+        "id": "H856661",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-rondas-campesinas-ds-025-2003-jus",
+      "fecha": "2008-08-11",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)"]
+    },
+    "edicion": true
+  },
+  "pe-ley-competencia-notarial-ley-26662": {
+    "titulo": "Ley de Competencia Notarial en Asuntos No Contenciosos",
+    "estado": "verificado",
+    "inventario": "120008",
+    "desde": "1996-11-21",
+    "articulos": 57,
+    "capturas": [
+      {
+        "id": "H772236",
+        "inicio": "TITULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-competencia-notarial-ley-26662",
+      "fecha": "2025-06-08",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^Comun[íi][qc][\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-ley-nacionalidad-ley-26574": {
+    "titulo": "Ley de Nacionalidad",
+    "estado": "verificado",
+    "inventario": "62",
+    "desde": "1996-01-12",
+    "articulos": 11,
+    "capturas": [
+      {
+        "id": "H769742",
+        "inicio": "Artículo 1.- La presente Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-nacionalidad-ley-26574",
+      "fecha": "2024-05-27",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^Artículo 1\\.- La presente Ley)", "^Comun[íi][qc][\\s\\S]*\\Z"]
+    },
+    "edicion": true,
+    "aviso": "La Ley 32421, publicada el 15 de agosto de 2025, derogará esta ley el día siguiente de la publicación de su reglamento, que aún no se publica."
+  },
+  "pe-reglamento-nacionalidad-ds-004-97-in": {
+    "titulo": "Reglamento de la Ley de Nacionalidad",
+    "estado": "verificado",
+    "inventario": "62",
+    "desde": "1997-05-29",
+    "articulos": 36,
+    "capturas": [
+      {
+        "id": "H774897",
+        "inicio": "TITULO I",
+        "ocurrencia": 2
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-nacionalidad-ds-004-97-in",
+      "fecha": "2024-05-27",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^GENERALIDADES\\s+Artículo 1\\.- El presente Reglamento)"]
+    },
+    "edicion": true
+  },
+  "pe-ley-cementerios-ley-26298": {
+    "titulo": "Ley de Cementerios y Servicios Funerarios",
+    "estado": "verificado",
+    "inventario": "90",
+    "desde": "1994-11-11",
+    "articulos": 29,
+    "capturas": [
+      {
+        "id": "H762511",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-cementerios-ley-26298",
+      "fecha": "2023-10-01",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^Comun[íi][qc][\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-reglamento-cementerios-ds-03-94-sa": {
+    "titulo": "Reglamento de la Ley de Cementerios y Servicios Funerarios",
+    "estado": "verificado",
+    "inventario": "90",
+    "desde": "1994-11-11",
+    "articulos": 70,
+    "capturas": [
+      {
+        "id": "H764837",
+        "inicio": "TITULO I",
+        "ocurrencia": 1,
+        "fin": "“ANEXO"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-cementerios-ds-03-94-sa",
+      "fecha": "2023-10-01",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^\\W*(ANEXO\\W*\\n\\s*)?GLOSARIO DE TÉRMINOS[\\s\\S]*\\Z"]
+    },
+    "edicion": true,
+    "aviso": "Falta el anexo, un glosario de términos que incorporó el Decreto Supremo 031-2021-SA."
+  },
+  "pe-ley-participacion-control-ciudadanos-ley-26300": {
+    "titulo": "Ley de los Derechos de Participación y Control Ciudadanos",
+    "estado": "verificado",
+    "inventario": "66",
+    "desde": "1994-05-04",
+    "articulos": 48,
+    "capturas": [
+      {
+        "id": "H762866",
+        "inicio": "TITULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al Presidente"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-participacion-control-ciudadanos-ley-26300",
+      "fecha": "2022-01-31",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^Comun[íi][qc][\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-ley-trabajo-portuario-ley-27866": {
+    "titulo": "Ley del Trabajo Portuario",
+    "estado": "verificado",
+    "inventario": "120021",
+    "desde": "2002-11-17",
+    "articulos": 20,
+    "capturas": [
+      {
+        "id": "H835646",
+        "inicio": "Título I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-trabajo-portuario-ley-27866",
+      "fecha": "2018-06-14",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^Comun[íi][qc][\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-reglamento-trabajo-portuario-ds-013-2004-tr": {
+    "titulo": "Texto Único Ordenado del Reglamento de la Ley del Trabajo Portuario",
+    "estado": "verificado",
+    "inventario": "120021",
+    "desde": "2004-10-28",
+    "articulos": 33,
+    "capturas": [
+      {
+        "id": "H877224",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-trabajo-portuario-ds-013-2004-tr",
+      "fecha": "2018-06-14",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)"]
+    },
+    "edicion": true
+  },
+  "pe-ley-arbitraje-dleg-1071": {
+    "titulo": "Decreto Legislativo que norma el Arbitraje",
+    "estado": "verificado",
+    "inventario": "40001",
+    "desde": "2008-09-01",
+    "articulos": 78,
+    "capturas": [
+      {
+        "id": "H967713",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-arbitraje-dleg-1071",
+      "fecha": "2024-09-22",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^POR TANTO:[\\s\\S]*\\Z"]
+    },
+    "edicion": true,
+    "citados": ["H967713:1501", "H967713:1532"],
+    "comienzos": [
+      {
+        "desde": "2008-06-29",
+        "unidades": ["finales-segunda"],
+        "clausula": "salvo lo dispuesto en la Segunda Disposición Final, la que entrará en vigencia al día siguiente de la publicación de la presente norma",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01071.pdf"
+      }
+    ]
+  },
+  "pe-ley-represion-competencia-desleal-dleg-1044": {
+    "titulo": "Ley de Represión de la Competencia Desleal",
+    "estado": "verificado",
+    "inventario": "90014",
+    "desde": "2008-07-26",
+    "articulos": 59,
+    "capturas": [
+      {
+        "id": "H967537",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-represion-competencia-desleal-dleg-1044",
+      "fecha": "2026-05-09",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^POR TANTO:[\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-ley-barreras-burocraticas-dleg-1256": {
+    "titulo": "Ley de Prevención y Eliminación de Barreras Burocráticas",
+    "estado": "verificado",
+    "inventario": "90013",
+    "desde": "2016-12-09",
+    "articulos": 52,
+    "capturas": [
+      {
+        "id": "H1169388",
+        "inicio": "TITULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-barreras-burocraticas-dleg-1256",
+      "fecha": "2026-05-09",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^POR TANTO:[\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-ley-uso-fuerza-ffaa-dleg-1095": {
+    "titulo": "Reglas de Empleo y Uso de la Fuerza por parte de las Fuerzas Armadas en el Territorio Nacional",
+    "estado": "verificado",
+    "inventario": "100007",
+    "desde": "2010-09-02",
+    "articulos": 31,
+    "capturas": [
+      {
+        "id": "H1014959",
+        "inicio": "TÍTULO PRELIMINAR",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-uso-fuerza-ffaa-dleg-1095",
+      "fecha": "2026-04-03",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)", "^POR TANTO:[\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-reglamento-uso-fuerza-ffaa-ds-003-2020-de": {
+    "titulo": "Reglamento del Decreto Legislativo 1095, Reglas de Empleo y Uso de la Fuerza por parte de las Fuerzas Armadas",
+    "estado": "verificado",
+    "inventario": "100007",
+    "desde": "2020-03-16",
+    "articulos": 47,
+    "capturas": [
+      {
+        "id": "H1257070",
+        "inicio": "Título Preliminar",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-uso-fuerza-ffaa-ds-003-2020-de",
+      "fecha": "2026-04-03",
+      "cabeceras": ["\\A[\\s\\S]*^(?=TÍTULO PRELIMINAR$)"]
+    },
+    "edicion": true
+  },
+  "pe-ley-uso-fuerza-pnp-dleg-1186": {
+    "titulo": "Decreto Legislativo que regula el Uso de la Fuerza por parte de la Policía Nacional del Perú",
+    "estado": "verificado",
+    "inventario": "10002",
+    "desde": "2015-08-17",
+    "articulos": 11,
+    "capturas": [
+      {
+        "id": "H1134390",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-uso-fuerza-pnp-dleg-1186",
+      "fecha": "2026-01-01",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^POR TANTO:[\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-reglamento-uso-fuerza-pnp-ds-012-2016-in": {
+    "titulo": "Reglamento del Decreto Legislativo que regula el Uso de la Fuerza por parte de la Policía Nacional del Perú",
+    "estado": "verificado",
+    "inventario": "10002",
+    "desde": "2016-07-28",
+    "articulos": 15,
+    "capturas": [
+      {
+        "id": "H1159083",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-uso-fuerza-pnp-ds-012-2016-in",
+      "fecha": "2026-01-01",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)"]
+    },
+    "edicion": true
+  },
+  "pe-ley-justicia-paz-ley-29824": {
+    "titulo": "Ley de Justicia de Paz",
+    "estado": "verificado",
+    "inventario": "120014",
+    "desde": "2012-04-03",
+    "articulos": 64,
+    "capturas": [
+      {
+        "id": "H1046519",
+        "inicio": "TÍTULO PRELIMINAR",
+        "ocurrencia": 1,
+        "fin": "ANEXO DE DEFINICIONES"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-justicia-paz-ley-29824",
+      "fecha": "2018-10-26",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)", "^ANEXO DE DEFINICIONES[\\s\\S]*\\Z"]
+    },
+    "edicion": true,
+    "aviso": "Falta el anexo de definiciones."
+  },
+  "pe-reglamento-justicia-paz-ds-007-2013-jus": {
+    "titulo": "Reglamento de la Ley de Justicia de Paz",
+    "estado": "verificado",
+    "inventario": "120014",
+    "desde": "2013-06-27",
+    "articulos": 75,
+    "capturas": [
+      {
+        "id": "H1081384",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-justicia-paz-ds-007-2013-jus",
+      "fecha": "2018-10-26",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)"]
+    },
+    "edicion": true
+  },
+  "pe-nueva-ley-procesal-trabajo-ley-29497": {
+    "titulo": "Nueva Ley Procesal del Trabajo",
+    "estado": "verificado",
+    "inventario": "48",
+    "desde": "2010-07-15",
+    "articulos": 68,
+    "capturas": [
+      {
+        "id": "H1001319",
+        "inicio": "TÍTULO PRELIMINAR",
+        "ocurrencia": 1,
+        "fin": "Comunícase al señor"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-nueva-ley-procesal-trabajo-ley-29497",
+      "fecha": "2026-01-25",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)", "(?<=”) Numeral\\s+modificado por el artículo 1\\s+de la Ley N° 32155,\\s+publicada el 7 de noviembre de 2024\\.","^Comun[íi][qc][\\s\\S]*\\Z"]
+    },
+    "edicion": true,
+    "comienzos": [
+      {
+        "desde": "2010-01-16",
+        "unidades": ["transitorias-primera", "transitorias-segunda", "transitorias-tercera", "transitorias-cuarta", "transitorias-quinta", "transitorias-sexta", "transitorias-setima", "transitorias-octava"],
+        "clausula": "a excepción de lo dispuesto en las Disposiciones Transitorias, que entran en vigencia al día siguiente de su publicación",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29497.pdf"
+      }
+    ]
+  },
+  "pe-ley-proteccion-consumidor-servicios-financieros-ley-28587": {
+    "titulo": "Ley Complementaria a la Ley de Protección al Consumidor en Materia de Servicios Financieros",
+    "estado": "verificado",
+    "inventario": "18",
+    "desde": "2005-08-20",
+    "articulos": 14,
+    "capturas": [
+      {
+        "id": "H896572",
+        "inicio": "Artículo 1.- Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-proteccion-consumidor-servicios-financieros-ley-28587",
+      "fecha": "2025-05-11",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto)", "^Comun[íi][qc][\\s\\S]*\\Z"]
+    },
+    "edicion": true
   }
 }
