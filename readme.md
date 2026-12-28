@@ -17,16 +17,16 @@ The archive needs Python 3.12 and no other package.
 The 1993 Constitution is verified from its first day in force. It includes the
 36 reforms that Congress indexes, the bills behind them and their votes.
 
-Ten codes and the TUO of Ley 27444 are verified: their current text was compared
-with an official edition, and each difference has a recorded reason. A query
-says when no source gives the date of a change. For the Criminal Procedure Code
-and the code on the criminal responsibility of adolescents, it also says whether
-the code already applied in a judicial district.
+Ten codes, the TUO of Ley 27444, nine organic laws of the State and the rules of
+Congress and its two chambers are verified: their current text was compared with
+an official edition, and each difference has a recorded reason. A query says
+when no source gives the date of a change. For the Criminal Procedure Code and
+the code on the criminal responsibility of adolescents, it also says whether the
+code already applied in a judicial district.
 
-Every law of Congress that changed these texts since 2001 leads to its bill.
-Most votes on the laws that changed the Civil, Penal and Criminal Procedure
-Codes and the TUO since then have the vote of each member. The votes on the
-other seven codes are still to be read.
+Every law of Congress that changed these texts since 2001 leads to its bill, and
+almost every vote on them has the vote of each member. The archive gives a
+reason for each vote without names.
 
 ```sh
 python -m leyes cobertura

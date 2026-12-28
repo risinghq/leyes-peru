@@ -5,7 +5,7 @@ official source, and every amendment by Congress leads to its bill and its
 votes. A milestone closes when its measure reaches its denominator. An example
 never closes one.
 
-The figures here are from 26 December 2026. These commands print the current
+The figures here are from 28 December 2026. These commands print the current
 ones:
 
 ```sh
@@ -30,12 +30,16 @@ python -m leyes check
 | 3. Four laws, procedure    | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure    | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 8 of 12        | Open   |
-| 5. National inventory      | Laws verified                                            | 12 of 157      | Open   |
+| 5. National inventory      | Laws verified                                            | 22 of 157      | Open   |
 | 5. National inventory      | Laws with dated text                                     | 22 of 157      | Open   |
 | 5. First wave, text        | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text        | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure   | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
 | 5. First wave, procedure   | Other amending laws with a tally, or a reason            | 97 of 97       | Closed |
+| 5. Second wave, text       | Texts verified                                           | 12 of 12       | Closed |
+| 5. Second wave, text       | Provisions without a known date of commencement          | 1 open         | Open   |
+| 5. Second wave, procedure  | Other amending laws with a bill and a dated approval     | 163 of 166     | Open   |
+| 5. Second wave, procedure  | Approvals with a tally, or a reason for the lack         | 163 of 163     | Closed |
 
 ## Milestone 1: text of the Constitution
 
@@ -309,6 +313,7 @@ They give the number, date, author and subject of a bill, and seldom its
 outcome. For 1993 to 1995 the Diario names the bill in each debate, and no index
 was found.
 [Senate, 1985-1990](https://www3.congreso.gob.pe/Docs/Archivo/files/proyectos_ley_senado_1985-1990.pdf),
+[Chamber of Deputies, 1985-1990](https://www3.congreso.gob.pe/Docs/Archivo/files/c%C3%A1mara_de_diputados_1985-1990.pdf),
 [Senate, 1990-1992](https://www3.congreso.gob.pe/Docs/Archivo/files/senado_90-92.pdf),
 [Chamber of Deputies, 1990-1992](https://www3.congreso.gob.pe/Docs/Archivo/files/copia_de_diputados_90-92.pdf).
 
@@ -342,16 +347,17 @@ The seven texts are `verificado` under the conditions of milestone 3.
 | Code                                | Articles   | Without a date | Paragraphs that match the reference edition |
 | ----------------------------------- | ---------- | -------------- | ------------------------------------------- |
 | Procesal Constitucional             | 124 of 124 | 0              | 493 of 493                                  |
-| Procesal Civil                      | 840 of 840 | 0              | 2,311 of 2,333                              |
+| Procesal Civil                      | 840 of 840 | 0              | 2,312 of 2,333                              |
 | Tributario                          | 194 of 194 | 1              | 1,985 of 1,998                              |
-| Niños y Adolescentes                | 252 of 252 | 0              | 545 of 545                                  |
+| Niños y Adolescentes                | 252 of 252 | 0              | 544 of 544                                  |
 | Ejecución Penal                     | 148 of 148 | 9              | 591 of 608                                  |
 | Responsabilidad de Adolescentes     | 183 of 183 | 2              | 994 of 997                                  |
 | Protección y Defensa del Consumidor | 160 of 160 | 0              | 822 of 822                                  |
 
 Of the 97 laws that amend only these codes, 83 have a tally. For the other 14
 the record of the session prints no count, and `detalle` says so. 70 laws have
-at least one list of names, in 163 lists.
+at least one list of names, in 163 lists. Two tallies since 2001 have no list,
+and `sin_lista` gives the reason.
 
 What is missing:
 
@@ -386,10 +392,41 @@ corrects it from the gazette:
 
 ### Second wave: the organic laws of the State
 
-Twelve texts entered the archive as `en revisión`: nine organic laws, and the
-rules of the Congress and of each chamber, which El Peruano prints as one row.
-All their articles are present. Their annotations, the differences with the
-reference edition and the bills of their amending laws are still open.
+The twelve texts are `verificado` under the conditions of milestone 3: nine
+organic laws, and the rules of the Congress and of each chamber, which El
+Peruano prints as one row.
+
+| Text                             | Articles   | Without a date | Paragraphs that match the reference edition |
+| -------------------------------- | ---------- | -------------- | ------------------------------------------- |
+| Poder Ejecutivo                  | 48 of 48   | 0              | 376 of 376                                  |
+| Poder Judicial                   | 304 of 304 | 0              | 1,044 of 1,049                              |
+| Ministerio Público               | 107 of 107 | 0              | 312 of 315                                  |
+| Elecciones                       | 394 of 394 | 0              | 1,082 of 1,084                              |
+| Jurado Nacional de Elecciones    | 43 of 43   | 0              | 177 of 177                                  |
+| Municipalidades                  | 166 of 166 | 0              | 988 of 988                                  |
+| Gobiernos Regionales             | 92 of 92   | 0              | 602 of 610                                  |
+| Defensoría del Pueblo            | 34 of 34   | 0              | 94 of 94                                    |
+| Contraloría                      | 60 of 60   | 1              | 380 of 389                                  |
+| Rules of the Congress            | 153 of 153 | 0              | 611 of 612                                  |
+| Rules of the Chamber of Deputies | 197 of 197 | 0              | 743 of 743                                  |
+| Rules of the Senate              | 204 of 204 | 0              | 793 of 793                                  |
+
+No law amends the three sets of rules yet. The organic laws have 166 amending
+laws that no earlier law of this plan shares. Of these, 163 have a bill and a
+dated approval, and 156 a tally. 122 have at least one list of names, in 271
+lists. Every tally since 2001 has its list.
+
+What is missing:
+
+- **Bills.** Three laws have a recorded gap: 23506, 25037 and 26270. `brecha` in
+  the catalog names the sources that were searched.
+- **Tallies.** For seven laws of 1995 to 1998 the record of the session prints
+  no count, and `detalle` says so: 26535, 26567, 26624, 26636, 26640, 26819
+  and 26966.
+- **Contraloría.** Ley 30742 repeals the second paragraph of article 17 when the
+  control office of each entity joins the Contraloría. No single date exists, so
+  the paragraph stays `sin fecha`.
+  [Ley 30742](https://www.leyes.congreso.gob.pe/Documentos/Leyes/30742.pdf).
 
 Two first days in force needed a decision:
 
