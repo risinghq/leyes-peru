@@ -125,7 +125,9 @@ PLAZO_DE_VIGENCIA = re.compile(
 )
 PLAZO_EN_MESES = re.compile(r"en\s+vig(?:encia|or)\s+a\s+los\s+[a-z]+\s+\((\d+)\)\s+meses\s+de\s+publicada\b", re.IGNORECASE)
 PLAZOS = {"quince": 15, "treinta": 30, "sesenta": 60, "noventa": 90}
-VIGENCIA_ORDINARIA = re.compile(r"d[íi]a\s+siguiente\s+(?:de|a)\s+su\s+publicaci[óo]n", re.IGNORECASE)
+CONSTITUCION_DE_1979 = date(1980, 7, 28)
+CONSTITUCION_DE_1993 = date(1993, 12, 31)
+AL_DIA_SIGUIENTE = re.compile(r"d[íi]a\s+siguiente\s+(?:de|a)\s+su\s+publicaci[óo]n", re.IGNORECASE)
 MENCION_DE_VIGENCIA = re.compile(r"\bentr(?:a|ó|ará|an|aron|arán|en)\s+en\s+vig(?:encia|or)\b|\ben\s+vigencia\s+desde\b", re.IGNORECASE)
 VIGENCIA_POR_DECRETO = re.compile(
     r"\bvigencia (?:a partir del día siguiente de la publicación del decreto supremo que"
@@ -241,7 +243,9 @@ def vigencia_anunciada(texto, publicacion):
         return (publicacion + timedelta(days=dias)).isoformat()
 
     plazo = PLAZO_EN_MESES.search(texto)
-    return sumar_meses(publicacion, int(plazo[1])).isoformat() if plazo else None
+    if plazo:
+        return sumar_meses(publicacion, int(plazo[1])).isoformat()
+    return (publicacion + timedelta(days=1)).isoformat() if AL_DIA_SIGUIENTE.search(texto) else None
 
 
 def sumar_meses(dia, meses):
@@ -251,13 +255,16 @@ def sumar_meses(dia, meses):
     return date(anio, mes, min(dia.day, monthrange(anio, mes)[1]))
 
 
-def vigencia_ordinaria(publicacion):
-    return (publicacion + timedelta(days=1)).isoformat()
+def vigencia_ordinaria(clave, publicacion):
+    """El día en que rige un acto sin cláusula propia, según la Constitución de su publicación."""
+    es_ley = clave.startswith(("ley-", "decreto-legislativo-", "decreto-ley-"))
+    dias = 16 if es_ley and CONSTITUCION_DE_1979 <= publicacion < CONSTITUCION_DE_1993 else 1
+    return (publicacion + timedelta(days=dias)).isoformat()
 
 
 def acto_registrado(clave, publicacion, desde=None):
     dia = date.fromisoformat(publicacion)
-    return Acto(clave, dia, desde or vigencia_ordinaria(dia))
+    return Acto(clave, dia, desde or vigencia_ordinaria(clave, dia))
 
 
 def leer_acto(texto, vigencias):
@@ -269,8 +276,8 @@ def leer_acto(texto, vigencias):
         return None
     clave = identificar_acto(*actos[-1])
     desde = vigencias.get(clave) or vigencia_anunciada(texto, publicacion)
-    fechado = desde is not None or VIGENCIA_ORDINARIA.search(texto) or not MENCION_DE_VIGENCIA.search(texto)
-    return Acto(clave, publicacion, desde or vigencia_ordinaria(publicacion), bool(fechado))
+    fechado = desde is not None or not MENCION_DE_VIGENCIA.search(texto)
+    return Acto(clave, publicacion, desde or vigencia_ordinaria(clave, publicacion), fechado)
 
 
 def numero_de_articulo(texto):

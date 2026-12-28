@@ -58,8 +58,15 @@ none, so the archive leaves those headings out.
 ## Commencement
 
 A law takes effect the day after publication unless it says otherwise (article
-109 of the Constitution). A ruling of the Constitutional Court that strikes down
-a law takes effect the day after publication (article 204).
+109 of the Constitution). From July 28, 1980 to December 30, 1993 the ordinary
+term was sixteen days: article 195 of the
+[1979 Constitution](https://www.leyes.congreso.gob.pe/Documentos/constituciones_ordenado/CONSTIT_1979/Cons1979_TEXTO_CORREGIDO.pdf)
+set "el décimo sexto día ulterior a su publicación". The archive applies it to
+laws, legislative decrees and decree-laws of those years. By that rule the Penal
+Code, published on April 8, 1991 without a clause of its own, begins on
+April 24. Decrees and resolutions take effect the next day. A ruling of the
+Constitutional Court that strikes down a law takes effect the day after
+publication (article 204).
 
 An act with another date has a `vigencia` entry in
 [`catalogo/actos.json`](../catalogo/actos.json). It holds the date, the clause

@@ -465,6 +465,19 @@ class CodigosTest(unittest.TestCase):
                 self.assertEqual(resultado.returncode, 0, resultado.stderr)
                 self.assertIn(entrada, resultado.stdout)
 
+    def test_la_constitucion_de_1979_da_dieciseis_dias_a_la_ley_sin_clausula(self):
+        for norma, articulo, entrada in [
+            ("pe-codigo-penal-dl-635", "1", "1991-04-24\tpe-codigo-penal-dl-635"),
+            ("pe-codigo-penal-dl-635", "195", "1992-03-13\tley-25404"),
+            ("pe-codigo-penal-dl-635", "20", "1992-06-21\tdecreto-ley-25564"),
+            ("pe-codigo-civil-dl-295", "1599", "1991-12-13\tdecreto-legislativo-757"),
+            ("pe-codigo-civil-dl-295", "2", "1993-04-23\tresolucion-ministerial-010-93-jus"),
+        ]:
+            with self.subTest(norma=norma, articulo=articulo):
+                resultado = consulta("historial", articulo, "--norma", norma)
+                self.assertEqual(resultado.returncode, 0, resultado.stderr)
+                self.assertIn(entrada, resultado.stdout)
+
     def test_la_consulta_advierte_las_anotaciones_sin_resolver(self):
         resultado = consulta("ver", "52", "--norma", "pe-codigo-penal-dl-635")
 
