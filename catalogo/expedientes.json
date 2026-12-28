@@ -32,6 +32,23 @@
       }
     ]
   },
+  "ley-25224": {
+    "brecha": {
+      "detalle": "El índice del Senado del Archivo del Congreso identifica el Proyecto 3028, presentado el 14/05/1990 por Alfredo Santa María Calderón, para modificar el inciso c) del artículo 54 del Decreto Legislativo 276. Esa es la materia de la Ley 25224, que el Congreso comunicó el 01/06/1990, pero el índice no dice si el proyecto fue aprobado ni si originó esa ley. El vínculo legislativo queda sin confirmar.",
+      "fuentes": [
+        "https://www3.congreso.gob.pe/Docs/Archivo/files/proyectos_ley_senado_1985-1990.pdf#page=152",
+        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25224.pdf"
+      ]
+    },
+    "seguimientos": [
+      {
+        "fecha": "1990-06-03",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 25224",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25224.pdf"
+      }
+    ]
+  },
   "ley-25291": {
     "brecha": {
       "detalle": "El índice del Archivo del Congreso identifica el Proyecto del Senado 263, presentado el 30/10/1985 por Gastón Acurio Velarde, para modificar los artículos 1776 y 1781 del Código Civil. Esos artículos coinciden con la materia de la Ley 25291, pero el índice no documenta que el proyecto fuera aprobado ni que originara esa ley. El vínculo legislativo queda sin confirmar.",
@@ -519,6 +536,25 @@
         "estado": "APROBADO EN EL PLENO",
         "detalle": "El Pleno aprobó la nueva fórmula sustitutoria de la Comisión de Justicia, que saca del Código Penal el contrabando y la defraudación de rentas de aduanas y los regula en una ley especial. El Diario de los Debates no imprime cifras.",
         "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/3D1ADB4EE930D6CD05257816005A64C1/$FILE/SLO-1994-5A.pdf#page=48"
+      }
+    ]
+  },
+  "ley-26488": {
+    "proyecto": "02132/1994-CCD",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/7CD127A270BB85F505257816005A64C5/$FILE/SLO-1994-7A.pdf#page=59",
+    "seguimientos": [
+      {
+        "fecha": "1995-06-21",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26488",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26488.pdf"
+      },
+      {
+        "fecha": "1995-05-31",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto sustitutorio de la Comisión de Trabajo y Seguridad Social, con la adición que aceptó su presidente. El Diario de los Debates no da el resultado de la votación.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/7CD127A270BB85F505257816005A64C5/$FILE/SLO-1994-7A.pdf#page=59"
       }
     ]
   },
@@ -2009,6 +2045,32 @@
       }
     ]
   },
+  "ley-27022": {
+    "proyecto": "03666/1997-CR",
+    "acumulados": [
+      "03877/1998-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03666",
+    "seguimientos": [
+      {
+        "fecha": "1998-12-10",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 58 votos a favor, 1 en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/2677b573c8bd6d6c0525805a007a0896/$FILE/AV0366619981210.pdf#page=2",
+        "votos": {
+          "favor": 58,
+          "contra": 1,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "1998-12-23",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27022",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/2334b7a6323663650525805a007b037e/$FILE/L27022.pdf"
+      }
+    ]
+  },
   "ley-27024": {
     "proyecto": "03869/1998-PE",
     "acumulados": [],
@@ -2475,6 +2537,36 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 27184, Ley que modifica el artículo 458 del Código Civil.",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27184.pdf"
+      }
+    ]
+  },
+  "ley-27185": {
+    "proyecto": "03752/1997-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03752",
+    "seguimientos": [
+      {
+        "fecha": "1999-09-09",
+        "estado": "RETORNA A COMISIÓN",
+        "detalle": "El Pleno devolvió los proyectos 3752, 2570 y 3549 a comisión por 99 votos a favor, ninguno en contra y una abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/d8985745b192435e05257ea80050746f/$FILE/AV03752990909.PDF#page=2"
+      },
+      {
+        "fecha": "1999-09-30",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 83 votos a favor, ninguno en contra y una abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/6b1bc11894adb9f705257ea800507584/$FILE/AV03752990930.PDF#page=2",
+        "votos": {
+          "favor": 83,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "1999-10-19",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27185",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/ddfff21245e9e6db05257ea80054c132/$FILE/27185-LEY.PDF"
       }
     ]
   },
@@ -3163,6 +3255,32 @@
       }
     ]
   },
+  "ley-27404": {
+    "proyecto": "00405/2000-CR",
+    "acumulados": [
+      "00571/2000-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2000.nsf/ProyectosExpDigital/00405",
+    "seguimientos": [
+      {
+        "fecha": "2001-01-10",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 60 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/0/c5468e12717f75bd052576cc006a4f62/$FILE/AV0040510012001.pdf#page=2",
+        "votos": {
+          "favor": 60,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2001-01-21",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27404",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/78b391ea4502229005257a99005303bb/$FILE/27404.pdf"
+      }
+    ]
+  },
   "ley-27419": {
     "proyecto": "00468/2000-CR",
     "acumulados": [],
@@ -3608,6 +3726,52 @@
       }
     ]
   },
+  "ley-27626": {
+    "proyecto": "00017/2001-CR",
+    "acumulados": [
+      "00355/2001-CR",
+      "00448/2001-CR",
+      "00500/2001-CR",
+      "00601/2001-CR",
+      "00636/2001-CR",
+      "00665/2001-CR",
+      "00769/2001-CR",
+      "00801/2001-CR",
+      "01462/2001-CR",
+      "02186/2001-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00017",
+    "seguimientos": [
+      {
+        "fecha": "2001-12-13",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto, salvo el artículo 6, por 74 votos a favor, 10 en contra y 15 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/6f1c64bc7d93b80c052575be0076df3d/$FILE/AV00017131201.pdf#page=2",
+        "votos": {
+          "favor": 74,
+          "contra": 10,
+          "abstencion": 15
+        }
+      },
+      {
+        "fecha": "2001-12-13",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el artículo 6, votado aparte, por 90 votos a favor, 8 en contra y 4 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/97db64cb1b60c43e052575be0077015f/$FILE/AV00017131201-.pdf#page=2",
+        "votos": {
+          "favor": 90,
+          "contra": 8,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2002-01-09",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27626",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/bb6238b552e7a135052574ab005e54e7/$FILE/L%2027626.pdf"
+      }
+    ]
+  },
   "ley-27636": {
     "proyecto": "00264/2001-CR",
     "acumulados": [
@@ -3786,6 +3950,43 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 27703",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/036badb13041262c052574ab006bf2af/$FILE/L%2027703.pdf"
+      }
+    ]
+  },
+  "ley-27711": {
+    "proyecto": "01321/2001-PE",
+    "acumulados": [
+      "01237/2001-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/01321",
+    "seguimientos": [
+      {
+        "fecha": "2002-01-15",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 91 votos a favor, ninguno en contra y una abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c1758c0692846456052575a600784a03/$FILE/AV01321150102.pdf#page=2",
+        "votos": {
+          "favor": 91,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2002-04-11",
+        "estado": "APROBADO",
+        "detalle": "Después de la observación del Poder Ejecutivo, el Pleno aprobó como nuevo proyecto un texto con cambios por 63 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/bf1134383801dae2052575a60079583f/$FILE/AV01321110402.pdf#page=2",
+        "votos": {
+          "favor": 63,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2002-04-30",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27711",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/41769a2a546f6c59052574ab006cbcca/$FILE/L27711.pdf"
       }
     ]
   },
@@ -4420,6 +4621,31 @@
       }
     ]
   },
+  "ley-27942": {
+    "proyecto": "00510/2001-CR",
+    "acumulados": [
+      "01149/2001-CR",
+      "02664/2001-CR",
+      "03066/2001-CR",
+      "03959/2002-CR",
+      "04139/2002-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00510",
+    "seguimientos": [
+      {
+        "fecha": "2003-01-31",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el texto a mano alzada, con la abstención del congresista Barrón Cebreros. Ni el decreto de votación ni la transcripción dan el total.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/473ffc2747618a14052574ff0052a282/$FILE/DV00510310103.pdf#page=1"
+      },
+      {
+        "fecha": "2003-02-27",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27942",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/3f27093ca48b8ca7052574ac006784e5/$FILE/L%2027942.pdf"
+      }
+    ]
+  },
   "ley-27961": {
     "proyecto": "06192/2002-PE",
     "acumulados": [
@@ -4966,6 +5192,36 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 28289",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/79a86e902a61011a052574a2005e228b/$FILE/L28289.pdf"
+      }
+    ]
+  },
+  "ley-28292": {
+    "proyecto": "00101/2001-CR",
+    "acumulados": [
+      "04824/2002-CR",
+      "05645/2002-CR",
+      "08992/2003-CR",
+      "10100/2003-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00101",
+    "seguimientos": [
+      {
+        "fecha": "2004-07-08",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el texto por 15 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/088d8c7f1f26d30e052574c0005f8976/$FILE/DV00101080704.pdf#page=1",
+        "sin_lista": "El decreto de votación de la Comisión Permanente solo da el total.",
+        "votos": {
+          "favor": 15,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2004-07-21",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28292",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/416620577f936cf8052574a2005e5ff0/$FILE/L28292.pdf"
       }
     ]
   },
@@ -5750,6 +6006,44 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 28516",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/69955dbdd085e0910525747f007aaf75/$FILE/28516.pdf"
+      }
+    ]
+  },
+  "ley-28518": {
+    "proyecto": "00799/2001-CR",
+    "acumulados": [
+      "04145/2002-CR",
+      "05561/2002-CR",
+      "05576/2002-CR",
+      "06290/2002-CR",
+      "06721/2002-CR",
+      "09092/2003-CR",
+      "09642/2003-CR",
+      "09845/2003-CR",
+      "09872/2003-CR",
+      "10893/2003-PE",
+      "10945/2003-CR",
+      "11851/2004-CR",
+      "11856/2004-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00799",
+    "seguimientos": [
+      {
+        "fecha": "2005-04-28",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 32 votos a favor, ninguno en contra y 25 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c3b7198238020c8405257481004f85f6/$FILE/AV00799280405.pdf#page=2",
+        "votos": {
+          "favor": 32,
+          "contra": 0,
+          "abstencion": 25
+        }
+      },
+      {
+        "fecha": "2005-05-24",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28518",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/8d4a60b2017aaa5905257481004fcb0f/$FILE/28518.pdf"
       }
     ]
   },
@@ -6600,6 +6894,47 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 28774",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/f683ca3d52034d3005257a390073dff7/$FILE/28774.pdf"
+      }
+    ]
+  },
+  "ley-28806": {
+    "proyecto": "10692/2003-CR",
+    "acumulados": [
+      "12565/2004-CR",
+      "12723/2004-CR",
+      "13538/2005-CR",
+      "14135/2005-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/10692",
+    "seguimientos": [
+      {
+        "fecha": "2006-02-09",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el texto por unanimidad, a mano alzada. Ni el decreto de votación ni la transcripción dan el total.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/dcdc30ba1d2daa0b05257487005792e2/$FILE/DV10692.pdf#page=1"
+      },
+      {
+        "fecha": "2006-07-05",
+        "estado": "APROBADA LA INSISTENCIA",
+        "detalle": "El Pleno aprobó la insistencia por 61 votos a favor, 4 en contra y 7 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/7b99e95cae296644052574450001b2e0/$FILE/AV10692050706.pdf#page=2",
+        "votos": {
+          "favor": 61,
+          "contra": 4,
+          "abstencion": 7
+        }
+      },
+      {
+        "fecha": "2006-07-13",
+        "estado": "RECONSIDERACIÓN RECHAZADA EN EL PLENO",
+        "detalle": "El Pleno rechazó la reconsideración que pidió el congresista Rodrich. La primera votación dio 40 votos a favor, 24 en contra y 14 abstenciones; el Pleno la repitió porque varios congresistas no habían votado en el tablero, y la segunda dio 17 votos a favor, 46 en contra y 18 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/ef50bfb9471b45080525744500023730/$FILE/AVR10692130706.pdf#page=1"
+      },
+      {
+        "fecha": "2006-07-22",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28806",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/b9b2b08ad4bd945a05257a3a005248f3/$FILE/28806.pdf"
       }
     ]
   },
@@ -8290,6 +8625,41 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 29408",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/8c93d880a616df7205257639005ceca7/$FILE/29408.pdf"
+      }
+    ]
+  },
+  "ley-29430": {
+    "proyecto": "02200/2007-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/02200",
+    "seguimientos": [
+      {
+        "fecha": "2009-10-22",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 68 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/8693a7b8c1dddab70525765c0074d3f6/$FILE/AV02200221009.pdf#page=2",
+        "votos": {
+          "favor": 68,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2009-10-22",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 67 votos a favor, ninguno en contra y una abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/62b344f0493c81940525765c0074eecc/$FILE/AVSV02200221009.pdf#page=2",
+        "votos": {
+          "favor": 67,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2009-11-08",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29430",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/1fae63ac0a23572a0525766b006103b9/$FILE/L29430.-.pdf"
       }
     ]
   },
@@ -12016,6 +12386,44 @@
       }
     ]
   },
+  "ley-30367": {
+    "proyecto": "03002/2013-CR",
+    "acumulados": [
+      "02116/2012-CR",
+      "04922/2015-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/02116",
+    "seguimientos": [
+      {
+        "fecha": "2015-10-22",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 89 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/contdoc03_2011.nsf/ba75101a33765c2c05257e5400552213/f85bdd6f2a6cd70605257f73005f4fad/$FILE/AV0300220151022.pdf#page=2",
+        "votos": {
+          "favor": 89,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2015-10-22",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 88 votos a favor, ninguno en contra y una abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/contdoc03_2011.nsf/ba75101a33765c2c05257e5400552213/12d9dbf8c5f48d0005257f73006234d7/$FILE/AVESV0300220151022.pdf#page=2",
+        "votos": {
+          "favor": 88,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2015-11-25",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30367",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30367-LEY.pdf"
+      }
+    ]
+  },
   "ley-30372": {
     "proyecto": "04764/2015-PE",
     "acumulados": [
@@ -12883,6 +13291,44 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 30688",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30688-LEY.pdf"
+      }
+    ]
+  },
+  "ley-30709": {
+    "proyecto": "00343/2016-CR",
+    "acumulados": [
+      "00636/2016-CR",
+      "00972/2016-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00343",
+    "seguimientos": [
+      {
+        "fecha": "2017-11-15",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 90 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0034320171115.pdf#page=2",
+        "votos": {
+          "favor": 90,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2017-11-15",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 86 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0034320171115..pdf#page=2",
+        "votos": {
+          "favor": 86,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2017-12-27",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30709",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30709-LEY.pdf"
       }
     ]
   },
@@ -15013,6 +15459,41 @@
       }
     ]
   },
+  "ley-31152": {
+    "proyecto": "05933/2020-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05933",
+    "seguimientos": [
+      {
+        "fecha": "2021-03-08",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 77 votos a favor, ninguno en contra y 8 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0593320210308.pdf#page=2",
+        "votos": {
+          "favor": 77,
+          "contra": 0,
+          "abstencion": 8
+        }
+      },
+      {
+        "fecha": "2021-03-08",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 80 votos a favor, 1 en contra y 7 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0593320210308.pdf#page=2",
+        "votos": {
+          "favor": 80,
+          "contra": 1,
+          "abstencion": 7
+        }
+      },
+      {
+        "fecha": "2021-04-01",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31152",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31152-LEY.pdf"
+      }
+    ]
+  },
   "ley-31155": {
     "proyecto": "00673/2016-CR",
     "acumulados": [
@@ -17137,6 +17618,105 @@
         "fecha": "2022-04-08",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA EL ARTÍCULO 24 DEL NUEVO CÓDIGO PROCESAL CONSTITUCIONAL – LEY 31307"
+      }
+    ]
+  },
+  "ley-31585": {
+    "proyecto": "00120/2021-CR",
+    "acumulados": [
+      "00122/2021-CR",
+      "00262/2021-CR",
+      "01182/2021-CR",
+      "02635/2021-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2022-10-19",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31585 - LEY QUE INCORPORA EL INCENTIVO CAFAE AL CÁLCULO DE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS (CTS) DEL PERSONAL ADMINISTRATIVO COMPRENDIDO EN EL DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y DE REMUNERACONES DEL SECTOR PÚBLICO"
+      },
+      {
+        "fecha": "2022-10-17",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31585"
+      },
+      {
+        "fecha": "2022-10-17",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE INCORPORA EL INCENTIVO CAFAE AL CÁLCULO DE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS (CTS) DEL PERSONAL ADMINISTRATIVO COMPRENDIDO EN EL DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y DE REMUNERACIONES DEL SECTOR PÚBLICO (PROMULGACIÓN)"
+      },
+      {
+        "fecha": "2022-09-21",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 12 - LEY QUE INCORPORA EL INCENTIVO CAFAE AL CÁLCULO DE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS (CTS) DEL PERSONAL ADMINISTRATIVO COMPRENDIDO EN EL DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y DE REMUNERACIONES DEL SECTOR PÚBLICO"
+      },
+      {
+        "fecha": "2022-09-15",
+        "estado": "APROBADO",
+        "detalle": "EN ATENCIÓN A LO DISPUESTO EN EL TERCER NUMERAL DEL ACUERDO 686-2002-2003/CONSEJO-CR, SE ACUMULÓ EL PROYECTO 262 AL PROYECTO 120",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDc4OTE=/pdf"
+      },
+      {
+        "fecha": "2022-09-15",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · El portal publica en este paso tres oficios de congresistas y no la hoja de votación",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDg4MzI=/pdf"
+      },
+      {
+        "fecha": "2022-09-15",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 103 votos a favor, 0 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDY3NjU=/pdf",
+        "votos": {
+          "favor": 103,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2022-09-15",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "SE ACUMULARON LOS PROYECTOS 122, 1182 Y 2635 AL DICTAMEN DE LA COMISIÓN DE PRESUPUESTO RECAÍDO EN EL PROYECTO 120"
+      },
+      {
+        "fecha": "2022-09-15",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "SE ACUMULÓ EN SALA EL PROYECTO 122 AL DICTAMEN DE LA COMISIÓN DE PRESUPUESTO RECAÍDO EN EL PROYECTO 120, Y LA COMISIÓN DE TRABAJO QUEDA EXIMIDA DE PRESENTAR DICTAMEN RESPECTO DEL PROYECTO 122"
+      },
+      {
+        "fecha": "2022-09-15",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "SE ACUMULÓ EN SALA EL PROYECTO 1182 AL DICTAMEN DE LA COMISIÓN DE PRESUPUESTO RECAÍDO EN EL PROYECTO 120, Y LA COMISIÓN DE ECONOMÍA QUEDA EXIMIDA DE PRESENTAR DICTAMEN RESPECTO DEL PROYECTO 1182"
+      },
+      {
+        "fecha": "2022-09-15",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "MEDIANTE OFICIO 139-2022-2023-CTSS/P-CR, PRESENTADO EL 15 DE SETIEMBRE DE 2022 POR LA CONGRESISTA BAZÁN NARRO, PRESIDENTA DE LA COMISIÓN DE TRABAJO, SE DESACUMULA EL PROYECTO 122"
+      },
+      {
+        "fecha": "2022-09-14",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE SETIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-07-13",
+        "estado": "CON DICTAMEN",
+        "detalle": "Presupuesto y Cuenta General de la República · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE INCORPORA EL INCENTIVO CAFAE AL CÁLCULO DE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS (CTS) DEL PERSONAL ADMINISTRATIVO COMPRENDIDO EN EL DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y DE REMUNERACIONES DEL SECTOR PÚBLICO (EN RELATORÍA 15/09/2022)"
+      },
+      {
+        "fecha": "2022-03-01",
+        "estado": "CON DICTAMEN",
+        "detalle": "Trabajo y Seguridad Social · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE DISPONE LA INCORPORACIÓN DEL INCENTIVO LABORAL DEL CAFAE AL MONTO ÚNICO CONSOLIDADO Y AL CÁLCULO DE LA CTS, A FAVOR DE LOS TRABAJADORES ADMINISTRATIVOS COMPRENDIDOS EN EL DECRETO LEGISLATIVO 276 DEL SECTOR PÚBLICO"
+      },
+      {
+        "fecha": "2021-09-07",
+        "estado": "EN COMISIÓN",
+        "detalle": "Presupuesto y Cuenta General de la República · Trabajo y Seguridad Social"
+      },
+      {
+        "fecha": "2021-09-02",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE INCORPORA EL INCENTIVO CAFAE AL CALCULO DE LA CTS DEL PERSONAL ADMINISTRATIVO COMPRENDIDO EN EL DECRETO LEGISLATIVO 276"
       }
     ]
   },
@@ -23470,6 +24050,138 @@
       }
     ]
   },
+  "ley-32199": {
+    "proyecto": "06043/2023-CR",
+    "acumulados": [
+      "05880/2023-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2024-12-17",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32199 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y DE REMUNERACIONES DEL SECTOR PÚBLICO, A FIN DE ESTABLECER NUEVOS RANGOS PARA LA LICENCIA SIN GOCE DE HABER, EL PERIODO DE CESE Y EL CÁLCULO DE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS"
+      },
+      {
+        "fecha": "2024-12-16",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 32199"
+      },
+      {
+        "fecha": "2024-12-16",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y DE REMUNERACIONES DEL SECTOR PÚBLICO, A FIN DE ESTABLECER NUEVOS RANGOS PARA LA LICENCIA SIN GOCE DE HABER, EL PERIODO DE CESE Y EL CÁLCULO DE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS (INSISTENCIA)"
+      },
+      {
+        "fecha": "2024-12-11",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA APROBADA · 69 votos a favor, 14 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg0MTY2/pdf",
+        "votos": {
+          "favor": 69,
+          "contra": 14,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2024-12-11",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 11 DE DICIEMBRE DE 2024, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE TRABAJO Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-12-11",
+        "estado": "CON DICTAMEN",
+        "detalle": "Trabajo y Seguridad Social · EN MAYORÍA - INSISTENCIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y DE REMUNERACIONES DEL SECTOR PÚBLICO, A FIN DE ESTABLECER NUEVOS RANGOS PARA LA LICENCIA SIN GOCE DE HABER, EL PERIODO DE CESE Y EL CÁLCULO DE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS (EN RELATORÍA 11/12/2024)"
+      },
+      {
+        "fecha": "2024-11-29",
+        "estado": "EN COMISIÓN",
+        "detalle": "Trabajo y Seguridad Social"
+      },
+      {
+        "fecha": "2024-11-29",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+      },
+      {
+        "fecha": "2024-11-08",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 65 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y DE REMUNERACIONES DEL SECTOR PÚBLICO, A FIN DE ESTABLECER NUEVOS RANGOS PARA LA LICENCIA SIN GOCE DE HABER, EL PERIODO DE CESE Y EL CÁLCULO DE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS"
+      },
+      {
+        "fecha": "2024-10-31",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA) · 48 votos a favor, 20 en contra y 9 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg0MjM3/pdf",
+        "votos": {
+          "favor": 48,
+          "contra": 20,
+          "abstencion": 9
+        }
+      },
+      {
+        "fecha": "2024-10-31",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "LA CONGRESISTA TUDELA GUTIÉRREZ RETIRÓ LA RECONSIDERACIÓN A LA VOTACIÓN DE LA PRIMERA VOTACIÓN PRESENTADA EL 10 DE OCTUBRE DE 2024",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjI5NDA3/pdf"
+      },
+      {
+        "fecha": "2024-10-10",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "LA CONGRESISTA TUDELA GUTIÉRREZ PRESENTÓ RECONSIDERACIÓN A LA VOTACIÓN"
+      },
+      {
+        "fecha": "2024-10-10",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 48 votos a favor, 20 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg0MjM5/pdf",
+        "votos": {
+          "favor": 48,
+          "contra": 20,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2024-10-10",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRABAJO (18:37 HORAS) - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y DE REMUNERACIONES DEL SECTOR PÚBLICO, A FIN DE ESTABLECER NUEVOS RANGOS PARA LA LICENCIA SIN GOCE DE HABER, EL PERIODO DE CESE Y EL CÁLCULO DE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS"
+      },
+      {
+        "fecha": "2024-10-10",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRABAJO - LEY QUE MODIFICA DIVERSOS ARTÍCULOS DEL DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y DE REMUNERACIONES DEL SECTOR PÚBLICO, A FIN DE ESTABLECER NUEVOS RANGOS PARA LA LICENCIA SIN GOCE DE HABER, EL PERIODO DE CESE Y EL CÁLCULO DE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS"
+      },
+      {
+        "fecha": "2024-10-10",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RATIFICACIÓN DEL ACUERDO DE LA JUNTA DE PORTAVOCES (APROBADO)"
+      },
+      {
+        "fecha": "2024-10-09",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 9 DE OCTUBRE DE 2024, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE PRESUPUESTO RESPECTO DEL PROYECTO DE LEY 5880, Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-05-08",
+        "estado": "CON DICTAMEN",
+        "detalle": "Presupuesto y Cuenta General de la República · POR UNANIMIDAD - INHIBICIÓN - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y DE REMUNERACIONES DEL SECTOR PÚBLICO, PARA ESTABLECER EL PLENO DERECHO A LICENCIA SIN GOCE DE HABER, DETERMINAR LA FECHA PARA EL CESE POR LÍMITE DE EDAD Y RECONOCER QUE EL CÁLCULO DE LA CTS ES SOBRE EL 100% DE SU INGRESO TOTAL Y LA TOTALIDAD DE SUS AÑOS DE SERVICIOS"
+      },
+      {
+        "fecha": "2024-01-03",
+        "estado": "CON DICTAMEN",
+        "detalle": "Trabajo y Seguridad Social · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA DIVERSOS ARTÍCULOS DEL DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y DE REMUNERACIONES DEL SECTOR PÚBLICO, A FIN DE ESTABLECER NUEVOS RANGOS PARA LA LICENCIA SIN GOCE DE HABER, EL PERIODO DE CESE Y EL CÁLCULO DE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS (EN RELATORÍA 09/10/2024)"
+      },
+      {
+        "fecha": "2023-10-04",
+        "estado": "EN COMISIÓN",
+        "detalle": "Presupuesto y Cuenta General de la República · Trabajo y Seguridad Social"
+      },
+      {
+        "fecha": "2023-10-02",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y DE REMUNERACIONES DEL SECTOR PÚBLICO, PARA ESTABLECER EL PLENO DERECHO A LICENCIA SIN GOCE DE HABER, DETERMINAR LA FECHA PARA EL CESE POR LÍMITE DE EDAD Y RECONOCER QUE EL CÁLCULO DE LA CTS ES SOBRE EL 100% DE SU INGRESO TOTAL Y LA TOTALIDAD DE SUS AÑOS DE SERVICIOS"
+      }
+    ]
+  },
   "ley-32209": {
     "proyecto": "09034/2024-CR",
     "acumulados": [],
@@ -26846,6 +27558,121 @@
         "fecha": "2024-10-24",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE PROPONE FORTACELER EL FONDO DE COMPENSACIÓN MUNICIPAL- FONCOMUN, A TRAVÉS DE LA DESCENTRALIZACIÓN DEL PRESUPUESTO PARA EL DESARROLLO DE LOS GOBIERNOS LOCALES"
+      }
+    ]
+  },
+  "ley-32431": {
+    "proyecto": "06861/2023-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2025-09-04",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32431 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 728, LEY DE FOMENTO DEL EMPLEO; EL DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y DE REMUNERACIONES DEL SECTOR PÚBLICO; Y LA LEY 30057, LEY DEL SERVICIO CIVIL, PARA PROTEGER LOS DERECHOS LABORALES DE LAS TRABAJADORAS Y TRABAJADORES CON DIAGNÓSTICO DE CÁNCER"
+      },
+      {
+        "fecha": "2025-08-20",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 005 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 728, LEY DE FOMENTO DEL EMPLEO; EL DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y DE REMUNERACIONES DEL SECTOR PÚBLICO; Y LA LEY 30057, LEY DEL SERVICIO CIVIL, PARA PROTEGER LOS DERECHOS LABORALES DE LAS TRABAJADORAS Y TRABAJADORES CON DIAGNÓSTICO DE CÁNCER"
+      },
+      {
+        "fecha": "2025-08-14",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (APROBADA) · 80 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzQzOTI5/pdf",
+        "votos": {
+          "favor": 80,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2025-08-14",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - NUEVO TEXTO SUSTITUTORIO (APROBADA) · 80 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE2NTU4/pdf",
+        "votos": {
+          "favor": 80,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2025-08-14",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRABAJO - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 728, LEY DE FOMENTO DEL EMPLEO; EL DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y DE REMUNERACIONES DEL SECTOR PÚBLICO; Y LA LEY 30057, LEY DEL SERVICIO CIVIL, PARA PROTEGER LOS DERECHOS LABORALES DE LAS TRABAJADORAS Y TRABAJADORES CON DIAGNÓSTICO DE CÁNCER"
+      },
+      {
+        "fecha": "2025-08-13",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 13 DE AGOSTO DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2025-07-26",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "POR CULMINACIÓN DE LEGISLATURA 2024 -2025"
+      },
+      {
+        "fecha": "2025-05-08",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA) · 29 votos a favor, 42 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzQzOTMx/pdf"
+      },
+      {
+        "fecha": "2024-12-11",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "EL CONGRESISTA REVILLA VILLANUEVA PRESENTÓ RECONSIDERACIÓN A LA PRIMERA VOTACIÓN"
+      },
+      {
+        "fecha": "2024-12-11",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 62 votos a favor, 2 en contra y 26 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzQzOTMz/pdf",
+        "votos": {
+          "favor": 62,
+          "contra": 2,
+          "abstencion": 26
+        }
+      },
+      {
+        "fecha": "2024-12-11",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE SALUD (RECHAZADA)"
+      },
+      {
+        "fecha": "2024-12-11",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRABAJO - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 728, LEY DE PRODUCTIVIDAD Y COMPETITIVIDAD LABORAL; DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y DE REMUNERACIONES DEL SECTOR PÚBLICO; LEY 30057, LEY DEL SERVICIO CIVIL; LEY 31572, LEY DEL TELETRABAJO; LEY 26790, LEY DE LA MODERNIZACIÓN DE LA SEGURIDAD SOCIAL EN SALUD, Y LA LEY 30012, LEY QUE CONCEDE EL DERECHO DE LICENCIA A TRABAJADOR CON FAMILIARES DIRECTOS QUE SE ENCUENTRAN CON · ENFERMEDAD EN ESTADO GRAVE O TERMINAL O SUFRAN ACCIDENTE GRAVE (19:15 HORAS)"
+      },
+      {
+        "fecha": "2024-12-11",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRABAJO - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 728, LEY DE PRODUCTIVIDAD Y COMPETITIVIDAD LABORAL; DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y DE REMUNERACIONES DEL SECTOR PÚBLICO; LEY 30057, LEY DEL SERVICIO CIVIL; LEY 31572, LEY DEL TELETRABAJO; LEY 26790, LEY DE LA MODERNIZACION DE LA SEGURIDAD SOCIAL EN SALUD, Y LA LEY 30012, LEY QUE CONCEDE EL DERECHO DE LICENCIA A TRABAJADOR CON FAMILIARES DIRECTOS QUE SE ENCUENTRAN CON · ENFERMEDAD EN ESTADO GRAVE O TERMINAL O SUFRAN ACCIDENTE GRAVE"
+      },
+      {
+        "fecha": "2024-12-02",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 2 DE DICIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-09-03",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 3 DE SETIEMBRE DE 2024, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2024-07-10",
+        "estado": "CON DICTAMEN",
+        "detalle": "Trabajo y Seguridad Social · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 728, LEY DE PRODUCTIVIDAD Y COMPETITIVIDAD LABORAL; DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y DE REMUNERACIONES DEL SECTOR PÚBLICO; LEY 30057, LEY DEL SERVICIO CIVIL; LEY 31572, LEY DEL TELETRABAJO; LEY 26790, LEY DE LA MODERNIZACION DE LA SEGURIDAD SOCIAL EN SALUD, Y LA LEY 30012, LEY QUE CONCEDE EL DERECHO DE LICENCIA A TRABAJADOR CON FAMILIARES DIRECTOS QUE SE ENCUENTRAN CON ENFERMEDAD EN ESTADO GRAVE 0 TERMINAL 0 SUFRAN ACCIDENTE GRAVE (EN RELATORÍA 10/07/2024)"
+      },
+      {
+        "fecha": "2024-01-25",
+        "estado": "EN COMISIÓN",
+        "detalle": "Trabajo y Seguridad Social"
+      },
+      {
+        "fecha": "2024-01-24",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE ESTABLECE MEDIDAS PARA PROMOVER LA PROTECCIÓN A LOS TRABAJADORES CON CANCER FRENTE A DESPIDOS ARBITRARIOS"
       }
     ]
   },
