@@ -98,7 +98,8 @@ in the state `por revisar` needs a decision. These are the outcomes:
   | `sin-efecto`      | Leaves the change out, because it never altered a dated text                               |
 
   An annotation that only mentions a ruling accepts `cerrar`, `suprimir` and
-  `sin-efecto`. There, `cerrar` takes a list in `parrafos`.
+  `sin-efecto`. There, `cerrar` takes a list in `parrafos`. An annotation that
+  repeals a whole chapter or title accepts only `sin-efecto`.
 
 - **The date is known but SPIJ does not print it.** Add `vigencia` to the act.
   If only some articles start on that day, list them in `vigencia.unidades`. The
@@ -281,6 +282,10 @@ law. This address lists the sessions that contain them:
 ```text
 https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno?SearchView&SearchMax=0&Count=2000&Query=<words>
 ```
+
+The search does not cover the text of the sessions of January-May 1993. Search
+for the date instead, such as `mayo+1993`, download each session and read it
+with `pdftotext -layout`.
 
 The debate names the bill. Write its number as `00364/1993-CCD`. The Diario
 online has no working session between June 1993 and January 1994.

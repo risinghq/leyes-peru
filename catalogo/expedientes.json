@@ -92,6 +92,25 @@
     },
     "seguimientos": []
   },
+  "ley-26182": {
+    "proyecto": "00135/1993-CCD",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/F0123F0D2744BEDA05258B87006D3A9B/$FILE/PLO-1993-21.pdf#page=22",
+    "seguimientos": [
+      {
+        "fecha": "1993-05-12",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26182",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26182.pdf"
+      },
+      {
+        "fecha": "1993-04-30",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó por unanimidad, a mano alzada, el texto sustitutorio del Proyecto de Ley 135/93, que restituye el artículo 11 del Decreto Legislativo 688. El Diario de los Debates no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/F0123F0D2744BEDA05258B87006D3A9B/$FILE/PLO-1993-21.pdf#page=30"
+      }
+    ]
+  },
   "ley-26189": {
     "proyecto": "00364/1993-CCD",
     "acumulados": [],
@@ -605,6 +624,41 @@
       }
     ]
   },
+  "ley-26513": {
+    "proyecto": "02824/1995-CCD",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/A53674788FA83FE805257816005A64CD/$FILE/SLO-SC-1994-2B.pdf#page=4",
+    "seguimientos": [
+      {
+        "fecha": "1995-07-28",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26513",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26513.pdf"
+      },
+      {
+        "fecha": "1995-07-18",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el nuevo texto, que recoge las observaciones del Presidente de la República a la autógrafa. La votación rectificada fue de 46 votos a favor y 14 en contra; la primera había sido de 37 a favor y 7 en contra.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/0CA55519487250E105257816005A64D3/$FILE/SLO-SC-1994-2H.pdf#page=52",
+        "votos": {
+          "favor": 46,
+          "contra": 14
+        }
+      },
+      {
+        "fecha": "1995-07-17",
+        "estado": "OBSERVADA POR EL PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "Oficio 072-95-PR, con las observaciones a la autógrafa que modifica el Decreto Legislativo 728.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/0CA55519487250E105257816005A64D3/$FILE/SLO-SC-1994-2H.pdf#page=5"
+      },
+      {
+        "fecha": "1995-07-05",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el Proyecto de Ley 2824/95-CCD, que modifica el Decreto Legislativo 728, con los cambios aceptados en el debate. El Diario de los Debates no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/A53674788FA83FE805257816005A64CD/$FILE/SLO-SC-1994-2B.pdf#page=47"
+      }
+    ]
+  },
   "ley-26514": {
     "proyecto": "02861/1995-CCD",
     "acumulados": [],
@@ -1020,6 +1074,25 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 26643",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/1fb6b3eba8b06a3e05257757006b924b/$FILE/L26643..pdf"
+      }
+    ]
+  },
+  "ley-26645": {
+    "proyecto": "01376/1995-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/01376",
+    "seguimientos": [
+      {
+        "fecha": "1996-06-13",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó por unanimidad el texto sustitutorio del Proyecto de Ley 1376/95-CR. El Diario de los Debates no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/9AEEB9FDA5F982C1052578160059FBD7/$FILE/SLO-1995-15A.pdf#page=70"
+      },
+      {
+        "fecha": "1996-06-27",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26645",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/fe87a288d7462567052577580059ba9e/$FILE/26645-LEY.PDF"
       }
     ]
   },
@@ -1629,6 +1702,25 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 26819",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/acf236d0301750a20525777400801d60/$FILE/26819.pdf"
+      }
+    ]
+  },
+  "ley-26827": {
+    "proyecto": "02351/1996-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/02351",
+    "seguimientos": [
+      {
+        "fecha": "1997-06-05",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó por unanimidad el texto sustitutorio del Proyecto de Ley 2351/96-CR. El Diario de los Debates no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/14237976C677A72D05257816005973C6/$FILE/SLO-1996-21.pdf#page=24"
+      },
+      {
+        "fecha": "1997-06-29",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26827",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/3d2ee5db42c73ea605257ada005b1fc4/$FILE/26827.pdf"
       }
     ]
   },
@@ -3255,6 +3347,30 @@
       }
     ]
   },
+  "ley-27402": {
+    "proyecto": "00262/2000-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2000.nsf/ProyectosExpDigital/00262",
+    "seguimientos": [
+      {
+        "fecha": "2001-01-10",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 55 votos a favor, ninguno en contra y ninguna abstención. La hoja lleva anexas 17 cartas de congresistas que piden sumar su voto a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/0/f56d835a1d41f85b052576cc006e1d43/$FILE/AV0026210012001.pdf#page=2",
+        "votos": {
+          "favor": 55,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2001-01-20",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27402",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c92edbb5965f25cb05257a99004f3f99/$FILE/27402.pdf"
+      }
+    ]
+  },
   "ley-27404": {
     "proyecto": "00405/2000-CR",
     "acumulados": [
@@ -3547,6 +3663,37 @@
       }
     ]
   },
+  "ley-27507": {
+    "proyecto": "01895/2000-CR",
+    "acumulados": [
+      "01897/2000-CR",
+      "01898/2000-CR",
+      "01900/2000-CR",
+      "01905/2000-CR",
+      "01912/2000-CR",
+      "01924/2000-PE"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2000.nsf/ProyectosExpDigital/01895",
+    "seguimientos": [
+      {
+        "fecha": "2001-06-15",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 72 votos a favor, ninguno en contra y una abstención. La hoja lleva anexas dos cartas de congresistas que justifican no haber registrado su asistencia: Flores-Aráoz y Rodas Díaz.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/5bb7da57aa1f8f0a052576cd004e59a5/$FILE/AV01895150601.pdf#page=2",
+        "votos": {
+          "favor": 72,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2001-07-13",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27507",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/64b661dd9d8f33d305257a9800738a2f/$FILE/27507.pdf"
+      }
+    ]
+  },
   "ley-27524": {
     "proyecto": "00144/2001-CR",
     "acumulados": [
@@ -3702,6 +3849,32 @@
       }
     ]
   },
+  "ley-27591": {
+    "proyecto": "00040/2001-CR",
+    "acumulados": [
+      "00796/2001-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00040",
+    "seguimientos": [
+      {
+        "fecha": "2001-11-21",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 81 votos a favor, ninguno en contra y ninguna abstención. La Presidencia dejó constancia de un voto adicional a favor de Núñez Dávila.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/2f7cc3b05cb4cd3e052575c10071b051/$FILE/AV00040211101.pdf#page=2",
+        "votos": {
+          "favor": 81,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2001-12-13",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27591",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/d62e827dffa3cf33052574ab005a7b08/$FILE/L27591.pdf"
+      }
+    ]
+  },
   "ley-27593": {
     "proyecto": "00451/2001-CR",
     "acumulados": [],
@@ -3723,6 +3896,30 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 27593, Ley complementaria para la represión de los delitos monetarios.",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27593.pdf#page=1"
+      }
+    ]
+  },
+  "ley-27606": {
+    "proyecto": "00379/2001-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00379",
+    "seguimientos": [
+      {
+        "fecha": "2001-12-06",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 77 votos a favor, ninguno en contra y una abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/0e1110ac522a9a53052575c20059817c/$FILE/AV00379061201.pdf#page=2",
+        "votos": {
+          "favor": 77,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2001-12-23",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27606",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/42ed2e931a2f7787052574ab005c17e9/$FILE/27606.pdf"
       }
     ]
   },
@@ -6226,6 +6423,52 @@
       }
     ]
   },
+  "ley-28577": {
+    "proyecto": "13223/2004-CR",
+    "acumulados": [
+      "13231/2004-CR",
+      "13238/2004-CR",
+      "13274/2004-CR",
+      "13300/2004-CR",
+      "13303/2004-CR",
+      "13307/2004-CR",
+      "13314/2004-CR",
+      "13315/2004-CR",
+      "13316/2004-CR",
+      "13317/2004-CR",
+      "13320/2004-CR",
+      "13321/2004-CR",
+      "13322/2004-CR",
+      "13324/2004-CR",
+      "13326/2004-CR",
+      "13328/2004-CR",
+      "13329/2004-CR",
+      "13331/2004-CR",
+      "13335/2004-CR",
+      "13343/2004-CR",
+      "13348/2004-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/13223",
+    "seguimientos": [
+      {
+        "fecha": "2005-07-07",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 49 votos a favor, ninguno en contra y 20 abstenciones. La Presidencia dejó constancia del voto a favor de Chávez Sibina y de la abstención de Valdivia Romero.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/939c70e30722084405257474006f7ea7/$FILE/AV13223070705.pdf#page=2",
+        "votos": {
+          "favor": 49,
+          "contra": 0,
+          "abstencion": 20
+        }
+      },
+      {
+        "fecha": "2005-07-09",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28577",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/61bbe09217cfd4b605257474006fa4cb/$FILE/28577.pdf"
+      }
+    ]
+  },
   "ley-28581": {
     "proyecto": "12770/2004-CR",
     "acumulados": [
@@ -6779,6 +7022,33 @@
       }
     ]
   },
+  "ley-28731": {
+    "proyecto": "08570/2003-CR",
+    "acumulados": [
+      "09807/2003-CR",
+      "12940/2004-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/08570",
+    "seguimientos": [
+      {
+        "fecha": "2006-04-20",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 61 votos a favor, uno en contra y ninguna abstención. La Presidencia dejó constancia de los votos adicionales a favor de Palomino y Solari.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c39c0be9bcacbc6305257442007a21d6/$FILE/AV08570200406.pdf#page=2",
+        "votos": {
+          "favor": 61,
+          "contra": 1,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2006-05-13",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28731",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/e02c4bdc3c6cd61305257a3900601d41/$FILE/28731.pdf"
+      }
+    ]
+  },
   "ley-28755": {
     "proyecto": "04622/2002-PE",
     "acumulados": [
@@ -7095,6 +7365,36 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 28842",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/cda03610f927c2b605257a3a006ba24e/$FILE/28842.pdf"
+      }
+    ]
+  },
+  "ley-28848": {
+    "proyecto": "13040/2004-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/13040",
+    "seguimientos": [
+      {
+        "fecha": "2006-07-12",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el proyecto por 35 votos a favor, 16 en contra y 14 abstenciones. La Presidencia dejó constancia del voto a favor de Rodrich Ackerman, del voto en contra de Arpasi Velásquez y de la abstención de Mera Ramírez.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/042e629cefbcba31052574350059955a/$FILE/AV13040120706.pdf#page=2",
+        "votos": {
+          "favor": 35,
+          "contra": 16,
+          "abstencion": 14
+        }
+      },
+      {
+        "fecha": "2006-07-13",
+        "estado": "RECONSIDERACIÓN RECHAZADA EN EL PLENO",
+        "detalle": "El Pleno rechazó la reconsideración de la votación, que pidieron Ochoa y Lescano, por 31 votos a favor, 39 en contra y 7 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/56dab74ccf9b0c6705257435005950ed/$FILE/RV13040120706.pdf#page=2"
+      },
+      {
+        "fecha": "2006-07-27",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28848",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/3fb32ac0ef50064605257a3a006c8f38/$FILE/28848.pdf"
       }
     ]
   },
@@ -7415,6 +7715,43 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 28968",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/28968-LEY.pdf"
+      }
+    ]
+  },
+  "ley-28982": {
+    "proyecto": "00032/2006-CR",
+    "acumulados": [
+      "00516/2006-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00032",
+    "seguimientos": [
+      {
+        "fecha": "2007-02-15",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el texto en primera votación por 18 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/9162bd28f31e5f25052572f3004e3b4e/$FILE/AV00032150207.pdf#page=1",
+        "votos": {
+          "favor": 18,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2007-02-27",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el texto en segunda votación por 20 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/2b9aba3d072e05df052572f3004ea2d6/$FILE/AV00032270207.pdf#page=1",
+        "votos": {
+          "favor": 20,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2007-03-03",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28982",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/28982-LEY.pdf"
       }
     ]
   },
@@ -8983,6 +9320,44 @@
       }
     ]
   },
+  "ley-29549": {
+    "proyecto": "02178/2007-CR",
+    "acumulados": [
+      "02223/2007-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/02178",
+    "seguimientos": [
+      {
+        "fecha": "2010-06-22",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto sustitutorio, al rectificar la votación, por 43 votos a favor, 41 en contra y una abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/7f4506e3f290b22605257760006aa558/$FILE/AV0217822062010.pdf#page=2",
+        "votos": {
+          "favor": 43,
+          "contra": 41,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2010-06-22",
+        "estado": "RECONSIDERACIÓN RECHAZADA EN EL PLENO",
+        "detalle": "El Pleno rechazó la reconsideración de la votación, con 39 votos a favor, 44 en contra y una abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/b52267605308451b052577f400761fa1/$FILE/RV02178220610.pdf#page=2"
+      },
+      {
+        "fecha": "2010-06-23",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "La ficha de seguimiento del Proyecto 02178/2007-CR imprime «Dispensado 2da Votación - Ac. Junta Portavoces».",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/290647A5254A3C20052574030053D430"
+      },
+      {
+        "fecha": "2010-07-03",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29549",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/89ae96bf28c6b0720525775700582d67/$FILE/29549.pdf"
+      }
+    ]
+  },
   "ley-29566": {
     "proyecto": "03742/2009-PE",
     "acumulados": [],
@@ -10389,6 +10764,36 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 29990",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos//ExpVirPal/Normas_Legales/29990-LEY.pdf"
+      }
+    ]
+  },
+  "ley-29992": {
+    "proyecto": "00975/2011-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00975",
+    "seguimientos": [
+      {
+        "fecha": "2013-01-16",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "La Comisión Permanente aprobó el texto sustitutorio por 18 votos a favor, ninguno en contra y una abstención, de Reátegui Flores.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/dc8e038da9c60e3c05257bab004eeb6a/$FILE/AVCP0097516012013.pdf#page=2",
+        "votos": {
+          "favor": 18,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2013-01-16",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "La ficha de seguimiento del Proyecto 00975/2011-CR imprime «Dispensado 2da Votación - por Acuerdo de la Junta de Portavoces».",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/24B6501AB8B078D00525838500639CDC"
+      },
+      {
+        "fecha": "2013-02-07",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29992",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/c3db4e496e2f2e4705257b0b004cdaf2/$FILE/29992.pdf"
       }
     ]
   },
@@ -15537,6 +15942,41 @@
         "fecha": "2021-03-30",
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 31146"
+      }
+    ]
+  },
+  "ley-31149": {
+    "proyecto": "05297/2020-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05297",
+    "seguimientos": [
+      {
+        "fecha": "2021-02-18",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 89 votos a favor, ninguno en contra y 10 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0529720210218.pdf#page=2",
+        "votos": {
+          "favor": 89,
+          "contra": 0,
+          "abstencion": 10
+        }
+      },
+      {
+        "fecha": "2021-02-18",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno acordó exonerar el proyecto de la segunda votación por 85 votos a favor, ninguno en contra y 11 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0529720210218--.pdf#page=2",
+        "votos": {
+          "favor": 85,
+          "contra": 0,
+          "abstencion": 11
+        }
+      },
+      {
+        "fecha": "2021-03-31",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31149",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31149-LEY.pdf"
       }
     ]
   },
@@ -22836,6 +23276,79 @@
         "fecha": "2024-04-17",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE FOMENTA LAS INVERSIONES EN PESCA Y ACUICULTURA EN LOS GOBIERNOS REGIONALES Y LOCALES"
+      }
+    ]
+  },
+  "ley-32102": {
+    "proyecto": "05889/2023-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2024-07-22",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32102 - LEY QUE MODIFICA LA LEY 31572, LEY DEL TELETRABAJO, RESPECTO DE LOS DERECHOS Y DEBERES DE LOS TELETRABAJADORES"
+      },
+      {
+        "fecha": "2024-07-22",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N°32102"
+      },
+      {
+        "fecha": "2024-07-01",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 254 - LEY QUE MODIFICA LA LEY 31572, LEY DEL TELETRABAJO, RESPECTO DE LOS DERECHOS Y DEBERES DE LOS TELETRABAJADORES"
+      },
+      {
+        "fecha": "2024-05-30",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 80 votos a favor, 4 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc2MjY1/pdf",
+        "votos": {
+          "favor": 80,
+          "contra": 4,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2024-05-30",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 85 votos a favor, 4 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc2MjYz/pdf",
+        "votos": {
+          "favor": 85,
+          "contra": 4,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2024-05-30",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRABAJO - LEY QUE MODIFICA LA LEY 31572, LEY DEL TELETRABAJO, RESPECTO DE LOS DERECHOS Y DEBERES DE LOS TELETRABAJADORES"
+      },
+      {
+        "fecha": "2024-05-28",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 28 DE MAYO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-05-14",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 14 DE MAYO DE 2024, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2024-04-08",
+        "estado": "CON DICTAMEN",
+        "detalle": "Trabajo y Seguridad Social · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 31572, LEY DEL TELETRABAJO (EN RELATORÍA 09/04/2024)"
+      },
+      {
+        "fecha": "2023-09-13",
+        "estado": "EN COMISIÓN",
+        "detalle": "Trabajo y Seguridad Social"
+      },
+      {
+        "fecha": "2023-09-11",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY N° 31572 - LEY DEL TELETRABAJO"
       }
     ]
   },

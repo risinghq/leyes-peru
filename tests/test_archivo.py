@@ -404,6 +404,15 @@ class ExpedientesTest(ConCopia):
         self.assertEqual(aceptado.returncode, 0, aceptado.stderr)
         self.assertEqual(self.leer("catalogo/expedientes.json"), anteriores | {"ley-25291": registro})
 
+    def test_una_ley_cuya_anotacion_solo_anuncia_el_texto_figura_entre_las_que_reforman(self):
+        for ley, reforma in (
+            ("ley-26182", "pe-ley-beneficios-sociales-dl-688 · 11"),
+            ("ley-28577", "pe-codigo-penal-dl-635 · 47"),
+            ("ley-26827", "pe-codigo-procesal-civil-dl-768 · 65"),
+        ):
+            with self.subTest(ley=ley):
+                self.assertIn(reforma, consulta("expediente", ley).stdout.splitlines())
+
     def test_una_ley_sin_proyecto_conserva_los_pasos_que_citan_su_fuente(self):
         fuente = "https://www2.congreso.gob.pe/ley/25291"
         publicada = {"fecha": "1990-12-24", "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO", "detalle": "Ley 25291"}

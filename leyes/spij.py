@@ -10,6 +10,7 @@ ARTICULO_AGREGADO = re.compile(r"\d+-[A-ZÑ]")
 
 # Un título sustituido entero suprime los artículos que el texto nuevo no repite.
 BLOQUE_SUSTITUIDO = "sustituido"
+ANUNCIADO = "anunciado"
 INCONSTITUCIONAL = "inconstitucional"
 # «Declarado inconstitucional por» se lee como cualquier otro cambio, con el verbo cortado en su raíz.
 ANULA = frozenset({INCONSTITUCIONAL, "declarad"})
@@ -433,7 +434,7 @@ class Lector:
         mismo = self.actual is not None and self.actual.id == clave
         citado = g.APERTURA.match(texto) or g.APERTURA.match(sumilla)
         if mismo and self.espera is None and self.anuncio and citado and not self.citas:
-            self.espera, self.anuncio = self.anuncio, None
+            self.cumplir_anuncio("unidad")
         if mismo and self.espera is not None:
             if citado and self.espera.ambito == "extremo":
                 self.espera = replace(self.espera, ambito="parrafo")
@@ -520,6 +521,12 @@ class Lector:
             self.reponer()
         self.descartar_sin_fecha(linea)
         self.revisar_origen()
+
+    def cumplir_anuncio(self, ambito):
+        """El texto anunciado llegó. Hasta aquí la anotación era una nota, porque no nombra un cambio conocido."""
+        anuncio, self.anuncio = self.anuncio, None
+        self.espera = replace(anuncio, ambito=ambito)
+        self.cambios.append(Cambio(self.actual.id, anuncio.linea, ANUNCIADO, anuncio.acto, anuncio.anotacion))
 
     def olvidar_anuncio(self, clave):
         """Un texto anunciado y no reconocido es de su artículo: no puede pasar al siguiente."""
@@ -630,7 +637,7 @@ class Lector:
             cuerpo = g.ARTICULO.sub("", cuerpo)
 
         if self.anuncio and self.espera is None and abre and not self.citas and g.etiqueta(cuerpo):
-            self.espera, self.anuncio = replace(self.anuncio, ambito="etiqueta"), None
+            self.cumplir_anuncio("etiqueta")
         dentro_de_numeral = bool(self.citas and self.citas[-1].ambito == "numeral-citado")
         if self.espera is not None:
             cuerpo = self.empezar_sustitucion(cuerpo, abre)
@@ -869,7 +876,12 @@ class Lector:
             citada = ruta[: clases.index(clase) + 1] if clase in clases else ()
         if not citada or ruta[: len(citada)] != citada:
             return False
-        if not acto.fechado or acto.id not in self.actos:
+        resolucion = self.resoluciones.pop((self.actual.id, texto), None)
+        if resolucion:
+            if resolucion["accion"] != "sin-efecto":
+                raise ValueError(f"acción inválida para la derogación de un bloque: {resolucion['unidad']}")
+            self.pendiente(linea, resolucion["motivo"], texto, SIN_EFECTO)
+        elif not acto.fechado or acto.id not in self.actos:
             self.pendiente(linea, "derogación de un bloque por una norma sin registrar en catalogo/actos.json", texto)
         else:
             self.bloques_derogados.append((citada, linea, acto, "derogad"))

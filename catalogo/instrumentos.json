@@ -1578,5 +1578,185 @@
       ]
     },
     "aviso": "Falta el anexo, con el listado de ocupaciones básicas y operativas."
+  },
+  "pe-ley-descanso-maternidad-ley-26644": {
+    "titulo": "Ley que precisa el goce del derecho de descanso prenatal y postnatal de la trabajadora gestante",
+    "estado": "verificado",
+    "inventario": "92",
+    "desde": "1996-06-28",
+    "articulos": 6,
+    "capturas": [
+      {
+        "id": "H771411",
+        "inicio": "Artículo 1.-",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-descanso-maternidad-ley-26644",
+      "fecha": "2018-06-16",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^“Artículo 1\\.-)",
+        "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-reglamento-descanso-maternidad-ds-005-2011-tr": {
+    "titulo": "Reglamento de la Ley 26644, que precisa el goce del derecho de descanso prenatal y postnatal de la trabajadora gestante",
+    "estado": "verificado",
+    "inventario": "92",
+    "desde": "2011-05-18",
+    "articulos": 10,
+    "capturas": [
+      {
+        "id": "H1031396",
+        "inicio": "Artículo 1.- Objeto de la norma",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-descanso-maternidad-ds-005-2011-tr",
+      "fecha": "2016-03-10",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto de la norma)"
+      ]
+    }
+  },
+  "pe-ley-permiso-lactancia-ley-27240": {
+    "titulo": "Ley que otorga permiso por lactancia materna",
+    "estado": "verificado",
+    "inventario": "92",
+    "desde": "1999-12-24",
+    "articulos": 2,
+    "capturas": [
+      {
+        "id": "H788198",
+        "inicio": "Artículo 1. -Del objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-permiso-lactancia-ley-27240",
+      "fecha": "2006-05-14",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^“Artículo 1\\.- Del objeto)",
+        "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-ley-lactarios-ley-29896": {
+    "titulo": "Ley que establece la implementación de lactarios en las instituciones del sector público y del sector privado promoviendo la lactancia materna",
+    "estado": "verificado",
+    "inventario": "92",
+    "desde": "2012-07-08",
+    "articulos": 4,
+    "capturas": [
+      {
+        "id": "H1058935",
+        "inicio": "Artículo 1. Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-lactarios-ley-29896",
+      "fecha": "2012-07-08",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\. Objeto de la Ley)",
+        "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-reglamento-lactarios-ds-023-2021-mimp": {
+    "titulo": "Reglamento de la Ley 29896, que establece la implementación de lactarios en las instituciones del sector público y del sector privado promoviendo la lactancia materna",
+    "estado": "verificado",
+    "inventario": "92",
+    "desde": "2021-07-27",
+    "articulos": 27,
+    "capturas": [
+      {
+        "id": "H1288774",
+        "inicio": "CAPÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-lactarios-ds-023-2021-mimp",
+      "fecha": "2021-07-27",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+      ]
+    }
+  },
+  "pe-ley-teletrabajo-ley-31572": {
+    "titulo": "Ley del Teletrabajo",
+    "estado": "verificado",
+    "inventario": "90007",
+    "desde": "2022-09-12",
+    "articulos": 28,
+    "capturas": [
+      {
+        "id": "H1324583",
+        "inicio": "CAPÍTULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-teletrabajo-ley-31572",
+      "fecha": "2024-07-23",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+        "^POR TANTO[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-ley-beneficios-sociales-dl-688": {
+    "titulo": "Ley de Consolidación de Beneficios Sociales",
+    "estado": "verificado",
+    "inventario": "90008",
+    "desde": "1991-12-05",
+    "articulos": 24,
+    "capturas": [
+      {
+        "id": "H752355",
+        "inicio": "CAPITULO I",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-beneficios-sociales-dl-688",
+      "fecha": "2021-04-01",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^CAP[IÍ]TULO I$)",
+        "^Dado en la Casa de Gobierno[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-reglamento-seguro-vida-ds-009-2020-tr": {
+    "titulo": "Normas reglamentarias del Decreto de Urgencia 044-2019, relativas al seguro de vida",
+    "estado": "verificado",
+    "inventario": "90008",
+    "desde": "2020-02-11",
+    "articulos": 9,
+    "capturas": [
+      {
+        "id": "H1254783",
+        "inicio": "Artículo 1.- Objeto",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-seguro-vida-ds-009-2020-tr",
+      "fecha": "2020-02-11",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto)",
+        "^Dado en la Casa de Gobierno[\\s\\S]*\\Z"
+      ]
+    }
   }
 }
