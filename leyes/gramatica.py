@@ -332,8 +332,9 @@ def verbo(cambio):
     return {"dejad": "derogad", "eliminad": "derogad", "incluid": "incorporad"}.get(raiz, raiz)
 
 
-def es_rotulo(texto):
-    return len(texto) < 220 and not texto.endswith((".", ";", ":", ",", "”", '"', ")")) and etiqueta(texto) is None
+def es_rotulo(texto, maximo=220):
+    """MAXIMO sube cuando el texto sigue al número del artículo: ahí un título largo no se confunde con un párrafo."""
+    return len(texto) < maximo and not texto.endswith((".", ";", ":", ",", "”", '"', ")")) and etiqueta(texto) is None
 
 
 def ambito(unidad):

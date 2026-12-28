@@ -7,6 +7,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+import texto_html
+
 from leyes.corpus import ROOT, a_json, leer_json
 from leyes.fuentes import resumen
 
@@ -56,6 +58,28 @@ def registrar_captura(opciones):
     (ROOT / INDICE).write_text(a_json(leer_json(INDICE) | {clave: registro}), encoding="utf-8")
 
 
+def registrar_publicacion(opciones):
+    nombre = opciones.archivo.stem
+    texto = opciones.archivo.read_text(encoding="utf-8")
+    if opciones.archivo.suffix == ".html":
+        texto = texto_html.extraer(texto)
+    contenido = texto.encode()
+    ubicacion = f"fuentes/elperuano/{nombre}.txt"
+    registro = {
+        "archivo": ubicacion,
+        "titulo": opciones.titulo,
+        "editor": "Diario Oficial El Peruano",
+        "url": opciones.url,
+        "oficial": True,
+        "publicacion": opciones.fecha.isoformat(),
+        "captura": opciones.captura.isoformat(),
+        "sha256": resumen(contenido),
+    }
+
+    guardar(ubicacion, contenido)
+    (ROOT / INDICE).write_text(a_json(leer_json(INDICE) | {f"elperuano-{nombre}": registro}), encoding="utf-8")
+
+
 def registrar_edicion(opciones):
     clave = opciones.archivo.stem
     contenido = opciones.archivo.read_bytes()
@@ -97,7 +121,15 @@ def main():
     captura.add_argument("--captura", type=date.fromisoformat, default=date.today(), help="el día de la captura")
     captura.set_defaults(registrar=registrar_captura)
 
-    edicion = ordenes.add_parser("edicion", help="una edición de El Peruano, en un archivo con la clave de la norma por nombre")
+    publicacion = ordenes.add_parser("publicacion", help="una norma como la publicó El Peruano, en un .html de su portal o un .txt")
+    publicacion.add_argument("archivo", type=Path)
+    publicacion.add_argument("--titulo", required=True)
+    publicacion.add_argument("--url", required=True)
+    publicacion.add_argument("--fecha", type=date.fromisoformat, required=True, help="el día de la publicación")
+    publicacion.add_argument("--captura", type=date.fromisoformat, default=date.today(), help="el día de la captura")
+    publicacion.set_defaults(registrar=registrar_publicacion)
+
+    edicion = ordenes.add_parser("edicion",help="una edición de El Peruano, en un archivo con la clave de la norma por nombre")
     edicion.add_argument("archivo", type=Path)
     edicion.add_argument("--pdf", type=Path, required=True)
     edicion.add_argument("--titulo", required=True)

@@ -480,7 +480,8 @@ class Lector:
     def agregar_resto(self, numero, texto, inicio):
         resto = texto[inicio:]
         sin_marcas, marcas = g.separar_marcas(g.RECTIFICACION.sub("", resto))
-        if not sin_marcas or marcas or not g.es_rotulo(sin_marcas):
+        maximo = 300 if self.actual.clase == "articulo" else 220
+        if not sin_marcas or marcas or not g.es_rotulo(sin_marcas, maximo):
             if resto:
                 self.agregar(numero, resto)
             return

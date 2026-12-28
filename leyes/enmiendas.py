@@ -84,7 +84,7 @@ def publicacion(clave, registro):
 
 
 def crear_unidad(norma, unidades, enmienda):
-    """Abre un artículo nuevo, o un nivel nuevo, después de la unidad que indica «tras»."""
+    """Abre un artículo, un nivel o una disposición después de la unidad que indica «tras»."""
     clave, previa = enmienda["unidad"], unidades[enmienda["tras"]]
     if clave in unidades:
         raise ValueError(f"la enmienda incorpora una unidad que ya existe: {clave}")
@@ -94,6 +94,9 @@ def crear_unidad(norma, unidades, enmienda):
         clase, numero = enmienda["nivel"]
         ruta = (*(nivel for nivel in previa.ruta if nivel[0] != clase), (clase, numero))
         unidad = spij.Unidad(clave, "nivel", linea, ruta, previa.seccion, f"{clase} {numero}".upper())
+    elif previa.clase == "disposicion":
+        ordinal = clave.removeprefix(f"{previa.seccion}-").replace("-", " ").capitalize()
+        unidad = spij.Unidad(clave, "disposicion", linea, previa.ruta, previa.seccion, ordinal)
     else:
         unidad = spij.Unidad(clave, "articulo", linea, previa.ruta, previa.seccion, f"Artículo {clave}")
     unidades[clave] = unidad
@@ -182,10 +185,10 @@ def unir(renglones):
 
 
 def limpiar_sumilla(linea, texto):
-    rotulo = gramatica.ARTICULO.match(texto) or NUMERO_SUELTO.match(texto)
+    rotulo = gramatica.ARTICULO.match(texto) or NUMERO_SUELTO.match(texto) or gramatica.DISPOSICION.match(texto)
     sumilla = texto[rotulo.end():] if rotulo else gramatica.separar_comillas(texto)[0]
     sumilla = sumilla.strip().rstrip(".")
-    if not gramatica.es_rotulo(sumilla):
+    if not gramatica.es_rotulo(sumilla, maximo=300):
         raise ValueError(f"la línea no es una sumilla: {linea}")
     return sumilla
 

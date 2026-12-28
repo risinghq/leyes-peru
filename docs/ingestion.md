@@ -373,6 +373,16 @@ response and pass it with `--captura FILE`.
    python herramientas/registrar-fuente.py captura capturas/H767998.txt --titulo "Ley Orgánica de Municipalidades"
    ```
 
+   When SPIJ does not carry the law, archive it as El Peruano published it, and
+   give the acts that change it an `enmiendas` file, as below. The number in the
+   address is the one of the page of the law:
+
+   ```sh
+   curl -s https://busquedas.elperuano.pe/api/visor_html/2039240-2 -o capturas/ley-31419.html
+   python herramientas/registrar-fuente.py publicacion capturas/ley-31419.html --titulo "Ley 31419" \
+     --url https://busquedas.elperuano.pe/dispositivo/NL/2039240-2 --fecha 2022-02-15
+   ```
+
 2. Add it to `catalogo/instrumentos.json` with its inventory row, its first day
    in force, its number of articles, and the first and last lines of its text.
    Use the state `en revisión`. If the law puts some articles in force on

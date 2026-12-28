@@ -2545,5 +2545,76 @@
         "\\A[\\s\\S]*?(?=^TÍTULO I$)"
       ]
     }
+  },
+  "pe-ley-nombramiento-funcionarios-ley-27594": {
+    "titulo": "Ley que regula la Participación del Poder Ejecutivo en el Nombramiento y Designación de Funcionarios Públicos",
+    "estado": "verificado",
+    "inventario": "120020",
+    "desde": "2001-12-15",
+    "articulos": 8,
+    "capturas": [
+      {
+        "id": "H818077",
+        "inicio": "Artículo 1.- Forma de nombramiento",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-nombramiento-funcionarios-ley-27594",
+      "fecha": "2025-12-25",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\.)",
+        "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-ley-idoneidad-funcion-publica-ley-31419": {
+    "titulo": "Ley para Garantizar la Idoneidad en el Acceso y Ejercicio de la Función Pública",
+    "estado": "verificado",
+    "inventario": "120020",
+    "desde": "2022-02-16",
+    "articulos": 7,
+    "enmiendas": "catalogo/enmiendas-idoneidad-ley.json",
+    "capturas": [
+      {
+        "id": "elperuano-ley-31419",
+        "inicio": "CAPÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-idoneidad-funcion-publica-ley-31419",
+      "fecha": "2025-12-25",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+        "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-reglamento-idoneidad-funcion-publica-ds-053-2022-pcm": {
+    "titulo": "Reglamento de la Ley para Garantizar la Idoneidad en el Acceso y Ejercicio de la Función Pública",
+    "estado": "verificado",
+    "inventario": "120020",
+    "desde": "2022-05-19",
+    "articulos": 35,
+    "enmiendas": "catalogo/enmiendas-idoneidad-reglamento.json",
+    "aviso": "Los anexos 1 y 2 no se publicaron en el diario oficial: están en la página de SERVIR.",
+    "capturas": [
+      {
+        "id": "elperuano-ds-053-2022-pcm",
+        "inicio": "CAPÍTULO I",
+        "ocurrencia": 1,
+        "fin": "2068185-1"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-idoneidad-funcion-publica-ds-053-2022-pcm",
+      "fecha": "2025-12-25",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+      ]
+    }
   }
 }

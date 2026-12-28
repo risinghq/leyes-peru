@@ -1680,6 +1680,54 @@
       },
       "sha256": "35eecc2d16ac62299cba76195a1ee9e6d18addd2e3cb6fad9558598c21bdc7b4",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 21. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-nombramiento-funcionarios-ley-27594",
+      "title": "Ley que regula la Participación del Poder Ejecutivo en el Nombramiento y Designación de Funcionarios Públicos",
+      "instrument": "Ley N.° 27594",
+      "location": "ediciones/fundacionales/pe-ley-nombramiento-funcionarios-ley-27594.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120020",
+        "format": "application/pdf",
+        "cover_date": "2025-12-24",
+        "text_cutoff_date": "2025-12-24",
+        "pdf_sha256": "dba02339f0a20ba80da78c4469f6b6041e48fef9f50ef8803b390db2400c98eb"
+      },
+      "sha256": "cabfadfa427a06bb9a790632b744efafd024eb3519f48b927131e4eab739f189",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 3. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-idoneidad-funcion-publica-ley-31419",
+      "title": "Ley para Garantizar la Idoneidad en el Acceso y Ejercicio de la Función Pública",
+      "instrument": "Ley N.° 31419",
+      "location": "ediciones/fundacionales/pe-ley-idoneidad-funcion-publica-ley-31419.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120020",
+        "format": "application/pdf",
+        "cover_date": "2025-12-24",
+        "text_cutoff_date": "2025-12-24",
+        "pdf_sha256": "dba02339f0a20ba80da78c4469f6b6041e48fef9f50ef8803b390db2400c98eb"
+      },
+      "sha256": "3b70c5e33e3e88471559bb9880cb37fbaaae9bd2dcf04d8164d14aef7fbea442",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 7. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-idoneidad-funcion-publica-ds-053-2022-pcm",
+      "title": "Reglamento de la Ley para Garantizar la Idoneidad en el Acceso y Ejercicio de la Función Pública",
+      "instrument": "Decreto Supremo N.° 053-2022-PCM",
+      "location": "ediciones/fundacionales/pe-reglamento-idoneidad-funcion-publica-ds-053-2022-pcm.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120020",
+        "format": "application/pdf",
+        "cover_date": "2025-12-24",
+        "text_cutoff_date": "2025-12-24",
+        "pdf_sha256": "dba02339f0a20ba80da78c4469f6b6041e48fef9f50ef8803b390db2400c98eb"
+      },
+      "sha256": "26da8f365f326556bcb834deee09e20787a52296bfed2df9199db712b37bd455",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 9 21. Retains amendment notes."
     }
   ]
 }

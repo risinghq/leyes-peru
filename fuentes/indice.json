@@ -1831,5 +1831,85 @@
     "publicacion": "2019-02-19",
     "captura": "2026-12-28",
     "sha256": "a38e8662f524058df04f1fb5c7d6cfcb07b7633ab8890dc83262c7a2f0d75fb9"
+  },
+  "elperuano-ley-31419": {
+    "archivo": "fuentes/elperuano/ley-31419.txt",
+    "titulo": "Ley 31419. Idoneidad en el acceso y ejercicio de la función pública de libre designación y remoción",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2039240-2",
+    "oficial": true,
+    "publicacion": "2022-02-15",
+    "captura": "2026-12-28",
+    "sha256": "b845d22f9cc809d1ace005c547a0fdd3e436929758321691ee6e7bfde2c66d8c"
+  },
+  "elperuano-ds-053-2022-pcm": {
+    "archivo": "fuentes/elperuano/ds-053-2022-pcm.txt",
+    "titulo": "Decreto Supremo 053-2022-PCM. Reglamento de la Ley 31419",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2068185-1",
+    "oficial": true,
+    "publicacion": "2022-05-18",
+    "captura": "2026-12-28",
+    "sha256": "864fd9469eefc6ad0576d46b387def461f096ba47abb5d7ba617c17bea9fc169"
+  },
+  "elperuano-ley-32392": {
+    "archivo": "fuentes/elperuano/ley-32392.txt",
+    "titulo": "Ley 32392. Nueva Ley General de Turismo",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2413694-1",
+    "oficial": true,
+    "publicacion": "2025-06-27",
+    "captura": "2026-12-28",
+    "sha256": "5ad43e8cbd243ae78637466aa0233524294f64239c10516ef0415bc58986fbcc"
+  },
+  "elperuano-ley-31649": {
+    "archivo": "fuentes/elperuano/ley-31649.txt",
+    "titulo": "Ley 31649. Publicación de normas municipales en la edición electrónica de El Peruano",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2138294-1",
+    "oficial": true,
+    "publicacion": "2022-12-28",
+    "captura": "2026-12-28",
+    "sha256": "dc4767021c132675d05bd837eb4f454732351964f0221e7dae4e4358b8239b84"
+  },
+  "elperuano-ley-32507": {
+    "archivo": "fuentes/elperuano/ley-32507.txt",
+    "titulo": "Ley 32507. Modifica la Ley 31419, de idoneidad en la función pública",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2463048-1",
+    "oficial": true,
+    "publicacion": "2025-11-27",
+    "captura": "2026-12-28",
+    "sha256": "33e355deedb735ae22da1598553f7c90ed18e17282eeb66f55a76d9c1f406102"
+  },
+  "elperuano-ds-127-2024-pcm": {
+    "archivo": "fuentes/elperuano/ds-127-2024-pcm.txt",
+    "titulo": "Decreto Supremo 127-2024-PCM. Modifica el Reglamento de la Ley 31419",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2346692-2",
+    "oficial": true,
+    "publicacion": "2024-11-22",
+    "captura": "2026-12-28",
+    "sha256": "c646b91b3b20ab12f8370fefb63902cbe7e620e4ef47a8ff96bee93c4baace29"
+  },
+  "elperuano-ds-145-2025-pcm": {
+    "archivo": "fuentes/elperuano/ds-145-2025-pcm.txt",
+    "titulo": "Decreto Supremo 145-2025-PCM. Modifica el Reglamento de la Ley 31419",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2471572-1",
+    "oficial": true,
+    "publicacion": "2025-12-24",
+    "captura": "2026-12-28",
+    "sha256": "f21faf9a6e0a8eab536e229a37da7cd0012df82960d0a669886e685aa05b8272"
+  },
+  "H818077": {
+    "archivo": "fuentes/spij/H818077.txt",
+    "titulo": "Ley 27594",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H818077",
+    "oficial": true,
+    "publicacion": "2001-12-14",
+    "captura": "2026-12-28",
+    "sha256": "5d5a4a460ed9607254e5be71be27aab0b6b984bae561b14e2a0637d434116437"
   }
 }

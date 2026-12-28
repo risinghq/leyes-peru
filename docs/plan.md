@@ -30,8 +30,8 @@ python -m leyes check
 | 3. Four laws, procedure       | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure       | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                      | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
-| 5. National inventory         | Laws verified                                            | 59 of 157      | Open   |
-| 5. National inventory         | Laws with dated text                                     | 59 of 157      | Open   |
+| 5. National inventory         | Laws verified                                            | 60 of 157      | Open   |
+| 5. National inventory         | Laws with dated text                                     | 60 of 157      | Open   |
 | 5. First wave, text           | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text           | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure      | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
@@ -41,7 +41,7 @@ python -m leyes check
 | 5. Second wave, procedure     | Other amending laws with a bill and a dated approval     | 163 of 166     | Open   |
 | 5. Second wave, procedure     | Approvals with a tally, or a reason for the lack         | 163 of 163     | Closed |
 | 5. Third wave, Laboral        | Inventory rows verified                                  | 28 of 28       | Closed |
-| 5. Third wave, Administrativo | Inventory rows verified                                  | 12 of 18       | Open   |
+| 5. Third wave, Administrativo | Inventory rows verified                                  | 13 of 18       | Open   |
 
 ## Milestone 1: text of the Constitution
 
@@ -487,12 +487,15 @@ in the archive.
 
 ### Third wave: Administrativo
 
-Twelve of the 18 rows are verified. The pending ones are 19, 70004, 80006,
-100012, 120020 and 120024.
+Thirteen of the 18 rows are verified. The pending ones are 19, 70004, 80006,
+100012 and 120024.
 
 - **Virtual sessions of 2020.** Their vote sheets are tables with tick marks,
   which the sheet reader does not parse. The three lists of Ley 31112 were read
   by eye, and each adds up to its printed tally.
+- **Norms that SPIJ does not return.** Their text comes from El Peruano's own
+  page. Later acts are applied from their publications, since no annotation
+  announces them. Row 120020 is the first one made this way.
 
 ### Start clauses
 

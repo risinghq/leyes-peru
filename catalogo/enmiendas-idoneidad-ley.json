@@ -1,0 +1,9 @@
+[
+  {"unidad": "3", "acto": "ley-32507", "sin_nota": true, "tramos": [{"lineas": [17, 21], "desde": "d) ", "hasta": "e) "}]},
+  {"unidad": "4", "acto": "ley-32507", "sin_nota": true, "tramos": [{"lineas": [23, 23], "sumilla": true}, {"lineas": [24, 29], "desde": "Los siguientes", "hasta": "Los requisitos mínimos"}]},
+  {"unidad": "4-A", "acto": "ley-32507", "sin_nota": true, "tras": "4", "tramos": [{"lineas": [42, 42], "sumilla": true}, {"lineas": [43, 53]}]},
+  {"unidad": "5", "acto": "ley-32507", "sin_nota": true, "entero": true, "tramos": [{"lineas": [31, 31], "sumilla": true}, {"lineas": [32, 35]}]},
+  {"unidad": "complementarias-finales-tercera", "acto": "ley-32507", "sin_nota": true, "entero": true, "tramos": [{"lineas": [38, 38], "sumilla": true}, {"lineas": [39, 39]}]},
+  {"unidad": "complementarias-finales-quinta", "acto": "ley-32507", "sin_nota": true, "tras": "complementarias-finales-cuarta", "tramos": [{"lineas": [56, 56], "sumilla": true}, {"lineas": [57, 58]}]},
+  {"unidad": "complementarias-finales-sexta", "acto": "ley-32507", "sin_nota": true, "tras": "complementarias-finales-quinta", "tramos": [{"lineas": [59, 59], "sumilla": true}, {"lineas": [60, 61]}]}
+]
