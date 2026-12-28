@@ -599,7 +599,70 @@
     "publicacion": "1994-06-04",
     "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26326.pdf",
     "clase": "otra norma",
-    "norma": "pe-codigo-penal-dl-635"
+    "norma": "pe-codigo-penal-dl-635",
+    "vigencia": {
+      "desde": "1994-08-03",
+      "no_antes": "1994-06-05",
+      "clausula": "La presente Ley entra en vigencia a los 60 días siguientes de su publicación en el diario oficial \"El Peruano\".",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26326.pdf",
+      "criterio": "Artículo 3. El plazo empieza el día siguiente de la publicación."
+    }
+  },
+  "ley-26332": {
+    "titulo": "Ley 26332. Incorporación del artículo sobre cultivo de adormidera",
+    "publicacion": "1994-06-24",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26332.pdf",
+    "clase": "otra norma",
+    "norma": "pe-codigo-penal-dl-635",
+    "vigencia": {
+      "desde": "1994-07-24",
+      "no_antes": "1994-06-25",
+      "clausula": "La presente ley entra en vigencia a los 30 días de su publicación en el Diario Oficial \"El Peruano\".",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26332.pdf",
+      "criterio": "Cuarta disposición. El plazo empieza el día siguiente de la publicación."
+    }
+  },
+  "ley-28677": {
+    "titulo": "Ley 28677. Ley de la Garantía Mobiliaria",
+    "publicacion": "2006-03-01",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28677.pdf",
+    "clase": "derogación",
+    "norma": "pe-codigo-civil-dl-295",
+    "vigencia": {
+      "desde": "2006-05-30",
+      "no_antes": "2006-03-02",
+      "clausula": "La presente Ley entrará en vigencia a los noventa días de su publicación en el Diario Oficial El Peruano.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28677.pdf",
+      "criterio": "Primera disposición final. Son días calendario según el artículo 2, inciso 8. El plazo empieza el día siguiente de la publicación."
+    }
+  },
+  "ley-25224": {
+    "titulo": "Ley 25224. Modifica la compensación por tiempo de servicios de la carrera administrativa",
+    "publicacion": "1990-06-03",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25224.pdf",
+    "clase": "otra norma",
+    "norma": "pe-ley-carrera-administrativa-dl-276",
+    "vigencia": {
+      "desde": "1990-06-04",
+      "no_antes": "1990-06-03",
+      "clausula": "La presente ley entra en vigencia al día siguiente de su publicación en el diario Oficial \"El Peruano\".",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25224.pdf",
+      "criterio": "Artículo 3."
+    }
+  },
+  "ley-26488": {
+    "titulo": "Ley 26488. Modifica la Ley de Bases de la Carrera Administrativa y la Ley Marco del Proceso Presupuestario",
+    "publicacion": "1995-06-21",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26488.pdf",
+    "clase": "otra norma",
+    "norma": "pe-ley-carrera-administrativa-dl-276",
+    "vigencia": {
+      "desde": "1995-06-21",
+      "no_antes": "1995-06-21",
+      "clausula": "La presente Ley regirá a partir del día de su publicación en el Diario Oficial \"El Peruano\".",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26488.pdf",
+      "criterio": "Artículo 3."
+    }
   },
   "ley-26926": {
     "titulo": "Ley 26926. Incorporación del título de delitos contra la humanidad",
