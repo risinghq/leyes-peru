@@ -564,12 +564,16 @@ class Lector:
         """La ley puede repetir un inciso en dos listas, o un párrafo bajo dos incisos.
 
         No puede repetir un párrafo dentro del mismo inciso. Si las copias son de
-        normas distintas, falta cerrar la anterior.
+        normas distintas, falta cerrar la anterior. Los puntos suspensivos marcan
+        lo que una cita omite y se repiten.
         """
         vistos, actos = set(), {}
         lista, inciso = ("", ""), ""
         for parrafo in parrafos:
             texto = parrafo.texto
+            if g.PARRAFO_OMITIDO.fullmatch(texto):
+                continue
+
             rotulado = g.etiqueta(texto) is not None
             copia = texto, parrafo.cita if parrafo.dentro_de_numeral else 0, lista if rotulado else inciso
             acto = actos.setdefault(copia[:2], parrafo.acto)
@@ -672,7 +676,7 @@ class Lector:
         hallazgo = g.RECTIFICACION.search(texto)
         if hallazgo:
             self.actual.notas.append(Nota(numero, hallazgo[1], None))
-        texto = g.MARCADOR_DE_ENLACE.sub("", texto)
+        texto = g.FIN_DE_ACLARACION_PEGADA.sub(" ", g.MARCADOR_DE_ENLACE.sub("", texto))
         return g.ACLARACION_EN_NORMA.sub("", g.RECTIFICACION.sub("", texto)).strip()
 
     def empezar_sustitucion(self, cuerpo, abre):

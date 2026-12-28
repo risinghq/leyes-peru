@@ -1184,6 +1184,54 @@
       },
       "sha256": "9f1073c9d8c34fabd929784f64abba7c949a5e4f8e3d193003edaad3d0eb2917",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 7. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-teletrabajo-ds-002-2023-tr",
+      "title": "Reglamento de la Ley 31572, Ley del Teletrabajo",
+      "instrument": "Decreto Supremo N.° 002-2023-TR",
+      "location": "ediciones/fundacionales/pe-reglamento-teletrabajo-ds-002-2023-tr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90007",
+        "format": "application/pdf",
+        "cover_date": "2026-07-22",
+        "text_cutoff_date": "2026-07-22",
+        "pdf_sha256": "3a1e005cd21dca0c03c1aab12db215fa032f5e5d2b560ee40832544103761b52"
+      },
+      "sha256": "a03d4734076de93daaf44165b46b093ed904bd90f4b5be4befcb376fd4b9c0eb",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 11 29. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-seguridad-salud-trabajo-ley-29783",
+      "title": "Ley de Seguridad y Salud en el Trabajo",
+      "instrument": "Ley N.° 29783",
+      "location": "ediciones/fundacionales/pe-ley-seguridad-salud-trabajo-ley-29783.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=38",
+        "format": "application/pdf",
+        "cover_date": "2022-04-28",
+        "text_cutoff_date": "2022-04-28",
+        "pdf_sha256": "5123c05b7c61eaee92f541dc3b9faa5b07a106bc0f602a276b267b5adf160f7e"
+      },
+      "sha256": "c550586dcf9d46499aa4c27f9fb92227a758e2b7ed210fe8df5943017d9844cc",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 20. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-seguridad-salud-trabajo-ds-005-2012-tr",
+      "title": "Reglamento de la Ley 29783, Ley de Seguridad y Salud en el Trabajo",
+      "instrument": "Decreto Supremo N.° 005-2012-TR",
+      "location": "ediciones/fundacionales/pe-reglamento-seguridad-salud-trabajo-ds-005-2012-tr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=38",
+        "format": "application/pdf",
+        "cover_date": "2022-04-28",
+        "text_cutoff_date": "2022-04-28",
+        "pdf_sha256": "5123c05b7c61eaee92f541dc3b9faa5b07a106bc0f602a276b267b5adf160f7e"
+      },
+      "sha256": "521ea2e11ae8cd7e506f188c3488e0346c97a0ae2d3032c2a741873024321a00",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 22 55. Retains amendment notes."
     }
   ]
 }

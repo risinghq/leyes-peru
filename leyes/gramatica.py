@@ -87,6 +87,7 @@ NUMERAL_CON_CITA = re.compile(r'^\d+\.\s+["“«]\s*Art[íi]culo\b', re.IGNORECA
 ACLARACION_EN_NORMA = re.compile(r"\s*\(\*\)\s*NOTA SPIJ")
 """La coma que sigue a la marca es de la norma. En una anotación es de la marca."""
 ACLARACION_EN_ANOTACION = re.compile(rf"{ACLARACION_EN_NORMA.pattern},?")
+FIN_DE_ACLARACION_PEGADA = re.compile(r"(?<=NOTA SPIJ)(?=\w)")
 MARCADOR_DE_ENLACE = re.compile(r"\$\{MP_\d+_\d+\}\$")
 RECTIFICACION = re.compile(
     r"\s*\((?:\*|\d)\)\s*(RECTIFICADO POR FE DE ERRATAS)\b(?:\s*[.:]?\s*(?=$|\((?:\*|\d))|(?=\s*[-\w,]))", re.IGNORECASE
@@ -171,6 +172,7 @@ ETIQUETA_CITADA = re.compile(r"\b(?!y\s+p[áa]rrafo)(\d{1,2}(?:\.\d{1,2})?|[a-z�
 INCISO_CITADO = re.compile(r"\b(?:incisos?|literal(?:es)?|numeral(?:es)?)\s+(?:\w{1,3}\)(?:,|\s+[yeo]\b)?\s*)+", re.IGNORECASE)
 """El paréntesis de «inciso d)» no cierra ninguno."""
 OMISION = re.compile(r"\.\.\.|…")
+PARRAFO_OMITIDO = re.compile(rf"\(?(?:{OMISION.pattern})\)?")
 COMILLAS = re.compile(r"[\"“”«»]")
 APERTURA = re.compile(r"^\s*[\"“”«]\s*")
 CIERRE = re.compile(r"\s*[\"”“»]\s*([.;]?)\s*$")

@@ -860,6 +860,12 @@ class CodigosTest(unittest.TestCase):
 
         self.assertIn("contracatuela, cuando corresponde, será", resultado.stdout)
 
+    def test_una_aclaracion_editorial_no_une_las_palabras_que_separa(self):
+        reglamento = ("--norma", "pe-reglamento-seguridad-salud-trabajo-ds-005-2012-tr")
+        resultado = consulta("buscar", "actos condiciones subestándares", *reglamento)
+
+        self.assertIn("Causas Inmediatas", resultado.stdout)
+
     def test_la_consulta_dice_si_el_codigo_procesal_penal_regia_en_el_distrito(self):
         procesal = ("--norma", "pe-codigo-procesal-penal-dl-957")
         for articulo, fecha, distrito, aviso in (

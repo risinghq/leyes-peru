@@ -16350,6 +16350,52 @@
       }
     ]
   },
+  "ley-31246": {
+    "proyecto": "05474/2020-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05474",
+    "seguimientos": [
+      {
+        "fecha": "2021-03-04",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto sustitutorio en primera votación por 89 votos a favor, 3 en contra y 6 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0547420210304.pdf#page=2",
+        "votos": {
+          "favor": 89,
+          "contra": 3,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2021-03-04",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 86 votos a favor, 2 en contra y 6 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0547420210304.pdf#page=2",
+        "votos": {
+          "favor": 86,
+          "contra": 2,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2021-06-09",
+        "estado": "APROBADA LA INSISTENCIA",
+        "detalle": "El Pleno aprobó la insistencia en la autógrafa observada por 96 votos a favor, ninguno en contra y 9 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVI0547420210609.pdf#page=2",
+        "votos": {
+          "favor": 96,
+          "contra": 0,
+          "abstencion": 9
+        }
+      },
+      {
+        "fecha": "2021-06-25",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31246",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31246-LEY.pdf"
+      }
+    ]
+  },
   "ley-31270": {
     "proyecto": "05100/2020-CR",
     "acumulados": [

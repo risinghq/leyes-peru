@@ -1501,5 +1501,35 @@
     "publicacion": "2020-02-10",
     "captura": "2026-12-28",
     "sha256": "8fc696fe7abe149a8d0ede9a179ba5118684fad0327789f0f018428a7cab7339"
+  },
+  "H1342061": {
+    "archivo": "fuentes/spij/H1342061.txt",
+    "titulo": "Reglamento de la Ley 31572, Ley del Teletrabajo",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1342061",
+    "oficial": true,
+    "publicacion": "2023-02-26",
+    "captura": "2026-12-28",
+    "sha256": "e916f2b59e7dca942228817c2e5e81e825f2d82d2a9df384ad0a05f38326d1bf"
+  },
+  "H1038071": {
+    "archivo": "fuentes/spij/H1038071.txt",
+    "titulo": "Ley de Seguridad y Salud en el Trabajo",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1038071",
+    "oficial": true,
+    "publicacion": "2011-08-20",
+    "captura": "2026-12-28",
+    "sha256": "d0cac30516f732ea1efc16cd1166052b12d31bea460801951493addef2026a6e"
+  },
+  "H1053881": {
+    "archivo": "fuentes/spij/H1053881.txt",
+    "titulo": "Reglamento de la Ley 29783, Ley de Seguridad y Salud en el Trabajo",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1053881",
+    "oficial": true,
+    "publicacion": "2012-04-25",
+    "captura": "2026-12-28",
+    "sha256": "c81a2e3fbc2825a8719ef32f3017731d24faa427eb2e04c876d0b6983d2c4596"
   }
 }

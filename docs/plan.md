@@ -30,8 +30,8 @@ python -m leyes check
 | 3. Four laws, procedure    | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure    | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
-| 5. National inventory      | Laws verified                                            | 45 of 157      | Open   |
-| 5. National inventory      | Laws with dated text                                     | 45 of 157      | Open   |
+| 5. National inventory      | Laws verified                                            | 47 of 157      | Open   |
+| 5. National inventory      | Laws with dated text                                     | 47 of 157      | Open   |
 | 5. First wave, text        | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text        | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure   | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
@@ -40,7 +40,7 @@ python -m leyes check
 | 5. Second wave, text       | Provisions without a known date of commencement          | 1 open         | Open   |
 | 5. Second wave, procedure  | Other amending laws with a bill and a dated approval     | 163 of 166     | Open   |
 | 5. Second wave, procedure  | Approvals with a tally, or a reason for the lack         | 163 of 163     | Closed |
-| 5. Third wave, Laboral     | Inventory rows verified                                  | 23 of 28       | Open   |
+| 5. Third wave, Laboral     | Inventory rows verified                                  | 25 of 28       | Open   |
 
 ## Milestone 1: text of the Constitution
 
@@ -461,9 +461,8 @@ Two first days in force needed a decision:
 
 ### Third wave: Laboral
 
-Five of the 28 rows are pending: 38, 47, 76, 78 and 90007 of the inventory. A
-row closes when the law and its regulation are both in the archive. Row 90007
-lacks its regulation, D. S. 002-2023-TR.
+Three of the 28 rows are pending: 47, 76 and 78 of the inventory. A row closes
+when the law and its regulation are both in the archive.
 
 - **Regulation of the Carrera Administrativa.** The sources disagree on the day
   D. S. 005-90-PCM was published. SPIJ gives January 18, 1990, the edition of El
@@ -471,6 +470,9 @@ lacks its regulation, D. S. 002-2023-TR.
   because no scan of the gazette was found.
 - **Regulation of the modalidades formativas.** SPIJ does not carry the annex of
   occupations of D. S. 007-2005-TR, and the text says so.
+- **Annexes of telework and of safety at work.** SPIJ links the annexes of D. S.
+  002-2023-TR and the forms of D. S. 005-2012-TR as PDF files. The archive holds
+  neither, and both texts say so.
 - **Bills.** Ley 25224 has a recorded gap. The Senate index lists bill 3028 on
   the same article, but does not say that it became the law.
 
