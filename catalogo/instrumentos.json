@@ -4415,5 +4415,31 @@
     },
     "edicion": true,
     "aviso": "Falta el anexo, un glosario de términos que el Decreto Supremo 098-2025-PCM modificó."
+  },
+  "pe-ley-general-sistema-financiero-seguros-ley-26702": {
+    "titulo": "Ley General del Sistema Financiero y del Sistema de Seguros y Orgánica de la Superintendencia de Banca y Seguros",
+    "estado": "verificado",
+    "inventario": "100009",
+    "desde": "1996-12-10",
+    "articulos": 381,
+    "capturas": [
+      {
+        "id": "H773064",
+        "inicio": "TITULO PRELIMINAR",
+        "ocurrencia": 1,
+        "fin": "ANEXO - GLOSARIO"
+      }
+    ],
+    "cuadros": ["H773064:5625", "H773064:8377"],
+    "contraste": {
+      "compilacion": "pe-ley-general-sistema-financiero-seguros-ley-26702",
+      "fecha": "2025-06-01",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+        "^“?ANEXO - GLOSARIO[\\s\\S]*\\Z"
+      ]
+    },
+    "edicion": true,
+    "aviso": "Falta el anexo, un glosario de términos."
   }
 }

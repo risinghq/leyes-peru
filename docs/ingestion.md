@@ -424,8 +424,8 @@ Some captures need one more key in `catalogo/instrumentos.json`:
   `-repetido`.
 - `cuadros`: the article prints a table, and the capture gives one line per
   cell, or it lists requirements for several cases and some of them repeat. The
-  key lists the heading line of each such unit. The check for a repeated
-  paragraph skips it.
+  key lists the heading line of each such unit. The checks for a repeated
+  paragraph and a repeated numeral skip it.
 - `citados`: the article quotes an article, a title or a disposition of another
   law, and the quoted heading has the same form as the headings of this law. The
   key lists the line of each quoted heading, which stays as text of the article

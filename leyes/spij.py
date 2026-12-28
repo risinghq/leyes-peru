@@ -574,10 +574,11 @@ class Lector:
 
     def incoherencia(self, unidad, version):
         parrafos = [p for p in parrafos_en(unidad, version["desde"]) if not p.es_sumilla and not g.CREDITO.match(p.texto)]
-        if unidad.linea not in self.cuadros and self.repite_un_parrafo(parrafos):
-            return "versión con un párrafo repetido"
-        if self.repite_un_numeral([p.texto for p in parrafos if not p.dentro_de_numeral]):
-            return "versión con un numeral repetido"
+        if unidad.linea not in self.cuadros:
+            if self.repite_un_parrafo(parrafos):
+                return "versión con un párrafo repetido"
+            if self.repite_un_numeral([p.texto for p in parrafos if not p.dentro_de_numeral]):
+                return "versión con un numeral repetido"
         if not parrafos and any(p.desde > version["desde"] for p in unidad.parrafos) and not self.derogacion_registrada(unidad, version):
             return "intervalo sin texto vigente"
         return None

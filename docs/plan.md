@@ -30,8 +30,8 @@ python -m leyes check
 | 3. Four laws, procedure       | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure       | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                      | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
-| 5. National inventory         | Laws verified                                            | 95 of 157      | Open   |
-| 5. National inventory         | Laws with dated text                                     | 95 of 157      | Open   |
+| 5. National inventory         | Laws verified                                            | 96 of 157      | Open   |
+| 5. National inventory         | Laws with dated text                                     | 96 of 157      | Open   |
 | 5. First wave, text           | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text           | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure      | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
@@ -45,7 +45,7 @@ python -m leyes check
 | 5. Third wave, Medio Ambiente | Inventory rows verified                                  | 11 of 11       | Closed |
 | 5. Third wave, Familia        | Inventory rows verified                                  | 6 of 6         | Closed |
 | 5. Third wave, Penal          | Inventory rows verified                                  | 5 of 5         | Closed |
-| 5. Third wave, Tributario     | Inventory rows verified                                  | 3 of 5         | Open   |
+| 5. Third wave, Tributario     | Inventory rows verified                                  | 4 of 5         | Open   |
 | 5. Third wave, Digital        | Inventory rows verified                                  | 5 of 5         | Closed |
 
 ## Milestone 1: text of the Constitution
@@ -576,9 +576,16 @@ tax crimes and computer crimes.
 
 ### Third wave: Tributario
 
-Three of the 5 rows are verified: municipal taxes, the early recovery of sales
-tax and the fight against tax evasion. Payment receipts and the banking law are
-pending.
+Four of the 5 rows are verified: municipal taxes, the early recovery of sales
+tax, the fight against tax evasion and the banking law. Payment receipts are
+pending: about 80 resolutions of SUNAT amend their regulation.
+
+- **Banking law.** The archive leaves out the glossary of Law 26702, and the
+  text says so.
+- **Votes on Law 27693 and Law 31143.** Congress publishes only the attendance
+  of the first vote on Law 27693, of March 6, 2002. The address of the two votes
+  on Law 31143, of December 30, 2020, gives no sheet. The archive has no tally
+  for these three.
 
 - **Municipal taxes.** Law 29363 changes the property tax, which is annual. The
   archive starts it on January 1, 2010, because article 74 of the Constitution

@@ -2646,5 +2646,159 @@
       "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1036307",
       "criterio": "Los treinta días hábiles se cuentan desde el día siguiente a la publicación. No cuentan los feriados del 28 y 29 de julio y del 30 de agosto, ni el 29 de agosto, que el Decreto Supremo 019-2011-PCM declaró no laborable para el sector público."
     }
+  },
+  "ley-27287": {
+    "titulo": "Ley 27287. Ley de Títulos Valores",
+    "norma": "pe-ley-general-sistema-financiero-seguros-ley-26702",
+    "publicacion": "2000-06-19",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27287.pdf",
+    "clase": "otra norma",
+    "vigencia": {
+      "desde": "2000-10-17",
+      "no_antes": "2000-06-20",
+      "clausula": "La presente Ley entrará en vigencia a partir de los 120 (ciento veinte) días siguientes desde su publicación en el Diario Oficial El Peruano.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27287.pdf",
+      "criterio": "Artículo 278. Son días calendario, contados desde el día siguiente a la publicación."
+    }
+  },
+  "ley-27584": {
+    "titulo": "Ley 27584. Ley que regula el proceso contencioso administrativo",
+    "norma": "pe-ley-general-sistema-financiero-seguros-ley-26702",
+    "publicacion": "2001-12-07",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27584.pdf",
+    "clase": "otra norma",
+    "vigencia": {
+      "desde": "2002-04-15",
+      "no_antes": "2001-12-08",
+      "clausula": "La presente Ley entrará en vigencia al día siguiente de su publicación y la Ley N° 27584 a los treinta (30) días posteriores de dicha publicación.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27684.pdf",
+      "criterio": "La Ley 27684, publicada el 16 de marzo de 2002, aplazó en su artículo 5 el inicio de la Ley 27584. Los treinta días son calendario y se cuentan desde el día siguiente a esa publicación."
+    }
+  },
+  "ley-29623": {
+    "titulo": "Ley 29623. Promueve el financiamiento a través de la factura comercial",
+    "norma": "pe-ley-general-sistema-financiero-seguros-ley-26702",
+    "publicacion": "2010-12-07",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29623.pdf",
+    "clase": "otra norma",
+    "vigencia": {
+      "desde": "2011-06-05",
+      "no_antes": "2010-12-08",
+      "clausula": "La presente Ley entra en vigencia a los ciento ochenta (180) días contados a partir de la fecha de su publicación en el diario oficial El Peruano.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29623.pdf",
+      "criterio": "Son días calendario. El plazo empieza el día siguiente de la publicación."
+    }
+  },
+  "ley-29946": {
+    "titulo": "Ley 29946. Ley del Contrato de Seguro",
+    "norma": "pe-ley-general-sistema-financiero-seguros-ley-26702",
+    "publicacion": "2012-11-27",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29946.pdf",
+    "clase": "otra norma",
+    "vigencia": {
+      "desde": "2013-05-26",
+      "no_antes": "2012-11-28",
+      "clausula": "Esta Ley entrará en vigencia a partir de los ciento ochenta (180) días desde su publicación.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29946.pdf",
+      "criterio": "Novena disposición complementaria final y modificatoria. Son días calendario. El plazo empieza el día siguiente de la publicación."
+    }
+  },
+  "ley-30052": {
+    "titulo": "Ley 30052. Ley de las Operaciones de Reporte",
+    "norma": "pe-ley-general-sistema-financiero-seguros-ley-26702",
+    "publicacion": "2013-06-27",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30052.pdf",
+    "clase": "otra norma",
+    "vigencia": {
+      "desde": "2013-12-25",
+      "no_antes": "2013-06-28",
+      "clausula": "La presente Ley entra en vigencia al día siguiente de vencido el plazo señalado en el primer párrafo de la presente disposición complementaria final",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30052.pdf",
+      "criterio": "El plazo es de ciento ochenta días siguientes a la publicación y venció el 24 de diciembre de 2013."
+    }
+  },
+  "decreto-legislativo-1321": {
+    "titulo": "Decreto Legislativo 1321. Fomenta la inversión de empresas bancarias en el sistema financiero peruano",
+    "norma": "pe-ley-general-sistema-financiero-seguros-ley-26702",
+    "publicacion": "2017-01-05",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Decretos/Legislativos/2017/01321.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2019-01-01",
+      "no_antes": "2017-01-06",
+      "clausula": "El presente Decreto Legislativo entra en vigencia a partir del 01 de enero del 2019.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Decretos/Legislativos/2017/01321.pdf",
+      "criterio": "Primera disposición complementaria final."
+    }
+  },
+  "ley-30741": {
+    "titulo": "Ley 30741. Regula la hipoteca inversa",
+    "norma": "pe-ley-general-sistema-financiero-seguros-ley-26702",
+    "publicacion": "2018-03-28",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30741-LEY.pdf",
+    "clase": "otra norma",
+    "vigencia": {
+      "desde": "2018-09-06",
+      "no_antes": "2018-03-29",
+      "clausula": "La presente ley entra en vigencia a partir del día siguiente de la publicación de su reglamento, con excepción de la primera disposición complementaria final, que entra en vigencia el día siguiente de su publicación.",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1687860-8",
+      "criterio": "El Decreto Supremo 202-2018-EF aprobó el reglamento y se publicó el 5 de setiembre de 2018. La primera disposición complementaria final es de la propia Ley 30741 y no cambia esta ley."
+    }
+  },
+  "decreto-de-urgencia-013-2020": {
+    "titulo": "Decreto de Urgencia 013-2020. Promueve el financiamiento de la MIPYME, emprendimientos y startups",
+    "norma": "pe-ley-general-sistema-financiero-seguros-ley-26702",
+    "publicacion": "2020-01-23",
+    "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Decretos/Urgencias/2020/DU-013-2020-OF.pdf",
+    "clase": "otra norma",
+    "vigencia": {
+      "desde": "2020-04-22",
+      "no_antes": "2020-01-24",
+      "clausula": "la Primera, Segunda, Tercera, Cuarta, Quinta y Sexta Disposiciones Complementarias Modificatorias entran en vigencia de forma progresiva y condicionada a la vigencia de las disposiciones contenidas en los Títulos I y IV del presente Decreto de Urgencia, según corresponda.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Decretos/Urgencias/2020/DU-013-2020-OF.pdf",
+      "criterio": "El Título IV, sobre arrendamiento financiero, rige a los noventa días de la publicación, y el Título I, a los diez meses. El decreto no asigna cada cambio a un título. Se toma la fecha del Título IV, el primero de los dos en regir."
+    }
+  },
+  "decreto-legislativo-1531": {
+    "titulo": "Decreto Legislativo 1531. Modifica la Ley General del Sistema Financiero y del Sistema de Seguros",
+    "norma": "pe-ley-general-sistema-financiero-seguros-ley-26702",
+    "publicacion": "2022-03-19",
+    "fuente": "https://leyes.congreso.gob.pe/Documentos/2021_2026/Decretos/Legislativos/2022/DL-1531.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2022-03-20",
+      "no_antes": "2022-03-20",
+      "clausula": "El presente Decreto Legislativo entra en vigencia al día siguiente de su publicación en el Diario Oficial El Peruano",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2021_2026/Decretos/Legislativos/2022/DL-1531.pdf",
+      "criterio": "Tercera disposición complementaria final, que señala otra fecha para los artículos sobre requerimientos de capital.",
+      "aparte": [
+        {
+          "unidades": ["184", "185", "186", "194", "199", "199-A", "199-B", "218", "233"],
+          "desde": "2023-01-01",
+          "no_antes": "2022-03-20",
+          "clausula": "salvo las modificaciones [...] de los artículos 184, 185, 186, 194, 199, 218 y 233, la incorporación de los artículos 199-A y 199-B [...], que entran en vigencia el 01 de enero de 2023.",
+          "fuente": "https://leyes.congreso.gob.pe/Documentos/2021_2026/Decretos/Legislativos/2022/DL-1531.pdf",
+          "criterio": "Tercera disposición complementaria final."
+        },
+        {
+          "unidades": ["95"],
+          "parrafo": "g) Cuando el patrimonio efectivo sea menor al requerido en el numeral 3",
+          "desde": "2023-01-01",
+          "no_antes": "2022-03-20",
+          "clausula": "salvo las modificaciones del literal g) del numeral 2 del artículo 95 [...], que entran en vigencia el 01 de enero de 2023.",
+          "fuente": "https://leyes.congreso.gob.pe/Documentos/2021_2026/Decretos/Legislativos/2022/DL-1531.pdf",
+          "criterio": "Tercera disposición complementaria final."
+        },
+        {
+          "unidades": ["104"],
+          "parrafo": "3. En el caso de empresas del sistema financiero, cuando el patrimonio efectivo sea menos de la mitad del requerido en el numeral 3",
+          "desde": "2023-01-01",
+          "no_antes": "2022-03-20",
+          "clausula": "salvo las modificaciones [...] del numeral 3 del artículo 104 [...], que entran en vigencia el 01 de enero de 2023.",
+          "fuente": "https://leyes.congreso.gob.pe/Documentos/2021_2026/Decretos/Legislativos/2022/DL-1531.pdf",
+          "criterio": "Tercera disposición complementaria final."
+        }
+      ]
+    }
   }
 }
