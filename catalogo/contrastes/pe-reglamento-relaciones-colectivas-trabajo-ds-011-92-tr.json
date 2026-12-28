@@ -165,31 +165,22 @@
     "detalle": "La captura dice «será convocado» y omite «suficiente» tras «número»."
   },
   {
-    "unidad": "titulo-v",
-    "empieza": "Primera. - Los Colegios Profesionales",
+    "unidad": "complementarias-primera",
+    "empieza": "Los Colegios Profesionales",
     "clase": "variante",
     "detalle": "La edición omite el guion y dice «consideren»."
   },
   {
-    "unidad": "titulo-vi",
-    "empieza": "Primera.- Se considera negociación",
+    "unidad": "transitorias-y-finales-primera",
+    "empieza": "Se considera negociación",
     "clase": "errata sin publicación",
     "detalle": "La captura omite «la» en «a la vigencia de ésta»."
   },
   {
-    "unidad": "titulo-vi",
+    "unidad": "transitorias-y-finales-tercera",
     "empieza": "Si la comunicación de adecuación",
     "clase": "variante",
     "detalle": "La edición escribe «(3)» en lugar de «(03)»."
-  },
-  {
-    "unidad": "titulo-vi",
-    "empieza": "Quinta.- El presente Decreto Supremo",
-    "clase": "errata de la referencia",
-    "detalle": "La edición pone en este lugar la quinta disposición que añadió el Decreto Supremo 011-2016-TR y omite la original, sobre la entrada en vigencia.",
-    "fuentes": [
-      "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H756295"
-    ]
   },
   {
     "unidad": "referencia",

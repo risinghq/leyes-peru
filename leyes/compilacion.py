@@ -183,7 +183,7 @@ def leer(clave, textos=None):
         registro["desde"], registro.get("acto_base", clave), vigencias(),
         registro.get("secciones", ()), resoluciones(clave), edicion=registro.get("edicion", False), actos=actos(),
         incorporaciones=dict(incorporaciones(registro, lineas)), comienzos=comienzos(registro),
-        repetidos=registro.get("numeros_repetidos", ()),
+        repetidos=registro.get("numeros_repetidos", ()), cuadros=registro.get("cuadros", ()),
     )
     norma = lector.leer(lineas)
     if "enmiendas" in registro:

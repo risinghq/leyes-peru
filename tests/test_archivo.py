@@ -940,6 +940,37 @@ class CodigosTest(unittest.TestCase):
 
         self.assertIn("entrará en vigencia a partir del día siguiente", resultado.stdout)
 
+    def test_un_titulo_de_disposiciones_en_minusculas_abre_su_seccion(self):
+        inspeccion = ("--norma", "pe-reglamento-inspeccion-trabajo-ds-020-2001-tr")
+        seccion_de_un_titulo = "complementarias-transitorias-derogatorias-y-finales-primera"
+
+        ultimo_articulo = consulta("ver", "80", *inspeccion)
+        disposicion = consulta("ver", "finales-segunda", *inspeccion)
+        en_un_titulo = consulta("ver", seccion_de_un_titulo, "--norma", "pe-reglamento-ley-fomento-empleo-ds-001-96-tr")
+
+        self.assertNotIn("Beneficio transitorio", ultimo_articulo.stdout)
+        self.assertIn("entra en vigencia el 1 de julio de 2001", disposicion.stdout)
+        self.assertIn("Artículo 2122 del Código Civil", en_un_titulo.stdout)
+
+    def test_la_derogacion_de_un_capitulo_cierra_todos_sus_articulos(self):
+        carrera = ("--norma", "pe-reglamento-carrera-administrativa-ds-005-90-pcm")
+
+        for articulo in ("67", "73"):
+            antes = consulta("ver", articulo, *carrera, "--fecha", "2010-01-17")
+            despues = consulta("ver", articulo, *carrera, "--fecha", "2010-01-18")
+
+            self.assertIn("capacitación", antes.stdout)
+            self.assertIn("Derogado desde 2010-01-18", despues.stdout)
+
+    def test_la_derogacion_de_la_norma_que_incorporo_un_texto_lo_retira(self):
+        disposicion = ("ver", "complementaria-final-unica", "--norma", "pe-reglamento-cts-ds-004-97-tr")
+        articulo = ("ver", "139", "--norma", "pe-reglamento-carrera-administrativa-ds-005-90-pcm")
+
+        self.assertIn("depósitos semestrales", consulta(*disposicion, "--fecha", "2014-06-13").stdout)
+        self.assertIn("Derogado desde 2014-06-14", consulta(*disposicion).stdout)
+        self.assertIn("patrocinio", consulta(*articulo, "--fecha", "1999-06-16").stdout)
+        self.assertNotIn("patrocinio", consulta(*articulo, "--fecha", "1999-06-17").stdout)
+
     def test_un_parrafo_diferido_aparece_solo_desde_su_fecha(self):
         parrafo = "De conformidad con lo dispuesto por el artículo 90"
         elecciones = ("--norma", "pe-ley-organica-elecciones-ley-26859")

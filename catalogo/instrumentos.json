@@ -996,6 +996,230 @@
       ]
     }
   },
+  "pe-ley-productividad-competitividad-laboral-tuo-ds-003-97-tr": {
+    "titulo": "Texto Único Ordenado del Decreto Legislativo N.° 728, Ley de Productividad y Competitividad Laboral",
+    "estado": "en revisión",
+    "inventario": "35",
+    "desde": "1997-03-28",
+    "articulos": 112,
+    "capturas": [
+      {
+        "id": "H774215",
+        "inicio": "TITULO PRELIMINAR",
+        "ocurrencia": 2
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-productividad-competitividad-laboral-tuo-ds-003-97-tr",
+      "fecha": "2025-09-05",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$(?=\\s*^CAPÍTULO I$\\s*^Principios Fundamentales$\\s*^Artículo 1))"
+      ]
+    },
+    "edicion": true
+  },
+  "pe-ley-formacion-promocion-laboral-tuo-ds-002-97-tr": {
+    "titulo": "Texto Único Ordenado del Decreto Legislativo N.° 728, Ley de Formación y Promoción Laboral",
+    "estado": "en revisión",
+    "inventario": "35",
+    "desde": "1997-03-28",
+    "articulos": 62,
+    "capturas": [
+      {
+        "id": "H774214",
+        "inicio": "TITULO PRELIMINAR",
+        "ocurrencia": 2
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-formacion-promocion-laboral-tuo-ds-002-97-tr",
+      "fecha": "2010-07-15",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$(?=\\s*^CAPÍTULO I$\\s*^Principios Fundamentales$\\s*^Artículo 1))"
+      ]
+    },
+    "edicion": true
+  },
+  "pe-reglamento-ley-fomento-empleo-ds-001-96-tr": {
+    "titulo": "Reglamento del Texto Único Ordenado de la Ley de Fomento del Empleo",
+    "estado": "en revisión",
+    "inventario": "35",
+    "desde": "1996-01-27",
+    "articulos": 118,
+    "capturas": [
+      {
+        "id": "H769934",
+        "inicio": "TITULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-ley-fomento-empleo-ds-001-96-tr",
+      "fecha": "2026-06-06",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+      ]
+    }
+  },
+  "pe-ley-inspeccion-trabajo-dl-910": {
+    "titulo": "Ley General de Inspección del Trabajo y Defensa del Trabajador",
+    "estado": "en revisión",
+    "inventario": "120011",
+    "desde": "2001-03-18",
+    "articulos": 35,
+    "capturas": [
+      {
+        "id": "H804108",
+        "inicio": "TITULO I (*)",
+        "ocurrencia": 1,
+        "fin": "POR TANTO"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-inspeccion-trabajo-dl-910",
+      "fecha": "2009-06-17",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO III$)",
+        "^POR TANTO:[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-reglamento-inspeccion-trabajo-ds-020-2001-tr": {
+    "titulo": "Reglamento de la Ley General de Inspección del Trabajo y Defensa del Trabajador",
+    "estado": "en revisión",
+    "inventario": "120011",
+    "desde": "2001-06-30",
+    "articulos": 80,
+    "capturas": [
+      {
+        "id": "H809522",
+        "inicio": "TÍTULO PRELIMINAR (*)",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno"
+      }
+    ],
+    "cuadros": ["H809522:868", "H809522:1622"],
+    "contraste": {
+      "compilacion": "pe-reglamento-inspeccion-trabajo-ds-020-2001-tr",
+      "fecha": "2023-12-03",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO III$)",
+        "^Dado en la Casa de Gobierno[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-ley-intermediacion-laboral-ley-27626": {
+    "titulo": "Ley que regula la actividad de las empresas especiales de servicios y de las cooperativas de trabajadores",
+    "estado": "en revisión",
+    "inventario": "120035",
+    "desde": "2002-01-10",
+    "articulos": 27,
+    "capturas": [
+      {
+        "id": "H819189",
+        "inicio": "Artículo 1.-",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su promulgación."
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-intermediacion-laboral-ley-27626",
+      "fecha": "2019-05-06",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto)",
+        "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-reglamento-intermediacion-laboral-ds-003-2002-tr": {
+    "titulo": "Disposiciones para la aplicación de las Leyes 27626 y 27696, que regulan la actividad de las empresas especiales de servicios y de las cooperativas de trabajadores",
+    "estado": "en revisión",
+    "inventario": "120035",
+    "desde": "2002-04-29",
+    "articulos": 26,
+    "capturas": [
+      {
+        "id": "H824930",
+        "inicio": "Artículo 1.-",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-intermediacion-laboral-ds-003-2002-tr",
+      "fecha": "2019-05-06",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\.-)",
+        "^Dado en la Casa de Gobierno[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-ley-carrera-administrativa-dl-276": {
+    "titulo": "Ley de Bases de la Carrera Administrativa y de Remuneraciones del Sector Público",
+    "estado": "en revisión",
+    "inventario": "120047",
+    "desde": "1984-03-25",
+    "articulos": 56,
+    "capturas": [
+      {
+        "id": "H730389",
+        "inicio": "TITULO PRELIMINAR",
+        "ocurrencia": 1,
+        "fin": "POR TANTO"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-carrera-administrativa-dl-276",
+      "fecha": "2025-01-01",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+        "^POR TANTO:[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-reglamento-carrera-administrativa-ds-005-90-pcm": {
+    "titulo": "Reglamento de la Ley de Carrera Administrativa",
+    "estado": "en revisión",
+    "inventario": "120047",
+    "desde": "1990-01-19",
+    "articulos": 191,
+    "capturas": [
+      {
+        "id": "H746526",
+        "inicio": "CAPITULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-carrera-administrativa-ds-005-90-pcm",
+      "fecha": "2026-07-25",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+      ]
+    }
+  },
+  "pe-normas-tecnicas-sctr-ds-003-98-sa": {
+    "titulo": "Normas Técnicas del Seguro Complementario de Trabajo de Riesgo",
+    "estado": "en revisión",
+    "inventario": "120049",
+    "desde": "1998-04-15",
+    "articulos": 42,
+    "capturas": [
+      {
+        "id": "H778926",
+        "inicio": "CAPITULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "cuadros": ["H778926:1138"],
+    "contraste": {
+      "compilacion": "pe-normas-tecnicas-sctr-ds-003-98-sa",
+      "fecha": "2023-08-12",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^CAPITULO I$)"
+      ]
+    }
+  },
   "pe-reglamento-cas-ds-075-2008-pcm": {
     "titulo": "Reglamento del régimen especial de contratación administrativa de servicios",
     "estado": "verificado",

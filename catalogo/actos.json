@@ -1662,5 +1662,99 @@
       "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H756295",
       "criterio": "Los cuarenta y cinco días se cuentan desde el 7 de marzo de 2017 y terminan el 20 de abril. El decreto rige pasado ese plazo."
     }
+  },
+  "decreto-ley-25993": {
+    "titulo": "Decreto Ley 25993. Ley Orgánica del Sector Justicia",
+    "norma": "pe-ley-carrera-administrativa-dl-276",
+    "publicacion": "1992-12-24",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25993.pdf",
+    "clase": "otra norma",
+    "vigencia": {
+      "desde": "1992-12-25",
+      "no_antes": "1992-12-24",
+      "clausula": "El presente Decreto Ley entrará en vigencia al día siguiente de su publicación.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25993.pdf",
+      "criterio": "Segunda disposición final."
+    }
+  },
+  "ley-27626": {
+    "titulo": "Ley 27626. Regula la actividad de las empresas especiales de servicios y de las cooperativas de trabajadores",
+    "norma": "pe-ley-productividad-competitividad-laboral-tuo-ds-003-97-tr",
+    "publicacion": "2002-01-09",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27626.pdf",
+    "clase": "derogación"
+  },
+  "decreto-supremo-009-2010-pcm": {
+    "titulo": "Decreto Supremo 009-2010-PCM. Aprueba el Reglamento del Decreto Legislativo 1025, de capacitación y rendimiento para el sector público",
+    "norma": "pe-reglamento-carrera-administrativa-ds-005-90-pcm",
+    "publicacion": "2010-01-17",
+    "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1001519",
+    "clase": "derogación"
+  },
+  "decreto-supremo-040-2014-pcm": {
+    "titulo": "Decreto Supremo 040-2014-PCM. Aprueba el Reglamento General de la Ley 30057, del Servicio Civil",
+    "norma": "pe-reglamento-carrera-administrativa-ds-005-90-pcm",
+    "publicacion": "2014-06-13",
+    "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1103689",
+    "clase": "derogación",
+    "vigencia": {
+      "desde": "2014-09-14",
+      "no_antes": "2014-06-14",
+      "clausula": "El título correspondiente al régimen disciplinario y procedimiento sancionador entra en vigencia a los tres (3) meses de publicado el presente reglamento",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1103689",
+      "criterio": "Undécima disposición complementaria transitoria. Los capítulos XII y XIII, que ese título reemplaza, se aplican a los procedimientos instaurados hasta el 13 de setiembre de 2014, según la opinión vinculante que formaliza la Resolución 174-2016-SERVIR-PE.",
+      "aparte": [
+        {
+          "unidades": ["complementaria-final-unica"],
+          "desde": "2014-06-14",
+          "no_antes": "2014-06-14",
+          "clausula": "Derógase el Decreto Supremo Nº 010-2013-TR que incorpora Disposición Complementaria Final al Decreto Supremo Nº 004-97-TR",
+          "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1103689",
+          "criterio": "Literal i) de la única disposición complementaria derogatoria. El plazo de tres meses solo alcanza al régimen disciplinario: rige desde el día siguiente de la publicación."
+        }
+      ]
+    }
+  },
+  "decreto-supremo-008-2007-tr": {
+    "titulo": "Decreto Supremo 008-2007-TR. Modifica el Reglamento de la Ley 27626, de intermediación laboral",
+    "norma": "pe-reglamento-intermediacion-laboral-ds-003-2002-tr",
+    "publicacion": "2007-04-27",
+    "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H824930",
+    "clase": "reforma",
+    "vigencia": {
+      "desde": "2007-07-24",
+      "no_antes": "2007-04-28",
+      "clausula": "El presente decreto supremo entra en vigencia a los sesenta (60) días hábiles de su publicación.",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/54442-13",
+      "criterio": "Artículo 2. Fecha calculada: el sexagésimo día hábil desde el 28 de abril de 2007, sin contar los feriados del 1 de mayo y del 29 de junio. La anotación del SPIJ dice 19 de julio, que solo resulta si se cuentan el día de la publicación y los dos feriados."
+    }
+  },
+  "ley-28518": {
+    "titulo": "Ley 28518. Ley sobre modalidades formativas laborales",
+    "norma": "pe-ley-formacion-promocion-laboral-tuo-ds-002-97-tr",
+    "publicacion": "2005-05-24",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28518.pdf",
+    "clase": "otra norma",
+    "vigencia": {
+      "desde": "2005-05-25",
+      "no_antes": "2005-05-24",
+      "clausula": "La presente Ley entrará en vigencia al día siguiente de su publicación en el Diario Oficial El Peruano.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28518.pdf",
+      "criterio": "Tercera disposición transitoria y final."
+    }
+  },
+  "ley-28806": {
+    "titulo": "Ley 28806. Ley General de Inspección del Trabajo",
+    "norma": "pe-ley-inspeccion-trabajo-dl-910",
+    "publicacion": "2006-07-22",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28806.pdf",
+    "clase": "otra norma",
+    "vigencia": {
+      "desde": "2006-10-17",
+      "no_antes": "2006-07-23",
+      "clausula": "Esta Ley entrará en vigor a los sesenta (60) días hábiles siguientes de la fecha de su publicación en el Diario Oficial “El Peruano”",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28806.pdf",
+      "criterio": "Novena disposición final y transitoria. Fecha calculada: el sexagésimo día hábil desde el 24 de julio de 2006, sin contar los feriados del 28 de julio y del 30 de agosto."
+    }
   }
 }

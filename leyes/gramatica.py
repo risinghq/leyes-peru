@@ -49,8 +49,8 @@ UNIDAD = (
     r"Definici[óo]n|Rubro|Nombre(?:\s+del\s+(?:T[íi]tulo|Cap[íi]tulo))?)"
 )
 CAMBIO = re.compile(
-    rf"^({UNIDAD})\b(.{{0,120}}?)\s+(modificad|sustitu[íi]d|incorporad|restituid|agregad|adicionad|a[ñn]adid|derogad|suprimid|"
-    r"reubicad|declarad)[oa]s?\s+(?:y\s+(?:renumerad|modificad|reformad)[oa]s?\s+|INCONSTITUCIONAL(?:ES)?\s+|"
+    rf"^({UNIDAD})\b(.{{0,120}}?)\s+(modificad|sustitu[íi]d|incorporad|restituid|agregad|adicionad|a[ñn]adid|derogad|dejad|suprimid|"
+    r"reubicad|declarad)[oa]s?\s+(?:y\s+(?:renumerad|modificad|reformad)[oa]s?\s+|INCONSTITUCIONAL(?:ES)?\s+|sin\s+efecto\s+|"
     r"al\s+agregarse\s+[^,.]{1,40}?\s+)?(?:por|mediante|con|de\s+conformidad\s+con)\b",
     re.IGNORECASE | re.DOTALL,
 )
@@ -66,6 +66,7 @@ REUBICACION_EN_DESTINO = re.compile(
 )
 INCONSTITUCIONAL = re.compile(r"((?:Ley|Decreto Legislativo)\s*N?\s*[°º]?\s*\d+)\s+fue\s+DECLARAD[OA]\s+INCONSTITUCIONAL")
 FALLO_EN_UNA_MENCION = re.compile(r"\binconstitucional", re.IGNORECASE)
+DEROGADA_DESPUES = re.compile(r"\bPosteriormente\b.{0,120}?\bderogad[oa]\b", re.IGNORECASE)
 ANUNCIA_TEXTO = re.compile(
     r"(:|siguiente|siguientes|siguiente texto|siguiente manera|siguientes términos|términos siguientes)\s*\.?\s*$",
     re.IGNORECASE,
@@ -140,13 +141,16 @@ NIVEL = re.compile(
     r"[A-ZÁÉÍÓÚ]+|\d{1,2})\b\s*[.:–-]*\s*(.*)$"
 )
 SECCION_DE_DISPOSICIONES = re.compile(
-    r"^\s*[\"“]?\s*(DISPOSICI(?:ONES|[ÓO]N)\s+(?:COMPLEMENTARIAS?|FINAL(?:ES)?|TRANSITORIAS?|"
-    r"ESPECIAL(?:ES)?|MODIFICATORIAS?|DEROGATORIAS?)[A-ZÁÉÍÓÚÑ ,]*)$"
+    r"^\s*[\"“]?\s*(?:D(?:E LAS|e las)\s+)?("
+    r"DISPOSICI(?:ONES|[ÓO]N)\s+(?:COMPLEMENTARIAS?|FINAL(?:ES)?|TRANSITORIAS?|"
+    r"ESPECIAL(?:ES)?|MODIFICATORIAS?|DEROGATORIAS?)[A-ZÁÉÍÓÚÑ ,]*"
+    r"|Disposici(?:ones|[óo]n)\s+(?:Complementarias?|Final(?:es)?|Transitorias?|Modificatorias?|Derogatorias?)"
+    r"(?:,?\s+(?:y\s+)?[A-ZÁÉÍÓÚ][a-záéíóú]+)*)$"
 )
 UNIDAD_DE_DISPOSICION = r"(?:PRIMERA|SEGUNDA|TERCERA|CUARTA|QUINTA|SEXTA|S[EÉ]P?TIMA|OCTAVA|NOVENA)"
 ORDINAL_DE_DISPOSICION = (
     rf"(?:{UNIDAD_DE_DISPOSICION}|D[EÉ]CIMO?A?|UND[EÉ]CIM[OA]|DUOD[EÉ]CIM[OA]|"
-    rf"(?:VI|TRI|CUADRA|QUINCUA|SEXA|SEPTUA)G[EÉ]SIM[OA]|[ÚU]NICA)(?:\s*{UNIDAD_DE_DISPOSICION})?"
+    rf"(?:VI|TRI|CUADRA|QUINCUA|SEXA|SEPTUA)G[EÉ]SIM[OA]|[ÚU]NICA)(?:(?:\s*-\s*|\s*){UNIDAD_DE_DISPOSICION})?"
 )
 DISPOSICION = re.compile(rf"^\s*[\"“]?\s*({ORDINAL_DE_DISPOSICION})\s*(?:\.\s*-|[.:]|-|–)\s*", re.IGNORECASE)
 DISPOSICION_TITULADA = re.compile(
@@ -189,6 +193,10 @@ def compactar(texto):
 def identificador(texto):
     plano = texto.translate(SIN_TILDE).lower().replace("ñ", "n")
     return re.sub(r"[^a-z0-9]+", "-", plano).strip("-")
+
+
+RENGLON_DE_LISTA = re.compile(r"\s{16}")
+"""El SPIJ alinea con esta sangría los renglones de una lista de concordancias; los párrafos de la ley llevan cinco espacios."""
 
 
 def continua_una_cita(texto):
@@ -298,6 +306,12 @@ def denominacion(texto):
 def etiqueta(texto):
     hallazgo = ETIQUETA.match(texto)
     return (hallazgo[1] or hallazgo[2]).lower() if hallazgo else None
+
+
+def verbo(cambio):
+    """La raíz del participio de CAMBIO; «dejado sin efecto» deroga."""
+    raiz = cambio[3].lower()
+    return "derogad" if raiz == "dejad" else raiz
 
 
 def es_rotulo(texto):

@@ -128,7 +128,7 @@ class Norma:
 
 
 class Lector:
-    def __init__(self, base, acto_base, vigencias, secciones=(), resoluciones=(), *, actos, edicion=False, incorporaciones=None, comienzos=None, repetidos=()):
+    def __init__(self, base, acto_base, vigencias, secciones=(), resoluciones=(), *, actos, edicion=False, incorporaciones=None, comienzos=None, repetidos=(), cuadros=()):
         self.base = base
         self.comienzos = comienzos or {}
         self.acto_base = acto_base
@@ -140,6 +140,7 @@ class Lector:
         self.incorporaciones = incorporaciones or {}
         self.incorporacion = None
         self.repetidos = frozenset(repetidos)
+        self.cuadros = frozenset(cuadros)
 
         self.unidades = {}
         self.pendientes = []
@@ -153,6 +154,7 @@ class Lector:
         self.anuncio = None
         self.bloque_incorporado = None
         self.derogaciones_anunciadas = {}
+        self.bloques_derogados = []
         self.apartados = []
 
         self.ruta = {}
@@ -168,11 +170,13 @@ class Lector:
         self.reincorporaciones_leidas = set()
         for numero, cruda in lineas:
             texto = g.compactar(cruda)
-            if not texto or self.es_editorial(texto):
+            if not texto or self.es_editorial(cruda, texto):
                 continue
             self.leer_linea(numero, texto)
         self.volcar_previa()
         self.cerrar_unidad(None)
+        for derogacion in self.bloques_derogados:
+            self.cerrar_ruta(*derogacion)
         self.diferir_parrafos()
         self.revisar_versiones()
         self.revisar_publicaciones()
@@ -213,11 +217,11 @@ class Lector:
                 detalle = f"{cambio.acto.id}: {primera.acto.publicacion} en {primera.linea}, {cambio.acto.publicacion} en {cambio.linea}"
                 self.pendientes.append(Pendiente(cambio.unidad, cambio.linea, motivo, detalle))
 
-    def es_editorial(self, texto):
+    def es_editorial(self, cruda, texto):
         if g.ROTULO_EDITORIAL.match(texto):
             self.listando = True
             return True
-        if self.listando and (g.CITA_DE_NORMA.match(texto) or g.continua_una_cita(texto)):
+        if self.listando and (g.CITA_DE_NORMA.match(texto) or g.continua_una_cita(texto) or g.RENGLON_DE_LISTA.match(cruda)):
             return True
         self.listando = False
         return False
@@ -284,9 +288,7 @@ class Lector:
         titula_un_nivel = self.previa is None and self.falta_el_nombre_del_nivel()
         if disposiciones and self.espera is None and not titula_un_nivel:
             self.volcar_previa()
-            self.seccion = g.identificador(disposiciones[1]).replace("disposiciones-", "").replace("disposicion-", "")
-            self.seccion_singular = not g.identificador(disposiciones[1]).startswith("disposiciones-")
-            self.ruta = {}
+            self.empezar_seccion(disposiciones)
             self.actual = None
             return True
 
@@ -312,6 +314,8 @@ class Lector:
             self.leer_disposicion_titulada(numero, texto, titulada)
             return True
 
+        if self.seccion is None and self.espera is None and g.DISPOSICION.match(texto):
+            self.empezar_seccion_del_nivel()
         disposicion = g.DISPOSICION.match(texto) if self.seccion else None
         if disposicion and self.espera is None:
             sumilla = self.tomar_sumilla()
@@ -320,6 +324,25 @@ class Lector:
             self.agregar_resto(numero, texto, disposicion.end())
             return True
         return False
+
+    def empezar_seccion(self, disposiciones):
+        nombre = g.identificador(disposiciones[1])
+        self.seccion = nombre.replace("disposiciones-", "").replace("disposicion-", "")
+        self.seccion_singular = not nombre.startswith("disposiciones-")
+        self.ruta = {}
+
+    def empezar_seccion_del_nivel(self):
+        """«CAPÍTULO VII, DISPOSICIONES TRANSITORIAS» puede contener artículos: solo su primera disposición abre la sección."""
+        if self.previa is not None:
+            nombre = self.previa[1]
+        elif self.actual is not None and self.actual.clase == "nivel" and self.vivos():
+            nombre = self.vivos()[-1].texto
+        else:
+            return
+        disposiciones = g.SECCION_DE_DISPOSICIONES.match(nombre)
+        if disposiciones:
+            self.volcar_previa()
+            self.empezar_seccion(disposiciones)
 
     def modifica_otras_normas(self):
         """Las disposiciones modificatorias transcriben rótulos que son de otra norma."""
@@ -348,7 +371,9 @@ class Lector:
         self.abrir_cita(espera.acto, "bloque")
 
     def cerrar_bloque(self, nivel, linea, acto, verbo=BLOQUE_SUSTITUIDO):
-        ruta = tuple(self.ruta_de_nivel(nivel).items())
+        self.cerrar_ruta(tuple(self.ruta_de_nivel(nivel).items()), linea, acto, verbo)
+
+    def cerrar_ruta(self, ruta, linea, acto, verbo):
         self.derogaciones_anunciadas.pop(ruta, None)
         for unidad in self.unidades.values():
             if unidad.ruta[: len(ruta)] != ruta:
@@ -520,7 +545,7 @@ class Lector:
         parrafos = [p for p in parrafos_en(unidad, version["desde"]) if not p.es_sumilla and not g.CREDITO.match(p.texto)]
         etiquetas = [g.etiqueta(p.texto) for p in parrafos if not p.dentro_de_numeral]
         numerales = [e for e in etiquetas if e and e.isdigit()]
-        if self.repite_un_parrafo(parrafos):
+        if unidad.linea not in self.cuadros and self.repite_un_parrafo(parrafos):
             return "versión con un párrafo repetido"
         if any(una == otra for una, otra in pairwise(numerales)):
             return "versión con un numeral repetido"
@@ -563,6 +588,7 @@ class Lector:
 
     def descartar_sin_fecha(self, linea):
         if self.actual is None:
+            self.reabierta = False
             return
         sueltos = [p for p in self.actual.parrafos if p.acto == SIN_FECHAR]
         if sueltos:
@@ -772,7 +798,7 @@ class Lector:
         self.cambios.append(Cambio(self.actual.id, linea, "reubicado", acto))
 
     def cambiar(self, numero, marca, texto, acto, cambio):
-        verbo = cambio[3].lower()
+        verbo = g.verbo(cambio)
         ambito = g.ambito(cambio[1])
         if ambito == "epigrafe" and self.actual.parrafos:
             encabezado = self.actual.parrafos[-1]
@@ -804,7 +830,11 @@ class Lector:
             if citada and tuple(self.ruta.items())[:len(citada)] == citada:
                 self.cerrar_bloque(nivel, numero, acto, verbo)
                 return
+        if verbo == "derogad" and ambito == "bloque" and self.derogar_bloque(numero, texto, acto, cambio[1] + cambio[2]):
+            return
         self.cambios.append(Cambio(self.actual.id, numero, verbo, acto, texto))
+        if not verbo.startswith("derog") and g.DEROGADA_DESPUES.search(texto):
+            self.pendiente(numero, "la norma del cambio fue derogada después: falta el fin de su texto", texto)
         if numero in self.reincorporaciones_leidas:
             return
         espera = Espera(acto, ambito, marca, texto, numero, not (incorpora or restituye))
@@ -826,6 +856,24 @@ class Lector:
             self.fechar(espera, cambio[2])
         else:
             self.espera = replace(espera, anunciado=False)
+
+    def derogar_bloque(self, linea, texto, acto, citado):
+        """La anotación va bajo el encabezado del bloque o tras su último artículo: se aplica cuando ya se leyeron todos."""
+        ruta = tuple(self.ruta.items())
+        nivel = g.NIVEL.match(citado.upper())
+        if nivel:
+            citada = tuple(self.ruta_de_nivel(nivel).items())
+        else:
+            clases = list(self.ruta)
+            clase = g.identificador(citado)
+            citada = ruta[: clases.index(clase) + 1] if clase in clases else ()
+        if not citada or ruta[: len(citada)] != citada:
+            return False
+        if not acto.fechado or acto.id not in self.actos:
+            self.pendiente(linea, "derogación de un bloque por una norma sin registrar en catalogo/actos.json", texto)
+        else:
+            self.bloques_derogados.append((citada, linea, acto, "derogad"))
+        return True
 
     def derogada_por(self, acto):
         """La norma que deroga un bloque puede derogar también, en otra anotación, un artículo suyo."""

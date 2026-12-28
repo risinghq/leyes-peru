@@ -10,6 +10,8 @@ INICIO_DE_PARRAFO = re.compile(
     r"|^\s{0,2}(?:Art[íi]culo\s+(?:\d+|[IVXL]+)[.°º:-]|\(Texto seg[úu]n\b)"
 )
 NIVEL_DE_PDF = re.compile(r"^(?:T[ÍI]TULO|CAP[ÍI]TULO|DISPOSICIONES) [A-Z]")
+GUION_OPCIONAL = "\u00ad"
+"""En algunas capturas el SPIJ escribe con este carácter invisible el guion de «Artículo 4.-»."""
 
 
 def indice():
@@ -28,7 +30,9 @@ def texto(clave):
 
 def lineas(clave, contenido=None):
     impresas = numerar(clave, texto(clave) if contenido is None else contenido)
-    return list(parrafos_de_pdf(impresas)) if fuente(clave).get("formato") == "pdf" else impresas
+    if fuente(clave).get("formato") == "pdf":
+        return list(parrafos_de_pdf(impresas))
+    return [(localizador, linea.replace(GUION_OPCIONAL, "-")) for localizador, linea in impresas]
 
 
 def numerar(clave, contenido):

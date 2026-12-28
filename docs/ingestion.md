@@ -80,7 +80,7 @@ entry that says the commencement date cannot be calculated.
 ## Resolve a review entry
 
 Read the entry in `revision/<law>.tsv` and find the amending law. Only an entry
-in the state `por revisar` needs a decision. There are five outcomes:
+in the state `por revisar` needs a decision. These are the outcomes:
 
 - **The annotation needs a decision.** Add a resolution to
   `revision/<law>.json`, as in
@@ -113,6 +113,10 @@ in the state `por revisar` needs a decision. There are five outcomes:
   `fuente`. `leer` takes the place of the words in `empieza` and keeps the rest
   of the line. Add `"linea_completa": true` to replace the whole line, or to
   remove it with an empty `leer`.
+- **A later act repealed the act that made the change.** SPIJ says so in the same
+  annotation, after "Posteriormente". Add a correction that splits the line in
+  two: one annotation for the change and one for the repeal, each with its act
+  and date. If several paragraphs share the annotation, give each its own pair.
 - **A repealed article still applies in some judicial districts.** Add it to
   [`catalogo/ultractividad.json`](../catalogo/ultractividad.json) with the
   clause that keeps it and the law whose calendar replaces it.
@@ -379,6 +383,9 @@ Some captures need one more key in `catalogo/instrumentos.json`:
 - `numeros_repetidos`: the publication gives two articles the same number. The
   key lists the heading line of the second one, and its unit takes the suffix
   `-repetido`.
+- `cuadros`: the article prints a table, and the capture gives one line per
+  cell. The key lists the heading line of each such unit. The check for a
+  repeated paragraph skips it.
 - `ocurrencia_fin`: in an entry of `capturas`, the closing line in `fin` appears
   more than once, and the number says which one ends the law.
 
