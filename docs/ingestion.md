@@ -113,10 +113,11 @@ in the state `por revisar` needs a decision. These are the outcomes:
   `fuente`. `leer` takes the place of the words in `empieza` and keeps the rest
   of the line. Add `"linea_completa": true` to replace the whole line, or to
   remove it with an empty `leer`.
-- **A later act repealed the act that made the change.** SPIJ says so in the same
-  annotation, after "Posteriormente". Add a correction that splits the line in
-  two: one annotation for the change and one for the repeal, each with its act
-  and date. If several paragraphs share the annotation, give each its own pair.
+- **A later act repealed the act that made the change.** SPIJ says so in the
+  same annotation, after "Posteriormente". Add a correction that splits the line
+  in two: one annotation for the change and one for the repeal, each with its
+  act and date. If several paragraphs share the annotation, give each its own
+  pair.
 - **A repealed article still applies in some judicial districts.** Add it to
   [`catalogo/ultractividad.json`](../catalogo/ultractividad.json) with the
   clause that keeps it and the law whose calendar replaces it.
