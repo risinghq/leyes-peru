@@ -128,7 +128,7 @@ class Norma:
 
 
 class Lector:
-    def __init__(self, base, acto_base, vigencias, secciones=(), resoluciones=(), *, actos, edicion=False, incorporaciones=None, comienzos=None, repetidos=(), cuadros=(), citados=()):
+    def __init__(self, base, acto_base, vigencias, secciones=(), resoluciones=(), *, actos, edicion=False, incorporaciones=None, comienzos=None, repetidos=(), cuadros=(), citados=(), sin_punto_final=()):
         self.base = base
         self.comienzos = comienzos or {}
         self.acto_base = acto_base
@@ -141,6 +141,7 @@ class Lector:
         self.incorporacion = None
         self.repetidos = frozenset(repetidos)
         self.cuadros = frozenset(cuadros)
+        self.sin_punto_final = frozenset(sin_punto_final)
         self.citados = frozenset(citados)
 
         self.unidades = {}
@@ -246,7 +247,7 @@ class Lector:
             return
         self.volcar_previa()
         self.previa = (numero, texto)
-        if self.espera is not None:
+        if self.espera is not None or numero in self.sin_punto_final:
             self.volcar_previa()
 
     def terminar_incorporacion(self, numero, texto):
@@ -491,7 +492,7 @@ class Lector:
     def agregar_resto(self, numero, texto, inicio):
         resto = texto[inicio:]
         sin_marcas, marcas = g.separar_marcas(g.RECTIFICACION.sub("", resto))
-        if not sin_marcas or marcas or not self.es_titulo_de_la_unidad(sin_marcas):
+        if not sin_marcas or marcas or numero in self.sin_punto_final or not self.es_titulo_de_la_unidad(sin_marcas):
             if resto:
                 self.agregar(numero, resto)
             return

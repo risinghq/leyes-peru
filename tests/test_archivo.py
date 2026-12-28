@@ -567,6 +567,26 @@ class CodigosTest(unittest.TestCase):
         self.assertIn(texto, consulta("ver", "73", *norma).stdout)
         self.assertNotIn(texto, consulta("ver", "74", *norma).stdout)
 
+    def test_una_linea_declarada_sin_punto_final_se_queda_en_su_articulo(self):
+        norma = ("--norma", "pe-ley-forestal-fauna-silvestre-ley-29763")
+        texto = "evitando prácticas monopólicas"
+
+        self.assertIn(texto, consulta("ver", "56", *norma).stdout)
+        self.assertNotIn(texto, consulta("ver", "57", *norma).stdout)
+
+    def test_un_inciso_con_letra_y_numero_sigue_despues_de_las_concordancias(self):
+        articulo = consulta("ver", "31", "--norma", "pe-reglamento-recursos-hidricos-ds-001-2010-ag").stdout
+
+        for numero in range(1, 7):
+            self.assertIn(f"\ng.{numero} ", articulo)
+
+    def test_una_nota_fecha_el_numeral_de_un_articulo_de_tres_cifras(self):
+        norma = ("--norma", "pe-reglamento-recursos-hidricos-ds-001-2010-ag")
+        numeral = "103.4 El Marco Metodológico es aprobado"
+
+        self.assertNotIn(numeral, consulta("ver", "103", *norma, "--fecha", "2017-11-16").stdout)
+        self.assertIn(numeral, consulta("ver", "103", *norma, "--fecha", "2017-11-17").stdout)
+
     def test_un_articulo_incorporado_con_letra_y_numero_conserva_su_titulo_y_sus_numerales(self):
         articulo = consulta("ver", "28-A-1", "--norma", "pe-reglamento-patrimonio-cultural-ds-011-2006-ed").stdout
 

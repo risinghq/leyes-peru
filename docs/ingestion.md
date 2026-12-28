@@ -426,6 +426,9 @@ Some captures need one more key in `catalogo/instrumentos.json`:
 - `citados`: the article quotes an article of another law, and the quoted
   heading has the same form as the headings of this law. The key lists the line
   of each quoted heading, which stays as text of the article that quotes it.
+- `sin_punto_final`: the publication leaves out the period at the end of a
+  paragraph, so the reader takes it for the title of the next article. The key
+  lists each such line, which stays as text.
 - `ocurrencia_fin`: in an entry of `capturas`, the closing line in `fin` appears
   more than once, and the number says which one ends the law.
 

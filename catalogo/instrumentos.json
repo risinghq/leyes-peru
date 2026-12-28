@@ -3382,5 +3382,196 @@
       ]
     },
     "aviso": "El Texto Único Ordenado del Decreto Supremo 042-2005-EM reúne esta ley y sus cambios sin alterar la numeración."
+  },
+  "pe-ley-recursos-hidricos-ley-29338": {
+    "titulo": "Ley de Recursos Hídricos",
+    "estado": "verificado",
+    "inventario": "80",
+    "desde": "2009-04-01",
+    "articulos": 125,
+    "capturas": [
+      {
+        "id": "H984116",
+        "inicio": "TÍTULO PRELIMINAR",
+        "ocurrencia": 1,
+        "fin": "Comunícase al señor Presidente de la República para su promulgación."
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-recursos-hidricos-ley-29338",
+      "fecha": "2024-06-27",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+        "^Comun[ií][qc]\\w+ al señor Presidente[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-reglamento-recursos-hidricos-ds-001-2010-ag": {
+    "titulo": "Reglamento de la Ley 29338, Ley de Recursos Hídricos",
+    "estado": "verificado",
+    "inventario": "80",
+    "desde": "2010-03-25",
+    "articulos": 287,
+    "capturas": [
+      {
+        "id": "H1005557",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-recursos-hidricos-ds-001-2010-ag",
+      "fecha": "2024-06-27",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+      ]
+    }
+  },
+  "pe-ley-forestal-fauna-silvestre-ley-29763": {
+    "titulo": "Ley Forestal y de Fauna Silvestre",
+    "estado": "verificado",
+    "inventario": "100010",
+    "desde": "2015-10-01",
+    "articulos": 157,
+    "capturas": [
+      {
+        "id": "H1035931",
+        "inicio": "TÍTULO PRELIMINAR",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su promulgación."
+      }
+    ],
+    "comienzos": [
+      {
+        "desde": "2011-07-23",
+        "unidades": [
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "135",
+          "complementarias-transitorias-sexta",
+          "complementarias-transitorias-setima",
+          "complementarias-transitorias-octava"
+        ],
+        "clausula": "La presente Ley entra en vigencia al día siguiente de la publicación de su reglamento (…) con excepción de lo dispuesto en los artículos 12, 13, 14, 15, 16, 17 y 135; la sexta, sétima y octava disposiciones complementarias transitorias de la presente Ley.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29763.pdf"
+      }
+    ],
+    "sin_punto_final": ["H1035931:1129", "H1035931:1526", "H1035931:2665"],
+    "contraste": {
+      "compilacion": "pe-ley-forestal-fauna-silvestre-ley-29763",
+      "fecha": "2026-06-13",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+        "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-reglamento-gestion-forestal-ds-018-2015-minagri": {
+    "titulo": "Reglamento para la Gestión Forestal",
+    "estado": "verificado",
+    "inventario": "100010",
+    "desde": "2015-10-01",
+    "articulos": 217,
+    "capturas": [
+      {
+        "id": "H1137348",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 2,
+        "fin": "ANEXO Nº 1",
+        "ocurrencia_fin": 2
+      }
+    ],
+    "cuadros": ["H1137348:3404"],
+    "contraste": {
+      "compilacion": "pe-reglamento-gestion-forestal-ds-018-2015-minagri",
+      "fecha": "2026-06-13",
+      "cabeceras": [
+        "\\A[\\s\\S]*(?=^TÍTULO I$)",
+        "^ANEXO N[º°o.]* ?1$[\\s\\S]*\\Z"
+      ]
+    },
+    "aviso": "Faltan los anexos."
+  },
+  "pe-reglamento-gestion-fauna-silvestre-ds-019-2015-minagri": {
+    "titulo": "Reglamento para la Gestión de Fauna Silvestre",
+    "estado": "verificado",
+    "inventario": "100010",
+    "desde": "2015-10-01",
+    "articulos": 201,
+    "capturas": [
+      {
+        "id": "H1137349",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 2,
+        "fin": "ANEXO Nº 1",
+        "ocurrencia_fin": 2
+      }
+    ],
+    "cuadros": ["H1137349:3115"],
+    "contraste": {
+      "compilacion": "pe-reglamento-gestion-fauna-silvestre-ds-019-2015-minagri",
+      "fecha": "2026-06-13",
+      "cabeceras": [
+        "\\A[\\s\\S]*(?=^TÍTULO I$)",
+        "^ANEXO N[º°o.]* ?1$[\\s\\S]*\\Z"
+      ]
+    },
+    "aviso": "Faltan los anexos."
+  },
+  "pe-reglamento-plantaciones-forestales-ds-020-2015-minagri": {
+    "titulo": "Reglamento para la Gestión de las Plantaciones Forestales y los Sistemas Agroforestales",
+    "estado": "verificado",
+    "inventario": "100010",
+    "desde": "2015-10-01",
+    "articulos": 115,
+    "capturas": [
+      {
+        "id": "H1137350",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 2,
+        "fin": "ANEXO Nº 1",
+        "ocurrencia_fin": 2
+      }
+    ],
+    "cuadros": ["H1137350:2211"],
+    "contraste": {
+      "compilacion": "pe-reglamento-plantaciones-forestales-ds-020-2015-minagri",
+      "fecha": "2026-06-13",
+      "cabeceras": [
+        "\\A[\\s\\S]*(?=^TÍTULO I$)",
+        "^ANEXO N[º°o.]* ?1$[\\s\\S]*\\Z"
+      ]
+    },
+    "aviso": "Faltan los anexos."
+  },
+  "pe-reglamento-forestal-comunidades-ds-021-2015-minagri": {
+    "titulo": "Reglamento para la Gestión Forestal y de Fauna Silvestre en Comunidades Nativas y Comunidades Campesinas",
+    "estado": "verificado",
+    "inventario": "100010",
+    "desde": "2015-10-01",
+    "articulos": 148,
+    "capturas": [
+      {
+        "id": "H1137351",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 2,
+        "fin": "ANEXO Nº 1",
+        "ocurrencia_fin": 2
+      }
+    ],
+    "cuadros": ["H1137351:2747"],
+    "contraste": {
+      "compilacion": "pe-reglamento-forestal-comunidades-ds-021-2015-minagri",
+      "fecha": "2026-06-13",
+      "cabeceras": [
+        "\\A[\\s\\S]*(?=^TÍTULO I$)",
+        "^ANEXO N[º°o.]* ?1$[\\s\\S]*\\Z"
+      ]
+    },
+    "aviso": "Faltan los anexos."
   }
 }

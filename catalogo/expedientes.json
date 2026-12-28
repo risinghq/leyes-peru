@@ -14204,6 +14204,38 @@
       }
     ]
   },
+  "ley-30640": {
+    "proyecto": "01128/2016-CR",
+    "acumulados": [
+      "00283/2016-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00283",
+    "seguimientos": [
+      {
+        "fecha": "2017-07-19",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "La Comisión Permanente aprobó en primera votación el texto sustitutorio de los Proyectos 283 y 1128 por 16 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/064c07d196c23bb8052577fa005d6513/05256d6e0073dfe905258163000bd65b?OpenDocument",
+        "votos": {
+          "favor": 16,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2017-07-20",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "La ficha de seguimiento del Proyecto 01128/2016-CR imprime «Dispensado 2da Votación - Ac. JUNTA DE PORTAVOCES».",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/8B1C5B8EF7C505F1052580F7007B9121"
+      },
+      {
+        "fecha": "2017-08-16",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30640",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30640-LEY.pdf"
+      }
+    ]
+  },
   "ley-30669": {
     "proyecto": "00444/2016-CR",
     "acumulados": [],
@@ -21807,6 +21839,174 @@
       }
     ]
   },
+  "ley-31801": {
+    "proyecto": "03221/2022-CR",
+    "acumulados": [
+      "01768/2021-CR",
+      "02486/2021-CR",
+      "02614/2021-CR",
+      "02746/2022-CR",
+      "03323/2022-CR",
+      "03528/2022-CR",
+      "03639/2022-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2023-06-24",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31801 - LEY QUE REGULA LAS ORGANIZACIONES DE USUARIOS DE AGUA PARA EL FORTALECIMIENTO DE SU PARTICIPACIÓN EN LA GESTIÓN MULTISECTORIAL DE LOS RECURSOS HÍDRICOS"
+      },
+      {
+        "fecha": "2023-06-23",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31801"
+      },
+      {
+        "fecha": "2023-06-13",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 283 - LEY QUE REGULA LAS ORGANIZACIONES DE USUARIOS DE AGUA PARA EL FORTALECIMIENTO DE SU PARTICIPACIÓN EN LA GESTIÓN MULTISECTORIAL DE LOS RECURSOS HÍDRICOS (NUEVO TEXTO)"
+      },
+      {
+        "fecha": "2023-05-25",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL NUEXO TEXTO DE LA AUTÓGRAFA OBSERVADA · 72 votos a favor, 21 en contra y 10 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIxNDg4/pdf",
+        "votos": {
+          "favor": 72,
+          "contra": 21,
+          "abstencion": 10
+        }
+      },
+      {
+        "fecha": "2023-05-25",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - NUEVO TEXTO DE LA AUTÓGRAFA OBSERVADA · 71 votos a favor, 28 en contra y 6 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIxNDk2/pdf",
+        "votos": {
+          "favor": 71,
+          "contra": 28,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2023-05-25",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "NUEVO TEXTO SUSTITUTORIO DE LA COMISIÓN AGRARIA - LEY QUE REGULA LAS ORGANIZACIONES DE USUARIOS DE AGUA PARA EL FORTALECIMIENTO DE SU PARTICIPACIÓN EN LA GESTIÓN MULTISECTORIAL DE LOS RECURSOS HÍDRICOS"
+      },
+      {
+        "fecha": "2023-05-24",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN AGRARIA - LEY QUE REGULA LAS ORGANIZACIONES DE USUARIOS DE AGUA PARA EL FORTALECIMIENTO DE SU PARTICIPACIÓN EN LA GESTIÓN MULTISECTORIAL DE LOS RECURSOS HÍDRICOS (EN RELATORÍA 24/05/2023)"
+      },
+      {
+        "fecha": "2023-05-24",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 23 DE MAYO DE 2023, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN AGRARIA Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-05-17",
+        "estado": "CON DICTAMEN",
+        "detalle": "Agraria · EN MAYORÍA - NUEVO TEXTO - LEY QUE REGULA LAS ORGANIZACIONES DE USUARIOS DE AGUA PARA EL FORTALECIMIENTO DE SU PARTICIPACIÓN EN LA GESTIÓN MULTISECTORIAL DE LOS RECURSOS HÍDRICOS (EN RELATORÍA 17/05/2023)"
+      },
+      {
+        "fecha": "2023-05-04",
+        "estado": "EN COMISIÓN",
+        "detalle": "Agraria · RETIRO DE LA RECONSIDERACIÓN A LA VOTACIÓN DE LA CUESTIÓN PREVIA, PRESENTADA POR LA CONGRESISTA JUÁREZ GALLEGOS"
+      },
+      {
+        "fecha": "2023-05-04",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN A LA VOTACIÓN DE LA CUESTIÓN PREVIA, PRESENTADA POR LA CONGRESISTA JUÁREZ GALLEGOS"
+      },
+      {
+        "fecha": "2023-05-04",
+        "estado": "RETORNA A COMISIÓN",
+        "detalle": "Agraria · DURANTE LA SESIÓN DEL PLENO SE ACORDÓ LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN AGRARIA"
+      },
+      {
+        "fecha": "2023-05-04",
+        "estado": "RETORNA A COMISIÓN",
+        "detalle": "Agraria · ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN AGRARIA (APROBADA)"
+      },
+      {
+        "fecha": "2023-05-04",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 4 DE MAYO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-05-03",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 2 DE MAYO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2023-03-30",
+        "estado": "CON DICTAMEN",
+        "detalle": "Agraria · POR UNANIMIDAD - NUEVO TEXTO - LEY QUE REGULA LAS ORGANIZACIONES DE USUARIOS DE AGUA PARA EL FORTALECIMIENTO DE SU PARTICIPACIÓN EN LA GESTIÓN MULTISECTORIAL DE LOS RECURSOS HÍDRICOS (EN RELATORÍA 30/03/2023)"
+      },
+      {
+        "fecha": "2023-02-13",
+        "estado": "EN COMISIÓN",
+        "detalle": "Agraria"
+      },
+      {
+        "fecha": "2023-02-10",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTE DE LA REPÚBLICA"
+      },
+      {
+        "fecha": "2023-01-23",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 132 - LEY QUE REGULA LAS ORGANIZACIONES DE USUARIOS DE AGUA PARA EL FORTALECIMIENTO DE SU PARTICIPACIÓN EN LA GESTIÓN MULTISECTORIAL DE LOS RECURSOS HÍDRICOS"
+      },
+      {
+        "fecha": "2022-12-28",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 101 votos a favor, 9 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzY3MzU=/pdf",
+        "votos": {
+          "favor": 101,
+          "contra": 9,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2022-12-28",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 103 votos a favor, 7 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzY3MjA=/pdf",
+        "votos": {
+          "favor": 103,
+          "contra": 7,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2022-12-28",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO CON MODIFICACIONES"
+      },
+      {
+        "fecha": "2022-12-28",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 28 DE DICIEMBRE DE 2022, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN AGRARIA Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-12-27",
+        "estado": "CON DICTAMEN",
+        "detalle": "Agraria · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE REGULA LAS ORGANIZACIONES DE USUARIOS DE AGUA PARA EL FORTALECIMIENTO DE SU PARTICIPACIÓN EN LA GESTIÓN MULTISECTORIAL DE LOS RECURSOS HÍDRICOS (EN RELATORÍA 27/12/2022)"
+      },
+      {
+        "fecha": "2022-10-10",
+        "estado": "EN COMISIÓN",
+        "detalle": "Agraria"
+      },
+      {
+        "fecha": "2022-10-06",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY 30157, LEY DE LAS ORGANIZACIONES DE USUARIOS DE AGUA, PARA ESTABLECER UNA CUOTA DEL 30% DE PARTICIPACIÓN DE MUJERES EN LA CONFORMACIÓN DE LOS CONSEJOS DIRECTIVOS DE LAS JUNTAS DE USUARIOS DE AGUA"
+      }
+    ]
+  },
   "ley-31802": {
     "proyecto": "01963/2021-CR",
     "acumulados": [],
@@ -23612,6 +23812,173 @@
         "fecha": "2021-12-07",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA EL ARTÍCULO 506 DEL CÓDIGO PROCESAL CIVIL SOBRE NOTIFICACIÓN A LOS COPROPIETARIOS"
+      }
+    ]
+  },
+  "ley-31973": {
+    "proyecto": "00894/2021-CR",
+    "acumulados": [
+      "00649/2021-CR",
+      "02315/2021-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2024-01-11",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31973 - LEY QUE MODIFICA LA LEY 29763, LEY FORESTAL Y DE FAUNA SILVESTRE, Y APRUEBA DISPOSICIONES COMPLEMENTARIAS ORIENTADAS A PROMOVER LA ZONIFICACIÓN FORESTAL"
+      },
+      {
+        "fecha": "2024-01-10",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31973"
+      },
+      {
+        "fecha": "2024-01-10",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE MODIFICA LA LEY 29763, LEY FORESTAL Y DE FAUNA SILVESTRE, Y APRUEBA DISPOSICIONES COMPLEMENTARIAS ORIENTADAS A PROMOVER LA ZONIFICACIÓN FORESTAL (INSISTENCIA)"
+      },
+      {
+        "fecha": "2023-12-14",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA · 66 votos a favor, 35 en contra y 5 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU1MTc1/pdf",
+        "votos": {
+          "favor": 66,
+          "contra": 35,
+          "abstencion": 5
+        }
+      },
+      {
+        "fecha": "2023-12-14",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (APROBADA)"
+      },
+      {
+        "fecha": "2023-12-14",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 14 DE DICIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-03-23",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN A LA VOTACIÓN, PRESENTADA POR EL CONGRESISTA VERGARA MENDOZA"
+      },
+      {
+        "fecha": "2023-03-23",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN A LA VOTACIÓN, PRESENTADA POR LA CONGRESISTA CHACÓN TRUJILLO"
+      },
+      {
+        "fecha": "2023-03-23",
+        "estado": "AL ARCHIVO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA (RECHAZADA)"
+      },
+      {
+        "fecha": "2023-03-23",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN AGRARIA (RECHAZADA)"
+      },
+      {
+        "fecha": "2023-01-25",
+        "estado": "CON DICTAMEN",
+        "detalle": "Pueblos Andinos, Amazónicos y Afroperuanos, Ambiente y Ecología · EN MAYORÍA - ALLANAMIENTO Y SU ENVÍO AL ARCHIVO - ALLANAMIENTO (RECOMIENDA EL ARCHIVO) (EN RELATORÍA 25/01/2023)"
+      },
+      {
+        "fecha": "2022-11-23",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 23 DE NOVIEMBRE DE 2022, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE PUEBLOS ANDINOS Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-11-04",
+        "estado": "CON DICTAMEN",
+        "detalle": "Agraria · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29763, LEY FORESTAL Y DE FAUNA SILVESTRE, Y APRUEBA DISPOSICIONES COMPLEMENTARIAS ORIENTADAS A PROMOVER LA ZONIFICACIÓN FORESTAL"
+      },
+      {
+        "fecha": "2022-08-31",
+        "estado": "EN COMISIÓN",
+        "detalle": "Agraria · Pueblos Andinos, Amazónicos y Afroperuanos, Ambiente y Ecología"
+      },
+      {
+        "fecha": "2022-08-29",
+        "estado": "RETORNA A COMISIÓN",
+        "detalle": "Agraria · ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN AGRARIA (APROBADA)"
+      },
+      {
+        "fecha": "2022-08-29",
+        "estado": "PASA A COMISIÓN",
+        "detalle": "Pueblos Andinos, Amazónicos y Afroperuanos, Ambiente y Ecología · ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE PASE A LA COMISIÓN DE PUEBLOS ANDINOS (APROBADA)"
+      },
+      {
+        "fecha": "2022-08-24",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 24 DE AGOSTO DE 2022, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN AGRARIA Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-08-08",
+        "estado": "EN COMISIÓN",
+        "detalle": "Agraria"
+      },
+      {
+        "fecha": "2022-08-08",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO"
+      },
+      {
+        "fecha": "2022-07-14",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 212 - LEY QUE MODIFICA LA LEY 29763, LEY FORESTAL Y DE FAUNA SILVESTRE, Y APRUEBA DISPOSICIONES COMPLEMENTARIAS ORIENTADAS A PROMOVER LA ZONIFICACIÓN FORESTAL"
+      },
+      {
+        "fecha": "2022-07-07",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 103 votos a favor, 5 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE0OTY=/pdf",
+        "votos": {
+          "favor": 103,
+          "contra": 5,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2022-07-07",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 105 votos a favor, 5 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE0OTk=/pdf",
+        "votos": {
+          "favor": 105,
+          "contra": 5,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2022-07-07",
+        "estado": "ACUMULADO EN SALA",
+        "detalle": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO 2315 AL DICTAMEN DE LA COMISIÓN AGRARIA RECAÍDO EN LOS PROYECTOS 649 Y 894"
+      },
+      {
+        "fecha": "2022-06-30",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN AGRARIA"
+      },
+      {
+        "fecha": "2022-05-26",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-05-09",
+        "estado": "CON DICTAMEN",
+        "detalle": "Agraria · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29763, LEY FORESTAL Y DE FAUNA SILVESTRE, Y APRUEBA DISPOSICIONES COMPLEMENTARIAS ORIENTADAS A PROMOVER LA ZONIFICACIÓN FORESTAL (EN RELATORÍA 10/05/22)"
+      },
+      {
+        "fecha": "2021-12-10",
+        "estado": "EN COMISIÓN",
+        "detalle": "Agraria"
+      },
+      {
+        "fecha": "2021-12-06",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY 29763, LEY FORESTAL Y DE FAUNA SILVESTRE, Y APRUEBA DISPOSICIONES COMPLEMENTARIAS ORIENTADAS A PROMOVER LA ZONIFICACIÓN FORESTAL"
       }
     ]
   },
@@ -31791,6 +32158,106 @@
         "fecha": "2022-08-02",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA LA LEY 27337, NUEVO CÓDIGO DE NIÑOS Y ADOLESCENTE, A EFECTO DE GARANTIZAR LOS DERECHOS DE PARTICIPACIÓN Y LIBERTAD DE EXPRESIÓN DE LOS MENORES"
+      }
+    ]
+  },
+  "ley-32643": {
+    "proyecto": "07085/2023-PE",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2026-06-12",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32643 - LEY QUE MODIFICA LA LEY 29763, LEY FORESTAL Y DE FAUNA SILVESTRE, A FIN DE PRECISAR DISPOSICIONES SOBRE LA VERIFICACIÓN DE ESPECIES Y LA METODOLOGÍA APROBADA POR EL SERVICIO NACIONAL FORESTAL Y DE FAUNA SILVESTRE (SERFOR)"
+      },
+      {
+        "fecha": "2026-05-26",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 203 - · LEY QUE MODIFICA LA LEY 29763, LEY FORESTAL Y DE FAUNA SILVESTRE, A FIN DE PRECISAR DISPOSICIONES SOBRE LA VERIFICACIÓN DE ESPECIES Y LA METODOLOGÍA APROBADA POR EL SERVICIO NACIONAL FORESTAL Y DE FAUNA SILVESTRE (SERFOR)"
+      },
+      {
+        "fecha": "2026-05-14",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk2NDg5/pdf"
+      },
+      {
+        "fecha": "2026-05-14",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "LA CONGRESISTA LUQUE IBARRA, SOLICITA RECONSIDERACIÓN A LA SEGUNDA VOTACIÓN"
+      },
+      {
+        "fecha": "2026-05-14",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 53 votos a favor, 26 en contra y 7 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk2NDg4/pdf",
+        "votos": {
+          "favor": 53,
+          "contra": 26,
+          "abstencion": 7
+        }
+      },
+      {
+        "fecha": "2026-04-30",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzkyMzQz/pdf"
+      },
+      {
+        "fecha": "2026-04-30",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 30 DE ABRIL DE 2026, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2025-07-26",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "POR CULMINACIÓN DE LEGISLATURA 2024 -2025"
+      },
+      {
+        "fecha": "2025-04-16",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "LA CONGRESISTA LUQUE IBARRA SOLICITA RECONSIDERACIÓN A LA PRIMERA VOTACIÓN"
+      },
+      {
+        "fecha": "2025-04-16",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 66 votos a favor, 23 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg1ODU4/pdf",
+        "votos": {
+          "favor": 66,
+          "contra": 23,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2025-04-15",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN AGRARIA - LEY QUE MODIFICA LA LEY 29763, LEY FORESTAL Y DE FAUNA SILVESTRE, A FIN DE PRECISAR DISPOSICIONES SOBRE LA VERIFICACIÓN DE ESPECIES Y LA METODOLOGÍA APROBADA POR EL SERVICIO NACIONAL FORESTAL Y DE FAUNA SILVESTRE (SERFOR) (EN RELATORÍA 15/4/2025)"
+      },
+      {
+        "fecha": "2025-04-14",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE ABRIL DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-10-29",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 29 DE OCTUBRE DE 2024, TOMÓ CONOCIMIENTO DEL DICTAMEN Y ACORDÓ QUE PASE AL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2024-10-17",
+        "estado": "CON DICTAMEN",
+        "detalle": "Agraria · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL ARTÍCULO 46 DE LA LEY 29763, LEY FORESTAL Y DE FAUNA SILVESTRE, A FIN DE PRECISAR DISPOSICIONES SOBRE LA VERIFICACIÓN DE ESPECIES Y LA METODOLOGÍA APROBADA POR EL SERVICIO NACIONAL FORESTAL Y DE FAUNA SILVESTRE (SERFOR) (EN RELATORÍA 17/10/2024)"
+      },
+      {
+        "fecha": "2024-02-22",
+        "estado": "EN COMISIÓN",
+        "detalle": "Agraria"
+      },
+      {
+        "fecha": "2024-02-20",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY N° 29763, LEY FORESTAL Y DE FAUNA SILVESTRE"
       }
     ]
   },

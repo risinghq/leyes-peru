@@ -2256,6 +2256,118 @@
       },
       "sha256": "0e092e31805ef823e41f29ce101998fa5beb1a87c8862a5416d28f6048dbaa7b",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 11 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-recursos-hidricos-ley-29338",
+      "title": "Ley de Recursos Hídricos",
+      "instrument": "Ley N.° 29338",
+      "location": "ediciones/fundacionales/pe-ley-recursos-hidricos-ley-29338.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=80",
+        "format": "application/pdf",
+        "cover_date": "2021-05-25",
+        "text_cutoff_date": "2021-05-25",
+        "pdf_sha256": "996bd0efb3b6683786d5f3e2f542f778db6508606a77dfdc024f80f12260a1fe"
+      },
+      "sha256": "0aaef45b4ced996416b782b782fb782dc38f53177844891f9635d1b659e22c76",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 22. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-recursos-hidricos-ds-001-2010-ag",
+      "title": "Reglamento de la Ley 29338, Ley de Recursos Hídricos",
+      "instrument": "Decreto Supremo N.° 001-2010-AG",
+      "location": "ediciones/fundacionales/pe-reglamento-recursos-hidricos-ds-001-2010-ag.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=80",
+        "format": "application/pdf",
+        "cover_date": "2021-05-25",
+        "text_cutoff_date": "2021-05-25",
+        "pdf_sha256": "996bd0efb3b6683786d5f3e2f542f778db6508606a77dfdc024f80f12260a1fe"
+      },
+      "sha256": "7c1c6d3ba7bbfe948a0965e003945122fd3d4700d23d6ef08574338fd7ad850c",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 27 73. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-forestal-fauna-silvestre-ley-29763",
+      "title": "Ley Forestal y de Fauna Silvestre",
+      "instrument": "Ley N.° 29763",
+      "location": "ediciones/fundacionales/pe-ley-forestal-fauna-silvestre-ley-29763.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100010",
+        "format": "application/pdf",
+        "cover_date": "2026-06-12",
+        "text_cutoff_date": "2026-06-12",
+        "pdf_sha256": "fa860d495317b0b258a282429b2f3c8014105f8845710c3cd7802468fb5858c2"
+      },
+      "sha256": "819229343059bdae5d9d1a7f4209e2364ccc13a9bf3f182f64deac436862e161",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 6 38. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-gestion-forestal-ds-018-2015-minagri",
+      "title": "Reglamento para la Gestión Forestal",
+      "instrument": "Decreto Supremo N.° 018-2015-MINAGRI",
+      "location": "ediciones/fundacionales/pe-reglamento-gestion-forestal-ds-018-2015-minagri.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100010",
+        "format": "application/pdf",
+        "cover_date": "2026-06-12",
+        "text_cutoff_date": "2026-06-12",
+        "pdf_sha256": "fa860d495317b0b258a282429b2f3c8014105f8845710c3cd7802468fb5858c2"
+      },
+      "sha256": "1511c0de3b82760f1f50eb7d7af3f137d2fa7959ed87cc166a5629f38d0366ea",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 39 95. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-gestion-fauna-silvestre-ds-019-2015-minagri",
+      "title": "Reglamento para la Gestión de Fauna Silvestre",
+      "instrument": "Decreto Supremo N.° 019-2015-MINAGRI",
+      "location": "ediciones/fundacionales/pe-reglamento-gestion-fauna-silvestre-ds-019-2015-minagri.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100010",
+        "format": "application/pdf",
+        "cover_date": "2026-06-12",
+        "text_cutoff_date": "2026-06-12",
+        "pdf_sha256": "fa860d495317b0b258a282429b2f3c8014105f8845710c3cd7802468fb5858c2"
+      },
+      "sha256": "74249cbff71f763852f905b751d5f997202a77b6223f3dc64934e95343d1ca3a",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 96 143. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-plantaciones-forestales-ds-020-2015-minagri",
+      "title": "Reglamento para la Gestión de las Plantaciones Forestales y los Sistemas Agroforestales",
+      "instrument": "Decreto Supremo N.° 020-2015-MINAGRI",
+      "location": "ediciones/fundacionales/pe-reglamento-plantaciones-forestales-ds-020-2015-minagri.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100010",
+        "format": "application/pdf",
+        "cover_date": "2026-06-12",
+        "text_cutoff_date": "2026-06-12",
+        "pdf_sha256": "fa860d495317b0b258a282429b2f3c8014105f8845710c3cd7802468fb5858c2"
+      },
+      "sha256": "a7770a818290d8501e0467225e0be6b549780c6258381270a1a530df9c4db1ab",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 144 174. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-forestal-comunidades-ds-021-2015-minagri",
+      "title": "Reglamento para la Gestión Forestal y de Fauna Silvestre en Comunidades Nativas y Comunidades Campesinas",
+      "instrument": "Decreto Supremo N.° 021-2015-MINAGRI",
+      "location": "ediciones/fundacionales/pe-reglamento-forestal-comunidades-ds-021-2015-minagri.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100010",
+        "format": "application/pdf",
+        "cover_date": "2026-06-12",
+        "text_cutoff_date": "2026-06-12",
+        "pdf_sha256": "fa860d495317b0b258a282429b2f3c8014105f8845710c3cd7802468fb5858c2"
+      },
+      "sha256": "fd41f4debb291d8842449b7b8a55baa04788917f098fd11b09f345357f442233",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 175 214. Retains amendment notes."
     }
   ]
 }

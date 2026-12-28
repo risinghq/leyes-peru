@@ -173,11 +173,11 @@ PLURAL_DE_DISPOSICION = {
     "transitoria": "transitorias", "final": "finales", "complementaria": "complementarias", "derogatoria": "derogatorias",
 }
 ETIQUETA = re.compile(
-    r"^\s*[\"“”']?\s*(\d+(?:-[A-ZÑ](?:-\d{1,2})?|\.[A-ZÑ](?=\.\d))?(?:\.\d+)+(?:-[A-ZÑ])?)(?:\.\s*-?\s*|\s+)(?=\S)"
+    r"^\s*[\"“”']?\s*((?:\d+(?:-[A-ZÑ](?:-\d{1,2})?|\.[A-ZÑ](?=\.\d))?|[a-zñ])(?:\.\d+)+(?:-[A-ZÑ])?)(?:\.\s*-?\s*|\s+)(?=\S)"
     r"|^\s*[\"“”']?\s*(\d{1,2}|[a-zñ]{1,2}|[IVX]{1,5})\s*(?:\)|\.\s*-|\.(?!\d|[A-Z]\d)|-)\s*\S"
 )
 # «Literales y párrafo» no cita el literal y.
-ETIQUETA_CITADA = re.compile(r"\b(?!y\s+p[áa]rrafo)(\d{1,2}(?:\.\d{1,2})?|[a-zñ])\b\s*\)?")
+ETIQUETA_CITADA = re.compile(r"\b(?!y\s+p[áa]rrafo)(\d{1,3}\.\d{1,2}|\d{1,2}|[a-zñ])\b\s*\)?")
 INCISO_CITADO = re.compile(r"\b(?:incisos?|literal(?:es)?|numeral(?:es)?)\s+(?:\w{1,3}\)(?:,|\s+[yeo]\b)?\s*)+", re.IGNORECASE)
 """El paréntesis de «inciso d)» no cierra ninguno."""
 OMISION = re.compile(r"\.\.\.|…")
