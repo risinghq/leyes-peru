@@ -30,8 +30,8 @@ python -m leyes check
 | 3. Four laws, procedure    | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure    | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
-| 5. National inventory      | Laws verified                                            | 48 of 157      | Open   |
-| 5. National inventory      | Laws with dated text                                     | 48 of 157      | Open   |
+| 5. National inventory      | Laws verified                                            | 49 of 157      | Open   |
+| 5. National inventory      | Laws with dated text                                     | 49 of 157      | Open   |
 | 5. First wave, text        | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text        | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure   | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
@@ -461,9 +461,14 @@ Two first days in force needed a decision:
 
 ### Third wave: Laboral
 
-Two of the 28 rows are pending: 76 and 78 of the inventory. A row closes when
-the law and its regulation are both in the archive.
+One of the 28 rows is pending: 78 of the inventory. A row closes when the law
+and its regulation are both in the archive.
 
+- **Micro and small enterprises.** Ley 32353 replaces the consolidated text of
+  D. S. 013-2013-PRODUCE from the day after its own regulation is published. No
+  regulation was found up to December 28, 2026, so the consolidated text still
+  rules. The archive holds both, and the text of the law says so. When the
+  regulation appears, date the repeal and the start of the law.
 - **Regulation of the Carrera Administrativa.** The sources disagree on the day
   D. S. 005-90-PCM was published. SPIJ gives January 18, 1990, the edition of El
   Peruano January 22 and Natlex January 17. The archive uses the day of SPIJ,

@@ -2083,5 +2083,35 @@
       "fuente": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=38",
       "criterio": "La Resolución Ministerial 144-2022-TR, publicada el 28 de mayo de 2022, aprobó los manuales."
     }
+  },
+  "ley-31578": {
+    "titulo": "Ley 31578. Promueve la reactivación económica a través de compras públicas de las MYPE manufactureras nacionales",
+    "norma": "pe-tuo-ley-mype-ds-013-2013-produce",
+    "publicacion": "2022-09-28",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31578-TXM.pdf",
+    "clase": "reforma",
+    "vigencia": {
+      "unidades": ["22"],
+      "desde": "2023-07-20",
+      "no_antes": "2022-09-29",
+      "clausula": "La citada ley entra en vigencia a partir del día siguiente de la publicación del Reglamento en el diario oficial El Peruano",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2197797-1",
+      "criterio": "El Decreto Supremo 007-2023-PRODUCE, publicado el 19 de julio de 2023, adecuó a esta ley el Reglamento del Decreto Legislativo 1414. La primera disposición final también pide adecuar el reglamento de este texto: no consta un decreto que lo haga."
+    }
+  },
+  "ley-30327": {
+    "titulo": "Ley 30327. Ley de promoción de las inversiones para el crecimiento económico y el desarrollo sostenible",
+    "norma": "pe-tuo-ley-mype-ds-013-2013-produce",
+    "publicacion": "2015-05-21",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30327.pdf",
+    "clase": "reforma",
+    "vigencia": {
+      "unidades": ["43"],
+      "desde": "2016-01-01",
+      "no_antes": "2015-05-22",
+      "clausula": "Las leyes relativas a tributos de periodicidad anual rigen a partir del primero de enero del año siguiente a su promulgación",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682696",
+      "criterio": "Artículo 74 de la Constitución y Norma X del título preliminar del Código Tributario. El artículo 43 regula un crédito contra el impuesto a la renta, que es anual. La ley no fija otra fecha."
+    }
   }
 }
