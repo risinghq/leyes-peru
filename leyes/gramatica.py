@@ -31,6 +31,7 @@ ANOTACION = re.compile(rf"^\s*({MARCA})\s*(\S.*)$", re.DOTALL)
 NOTA = re.compile(
     r"^(De conformidad|De acuerdo|Para efectos|Confrontar|Mediante|Por medio|Hacer Click|NOTA|La referencia|Ver|"
     r"Posteriormente|Vigencia|El presente art[íi]culo entr|RECTIFICADO|Rectificad|Extracto|Expresi|Texto del|Entra|Nota|"
+    r"Los art[íi]culos \d+ y \d+ del Decreto Ley|En relaci[óo]n con los art[íi]culos|"
     r"Incorporadas? Fe de Erratas|Art[íi]culo (?:suspendido|dejado en suspenso) por)",
     re.IGNORECASE,
 )
@@ -81,7 +82,10 @@ CAMBIO_ANUNCIADO = re.compile(
     re.IGNORECASE | re.DOTALL,
 )
 INTERPRETACION = re.compile(r"\bse\s+resuelve\s+INTERPRETAR\b|\binfundada\s+la\s+demanda\b.{0,60}?\b(?:debiendo\s+interpretarse|debi[ée]ndose\s+INTERPRETAR)\b", re.DOTALL)
-CREDITO = re.compile(r"^\((?:Texto|Art[íi]culo|Numeral|P[áa]rrafo|Literal|Inciso)\b.*\bDecreto Legislativo\b.*\)$|^\(Texto seg[úu]n\b", re.DOTALL)
+CREDITO = re.compile(
+    r"^\((?:Texto|Art[íi]culo|Numeral|P[áa]rrafo|Literal|Inciso)\b.*\bDecreto Legislativo\b.*\)$"
+    r"|^\((?:Texto seg[úu]n|El texto del (?:art[íi]culo|numeral))\b", re.DOTALL
+)
 ARTICULO_COMPLETO = re.compile(r"quedando redactado el artículo", re.IGNORECASE)
 NUMERAL_COMPLETO = re.compile(r"quedando redactado el numeral", re.IGNORECASE)
 NUMERAL_CON_CITA = re.compile(r'^\d+\.\s+["“«]\s*Art[íi]culo\b', re.IGNORECASE)

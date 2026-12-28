@@ -30,8 +30,8 @@ python -m leyes check
 | 3. Four laws, procedure       | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure       | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                      | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
-| 5. National inventory         | Laws verified                                            | 63 of 157      | Open   |
-| 5. National inventory         | Laws with dated text                                     | 63 of 157      | Open   |
+| 5. National inventory         | Laws verified                                            | 65 of 157      | Open   |
+| 5. National inventory         | Laws with dated text                                     | 65 of 157      | Open   |
 | 5. First wave, text           | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text           | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure      | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
@@ -41,7 +41,7 @@ python -m leyes check
 | 5. Second wave, procedure     | Other amending laws with a bill and a dated approval     | 163 of 166     | Open   |
 | 5. Second wave, procedure     | Approvals with a tally, or a reason for the lack         | 163 of 163     | Closed |
 | 5. Third wave, Laboral        | Inventory rows verified                                  | 28 of 28       | Closed |
-| 5. Third wave, Administrativo | Inventory rows verified                                  | 16 of 18       | Open   |
+| 5. Third wave, Administrativo | Inventory rows verified                                  | 18 of 18       | Closed |
 
 ## Milestone 1: text of the Constitution
 
@@ -355,8 +355,8 @@ waves, and finish the open annotations of a wave before the next one:
    Público, Elecciones, Jurado Nacional de Elecciones, Municipalidades,
    Gobiernos Regionales, Defensoría del Pueblo and Contraloría, with the rules
    of the Congress and its two chambers.
-3. **The other subjects**, by number of pending rows: Administrativo, Medio
-   Ambiente, Familia, Laboral (5) and the rest.
+3. **The other subjects**, by number of pending rows: Medio Ambiente, Familia
+   and the rest. Laboral and Administrativo are closed.
 
 Codes come first because many other laws refer to them.
 
@@ -487,7 +487,7 @@ in the archive.
 
 ### Third wave: Administrativo
 
-Sixteen of the 18 rows are verified. The pending ones are 70004 and 120024.
+The 18 rows are verified.
 
 - **Virtual sessions of 2020.** Their vote sheets are tables with tick marks,
   which the sheet reader does not parse. The three lists of Ley 31112 were read
@@ -501,6 +501,15 @@ Sixteen of the 18 rows are verified. The pending ones are 70004 and 120024.
 - **Coercive enforcement, row 19.** The third paragraph of article 3 and the
   third transitional provision are suspended without an end date. The archive
   shows their text with that notice.
+- **Tourism, row 70004, and cooperatives, row 120024.** SPIJ does not return
+  these norms of 2025 and 2026. The text of both decrees comes from the special
+  supplement of El Peruano, which is a PDF in two columns. The archive leaves
+  out annexes I and II of Ley 32392, and the text says so. Both are in the
+  archived source, so a unit for annexes would be enough to add them.
+- **The consolidated text of cooperatives of 1991.** D. S. 001-2026-PRODUCE
+  repeals it except numeral 3 of article 12 and article 73. The new text repeats
+  both provisions, so the archive holds only the new one. The older versions of
+  the law are not in the archive.
 
 ### Start clauses
 

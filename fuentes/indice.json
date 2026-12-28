@@ -2081,5 +2081,25 @@
     "publicacion": "2000-08-25",
     "captura": "2026-12-28",
     "sha256": "87f0fbe294413e5a98da51be6b482d6d10a2160865c2420730a6e1f65c7518e2"
+  },
+  "elperuano-ds-002-2026-mincetur": {
+    "archivo": "fuentes/elperuano/ds-002-2026-mincetur.txt",
+    "titulo": "Reglamento de la Ley 32392, Nueva Ley General de Turismo",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/SE/2478073-1",
+    "oficial": true,
+    "publicacion": "2026-01-17",
+    "captura": "2026-12-28",
+    "sha256": "39224c597e4e5a82561c2b064bed31ba07e3518ec30d8b1cf293326d9b537a18"
+  },
+  "elperuano-ds-001-2026-produce": {
+    "archivo": "fuentes/elperuano/ds-001-2026-produce.txt",
+    "titulo": "Texto Único Ordenado de la Ley General de Cooperativas",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/SE/2480386-1",
+    "oficial": true,
+    "publicacion": "2026-01-24",
+    "captura": "2026-12-28",
+    "sha256": "a4ba8c8332d86b9d276f2e7fdb37eed659a3f416ccd824b31e5b1da5e2ed5728"
   }
 }

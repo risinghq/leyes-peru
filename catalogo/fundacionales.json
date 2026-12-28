@@ -1968,6 +1968,54 @@
       },
       "sha256": "e6b0a83a42638653525a4fd69897f9ea582d353b94fef5dc4f99031bc0cd1160",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 36 37. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-general-turismo-ley-32392",
+      "title": "Nueva Ley General de Turismo",
+      "instrument": "Ley 32392",
+      "location": "ediciones/fundacionales/pe-ley-general-turismo-ley-32392.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=70004",
+        "format": "application/pdf",
+        "cover_date": "2026-01-17",
+        "text_cutoff_date": "2026-01-17",
+        "pdf_sha256": "b1cf4413792c80bc8979e4060e4dd2b53bf95bb58fab6ead4ba1426f1eda8a72"
+      },
+      "sha256": "331b0c45bf00aedee0f00f2b9a8fb73c60a95d1a838b8e7562ae2b3252f019a1",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 27. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-ley-general-turismo-ds-002-2026-mincetur",
+      "title": "Reglamento de la Ley 32392, Nueva Ley General de Turismo",
+      "instrument": "Decreto Supremo 002-2026-MINCETUR",
+      "location": "ediciones/fundacionales/pe-reglamento-ley-general-turismo-ds-002-2026-mincetur.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=70004",
+        "format": "application/pdf",
+        "cover_date": "2026-01-17",
+        "text_cutoff_date": "2026-01-17",
+        "pdf_sha256": "b1cf4413792c80bc8979e4060e4dd2b53bf95bb58fab6ead4ba1426f1eda8a72"
+      },
+      "sha256": "36ab2b1eec7357bd10d0a4ed9342d9b938a6d1b08eef1d13aa26ab01491077c2",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 30 52. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-general-cooperativas-tuo-ds-001-2026-produce",
+      "title": "Texto Único Ordenado de la Ley General de Cooperativas",
+      "instrument": "Decreto Supremo 001-2026-PRODUCE",
+      "location": "ediciones/fundacionales/pe-ley-general-cooperativas-tuo-ds-001-2026-produce.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120024",
+        "format": "application/pdf",
+        "cover_date": "2026-01-24",
+        "text_cutoff_date": "2026-01-24",
+        "pdf_sha256": "3e3b641956aca00e465157d5152f2962c055bb5cbfb02344e4c30a3674353cbc"
+      },
+      "sha256": "054c375bd19e83964b5df96e6cdf9d5f3ae595d4738c56d5d2ad4877fa67e04e",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 40. Retains amendment notes."
     }
   ]
 }
