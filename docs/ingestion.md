@@ -132,7 +132,8 @@ in the state `por revisar` needs a decision. These are the outcomes:
   [`catalogo/suspensiones.json`](../catalogo/suspensiones.json) with the clause
   that suspends it and the one that ends it. Read both laws, because SPIJ's
   annotations leave out some articles and overstate others. If the law suspends
-  only part of an article, name the part in `partes`.
+  only part of an article, name the part in `partes`. If no law ends the
+  suspension, leave out `hasta` and set `"indefinida": true`.
 - **The reader does not know the form of the annotation.** Extend the grammar in
   `leyes/gramatica.py` or the reader in `leyes/spij.py`, and check every version
   that the change moves.

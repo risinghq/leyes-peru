@@ -1931,5 +1931,25 @@
     "publicacion": "2006-06-02",
     "captura": "2026-12-28",
     "sha256": "a5aad3f3dd0a5413e74edfd268d660f571afdece818eefbfd632e262ccefb036"
+  },
+  "H977102": {
+    "archivo": "fuentes/spij/H977102.txt",
+    "titulo": "Texto Único Ordenado de la Ley de Procedimiento de Ejecución Coactiva",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H977102",
+    "oficial": true,
+    "publicacion": "2008-12-06",
+    "captura": "2026-12-28",
+    "sha256": "41b3d1188b59a8016c3f71560ee5e1e401ebbe0fee88bce3054096231bde4081"
+  },
+  "H845710": {
+    "archivo": "fuentes/spij/H845710.txt",
+    "titulo": "Reglamento de la Ley de Procedimiento de Ejecución Coactiva",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H845710",
+    "oficial": true,
+    "publicacion": "2003-05-27",
+    "captura": "2026-12-28",
+    "sha256": "082fcbf11ade67d822bad6263e3fda1b3d10e0eb58620a7adac6429c65224700"
   }
 }

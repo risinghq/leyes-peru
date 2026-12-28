@@ -10,7 +10,7 @@ from leyes.corpus import exigir_https, leer_json
 
 CATALOGO = "catalogo/suspensiones.json"
 SIN_CESE = "9999-12-31"
-"""Un texto temporal que venció y que ninguna norma prorrogó."""
+"""Un texto temporal que ninguna norma prorrogó, o una suspensión a la que la ley no puso término."""
 
 
 def periodos(clave):
@@ -41,7 +41,7 @@ def revisar(clave, unidades):
         exigir_https(periodo["fuente"])
         if "hasta" in periodo:
             exigir_https(periodo["cese"]["fuente"])
-        elif not periodo.get("vencimiento"):
+        elif not periodo.keys() & {"vencimiento", "indefinida"}:
             raise ValueError(f"suspensión de {clave} sin fecha de cese: {periodo['acto']}")
         if periodo["desde"] >= periodo.get("hasta", SIN_CESE):
             raise ValueError(f"suspensión de {clave} que termina antes de empezar: {periodo['acto']}")

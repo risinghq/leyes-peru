@@ -935,10 +935,12 @@ class CodigosTest(unittest.TestCase):
     def test_un_articulo_suspendido_lo_avisa_solo_mientras_dura_la_suspension(self):
         judicial = "pe-ley-organica-poder-judicial-tuo-ds-017-93-jus"
         fiscal = "pe-ley-organica-ministerio-publico-dl-52"
+        coactiva = "pe-tuo-ley-ejecucion-coactiva-ds-018-2008-jus"
         for norma, articulo, fecha, aviso in (
             (judicial, "72", "1999-01-01", "Artículo en suspenso desde 1998-12-06 por ley-27009"),
             (judicial, "72", "2001-01-01", None),
             (fiscal, "30", "1997-01-01", "Segundo párrafo en suspenso desde 1996-06-20 por ley-26623"),
+            (coactiva, "3", "2026-12-28", "Tercer párrafo en suspenso desde 2008-12-07 por decreto-supremo-018-2008-jus"),
         ):
             with self.subTest(norma=norma, articulo=articulo, fecha=fecha):
                 resultado = consulta("ver", articulo, "--norma", norma, "--fecha", fecha)
@@ -962,6 +964,12 @@ class CodigosTest(unittest.TestCase):
 
         self.assertIn("días feriados", consulta("ver", "5-repetido", *descansos).stdout)
         self.assertNotIn("días feriados", consulta("ver", "5", *descansos).stdout)
+
+    def test_un_articulo_con_la_letra_pegada_al_numero_es_una_unidad(self):
+        inspeccion = ("--norma", "pe-reglamento-inspeccion-trabajo-ds-019-2006-tr")
+
+        self.assertIn("ámbito de aplicación de la sanción", consulta("ver", "46-A", *inspeccion).stdout)
+        self.assertNotIn("ámbito de aplicación de la sanción", consulta("ver", "46", *inspeccion).stdout)
 
     def test_una_disposicion_final_sin_numero_es_una_unidad(self):
         resultado = consulta("ver", "final", "--norma", "pe-reglamento-jornada-trabajo-ds-008-2002-tr")
