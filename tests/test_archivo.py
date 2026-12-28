@@ -573,6 +573,14 @@ class CodigosTest(unittest.TestCase):
         self.assertIn("\n*Autorización sectorial para la ejecución de inversiones en espacios públicos", articulo)
         self.assertIn("\n28-A-1.2 La autorización del Ministerio de Cultura", articulo)
 
+    def test_un_articulo_incorporado_bajo_un_rotulo_nace_con_el_acto_que_lo_incorpora(self):
+        norma = ("--norma", "pe-reglamento-ley-gas-natural-ds-040-99-em")
+        antes = consulta("ver", "19", *norma, "--fecha", "2009-06-09").stdout
+        despues = consulta("ver", "19", *norma, "--fecha", "2009-06-10").stdout
+
+        self.assertIn("incorporado desde 2009-06-10 por decreto-supremo-048-2009-em", antes)
+        self.assertIn("*Prohibición del venteo de Gas Natural*", despues)
+
     def test_los_parrafos_agregados_a_un_texto_sustituido_no_fechan_a_sus_vecinos(self):
         norma = ("--norma", "pe-ley-organica-municipalidades-ley-27972")
         antes = consulta("ver", "133", *norma, "--fecha", "2025-06-16").stdout

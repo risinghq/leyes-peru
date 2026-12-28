@@ -1859,6 +1859,34 @@
       }
     ]
   },
+  "ley-26879": {
+    "proyecto": "02988/1997-CR",
+    "acumulados": [
+      "03181/1997-CR",
+      "03182/1997-CR",
+      "03191/1997-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/02988",
+    "seguimientos": [
+      {
+        "fecha": "1997-11-26",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto sustitutorio, en votación rectificada, por 73 votos a favor, ninguno en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256568005BB61B/$FILE/PLO-1997-25.pdf#page=39",
+        "votos": {
+          "favor": 73,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "1997-11-27",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26879",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/4c4359b05faf16f905257ad200769ab6/$FILE/26879.pdf"
+      }
+    ]
+  },
   "ley-26890": {
     "proyecto": "03078/1997-PE",
     "acumulados": [],
@@ -6332,6 +6360,30 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 28544",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/1ca5808fe4cf59e50525746a007e36e8/$FILE/28544.pdf"
+      }
+    ]
+  },
+  "ley-28552": {
+    "proyecto": "09275/2003-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/09275",
+    "seguimientos": [
+      {
+        "fecha": "2005-05-26",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto sustitutorio por 57 votos a favor, ninguno en contra y 16 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/372926049b10b2e80525747100698374/$FILE/AV09275260505-.pdf#page=2",
+        "votos": {
+          "favor": 57,
+          "contra": 0,
+          "abstencion": 16
+        }
+      },
+      {
+        "fecha": "2005-06-19",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28552",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/876f4fcb5c936b3d052574710069b7d2/$FILE/28552.pdf"
       }
     ]
   },
@@ -17248,6 +17300,43 @@
       }
     ]
   },
+  "ley-31311": {
+    "proyecto": "06144/2020-CR",
+    "acumulados": [
+      "07236/2020-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/06144",
+    "seguimientos": [
+      {
+        "fecha": "2021-06-30",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 97 votos a favor, uno en contra y 3 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0614420210630.pdf#page=2",
+        "votos": {
+          "favor": 97,
+          "contra": 1,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2021-06-30",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 98 votos a favor, uno en contra y 4 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0614420210630.pdf#page=2",
+        "votos": {
+          "favor": 98,
+          "contra": 1,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2021-07-24",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31311",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31311-LEY.pdf"
+      }
+    ]
+  },
   "ley-31312": {
     "proyecto": "06532/2020-CR",
     "acumulados": [],
@@ -21657,6 +21746,82 @@
         "fecha": "2022-11-21",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA LA LEY 31557, LEY QUE REGULA LA EXPLOTACIÓN DE LOS JUEGOS A DISTANCIA Y APUESTAS DEPORTIVAS A DISTANCIA, PARA ASEGURAR LA RECAUDACIÓN TRIBUTARIA"
+      }
+    ]
+  },
+  "ley-31807": {
+    "proyecto": "02267/2021-CR",
+    "acumulados": [
+      "00952/2021-CR",
+      "02098/2021-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2023-06-28",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31807 - LEY QUE MODIFICA LA LEY 30407, LEY DE PROTECCIÓN Y BIENESTAR ANIMAL, PARA INCORPORAR LA ADOPCIÓN Y LA IDENTIFICACIÓN DE ANIMALES DE COMPAÑIA"
+      },
+      {
+        "fecha": "2023-06-28",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31807"
+      },
+      {
+        "fecha": "2023-06-07",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 275 - LEY QUE MODIFICA LA LEY 30407, LEY DE PROTECCIÓN Y BIENESTAR ANIMAL, PARA INCORPORAR LA ADOPCIÓN Y LA IDENTIFICACIÓN DE ANIMALES DE COMPAÑÍA"
+      },
+      {
+        "fecha": "2023-05-24",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 93 votos a favor, 0 en contra y 5 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIzMjg5/pdf",
+        "votos": {
+          "favor": 93,
+          "contra": 0,
+          "abstencion": 5
+        }
+      },
+      {
+        "fecha": "2023-05-24",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 96 votos a favor, 0 en contra y 8 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIzMjk0/pdf",
+        "votos": {
+          "favor": 96,
+          "contra": 0,
+          "abstencion": 8
+        }
+      },
+      {
+        "fecha": "2023-05-24",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN AGRARIA - LEY QUE MODIFICA LA LEY 30407, LEY DE PROTECCIÓN Y BIENESTAR ANIMAL, PARA INCORPORAR LA ADOPCIÓN Y LA IDENTIFICACIÓN DE · ANIMALES DE COMPAÑÍA"
+      },
+      {
+        "fecha": "2023-05-24",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 23 DE MAYO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-03-28",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 24 DE MARZO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2023-01-25",
+        "estado": "CON DICTAMEN",
+        "detalle": "Agraria · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 30407, LEY DE PROTECCIÓN Y BIENESTAR ANIMAL, PARA INCORPORAR LA ADOPCIÓN Y LA IDENTIFICACION DE ANIMALES DE COMPAÑÍA (EN RELATORÍA 25/01/2023)"
+      },
+      {
+        "fecha": "2022-06-06",
+        "estado": "EN COMISIÓN",
+        "detalle": "Agraria"
+      },
+      {
+        "fecha": "2022-06-03",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE PROMUEVE LA ADOPCIÓN DE ANIMALES DE CAMPAÑIA EN ESTADO DE ABANDONO"
       }
     ]
   },
@@ -27152,6 +27317,124 @@
         "fecha": "2024-11-12",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE ESTABLECE EL PLAZO MÁXIMO DE AFILIACIÓN PARA PARTICIPAR EN LAS ELECCIONES GENERALES, REGIONALES Y MUNICIPALES, CON AJUSTES EXCEPCIONALES EN LOS PLAZOS DE AFILIACIÓN"
+      }
+    ]
+  },
+  "ley-32249": {
+    "proyecto": "04565/2022-PE",
+    "acumulados": [
+      "02139/2021-CR",
+      "03662/2022-CR",
+      "04748/2022-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2025-01-19",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32249 - LEY QUE MODIFICA LA LEY 28832, LEY PARA ASEGURAR EL DESARROLLO EFICIENTE DE LA GENERACIÓN ELÉCTRICA, A FIN DE GARANTIZAR EL ABASTECIMIENTO SEGURO, CONFIABLE Y EFICIENTE DEL SUMINISTRO ELÉCTRICO Y PROMOVER LA DIVERSIFICACIÓN DE LA MATRIZ ENERGÉTICA"
+      },
+      {
+        "fecha": "2025-01-18",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 32249"
+      },
+      {
+        "fecha": "2024-12-20",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 154 - LEY QUE MODIFICA LA LEY 28832, LEY PARA ASEGURAR EL DESARROLLO EFICIENTE DE LA GENERACIÓN ELÉCTRICA, A FIN DE GARANTIZAR EL ABASTECIMIENTO SEGURO, CONFIABLE Y EFICIENTE DEL SUMINISTRO ELÉCTRICO Y PROMOVER LA DIVERSIFICACIÓN DE LA MATRIZ ENERGÉTICA"
+      },
+      {
+        "fecha": "2024-12-12",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (APROBADO) · 78 votos a favor, 3 en contra y 13 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIwNzUx/pdf",
+        "votos": {
+          "favor": 78,
+          "contra": 3,
+          "abstencion": 13
+        }
+      },
+      {
+        "fecha": "2024-12-12",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (APROBADA)"
+      },
+      {
+        "fecha": "2024-12-12",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "LOS CONGRESISTAS ALEGRÍA GARCÍA, GUTIÉRREZ TICONA, HEIDINGER BALLESTEROS Y MORANTE PRESENTARON RECONSIDERACIÓN A LA VOTACIÓN DE LA EXONERACIÓN DE SEGUNDA VOTACIÓN"
+      },
+      {
+        "fecha": "2024-12-12",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN. El portal la rotula «aprobado», pero el acta de la misma hoja dice que no superó los tres quintos del número legal: 73 votos a favor, 8 en contra y 21 abstenciones, incluidos los votos orales",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIwNzgw/pdf#page=3"
+      },
+      {
+        "fecha": "2024-12-12",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO (APROBADO) · 72 votos a favor, 7 en contra y 21 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ3MDkw/pdf",
+        "votos": {
+          "favor": 72,
+          "contra": 7,
+          "abstencion": 21
+        }
+      },
+      {
+        "fecha": "2024-12-12",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE ENERGÍA Y MINAS - LEY QUE MODIFICA LA LEY 28832, LEY PARA ASEGURAR EL DESARROLLO EFICIENTE DE LA GENERACIÓN ELÉCTRICA, A FIN DE GARANTIZAR EL ABASTECIMIENTO SEGURO, CONFIABLE Y EFICIENTE DEL SUMINISTRO ELÉCTRICO Y PROMOVER LA DIVERSIFICACIÓN DE LA MATRIZ ENERGÉTICA"
+      },
+      {
+        "fecha": "2024-12-12",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA VOTAR POR SEPARADO (RECHAZADA)"
+      },
+      {
+        "fecha": "2024-12-12",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A COMISIÓN (RECHAZADA)"
+      },
+      {
+        "fecha": "2024-12-05",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE ENERGÍA Y MINAS - LEY QUE MODIFICA LA LEY 28832, LEY PARA ASEGURAR EL DESARROLLO EFICIENTE DE LA GENERACIÓN ELÉCTRICA, A FIN DE GARANTIZAR EL ABASTECIMIENTO SEGURO, CONFIABLE Y EFICIENTE DEL SUMINISTRO ELÉCTRICO Y PROMOVER LA DIVERSIFICACIÓN DE LA MATRIZ ENERGÉTICA"
+      },
+      {
+        "fecha": "2024-10-31",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "SE SUSPENDIÓ EL DEBATE"
+      },
+      {
+        "fecha": "2024-09-16",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 16 DE SETIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-09-03",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 3 DE SETIEMBRE DE 2024, TOMÓ CONOCIMIENTO DE LOS DICTÁMENES Y LOS INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2023-10-20",
+        "estado": "CON DICTAMEN",
+        "detalle": "Energía y Minas · EN MINORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28832, LEY PARA ASEGURAR EL DESARROLLO EFICIENTE DE LA GENERACIÓN ELÉCTRICA, A FIN DE GARANTIZAR EL ABASTECIMIENTO SEGURO, CONFIABLE Y EFICIENTE DEL SUMINISTRO ELÉCTRICO Y PROMOVER LA DIVERSIFICACIÓN DE LA MATRIZ ENERGÉTICA"
+      },
+      {
+        "fecha": "2023-06-09",
+        "estado": "CON DICTAMEN",
+        "detalle": "Energía y Minas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28832, LEY PARA ASEGURAR EL DESARROLLO EFICIENTE DE LA GENERACIÓN ELÉCTRICA, A FIN DE GARANTIZAR EL ABASTECIMIENTO SEGURO, CONFIABLE Y EFICIENTE DEL SUMINISTRO ELÉCTRICO Y PROMOVER LA DIVERSIFICACIÓN DE LA MATRIZ ENERGÉTICA"
+      },
+      {
+        "fecha": "2023-03-28",
+        "estado": "EN COMISIÓN",
+        "detalle": "Energía y Minas"
+      },
+      {
+        "fecha": "2023-03-24",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY 28832, LEY PARA ASEGURAR EL DESARROLLO EFICIENTE DE LA GENERACIÓN ELÉCTRICA"
       }
     ]
   },

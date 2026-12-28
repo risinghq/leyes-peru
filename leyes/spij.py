@@ -499,7 +499,8 @@ class Lector:
         sumilla = g.separar_comillas(sin_marcas)[0].removesuffix("-").rstrip(" .")
         if self.actual.sumilla:
             desde, acto = self.origen()
-            self.actual.parrafos.append(Parrafo(sumilla, desde, acto, es_sumilla=True, linea=numero))
+            cita = self.citas[-1].numero if self.citas else 0
+            self.actual.parrafos.append(Parrafo(sumilla, desde, acto, cita=cita, es_sumilla=True, linea=numero))
         else:
             self.actual.sumilla = sumilla
 
