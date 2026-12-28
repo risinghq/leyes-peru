@@ -9,7 +9,7 @@ from itertools import groupby
 from statistics import median
 from typing import NamedTuple
 
-from leyes.votaciones import plano
+from leyes.corpus import plano
 
 COLUMNAS = 3
 FILAS_MINIMAS = 5

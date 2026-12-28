@@ -3,8 +3,7 @@ from collections import Counter
 from datetime import date
 from functools import cache
 
-from leyes import gramatica
-from leyes.corpus import ROOT, exigir_https, registros
+from leyes.corpus import ROOT, exigir_https, plano, registros
 
 CAMPOS = {
     "fecha", "organo", "sesion", "etapa", "texto", "resultado", "fuente",
@@ -38,10 +37,6 @@ def lista(clave):
         if lector.fieldnames != ["name", "vote"]:
             raise ValueError(f"encabezado nominal inválido: {ruta.name}")
         return [(fila["name"].strip(), fila["vote"]) for fila in lector]
-
-
-def plano(texto):
-    return texto.translate(gramatica.SIN_TILDE).casefold()
 
 
 def identidad(nombre):

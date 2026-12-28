@@ -75,6 +75,14 @@ class CorpusTest(unittest.TestCase):
         self.assertEqual(archived.returncode, 0, archived.stderr)
         self.assertEqual(len(archived.stdout.splitlines()), 275)
 
+    def test_busca_sin_distinguir_tildes(self):
+        con_tilde = consulta("proyectos", "remuneración mínima", "--periodo", "2021")
+        sin_tilde = consulta("proyectos", "REMUNERACION MINIMA", "--periodo", "2021")
+
+        self.assertEqual(sin_tilde.returncode, 0, sin_tilde.stderr)
+        self.assertIn("REMUNERACIÓN MÍNIMA", sin_tilde.stdout)
+        self.assertEqual(con_tilde.stdout, sin_tilde.stdout)
+
     def test_busca_en_la_compilacion_del_codigo_civil(self):
         result = consulta("norma", "pe-codigo-civil-dl-295", "--buscar", "propiedad")
 

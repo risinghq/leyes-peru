@@ -4,7 +4,7 @@ from collections import Counter
 from datetime import date
 from functools import cache
 
-from leyes.corpus import ROOT, exigir_https, leer_json, registros
+from leyes.corpus import ROOT, exigir_https, leer_json, plano, registros
 
 CAMPOS = ("proyecto", "presentacion", "estado", "titulo")
 IDENTIFICADOR = re.compile(r"(\d{5})(?:/(\d{4})|-(\d{4})-\d{4})-[A-Z]+")
@@ -77,14 +77,14 @@ def buscar(consulta="", estado=None, clase=None, clave=None):
     if clase is not None and clase not in catalogo()["disposiciones"]:
         raise ValueError(f"disposición desconocida: {clase}. Opciones: {', '.join(catalogo()['disposiciones'])}")
 
-    aguja = consulta.casefold()
+    aguja = plano(consulta)
     for elegido in [clave] if clave else periodos():
         for _, fila in filas(elegido):
             if estado and fila["estado"].casefold() != estado.casefold():
                 continue
             if clase and disposicion(fila["estado"]) != clase:
                 continue
-            if aguja in f'{fila["proyecto"]} {fila["titulo"]}'.casefold():
+            if aguja in plano(f'{fila["proyecto"]} {fila["titulo"]}'):
                 yield elegido, fila
 
 

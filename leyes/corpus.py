@@ -2,6 +2,8 @@ import json
 from functools import cache
 from pathlib import Path
 
+from leyes.gramatica import SIN_TILDE
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -29,9 +31,14 @@ def a_json(objeto):
     return json.dumps(objeto, ensure_ascii=False, indent=2) + "\n"
 
 
+def plano(texto):
+    """El texto sin tildes ni mayúsculas, para comparar palabras escritas de distinta forma."""
+    return texto.translate(SIN_TILDE).casefold()
+
+
 def coincidencias(consulta, textos):
-    aguja = consulta.casefold()
+    aguja = plano(consulta)
     for clave, cuerpo in textos:
         for linea in cuerpo.splitlines():
-            if aguja in linea.casefold():
+            if aguja in plano(linea):
                 yield clave, linea
