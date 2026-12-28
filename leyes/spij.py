@@ -298,6 +298,8 @@ class Lector:
             self.actual = None
             return True
 
+        if numero in self.citados:
+            return False
         nivel = g.NIVEL.match(sin_marcas) or g.NIVEL_SUELTO.match(sin_marcas)
         if nivel and self.espera is not None and self.espera.ambito == "bloque" and g.APERTURA.match(texto):
             self.sustituir_bloque(nivel)
@@ -310,8 +312,6 @@ class Lector:
                 self.citas.pop()
             return True
 
-        if numero in self.citados:
-            return False
         articulo = g.numero_de_articulo(texto)
         if articulo:
             self.leer_articulo(numero, texto, articulo)

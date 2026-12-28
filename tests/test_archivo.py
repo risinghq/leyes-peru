@@ -1004,6 +1004,15 @@ class CodigosTest(unittest.TestCase):
 
         self.assertIn("entrará en vigencia a partir del día siguiente", resultado.stdout)
 
+    def test_una_disposicion_con_letra_no_reemplaza_a_la_del_mismo_ordinal(self):
+        hostigamiento = ("--norma", "pe-ley-hostigamiento-sexual-27942")
+
+        primera = consulta("ver", "finales-y-complementarias-primera", *hostigamiento)
+        incorporada = consulta("historial", "finales-y-complementarias-primera-a", *hostigamiento)
+
+        self.assertIn("se investigan y sancionan conforme a la ley sobre la materia", primera.stdout)
+        self.assertIn("2009-11-09\tley-29430", incorporada.stdout)
+
     def test_un_titulo_de_disposiciones_en_minusculas_abre_su_seccion(self):
         inspeccion = ("--norma", "pe-reglamento-inspeccion-trabajo-ds-020-2001-tr")
         seccion_de_un_titulo = "complementarias-transitorias-derogatorias-y-finales-primera"

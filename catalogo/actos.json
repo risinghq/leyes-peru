@@ -2399,5 +2399,32 @@
       "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1170899",
       "criterio": "La cláusula es del Decreto Legislativo 1297, que la ley modificó antes de su entrada en vigencia. El texto modificado rige desde el primer día del decreto legislativo."
     }
+  },
+  "decreto-legislativo-957": {
+    "titulo": "Decreto Legislativo 957. Promulga el Código Procesal Penal",
+    "norma": "pe-ley-penal-tributaria-dleg-813",
+    "publicacion": "2004-07-29",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00957.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2006-07-01",
+      "no_antes": "2004-07-30",
+      "clausula": "Las disposiciones modificatorias contenidas en los numerales 5, 6 y 7 de la Segunda Disposición Modificatoria, entrarán en vigencia el 1 de julio de 2006.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28671.pdf",
+      "criterio": "La fecha la fijó el artículo 1 de la Ley 28671, publicada el 31 de enero de 2006."
+    }
+  },
+  "ley-31740": {
+    "titulo": "Ley 31740. Modifica la Ley 30424, que regula la responsabilidad administrativa de las personas jurídicas",
+    "norma": "pe-ley-penal-tributaria-dleg-813",
+    "publicacion": "2023-05-13",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2177547-1",
+    "clase": "derogación",
+    "vigencia": {
+      "desde": "2023-11-13",
+      "no_antes": "2023-05-14",
+      "clausula": "El artículo 1 de la Ley 30424 (…) y la disposición complementaria derogatoria única de la presente ley entrarán en vigencia a los seis (6) meses de su publicación.",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2177547-1"
+    }
   }
 }

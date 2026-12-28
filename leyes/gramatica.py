@@ -161,6 +161,7 @@ UNIDAD_DE_DISPOSICION = r"(?:PRIMERA|SEGUNDA|TERCERA|CUARTA|QUINTA|SEXTA|S[EÉ]P
 ORDINAL_DE_DISPOSICION = (
     rf"(?:{UNIDAD_DE_DISPOSICION}|D[EÉ]CIMO?A?|UND[EÉ]CIM[OA]|DUOD[EÉ]CIM[OA]|"
     rf"(?:VI|TRI|CUADRA|QUINCUA|SEXA|SEPTUA)G[EÉ]SIM[OA]|[ÚU]NICA)(?:(?:\s*-\s*|\s*){UNIDAD_DE_DISPOSICION})?"
+    r"(?:\s*-\s*(?-i:[A-H])(?=\s*[.:–-]))?"
 )
 DISPOSICION = re.compile(rf"^\s*[\"“]?\s*({ORDINAL_DE_DISPOSICION})\s*(?:\.\s*-|[.:]|-|–)\s*", re.IGNORECASE)
 DISPOSICION_TITULADA = re.compile(

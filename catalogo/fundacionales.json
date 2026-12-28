@@ -2544,6 +2544,118 @@
       },
       "sha256": "b5d8cfd67c18379da256b157566136db707340d4c8740aff0448883f3663fccb",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 25 53. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-trata-personas-28950",
+      "title": "Ley contra la Trata de Personas y el Tráfico Ilícito de Migrantes",
+      "instrument": "Ley N.° 28950",
+      "location": "ediciones/fundacionales/pe-ley-trata-personas-28950.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=67",
+        "format": "application/pdf",
+        "cover_date": "2026-05-06",
+        "text_cutoff_date": "2026-05-06",
+        "pdf_sha256": "daf13a5383ad42709c765125bcd127f0fc33533447d2d4ada79f9e8eeb72e130"
+      },
+      "sha256": "494aa791ffa29340c9c91023167e2005679e1738f2107332641a66d05afcca55",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 6 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-ley-trata-personas-ds-001-2016-in",
+      "title": "Reglamento de la Ley 28950, Ley contra la Trata de Personas y el Tráfico Ilícito de Migrantes",
+      "instrument": "Decreto Supremo N.° 001-2016-IN",
+      "location": "ediciones/fundacionales/pe-reglamento-ley-trata-personas-ds-001-2016-in.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=67",
+        "format": "application/pdf",
+        "cover_date": "2026-05-06",
+        "text_cutoff_date": "2026-05-06",
+        "pdf_sha256": "daf13a5383ad42709c765125bcd127f0fc33533447d2d4ada79f9e8eeb72e130"
+      },
+      "sha256": "01bbd61c9e2b95d81a214102a930683d84466b73a097775dece06259964a3adf",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 6 22 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-hostigamiento-sexual-27942",
+      "title": "Ley de Prevención y Sanción del Hostigamiento Sexual",
+      "instrument": "Ley N.° 27942",
+      "location": "ediciones/fundacionales/pe-ley-hostigamiento-sexual-27942.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=79",
+        "format": "application/pdf",
+        "cover_date": "2021-07-26",
+        "text_cutoff_date": "2021-07-26",
+        "pdf_sha256": "382ed67adcd28314feaac830b10548115c3f2507b763b7804fc1f1021035217a"
+      },
+      "sha256": "4bc9a21c6582a37787c7b8154dc35d30a84d7b7dcc76f55299f0adad58ac4dd2",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 9 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-ley-hostigamiento-sexual-ds-014-2019-mimp",
+      "title": "Reglamento de la Ley 27942, Ley de Prevención y Sanción del Hostigamiento Sexual",
+      "instrument": "Decreto Supremo N.° 014-2019-MIMP",
+      "location": "ediciones/fundacionales/pe-reglamento-ley-hostigamiento-sexual-ds-014-2019-mimp.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=79",
+        "format": "application/pdf",
+        "cover_date": "2021-07-26",
+        "text_cutoff_date": "2021-07-26",
+        "pdf_sha256": "382ed67adcd28314feaac830b10548115c3f2507b763b7804fc1f1021035217a"
+      },
+      "sha256": "734572127e0e1b2eaed051dd33820776c1d6002a887340fc9dd6b9af8a8c56a0",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 11 34. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-lavado-activos-dleg-1106",
+      "title": "Decreto Legislativo de lucha eficaz contra el lavado de activos y otros delitos relacionados a la minería ilegal y crimen organizado",
+      "instrument": "Decreto Legislativo N.° 1106",
+      "location": "ediciones/fundacionales/pe-ley-lavado-activos-dleg-1106.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=20001",
+        "format": "application/pdf",
+        "cover_date": "2021-04-28",
+        "text_cutoff_date": "2021-04-28",
+        "pdf_sha256": "c0687a5e83ce732f5bc279c1917c001d4635f2fbae67dccca8d7a11d42828950"
+      },
+      "sha256": "d87711ee2cd26b48dafdc72542fc6ed5ed11b6054510acf0174c343ce43e48f9",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 11. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-penal-tributaria-dleg-813",
+      "title": "Ley Penal Tributaria",
+      "instrument": "Decreto Legislativo N.° 813",
+      "location": "ediciones/fundacionales/pe-ley-penal-tributaria-dleg-813.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100011",
+        "format": "application/pdf",
+        "cover_date": "2026-02-04",
+        "text_cutoff_date": "2026-02-04",
+        "pdf_sha256": "4befe88ba0058967e22d827706ef29b5ee998f8c2409d2f8bd414303a02c31f2"
+      },
+      "sha256": "879d4001a5f679487c3cc9d964d9d1cd6281af0f27a87287c85b334f14b05844",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 5. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-delitos-informaticos-30096",
+      "title": "Ley de Delitos Informáticos",
+      "instrument": "Ley N.° 30096",
+      "location": "ediciones/fundacionales/pe-ley-delitos-informaticos-30096.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120030",
+        "format": "application/pdf",
+        "cover_date": "2026-11-08",
+        "text_cutoff_date": "2026-11-08",
+        "pdf_sha256": "948c2698352dfc12d283228ec281e26229bab507ca796c00aa027486db6bb22c"
+      },
+      "sha256": "32dd8e209dbbad9ca6e3a31c6f81154d5cbbc1b3602deabb56676c9a7001b341",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 4. Retains amendment notes."
     }
   ]
 }

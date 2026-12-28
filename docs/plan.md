@@ -30,8 +30,8 @@ python -m leyes check
 | 3. Four laws, procedure       | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure       | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                      | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
-| 5. National inventory         | Laws verified                                            | 82 of 157      | Open   |
-| 5. National inventory         | Laws with dated text                                     | 82 of 157      | Open   |
+| 5. National inventory         | Laws verified                                            | 87 of 157      | Open   |
+| 5. National inventory         | Laws with dated text                                     | 87 of 157      | Open   |
 | 5. First wave, text           | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text           | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure      | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
@@ -44,6 +44,7 @@ python -m leyes check
 | 5. Third wave, Administrativo | Inventory rows verified                                  | 18 of 18       | Closed |
 | 5. Third wave, Medio Ambiente | Inventory rows verified                                  | 11 of 11       | Closed |
 | 5. Third wave, Familia        | Inventory rows verified                                  | 6 of 6         | Closed |
+| 5. Third wave, Penal          | Inventory rows verified                                  | 5 of 5         | Closed |
 
 ## Milestone 1: text of the Constitution
 
@@ -357,9 +358,9 @@ waves, and finish the open annotations of a wave before the next one:
    Público, Elecciones, Jurado Nacional de Elecciones, Municipalidades,
    Gobiernos Regionales, Defensoría del Pueblo and Contraloría, with the rules
    of the Congress and its two chambers.
-3. **The other subjects**, by number of pending rows: Penal, Tributario, Digital
-   and the rest. Familia is closed. Laboral, Administrativo and Medio Ambiente
-   are closed.
+3. **The other subjects**, by number of pending rows: Tributario, Digital and
+   the rest. Laboral, Administrativo, Medio Ambiente, Familia and Penal are
+   closed.
 
 Codes come first because many other laws refer to them.
 
@@ -556,6 +557,20 @@ violence against women.
 - **Violence against women.** The archive holds the TUO of Law 30364 and applies
   each later change to the article of the TUO that carries the amended text. The
   reference edition prints articles 37 to 39 of Law 31439 over those of the TUO.
+
+### Third wave: Penal
+
+The 5 rows are verified: human trafficking, sexual harassment, money laundering,
+tax crimes and computer crimes.
+
+- **Human trafficking.** Law 28950 rewrote articles of other laws. The archive
+  keeps the wording it enacted. The reference edition prints their later wording
+  or leaves them out.
+- **Tax crimes.** The changes of the Criminal Procedure Code to D. Leg. 813
+  start on July 1, 2006, the date set by Law 28671. Law 31740 repeals article 17
+  from November 13, 2023, and the reference edition still prints it.
+- **Sexual harassment.** Law 29430 added a disposition First-A. The archive
+  keeps it apart from the First.
 
 ### Start clauses
 

@@ -423,9 +423,10 @@ Some captures need one more key in `catalogo/instrumentos.json`:
   cell, or it lists requirements for several cases and some of them repeat. The
   key lists the heading line of each such unit. The check for a repeated
   paragraph skips it.
-- `citados`: the article quotes an article of another law, and the quoted
-  heading has the same form as the headings of this law. The key lists the line
-  of each quoted heading, which stays as text of the article that quotes it.
+- `citados`: the article quotes an article, a title or a disposition of another
+  law, and the quoted heading has the same form as the headings of this law. The
+  key lists the line of each quoted heading, which stays as text of the article
+  that quotes it.
 - `sin_punto_final`: the publication leaves out the period at the end of a
   paragraph, so the reader takes it for the title of the next article. The key
   lists each such line, which stays as text.

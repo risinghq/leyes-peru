@@ -3825,5 +3825,219 @@
       ]
     },
     "aviso": "El archivo no incluye los anexos del Reglamento: el índice y las fichas de valoración de riesgo."
+  },
+  "pe-ley-trata-personas-28950": {
+    "titulo": "Ley contra la Trata de Personas y el Tráfico Ilícito de Migrantes",
+    "estado": "verificado",
+    "inventario": "67",
+    "desde": "2007-01-17",
+    "articulos": 8,
+    "capturas": [
+      {
+        "id": "H935711",
+        "inicio": "Artículo 1.- Modificación de los artículos 153 y 153-A del Código Penal",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-trata-personas-28950",
+      "fecha": "2026-05-07",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\.- Modificación de los artículos 153$)",
+        "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+      ]
+    },
+    "citados": [
+      "H935711:45",
+      "H935711:51",
+      "H935711:57",
+      "H935711:68",
+      "H935711:108",
+      "H935711:114",
+      "H935711:120",
+      "H935711:125",
+      "H935711:168",
+      "H935711:187",
+      "H935711:207",
+      "H935711:233"
+    ]
+  },
+  "pe-reglamento-ley-trata-personas-ds-001-2016-in": {
+    "titulo": "Reglamento de la Ley 28950, Ley contra la Trata de Personas y el Tráfico Ilícito de Migrantes",
+    "estado": "verificado",
+    "inventario": "67",
+    "desde": "2016-02-10",
+    "articulos": 57,
+    "capturas": [
+      {
+        "id": "H1146494",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-ley-trata-personas-ds-001-2016-in",
+      "fecha": "2026-05-07",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+      ]
+    }
+  },
+  "pe-ley-hostigamiento-sexual-27942": {
+    "titulo": "Ley de Prevención y Sanción del Hostigamiento Sexual",
+    "estado": "verificado",
+    "inventario": "79",
+    "desde": "2003-02-28",
+    "articulos": 22,
+    "capturas": [
+      {
+        "id": "H841372",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-hostigamiento-sexual-27942",
+      "fecha": "2021-07-27",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+        "^(Ley de Prevención y Sanción|del Hostigamiento Sexual +Inicio)$\\n?",
+        "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+      ]
+    },
+    "citados": [
+      "H841372:513",
+      "H841372:529",
+      "H841372:540",
+      "H841372:590",
+      "H841372:596",
+      "H841372:612",
+      "H841372:615"
+    ]
+  },
+  "pe-reglamento-ley-hostigamiento-sexual-ds-014-2019-mimp": {
+    "titulo": "Reglamento de la Ley 27942, Ley de Prevención y Sanción del Hostigamiento Sexual",
+    "estado": "verificado",
+    "inventario": "79",
+    "desde": "2019-07-23",
+    "articulos": 75,
+    "capturas": [
+      {
+        "id": "H1240178",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-ley-hostigamiento-sexual-ds-014-2019-mimp",
+      "fecha": "2021-07-27",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+      ]
+    }
+  },
+  "pe-ley-lavado-activos-dleg-1106": {
+    "titulo": "Decreto Legislativo de lucha eficaz contra el lavado de activos y otros delitos relacionados a la minería ilegal y crimen organizado",
+    "estado": "verificado",
+    "inventario": "20001",
+    "desde": "2012-04-20",
+    "comienzos": [
+      {
+        "desde": "2012-06-18",
+        "unidades": ["complementarias-modificatorias-cuarta"],
+        "clausula": "con excepción de la Cuarta Disposición Complementaria Modificatoria que entrará en vigencia a los 60 días naturales",
+        "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1053470"
+      }
+    ],
+    "articulos": 17,
+    "capturas": [
+      {
+        "id": "H1053470",
+        "inicio": "Artículo 1.- Actos de conversión y transferencia",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-lavado-activos-dleg-1106",
+      "fecha": "2021-04-29",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^“Artículo 1\\. Actos de conversión)",
+        "^(POR TANTO|Dado en la Casa de Gobierno)[\\s\\S]*\\Z"
+      ]
+    },
+    "citados": [
+      "H1053470:436",
+      "H1053470:479",
+      "H1053470:584",
+      "H1053470:597",
+      "H1053470:605",
+      "H1053470:625",
+      "H1053470:645",
+      "H1053470:661",
+      "H1053470:676",
+      "H1053470:703",
+      "H1053470:752",
+      "H1053470:844",
+      "H1053470:863"
+    ]
+  },
+  "pe-ley-penal-tributaria-dleg-813": {
+    "titulo": "Ley Penal Tributaria",
+    "estado": "verificado",
+    "inventario": "100011",
+    "desde": "1996-04-21",
+    "articulos": 17,
+    "capturas": [
+      {
+        "id": "H770772",
+        "inicio": "TITULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-penal-tributaria-dleg-813",
+      "fecha": "2026-02-05",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+        "^POR TANTO:[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-ley-delitos-informaticos-30096": {
+    "titulo": "Ley de Delitos Informáticos",
+    "estado": "verificado",
+    "inventario": "120030",
+    "desde": "2013-10-23",
+    "articulos": 12,
+    "capturas": [
+      {
+        "id": "H1088463",
+        "inicio": "CAPÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente Constitucional"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-delitos-informaticos-30096",
+      "fecha": "2026-11-09",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+        "^Comuníquese al señor Presidente Constitucional[\\s\\S]*\\Z"
+      ]
+    },
+    "citados": [
+      "H1088463:524",
+      "H1088463:568",
+      "H1088463:585",
+      "H1088463:597",
+      "H1088463:604",
+      "H1088463:621",
+      "H1088463:638",
+      "H1088463:656"
+    ]
   }
 }
