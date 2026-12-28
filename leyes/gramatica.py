@@ -186,8 +186,13 @@ class Acto:
     fechado: bool = True
 
 
+LETRA_PEGADA = re.compile(r"^([a-zñ]\))(?=[^\W\d_])")
+"""Algunas capturas omiten el espacio entre la letra de un inciso y su texto."""
+
+
 def compactar(texto):
-    return " ".join(texto.replace("\xa0", " ").replace("\u200b", "").split())
+    renglon = " ".join(texto.replace("\xa0", " ").replace("\u200b", "").split())
+    return LETRA_PEGADA.sub(r"\1 ", renglon)
 
 
 def identificador(texto):

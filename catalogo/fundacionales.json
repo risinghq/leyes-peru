@@ -816,6 +816,246 @@
       },
       "sha256": "593b176737342812620e5b490937a48f3afbb22f3120334c16b28a92f395da0d",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 20 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-licencia-familiares-graves-ley-30012",
+      "title": "Ley que concede el derecho de licencia a trabajadores con familiares directos que se encuentran con enfermedad en estado grave o terminal o sufran accidente grave",
+      "instrument": "Ley N.° 30012",
+      "location": "ediciones/fundacionales/pe-ley-licencia-familiares-graves-ley-30012.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=40",
+        "format": "application/pdf",
+        "cover_date": "2020-09-02",
+        "text_cutoff_date": "2020-09-02",
+        "pdf_sha256": "b0d232cb8b1e342650d59d94e537a7ae15cd87c93989fde886250a1f8e617aa1"
+      },
+      "sha256": "7be7da4537b8cd7eb9ba2cf1c104c4757be379a023b209fd5201b303be72f69a",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 2 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-licencia-familiares-graves-ds-008-2017-tr",
+      "title": "Reglamento de la Ley 30012, que concede el derecho de licencia a trabajadores con familiares directos que se encuentran con enfermedad en estado grave o terminal o sufran accidente grave",
+      "instrument": "Decreto Supremo N.° 008-2017-TR",
+      "location": "ediciones/fundacionales/pe-reglamento-licencia-familiares-graves-ds-008-2017-tr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=40",
+        "format": "application/pdf",
+        "cover_date": "2020-09-02",
+        "text_cutoff_date": "2020-09-02",
+        "pdf_sha256": "b0d232cb8b1e342650d59d94e537a7ae15cd87c93989fde886250a1f8e617aa1"
+      },
+      "sha256": "fc234379629fa335eeca89e61778794c59e403e1ebaa695e855d5c800c2db009",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 5 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-licencia-paternidad-ley-29409",
+      "title": "Ley que concede el derecho de licencia por paternidad a los trabajadores de la actividad pública y privada",
+      "instrument": "Ley N.° 29409",
+      "location": "ediciones/fundacionales/pe-ley-licencia-paternidad-ley-29409.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=41",
+        "format": "application/pdf",
+        "cover_date": "2018-07-05",
+        "text_cutoff_date": "2018-07-05",
+        "pdf_sha256": "2200774ec28924038f6ba6c2cdb1619c9caea6a21ff18e1c9ae43906860f8677"
+      },
+      "sha256": "ff8758d14489bb0ab40ddad3b838267f26c77ec0a36e9efa738bbd1e8da0f535",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 2 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-licencia-paternidad-ds-014-2010-tr",
+      "title": "Reglamento de la Ley 29409, que concede el derecho de licencia por paternidad a los trabajadores de la actividad pública y privada",
+      "instrument": "Decreto Supremo N.° 014-2010-TR",
+      "location": "ediciones/fundacionales/pe-reglamento-licencia-paternidad-ds-014-2010-tr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=41",
+        "format": "application/pdf",
+        "cover_date": "2018-07-05",
+        "text_cutoff_date": "2018-07-05",
+        "pdf_sha256": "2200774ec28924038f6ba6c2cdb1619c9caea6a21ff18e1c9ae43906860f8677"
+      },
+      "sha256": "a95d72f06881d183b032f644c140984f481226235cc172b9a86ce6368f9f5f86",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 3 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-descanso-vacacional-dl-1405",
+      "title": "Decreto Legislativo que establece regulaciones para que el disfrute del descanso vacacional remunerado favorezca la conciliación de la vida laboral y familiar",
+      "instrument": "Decreto Legislativo N.° 1405",
+      "location": "ediciones/fundacionales/pe-ley-descanso-vacacional-dl-1405.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=42",
+        "format": "application/pdf",
+        "cover_date": "2019-02-05",
+        "text_cutoff_date": "2019-02-05",
+        "pdf_sha256": "b357664a252305a3d62f8128a8655756eea2a2d4839900a688b51498828eaeb3"
+      },
+      "sha256": "e49a5a0bcade84ada562044fdc7c273087d730ab90aa192c11b6172418fbb798",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 3 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-descanso-vacacional-sector-publico-ds-013-2019-pcm",
+      "title": "Reglamento del Decreto Legislativo 1405, sobre el descanso vacacional remunerado, para el sector público",
+      "instrument": "Decreto Supremo N.° 013-2019-PCM",
+      "location": "ediciones/fundacionales/pe-reglamento-descanso-vacacional-sector-publico-ds-013-2019-pcm.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=42",
+        "format": "application/pdf",
+        "cover_date": "2019-02-05",
+        "text_cutoff_date": "2019-02-05",
+        "pdf_sha256": "b357664a252305a3d62f8128a8655756eea2a2d4839900a688b51498828eaeb3"
+      },
+      "sha256": "5837e0d5621af2781222f969281cc4fbe99eacca3aabcc39b863ee717e8a1811",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 6 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-descanso-vacacional-sector-privado-ds-002-2019-tr",
+      "title": "Reglamento del Decreto Legislativo 1405, sobre el descanso vacacional remunerado, para el sector privado",
+      "instrument": "Decreto Supremo N.° 002-2019-TR",
+      "location": "ediciones/fundacionales/pe-reglamento-descanso-vacacional-sector-privado-ds-002-2019-tr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=42",
+        "format": "application/pdf",
+        "cover_date": "2019-02-05",
+        "text_cutoff_date": "2019-02-05",
+        "pdf_sha256": "b357664a252305a3d62f8128a8655756eea2a2d4839900a688b51498828eaeb3"
+      },
+      "sha256": "9645712a23e8058992d67c35a0fe09b8d2198f2c4893438fd321e9b989fb040a",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 7 8 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-negociacion-colectiva-sector-estatal-ley-31188",
+      "title": "Ley de Negociación Colectiva en el Sector Estatal",
+      "instrument": "Ley N.° 31188",
+      "location": "ediciones/fundacionales/pe-ley-negociacion-colectiva-sector-estatal-ley-31188.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=65",
+        "format": "application/pdf",
+        "cover_date": "2025-05-27",
+        "text_cutoff_date": "2025-05-27",
+        "pdf_sha256": "b0d4675f82e6641c574725c7ef4370e6171b6b1744b0387f3db548091af0b3d6"
+      },
+      "sha256": "64f816abbb9cb8b6f287a02fbf653ba1fb30d118ef2789b3a0dd8ee46cad70c5",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 6 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-lineamientos-negociacion-colectiva-sector-estatal-ds-008-2022-pcm",
+      "title": "Lineamientos para la implementación de la Ley 31188, Ley de Negociación Colectiva en el Sector Estatal",
+      "instrument": "Decreto Supremo N.° 008-2022-PCM",
+      "location": "ediciones/fundacionales/pe-lineamientos-negociacion-colectiva-sector-estatal-ds-008-2022-pcm.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=65",
+        "format": "application/pdf",
+        "cover_date": "2025-05-27",
+        "text_cutoff_date": "2025-05-27",
+        "pdf_sha256": "b0d4675f82e6641c574725c7ef4370e6171b6b1744b0387f3db548091af0b3d6"
+      },
+      "sha256": "bd5e69a55a57cce782164296761a50fffe4c5881aa70f5c56a043b64ad133020",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 7 18 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-prestaciones-alimentarias-ley-28051",
+      "title": "Ley de prestaciones alimentarias en beneficio de los trabajadores sujetos al régimen laboral de la actividad privada",
+      "instrument": "Ley N.° 28051",
+      "location": "ediciones/fundacionales/pe-ley-prestaciones-alimentarias-ley-28051.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=75",
+        "format": "application/pdf",
+        "cover_date": "2006-10-29",
+        "text_cutoff_date": "2006-10-29",
+        "pdf_sha256": "9a4e23201044478c302364c2304effe3d93bc690c494f78f0a62379f27e5cfc6"
+      },
+      "sha256": "23cc2db180be41d1e72d3e60bd479910185c9b45b613178e4db33c0a5760a30d",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 4 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-prestaciones-alimentarias-ds-013-2003-tr",
+      "title": "Reglamento de la Ley 28051, de prestaciones alimentarias en beneficio de los trabajadores sujetos al régimen laboral de la actividad privada",
+      "instrument": "Decreto Supremo N.° 013-2003-TR",
+      "location": "ediciones/fundacionales/pe-reglamento-prestaciones-alimentarias-ds-013-2003-tr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=75",
+        "format": "application/pdf",
+        "cover_date": "2006-10-29",
+        "text_cutoff_date": "2006-10-29",
+        "pdf_sha256": "9a4e23201044478c302364c2304effe3d93bc690c494f78f0a62379f27e5cfc6"
+      },
+      "sha256": "a5411c34153bd9441497b031dcb03fb5893f9e0d46c7a3a14e3381a19424ee7a",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 9 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-igualdad-remunerativa-ley-30709",
+      "title": "Ley que prohíbe la discriminación remunerativa entre varones y mujeres",
+      "instrument": "Ley N.° 30709",
+      "location": "ediciones/fundacionales/pe-ley-igualdad-remunerativa-ley-30709.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120025",
+        "format": "application/pdf",
+        "cover_date": "2022-11-19",
+        "text_cutoff_date": "2022-11-19",
+        "pdf_sha256": "57bb91da253afddff003eee6c58d7db0b769a5b8816a50b34fc03164972cf8eb"
+      },
+      "sha256": "79c2cd6382f4011f8c946c182b2eb7790fc088c66dc2cdb7a9d4f5a02ca5e061",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 3. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-igualdad-remunerativa-ds-002-2018-tr",
+      "title": "Reglamento de la Ley 30709, que prohíbe la discriminación remunerativa entre varones y mujeres",
+      "instrument": "Decreto Supremo N.° 002-2018-TR",
+      "location": "ediciones/fundacionales/pe-reglamento-igualdad-remunerativa-ds-002-2018-tr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120025",
+        "format": "application/pdf",
+        "cover_date": "2022-11-19",
+        "text_cutoff_date": "2022-11-19",
+        "pdf_sha256": "57bb91da253afddff003eee6c58d7db0b769a5b8816a50b34fc03164972cf8eb"
+      },
+      "sha256": "d9e9aa6dbbddd2613c8b8b122878f8fb54fc5bc4864e8a1f9c2d4d3b2f33d9bb",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 7. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-modalidades-formativas-laborales-ley-28518",
+      "title": "Ley sobre modalidades formativas laborales",
+      "instrument": "Ley N.° 28518",
+      "location": "ediciones/fundacionales/pe-ley-modalidades-formativas-laborales-ley-28518.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=36",
+        "format": "application/pdf",
+        "cover_date": "2016-11-10",
+        "text_cutoff_date": "2016-11-10",
+        "pdf_sha256": "dec0829de55d7a1ec5bade3312bb1761f20d1e854b55300e9e6f86060b495e70"
+      },
+      "sha256": "b9eaaa8e75e2935e7f5560e2dc2d81071f299bddddd7cd7f4333602faaa70f1a",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 8 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-modalidades-formativas-laborales-ds-007-2005-tr",
+      "title": "Reglamento de la Ley sobre modalidades formativas laborales",
+      "instrument": "Decreto Supremo N.° 007-2005-TR",
+      "location": "ediciones/fundacionales/pe-reglamento-modalidades-formativas-laborales-ds-007-2005-tr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=36",
+        "format": "application/pdf",
+        "cover_date": "2016-11-10",
+        "text_cutoff_date": "2016-11-10",
+        "pdf_sha256": "dec0829de55d7a1ec5bade3312bb1761f20d1e854b55300e9e6f86060b495e70"
+      },
+      "sha256": "4062b2ed0da29306c340dd47bdbe0601c630c6ac587b50dae8614e85af7b9c3a",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 9 16 --sin-pie. Retains amendment notes."
     }
   ]
 }
