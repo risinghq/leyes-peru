@@ -2042,7 +2042,7 @@
   },
   "pe-ley-viajes-exterior-ley-27619": {
     "titulo": "Ley que regula la autorización de viajes al exterior de servidores y funcionarios públicos",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "90017",
     "desde": "2002-01-06",
     "articulos": 6,
@@ -2065,7 +2065,7 @@
   },
   "pe-reglamento-viajes-exterior-ds-047-2002-pcm": {
     "titulo": "Normas reglamentarias sobre autorización de viajes al exterior de servidores y funcionarios públicos",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "90017",
     "desde": "2002-06-07",
     "articulos": 17,
@@ -2088,7 +2088,7 @@
   },
   "pe-ley-publicidad-estatal-ley-28874": {
     "titulo": "Ley que regula la publicidad estatal",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "120034",
     "desde": "2006-08-16",
     "articulos": 10,
@@ -2111,7 +2111,7 @@
   },
   "pe-reglamento-publicidad-estatal-ds-064-2023-pcm": {
     "titulo": "Reglamento de los requisitos para la autorización de realización de publicidad estatal establecidos en la Ley 28874",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "120034",
     "desde": "2023-05-24",
     "articulos": 13,
@@ -2132,7 +2132,7 @@
   },
   "pe-ley-contrato-seguro-ley-29946": {
     "titulo": "Ley del Contrato de Seguro",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "90010",
     "desde": "2013-05-26",
     "articulos": 139,
@@ -2155,7 +2155,7 @@
   },
   "pe-reglamento-pago-primas-seguro-sbs-3198-2013": {
     "titulo": "Reglamento del Pago de Primas de Pólizas de Seguro",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "90010",
     "desde": "2013-05-27",
     "articulos": 20,
@@ -2178,7 +2178,7 @@
   },
   "pe-reglamento-siniestros-seguro-sbs-3202-2013": {
     "titulo": "Reglamento para la Gestión y Pago de Siniestros",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "90010",
     "desde": "2013-05-27",
     "cuadros": ["H1079459:280"],
@@ -2202,7 +2202,7 @@
   },
   "pe-reglamento-microseguros-sbs-2829-2016": {
     "titulo": "Reglamento de Pólizas de Microseguros",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "90010",
     "desde": "2016-05-25",
     "articulos": 25,
@@ -2225,7 +2225,7 @@
   },
   "pe-reglamento-comercializacion-seguros-sbs-1121-2017": {
     "titulo": "Reglamento de Comercialización de Productos de Seguros",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "90010",
     "desde": "2017-04-30",
     "articulos": 26,
@@ -2248,7 +2248,7 @@
   },
   "pe-reglamento-conducta-mercado-seguros-sbs-4143-2019": {
     "titulo": "Reglamento de Gestión de Conducta de Mercado del Sistema de Seguros",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "90010",
     "desde": "2019-12-01",
     "comienzos": [
@@ -2298,7 +2298,7 @@
   },
   "pe-ley-persona-discapacidad-ley-29973": {
     "titulo": "Ley General de la Persona con Discapacidad",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "90011",
     "desde": "2012-12-25",
     "numeros_repetidos": ["H1069864:1756", "H1069864:1866"],
@@ -2322,7 +2322,7 @@
   },
   "pe-reglamento-persona-discapacidad-ds-002-2014-mimp": {
     "titulo": "Reglamento de la Ley General de la Persona con Discapacidad",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "90011",
     "desde": "2014-04-09",
     "articulos": 117,
@@ -2343,7 +2343,7 @@
   },
   "pe-ley-acoso-sexual-espacios-publicos-ley-30314": {
     "titulo": "Ley para prevenir y sancionar el acoso sexual en espacios públicos",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "120032",
     "desde": "2015-03-27",
     "articulos": 12,
@@ -2366,7 +2366,7 @@
   },
   "pe-ley-voluntariado-ley-28238": {
     "titulo": "Ley General del Voluntariado",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "60002",
     "desde": "2004-06-02",
     "articulos": 23,
@@ -2389,7 +2389,7 @@
   },
   "pe-reglamento-voluntariado-ds-003-2015-mimp": {
     "titulo": "Reglamento de la Ley General del Voluntariado",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "60002",
     "desde": "2015-07-03",
     "articulos": 30,
@@ -2410,7 +2410,7 @@
   },
   "pe-ley-electrificacion-rural-ley-28749": {
     "titulo": "Ley General de Electrificación Rural",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "90015",
     "desde": "2006-06-02",
     "articulos": 22,
@@ -2433,7 +2433,7 @@
   },
   "pe-reglamento-electrificacion-rural-ds-018-2020-em": {
     "titulo": "Reglamento de la Ley General de Electrificación Rural",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "90015",
     "desde": "2020-07-15",
     "articulos": 70,
@@ -2455,7 +2455,7 @@
   },
   "pe-ley-cancer-ley-31336": {
     "titulo": "Ley Nacional del Cáncer",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "120029",
     "desde": "2021-08-11",
     "articulos": 12,
@@ -2478,7 +2478,7 @@
   },
   "pe-reglamento-cancer-ds-004-2022-sa": {
     "titulo": "Reglamento de la Ley Nacional del Cáncer",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "120029",
     "desde": "2022-03-31",
     "articulos": 41,
@@ -2499,7 +2499,7 @@
   },
   "pe-ley-libre-competencia-tuo-2024": {
     "titulo": "TUO de la Ley de Represión de Conductas Anticompetitivas, Decreto Supremo 111-2024-PCM",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "90016",
     "acto_base": "decreto-supremo-111-2024-pcm",
     "desde": "2024-11-07",
@@ -2521,7 +2521,7 @@
   },
   "pe-ley-libre-competencia-tuo-2019": {
     "titulo": "TUO de la Ley de Represión de Conductas Anticompetitivas, Decreto Supremo 030-2019-PCM",
-    "estado": "en revisión",
+    "estado": "verificado",
     "inventario": "90016",
     "desde": "2019-02-20",
     "hasta": {

@@ -7208,6 +7208,30 @@
       }
     ]
   },
+  "ley-28807": {
+    "proyecto": "13911/2005-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/b53c83abac4d7a2105256cdf006c92c9/1ebb742b4d3b2d440525709e007a5316?OpenDocument",
+    "seguimientos": [
+      {
+        "fecha": "2006-06-22",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto sustitutorio del Proyecto 13911/2005-CR por 47 votos a favor, uno en contra y 19 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE90525719600177873/$FILE/SLO-2005-17.pdf#page=114",
+        "votos": {
+          "favor": 47,
+          "contra": 1,
+          "abstencion": 19
+        }
+      },
+      {
+        "fecha": "2006-07-22",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28807",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28807.pdf"
+      }
+    ]
+  },
   "ley-28820": {
     "proyecto": "14780/2005-CR",
     "acumulados": [
@@ -7915,6 +7939,41 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 29057",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29057-LEY.pdf"
+      }
+    ]
+  },
+  "ley-29094": {
+    "proyecto": "00751/2006-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00751",
+    "seguimientos": [
+      {
+        "fecha": "2007-09-06",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 79 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/1806c7ce85788ee505257362006c35e3/$FILE/AV00751060907.pdf#page=2",
+        "votos": {
+          "favor": 79,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2007-09-06",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 76 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/367417fe30e6d18d05257362006c4697/$FILE/AVSV00751060907.pdf#page=2",
+        "votos": {
+          "favor": 76,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2007-09-28",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29094",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29094-LEY.pdf"
       }
     ]
   },
@@ -11609,6 +11668,41 @@
       }
     ]
   },
+  "ley-30121": {
+    "proyecto": "02421/2012-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/02421",
+    "seguimientos": [
+      {
+        "fecha": "2013-10-31",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 91 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/7e6645d068b535aa05257c210053af52/$FILE/AV0242131102013.pdf#page=2",
+        "votos": {
+          "favor": 91,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2013-10-31",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 59 votos a favor, 30 en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/fd4129e43803a85e05257c210053e214/$FILE/ESV0242131102013.pdf#page=2",
+        "votos": {
+          "favor": 59,
+          "contra": 30,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2013-12-05",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30121",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/d99575da99ebfbe305256f2e006d1cf0/0bfbb5e4815ea4b005257c3800496b34/$FILE/30121.pdf"
+      }
+    ]
+  },
   "ley-30124": {
     "proyecto": "01978/2012-PE",
     "acumulados": [
@@ -13239,6 +13333,41 @@
       }
     ]
   },
+  "ley-30412": {
+    "proyecto": "03915/2014-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/03915",
+    "seguimientos": [
+      {
+        "fecha": "2015-12-10",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 68 votos a favor, ninguno en contra y una abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/b82f485780ecfaa50525804200531f84/$FILE/AV0391520151210.PDF#page=2",
+        "votos": {
+          "favor": 68,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2015-12-10",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 69 votos a favor, ninguno en contra y una abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/4681cfd60a50b87b052580420053457a/$FILE/ESV0391520151210.PDF#page=2",
+        "votos": {
+          "favor": 69,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2016-01-14",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30412",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30412-LEY.pdf"
+      }
+    ]
+  },
   "ley-30424": {
     "proyecto": "04054/2014-PE",
     "acumulados": [],
@@ -13598,6 +13727,43 @@
       }
     ]
   },
+  "ley-30603": {
+    "proyecto": "00594/2016-CR",
+    "acumulados": [
+      "00644/2016-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00594",
+    "seguimientos": [
+      {
+        "fecha": "2017-05-17",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 111 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0059420170517.pdf#page=2",
+        "votos": {
+          "favor": 111,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2017-05-25",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto en segunda votación por 86 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0059420170525.pdf#page=2",
+        "votos": {
+          "favor": 86,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2017-07-05",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30603",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30603-LEY.pdf"
+      }
+    ]
+  },
   "ley-30610": {
     "proyecto": "00397/2016-CR",
     "acumulados": [
@@ -13664,6 +13830,41 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 30628",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30628-LEY.pdf"
+      }
+    ]
+  },
+  "ley-30669": {
+    "proyecto": "00444/2016-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00444",
+    "seguimientos": [
+      {
+        "fecha": "2017-08-17",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 101 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0044420170817..pdf#page=2",
+        "votos": {
+          "favor": 101,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2017-09-07",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto en segunda votación por 91 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0044420170907..pdf#page=2",
+        "votos": {
+          "favor": 91,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2017-10-04",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30669",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30669-LEY.pdf"
       }
     ]
   },
@@ -15951,6 +16152,66 @@
       }
     ]
   },
+  "ley-31112": {
+    "proyecto": "05913/2020-CR",
+    "acumulados": [
+      "00353/2016-CR",
+      "00367/2016-CR",
+      "02398/2017-CR",
+      "02431/2017-CR",
+      "02558/2017-CR",
+      "02567/2017-CR",
+      "02569/2017-CR",
+      "02604/2017-CR",
+      "02634/2017-CR",
+      "02654/2017-CR",
+      "02660/2017-CR",
+      "03279/2018-CR",
+      "04110/2018-PE"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00353",
+    "seguimientos": [
+      {
+        "fecha": "2020-10-23",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 86 votos a favor, 26 en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNTS05913-20201023.pdf#page=1",
+        "votos": {
+          "favor": 86,
+          "contra": 26,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2020-10-23",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 83 votos a favor, 29 en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNESVTS05913-20201023.pdf#page=1",
+        "votos": {
+          "favor": 83,
+          "contra": 29,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2020-12-30",
+        "estado": "APROBADA LA INSISTENCIA",
+        "detalle": "El Pleno aprobó la insistencia en la autógrafa observada por 91 votos a favor, 11 en contra y 3 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV00353301220.pdf#page=1",
+        "votos": {
+          "favor": 91,
+          "contra": 11,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2021-01-07",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31112",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31112-LEY.pdf"
+      }
+    ]
+  },
   "ley-31126": {
     "proyecto": "03803/2018-CR",
     "acumulados": [
@@ -18079,6 +18340,69 @@
       }
     ]
   },
+  "ley-31479": {
+    "proyecto": "00652/2021-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2022-05-25",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31479 - LEY QUE ESTABLECE LA LICENCIA CON GOCE DE HABER Y POSTERIOR COMPENSACIÓN PARA LOS TRABAJADORES QUE REALICEN EXÁMENES ONCOLÓGICOS PREVENTIVOS ANUALES"
+      },
+      {
+        "fecha": "2022-05-24",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31479"
+      },
+      {
+        "fecha": "2022-05-11",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 151 - LEY QUE ESTABLECE LA LICENCIA CON GOCE DE HABER Y POSTERIOR COMPENSACIÓN PARA LOS TRABAJADORES QUE REALICEN EXÁMENES ONCOLÓGICOS PREVENTIVOS ANUALES"
+      },
+      {
+        "fecha": "2022-05-05",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 112 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU1NDg=/pdf",
+        "votos": {
+          "favor": 112,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2022-05-05",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 112 votos a favor, 1 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU1NDc=/pdf",
+        "votos": {
+          "favor": 112,
+          "contra": 1,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2022-05-05",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE SALUD (PRINCIPAL) Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-03-01",
+        "estado": "CON DICTAMEN",
+        "detalle": "Trabajo y Seguridad Social · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE ESTABLECE LA LICENCIA CON GOCE DE HABER Y POSTERIOR COMPENSACIÓN PARA LOS TRABAJADORES QUE REALICEN EXÁMENES ONCOLÓGICOS PREVENTIVOS ANUALES (EN RELATORÍA 05/05/22)"
+      },
+      {
+        "fecha": "2021-11-09",
+        "estado": "EN COMISIÓN",
+        "detalle": "Salud y Población · Trabajo y Seguridad Social"
+      },
+      {
+        "fecha": "2021-11-05",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE ESTABLECE LA LICENCIA CON GOCE DE HABER COMPENSABLE PARA EXÁMENES ONCOLÓGICOS PREVENTIVOS ANUALES"
+      }
+    ]
+  },
   "ley-31501": {
     "proyecto": "00677/2021-PE",
     "acumulados": [],
@@ -18144,6 +18468,81 @@
         "fecha": "2021-11-10",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA EL CÓDIGO PENAL, EL CÓDIGO PROCESAL PENAL Y LA LEY DE ACTUALIZACIÓN DE LA LEY 13253 DE PROFESIONALIZACIÓN DEL CONTADOR PÚBLICO Y DE CREACIÓN DE LOS COLEGIOS DE CONTADORES PÚBLICOS, CONFORME A RECOMENDACIONES INTERNACIONALES"
+      }
+    ]
+  },
+  "ley-31515": {
+    "proyecto": "00440/2021-CR",
+    "acumulados": [
+      "00020/2021-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2022-07-16",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31515 - LEY QUE MODIFICA LA LEY 28874, LEY QUE REGULA LA PUBLICIDAD ESTATAL"
+      },
+      {
+        "fecha": "2022-07-15",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31515"
+      },
+      {
+        "fecha": "2022-06-27",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 192 - LEY QUE MODIFICA LA LEY 28874, LEY QUE REGULA LA PUBLICIDAD ESTATAL"
+      },
+      {
+        "fecha": "2022-06-15",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 108 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE3MjY=/pdf",
+        "votos": {
+          "favor": 108,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2022-06-15",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 108 votos a favor, 0 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE3MjU=/pdf",
+        "votos": {
+          "favor": 108,
+          "contra": 0,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2022-06-15",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRANSPORTES"
+      },
+      {
+        "fecha": "2022-06-15",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "DURANTE LA SESIÓN DEL PLENO FUE ACUMULADO AL DICTAMEN DE LA COMISIÓN DE TRANSPORTES RECAÍDO EN EL PROYECTO DE LEY 440"
+      },
+      {
+        "fecha": "2022-02-28",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 28 DE FEBRERO DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-01-31",
+        "estado": "CON DICTAMEN",
+        "detalle": "Transportes y Comunicaciones · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28874, LEY QUE REGULA LA PUBLICIDAD ESTATAL"
+      },
+      {
+        "fecha": "2021-10-18",
+        "estado": "EN COMISIÓN",
+        "detalle": "Transportes y Comunicaciones"
+      },
+      {
+        "fecha": "2021-10-12",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE ESTABLECE UNA NUEVA LEY DE REGULACIÓN DE LA PUBLICIDAD ESTATAL DEL ESTADO PERUANO"
       }
     ]
   },
@@ -19767,6 +20166,79 @@
       }
     ]
   },
+  "ley-31707": {
+    "proyecto": "01844/2021-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2023-03-11",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31707 - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA IMPLEMENTAR EL SISTEMA BRAILLE EN SERVICIOS DE RESTAURACIÓN Y SERVICIOS TURÍSTICOS A NIVEL NACIONAL"
+      },
+      {
+        "fecha": "2023-03-10",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31707"
+      },
+      {
+        "fecha": "2023-02-22",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 160 - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA IMPLEMENTAR EL SISTEMA BRAILLE EN SERVICIOS DE RESTAURACIÓN Y SERVICIOS TURÍSTICOS A NIVEL NACIONAL"
+      },
+      {
+        "fecha": "2023-02-09",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 116 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzkwNzE=/pdf",
+        "votos": {
+          "favor": 116,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-02-09",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 116 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzkwNzA=/pdf",
+        "votos": {
+          "favor": 116,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2022-11-18",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO PRESENTADO POR LA COMISIÓN DE INCLUSIÓN SOCIAL Y PERSONAS CON DISCAPACIDAD (EN RELATORÍA 18/11/2022)"
+      },
+      {
+        "fecha": "2022-11-15",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 15 DE NOVIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-10-06",
+        "estado": "CON DICTAMEN",
+        "detalle": "Inclusión Social y Personas con Discapacidad · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE IMPLEMENTA EL SISTEMA BRAILLE EN SERVICIOS DE RESTAURACIÓN Y SERVICIOS TURÍSTICOS A NIVEL NACIONAL"
+      },
+      {
+        "fecha": "2022-10-03",
+        "estado": "CON DICTAMEN",
+        "detalle": "Comercio Exterior y Turismo · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE INTEGRA EL SISTEMA BRAILLE EN SERVICIOS DE RESTAURACIÓN Y SERVICIOS TURÍSTICOS A NIVEL NACIONAL"
+      },
+      {
+        "fecha": "2022-05-04",
+        "estado": "EN COMISIÓN",
+        "detalle": "Inclusión Social y Personas con Discapacidad · Comercio Exterior y Turismo"
+      },
+      {
+        "fecha": "2022-04-25",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE IMPLEMENTA EL SISTEMA BRAILLE EN SERVICIOS DE RESTAURACIÓN Y SERVICIOS TURÍSTICOS A NIVEL NACIONAL"
+      }
+    ]
+  },
   "ley-31718": {
     "proyecto": "00836/2021-MP",
     "acumulados": [],
@@ -20638,6 +21110,129 @@
       }
     ]
   },
+  "ley-31789": {
+    "proyecto": "00648/2021-CR",
+    "acumulados": [
+      "01125/2021-CR",
+      "01264/2021-CR",
+      "02266/2021-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2023-06-16",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31789 - LEY QUE FORTALECE EL SISTEMA NACIONAL PARA LA INTEGRACIÓN DE LA PERSONA CON DISCAPACIDAD (SINAPEDIS) CREADO POR LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD"
+      },
+      {
+        "fecha": "2023-06-15",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31789"
+      },
+      {
+        "fecha": "2023-06-15",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE FORTALECE EL SISTEMA NACIONAL PARA LA INTEGRACIÓN DE LA PERSONA CON DISCAPACIDAD (SINAPEDIS) CREADO POR LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD (INSISTENCIA)"
+      },
+      {
+        "fecha": "2023-06-08",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 101 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM2NDAz/pdf",
+        "votos": {
+          "favor": 101,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-06-08",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 8 DE JUNIO DE 2023, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-06-08",
+        "estado": "CON DICTAMEN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - INSISTENCIA - LEY QUE FORTALECE EL SISTEMA NACIONAL PARA LA INTEGRACIÓN DE LA PERSONA CON DISCAPACIDAD (SINAPEDIS), CREADO POR LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD (EN RELATORÍA 08/06/2023)"
+      },
+      {
+        "fecha": "2023-05-09",
+        "estado": "CON DICTAMEN",
+        "detalle": "Inclusión Social y Personas con Discapacidad · POR UNANIMIDAD - INSISTENCIA - LEY QUE FORTALECE EL SISTEMA NACIONAL PARA LA INTEGRACIÓN DE LA PERSONA CON DISCAPACIDAD (SINAPEDIS), CREADO POR LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD"
+      },
+      {
+        "fecha": "2023-01-19",
+        "estado": "EN COMISIÓN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · Inclusión Social y Personas con Discapacidad"
+      },
+      {
+        "fecha": "2023-01-19",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA DE LEY OBSERVADA POR EL PODER EJECUTIVO"
+      },
+      {
+        "fecha": "2022-12-28",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 108 - LEY QUE FORTALECE EL SISTEMA NACIONAL PARA LA INTEGRACIÓN DE LA PERSONA CON DISCAPACIDAD (SINAPEDIS), CREADO POR LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD"
+      },
+      {
+        "fecha": "2022-12-21",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 95 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjU1MDc=/pdf",
+        "votos": {
+          "favor": 95,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2022-12-21",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE DESCENTRALIZACIÓN Y DE INCLUSIÓN SOCIAL · 102 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjU1MDM=/pdf",
+        "votos": {
+          "favor": 102,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2022-12-21",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE DESCENTRALIZACIÓN Y DE INCLUSIÓN SOCIAL (EN RELATORÍA 21/12/2022)"
+      },
+      {
+        "fecha": "2022-12-21",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 21 DE DICIEMBRE DE 2022, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-12-15",
+        "estado": "CON DICTAMEN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE FORTALECE EL SISTEMA NACIONAL PARA LA INTEGRACIÓN DE LA PERSONA CON DISCAPACIDAD (SINAPEDIS) CREADO POR LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD."
+      },
+      {
+        "fecha": "2022-07-19",
+        "estado": "CON DICTAMEN",
+        "detalle": "Inclusión Social y Personas con Discapacidad · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE FORTALECE EL SISTEMA NACIONAL PARA LA INTEGRACIÓN DE LA PERSONA CON DISCAPACIDAD (SINAPEDIS), CREADO POR LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD (EN RELATORÍA 15/12/2022)"
+      },
+      {
+        "fecha": "2022-01-19",
+        "estado": "EN COMISIÓN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · Inclusión Social y Personas con Discapacidad · ADHESIÓN AL PROYECTO DE LEY - CONGRESISTA MILAGROS JAUREGUI DE AGUAYO"
+      },
+      {
+        "fecha": "2021-11-09",
+        "estado": "EN COMISIÓN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · Inclusión Social y Personas con Discapacidad"
+      },
+      {
+        "fecha": "2021-11-05",
+        "estado": "PRESENTADO",
+        "detalle": "LEY DE CREACIÓN DEL SISTEMA NACIONAL PARA LA ASISTENCIA PERSONAL A FAVOR DE LAS PERSONAS CON DISCAPACIDAD"
+      }
+    ]
+  },
   "ley-31802": {
     "proyecto": "01963/2021-CR",
     "acumulados": [],
@@ -21231,6 +21826,144 @@
       }
     ]
   },
+  "ley-31870": {
+    "proyecto": "02430/2021-CR",
+    "acumulados": [
+      "02379/2021-CR",
+      "03118/2022-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2023-09-12",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31870 - LEY QUE MODIFICA LA LEY 31336, LEY NACIONAL DEL CÁNCER"
+      },
+      {
+        "fecha": "2023-09-11",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31870"
+      },
+      {
+        "fecha": "2023-09-11",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE MODIFICA LA LEY 31336, LEY NACIONAL DEL CÁNCER (INSISTENCIA)"
+      },
+      {
+        "fecha": "2023-08-31",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN DE INSISTENCIA EN LA AUTÓGRAFA OBSERVADA (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI2NzQw/pdf"
+      },
+      {
+        "fecha": "2023-08-31",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN A LA VOTACIÓN, PRESENTADA POR LA CONGRESISTA PORTALATINO ÁVALOS"
+      },
+      {
+        "fecha": "2023-08-31",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 98 votos a favor, 1 en contra y 9 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQwMzk0/pdf",
+        "votos": {
+          "favor": 98,
+          "contra": 1,
+          "abstencion": 9
+        }
+      },
+      {
+        "fecha": "2023-08-31",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNEN A LA COMISIÓN DE SALUD (RECHAZADA)"
+      },
+      {
+        "fecha": "2023-08-29",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 29 DE AGOSTO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-06-22",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 22 DE JUNIO DE 2023, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE SALUD Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-06-21",
+        "estado": "CON DICTAMEN",
+        "detalle": "Salud y Población · EN MAYORÍA - INSISTENCIA - LEY QUE MODIFICA LA LEY 31336, LEY NACIONAL DEL CÁNCER (EN RELATORÍA 21/06/2023)"
+      },
+      {
+        "fecha": "2023-05-25",
+        "estado": "EN COMISIÓN",
+        "detalle": "Salud y Población"
+      },
+      {
+        "fecha": "2023-05-25",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTE DE LA REPÚBLICA"
+      },
+      {
+        "fecha": "2023-05-04",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 201 - LEY QUE MODIFICA LA LEY 31336, LEY NACIONAL DEL CÁNCER"
+      },
+      {
+        "fecha": "2023-04-12",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 108 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA1NjU2/pdf",
+        "votos": {
+          "favor": 108,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-04-12",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 109 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA1NjU5/pdf",
+        "votos": {
+          "favor": 109,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-04-12",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO PRESENTADO POR LA COMISIÓN DE SALUD - LEY QUE MODIFICA LA LEY 31336, LEY NACIONAL DEL CÁNCER · 1"
+      },
+      {
+        "fecha": "2023-04-12",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 3118 AL TEXTO SUSTITUTORIO DE LA COMISIÓN DE SALUD RECAÍDO EN LOS PROYECTOS 2379 Y 2430"
+      },
+      {
+        "fecha": "2023-04-12",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE ABRIL DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-03-28",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 24 DE MARZO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2023-01-11",
+        "estado": "CON DICTAMEN",
+        "detalle": "Salud y Población · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 31336, LEY NACIONAL DEL CÁNCER (EN RELATORÍA 11/01/2023)"
+      },
+      {
+        "fecha": "2022-06-30",
+        "estado": "EN COMISIÓN",
+        "detalle": "Salud y Población"
+      },
+      {
+        "fecha": "2022-06-28",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE FORTALECE LA PREVENCIÓN EN LA LUCHA CONTRA EL CÁNCER EN LAS INSTITUCIONES EDUCATIVAS, MODIFICANDO EL ARTÍCULO 9° DE LA LEY 31336, LEY NACIONAL DEL CÁNCER"
+      }
+    ]
+  },
   "ley-31894": {
     "proyecto": "00397/2021-CR",
     "acumulados": [],
@@ -21311,6 +22044,74 @@
         "fecha": "2021-10-06",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA LA PRIMERA DISPOSICIÓN FINAL DE LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO"
+      }
+    ]
+  },
+  "ley-31901": {
+    "proyecto": "03635/2022-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2023-10-18",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31901 - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA PROMOVER LA PARTICIPACIÓN CIUDADANA EN LAS ENTIDADES ESTATALES EN MATERIA DE DISCAPACIDAD"
+      },
+      {
+        "fecha": "2023-10-16",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31901"
+      },
+      {
+        "fecha": "2023-09-28",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 32 - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA PROMOVER LA PARTICIPACIÓN CIUDADANA EN LAS ENTIDADES ESTATALES EN MATERIA DE DISCAPACIDAD"
+      },
+      {
+        "fecha": "2023-09-14",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 102 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTUzNjkz/pdf",
+        "votos": {
+          "favor": 102,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-09-14",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 104 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTUzNjk0/pdf",
+        "votos": {
+          "favor": 104,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-09-13",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 13 DE SETIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-09-04",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 4 DE SETIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2023-06-22",
+        "estado": "CON DICTAMEN",
+        "detalle": "Inclusión Social y Personas con Discapacidad · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA PROMOVER LA PARTICIPACIÓN CIUDADANA EN LAS ENTIDADES ESTATALES EN MATERIA DE DISCAPACIDAD"
+      },
+      {
+        "fecha": "2022-11-25",
+        "estado": "EN COMISIÓN",
+        "detalle": "Inclusión Social y Personas con Discapacidad"
+      },
+      {
+        "fecha": "2022-11-23",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PRECISA FUNCIONES Y ATRIBUCIONES DEL CONSEJO NACIONAL PARA LA INTEGRACIÓN DE LA PERSONA CON DISCAPACIDAD (CONADIS), SU ENTE RECTOR (SINAPEDIS) Y PROMUEVE LA PARTICIPACIÓN CIUDADANA EN LAS ENTIDADES ESTATALES EN MATERIA DE DISCAPACIDAD\""
       }
     ]
   },
@@ -28629,6 +29430,117 @@
       }
     ]
   },
+  "ley-32396": {
+    "proyecto": "02310/2021-CR",
+    "acumulados": [
+      "01912/2021-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2025-07-01",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32396 - LEY QUE MODIFICA EL ARTÍCULO 10 DE LA LEY 28238, LEY GENERAL DEL VOLUNTARIADO, E INCORPORA EL ARTÍCULO 42-A EN LA LEY 30220, LEY UNIVERSITARIA, A FIN DE RECONOCER AL VOLUNTARIADO CERTIFICADO CON CRÉDITOS ACADÉMICOS EN LOS ESTUDIOS DE PREGRADO UNIVERSITARIOS Y OTRO BENEFICIO"
+      },
+      {
+        "fecha": "2025-06-30",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE MODIFICA EL ARTÍCULO 10 DE LA LEY 28238, LEY GENERAL DEL VOLUNTARIADO, E INCORPORA EL ARTÍCULO 42-A EN LA LEY 30220, LEY UNIVERSITARIA, A FIN DE RECONOCER AL VOLUNTARIADO CERTIFICADO CON CRÉDITOS ACADÉMICOS EN LOS ESTUDIOS DE PREGRADO UNIVERSITARIOS Y OTRO BENEFICIO (ALLANAMIENTO)"
+      },
+      {
+        "fecha": "2025-06-12",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - ALLANAMIENTO (APROBADO) · 91 votos a favor, 0 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE2MTEz/pdf",
+        "votos": {
+          "favor": 91,
+          "contra": 0,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2025-06-12",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 12 DE JUNIO DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2025-04-07",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 7 DE ABRIL DE 2025, TOMO CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2025-03-20",
+        "estado": "CON DICTAMEN",
+        "detalle": "Educación, Juventud y Deporte · POR UNANIMIDAD - ALLANAMIENTO - LEY QUE MODIFICA EL ARTÍCULO 10 DE LA LEY 28238, LEY GENERAL DEL VOLUNTARIADO, E INCORPORA EL ARTÍCULO 42-A EN LA LEY 30220, LEY UNIVERSITARIA, A FIN DE RECONOCER AL · VOLUNTARIADO CERTIFICADO CON CRÉDITOS ACADÉMICOS EN LOS ESTUDIOS DE PREGRADO UNIVERSITARIOS Y OTRO BENEFICIO (EN RELATORÍA 20/03/2025)"
+      },
+      {
+        "fecha": "2023-06-20",
+        "estado": "EN COMISIÓN",
+        "detalle": "Educación, Juventud y Deporte"
+      },
+      {
+        "fecha": "2023-06-20",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "LEY QUE MODIFICA EL ARTÍCULO 10 DE LA LEY 28238, LEY GENERAL DEL VOLUNTARIADO, E INCORPORA EL ARTÍCULO 42-A EN LA LEY 30220, LEY UNIVERSITARIA, A FIN DE RECONOCER AL VOLUNTARIADO CERTIFICADO CON CRÉDITOS ACADÉMICOS EN LOS ESTUDIOS DE PREGRADO UNIVERSITARIOS Y OTRO BENEFICIO"
+      },
+      {
+        "fecha": "2023-05-30",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 263 - LEY QUE MODIFICA EL ARTÍCULO 10 DE LA LEY 28238, LEY GENERAL DEL VOLUNTARIADO, E INCORPORA EL ARTÍCULO 42-A EN LA LEY 30220, LEY UNIVERSITARIA, A FIN DE RECONOCER AL VOLUNTARIADO CERTIFICADO CON CRÉDITOS ACADÉMICOS EN LOS ESTUDIOS DE PREGRADO UNIVERSITARIOS Y OTRO BENEFICIO"
+      },
+      {
+        "fecha": "2023-05-11",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 108 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTE2MTUy/pdf",
+        "votos": {
+          "favor": 108,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-05-11",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 106 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTE2MTU0/pdf",
+        "votos": {
+          "favor": 106,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2023-05-11",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN - LEY QUE MODIFICA EL ARTÍCULO 10 DE LA LEY 28238, LEY GENERAL DEL VOLUNTARIADO, E INCORPORA EL ARTÍCULO 42-A EN LA LEY 30220, LEY UNIVERSITARIA, A FIN DE RECONOCER AL VOLUNTARIADO CERTIFICADO CON CRÉDITOS ACADÉMICOS EN LOS ESTUDIOS DE PREGRADO UNIVERSITARIOS Y OTRO BENEFICIO"
+      },
+      {
+        "fecha": "2023-05-10",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 10 DE MAYO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-03-28",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 24 DE MARZO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2023-01-26",
+        "estado": "CON DICTAMEN",
+        "detalle": "Educación, Juventud y Deporte · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL ARTÍCULO 10 DE LA LEY 28238, LEY GENERAL DEL VOLUNTARIADO, A FIN DE RECONOCER CON CRÉDITOS ACADÉMICOS EN LOS ESTUDIOS DE PREGRADO UNIVERSITARIOS AL VOLUNTARIADO CERTIFICADO (EN RELATORÍA 26/01/2023)"
+      },
+      {
+        "fecha": "2022-06-15",
+        "estado": "EN COMISIÓN",
+        "detalle": "Educación, Juventud y Deporte"
+      },
+      {
+        "fecha": "2022-06-09",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY UNIVERSITARIA LEY Nº 30220 Y LA LEY 28238, LEY GENERAL DEL VOLUNTARIADO"
+      }
+    ]
+  },
   "ley-32431": {
     "proyecto": "06861/2023-CR",
     "acumulados": [],
@@ -30099,6 +31011,105 @@
       }
     ]
   },
+  "ley-32683": {
+    "proyecto": "10337/2024-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2026-07-02",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32683 - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, RESPECTO DE LAS PENSIONES NO CONTRIBUTIVAS POR DISCAPACIDAD SEVERA"
+      },
+      {
+        "fecha": "2026-06-30",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, RESPECTO DE LAS PENSIONES NO CONTRIBUTIVAS POR DISCAPACIDAD SEVERA (INSISTENCIA)"
+      },
+      {
+        "fecha": "2026-06-24",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA · 96 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEwMTMx/pdf",
+        "votos": {
+          "favor": 96,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2025-12-01",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 1 DE DICIEMBRE DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2025-08-19",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 19 DE AGOSTO DE 2025, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2025-06-11",
+        "estado": "CON DICTAMEN",
+        "detalle": "Presupuesto y Cuenta General de la República · POR UNANIMIDAD - INSISTENCIA - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, RESPECTO DE LAS PENSIONES NO CONTRIBUTIVAS POR DISCAPACIDAD SEVERA (EN RELATORÍA 11/06/2025)"
+      },
+      {
+        "fecha": "2025-05-28",
+        "estado": "EN COMISIÓN",
+        "detalle": "Presupuesto y Cuenta General de la República"
+      },
+      {
+        "fecha": "2025-05-28",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+      },
+      {
+        "fecha": "2025-05-07",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 280 - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, RESPECTO DE LAS PENSIONES NO CONTRIBUTIVAS POR DISCAPACIDAD SEVERA"
+      },
+      {
+        "fecha": "2025-04-29",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 82 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg2NTgx/pdf",
+        "votos": {
+          "favor": 82,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2025-04-29",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 88 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg2NTgw/pdf",
+        "votos": {
+          "favor": 88,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2025-04-28",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 28 DE ABRIL DE 2025, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE INCLUSIÓN SOCIAL RESPECTO DEL PROYECTO DE LEY 10337, Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2025-04-07",
+        "estado": "CON DICTAMEN",
+        "detalle": "Presupuesto y Cuenta General de la República · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, RESPECTO DE LAS PENSIONES NO CONTRIBUTIVAS POR DISCAPACIDAD SEVERA (EN RELATORÍA 28/4/2025)"
+      },
+      {
+        "fecha": "2025-02-26",
+        "estado": "EN COMISIÓN",
+        "detalle": "Presupuesto y Cuenta General de la República · Inclusión Social y Personas con Discapacidad"
+      },
+      {
+        "fecha": "2025-02-25",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA EL ARTÍCULO 59 DE LA LEY N° 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD"
+      }
+    ]
+  },
   "ley-32684": {
     "proyecto": "11022/2024-PE",
     "acumulados": [
@@ -30175,6 +31186,346 @@
         "fecha": "2025-05-06",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA EL NUEVO CÓDIGO PROCESAL PENAL, APROBADO POR DECRETO LEGISLATIVO N° 957 Y EL CÓDIGO DE EJECUCIÓN PENAL, APROBADO POR DECRETO LEGISLATIVO N° 654, A FIN DE FORTALECER LAS ACCIONES DE INTELIGENCIA E INVESTIGACIÓN DEL DELITO EN EL ÁMBITO PENITENCIARIO"
+      }
+    ]
+  },
+  "ley-32697": {
+    "proyecto": "04324/2022-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2026-07-04",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32697 - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA AMPLIAR LA PROTECCIÓN DE LOS DERECHOS Y EL CUIDADO DE LA PERSONA CON DISCAPACIDAD, ASÍ COMO PARA ESTABLECER MEDIDAS DE PREVENCIÓN DE DISCAPACIDADES"
+      },
+      {
+        "fecha": "2026-07-02",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA AMPLIAR LA PROTECCIÓN DE LOS DERECHOS Y EL CUIDADO DE LA PERSONA CON DISCAPACIDAD, ASÍ COMO PARA ESTABLECER MEDIDAS DE PREVENCIÓN DE DISCAPACIDADES (INSISTENCIA)"
+      },
+      {
+        "fecha": "2026-06-24",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA (APROBADA) · 78 votos a favor, 4 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEwMTI4/pdf",
+        "votos": {
+          "favor": 78,
+          "contra": 4,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2026-06-12",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 12 DE JUNIO DE 2026, ACORDÓ LA AMPLIACIÓN DE AGENDA. CON FECHA 24 DE JUNIO DE 2026, EL CONGRESISTA TACURI VALDIVIA, VOCERO ALTERNO DEL GP JUNTOS POR EL PERÚ, RETIRA SU FIRMA DEL ACUERDO DE JUNTA DE PORTAVOCES. CON FECHA 24 DE JUNIO DE 2026, EL CONGRESISTA SALHUANA CAVIDES, VOCERO GP ALIANZA PARA EL PROGRESO SE ADHIERE AL ACUERDO DE JUNTA DE PORTAVOCES"
+      },
+      {
+        "fecha": "2025-11-07",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 7 DE NOVIEMBRE DE 2025, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2025-10-22",
+        "estado": "CON DICTAMEN",
+        "detalle": "Inclusión Social y Personas con Discapacidad · POR UNANIMIDAD - INSISTENCIA - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA AMPLIAR LA PROTECCIÓN DE LOS DERECHOS Y EL CUIDADO DE LA PERSONA CON DISCAPACIDAD, ASÍ COMO PARA ESTABLECER MEDIDAS DE PREVENCIÓN DE DISCAPACIDADES (DERIVADP A RELATORÍA 22/10/2025)"
+      },
+      {
+        "fecha": "2025-05-09",
+        "estado": "EN COMISIÓN",
+        "detalle": "Inclusión Social y Personas con Discapacidad · LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA AMPLIAR LA PROTECCIÓN DE LOS DERECHOS Y EL CUIDADO DE LA PERSONA CON DISCAPACIDAD, ASÍ COMO PARA ESTABLECER MEDIDAS DE PREVENCIÓN DE DISCAPACIDADES"
+      },
+      {
+        "fecha": "2025-05-09",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA AMPLIAR LA PROTECCIÓN DE LOS DERECHOS Y EL CUIDADO DE LA PERSONA CON DISCAPACIDAD, ASÍ COMO PARA ESTABLECER MEDIDAS DE PREVENCIÓN DE DISCAPACIDADES"
+      },
+      {
+        "fecha": "2025-04-14",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 251 - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA AMPLIAR LA PROTECCIÓN DE LOS DERECHOS Y EL CUIDADO DE LA PERSONA CON DISCAPACIDAD, ASÍ COMO PARA ESTABLECER MEDIDAS DE PREVENCIÓN DE DISCAPACIDADES"
+      },
+      {
+        "fecha": "2025-04-03",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 77 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzA5MDMy/pdf",
+        "votos": {
+          "favor": 77,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2025-04-03",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 80 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc3NzYz/pdf",
+        "votos": {
+          "favor": 80,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2025-04-02",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE INCLUSIÓN SOCIAL - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA AMPLIAR LA PROTECCIÓN DE LOS DERECHOS Y EL CUIDADO DE LA PERSONA CON DISCAPACIDAD, ASÍ COMO PARA ESTABLECER MEDIDAS DE PREVENCIÓN DE DISCAPACIDADES"
+      },
+      {
+        "fecha": "2025-04-01",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 1 DE ABRIL DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-09-04",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 4 DE SETIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2023-07-05",
+        "estado": "CON DICTAMEN",
+        "detalle": "Inclusión Social y Personas con Discapacidad · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA AMPLIAR LA PROTECCIÓN DE LOS DERECHOS Y EL CUIDADO DE LA PERSONA CON DISCAPACIDAD, ASÍ COMO PARA ESTABLECER MEDIDAS DE PREVENCIÓN DE DISCAPACIDADES (EN RELATORÍA 05/07/2023)"
+      },
+      {
+        "fecha": "2023-02-28",
+        "estado": "EN COMISIÓN",
+        "detalle": "Inclusión Social y Personas con Discapacidad"
+      },
+      {
+        "fecha": "2023-02-24",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE FORTALECE LA PROTECCIÓN DE LAS PERSONAS CON DISCAPACIDAD"
+      }
+    ]
+  },
+  "ley-32701": {
+    "proyecto": "00961/2021-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2026-07-04",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32701 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 776, LEY DE TRIBUTACIÓN MUNICIPAL, Y LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA DISPONER LA DEDUCCIÓN DE LA BASE IMPONIBLE DEL IMPUESTO PREDIAL EN FAVOR DE LAS PERSONAS CON DISCAPACIDAD SEVERA"
+      },
+      {
+        "fecha": "2026-06-24",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 269 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 776, LEY DE TRIBUTACIÓN MUNICIPAL, Y LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA DISPONER LA DEDUCCIÓN DE LA BASE IMPONIBLE DEL IMPUESTO PREDIAL EN FAVOR DE LAS PERSONAS CON DISCAPACIDAD SEVERA"
+      },
+      {
+        "fecha": "2026-06-11",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 75 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDA2NDk4/pdf",
+        "votos": {
+          "favor": 75,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2026-06-11",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - NUEVO TEXTO SUSTITUTORIO · 81 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDA2NDk3/pdf",
+        "votos": {
+          "favor": 81,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2026-06-11",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 776, LEY DE TRIBUTACIÓN MUNICIPAL, Y LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA DISPONER LA DEDUCCIÓN DE LA BASE IMPONIBLE DEL IMPUESTO PREDIAL EN FAVOR DE LAS PERSONAS CON DISCAPACIDAD SEVERA"
+      },
+      {
+        "fecha": "2025-09-03",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "NUEVO TEXTO SUSTITUTORIO DE LA COMISIÓN DE ECONOMÍA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 776, LEY DE TRIBUTACIÓN MUNICIPAL, Y LA LEY 29973, LEY GENERAL DE LA PERSONA CON · DISCAPACIDAD, PARA DISPONER LA DEDUCCIÓN DE LA BASE IMPONIBLE DEL IMPUESTO PREDIAL EN FAVOR DE LAS PERSONAS CON DISCAPACIDAD SEVERA",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIwMjM3/pdf"
+      },
+      {
+        "fecha": "2025-08-21",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO (COMISIÓN DE ECONOMÍA) · 75 votos a favor, 1 en contra y 15 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIxMTA4/pdf",
+        "votos": {
+          "favor": 75,
+          "contra": 1,
+          "abstencion": 15
+        }
+      },
+      {
+        "fecha": "2025-08-14",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE ECONOMÍA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 776, LEY DE TRIBUTACIÓN MUNICIPAL, Y LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA DISPONER LA DEDUCCIÓN DE LA BASE IMPONIBLE DEL IMPUESTO PREDIAL EN FAVOR DE LAS PERSONAS CON DISCAPACIDAD"
+      },
+      {
+        "fecha": "2025-08-13",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 13 DE AGOSTO DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2025-07-26",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "POR CULMINACIÓN DE LEGISLATURA 2024 -2025"
+      },
+      {
+        "fecha": "2024-10-14",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE OCTUBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-09-04",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 4 DE SETIEMBRE DE 2023, TOMÓ CONOCIMIENTO DE LOS DICTÁMENES Y LOS INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2023-07-12",
+        "estado": "CON DICTAMEN",
+        "detalle": "Economía, Banca, Finanzas e Inteligencia Financiera · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 776, LEY DE TRIBUTACIÓN MUNICIPAL, Y LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA DISPONER LA DEDUCCIÓN DE LA BASE IMPONIBLE DEL IMPUESTO PREDIAL EN FAVOR DE LAS PERSONAS CON DISCAPACIDAD"
+      },
+      {
+        "fecha": "2022-05-09",
+        "estado": "CON DICTAMEN",
+        "detalle": "Inclusión Social y Personas con Discapacidad · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL ARTÍCULO 19 DEL DECRETO LEGISLATIVO 776, LEY DE TRIBUTACIÓN MUNICIPAL, PARA DISPONER LA DEDUCCIÓN DE LA BASE IMPONIBLE DEL IMPUESTO PREDIAL EN FAVOR DE LAS PERSONAS CON DISCAPACIDAD"
+      },
+      {
+        "fecha": "2021-12-15",
+        "estado": "EN COMISIÓN",
+        "detalle": "Economía, Banca, Finanzas e Inteligencia Financiera · Inclusión Social y Personas con Discapacidad"
+      },
+      {
+        "fecha": "2021-12-10",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA EL ARTÍCULO 62 DE LA LEY 29973, LEY DE LA PERSONA CON DISCAPACIDAD"
+      }
+    ]
+  },
+  "ley-32704": {
+    "proyecto": "13373/2025-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2026-07-04",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32704 - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA LA IMPLEMENTACIÓN DE ESPACIOS SENSORIALMENTE AMIGABLES EN EL TRANSPORTE PÚBLICO TERRESTRE"
+      },
+      {
+        "fecha": "2026-06-24",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 274 - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA LA IMPLEMENTACIÓN DE ESPACIOS SENSORIALMENTE AMIGABLES EN EL TRANSPORTE PÚBLICO TERRESTRE"
+      },
+      {
+        "fecha": "2026-06-11",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 85 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDA2ODIy/pdf",
+        "votos": {
+          "favor": 85,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2026-06-11",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 87 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDA2ODIw/pdf",
+        "votos": {
+          "favor": 87,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2026-05-21",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 21 DE MAYO DE 2026, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE TRANSPORTES Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2026-05-14",
+        "estado": "CON DICTAMEN",
+        "detalle": "Transportes y Comunicaciones · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA LA IMPLEMENTACIÓN DE ESPACIOS SENSORIALMENTE AMIGABLES EN EL TRANSPORTE PÚBLICO TERRESTRE (DERIVADO A RELATORÍA 14/05/2026)"
+      },
+      {
+        "fecha": "2026-03-26",
+        "estado": "CON DICTAMEN",
+        "detalle": "Inclusión Social y Personas con Discapacidad · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA LA IMPLEMENTACIÓN DE ESPACIOS SENSORIALMENTE AMIGABLES EN EL TRANSPORTE PÚBLICO TERRESTRE"
+      },
+      {
+        "fecha": "2025-11-27",
+        "estado": "EN COMISIÓN",
+        "detalle": "Inclusión Social y Personas con Discapacidad · Transportes y Comunicaciones · PROYECTO DE LEY QUE INCORPORA MEDIDAS DE ADECUACIÓN SENSORIAL EN LOS MEDIOS DE TRANSPORTE PÚBLICO TERRESTRE PARA LA INCLUSIÓN DE PERSONAS CON TRASTORNO DEL ESPECTRO AUTISTA Y OTRAS CONDICIONES DE HIPERSENSIBILIDAD SENSORIAL"
+      },
+      {
+        "fecha": "2025-11-26",
+        "estado": "PRESENTADO",
+        "detalle": "PROYECTO DE LEY QUE INCORPORA MEDIDAS DE ADECUACIÓN SENSORIAL EN LOS MEDIOS DE TRANSPORTE PÚBLICO TERRESTRE PARA LA INCLUSIÓN DE PERSONAS CON TRASTORNO DEL ESPECTRO AUTISTA Y OTRAS CONDICIONES DE HIPERSENSIBILIDAD SENSORIAL"
+      }
+    ]
+  },
+  "ley-32724": {
+    "proyecto": "14501/2025-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2026-07-10",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32724 - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA GARANTIZAR EL ACCESO IDÓNEO, OPORTUNO Y EFECTIVO A LA INFORMACIÓN DE LAS PERSONAS CON DISCAPACIDAD AUDITIVA QUE SE DIFUNDE EN LOS MEDIOS DE COMUNICACIÓN"
+      },
+      {
+        "fecha": "2026-07-06",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 302 - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA GARANTIZAR EL ACCESO IDÓNEO, OPORTUNO Y EFECTIVO A LA INFORMACIÓN DE LAS PERSONAS CON DISCAPACIDAD AUDITIVA QUE SE DIFUNDE EN LOS MEDIOS DE COMUNICACIÓN"
+      },
+      {
+        "fecha": "2026-06-24",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 80 votos a favor, 3 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEwMTg0/pdf",
+        "votos": {
+          "favor": 80,
+          "contra": 3,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2026-06-24",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 78 votos a favor, 4 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEwMTgz/pdf",
+        "votos": {
+          "favor": 78,
+          "contra": 4,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2026-06-11",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA GARANTIZAR EL ACCESO IDÓNEO, OPORTUNO Y EFECTIVO A LA INFORMACIÓN DE LAS PERSONAS CON DISCAPACIDAD AUDITIVA QUE SE DIFUNDE EN LOS MEDIOS DE COMUNICACIÓN"
+      },
+      {
+        "fecha": "2026-06-11",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 11 DE JUNIO DE 2026, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE TRANSPORTES Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2026-05-25",
+        "estado": "CON DICTAMEN",
+        "detalle": "Inclusión Social y Personas con Discapacidad · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA GARANTIZAR EL ACCESO IDÓNEO, OPORTUNO Y EFECTIVO A LA INFORMACIÓN DE LAS PERSONAS CON DISCAPACIDAD AUDITIVA QUE SE DIFUNDE EN LOS MEDIOS DE COMUNICACIÓN"
+      },
+      {
+        "fecha": "2026-05-04",
+        "estado": "EN COMISIÓN",
+        "detalle": "Inclusión Social y Personas con Discapacidad · Transportes y Comunicaciones · PROYECTO DE LEY DE INCLUSIÓN Y ACCESO UNIVERSAL A LA INFORMACIÓN PARA PERSONAS CON DISCAPACIDAD AUDITIVA"
+      },
+      {
+        "fecha": "2026-04-30",
+        "estado": "PRESENTADO",
+        "detalle": "PROYECTO DE LEY DE INCLUSIÓN Y ACCESO UNIVERSAL A LA INFORMACIÓN PARA PERSONAS CON DISCAPACIDAD AUDITIVA"
       }
     ]
   },

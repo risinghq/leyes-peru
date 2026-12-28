@@ -15,32 +15,33 @@ python -m leyes check
 
 ## State
 
-| Milestone                  | Measure                                                  | Done           | State  |
-| -------------------------- | -------------------------------------------------------- | -------------- | ------ |
-| 1. Constitution, text      | Indexed reforms with source, commencement and dated text | 36 of 36       | Closed |
-| 1. Constitution, text      | Annotations without a decision                           | 0 open         | Closed |
-| 2. Constitution, procedure | Reforms with a bill and dated votes                      | 36 of 36       | Closed |
-| 2. Constitution, procedure | Distinct votes with a list of names                      | 84 of 88       | Open   |
-| 3. Four laws, text         | Articles present                                         | 3,405 of 3,405 | Closed |
-| 3. Four laws, text         | Annotations without a decision                           | 0 open         | Closed |
-| 3. Four laws, text         | Differences with the reference edition without a reason  | 0 open         | Closed |
-| 3. Four laws, text         | Provisions without a known date of commencement          | 9 open         | Open   |
-| 3. Four laws, procedure    | Amending laws since July 2021 linked to a bill           | 57 of 57       | Closed |
-| 3. Four laws, procedure    | Amending laws with a bill and a dated approval           | 294 of 302     | Open   |
-| 3. Four laws, procedure    | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
-| 3. Four laws, procedure    | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
-| 4. Bills                   | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
-| 5. National inventory      | Laws verified                                            | 50 of 157      | Open   |
-| 5. National inventory      | Laws with dated text                                     | 50 of 157      | Open   |
-| 5. First wave, text        | Codes verified                                           | 7 of 7         | Closed |
-| 5. First wave, text        | Provisions without a known date of commencement          | 12 open        | Open   |
-| 5. First wave, procedure   | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
-| 5. First wave, procedure   | Other amending laws with a tally, or a reason            | 97 of 97       | Closed |
-| 5. Second wave, text       | Texts verified                                           | 12 of 12       | Closed |
-| 5. Second wave, text       | Provisions without a known date of commencement          | 1 open         | Open   |
-| 5. Second wave, procedure  | Other amending laws with a bill and a dated approval     | 163 of 166     | Open   |
-| 5. Second wave, procedure  | Approvals with a tally, or a reason for the lack         | 163 of 163     | Closed |
-| 5. Third wave, Laboral     | Inventory rows verified                                  | 28 of 28       | Closed |
+| Milestone                     | Measure                                                  | Done           | State  |
+| ----------------------------- | -------------------------------------------------------- | -------------- | ------ |
+| 1. Constitution, text         | Indexed reforms with source, commencement and dated text | 36 of 36       | Closed |
+| 1. Constitution, text         | Annotations without a decision                           | 0 open         | Closed |
+| 2. Constitution, procedure    | Reforms with a bill and dated votes                      | 36 of 36       | Closed |
+| 2. Constitution, procedure    | Distinct votes with a list of names                      | 84 of 88       | Open   |
+| 3. Four laws, text            | Articles present                                         | 3,405 of 3,405 | Closed |
+| 3. Four laws, text            | Annotations without a decision                           | 0 open         | Closed |
+| 3. Four laws, text            | Differences with the reference edition without a reason  | 0 open         | Closed |
+| 3. Four laws, text            | Provisions without a known date of commencement          | 9 open         | Open   |
+| 3. Four laws, procedure       | Amending laws since July 2021 linked to a bill           | 57 of 57       | Closed |
+| 3. Four laws, procedure       | Amending laws with a bill and a dated approval           | 294 of 302     | Open   |
+| 3. Four laws, procedure       | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
+| 3. Four laws, procedure       | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
+| 4. Bills                      | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
+| 5. National inventory         | Laws verified                                            | 59 of 157      | Open   |
+| 5. National inventory         | Laws with dated text                                     | 59 of 157      | Open   |
+| 5. First wave, text           | Codes verified                                           | 7 of 7         | Closed |
+| 5. First wave, text           | Provisions without a known date of commencement          | 12 open        | Open   |
+| 5. First wave, procedure      | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
+| 5. First wave, procedure      | Other amending laws with a tally, or a reason            | 97 of 97       | Closed |
+| 5. Second wave, text          | Texts verified                                           | 12 of 12       | Closed |
+| 5. Second wave, text          | Provisions without a known date of commencement          | 1 open         | Open   |
+| 5. Second wave, procedure     | Other amending laws with a bill and a dated approval     | 163 of 166     | Open   |
+| 5. Second wave, procedure     | Approvals with a tally, or a reason for the lack         | 163 of 163     | Closed |
+| 5. Third wave, Laboral        | Inventory rows verified                                  | 28 of 28       | Closed |
+| 5. Third wave, Administrativo | Inventory rows verified                                  | 12 of 18       | Open   |
 
 ## Milestone 1: text of the Constitution
 
@@ -483,6 +484,15 @@ in the archive.
   holds neither, and both texts say so.
 - **Bills.** Ley 25224 has a recorded gap. The Senate index lists bill 3028 on
   the same article, but does not say that it became the law.
+
+### Third wave: Administrativo
+
+Twelve of the 18 rows are verified. The pending ones are 19, 70004, 80006,
+100012, 120020 and 120024.
+
+- **Virtual sessions of 2020.** Their vote sheets are tables with tick marks,
+  which the sheet reader does not parse. The three lists of Ley 31112 were read
+  by eye, and each adds up to its printed tally.
 
 ### Start clauses
 
