@@ -290,6 +290,30 @@
       }
     ]
   },
+  "ley-26331": {
+    "proyecto": "00760/1993-CCD",
+    "acumulados": [
+      "00746/1993-CCD",
+      "00753/1993-CCD",
+      "01215/1993-CCD",
+      "01220/1993-CCD"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/A15B73F27F1A3D2E05257816005AC928/$FILE/SLO-SC-1993-1.pdf#page=25",
+    "seguimientos": [
+      {
+        "fecha": "1994-06-23",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26331",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26331.pdf"
+      },
+      {
+        "fecha": "1994-06-15",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto sustitutorio del artículo 7 del Decreto Legislativo 713. El Diario de los Debates no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/E831FBC9706A27DA05257816005AC929/$FILE/SLO-SC-1993-1A.pdf#page=8"
+      }
+    ]
+  },
   "ley-26332": {
     "proyecto": "01387/1994-CCD",
     "acumulados": [
@@ -3435,6 +3459,30 @@
       }
     ]
   },
+  "ley-27564": {
+    "proyecto": "00599/2001-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00599",
+    "seguimientos": [
+      {
+        "fecha": "2001-10-31",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 60 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/4dc8c5b983979558052575cf006d5fe9/$FILE/AV00599311001.pdf#page=2",
+        "votos": {
+          "favor": 60,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2001-11-25",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27564",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/76f0e0b7c7921ba5052574ab0057ae46/$FILE/L%2027564.pdf"
+      }
+    ]
+  },
   "ley-27571": {
     "proyecto": "00106/2001-CR",
     "acumulados": [
@@ -5399,6 +5447,33 @@
       }
     ]
   },
+  "ley-28464": {
+    "proyecto": "12034/2004-CR",
+    "acumulados": [
+      "11968/2004-CR",
+      "12120/2004-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/12034",
+    "seguimientos": [
+      {
+        "fecha": "2004-12-16",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 80 votos a favor, 0 en contra y 4 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/9ad2c632abf41ecd05257498005464b1/$FILE/AV12034161204.pdf#page=2",
+        "votos": {
+          "favor": 80,
+          "contra": 0,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2005-01-13",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28464",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/0a814005648a9a310525748900646e53/$FILE/L28464.pdf"
+      }
+    ]
+  },
   "ley-28473": {
     "proyecto": "04925/2002-CR",
     "acumulados": [
@@ -6330,6 +6405,30 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 28755",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/c7563570761616d805257a39006efa1f/$FILE/28755.pdf"
+      }
+    ]
+  },
+  "ley-28756": {
+    "proyecto": "14683/2005-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/14683",
+    "seguimientos": [
+      {
+        "fecha": "2006-05-18",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 49 votos a favor, 2 en contra y 17 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/e646694b7148257b052577ed0054059a/$FILE/AV14683180506.pdf#page=2",
+        "votos": {
+          "favor": 49,
+          "contra": 2,
+          "abstencion": 17
+        }
+      },
+      {
+        "fecha": "2006-06-08",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28756",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/d81959ee9c5754c105257a39006f1c48/$FILE/28756.pdf"
       }
     ]
   },
@@ -7737,6 +7836,77 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 29316",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/7159f515c4fe783005257554006e25e8/$FILE/29316.pdf"
+      }
+    ]
+  },
+  "ley-29351": {
+    "proyecto": "00831/2006-CR",
+    "acumulados": [
+      "02434/2007-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00831",
+    "seguimientos": [
+      {
+        "fecha": "2008-12-18",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 62 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/09e9e267f7e1320f0525755c0053ef2b/$FILE/AV00831181208.pdf#page=2",
+        "votos": {
+          "favor": 62,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2008-12-18",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 60 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/d5b79c318fa84f770525755c00540d81/$FILE/AVSV00831181208.pdf#page=2",
+        "votos": {
+          "favor": 60,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2009-04-29",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto, salvo el artículo 4, por 91 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/2e20ba5da0f54150052575b40063a83d/$FILE/AV00831290409.pdf#page=2",
+        "votos": {
+          "favor": 91,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2009-04-29",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 82 votos a favor, 1 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/f284daebf85aa1ea052575b4006332ee/$FILE/AVSV00831290409.pdf#page=2",
+        "votos": {
+          "favor": 82,
+          "contra": 1,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2009-04-29",
+        "estado": "RECHAZADO",
+        "detalle": "El Pleno rechazó el artículo 4 con 31 votos a favor, 59 en contra y 1 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/b9aa8e465b48951c052575b40063d6e0/$FILE/AV400831290409.pdf#page=2"
+      },
+      {
+        "fecha": "2009-04-29",
+        "estado": "RECONSIDERACIÓN RECHAZADA EN EL PLENO",
+        "detalle": "El Pleno rechazó la reconsideración de la votación con 5 votos a favor, 73 en contra y 3 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/f7e1bc8120652aff052575b4006e0b31/$FILE/RC00831290409.pdf#page=2"
+      },
+      {
+        "fecha": "2009-05-01",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29351",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29351-LEY.pdf"
       }
     ]
   },
@@ -12768,6 +12938,41 @@
       }
     ]
   },
+  "ley-30792": {
+    "proyecto": "02517/2017-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/02517",
+    "seguimientos": [
+      {
+        "fecha": "2018-05-10",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 85 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0251720180510.pdf#page=2",
+        "votos": {
+          "favor": 85,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-05-10",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 82 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0251720180510..pdf#page=2",
+        "votos": {
+          "favor": 82,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-06-15",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30792",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30792-LEY.pdf"
+      }
+    ]
+  },
   "ley-30819": {
     "proyecto": "00176/2016-CR",
     "acumulados": [
@@ -14254,6 +14459,82 @@
       }
     ]
   },
+  "ley-31110": {
+    "proyecto": "06840/2020-CR",
+    "acumulados": [
+      "06821/2020-CR",
+      "06826/2020-CR",
+      "06832/2020-CR",
+      "06839/2020-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/06821",
+    "seguimientos": [
+      {
+        "fecha": "2020-12-20",
+        "estado": "RECHAZADO",
+        "detalle": "El Pleno rechazó el texto sustitutorio con 25 votos a favor, 43 en contra y 46 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNTS06821-20201220.pdf"
+      },
+      {
+        "fecha": "2020-12-28",
+        "estado": "RECHAZADO",
+        "detalle": "El Pleno rechazó el texto de la Comisión de Trabajo con 53 votos a favor, 58 en contra y 9 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV06821-20201228.pdf"
+      },
+      {
+        "fecha": "2020-12-28",
+        "estado": "RECHAZADO",
+        "detalle": "El Pleno rechazó el texto de la Comisión de Economía con 16 votos a favor, 45 en contra y 58 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV06826-20201228.pdf"
+      },
+      {
+        "fecha": "2020-12-29",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto, salvo la novena disposición complementaria final, en primera votación por 57 votos a favor, 32 en contra y 30 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNTS06821-20201229.pdf",
+        "votos": {
+          "favor": 57,
+          "contra": 32,
+          "abstencion": 30
+        }
+      },
+      {
+        "fecha": "2020-12-29",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 68 votos a favor, 28 en contra y 20 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNESVTS06821-20201229.pdf",
+        "votos": {
+          "favor": 68,
+          "contra": 28,
+          "abstencion": 20
+        }
+      },
+      {
+        "fecha": "2020-12-29",
+        "estado": "RECHAZADO",
+        "detalle": "La novena disposición complementaria final obtuvo 62 votos a favor, 24 en contra y 33 abstenciones y no quedó en la ley.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNNDCTS06821-20201229.pdf"
+      },
+      {
+        "fecha": "2020-12-29",
+        "estado": "RECONSIDERACIÓN RECHAZADA EN EL PLENO",
+        "detalle": "La reconsideración de la novena disposición complementaria final obtuvo 63 votos a favor, 26 en contra y 20 abstenciones y no prosperó.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNRV06821-20201229.pdf"
+      },
+      {
+        "fecha": "2020-12-29",
+        "estado": "RECONSIDERACIÓN RECHAZADA EN EL PLENO",
+        "detalle": "El Pleno rechazó la reconsideración de la votación del texto con 18 votos a favor, 83 en contra y 13 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNRVTS06821-20201229.pdf"
+      },
+      {
+        "fecha": "2020-12-31",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31110",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31110-LEY.pdf"
+      }
+    ]
+  },
   "ley-31126": {
     "proyecto": "03803/2018-CR",
     "acumulados": [
@@ -15333,6 +15614,86 @@
       }
     ]
   },
+  "ley-31381": {
+    "proyecto": "00684/2021-CR",
+    "acumulados": [
+      "00663/2021-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2021-12-31",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31381 - LEY QUE DECLARA FERIADO NACIONAL EL 9 DE DICIEMBRE EN CONMEMORACIÓN DE LA BATALLA DE AYACUCHO, QUE CONSOLIDÓ LA INDEPENDENCIA DE AMÉRICA"
+      },
+      {
+        "fecha": "2021-12-30",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31381"
+      },
+      {
+        "fecha": "2021-12-10",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 28 - LEY QUE DECLARA FERIADO NACIONAL EL 9 DE DICIEMBRE EN CONMEMORACIÓN DE LA BATALLA DE AYACUCHO, QUE CONSOLIDÓ LA INDEPENDENCIA DE AMÉRICA"
+      },
+      {
+        "fecha": "2021-12-09",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 95 votos a favor, 19 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDc0MjQ=/pdf",
+        "votos": {
+          "favor": 95,
+          "contra": 19,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2021-11-18",
+        "estado": "NO ALCANZÓ Nº DE VOTOS",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+      },
+      {
+        "fecha": "2021-11-18",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - PROYECTO DE LEY · 60 votos a favor, 15 en contra y 15 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjY0NA==/pdf",
+        "votos": {
+          "favor": 60,
+          "contra": 15,
+          "abstencion": 15
+        }
+      },
+      {
+        "fecha": "2021-11-18",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "SE ACUMULA EL PROYECTO 663 AL PROYECTO 684"
+      },
+      {
+        "fecha": "2021-11-18",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EXONERACIÓN DE DICTAMEN Y AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2021-11-18",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "JUNTA DE PORTAVOCES - LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE TRABAJO Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2021-11-15",
+        "estado": "EN COMISIÓN",
+        "detalle": "Trabajo y Seguridad Social"
+      },
+      {
+        "fecha": "2021-11-10",
+        "estado": "EN COMISIÓN",
+        "detalle": "Trabajo y Seguridad Social"
+      },
+      {
+        "fecha": "2021-11-10",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE DECLARA FERIADO NACIONAL EL 9 DE DICIEMBRE EN CONMEMORACIÓN A LA BATALLA DE AYACUCHO QUE CONSOLIDÓ LA INDEPENDENCIA DE AMÉRICA"
+      }
+    ]
+  },
   "ley-31432": {
     "proyecto": "00426/2021-CR",
     "acumulados": [],
@@ -16091,6 +16452,86 @@
       }
     ]
   },
+  "ley-31530": {
+    "proyecto": "01384/2021-CR",
+    "acumulados": [
+      "02345/2021-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2022-07-26",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31530 - LEY QUE DECLARA FERIADO NACIONAL EL 6 DE AGOSTO, DÍA DE LA CONMEMORACIÓN DE LA BATALLA DE JUNÍN"
+      },
+      {
+        "fecha": "2022-07-25",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31530"
+      },
+      {
+        "fecha": "2022-07-13",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 209 - LEY QUE DECLARA FERIADO NACIONAL EL 6 DE AGOSTO, DÍA DE LA CONMEMORACIÓN DE LA BATALLA DE JUNÍN"
+      },
+      {
+        "fecha": "2022-07-07",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 94 votos a favor, 8 en contra y 6 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE1MDY=/pdf",
+        "votos": {
+          "favor": 94,
+          "contra": 8,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2022-07-07",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 94 votos a favor, 9 en contra y 9 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE1MDg=/pdf",
+        "votos": {
+          "favor": 94,
+          "contra": 9,
+          "abstencion": 9
+        }
+      },
+      {
+        "fecha": "2022-07-07",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRABAJO"
+      },
+      {
+        "fecha": "2022-07-07",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO 2345 AL DICTAMEN DE LA COMISIÓN DE TRABAJO RECAÍDO EN EL PROYECTO 1384"
+      },
+      {
+        "fecha": "2022-06-09",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES ACORDÓ LA EXONERACIÓN DEL PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE DEFENSA NACIONAL Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-06-02",
+        "estado": "CON DICTAMEN",
+        "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · POR UNANIMIDAD - INHIBICIÓN - INHIBICIÓN (EN RELATORÍA 02/06/22)"
+      },
+      {
+        "fecha": "2022-05-26",
+        "estado": "CON DICTAMEN",
+        "detalle": "Trabajo y Seguridad Social · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE DECLARA FERIADO NACIONAL EL 6 DE AGOSTO, DÍA DE LA CONMEMORACIÓN DE LA BATALLA DE JUNÍN"
+      },
+      {
+        "fecha": "2022-03-04",
+        "estado": "EN COMISIÓN",
+        "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · Trabajo y Seguridad Social"
+      },
+      {
+        "fecha": "2022-03-01",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE DECLARA FERIADO NACIONAL EL 06 DE AGOSTO, DÍA DE LA EVOCACIÓN DE LA BATALLA DE JUNÍN"
+      }
+    ]
+  },
   "ley-31537": {
     "proyecto": "01312/2021-CR",
     "acumulados": [],
@@ -16632,6 +17073,89 @@
         "fecha": "2022-04-21",
         "estado": "PRESENTADO",
         "detalle": "REFORMA DE LOS ARTÍCULOS 419.2, 425.3 DEL NUEVO CÓDIGO PROCESAL PENAL"
+      }
+    ]
+  },
+  "ley-31600": {
+    "proyecto": "00173/2021-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2022-11-03",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31600 - LEY QUE MODIFICA LA LEY 25129, LEY QUE DISPONE QUE LOS TRABAJADORES DE LA ACTIVIDAD PRIVADA CUYAS REMUNERACIONES NO SE REGULAN POR NEGOCIACIÓN COLECTIVA, PERCIBIRÁN EL EQUIVALENTE AL 10% DEL INGRESO MÍNIMO LEGAL POR TODO CONCEPTO DE ASIGANCIÓN FAMILIAR"
+      },
+      {
+        "fecha": "2022-11-02",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31600"
+      },
+      {
+        "fecha": "2022-11-02",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE MODIFICA LA LEY 25129, LEY QUE DISPONE QUE LOS TRABAJADORES DE LA ACTIVIDAD PRIVADA CUYAS REMUNERACIONES NO SE REGULAN POR NEGOCIACIÓN COLECTIVA, PERCIBIRÁN EL EQUIVALENTE AL 10% DEL INGRESO MÍNIMO LEGAL POR TODO CONCEPTO DE ASIGNACIÓN FAMILIAR. (PROMULGACIÓN)"
+      },
+      {
+        "fecha": "2022-10-04",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 25 - LEY QUE MODIFICA LA LEY 25129, LEY QUE DISPONE QUE LOS TRABAJADORES DE LA ACTIVIDAD PRIVADA CUYAS REMUNERACIONES NO SE REGULAN POR NEGOCIACIÓN COLECTIVA, PERCIBIRÁN EL EQUIVALENTE AL 10% DEL INGRESO MÍNIMO LEGAL POR TODO CONCEPTO DE ASIGNACIÓN FAMILIAR."
+      },
+      {
+        "fecha": "2022-09-22",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 108 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTUwOTI=/pdf",
+        "votos": {
+          "favor": 108,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2022-09-22",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 101 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTUwOTY=/pdf",
+        "votos": {
+          "favor": 101,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2022-09-21",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO PRESENTADO POR LA COMISIÓN DE INCLUSIÓN SOCIAL Y PERSONAS CON DISCAPACIDAD (EN RELATORÍA 21/09/2022)"
+      },
+      {
+        "fecha": "2022-09-14",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE SETIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-03-09",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 9 DE MARZO DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2022-02-21",
+        "estado": "CON DICTAMEN",
+        "detalle": "Inclusión Social y Personas con Discapacidad · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 25129, LEY QUE DISPONE QUE LOS TRABAJADORES DE LA ACTIVIDAD PRIVADA CUYAS REMUNERACIONES NO SE REGULAN POR NEGOCIACIÓN COLECTIVA, PERCIBIRÁN EL EQUIVALENTE AL 10% DEL INGRESO MÍNIMO LEGAL POR TODO CONCEPTO DE ASIGNACIÓN FAMILIAR"
+      },
+      {
+        "fecha": "2022-02-09",
+        "estado": "CON DICTAMEN",
+        "detalle": "Trabajo y Seguridad Social · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE INCORPORA EL ARTÍCULO 2-A A LA LEY 25129, LEY QUE DISPONE QUE LOS TRABAJADORES DE LA ACTIVIDAD PRIVADA, CUYAS REMUNERACIONES NO SE REGULAN POR NEGOCIACIÓN COLECTIVA, PERCIBIRÁN EL EQUIVALENTE AL 10% DEL INGRESO MÍNIMO LEGAL POR TODO CONCEPTO DE ASIGNACIÓN FAMILIAR"
+      },
+      {
+        "fecha": "2021-09-14",
+        "estado": "EN COMISIÓN",
+        "detalle": "Inclusión Social y Personas con Discapacidad · Trabajo y Seguridad Social"
+      },
+      {
+        "fecha": "2021-09-10",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA EL ARTÍCULO 27 DE LA LEY 29973 - LEY GENERAL DE LA PERSONA CON DISCAPACIDAD Y PROMUEVE ASEGURAMIENTO CONTINUO POR MAYORÍA DE EDAD Y EL ARTÍCULO 2 DE LA LEY 25129, LEY QUE DISPONE QUE LOS TRABAJADORES DE LA ACTIVIDAD PRIVADA CUYAS REMUNERACIONES NO SE REGULAN POR NEGOCIACIÓN COLECTIVA, PERCIBIRÁN EL EQUIVALENTE AL 10% DEL INGRESO MÍNIMO LEGAL POR TODO CONCEPTO DE ASIGNACIÓN FAMILIAR"
       }
     ]
   },
@@ -17997,6 +18521,127 @@
       }
     ]
   },
+  "ley-31788": {
+    "proyecto": "03132/2022-CR",
+    "acumulados": [
+      "03562/2022-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2023-06-15",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31788 - LEY QUE DECLARA FERIADO NACIONAL EL 7 DE JUNIO EN CONMEMORACIÓN DE LA BATALLA DE ARICA Y DEL DÍA DE LA BANDERA"
+      },
+      {
+        "fecha": "2023-06-14",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31788"
+      },
+      {
+        "fecha": "2023-06-14",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE DECLARA FERIADO NACIONAL EL 7 DE JUNIO EN CONMEMORACIÓN DE LA BATALLA DE ARICA Y DEL DÍA DE LA BANDERA (INSISTENCIA)"
+      },
+      {
+        "fecha": "2023-06-08",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 105 votos a favor, 0 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIxODY4/pdf",
+        "votos": {
+          "favor": 105,
+          "contra": 0,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2023-06-08",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRABAJO - LEY QUE DECLARA FERIADO NACIONAL EL 7 DE JUNIO EN CONMEMORACIÓN DE LA BATALLA DE ARICA Y DEL DÍA DE LA BANDERA"
+      },
+      {
+        "fecha": "2023-06-08",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 8 DE JUNIO DE 2023, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LAS COMISIONES DE TRABAJO Y DE EDUCACIÓN RESPECTO DE LOS PROYECTOS DE LEY 3132 Y 3562; LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DE LA AUTÓGRAFA OBSERVADA RESPECTO DE LOS PROYECTOS DE LEY 3132 Y 3562; Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-06-02",
+        "estado": "EN COMISIÓN",
+        "detalle": "Trabajo y Seguridad Social · Educación, Juventud y Deporte · LEY QUE DECLARA FERIADO NACIONAL EL 7 DE JUNIO EN CONMEMORACIÓN DE LA BATALLA DE ARICA Y DEL DÍA DE LA BANDERA"
+      },
+      {
+        "fecha": "2023-06-02",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA OBSERVADA POR LA PRESIDENTA DEL PODER EJECUTIVO"
+      },
+      {
+        "fecha": "2023-05-15",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 214 - LEY QUE DECLARA FERIADO NACIONAL EL 7 DE JUNIO EN CONMEMORACIÓN DE LA BATALLA DE ARICA Y DEL DÍA DE LA BANDERA"
+      },
+      {
+        "fecha": "2023-04-27",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 75 votos a favor, 1 en contra y 13 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIxODc1/pdf",
+        "votos": {
+          "favor": 75,
+          "contra": 1,
+          "abstencion": 13
+        }
+      },
+      {
+        "fecha": "2023-04-27",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 87 votos a favor, 2 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIxODc2/pdf",
+        "votos": {
+          "favor": 87,
+          "contra": 2,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-04-27",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "NUEVO TEXTO SUSTITUTORIO PRESENTADO POR LA COMISIÓN DE TRABAJO - LEY QUE DECLARA FERIADO NACIONAL EL 7 DE JUNIO EN CONMEMORACIÓN DE LA BATALLA DE ARICA Y DEL DÍA DE LA BANDERA"
+      },
+      {
+        "fecha": "2023-04-27",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO PRESENTADO POR LA COMISIÓN DE TRABAJO - LEY QUE DECLARA FERIADO NACIONAL EL 7 DE JUNIO EN CONMEMORACIÓN DE LA BATALLA DE ARICA Y DEL DÍA DE LA · BANDERA"
+      },
+      {
+        "fecha": "2023-04-27",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 3562 AL TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRABAJO RECAÍDO EN EL PROYECTO DE LEY 3132"
+      },
+      {
+        "fecha": "2023-04-25",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 24 DE ABRIL DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-04-11",
+        "estado": "CON DICTAMEN",
+        "detalle": "Educación, Juventud y Deporte · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE DECLARA FERIADO NACIONAL EL 7 DE JUNIO, DÍA DE LA BATALLA DE ARICA Y DÍA DE LA BANDERA DEL PERÚ (EN RELATORÍA 12/04/2023)"
+      },
+      {
+        "fecha": "2022-10-06",
+        "estado": "CON DICTAMEN",
+        "detalle": "Trabajo y Seguridad Social · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - · LEY QUE DECLARA FERIADO NACIONAL NO LABORABLE EL DÍA 07 DE JUNIO EN CONMEMORACIÓN DE LA “BATALLA DE ARICA Y DÍA DE LA BANDERA DEL PERÚ"
+      },
+      {
+        "fecha": "2022-09-23",
+        "estado": "EN COMISIÓN",
+        "detalle": "Trabajo y Seguridad Social · Educación, Juventud y Deporte"
+      },
+      {
+        "fecha": "2022-09-21",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE DECLARA FERIADO NACIONAL NO LABORABLE EL DÍA 07 DE JUNIO EN CONMEMORACIÓN DE LA “BATALLA DE ARICA Y DÍA DE LA BANDERA DEL PERÚ\""
+      }
+    ]
+  },
   "ley-31802": {
     "proyecto": "01963/2021-CR",
     "acumulados": [],
@@ -18372,6 +19017,120 @@
         "fecha": "2022-06-30",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA LA LEY ORGÁNICA DE GOBIERNOS REGIONALES"
+      }
+    ]
+  },
+  "ley-31822": {
+    "proyecto": "02631/2021-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2023-07-08",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31822 - LEY QUE MODIFICA LA LEY 16126, QUE DECLARA HÉROE NACIONAL AL CAPITÁN FAP JOSÉ ABELARDO QUIÑONES GONZALES"
+      },
+      {
+        "fecha": "2023-07-07",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31822"
+      },
+      {
+        "fecha": "2023-07-07",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE MODIFICA LA LEY 16126, QUE DECLARA HÉROE NACIONAL AL CAPITÁN FAP JOSÉ ABELARDO QUIÑONES GONZALES (ALLANAMIENTO)"
+      },
+      {
+        "fecha": "2023-06-23",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - ALLANAMIENTO A LAS OBSERVACIONES FORMULADAS · 74 votos a favor, 2 en contra y 4 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM2NDYx/pdf",
+        "votos": {
+          "favor": 74,
+          "contra": 2,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2023-06-22",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DEFENSA NACIONAL - LEY QUE MODIFICA LA LEY 16126, QUE DECLARA HÉROE NACIONAL AL CAPITÁN FAP JOSÉ ABELARDO QUIÑONES GONZALES"
+      },
+      {
+        "fecha": "2023-05-10",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 10 DE MAYO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-03-28",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 24 DE MARZO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2023-01-25",
+        "estado": "CON DICTAMEN",
+        "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · POR UNANIMIDAD - ALLANAMIENTO - LEY QUE MODIFICA LA LEY 16126, QUE DECLARA HÉROE NACIONAL AL CAPITÁN FAP JOSÉ ABELARDO QUIÑONES GONZALES (EN RELATORÍA 25/01/2023)"
+      },
+      {
+        "fecha": "2023-01-03",
+        "estado": "EN COMISIÓN",
+        "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+      },
+      {
+        "fecha": "2023-01-03",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA DE LEY OBSERVADA POR EL PODER EJECUTIVO"
+      },
+      {
+        "fecha": "2022-12-12",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 99 - LEY QUE MODIFICA LA LEY 16126, QUE DECLARA HÉROE NACIONAL AL CAPITÁN FAP JOSÉ ABELARDO QUIÑONES GONZALES"
+      },
+      {
+        "fecha": "2022-11-24",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 104 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjI3NzI=/pdf",
+        "votos": {
+          "favor": 104,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2022-11-24",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 104 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjI3Njk=/pdf",
+        "votos": {
+          "favor": 104,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2022-11-24",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO PRESENTADO POR LA COMISIÓN DE DEFENSA NACIONAL"
+      },
+      {
+        "fecha": "2022-11-15",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 15 DE NOVIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-10-10",
+        "estado": "CON DICTAMEN",
+        "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY N“ 16126, DECLARANDO HÉROE NACIONAL AL CAPITÁN FAP JOSÉ ABELARDO QUIÑÓNEZ GONZÁLES (EN RELATORÍA 10/10/2022)"
+      },
+      {
+        "fecha": "2022-07-18",
+        "estado": "EN COMISIÓN",
+        "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+      },
+      {
+        "fecha": "2022-07-15",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY 16126, LEY QUE DECLARA HÉROE NACIONAL AL CAPITÁN FAP JOSÉ ABELARDO QUIÑONES GONZALES"
       }
     ]
   },
