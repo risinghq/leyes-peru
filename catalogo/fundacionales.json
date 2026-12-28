@@ -2368,6 +2368,118 @@
       },
       "sha256": "fd41f4debb291d8842449b7b8a55baa04788917f098fd11b09f345357f442233",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 175 214. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-filiacion-judicial-paternidad-ley-28457",
+      "title": "Ley que regula el proceso de filiación judicial de paternidad extramatrimonial",
+      "instrument": "Ley N.° 28457",
+      "location": "ediciones/fundacionales/pe-ley-filiacion-judicial-paternidad-ley-28457.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=86",
+        "format": "application/pdf",
+        "cover_date": "2017-08-03",
+        "text_cutoff_date": "2017-08-03",
+        "pdf_sha256": "27308c3750ee9f367fba8688b4806fbb85fac55590a02c0de1b08c7dabc3c365"
+      },
+      "sha256": "23886b996320c5075b6cd21d8dba9f9172039f164f4de75e930aeb33c0539a91",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 3 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-castigo-fisico-ley-30403",
+      "title": "Ley que prohíbe el uso del castigo físico y humillante contra los niños, niñas y adolescentes",
+      "instrument": "Ley N.° 30403",
+      "location": "ediciones/fundacionales/pe-ley-castigo-fisico-ley-30403.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=91",
+        "format": "application/pdf",
+        "cover_date": "2018-06-09",
+        "text_cutoff_date": "2018-06-09",
+        "pdf_sha256": "edda682026dd85adfcb561a912d559a1c07f5fcf48e6ebffc83157d0cf2fb2b5"
+      },
+      "sha256": "a6b014c3b2904e6559e84cea9e3b583f391179817227221c520508e89ffd08dd",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 2 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-castigo-fisico-ds-003-2018-mimp",
+      "title": "Reglamento de la Ley 30403, Ley que prohíbe el uso del castigo físico y humillante contra los niños, niñas y adolescentes",
+      "instrument": "Decreto Supremo N.° 003-2018-MIMP",
+      "location": "ediciones/fundacionales/pe-reglamento-castigo-fisico-ds-003-2018-mimp.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=91",
+        "format": "application/pdf",
+        "cover_date": "2018-06-09",
+        "text_cutoff_date": "2018-06-09",
+        "pdf_sha256": "edda682026dd85adfcb561a912d559a1c07f5fcf48e6ebffc83157d0cf2fb2b5"
+      },
+      "sha256": "31f67ce457a622ed50378227c9b811b0ec31b76f1cf9741f2632ffeff8b68516",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 11 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-registro-deudores-alimentarios-ley-28970",
+      "title": "Ley que crea el Registro de Deudores Alimentarios Morosos",
+      "instrument": "Ley N.° 28970",
+      "location": "ediciones/fundacionales/pe-ley-registro-deudores-alimentarios-ley-28970.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120027",
+        "format": "application/pdf",
+        "cover_date": "2023-11-14",
+        "text_cutoff_date": "2023-11-14",
+        "pdf_sha256": "30227f3d3e8919bb87c2043e8b41bf30c40d43a36e505b284737a527d5814149"
+      },
+      "sha256": "c4d2509c489ea4a786309bbaeffd772f1b85e4f7fb83fd12b8b8886d2ea7cb5b",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 4. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-registro-deudores-alimentarios-ds-008-2019-jus",
+      "title": "Reglamento de la Ley 28970, Ley que crea el Registro de Deudores Alimentarios Morosos",
+      "instrument": "Decreto Supremo N.° 008-2019-JUS",
+      "location": "ediciones/fundacionales/pe-reglamento-registro-deudores-alimentarios-ds-008-2019-jus.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120027",
+        "format": "application/pdf",
+        "cover_date": "2023-11-14",
+        "text_cutoff_date": "2023-11-14",
+        "pdf_sha256": "30227f3d3e8919bb87c2043e8b41bf30c40d43a36e505b284737a527d5814149"
+      },
+      "sha256": "8d7c7ee844d428b63424521ad40fd5ac744d973485a7c36297817b3ce7971f42",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 9. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-persona-adulta-mayor-ley-30490",
+      "title": "Ley de la Persona Adulta Mayor",
+      "instrument": "Ley N.° 30490",
+      "location": "ediciones/fundacionales/pe-ley-persona-adulta-mayor-ley-30490.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=11",
+        "format": "application/pdf",
+        "cover_date": "2021-07-27",
+        "text_cutoff_date": "2021-07-27",
+        "pdf_sha256": "c12f854a7e2326eaac8c5cd0007f988c963ac27c96937e575453113c1922444c"
+      },
+      "sha256": "3d18f05a60f4481780bebd9468d969657e292972db5918aa6518fa751a950e94",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 8 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-persona-adulta-mayor-ds-024-2021-mimp",
+      "title": "Reglamento de la Ley 30490, Ley de la Persona Adulta Mayor",
+      "instrument": "Decreto Supremo N.° 024-2021-MIMP",
+      "location": "ediciones/fundacionales/pe-reglamento-persona-adulta-mayor-ds-024-2021-mimp.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=11",
+        "format": "application/pdf",
+        "cover_date": "2021-07-27",
+        "text_cutoff_date": "2021-07-27",
+        "pdf_sha256": "c12f854a7e2326eaac8c5cd0007f988c963ac27c96937e575453113c1922444c"
+      },
+      "sha256": "4cdce49fd01adb32148eb49f9686d55fb35bd04d0601f5220b6c89a29f0435c6",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 9 45 --sin-pie. Page 46: its two columns, then its table cell by cell, one row per line. Retains amendment notes."
     }
   ]
 }

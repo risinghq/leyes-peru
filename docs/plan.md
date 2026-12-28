@@ -30,8 +30,8 @@ python -m leyes check
 | 3. Four laws, procedure       | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure       | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                      | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
-| 5. National inventory         | Laws verified                                            | 76 of 157      | Open   |
-| 5. National inventory         | Laws with dated text                                     | 76 of 157      | Open   |
+| 5. National inventory         | Laws verified                                            | 80 of 157      | Open   |
+| 5. National inventory         | Laws with dated text                                     | 80 of 157      | Open   |
 | 5. First wave, text           | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text           | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure      | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
@@ -43,6 +43,7 @@ python -m leyes check
 | 5. Third wave, Laboral        | Inventory rows verified                                  | 28 of 28       | Closed |
 | 5. Third wave, Administrativo | Inventory rows verified                                  | 18 of 18       | Closed |
 | 5. Third wave, Medio Ambiente | Inventory rows verified                                  | 11 of 11       | Closed |
+| 5. Third wave, Familia        | Inventory rows verified                                  | 4 of 6         | Open   |
 
 ## Milestone 1: text of the Constitution
 
@@ -535,6 +536,19 @@ environmental impact assessment, hydrocarbons, water resources and forestry.
 - **Forestry.** Law 29763 started with its regulations, on October 1, 2015.
   Seven articles and three transitional provisions started on July 23, 2011. The
   four regulations are archived without their annexes.
+
+### Third wave: Familia
+
+Four of the 6 rows are verified: paternity suits, physical punishment of
+children, debtors of child support and older adults. The rest are children
+without parental care (100013) and violence against women (9).
+
+- **Debtors of child support.** Law 28970 starts 45 days after its publication,
+  on March 13, 2007.
+- **Its change by Law 31932.** The first vote, 86 to 0, has no list of names:
+  the file of Congress repeats the sheet of the second one.
+- **Older adults.** SPIJ omits the table of infractions of the regulation. The
+  archive takes it from the gazette, one row to a line.
 
 ### Start clauses
 
