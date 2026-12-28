@@ -2192,6 +2192,70 @@
       },
       "sha256": "58020e98449d4b124e40a185210e255feed1fa261b72e114b7c8a6667a9c5f0d",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 14. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-general-ambiente-ley-28611",
+      "title": "Ley General del Ambiente",
+      "instrument": "Ley N.° 28611",
+      "location": "ediciones/fundacionales/pe-ley-general-ambiente-ley-28611.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=74",
+        "format": "application/pdf",
+        "cover_date": "2013-04-26",
+        "text_cutoff_date": "2013-04-26",
+        "pdf_sha256": "d7da2af1845e02896bf025b1cd946a3f392003fb4808b52a3c34a0bc2a5f9ea5"
+      },
+      "sha256": "e0708c783a2d53cc9c1e08158d2229182008b4add7048594061e6beab9e4dbae",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 25 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-sistema-evaluacion-impacto-ambiental-ley-27446",
+      "title": "Ley del Sistema Nacional de Evaluación de Impacto Ambiental",
+      "instrument": "Ley N.° 27446",
+      "location": "ediciones/fundacionales/pe-ley-sistema-evaluacion-impacto-ambiental-ley-27446.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=89",
+        "format": "application/pdf",
+        "cover_date": "2024-05-03",
+        "text_cutoff_date": "2024-05-03",
+        "pdf_sha256": "0b26d9c9c92f9460e430fb43f77b158bb81fff6a8789590092372a4cee8c0299"
+      },
+      "sha256": "d1a5881e06cb53a35c2c52381ee9e78f9d9b47ad2b4cb3841cb847b44217ddc5",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 7 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-evaluacion-impacto-ambiental-ds-019-2009-minam",
+      "title": "Reglamento de la Ley 27446, Ley del Sistema Nacional de Evaluación de Impacto Ambiental",
+      "instrument": "Decreto Supremo N.° 019-2009-MINAM",
+      "location": "ediciones/fundacionales/pe-reglamento-evaluacion-impacto-ambiental-ds-019-2009-minam.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=89",
+        "format": "application/pdf",
+        "cover_date": "2024-05-03",
+        "text_cutoff_date": "2024-05-03",
+        "pdf_sha256": "0b26d9c9c92f9460e430fb43f77b158bb81fff6a8789590092372a4cee8c0299"
+      },
+      "sha256": "2a43af74799cab843a56d119840a28392d41ff56ddbed2acb3b0f842966b5640",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 7 24 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-organica-hidrocarburos-ley-26221",
+      "title": "Ley Orgánica de Hidrocarburos",
+      "instrument": "Ley N.° 26221",
+      "location": "ediciones/fundacionales/pe-ley-organica-hidrocarburos-ley-26221.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=81",
+        "format": "application/pdf",
+        "cover_date": "2000-12-07",
+        "text_cutoff_date": "2000-12-07",
+        "pdf_sha256": "2197b5fabbfc126443318b7dc67fb70ad80e6255824c7aa5a6e8c7800df24bb9"
+      },
+      "sha256": "0e092e31805ef823e41f29ce101998fa5beb1a87c8862a5416d28f6048dbaa7b",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 11 --sin-pie. Retains amendment notes."
     }
   ]
 }

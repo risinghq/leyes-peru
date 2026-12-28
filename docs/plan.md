@@ -30,8 +30,8 @@ python -m leyes check
 | 3. Four laws, procedure       | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure       | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                      | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
-| 5. National inventory         | Laws verified                                            | 71 of 157      | Open   |
-| 5. National inventory         | Laws with dated text                                     | 71 of 157      | Open   |
+| 5. National inventory         | Laws verified                                            | 74 of 157      | Open   |
+| 5. National inventory         | Laws with dated text                                     | 74 of 157      | Open   |
 | 5. First wave, text           | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text           | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure      | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
@@ -42,7 +42,7 @@ python -m leyes check
 | 5. Second wave, procedure     | Approvals with a tally, or a reason for the lack         | 163 of 163     | Closed |
 | 5. Third wave, Laboral        | Inventory rows verified                                  | 28 of 28       | Closed |
 | 5. Third wave, Administrativo | Inventory rows verified                                  | 18 of 18       | Closed |
-| 5. Third wave, Medio Ambiente | Inventory rows verified                                  | 6 of 11        | Open   |
+| 5. Third wave, Medio Ambiente | Inventory rows verified                                  | 9 of 11        | Open   |
 
 ## Milestone 1: text of the Constitution
 
@@ -514,10 +514,20 @@ The 18 rows are verified.
 
 ### Third wave: Medio Ambiente
 
-Six of the 11 rows are verified: single-use plastic, beaches, animal welfare,
-vehicle scrapping, renewable electricity and natural gas. The rest are the
-general environmental law (74), the environmental impact assessment system (89),
-hydrocarbons (81), water resources (80) and forestry (100010).
+Nine of the 11 rows are verified: single-use plastic, beaches, animal welfare,
+vehicle scrapping, renewable electricity, natural gas, the general environmental
+law, environmental impact assessment and hydrocarbons. The rest are water
+resources (80) and forestry (100010).
+
+- **Hydrocarbons.** The inventory names the consolidated text of D. S.
+  042-2005-EM. It only gathers Law 26221 and its changes, so the archive holds
+  the law with its own history.
+- **The regulation of environmental impact assessment.** El Peruano published
+  the decree without the regulation. The text is the one that the ministry sent
+  to SPIJ.
+- **The date of Law 29895.** SPIJ and Congress date it June 6, 2012. The scanned
+  gazette is dated July 6, 2012, so its change to the general environmental law
+  starts on July 7.
 
 ### Start clauses
 

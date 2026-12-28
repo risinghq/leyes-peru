@@ -2211,5 +2211,45 @@
     "publicacion": "1999-09-15",
     "captura": "2026-12-28",
     "sha256": "946fe7a168fae2df37cfdfdc6950654bba23a62cff85c674bb7728c68021fef3"
+  },
+  "H901891": {
+    "archivo": "fuentes/spij/H901891.txt",
+    "titulo": "Ley General del Ambiente",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H901891",
+    "oficial": true,
+    "publicacion": "2005-10-15",
+    "captura": "2026-12-28",
+    "sha256": "3af782d5ce444ebeb2371f9cfc5862fec3ab6cf5dbabf31692946ecf6c6cbe30"
+  },
+  "H806054": {
+    "archivo": "fuentes/spij/H806054.txt",
+    "titulo": "Ley del Sistema Nacional de Evaluación de Impacto Ambiental",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H806054",
+    "oficial": true,
+    "publicacion": "2001-04-23",
+    "captura": "2026-12-28",
+    "sha256": "0f03a8caa7b6759f3c04d752dac8f531220c911ed7df07421289eea7c8458a3d"
+  },
+  "H994582": {
+    "archivo": "fuentes/spij/H994582.txt",
+    "titulo": "Reglamento de la Ley 27446, Ley del Sistema Nacional de Evaluación de Impacto Ambiental",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H994582",
+    "oficial": true,
+    "publicacion": "2009-09-25",
+    "captura": "2026-12-28",
+    "sha256": "0146dfd73cb00572648d24cad86bec4b5adc5861c3ecf2c092d04b57a80c292c"
+  },
+  "H759990": {
+    "archivo": "fuentes/spij/H759990.txt",
+    "titulo": "Ley Orgánica de Hidrocarburos",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H759990",
+    "oficial": true,
+    "publicacion": "1993-08-20",
+    "captura": "2026-12-28",
+    "sha256": "e819f09b0d59a6012796a8e858abb07db5e7f6a60f6f559ef09954b73902cdf7"
   }
 }

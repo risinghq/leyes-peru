@@ -3291,5 +3291,96 @@
         "^DE(?:L)? (?:[A-ZÁÉÍÓÚ]+\\s+)+(?=Artículo)"
       ]
     }
+  },
+  "pe-ley-general-ambiente-ley-28611": {
+    "titulo": "Ley General del Ambiente",
+    "estado": "verificado",
+    "inventario": "74",
+    "desde": "2005-10-16",
+    "articulos": 154,
+    "capturas": [
+      {
+        "id": "H901891",
+        "inicio": "TÍTULO PRELIMINAR",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-general-ambiente-ley-28611",
+      "fecha": "2013-04-27",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+        "^POR TANTO:?$[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-ley-sistema-evaluacion-impacto-ambiental-ley-27446": {
+    "titulo": "Ley del Sistema Nacional de Evaluación de Impacto Ambiental",
+    "estado": "verificado",
+    "inventario": "89",
+    "desde": "2001-04-24",
+    "articulos": 18,
+    "capturas": [
+      {
+        "id": "H806054",
+        "inicio": "CAPÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su promulgación."
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-sistema-evaluacion-impacto-ambiental-ley-27446",
+      "fecha": "2024-05-04",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+        "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-reglamento-evaluacion-impacto-ambiental-ds-019-2009-minam": {
+    "titulo": "Reglamento de la Ley 27446, Ley del Sistema Nacional de Evaluación de Impacto Ambiental",
+    "estado": "verificado",
+    "inventario": "89",
+    "desde": "2009-09-26",
+    "articulos": 81,
+    "capturas": [
+      {
+        "id": "H994582",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-evaluacion-impacto-ambiental-ds-019-2009-minam",
+      "fecha": "2024-05-04",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+      ]
+    },
+    "aviso": "Según SPIJ, El Peruano publicó el decreto que aprueba el reglamento, pero no el reglamento. El texto es el que el Ministerio del Ambiente envió a SPIJ. Faltan los anexos."
+  },
+  "pe-ley-organica-hidrocarburos-ley-26221": {
+    "titulo": "Ley Orgánica de Hidrocarburos",
+    "estado": "verificado",
+    "inventario": "81",
+    "desde": "1993-11-18",
+    "articulos": 90,
+    "capturas": [
+      {
+        "id": "H759990",
+        "inicio": "TITULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al Presidente de la República para su promulgación."
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-organica-hidrocarburos-ley-26221",
+      "fecha": "2005-10-15",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+      ]
+    },
+    "aviso": "El Texto Único Ordenado del Decreto Supremo 042-2005-EM reúne esta ley y sus cambios sin alterar la numeración."
   }
 }
