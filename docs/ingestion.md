@@ -376,6 +376,9 @@ Some captures need one more key in `catalogo/instrumentos.json`:
 - `titulos_con_punto`: the capture prints the title of an article on the line
   above it and ends it with a period. `salvo` lists the lines that look like a
   title and are the end of the previous article.
+- `numeros_repetidos`: the publication gives two articles the same number. The
+  key lists the heading line of the second one, and its unit takes the suffix
+  `-repetido`.
 - `ocurrencia_fin`: in an entry of `capturas`, the closing line in `fin` appears
   more than once, and the number says which one ends the law.
 

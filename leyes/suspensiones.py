@@ -20,10 +20,11 @@ def avisos(clave, unidad, dia):
         if unidad not in periodo["unidades"] or not periodo["desde"] <= dia < periodo["hasta"]:
             continue
         alcance = periodo.get("partes", {}).get(unidad, "Artículo")
+        efecto, texto = ("sin vigencia", "vencido") if periodo.get("vencimiento") else ("en suspenso", "suspendido")
         cese = periodo["cese"]
         yield (
-            f'{alcance} en suspenso desde {periodo["desde"]} por {periodo["acto"]}: '
-            f'«{periodo["clausula"]}». Se muestra el texto suspendido. {periodo["fuente"]}'
+            f'{alcance} {efecto} desde {periodo["desde"]} por {periodo["acto"]}: '
+            f'«{periodo["clausula"]}». Se muestra el texto {texto}. {periodo["fuente"]}'
         )
         yield f'Rige así hasta {periodo["hasta"]}, por {cese["acto"]}: «{cese["clausula"]}». {cese["fuente"]}'
         if "nota" in periodo:

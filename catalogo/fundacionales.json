@@ -368,6 +368,166 @@
       },
       "sha256": "ec2093b9329f35179c21f619e313fe1e6b528ae2559c8d8dae0bb75defb08252",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 77 112. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-asignacion-familiar-ley-25129",
+      "title": "Ley de Asignación Familiar",
+      "instrument": "Ley N.° 25129",
+      "location": "ediciones/fundacionales/pe-ley-asignacion-familiar-ley-25129.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120018",
+        "format": "application/pdf",
+        "cover_date": "2023-03-01",
+        "text_cutoff_date": "2023-03-01",
+        "pdf_sha256": "a10bb0bfa295c775932b08285f3453d4089dbbf755fa509c2b19f0b76d6534dd"
+      },
+      "sha256": "5e8ed456d4e47729ca6bde82d62da7939a6055d87cc3d642efb5c6b7ebd7e37f",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 2. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-asignacion-familiar-ds-035-90-tr",
+      "title": "Reglamento de la Ley de Asignación Familiar",
+      "instrument": "Decreto Supremo N.° 035-90-TR",
+      "location": "ediciones/fundacionales/pe-reglamento-asignacion-familiar-ds-035-90-tr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120018",
+        "format": "application/pdf",
+        "cover_date": "2023-03-01",
+        "text_cutoff_date": "2023-03-01",
+        "pdf_sha256": "a10bb0bfa295c775932b08285f3453d4089dbbf755fa509c2b19f0b76d6534dd"
+      },
+      "sha256": "9d5ce2f5f1e06f6a72bda68b50b5558ced9d5d4c6c415ac6f49d57ca5a70d695",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 3. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-gratificaciones-ley-27735",
+      "title": "Ley que regula el otorgamiento de las gratificaciones por Fiestas Patrias y Navidad",
+      "instrument": "Ley N.° 27735",
+      "location": "ediciones/fundacionales/pe-ley-gratificaciones-ley-27735.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=60003",
+        "format": "application/pdf",
+        "cover_date": "2002-12-05",
+        "text_cutoff_date": "2002-12-05",
+        "pdf_sha256": "45be1ace147667555abf2337ce7036f65507536bc7bcb0b5bc2196d4d444ea24"
+      },
+      "sha256": "46456ba9007cc56a438ed57bf5a1943fd1376214bbf9d4a080c529185ffb2d9b",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 3. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-gratificaciones-ds-005-2002-tr",
+      "title": "Reglamento de la Ley que regula el otorgamiento de gratificaciones",
+      "instrument": "Decreto Supremo N.° 005-2002-TR",
+      "location": "ediciones/fundacionales/pe-reglamento-gratificaciones-ds-005-2002-tr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=60003",
+        "format": "application/pdf",
+        "cover_date": "2002-12-05",
+        "text_cutoff_date": "2002-12-05",
+        "pdf_sha256": "45be1ace147667555abf2337ce7036f65507536bc7bcb0b5bc2196d4d444ea24"
+      },
+      "sha256": "e043290b51d2116befbb28c4e8876dc320b7f90b84d5d0d361770ab008d276bd",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 4. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-participacion-utilidades-dl-892",
+      "title": "Ley de participación de los trabajadores en las utilidades de las empresas",
+      "instrument": "Decreto Legislativo N.° 892",
+      "location": "ediciones/fundacionales/pe-ley-participacion-utilidades-dl-892.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=39",
+        "format": "application/pdf",
+        "cover_date": "2018-08-19",
+        "text_cutoff_date": "2018-08-19",
+        "pdf_sha256": "d7277cd778499af57ecd0a54b61b94a4871246cfeb6583d9f734332becf4141e"
+      },
+      "sha256": "b1df80c146561be1c5092d6a97009e3e8865dfe60791d5af965bba20090514b7",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 3 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-participacion-utilidades-ds-009-98-tr",
+      "title": "Reglamento para la aplicación del derecho de los trabajadores a participar en las utilidades",
+      "instrument": "Decreto Supremo N.° 009-98-TR",
+      "location": "ediciones/fundacionales/pe-reglamento-participacion-utilidades-ds-009-98-tr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=39",
+        "format": "application/pdf",
+        "cover_date": "2018-08-19",
+        "text_cutoff_date": "2018-08-19",
+        "pdf_sha256": "d7277cd778499af57ecd0a54b61b94a4871246cfeb6583d9f734332becf4141e"
+      },
+      "sha256": "2ed62533b82c4d2a1c0626121574e36aa311a9316e66e6e1e7155adda9794bf0",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 5 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-descansos-remunerados-dl-713",
+      "title": "Ley de descansos remunerados de los trabajadores de la actividad privada",
+      "instrument": "Decreto Legislativo N.° 713",
+      "location": "ediciones/fundacionales/pe-ley-descansos-remunerados-dl-713.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=110007",
+        "format": "application/pdf",
+        "cover_date": "2023-07-08",
+        "text_cutoff_date": "2023-07-08",
+        "pdf_sha256": "3e31a0e316ca34d673355d02905ebc45faa8914cfb588a0aedb37d4a4b5bc322"
+      },
+      "sha256": "281e29e1e2bba668b12404018b775d2cdba066358d17c2aed0371a3b5c445196",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 4. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-descansos-remunerados-ds-012-92-tr",
+      "title": "Reglamento de la ley de descansos remunerados",
+      "instrument": "Decreto Supremo N.° 012-92-TR",
+      "location": "ediciones/fundacionales/pe-reglamento-descansos-remunerados-ds-012-92-tr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=110007",
+        "format": "application/pdf",
+        "cover_date": "2023-07-08",
+        "text_cutoff_date": "2023-07-08",
+        "pdf_sha256": "3e31a0e316ca34d673355d02905ebc45faa8914cfb588a0aedb37d4a4b5bc322"
+      },
+      "sha256": "44015d687891750903733da0fcbdbf4372b81f52a62f1c65c4f9d1b4794df578",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 6. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-jornada-trabajo-tuo-ds-007-2002-tr",
+      "title": "Texto Único Ordenado de la Ley de Jornada de Trabajo, Horario y Trabajo en Sobretiempo",
+      "instrument": "Decreto Supremo N.° 007-2002-TR",
+      "location": "ediciones/fundacionales/pe-ley-jornada-trabajo-tuo-ds-007-2002-tr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120048",
+        "format": "application/pdf",
+        "cover_date": "2002-08-09",
+        "text_cutoff_date": "2002-08-09",
+        "pdf_sha256": "bb541f1391ea8ca72a706f5149ec246f3fb08a4e46efe1be25b6ce96e8020886"
+      },
+      "sha256": "48c05425497f47c0ff1f6341b42ef42aac3b2d858eb0654395bd17d949b74c3d",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 4. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-jornada-trabajo-ds-008-2002-tr",
+      "title": "Reglamento del Texto Único Ordenado de la Ley de Jornada de Trabajo, Horario y Trabajo en Sobretiempo",
+      "instrument": "Decreto Supremo N.° 008-2002-TR",
+      "location": "ediciones/fundacionales/pe-reglamento-jornada-trabajo-ds-008-2002-tr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120048",
+        "format": "application/pdf",
+        "cover_date": "2002-08-09",
+        "text_cutoff_date": "2002-08-09",
+        "pdf_sha256": "bb541f1391ea8ca72a706f5149ec246f3fb08a4e46efe1be25b6ce96e8020886"
+      },
+      "sha256": "e085240d22d551df62dd2b8f9bb76d5381c29f78cbcc3b120f36688dc3be6d11",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 7. Retains amendment notes."
     }
   ]
 }

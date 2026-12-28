@@ -86,6 +86,10 @@ versions do not show it.
 that suspended it, the act that ended the suspension and both dates. A query for
 a day in that period shows the suspended text and prints a notice.
 
+The same file records a temporary article that expired before a later law
+extended it. `"vencimiento": true` marks that period, and the notice says that
+the article had no force.
+
 When an act starts by district, `territorio` names the places where the date
 applies and `resto` says what happens elsewhere. Queries print both.
 

@@ -88,7 +88,7 @@ ACLARACION_EN_NORMA = re.compile(r"\s*\(\*\)\s*NOTA SPIJ")
 ACLARACION_EN_ANOTACION = re.compile(rf"{ACLARACION_EN_NORMA.pattern},?")
 MARCADOR_DE_ENLACE = re.compile(r"\$\{MP_\d+_\d+\}\$")
 RECTIFICACION = re.compile(
-    r"\s*\(\*\)\s*(RECTIFICADO POR FE DE ERRATAS)\b(?:\s*[.:]?\s*(?=$|\(\*)|(?=\s*[\w,]))", re.IGNORECASE
+    r"\s*\((?:\*|\d)\)\s*(RECTIFICADO POR FE DE ERRATAS)\b(?:\s*[.:]?\s*(?=$|\((?:\*|\d))|(?=\s*[-\w,]))", re.IGNORECASE
 )
 
 PUBLICACION = re.compile(

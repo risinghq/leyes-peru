@@ -128,7 +128,7 @@ class Norma:
 
 
 class Lector:
-    def __init__(self, base, acto_base, vigencias, secciones=(), resoluciones=(), *, actos, edicion=False, incorporaciones=None, comienzos=None):
+    def __init__(self, base, acto_base, vigencias, secciones=(), resoluciones=(), *, actos, edicion=False, incorporaciones=None, comienzos=None, repetidos=()):
         self.base = base
         self.comienzos = comienzos or {}
         self.acto_base = acto_base
@@ -139,6 +139,7 @@ class Lector:
         self.resoluciones = {(r["unidad"], r["anotacion"]): r for r in resoluciones}
         self.incorporaciones = incorporaciones or {}
         self.incorporacion = None
+        self.repetidos = frozenset(repetidos)
 
         self.unidades = {}
         self.pendientes = []
@@ -156,6 +157,7 @@ class Lector:
 
         self.ruta = {}
         self.seccion = None
+        self.seccion_singular = False
         self.previa = None
         self.listando = False
         self.reabierta = False
@@ -271,7 +273,7 @@ class Lector:
         return self.actual is not None and self.actual.clase == "nivel" and not self.vivos()
 
     def leer_encabezado(self, numero, texto):
-        sin_marcas, _ = g.separar_marcas(texto)
+        sin_marcas, _ = g.separar_marcas(g.RECTIFICACION.sub("", texto))
         if sin_marcas in self.secciones and self.espera is None:
             self.volcar_previa()
             self.seccion = None
@@ -283,6 +285,7 @@ class Lector:
         if disposiciones and self.espera is None and not titula_un_nivel:
             self.volcar_previa()
             self.seccion = g.identificador(disposiciones[1]).replace("disposiciones-", "").replace("disposicion-", "")
+            self.seccion_singular = not g.identificador(disposiciones[1]).startswith("disposiciones-")
             self.ruta = {}
             self.actual = None
             return True
@@ -334,7 +337,7 @@ class Lector:
         self.agregar_resto(numero, texto, titulada.end())
 
     def abrir_disposicion_unica(self, numero):
-        """«DISPOSICIÓN COMPLEMENTARIA ÚNICA» es a la vez el título de la sección y el rótulo de su única unidad."""
+        """«DISPOSICIÓN FINAL» es a la vez el título de la sección y el rótulo de su única unidad cuando no la numera."""
         clave = self.seccion
         self.seccion = clave.removesuffix("-unica")
         self.abrir(clave, "disposicion", numero, "Única")
@@ -400,6 +403,8 @@ class Lector:
         sumilla = self.tomar_sumilla()
         inicio = g.ARTICULO.match(texto).end()
         clave = self.clave_articulo(articulo)
+        if numero in self.repetidos:
+            clave += "-repetido"
         mismo = self.actual is not None and self.actual.id == clave
         citado = g.APERTURA.match(texto) or g.APERTURA.match(sumilla)
         if mismo and self.espera is None and self.anuncio and citado and not self.citas:
@@ -589,7 +594,7 @@ class Lector:
         return comienzo, self.acto_base
 
     def agregar(self, numero, crudo, inicio=0):
-        if self.actual is None and self.seccion and self.seccion.endswith("-unica"):
+        if self.actual is None and self.seccion and self.seccion_singular:
             self.abrir_disposicion_unica(numero)
         if self.actual is None:
             return

@@ -619,5 +619,226 @@
       "fecha": "2026-06-25",
       "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)"]
     }
+  },  "pe-ley-asignacion-familiar-ley-25129": {
+    "titulo": "Ley de Asignación Familiar",
+    "estado": "verificado",
+    "inventario": "120018",
+    "desde": "1989-12-22",
+    "articulos": 3,
+    "capturas": [
+      {
+        "id": "H746148",
+        "inicio": "Artículo 1.-",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al Presidente de la República para su promulgación."
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-asignacion-familiar-ley-25129",
+      "fecha": "2023-03-02",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\.-)"
+      ]
+    }
+  },
+  "pe-reglamento-asignacion-familiar-ds-035-90-tr": {
+    "titulo": "Reglamento de la Ley de Asignación Familiar",
+    "estado": "verificado",
+    "inventario": "120018",
+    "desde": "1990-06-08",
+    "articulos": 12,
+    "capturas": [
+      {
+        "id": "H747716",
+        "inicio": "Artículo 1.-",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-asignacion-familiar-ds-035-90-tr",
+      "fecha": "2023-03-02",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\.-)"
+      ]
+    }
+  },
+  "pe-ley-gratificaciones-ley-27735": {
+    "titulo": "Ley que regula el otorgamiento de las gratificaciones por Fiestas Patrias y Navidad",
+    "estado": "verificado",
+    "inventario": "60003",
+    "desde": "2002-05-29",
+    "articulos": 10,
+    "capturas": [
+      {
+        "id": "H826385",
+        "inicio": "Artículo 1.-",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su promulgación."
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-gratificaciones-ley-27735",
+      "fecha": "2015-06-25",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\.-)",
+        "^DECRETO SUPREMO\\nNº 005-2002-TR[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-reglamento-gratificaciones-ds-005-2002-tr": {
+    "titulo": "Reglamento de la Ley que regula el otorgamiento de gratificaciones",
+    "estado": "verificado",
+    "inventario": "60003",
+    "desde": "2002-07-05",
+    "articulos": 6,
+    "capturas": [
+      {
+        "id": "H828327",
+        "inicio": "Artículo 1.-",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-gratificaciones-ds-005-2002-tr",
+      "fecha": "2015-06-25",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\.- Ámbito)"
+      ]
+    }
+  },
+  "pe-ley-participacion-utilidades-dl-892": {
+    "titulo": "Ley de participación de los trabajadores en las utilidades de las empresas",
+    "estado": "verificado",
+    "inventario": "39",
+    "desde": "1997-01-01",
+    "articulos": 11,
+    "capturas": [
+      {
+        "id": "H772779",
+        "inicio": "Artículo 1.-",
+        "ocurrencia": 1,
+        "fin": "POR TANTO"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-participacion-utilidades-dl-892",
+      "fecha": "2018-08-20",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\.-)",
+        "^REGLAMENTO PARA LAAPLICACIÓN DEL$[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-reglamento-participacion-utilidades-ds-009-98-tr": {
+    "titulo": "Reglamento para la aplicación del derecho de los trabajadores a participar en las utilidades",
+    "estado": "verificado",
+    "inventario": "39",
+    "desde": "1998-08-07",
+    "articulos": 18,
+    "capturas": [
+      {
+        "id": "H780531",
+        "inicio": "Artículo 1.-",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-participacion-utilidades-ds-009-98-tr",
+      "fecha": "2018-08-20",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\.- Cuando)"
+      ]
+    }
+  },
+  "pe-ley-descansos-remunerados-dl-713": {
+    "titulo": "Ley de descansos remunerados de los trabajadores de la actividad privada",
+    "estado": "verificado",
+    "inventario": "110007",
+    "desde": "1991-12-08",
+    "articulos": 23,
+    "capturas": [
+      {
+        "id": "H752413",
+        "inicio": "CAPITULO I",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno"
+      }
+    ],
+    "numeros_repetidos": ["H752413:67"],
+    "contraste": {
+      "compilacion": "pe-ley-descansos-remunerados-dl-713",
+      "fecha": "2023-07-09",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+      ]
+    }
+  },
+  "pe-reglamento-descansos-remunerados-ds-012-92-tr": {
+    "titulo": "Reglamento de la ley de descansos remunerados",
+    "estado": "verificado",
+    "inventario": "110007",
+    "desde": "1992-12-04",
+    "articulos": 24,
+    "capturas": [
+      {
+        "id": "H756953",
+        "inicio": "CAPITULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-descansos-remunerados-ds-012-92-tr",
+      "fecha": "2023-07-09",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+      ]
+    }
+  },
+  "pe-ley-jornada-trabajo-tuo-ds-007-2002-tr": {
+    "titulo": "Texto Único Ordenado de la Ley de Jornada de Trabajo, Horario y Trabajo en Sobretiempo",
+    "estado": "verificado",
+    "edicion": true,
+    "inventario": "120048",
+    "desde": "2002-07-05",
+    "articulos": 13,
+    "capturas": [
+      {
+        "id": "H828329",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-jornada-trabajo-tuo-ds-007-2002-tr",
+      "fecha": "2002-08-10",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+      ]
+    }
+  },
+  "pe-reglamento-jornada-trabajo-ds-008-2002-tr": {
+    "titulo": "Reglamento del Texto Único Ordenado de la Ley de Jornada de Trabajo, Horario y Trabajo en Sobretiempo",
+    "estado": "verificado",
+    "inventario": "120048",
+    "desde": "2002-07-05",
+    "articulos": 27,
+    "capturas": [
+      {
+        "id": "H828330",
+        "inicio": "Artículo 1.-",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-jornada-trabajo-ds-008-2002-tr",
+      "fecha": "2002-08-10",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\.-)"
+      ]
+    }
   }
 }

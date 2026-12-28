@@ -907,6 +907,25 @@ class CodigosTest(unittest.TestCase):
                 else:
                     self.assertNotIn("en suspenso", resultado.stderr)
 
+    def test_un_articulo_temporal_avisa_que_vencio_hasta_que_otra_ley_lo_prorroga(self):
+        for fecha, vencido in (("2010-12-31", False), ("2011-01-01", True), ("2011-06-20", False), ("2015-06-24", True)):
+            with self.subTest(fecha=fecha):
+                resultado = consulta("ver", "8-A", "--norma", "pe-ley-gratificaciones-ley-27735", "--fecha", fecha)
+
+                self.assertEqual(resultado.returncode, 0, resultado.stderr)
+                self.assertEqual("Artículo sin vigencia desde" in resultado.stderr, vencido)
+
+    def test_dos_articulos_con_el_mismo_numero_se_leen_por_separado(self):
+        descansos = ("--norma", "pe-ley-descansos-remunerados-dl-713")
+
+        self.assertIn("días feriados", consulta("ver", "5-repetido", *descansos).stdout)
+        self.assertNotIn("días feriados", consulta("ver", "5", *descansos).stdout)
+
+    def test_una_disposicion_final_sin_numero_es_una_unidad(self):
+        resultado = consulta("ver", "final", "--norma", "pe-reglamento-jornada-trabajo-ds-008-2002-tr")
+
+        self.assertIn("entrará en vigencia a partir del día siguiente", resultado.stdout)
+
     def test_un_parrafo_diferido_aparece_solo_desde_su_fecha(self):
         parrafo = "De conformidad con lo dispuesto por el artículo 90"
         elecciones = ("--norma", "pe-ley-organica-elecciones-ley-26859")
