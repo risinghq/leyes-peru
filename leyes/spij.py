@@ -128,7 +128,7 @@ class Norma:
 
 
 class Lector:
-    def __init__(self, base, acto_base, vigencias, secciones=(), resoluciones=(), *, actos, edicion=False, incorporaciones=None, comienzos=None, repetidos=(), cuadros=()):
+    def __init__(self, base, acto_base, vigencias, secciones=(), resoluciones=(), *, actos, edicion=False, incorporaciones=None, comienzos=None, repetidos=(), cuadros=(), citados=()):
         self.base = base
         self.comienzos = comienzos or {}
         self.acto_base = acto_base
@@ -141,6 +141,7 @@ class Lector:
         self.incorporacion = None
         self.repetidos = frozenset(repetidos)
         self.cuadros = frozenset(cuadros)
+        self.citados = frozenset(citados)
 
         self.unidades = {}
         self.pendientes = []
@@ -308,6 +309,8 @@ class Lector:
                 self.citas.pop()
             return True
 
+        if numero in self.citados:
+            return False
         articulo = g.numero_de_articulo(texto)
         if articulo:
             self.leer_articulo(numero, texto, articulo)
@@ -478,6 +481,7 @@ class Lector:
         return g.es_rotulo(texto, maximo=300 if self.actual.clase == "articulo" else 220)
 
     def clave_articulo(self, articulo):
+        articulo = articulo.translate(g.SIN_TILDE)
         if self.seccion:
             return f"{self.seccion}-articulo-{articulo}"
         if articulo.isalpha() and self.ruta.get("titulo") == "preliminar":

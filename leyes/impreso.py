@@ -72,7 +72,8 @@ def tramos_sin_cubrir(impreso, iguales, parecidos):
     corrido = Corrido(sin_aparato(impreso))
     cobertura = [SIN_CUBRIR] * len(corrido.palabras)
 
-    for pieza in set(iguales):
+    # Un artículo de otra ley que la norma cita conserva su rótulo, que `sin_aparato` ya quitó del impreso.
+    for pieza in {ROTULO.sub("", texto) for texto in iguales}:
         if len("".join(cotejo.palabras(pieza))) < LETRAS_DE_UNA_PIEZA:
             continue
         for lugares in corrido.lugares(pieza):

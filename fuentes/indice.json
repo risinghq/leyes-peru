@@ -1951,5 +1951,135 @@
     "publicacion": "2003-05-27",
     "captura": "2026-12-28",
     "sha256": "082fcbf11ade67d822bad6263e3fda1b3d10e0eb58620a7adac6429c65224700"
+  },
+  "H774472": {
+    "archivo": "fuentes/spij/H774472.txt",
+    "titulo": "Régimen de Gratuidad de las Publicaciones en el Diario Oficial El Peruano",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H774472",
+    "oficial": true,
+    "publicacion": "1997-04-19",
+    "captura": "2026-12-28",
+    "sha256": "c3b0e7d3388f2591fdc1680cd9f603f63d22534d573c857067af836f8b25328e"
+  },
+  "H777294": {
+    "archivo": "fuentes/spij/H777294.txt",
+    "titulo": "Ley Marco para la Producción y Sistematización Legislativa",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H777294",
+    "oficial": true,
+    "publicacion": "1997-12-10",
+    "captura": "2026-12-28",
+    "sha256": "6a50e3eaec7208f2c4669e4b3dda7fc6d0a077a11b909d376d348f083bc80c71"
+  },
+  "H1327260": {
+    "archivo": "fuentes/spij/H1327260.txt",
+    "titulo": "Reglamento de la Ley Marco para la Producción y Sistematización Legislativa",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1327260",
+    "oficial": true,
+    "publicacion": "2022-10-06",
+    "captura": "2026-12-28",
+    "sha256": "e91d778336efa0a7585afdb3d8c8f99219cda2aaa344816162349f2d37248a33"
+  },
+  "H785490": {
+    "archivo": "fuentes/spij/H785490.txt",
+    "titulo": "Disposiciones Referidas a la Numeración y Rectificación de Normas Legales",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H785490",
+    "oficial": true,
+    "publicacion": "1999-07-01",
+    "captura": "2026-12-28",
+    "sha256": "a4db9b34c6f885e06165189ca4a7b0c36a35fb47981ca578e3dc3feac48442ef"
+  },
+  "H950732": {
+    "archivo": "fuentes/spij/H950732.txt",
+    "titulo": "Ley que Establece la Publicación de Diversos Dispositivos Legales en el Portal del Estado Peruano y en Portales Institucionales",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H950732",
+    "oficial": true,
+    "publicacion": "2007-09-26",
+    "captura": "2026-12-28",
+    "sha256": "e4a2d8287da59047392945b1a318a2fcefed605809bdbe86440e3d71a5df6c74"
+  },
+  "H957718": {
+    "archivo": "fuentes/spij/H957718.txt",
+    "titulo": "Reglamento de la Ley que Establece la Publicación de Diversos Dispositivos Legales en Portales Institucionales",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H957718",
+    "oficial": true,
+    "publicacion": "2008-01-18",
+    "captura": "2026-12-28",
+    "sha256": "43d44c1b892b66ff766083ec07eafbb6222bb8a6a084613cf000aa8c21a80412"
+  },
+  "H1325478": {
+    "archivo": "fuentes/spij/H1325478.txt",
+    "titulo": "Ley que Regula la Numeración y Publicación de las Leyes, Resoluciones Legislativas y Resoluciones Legislativas del Congreso",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1325478",
+    "oficial": true,
+    "publicacion": "2022-09-22",
+    "captura": "2026-12-28",
+    "sha256": "b1259e1b4f238284de6c3e164f7fef10e6ae593caea4e1f363e0484b64c57663"
+  },
+  "H1357083": {
+    "archivo": "fuentes/spij/H1357083.txt",
+    "titulo": "Reglamento de la Ley que Regula la Numeración y Publicación de las Leyes",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1357083",
+    "oficial": true,
+    "publicacion": "2023-08-30",
+    "captura": "2026-12-28",
+    "sha256": "e4ef311acd6b1d6d16ac953a3909c4434d707995435b7319057f1fc9cfa8c6e3"
+  },
+  "elperuano-ds-009-2024-jus": {
+    "archivo": "fuentes/elperuano/ds-009-2024-jus.txt",
+    "titulo": "Decreto Supremo 009-2024-JUS. Reglamento sobre publicación y difusión de normas jurídicas",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2320348-7",
+    "oficial": true,
+    "publicacion": "2024-08-30",
+    "captura": "2026-12-28",
+    "sha256": "40af2d5bb238fc9585217c57b10bc244125259f99476b0635f342fdba6978443"
+  },
+  "elperuano-ds-019-2026-jus": {
+    "archivo": "fuentes/elperuano/ds-019-2026-jus.txt",
+    "titulo": "Decreto Supremo 019-2026-JUS. Reglamento de la Ley 32716, Registro Nacional de Precedentes",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2578189-1",
+    "oficial": true,
+    "publicacion": "2026-11-25",
+    "captura": "2026-12-28",
+    "sha256": "9a21acac3256de6205f0a75da1582a4c2699a074369a1a155b6868eef7cfc120"
+  },
+  "elperuano-ley-32677": {
+    "archivo": "fuentes/elperuano/ley-32677.txt",
+    "titulo": "Ley 32677. Publicación electrónica de los avisos de curso legal del Congreso",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2529207-1",
+    "oficial": true,
+    "publicacion": "2026-06-25",
+    "captura": "2026-12-28",
+    "sha256": "316926f614bf1eb44494e0e5918f11fe94a87da3fb7bd62f142a6e7212e3835a"
+  },
+  "elperuano-ra-378-2022-ce-pj": {
+    "archivo": "fuentes/elperuano/ra-378-2022-ce-pj.txt",
+    "titulo": "Resolución Administrativa 378-2022-CE-PJ. Plazo de publicación de las sentencias en casación",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2120380-6",
+    "oficial": true,
+    "publicacion": "2022-10-29",
+    "captura": "2026-12-28",
+    "sha256": "3e3fc130300a5f136f5c0ff300a15cef3e400ea723377f8d457dbe10627e01fa"
+  },
+  "elperuano-ra-276-2000-pj": {
+    "archivo": "fuentes/elperuano/ra-276-2000-pj.txt",
+    "titulo": "Resolución Administrativa 276-2000-SE-TP-CME-PJ, transcrita en la compilación de El Peruano del 25 de noviembre de 2026",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://diariooficial.elperuano.pe/normas/obtenerDocumento?idNorma=100012",
+    "oficial": true,
+    "publicacion": "2000-08-25",
+    "captura": "2026-12-28",
+    "sha256": "87f0fbe294413e5a98da51be6b482d6d10a2160865c2420730a6e1f65c7518e2"
   }
 }

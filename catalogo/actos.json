@@ -2248,5 +2248,58 @@
       "clausula": "La presente ley entra en vigencia el 1 de abril de 2022",
       "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31370-TXM.pdf"
     }
+  },
+  "decreto-supremo-058-2003-pcm": {
+    "titulo": "Decreto Supremo 058-2003-PCM. Añade las normas de los gobiernos regionales a las publicaciones gratuitas",
+    "norma": "pe-regimen-gratuidad-publicaciones-ds-018-97-pcm",
+    "publicacion": "2003-06-12",
+    "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H774472",
+    "clase": "modificación"
+  },
+  "decreto-supremo-009-2022-jus": {
+    "titulo": "Decreto Supremo 009-2022-JUS. Modifica el Reglamento de la Ley Marco para la Producción y Sistematización Legislativa",
+    "norma": "pe-reglamento-produccion-legislativa-ds-007-2022-jus",
+    "publicacion": "2022-12-16",
+    "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1327260",
+    "clase": "modificación"
+  },
+  "decreto-supremo-009-2024-jus": {
+    "titulo": "Decreto Supremo 009-2024-JUS. Reglamento sobre publicación y difusión de normas jurídicas",
+    "norma": "pe-reglamento-produccion-legislativa-ds-007-2022-jus",
+    "publicacion": "2024-08-30",
+    "captura": "elperuano-ds-009-2024-jus",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2320348-7",
+    "clase": "modificación"
+  },
+  "decreto-supremo-019-2026-jus": {
+    "titulo": "Decreto Supremo 019-2026-JUS. Reglamento de la Ley 32716, Registro Nacional de Precedentes",
+    "norma": "pe-reglamento-publicacion-normas-ds-009-2024-jus",
+    "publicacion": "2026-11-25",
+    "captura": "elperuano-ds-019-2026-jus",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2578189-1",
+    "clase": "modificación"
+  },
+  "resolucion-administrativa-378-2022-ce-pj": {
+    "titulo": "Resolución Administrativa 378-2022-CE-PJ. Plazo de publicación de las sentencias en casación",
+    "norma": "pe-normas-sentencias-casacion-ra-276-2000-pj",
+    "publicacion": "2022-10-29",
+    "captura": "elperuano-ra-378-2022-ce-pj",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2120380-6",
+    "clase": "modificación"
+  },
+  "ley-32120": {
+    "titulo": "Ley 32120. Dispone la publicación de los anexos de las normas legales en el diario oficial",
+    "norma": "pe-ley-numeracion-publicacion-leyes-ley-31577",
+    "publicacion": "2024-09-19",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32120-TXM.pdf",
+    "clase": "modificación"
+  },
+  "ley-32677": {
+    "titulo": "Ley 32677. Dispone la publicación electrónica de los avisos de curso legal del Congreso",
+    "norma": "pe-ley-numeracion-publicacion-leyes-ley-31577",
+    "publicacion": "2026-06-25",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2529207-1",
+    "clase": "modificación",
+    "captura": "elperuano-ley-32677"
   }
 }

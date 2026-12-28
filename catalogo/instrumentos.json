@@ -2712,5 +2712,258 @@
         "\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto y Alcance$)"
       ]
     }
+  },
+  "pe-regimen-gratuidad-publicaciones-ds-018-97-pcm": {
+    "titulo": "Régimen de Gratuidad de las Publicaciones en el Diario Oficial El Peruano",
+    "estado": "verificado",
+    "inventario": "100012",
+    "desde": "1997-04-20",
+    "articulos": 7,
+    "capturas": [
+      {
+        "id": "H774472",
+        "inicio": "Artículo 1.-",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno, en Lima, a los dieciocho días del mes de abril de mil novecientos noventa y siete."
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-regimen-gratuidad-publicaciones-ds-018-97-pcm",
+      "fecha": "2026-11-26",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\.-)",
+        "^Dado en la Casa de Gobierno[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-ley-marco-produccion-legislativa-ley-26889": {
+    "titulo": "Ley Marco para la Producción y Sistematización Legislativa",
+    "estado": "verificado",
+    "inventario": "100012",
+    "desde": "1997-12-11",
+    "articulos": 8,
+    "capturas": [
+      {
+        "id": "H777294",
+        "inicio": "Artículo 1.-",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su promulgación."
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-marco-produccion-legislativa-ley-26889",
+      "fecha": "2026-11-26",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\.-)",
+        "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-reglamento-produccion-legislativa-ds-007-2022-jus": {
+    "titulo": "Reglamento de la Ley Marco para la Producción y Sistematización Legislativa",
+    "estado": "verificado",
+    "inventario": "100012",
+    "desde": "2022-10-07",
+    "articulos": 52,
+    "capturas": [
+      {
+        "id": "H1327260",
+        "inicio": "TÍTULO PRELIMINAR",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-produccion-legislativa-ds-007-2022-jus",
+      "fecha": "2026-11-26",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+      ]
+    }
+  },
+  "pe-numeracion-rectificacion-normas-ds-025-99-pcm": {
+    "titulo": "Disposiciones Referidas a la Numeración y Rectificación de Normas Legales",
+    "estado": "verificado",
+    "inventario": "100012",
+    "desde": "1999-07-02",
+    "articulos": 4,
+    "capturas": [
+      {
+        "id": "H785490",
+        "inicio": "Artículo 1.-",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno, en Lima, a los veinticinco días del mes de junio de mil novecientos noventa y nueve."
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-numeracion-rectificacion-normas-ds-025-99-pcm",
+      "fecha": "2026-11-26",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\.-)",
+        "^Dado en la Casa de Gobierno[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-ley-publicacion-portales-ley-29091": {
+    "titulo": "Ley que Establece la Publicación de Diversos Dispositivos Legales en el Portal del Estado Peruano y en Portales Institucionales",
+    "estado": "verificado",
+    "inventario": "100012",
+    "desde": "2008-01-19",
+    "articulos": 7,
+    "citados": ["H950732:41"],
+    "capturas": [
+      {
+        "id": "H950732",
+        "inicio": "Artículo 1.-",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su promulgación."
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-publicacion-portales-ley-29091",
+      "fecha": "2026-11-26",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\.-)",
+        "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-reglamento-publicacion-portales-ds-004-2008-pcm": {
+    "titulo": "Reglamento de la Ley que Establece la Publicación de Diversos Dispositivos Legales en Portales Institucionales",
+    "estado": "verificado",
+    "inventario": "100012",
+    "desde": "2008-01-19",
+    "articulos": 9,
+    "capturas": [
+      {
+        "id": "H957718",
+        "inicio": "CAPÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-publicacion-portales-ds-004-2008-pcm",
+      "fecha": "2026-11-26",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+      ]
+    }
+  },
+  "pe-ley-numeracion-publicacion-leyes-ley-31577": {
+    "titulo": "Ley que Regula la Numeración y Publicación de las Leyes, Resoluciones Legislativas y Resoluciones Legislativas del Congreso",
+    "estado": "verificado",
+    "inventario": "100012",
+    "desde": "2022-09-23",
+    "articulos": 4,
+    "aviso": "La primera disposición complementaria final se llamaba «Única» hasta el 19 de setiembre de 2024. La Ley 32120, que agregó la segunda, le dio su nombre actual.",
+    "citados": ["H1325478:78", "H1325478:82"],
+    "capturas": [
+      {
+        "id": "H1325478",
+        "inicio": "Artículo 1. Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-numeracion-publicacion-leyes-ley-31577",
+      "fecha": "2026-11-26",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\. Objeto de la Ley$)",
+        "^POR TANTO:[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-reglamento-numeracion-publicacion-leyes-ds-007-2023-jus": {
+    "titulo": "Reglamento de la Ley que Regula la Numeración y Publicación de las Leyes",
+    "estado": "verificado",
+    "inventario": "100012",
+    "desde": "2023-08-31",
+    "articulos": 11,
+    "capturas": [
+      {
+        "id": "H1357083",
+        "inicio": "Artículo 1. Objeto",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-numeracion-publicacion-leyes-ds-007-2023-jus",
+      "fecha": "2026-11-26",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\. Objeto$)"
+      ]
+    }
+  },
+  "pe-ley-publicacion-normativa-municipal-ley-31649": {
+    "titulo": "Ley que Dispone la Publicación de Normativa Municipal en el Diario Oficial El Peruano Electrónico",
+    "estado": "verificado",
+    "inventario": "100012",
+    "desde": "2022-12-29",
+    "articulos": 0,
+    "citados": ["elperuano-ley-31649:15"],
+    "capturas": [
+      {
+        "id": "elperuano-ley-31649",
+        "inicio": "Artículo único. Modificación del Decreto Legislativo 1310",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-publicacion-normativa-municipal-ley-31649",
+      "fecha": "2026-11-26",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo único\\.)",
+        "^POR TANTO:[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-normas-sentencias-casacion-ra-276-2000-pj": {
+    "titulo": "Normas para la Publicación de la Separata de Sentencias en Casación en el Diario Oficial El Peruano",
+    "estado": "verificado",
+    "inventario": "100012",
+    "desde": "2000-09-01",
+    "articulos": 6,
+    "aviso": "El SPIJ no publica esta resolución. El texto viene de la compilación de El Peruano, y el artículo 3 original, de la resolución que lo modificó en 2022.",
+    "enmiendas": "catalogo/enmiendas-sentencias-casacion.json",
+    "capturas": [
+      {
+        "id": "elperuano-ra-276-2000-pj",
+        "inicio": "Artículo 1.- Aprobar el formato",
+        "ocurrencia": 1,
+        "fin": "Regístrese, comuníquese y publíquese."
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-normas-sentencias-casacion-ra-276-2000-pj",
+      "fecha": "2026-11-26",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\.-)",
+        "^Regístrese, comuníquese[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-reglamento-publicacion-normas-ds-009-2024-jus": {
+    "titulo": "Reglamento que Establece Disposiciones sobre Publicación y Difusión de Normas Jurídicas de Carácter General, Resoluciones y Proyectos Normativos",
+    "estado": "verificado",
+    "inventario": "100012",
+    "desde": "2024-08-31",
+    "articulos": 21,
+    "enmiendas": "catalogo/enmiendas-publicacion-normas.json",
+    "capturas": [
+      {
+        "id": "elperuano-ds-009-2024-jus",
+        "inicio": "Artículo 1.- Objeto",
+        "ocurrencia": 1,
+        "fin": "2320348-7"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-publicacion-normas-ds-009-2024-jus",
+      "fecha": "2026-11-26",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto$)"
+      ]
+    }
   }
 }

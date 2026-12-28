@@ -188,7 +188,8 @@ def limpiar_sumilla(linea, texto):
     rotulo = gramatica.ARTICULO.match(texto) or NUMERO_SUELTO.match(texto) or gramatica.DISPOSICION.match(texto)
     sumilla = texto[rotulo.end():] if rotulo else gramatica.separar_comillas(texto)[0]
     sumilla = sumilla.strip().rstrip(".")
-    if not gramatica.es_rotulo(sumilla, maximo=300):
+    # Tras el número del artículo, un paréntesis final es una sigla y no el cierre de un párrafo.
+    if not gramatica.es_rotulo(sumilla.removesuffix(")") if rotulo else sumilla, maximo=300):
         raise ValueError(f"la línea no es una sumilla: {linea}")
     return sumilla
 

@@ -114,7 +114,7 @@ RESOLUCION_SBS = re.compile(r"^resolucion-sbs-0*(\d+-\d{4})(?:-sbs)?$")
 # El Título Preliminar del Código Tributario llama «Norma I: …» a sus artículos.
 NORMA = re.compile(r"^\s*[\"“”«']?\s*Norma\s+[IVXL]+\s*:", re.IGNORECASE)
 ARTICULO = re.compile(
-    r"^\s*[\"“”«']?\s*(?:Art[íi]culo(?:\s+|(?=\d))|Norma\s+(?=[IVXL]+\s*:))(\d+(?:\s*-\s*[A-ZÑ]{1,2}(?![A-Za-záéíóúñ])(?:-\d{1,2}(?=\s*\.\s*-))?|\s*\.\s*-\s*[A-Z](?=\s*\.\s*-)|\s+[A-Z](?=\s*\.\s*-)|(?-i:[A-NP-Z])(?=\s*\.|\s+(?-i:[A-ZÁÉÍÓÚ])))?|[IVXL]+)(?:\s*[°º]|o\b)?"
+    r"^\s*[\"“”«']?\s*(?:Art[íi]culo(?:\s+|(?=\d))|Norma\s+(?=[IVXL]+\s*:))(\d+(?:\s*-\s*[A-ZÑ]{1,2}(?![A-Za-záéíóúñ])(?:-\d{1,2}(?=\s*\.\s*-))?|\s*\.\s*-\s*[A-Z](?=\s*\.\s*-)|\s+[A-Z](?=\s*\.\s*-)|(?-i:[A-NP-Z])(?=\s*\.|\s+(?-i:[A-ZÁÉÍÓÚ])))?|[IVXL]+|[úu]nico(?=\s*\.))(?:\s*[°º]|o\b)?"
     r"(?:\s*\(art[^)]{1,40}\))?\s*(?:\.\s*-|[.:]|-|–|(?=\s(?-i:[A-ZÁÉÍÓÚ])[^\s.;:]{1,}))\s*",
     re.IGNORECASE,
 )
@@ -309,6 +309,8 @@ def numero_de_articulo(texto):
     hallazgo = ARTICULO.match(texto)
     if hallazgo is None:
         return None
+    if hallazgo[1].lower() in ("único", "unico"):
+        return "único"
     numero = re.sub(r"[\s.]+", "", hallazgo[1]).upper()
     return re.sub(r"(?<=\d)(?=[A-ZÑ])", "-", numero)
 

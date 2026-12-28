@@ -1792,6 +1792,182 @@
       },
       "sha256": "de3b9695a8d13114015b4870d343d360a9affb0157044140642140e0a3673bfc",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 12 17. Retains amendment notes."
+    },
+    {
+      "id": "pe-regimen-gratuidad-publicaciones-ds-018-97-pcm",
+      "title": "Régimen de Gratuidad de las Publicaciones en el Diario Oficial El Peruano",
+      "instrument": "Decreto Supremo N.° 018-97-PCM",
+      "location": "ediciones/fundacionales/pe-regimen-gratuidad-publicaciones-ds-018-97-pcm.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100012",
+        "format": "application/pdf",
+        "cover_date": "2026-11-25",
+        "text_cutoff_date": "2026-11-25",
+        "pdf_sha256": "e0368ce3bf4bb829e75789c1bcbc815eb49ba4dd386d904993c54f53d1537854"
+      },
+      "sha256": "dfbc80b11fb733aefcd3864156e6b37a945437f3b5759fbb6e5f964d216321db",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 4. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-marco-produccion-legislativa-ley-26889",
+      "title": "Ley Marco para la Producción y Sistematización Legislativa",
+      "instrument": "Ley N.° 26889",
+      "location": "ediciones/fundacionales/pe-ley-marco-produccion-legislativa-ley-26889.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100012",
+        "format": "application/pdf",
+        "cover_date": "2026-11-25",
+        "text_cutoff_date": "2026-11-25",
+        "pdf_sha256": "e0368ce3bf4bb829e75789c1bcbc815eb49ba4dd386d904993c54f53d1537854"
+      },
+      "sha256": "496563603521195aa821217bed895fcffe282b7cab61a5d8955d4ba3e033fc97",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 6. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-produccion-legislativa-ds-007-2022-jus",
+      "title": "Reglamento de la Ley Marco para la Producción y Sistematización Legislativa",
+      "instrument": "Decreto Supremo N.° 007-2022-JUS",
+      "location": "ediciones/fundacionales/pe-reglamento-produccion-legislativa-ds-007-2022-jus.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100012",
+        "format": "application/pdf",
+        "cover_date": "2026-11-25",
+        "text_cutoff_date": "2026-11-25",
+        "pdf_sha256": "e0368ce3bf4bb829e75789c1bcbc815eb49ba4dd386d904993c54f53d1537854"
+      },
+      "sha256": "49469b150e80ff749748d27aa49802c5e53c5273d3225b57ce21fe150abeb4fe",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 8 18. Retains amendment notes."
+    },
+    {
+      "id": "pe-numeracion-rectificacion-normas-ds-025-99-pcm",
+      "title": "Disposiciones Referidas a la Numeración y Rectificación de Normas Legales",
+      "instrument": "Decreto Supremo N.° 025-99-PCM",
+      "location": "ediciones/fundacionales/pe-numeracion-rectificacion-normas-ds-025-99-pcm.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100012",
+        "format": "application/pdf",
+        "cover_date": "2026-11-25",
+        "text_cutoff_date": "2026-11-25",
+        "pdf_sha256": "e0368ce3bf4bb829e75789c1bcbc815eb49ba4dd386d904993c54f53d1537854"
+      },
+      "sha256": "ef2fcbe96cd82b8786a0d94ec5db006f716ac0c02b144ebf82286d3f2c1fea4c",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 19 19. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-publicacion-portales-ley-29091",
+      "title": "Ley que Establece la Publicación de Diversos Dispositivos Legales en el Portal del Estado Peruano y en Portales Institucionales",
+      "instrument": "Ley N.° 29091",
+      "location": "ediciones/fundacionales/pe-ley-publicacion-portales-ley-29091.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100012",
+        "format": "application/pdf",
+        "cover_date": "2026-11-25",
+        "text_cutoff_date": "2026-11-25",
+        "pdf_sha256": "e0368ce3bf4bb829e75789c1bcbc815eb49ba4dd386d904993c54f53d1537854"
+      },
+      "sha256": "4f5f9b370fbd4b056f62d1e5cee85a92bba88b076e5986c5f20446b8940b4574",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 20 21. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-publicacion-portales-ds-004-2008-pcm",
+      "title": "Reglamento de la Ley que Establece la Publicación de Diversos Dispositivos Legales en Portales Institucionales",
+      "instrument": "Decreto Supremo N.° 004-2008-PCM",
+      "location": "ediciones/fundacionales/pe-reglamento-publicacion-portales-ds-004-2008-pcm.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100012",
+        "format": "application/pdf",
+        "cover_date": "2026-11-25",
+        "text_cutoff_date": "2026-11-25",
+        "pdf_sha256": "e0368ce3bf4bb829e75789c1bcbc815eb49ba4dd386d904993c54f53d1537854"
+      },
+      "sha256": "91fb6f8b1006ed656f5fe287fc733545cf091fadf659e54cbb9734ad584dd1cb",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 21 24. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-numeracion-publicacion-leyes-ley-31577",
+      "title": "Ley que Regula la Numeración y Publicación de las Leyes, Resoluciones Legislativas y Resoluciones Legislativas del Congreso",
+      "instrument": "Ley N.° 31577",
+      "location": "ediciones/fundacionales/pe-ley-numeracion-publicacion-leyes-ley-31577.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100012",
+        "format": "application/pdf",
+        "cover_date": "2026-11-25",
+        "text_cutoff_date": "2026-11-25",
+        "pdf_sha256": "e0368ce3bf4bb829e75789c1bcbc815eb49ba4dd386d904993c54f53d1537854"
+      },
+      "sha256": "ec0071b07c423b92532b26ea844f08447d12952e84cd38463bc1b9a9e995b98c",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 25 26. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-numeracion-publicacion-leyes-ds-007-2023-jus",
+      "title": "Reglamento de la Ley que Regula la Numeración y Publicación de las Leyes",
+      "instrument": "Decreto Supremo N.° 007-2023-JUS",
+      "location": "ediciones/fundacionales/pe-reglamento-numeracion-publicacion-leyes-ds-007-2023-jus.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100012",
+        "format": "application/pdf",
+        "cover_date": "2026-11-25",
+        "text_cutoff_date": "2026-11-25",
+        "pdf_sha256": "e0368ce3bf4bb829e75789c1bcbc815eb49ba4dd386d904993c54f53d1537854"
+      },
+      "sha256": "5cbd5ca8f75d26f0f7e96ec785a626c6584c85924622b6a64f5028917b000c4e",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 26 28. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-publicacion-normativa-municipal-ley-31649",
+      "title": "Ley que Dispone la Publicación de Normativa Municipal en el Diario Oficial El Peruano Electrónico",
+      "instrument": "Ley N.° 31649",
+      "location": "ediciones/fundacionales/pe-ley-publicacion-normativa-municipal-ley-31649.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100012",
+        "format": "application/pdf",
+        "cover_date": "2026-11-25",
+        "text_cutoff_date": "2026-11-25",
+        "pdf_sha256": "e0368ce3bf4bb829e75789c1bcbc815eb49ba4dd386d904993c54f53d1537854"
+      },
+      "sha256": "0160398943406b02a4871d2437273d24d9de6256478b31aa443da38c0fcc95c3",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 29 29. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-publicacion-normas-ds-009-2024-jus",
+      "title": "Reglamento que Establece Disposiciones sobre Publicación y Difusión de Normas Jurídicas de Carácter General, Resoluciones y Proyectos Normativos",
+      "instrument": "Decreto Supremo N.° 009-2024-JUS",
+      "location": "ediciones/fundacionales/pe-reglamento-publicacion-normas-ds-009-2024-jus.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100012",
+        "format": "application/pdf",
+        "cover_date": "2026-11-25",
+        "text_cutoff_date": "2026-11-25",
+        "pdf_sha256": "e0368ce3bf4bb829e75789c1bcbc815eb49ba4dd386d904993c54f53d1537854"
+      },
+      "sha256": "bedca97fb8468eeed1e1a0b6aceb64066326ca1282dc24854a753be9ec5b02e7",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 30 36. Retains amendment notes."
+    },
+    {
+      "id": "pe-normas-sentencias-casacion-ra-276-2000-pj",
+      "title": "Normas para la Publicación de la Separata de Sentencias en Casación en el Diario Oficial El Peruano",
+      "instrument": "Resolución Administrativa N.° 276-2000-SE-TP-CME-PJ",
+      "location": "ediciones/fundacionales/pe-normas-sentencias-casacion-ra-276-2000-pj.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100012",
+        "format": "application/pdf",
+        "cover_date": "2026-11-25",
+        "text_cutoff_date": "2026-11-25",
+        "pdf_sha256": "e0368ce3bf4bb829e75789c1bcbc815eb49ba4dd386d904993c54f53d1537854"
+      },
+      "sha256": "e6b0a83a42638653525a4fd69897f9ea582d353b94fef5dc4f99031bc0cd1160",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 36 37. Retains amendment notes."
     }
   ]
 }

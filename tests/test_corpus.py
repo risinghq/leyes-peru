@@ -28,6 +28,15 @@ class CorpusTest(unittest.TestCase):
         self.assertIn("34-A, 39-A", detail.stdout)
         self.assertIn("confirma 31042", detail.stdout)
 
+    def test_el_articulo_citado_queda_en_el_articulo_que_lo_cita(self):
+        municipal = ("--norma", "pe-ley-publicacion-normativa-municipal-ley-31649")
+        citing = consulta("ver", "unico", *municipal, "--fecha", "2024-01-01")
+        quoted = consulta("ver", "9-A", *municipal, "--fecha", "2024-01-01")
+
+        self.assertEqual(citing.returncode, 0, citing.stderr)
+        self.assertIn("Artículo 9-A.- Publicación de normativa municipal", citing.stdout)
+        self.assertEqual(quoted.returncode, 1)
+
     def test_edicion_integra_incluye_el_texto_y_las_disposiciones(self):
         result = consulta("edicion", "2023-12-31")
 

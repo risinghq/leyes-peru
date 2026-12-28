@@ -9,7 +9,10 @@ PIE_MAS_ALTO = 700
 FIN_DE_PAGINA = 779
 ANCHO = 489
 CENTRO = range(225, 266)
-AVISOS = ("USO DEL SISTEMA", "¿DESEAS MANTENER A", "Publicidad web para", "Normas Legales NLA")
+AVISOS = (
+    "USO DEL SISTEMA", "¿DESEAS MANTENER A", "Publicidad web para", "Normas Legales NLA",
+    "• Información noticiosa", "Portal de Gestión",
+)
 
 
 def columna(pdf, pagina, inicio, ancho, alto=696):

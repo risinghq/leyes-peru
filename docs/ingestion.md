@@ -423,8 +423,14 @@ Some captures need one more key in `catalogo/instrumentos.json`:
   cell, or it lists requirements for several cases and some of them repeat. The
   key lists the heading line of each such unit. The check for a repeated
   paragraph skips it.
+- `citados`: the article quotes an article of another law, and the quoted
+  heading has the same form as the headings of this law. The key lists the line
+  of each quoted heading, which stays as text of the article that quotes it.
 - `ocurrencia_fin`: in an entry of `capturas`, the closing line in `fin` appears
   more than once, and the number says which one ends the law.
+
+The unit of an "Artículo único" is `unico`. A law whose only article is that one
+has `articulos: 0`.
 
 ## Amendments announced without their text
 
