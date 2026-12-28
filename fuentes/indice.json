@@ -570,6 +570,16 @@
     "captura": "2026-12-25",
     "sha256": "6c482ed9cfdb542050ce5e551ab9c8d7712a105160e9b32526f458dacce10937"
   },
+  "elperuano-ds-030-2019-pcm": {
+    "archivo": "fuentes/elperuano/ds-030-2019-pcm.txt",
+    "titulo": "Decreto Supremo 030-2019-PCM. Texto Único Ordenado de la Ley de Represión de Conductas Anticompetitivas, páginas 17 a 30 del boletín de Normas Legales",
+    "editor": "Diario Oficial El Peruano, publicado por el Congreso de la República",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Boletin_de_Normas_Legales/NL20190219.pdf",
+    "oficial": true,
+    "publicacion": "2019-02-19",
+    "captura": "2026-12-28",
+    "sha256": "4a71fdaf25fe2b6b52e131b492a4ad3e35db328a4a3370d3bc3a3a31cbebf724"
+  },
   "elperuano-decreto-legislativo-1605": {
     "archivo": "fuentes/elperuano/decreto-legislativo-1605.txt",
     "titulo": "Decreto Legislativo 1605. Investigación del delito e intervención de la Policía Nacional y del Ministerio Público",
@@ -1611,5 +1621,215 @@
     "publicacion": "2014-06-13",
     "captura": "2026-12-28",
     "sha256": "f060c3a5c8e977b3639ca826ae25b491b5b39dd8ba444ffa77cadfdf4a784b12"
+  },
+  "H819014": {
+    "archivo": "fuentes/spij/H819014.txt",
+    "titulo": "Ley que regula la autorización de viajes al exterior de servidores y funcionarios públicos",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H819014",
+    "oficial": true,
+    "publicacion": "2002-01-05",
+    "captura": "2026-12-28",
+    "sha256": "d4f836348e02f9d46d2318f8bc6738d7b8d3d8eacec63d94908567d3f4dd2f00"
+  },
+  "H826857": {
+    "archivo": "fuentes/spij/H826857.txt",
+    "titulo": "Normas reglamentarias sobre autorización de viajes al exterior de servidores y funcionarios públicos",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H826857",
+    "oficial": true,
+    "publicacion": "2002-06-06",
+    "captura": "2026-12-28",
+    "sha256": "61ebc69049f277f6e907dde277d8cdc4420a524b08dc2b4bd81be869b56895ec"
+  },
+  "H923448": {
+    "archivo": "fuentes/spij/H923448.txt",
+    "titulo": "Ley que regula la publicidad estatal",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H923448",
+    "oficial": true,
+    "publicacion": "2006-08-15",
+    "captura": "2026-12-28",
+    "sha256": "8ec0d8109a3a8cdfd1ecf17602685d069fc8e4181d8abf8d71a806520466ad49"
+  },
+  "H1350129": {
+    "archivo": "fuentes/spij/H1350129.txt",
+    "titulo": "Reglamento de los requisitos para la autorización de realización de publicidad estatal establecidos en la Ley 28874",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1350129",
+    "oficial": true,
+    "publicacion": "2023-05-23",
+    "captura": "2026-12-28",
+    "sha256": "46fdcb6e54877cc3d69ce8413b2931496fed088fc42b2ed77534ea6cb7dd8d3b"
+  },
+  "H1068058": {
+    "archivo": "fuentes/spij/H1068058.txt",
+    "titulo": "Ley del Contrato de Seguro",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1068058",
+    "oficial": true,
+    "publicacion": "2012-11-27",
+    "captura": "2026-12-28",
+    "sha256": "6351abfd0e1e77082d3ee1d6e994b9ced38f44231d4f9078f8ff2964175ae9b5"
+  },
+  "H1079455": {
+    "archivo": "fuentes/spij/H1079455.txt",
+    "titulo": "Reglamento del Pago de Primas de Pólizas de Seguro",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1079455",
+    "oficial": true,
+    "publicacion": "2013-05-26",
+    "captura": "2026-12-28",
+    "sha256": "0848721ebb8ef67fa76f71b87f57e263a4f24e59489087bf131ae0f5b4f12902"
+  },
+  "H1079459": {
+    "archivo": "fuentes/spij/H1079459.txt",
+    "titulo": "Reglamento para la Gestión y Pago de Siniestros",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1079459",
+    "oficial": true,
+    "publicacion": "2013-05-26",
+    "captura": "2026-12-28",
+    "sha256": "66b5a44d4126026027d3a366663f4470d2af0691b7e1c0270a646fb3da07f2af"
+  },
+  "H1154113": {
+    "archivo": "fuentes/spij/H1154113.txt",
+    "titulo": "Reglamento de Pólizas de Microseguros",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1154113",
+    "oficial": true,
+    "publicacion": "2016-05-24",
+    "captura": "2026-12-28",
+    "sha256": "187006fd97a93730b891e39ee52115c1d2e435963ee4fd8149360d740a36b916"
+  },
+  "H1176615": {
+    "archivo": "fuentes/spij/H1176615.txt",
+    "titulo": "Reglamento de Comercialización de Productos de Seguros",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1176615",
+    "oficial": true,
+    "publicacion": "2017-03-18",
+    "captura": "2026-12-28",
+    "sha256": "5b13cbc5981aa7692902bcc0ea47c25fd7d251cf71c02d3e1f295cdd7312ff62"
+  },
+  "H1243538": {
+    "archivo": "fuentes/spij/H1243538.txt",
+    "titulo": "Reglamento de Gestión de Conducta de Mercado del Sistema de Seguros",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1243538",
+    "oficial": true,
+    "publicacion": "2019-09-12",
+    "captura": "2026-12-28",
+    "sha256": "b1ce8ba2a0c574233670b07c32524d274c22fd6562f17900d12d26b2e412f32c"
+  },
+  "H1069864": {
+    "archivo": "fuentes/spij/H1069864.txt",
+    "titulo": "Ley General de la Persona con Discapacidad",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1069864",
+    "oficial": true,
+    "publicacion": "2012-12-24",
+    "captura": "2026-12-28",
+    "sha256": "d4c778deeedd39728b38576d9ca449403883f9af4a5c613e95ac16b73a241fac"
+  },
+  "H1099592": {
+    "archivo": "fuentes/spij/H1099592.txt",
+    "titulo": "Reglamento de la Ley General de la Persona con Discapacidad",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1099592",
+    "oficial": true,
+    "publicacion": "2014-04-08",
+    "captura": "2026-12-28",
+    "sha256": "3fdeb8f55925e52b8d366f66101bcb49c5da9c97d65b6bf9fcb6ee872e5b1382"
+  },
+  "H1124328": {
+    "archivo": "fuentes/spij/H1124328.txt",
+    "titulo": "Ley para prevenir y sancionar el acoso sexual en espacios públicos",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1124328",
+    "oficial": true,
+    "publicacion": "2015-03-26",
+    "captura": "2026-12-28",
+    "sha256": "c1d04d12679cbb1be0ae53c4f7cb544f63209e792b7725aeba3f368368c7ba9d"
+  },
+  "H867145": {
+    "archivo": "fuentes/spij/H867145.txt",
+    "titulo": "Ley General del Voluntariado",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H867145",
+    "oficial": true,
+    "publicacion": "2004-06-01",
+    "captura": "2026-12-28",
+    "sha256": "dc5558f171ab649f168d8e7486ebd338d4f0fbc650e21c1c214020dc93cd07cc"
+  },
+  "H1131514": {
+    "archivo": "fuentes/spij/H1131514.txt",
+    "titulo": "Reglamento de la Ley General del Voluntariado",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1131514",
+    "oficial": true,
+    "publicacion": "2015-07-02",
+    "captura": "2026-12-28",
+    "sha256": "0cfdf490ea6ae99aeea1f305e5047e288d604fe3acecb1dd5edede3d5ba27691"
+  },
+  "H918202": {
+    "archivo": "fuentes/spij/H918202.txt",
+    "titulo": "Ley General de Electrificación Rural",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H918202",
+    "oficial": true,
+    "publicacion": "2006-06-01",
+    "captura": "2026-12-28",
+    "sha256": "b960b22c5cbf034cf3601827bad0d101cd426c587a5677f4ef0973a2d1a028ef"
+  },
+  "H1262395": {
+    "archivo": "fuentes/spij/H1262395.txt",
+    "titulo": "Reglamento de la Ley General de Electrificación Rural",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1262395",
+    "oficial": true,
+    "publicacion": "2020-07-14",
+    "captura": "2026-12-28",
+    "sha256": "5e684527bfcbef04d9325639452aacbf5b1f77e3f0d8d1213211a60a75534f89"
+  },
+  "H1289640": {
+    "archivo": "fuentes/spij/H1289640.txt",
+    "titulo": "Ley Nacional del Cáncer",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1289640",
+    "oficial": true,
+    "publicacion": "2021-08-10",
+    "captura": "2026-12-28",
+    "sha256": "a03e93729cb8462c1b3c5d8dac8b43e5870dabe27a37c03d178631e2c913381c"
+  },
+  "H1308519": {
+    "archivo": "fuentes/spij/H1308519.txt",
+    "titulo": "Reglamento de la Ley Nacional del Cáncer",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1308519",
+    "oficial": true,
+    "publicacion": "2022-03-30",
+    "captura": "2026-12-28",
+    "sha256": "1a186655bb6082e99fdef91d83a3b36d9c5d756f19eddf69beffa295fd6ed79e"
+  },
+  "H1388506": {
+    "archivo": "fuentes/spij/H1388506.txt",
+    "titulo": "TUO de la Ley de Represión de Conductas Anticompetitivas, Decreto Supremo 111-2024-PCM",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1388506",
+    "oficial": true,
+    "publicacion": "2024-11-06",
+    "captura": "2026-12-28",
+    "sha256": "d8f7c1b720ebc7ab981dec86f0b86006470846308ef95c0df2f2c46ebb10f64a"
+  },
+  "H1228943": {
+    "archivo": "fuentes/spij/H1228943.txt",
+    "titulo": "TUO de la Ley de Represión de Conductas Anticompetitivas, Decreto Supremo 030-2019-PCM",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1228943",
+    "oficial": true,
+    "publicacion": "2019-02-19",
+    "captura": "2026-12-28",
+    "sha256": "a38e8662f524058df04f1fb5c7d6cfcb07b7633ab8890dc83262c7a2f0d75fb9"
   }
 }

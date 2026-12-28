@@ -1360,6 +1360,326 @@
       },
       "sha256": "f947eb25cf87621dbee7ff3edf09d23c03e88170d6d49e7ecf6ef8b185002947",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 97 126. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-viajes-exterior-ley-27619",
+      "title": "Ley que regula la autorización de viajes al exterior de servidores y funcionarios públicos",
+      "instrument": "Ley N.° 27619",
+      "location": "ediciones/fundacionales/pe-ley-viajes-exterior-ley-27619.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90017",
+        "format": "application/pdf",
+        "cover_date": "2013-05-19",
+        "text_cutoff_date": "2013-05-19",
+        "pdf_sha256": "63e05508160bc2b9f121facaff0587b4eb4e61f34042c4940f366ec236365f27"
+      },
+      "sha256": "c117a09129032324ece6e195faa92a079b66090bd2b8bfec046dc851917d8e08",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 3. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-viajes-exterior-ds-047-2002-pcm",
+      "title": "Normas reglamentarias sobre autorización de viajes al exterior de servidores y funcionarios públicos",
+      "instrument": "Decreto Supremo N.° 047-2002-PCM",
+      "location": "ediciones/fundacionales/pe-reglamento-viajes-exterior-ds-047-2002-pcm.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90017",
+        "format": "application/pdf",
+        "cover_date": "2013-05-19",
+        "text_cutoff_date": "2013-05-19",
+        "pdf_sha256": "63e05508160bc2b9f121facaff0587b4eb4e61f34042c4940f366ec236365f27"
+      },
+      "sha256": "cf200b82ed789894de712247c994d5de0cf88667d57425f1bbc07f28aa2eb823",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 5. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-publicidad-estatal-ley-28874",
+      "title": "Ley que regula la publicidad estatal",
+      "instrument": "Ley N.° 28874",
+      "location": "ediciones/fundacionales/pe-ley-publicidad-estatal-ley-28874.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120034",
+        "format": "application/pdf",
+        "cover_date": "2023-05-23",
+        "text_cutoff_date": "2023-05-23",
+        "pdf_sha256": "084171ad9f5dd203d03bdef8352de634d3ff74452a4f15db9c746e2151e9fd88"
+      },
+      "sha256": "e91a770c833942e26ad303b90766f79b59cffb4faf97eac06643a0d29f82fe0a",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 4. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-publicidad-estatal-ds-064-2023-pcm",
+      "title": "Reglamento de los requisitos para la autorización de realización de publicidad estatal establecidos en la Ley 28874",
+      "instrument": "Decreto Supremo N.° 064-2023-PCM",
+      "location": "ediciones/fundacionales/pe-reglamento-publicidad-estatal-ds-064-2023-pcm.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120034",
+        "format": "application/pdf",
+        "cover_date": "2023-05-23",
+        "text_cutoff_date": "2023-05-23",
+        "pdf_sha256": "084171ad9f5dd203d03bdef8352de634d3ff74452a4f15db9c746e2151e9fd88"
+      },
+      "sha256": "97f83f7dda8ac3b532e9733eb917cdd833627704711c224918cd52eaf12affee",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 8. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-contrato-seguro-ley-29946",
+      "title": "Ley del Contrato de Seguro",
+      "instrument": "Ley N.° 29946",
+      "location": "ediciones/fundacionales/pe-ley-contrato-seguro-ley-29946.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90010",
+        "format": "application/pdf",
+        "cover_date": "2024-07-04",
+        "text_cutoff_date": "2024-07-04",
+        "pdf_sha256": "e9b8c36fb0b7c1ca62404f50ee05834430038a8694c0ceccd554423f39bec2ff"
+      },
+      "sha256": "8da1b6a5a608fe6882397483b45d7a7cf1c8c130a93a14e28e1a720cc9c931b6",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 20. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-pago-primas-seguro-sbs-3198-2013",
+      "title": "Reglamento del Pago de Primas de Pólizas de Seguro",
+      "instrument": "Resolución SBS N.° 3198-2013",
+      "location": "ediciones/fundacionales/pe-reglamento-pago-primas-seguro-sbs-3198-2013.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90010",
+        "format": "application/pdf",
+        "cover_date": "2024-07-04",
+        "text_cutoff_date": "2024-07-04",
+        "pdf_sha256": "e9b8c36fb0b7c1ca62404f50ee05834430038a8694c0ceccd554423f39bec2ff"
+      },
+      "sha256": "73fd675a4ede96a7a698651e4d2e03525a2c3b17a95fe330b1cc05bb740f6827",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 20 24. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-siniestros-seguro-sbs-3202-2013",
+      "title": "Reglamento para la Gestión y Pago de Siniestros",
+      "instrument": "Resolución SBS N.° 3202-2013",
+      "location": "ediciones/fundacionales/pe-reglamento-siniestros-seguro-sbs-3202-2013.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90010",
+        "format": "application/pdf",
+        "cover_date": "2024-07-04",
+        "text_cutoff_date": "2024-07-04",
+        "pdf_sha256": "e9b8c36fb0b7c1ca62404f50ee05834430038a8694c0ceccd554423f39bec2ff"
+      },
+      "sha256": "6a6d88f593770d1a9101f5b963e96dfba308b3944dd5718daeaee7ba9c77fc4f",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 24 31. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-microseguros-sbs-2829-2016",
+      "title": "Reglamento de Pólizas de Microseguros",
+      "instrument": "Resolución SBS N.° 2829-2016",
+      "location": "ediciones/fundacionales/pe-reglamento-microseguros-sbs-2829-2016.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90010",
+        "format": "application/pdf",
+        "cover_date": "2024-07-04",
+        "text_cutoff_date": "2024-07-04",
+        "pdf_sha256": "e9b8c36fb0b7c1ca62404f50ee05834430038a8694c0ceccd554423f39bec2ff"
+      },
+      "sha256": "8ee6bddf6c3756ca16a52152d67a26029525e10c8dbf1aaa720c9e3fb40d29db",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 31 40. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-comercializacion-seguros-sbs-1121-2017",
+      "title": "Reglamento de Comercialización de Productos de Seguros",
+      "instrument": "Resolución SBS N.° 1121-2017",
+      "location": "ediciones/fundacionales/pe-reglamento-comercializacion-seguros-sbs-1121-2017.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90010",
+        "format": "application/pdf",
+        "cover_date": "2024-07-04",
+        "text_cutoff_date": "2024-07-04",
+        "pdf_sha256": "e9b8c36fb0b7c1ca62404f50ee05834430038a8694c0ceccd554423f39bec2ff"
+      },
+      "sha256": "3e25d4bb7eccc81f54045c80770d67f3bb53505ba6d3d1d4d7fea8f3fdd458d7",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 40 51. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-conducta-mercado-seguros-sbs-4143-2019",
+      "title": "Reglamento de Gestión de Conducta de Mercado del Sistema de Seguros",
+      "instrument": "Resolución SBS N.° 4143-2019",
+      "location": "ediciones/fundacionales/pe-reglamento-conducta-mercado-seguros-sbs-4143-2019.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90010",
+        "format": "application/pdf",
+        "cover_date": "2024-07-04",
+        "text_cutoff_date": "2024-07-04",
+        "pdf_sha256": "e9b8c36fb0b7c1ca62404f50ee05834430038a8694c0ceccd554423f39bec2ff"
+      },
+      "sha256": "8238ef3ec7ab22559895253417429ecbea79d0a50dbe44a8707ebefe49539fb1",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 54 71. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-persona-discapacidad-ley-29973",
+      "title": "Ley General de la Persona con Discapacidad",
+      "instrument": "Ley N.° 29973",
+      "location": "ediciones/fundacionales/pe-ley-persona-discapacidad-ley-29973.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90011",
+        "format": "application/pdf",
+        "cover_date": "2026-07-10",
+        "text_cutoff_date": "2026-07-10",
+        "pdf_sha256": "c1ea69b757482b0ef1646ab0ed44ee1d4b04938a31eeb81e2ffcfa56b18ab537"
+      },
+      "sha256": "e6690beb209310778db2dfdb85a265c3b5ffb9d28f6ae0dbdbb7928dc1aa8fde",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 25. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-persona-discapacidad-ds-002-2014-mimp",
+      "title": "Reglamento de la Ley General de la Persona con Discapacidad",
+      "instrument": "Decreto Supremo N.° 002-2014-MIMP",
+      "location": "ediciones/fundacionales/pe-reglamento-persona-discapacidad-ds-002-2014-mimp.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90011",
+        "format": "application/pdf",
+        "cover_date": "2026-07-10",
+        "text_cutoff_date": "2026-07-10",
+        "pdf_sha256": "c1ea69b757482b0ef1646ab0ed44ee1d4b04938a31eeb81e2ffcfa56b18ab537"
+      },
+      "sha256": "2e081f73f5d1ddc087b209489ade7c9b36ad535c6e11a5c34806d79c005a1797",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 25 57. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-acoso-sexual-espacios-publicos-ley-30314",
+      "title": "Ley para prevenir y sancionar el acoso sexual en espacios públicos",
+      "instrument": "Ley N.° 30314",
+      "location": "ediciones/fundacionales/pe-ley-acoso-sexual-espacios-publicos-ley-30314.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120032",
+        "format": "application/pdf",
+        "cover_date": "2015-03-26",
+        "text_cutoff_date": "2015-03-26",
+        "pdf_sha256": "4b564a4f28432f115e3aee3940cbe0cd4a62df98bda307a35ac3b13441304c20"
+      },
+      "sha256": "034ddce7a5b2072d1fd9a5d6f573bfb330f51a8f91003a9976d518f13230b38b",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 4. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-voluntariado-ley-28238",
+      "title": "Ley General del Voluntariado",
+      "instrument": "Ley N.° 28238",
+      "location": "ediciones/fundacionales/pe-ley-voluntariado-ley-28238.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=60002",
+        "format": "application/pdf",
+        "cover_date": "2026-05-13",
+        "text_cutoff_date": "2026-05-13",
+        "pdf_sha256": "69999ef4aa7183924cd0b6e24c422bb8f0a7287f6f1d6abdce438bdf4dc64e63"
+      },
+      "sha256": "5309fd993d186361c077f0bceceb466c9f27c2221e7524d32985816c3d990f3c",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 6. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-voluntariado-ds-003-2015-mimp",
+      "title": "Reglamento de la Ley General del Voluntariado",
+      "instrument": "Decreto Supremo N.° 003-2015-MIMP",
+      "location": "ediciones/fundacionales/pe-reglamento-voluntariado-ds-003-2015-mimp.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=60002",
+        "format": "application/pdf",
+        "cover_date": "2026-05-13",
+        "text_cutoff_date": "2026-05-13",
+        "pdf_sha256": "69999ef4aa7183924cd0b6e24c422bb8f0a7287f6f1d6abdce438bdf4dc64e63"
+      },
+      "sha256": "cdffed2e9121bf680ad256d4d5cb60d850aa83d7c9a31b5119701e6794292897",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 6 13. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-electrificacion-rural-ley-28749",
+      "title": "Ley General de Electrificación Rural",
+      "instrument": "Ley N.° 28749",
+      "location": "ediciones/fundacionales/pe-ley-electrificacion-rural-ley-28749.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90015",
+        "format": "application/pdf",
+        "cover_date": "2026-04-25",
+        "text_cutoff_date": "2026-04-25",
+        "pdf_sha256": "6d7badf1b69460825eeb4331462dab38eec5805868bcccc41a96be7f10ccb2fc"
+      },
+      "sha256": "6d477ca13b97d4f2fb9f07be07d81f2d284cd5b8aa4a3b7d48227ff84c199f89",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 7. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-electrificacion-rural-ds-018-2020-em",
+      "title": "Reglamento de la Ley General de Electrificación Rural",
+      "instrument": "Decreto Supremo N.° 018-2020-EM",
+      "location": "ediciones/fundacionales/pe-reglamento-electrificacion-rural-ds-018-2020-em.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90015",
+        "format": "application/pdf",
+        "cover_date": "2026-04-25",
+        "text_cutoff_date": "2026-04-25",
+        "pdf_sha256": "6d7badf1b69460825eeb4331462dab38eec5805868bcccc41a96be7f10ccb2fc"
+      },
+      "sha256": "d68e1bab5045b41d13be86be962acc902b4537f7cf8d0cc5b928e65e343da00a",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 10 33. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-cancer-ley-31336",
+      "title": "Ley Nacional del Cáncer",
+      "instrument": "Ley N.° 31336",
+      "location": "ediciones/fundacionales/pe-ley-cancer-ley-31336.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120029",
+        "format": "application/pdf",
+        "cover_date": "2024-10-17",
+        "text_cutoff_date": "2024-10-17",
+        "pdf_sha256": "d1001da42156b0e9b28c1c2c3eb6141a6b7b30ec066b7f0677ac8301e94769d7"
+      },
+      "sha256": "7d8c4e6c3dd6a0327b1767b970a94cf501158f0e54cc6ef5a15c8c8d5f97af13",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 4. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-cancer-ds-004-2022-sa",
+      "title": "Reglamento de la Ley Nacional del Cáncer",
+      "instrument": "Decreto Supremo N.° 004-2022-SA",
+      "location": "ediciones/fundacionales/pe-reglamento-cancer-ds-004-2022-sa.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120029",
+        "format": "application/pdf",
+        "cover_date": "2024-10-17",
+        "text_cutoff_date": "2024-10-17",
+        "pdf_sha256": "d1001da42156b0e9b28c1c2c3eb6141a6b7b30ec066b7f0677ac8301e94769d7"
+      },
+      "sha256": "3c9873ff4f61e23375681d438941026f77bf561c2d25013274d08db8e49db4ba",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 6 22. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-libre-competencia-tuo-2024",
+      "title": "TUO de la Ley de Represión de Conductas Anticompetitivas, Decreto Supremo 111-2024-PCM",
+      "instrument": "Decreto Supremo N.° 111-2024-PCM",
+      "location": "ediciones/fundacionales/pe-ley-libre-competencia-tuo-2024.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90016",
+        "format": "application/pdf",
+        "cover_date": "2026-02-12",
+        "text_cutoff_date": "2026-02-12",
+        "pdf_sha256": "09388febd2ef7b7b34f10d21184776fd1abb38aeb77ae05e291533ac0225209d"
+      },
+      "sha256": "35eecc2d16ac62299cba76195a1ee9e6d18addd2e3cb6fad9558598c21bdc7b4",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 21. Retains amendment notes."
     }
   ]
 }
