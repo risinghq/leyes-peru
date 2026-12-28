@@ -30,8 +30,8 @@ python -m leyes check
 | 3. Four laws, procedure       | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure       | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                      | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
-| 5. National inventory         | Laws verified                                            | 87 of 157      | Open   |
-| 5. National inventory         | Laws with dated text                                     | 87 of 157      | Open   |
+| 5. National inventory         | Laws verified                                            | 90 of 157      | Open   |
+| 5. National inventory         | Laws with dated text                                     | 90 of 157      | Open   |
 | 5. First wave, text           | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text           | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure      | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
@@ -45,6 +45,7 @@ python -m leyes check
 | 5. Third wave, Medio Ambiente | Inventory rows verified                                  | 11 of 11       | Closed |
 | 5. Third wave, Familia        | Inventory rows verified                                  | 6 of 6         | Closed |
 | 5. Third wave, Penal          | Inventory rows verified                                  | 5 of 5         | Closed |
+| 5. Third wave, Tributario     | Inventory rows verified                                  | 3 of 5         | Open   |
 
 ## Milestone 1: text of the Constitution
 
@@ -571,6 +572,20 @@ tax crimes and computer crimes.
   from November 13, 2023, and the reference edition still prints it.
 - **Sexual harassment.** Law 29430 added a disposition First-A. The archive
   keeps it apart from the First.
+
+### Third wave: Tributario
+
+Three of the 5 rows are verified: municipal taxes, the early recovery of sales
+tax and the fight against tax evasion. Payment receipts and the banking law are
+pending.
+
+- **Municipal taxes.** Law 29363 changes the property tax, which is annual. The
+  archive starts it on January 1, 2010, because article 74 of the Constitution
+  delays such changes to the next year.
+- **Annexes.** The archive leaves out the annexes of D. S. 084-2007-EF and the
+  appendix of D. S. 150-2007-EF, and both texts say so.
+- **The second vote on Law 28976.** The transcript says 12 abstentions and the
+  sheet says 5. The archive uses the sheet.
 
 ### Start clauses
 

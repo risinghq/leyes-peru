@@ -2656,6 +2656,70 @@
       },
       "sha256": "32dd8e209dbbad9ca6e3a31c6f81154d5cbbc1b3602deabb56676c9a7001b341",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 4. Retains amendment notes."
+    },
+    {
+      "id": "pe-tuo-ley-tributacion-municipal-ds-156-2004-ef",
+      "title": "Texto Único Ordenado de la Ley de Tributación Municipal",
+      "instrument": "Decreto Supremo N.° 156-2004-EF",
+      "location": "ediciones/fundacionales/pe-tuo-ley-tributacion-municipal-ds-156-2004-ef.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=29",
+        "format": "application/pdf",
+        "cover_date": "2026-07-04",
+        "text_cutoff_date": "2026-07-04",
+        "pdf_sha256": "2dc0d0d13e09be304cd342c50da2e2ce6991fcede17ffd526f48f52f3e294862"
+      },
+      "sha256": "86447cbb9482f5e6fff7a726d0f70fcc60135cb31f5daa2cf62015ed9c6657b6",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 14 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-regimen-recuperacion-anticipada-igv-dleg-973",
+      "title": "Decreto Legislativo que establece el Régimen Especial de Recuperación Anticipada del Impuesto General a las Ventas",
+      "instrument": "Decreto Legislativo N.° 973",
+      "location": "ediciones/fundacionales/pe-regimen-recuperacion-anticipada-igv-dleg-973.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90006",
+        "format": "application/pdf",
+        "cover_date": "2022-03-19",
+        "text_cutoff_date": "2022-03-19",
+        "pdf_sha256": "859cd92d8a97dd50feee75a77c3cd46ebdbea3aed9890a49be378918cbaba307"
+      },
+      "sha256": "6c045989d986d3def3546e03c5613be0075a24c76438e6f4df906fe9015d5a06",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 6. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-recuperacion-anticipada-igv-ds-084-2007-ef",
+      "title": "Reglamento del Decreto Legislativo 973, que establece el Régimen Especial de Recuperación Anticipada del Impuesto General a las Ventas",
+      "instrument": "Decreto Supremo N.° 084-2007-EF",
+      "location": "ediciones/fundacionales/pe-reglamento-recuperacion-anticipada-igv-ds-084-2007-ef.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90006",
+        "format": "application/pdf",
+        "cover_date": "2022-03-19",
+        "text_cutoff_date": "2022-03-19",
+        "pdf_sha256": "859cd92d8a97dd50feee75a77c3cd46ebdbea3aed9890a49be378918cbaba307"
+      },
+      "sha256": "f0284172269f79f59d98838621bd7820015558d9360703b7e7c3a4a592c4c6b7",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 7 14. Retains amendment notes."
+    },
+    {
+      "id": "pe-tuo-ley-lucha-evasion-ds-150-2007-ef",
+      "title": "Texto Único Ordenado de la Ley para la Lucha contra la Evasión y para la Formalización de la Economía",
+      "instrument": "Decreto Supremo N.° 150-2007-EF",
+      "location": "ediciones/fundacionales/pe-tuo-ley-lucha-evasion-ds-150-2007-ef.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90020",
+        "format": "application/pdf",
+        "cover_date": "2022-03-19",
+        "text_cutoff_date": "2022-03-19",
+        "pdf_sha256": "bfe688de74dc7a88c128a51efb1162749476160539b03c64abd75bf0ec47ac1b"
+      },
+      "sha256": "5fe296ad7f0617766a66bd95ae511168afbf46f5d23e610e10e5c30a041f6293",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 12. Retains amendment notes."
     }
   ]
 }

@@ -2571,5 +2571,45 @@
     "publicacion": "2013-10-22",
     "captura": "2026-12-28",
     "sha256": "a0f028a1cda66a86cd080a14ca0a89177da90ba68c823eb56918168b36ea98f6"
+  },
+  "H878702": {
+    "archivo": "fuentes/spij/H878702.txt",
+    "titulo": "Texto Único Ordenado de la Ley de Tributación Municipal",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H878702",
+    "oficial": true,
+    "publicacion": "2004-11-15",
+    "captura": "2026-12-28",
+    "sha256": "a04e7e812a44a6a1aecf102f31b15567db0dba7cbc2cb494b980afeb8ac5a68d"
+  },
+  "H939151": {
+    "archivo": "fuentes/spij/H939151.txt",
+    "titulo": "Decreto Legislativo que establece el Régimen Especial de Recuperación Anticipada del Impuesto General a las Ventas",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H939151",
+    "oficial": true,
+    "publicacion": "2007-03-10",
+    "captura": "2026-12-28",
+    "sha256": "c5751899c269b5caebaca440e825db2d9a70388df2893fd03cbf44fd589c0cb1"
+  },
+  "H945375": {
+    "archivo": "fuentes/spij/H945375.txt",
+    "titulo": "Reglamento del Decreto Legislativo 973, que establece el Régimen Especial de Recuperación Anticipada del Impuesto General a las Ventas",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H945375",
+    "oficial": true,
+    "publicacion": "2007-06-29",
+    "captura": "2026-12-28",
+    "sha256": "dadc932d99286b9b155f26eeef5d0acc5524d4d6c646aa723aa4bad566c5f957"
+  },
+  "H950605": {
+    "archivo": "fuentes/spij/H950605.txt",
+    "titulo": "Texto Único Ordenado de la Ley para la Lucha contra la Evasión y para la Formalización de la Economía",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H950605",
+    "oficial": true,
+    "publicacion": "2007-09-23",
+    "captura": "2026-12-28",
+    "sha256": "7ad6906ded03461929af64750ce3ce9eb271d9830a3927cd3230517b8194cca4"
   }
 }
