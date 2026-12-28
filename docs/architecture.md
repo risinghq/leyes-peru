@@ -206,7 +206,7 @@ The registers decide the bill numbers of
 every bill of every law. It fails when the register has no such bill, or prints
 another year or another proposer. The archive prints many old numbers without a
 suffix. For those, the check compares the year with the date of presentation.
-Nine bills of 2006 contradict their register or are absent from it. `leidos`
+Twelve bills of 2006 contradict their register or are absent from it. `leidos`
 names the PDF of each one, where the number was read.
 
 [`proyectos/leyes-1995-2021.csv`](../proyectos/leyes-1995-2021.csv) holds the
