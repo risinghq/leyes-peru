@@ -459,8 +459,13 @@ when the law and its regulation are both in the archive.
 On December 28, 2026 the start clause of each amending law was read again in its
 official PDF and compared with the archive. Five laws had the ordinary date
 instead of their own: 25224, 26326, 26332, 26488 and 28677. They are fixed.
-Fourteen laws have no official PDF at the address of Congress, and the decrees
-were not compared yet.
+Fourteen laws have no official PDF at the address of Congress.
+
+The same comparison covered the 101 legislative decrees with a PDF at Congress.
+Two had the ordinary date: 822, on copyright, starts 30 days after publication,
+and 861, on the securities market, 45 days after. They are fixed. Still to
+compare are 55 legislative decrees without a PDF there, 75 supreme decrees and
+36 emergency decrees.
 
 ## Routine work
 

@@ -594,6 +594,34 @@
       "criterio": "Artículo 23."
     }
   },
+  "decreto-legislativo-822": {
+    "titulo": "Decreto Legislativo 822. Ley sobre el Derecho de Autor",
+    "publicacion": "1996-04-24",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00822.pdf",
+    "clase": "otra norma",
+    "norma": "pe-codigo-penal-dl-635",
+    "vigencia": {
+      "desde": "1996-05-24",
+      "no_antes": "1996-04-25",
+      "clausula": "La presente Ley entrará en vigencia a los treinta días de su publicación en el Diario Oficial El Peruano.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00822.pdf",
+      "criterio": "Cuarta disposición final. El plazo empieza el día siguiente de la publicación."
+    }
+  },
+  "decreto-legislativo-861": {
+    "titulo": "Decreto Legislativo 861. Ley del Mercado de Valores",
+    "publicacion": "1996-10-22",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00861.pdf",
+    "clase": "otra norma",
+    "norma": "pe-codigo-penal-dl-635",
+    "vigencia": {
+      "desde": "1996-12-06",
+      "no_antes": "1996-10-23",
+      "clausula": "entrará en vigencia cuarenticinco (45) días calendario posteriores a la fecha de su publicación en el Diario Oficial",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00861.pdf",
+      "criterio": "Vigésima disposición final. La excepción es la quinta disposición transitoria, sobre el fondo de contingencia."
+    }
+  },
   "ley-26326": {
     "titulo": "Ley 26326. Incorporación del capítulo de abigeato",
     "publicacion": "1994-06-04",
