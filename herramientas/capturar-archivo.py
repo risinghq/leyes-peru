@@ -107,7 +107,7 @@ def aprobaciones(proyecto, numero, clave):
 def principal(numeros, documentos):
     """El proyecto que da nombre a las hojas de votación o, si ninguno lo hace, el primero del expediente."""
     archivos = " ".join(documento["url"].rsplit("/", 1)[-1] for documento in documentos if digital.es_votacion(documento))
-    nombrados = (numero for numero in numeros if re.search(rf"(?<!\d){numero:05d}\d{{6}}", archivos))
+    nombrados = (numero for numero in numeros if re.search(rf"(?<!\d){numero:05d}[-_]?\d{{6}}", archivos))
     return next(nombrados, next(iter(numeros), None))
 
 
@@ -119,7 +119,9 @@ def registro(ley, url, hallados, documentos):
 
     publicaciones = [documento for documento in documentos if documento["titulo"].startswith("Publicación")]
     impresas = {hallada[1] for documento in publicaciones if (hallada := LEY.search(documento["titulo"]))}
-    if impresas and ley.removeprefix("ley-") not in impresas:
+    # Algún título cita mal la ley que su propio enlace nombra.
+    enlazada = any(ley.removeprefix("ley-") in documento["url"].rsplit("/", 1)[-1] for documento in publicaciones)
+    if impresas and ley.removeprefix("ley-") not in impresas and not enlazada:
         raise ValueError(f"el expediente publica otra ley: {', '.join(sorted(impresas))}")
 
     numeros = con_agrupados(numeros, documentos, clave)
