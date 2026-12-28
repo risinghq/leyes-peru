@@ -1,6 +1,5 @@
 import re
 from dataclasses import dataclass, field, replace
-from itertools import pairwise
 
 from leyes import gramatica as g
 
@@ -562,15 +561,28 @@ class Lector:
 
     def incoherencia(self, unidad, version):
         parrafos = [p for p in parrafos_en(unidad, version["desde"]) if not p.es_sumilla and not g.CREDITO.match(p.texto)]
-        etiquetas = [g.etiqueta(p.texto) for p in parrafos if not p.dentro_de_numeral]
-        numerales = [e for e in etiquetas if e and e.isdigit()]
         if unidad.linea not in self.cuadros and self.repite_un_parrafo(parrafos):
             return "versión con un párrafo repetido"
-        if any(una == otra for una, otra in pairwise(numerales)):
+        if self.repite_un_numeral([p.texto for p in parrafos if not p.dentro_de_numeral]):
             return "versión con un numeral repetido"
         if not parrafos and any(p.desde > version["desde"] for p in unidad.parrafos) and not self.derogacion_registrada(unidad, version):
             return "intervalo sin texto vigente"
         return None
+
+    @staticmethod
+    def repite_un_numeral(textos):
+        """Dentro del numeral 1, un párrafo que termina en dos puntos abre otra lista. Su «1.» no repite el primero."""
+        anterior, abre_lista = None, False
+        for texto in textos:
+            etiqueta = g.etiqueta(texto) or ""
+            if not etiqueta.isdigit():
+                abre_lista = texto.endswith(":")
+                continue
+
+            if etiqueta == anterior and not (etiqueta == "1" and abre_lista):
+                return True
+            anterior, abre_lista = etiqueta, False
+        return False
 
     def repite_un_parrafo(self, parrafos):
         """La ley puede repetir un inciso en dos listas, o un párrafo bajo dos incisos.
@@ -685,10 +697,10 @@ class Lector:
             self.reponer()
 
     def separar_rectificacion(self, numero, texto):
+        texto = g.FIN_DE_NOTA_PEGADA.sub(" ", g.MARCADOR_DE_ENLACE.sub("", texto))
         hallazgo = g.RECTIFICACION.search(texto)
         if hallazgo:
             self.actual.notas.append(Nota(numero, hallazgo[1], None))
-        texto = g.FIN_DE_ACLARACION_PEGADA.sub(" ", g.MARCADOR_DE_ENLACE.sub("", texto))
         return g.ACLARACION_EN_NORMA.sub("", g.RECTIFICACION.sub("", texto)).strip()
 
     def empezar_sustitucion(self, cuerpo, abre):

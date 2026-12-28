@@ -9,7 +9,7 @@ PIE_MAS_ALTO = 700
 FIN_DE_PAGINA = 779
 ANCHO = 489
 CENTRO = range(225, 266)
-AVISOS = ("USO DEL SISTEMA", "¿DESEAS MANTENER A", "Publicidad web para")
+AVISOS = ("USO DEL SISTEMA", "¿DESEAS MANTENER A", "Publicidad web para", "Normas Legales NLA")
 
 
 def columna(pdf, pagina, inicio, ancho, alto=696):
@@ -100,10 +100,18 @@ def corredor(palabras, pie):
     return libres[len(libres) // 2] if libres else None
 
 
+def es_indice(palabras):
+    """El índice de cada norma ocupa una página propia, a veces entre dos páginas de otra norma."""
+    return "Tabla de Contenido" in " ".join(palabra for *_, palabra in palabras)
+
+
 def codigo(pdf, primera, ultima, con_pie=True):
     partes = []
     for pagina in range(primera, ultima + 1):
         palabras = leer_palabras(pdf, pagina)
+        if es_indice(palabras):
+            continue
+
         pie = min(borde_del_aviso(palabras), borde_del_pie(palabras) if con_pie else FIN_DE_PAGINA)
         separacion = corredor(palabras, pie)
         cortes = [(0, separacion), (separacion, ANCHO - separacion)] if separacion else [(0, ANCHO)]

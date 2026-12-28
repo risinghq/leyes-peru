@@ -40,8 +40,8 @@ SUSPENSION = re.compile(
     re.IGNORECASE,
 )
 """No abarca las notas sobre otro asunto: una sanción, un plazo o la entrada en vigencia que se suspenden."""
-ORDINAL_SIMPLE = r"(?:Primero?|Segundo|Tercero?|Cuarto|Quinto|Sexto|S[eé]p?timo|Octavo|Noveno|[ÚU]ltimo|Pen[úu]ltimo)"
-ORDINAL = rf"(?:(?:D[ée]cimo|Vig[ée]simo)(?:\s+{ORDINAL_SIMPLE})?|{ORDINAL_SIMPLE})"
+ORDINAL_SIMPLE = r"(?:Primer[oa]?|Segund[oa]|Tercer[oa]?|Cuart[oa]|Quint[oa]|Sext[oa]|S[eé]p?tim[oa]|Octav[oa]|Noven[oa]|[ÚU]ltim[oa]|Pen[úu]ltim[oa])"
+ORDINAL = rf"(?:(?:D[ée]cim[oa]|Vig[ée]sim[oa])(?:\s+{ORDINAL_SIMPLE})?|{ORDINAL_SIMPLE})"
 UNIDAD = (
     rf"(?:(?:{ORDINAL}(?:\s+y\s+{ORDINAL})?|(?:Dos|Tres)\s+[úu]ltimos)\s+)?"
     r"(?:Art[íi]culos?|Norma|Incisos?|Numeral(?:es)?|Literal(?:es)?|Acápites?|Apartados?|P[áa]rrafos?|Extremo|Encabezado|Ep[íi]grafe|"
@@ -50,7 +50,7 @@ UNIDAD = (
 )
 CAMBIO = re.compile(
     rf"^({UNIDAD})\b(.{{0,120}}?)\s+(modificad|sustitu[íi]d|incorporad|restituid|agregad|adicionad|a[ñn]adid|derogad|dejad|suprimid|"
-    r"reubicad|declarad)[oa]s?\s+(?:y\s+(?:renumerad|modificad|reformad)[oa]s?\s+|INCONSTITUCIONAL(?:ES)?\s+|sin\s+efecto\s+|"
+    r"reubicad|declarad|incluid|eliminad)[oa]s?\s+(?:y\s+(?:renumerad|modificad|reformad)[oa]s?\s+|INCONSTITUCIONAL(?:ES)?\s+|sin\s+efecto\s+|"
     r"al\s+agregarse\s+[^,.]{1,40}?\s+)?(?:por|mediante|con|de\s+conformidad\s+con)\b",
     re.IGNORECASE | re.DOTALL,
 )
@@ -76,7 +76,8 @@ CAMBIO_ANUNCIADO = re.compile(
     r"\b(?:modific|incorpor|deroga)\w*.*\bcorrespondiendo al\b"
     r"|\bse\s+(?:modifican?|incorporan?)\s+(?:(?:el|los)\s+art[íi]culos?\s+(?:\d|[IVX]+\b)|un\s+\w+\s+p[áa]rrafo\s+en\b)"
     r"|\bincorporando\s+el\s+art[íi]culo\s+\d"
-    r"|\bse\s+dispone\s+la\s+derogaci[óo]n\s+del\s+art[íi]culo\s+\d",
+    r"|\bse\s+dispone\s+la\s+derogaci[óo]n\s+del\s+art[íi]culo\s+\d"
+    r"|\bse\s+disp(?:one|uso)\s+la\s+incorporaci[óo]n\s+del\s+\w+\s+[\w.]+\s+al\s+art[íi]culo\s+\d",
     re.IGNORECASE | re.DOTALL,
 )
 INTERPRETACION = re.compile(r"\bse\s+resuelve\s+INTERPRETAR\b|\binfundada\s+la\s+demanda\b.{0,60}?\b(?:debiendo\s+interpretarse|debi[ée]ndose\s+INTERPRETAR)\b", re.DOTALL)
@@ -88,7 +89,7 @@ NUMERAL_CON_CITA = re.compile(r'^\d+\.\s+["“«]\s*Art[íi]culo\b', re.IGNORECA
 ACLARACION_EN_NORMA = re.compile(r"\s*\(\*\)\s*NOTA SPIJ")
 """La coma que sigue a la marca es de la norma. En una anotación es de la marca."""
 ACLARACION_EN_ANOTACION = re.compile(rf"{ACLARACION_EN_NORMA.pattern},?")
-FIN_DE_ACLARACION_PEGADA = re.compile(r"(?<=NOTA SPIJ)(?=\w)")
+FIN_DE_NOTA_PEGADA = re.compile(r"(?<=NOTA SPIJ)(?=\w)|(?<=FE DE ERRATAS)(?=[a-záéíóúñ])")
 MARCADOR_DE_ENLACE = re.compile(r"\$\{MP_\d+_\d+\}\$")
 RECTIFICACION = re.compile(
     r"\s*\((?:\*|\d)\)\s*(RECTIFICADO POR FE DE ERRATAS)\b(?:\s*[.:]?\s*(?=$|\((?:\*|\d))|(?=\s*[-\w,]))", re.IGNORECASE
@@ -102,10 +103,13 @@ PUBLICACION = re.compile(
 PUBLICACION_NUMERICA = re.compile(r"publicad[oa]s?\s*(?:el)?\s*(\d{1,2})[-/.](\d{1,2})[-/.](\d{4}|\d{2})", re.IGNORECASE)
 ACTO = re.compile(
     r"(Decreto Legislativo|Decreto de Urgencia|Decreto Ley|Decreto Supremo|Ley|Expediente|"
-    r"Resoluci[óo]n(?: Administrativa| Ministerial| Legislativa)?)"
+    r"Resoluci[óo]n(?: Administrativa| Ministerial| Legislativa| SBS)?)"
     r"s?\s*(?:N\s*[°ºo.]*\s*)?(\d[0-9A-Z./-]*)",
     re.IGNORECASE,
 )
+
+RESOLUCION_SBS = re.compile(r"^resolucion-sbs-0*(\d+-\d{4})(?:-sbs)?$")
+"""El SPIJ escribe la misma resolución con ceros a la izquierda o sin ellos, y a veces repite la sigla al final."""
 
 # El Título Preliminar del Código Tributario llama «Norma I: …» a sus artículos.
 NORMA = re.compile(r"^\s*[\"“”«']?\s*Norma\s+[IVXL]+\s*:", re.IGNORECASE)
@@ -166,14 +170,15 @@ PLURAL_DE_DISPOSICION = {
 }
 ETIQUETA = re.compile(
     r"^\s*[\"“”']?\s*(\d+(?:-[A-ZÑ]|\.[A-ZÑ](?=\.\d))?(?:\.\d+)+(?:-[A-ZÑ])?)(?:\.\s*-?\s*|\s+)(?=\S)"
-    r"|^\s*[\"“”']?\s*(\d{1,2}|[a-zñ]{1,2}|[IVX]{1,5})\s*(?:\)|\.\s*-|\.(?!\d)|-)\s*\S"
+    r"|^\s*[\"“”']?\s*(\d{1,2}|[a-zñ]{1,2}|[IVX]{1,5})\s*(?:\)|\.\s*-|\.(?!\d|[A-Z]\d)|-)\s*\S"
 )
 # «Literales y párrafo» no cita el literal y.
 ETIQUETA_CITADA = re.compile(r"\b(?!y\s+p[áa]rrafo)(\d{1,2}(?:\.\d{1,2})?|[a-zñ])\b\s*\)?")
 INCISO_CITADO = re.compile(r"\b(?:incisos?|literal(?:es)?|numeral(?:es)?)\s+(?:\w{1,3}\)(?:,|\s+[yeo]\b)?\s*)+", re.IGNORECASE)
 """El paréntesis de «inciso d)» no cierra ninguno."""
 OMISION = re.compile(r"\.\.\.|…")
-PARRAFO_OMITIDO = re.compile(rf"\(?(?:{OMISION.pattern})\)?")
+PARRAFO_OMITIDO = re.compile(rf"\(?(?:{OMISION.pattern})\)?|\(\.\)")
+"""El SPIJ reduce a veces los tres puntos entre paréntesis a uno."""
 COMILLAS = re.compile(r"[\"“”«»]")
 APERTURA = re.compile(r"^\s*[\"“”«]\s*")
 CIERRE = re.compile(r"\s*[\"”“»]\s*([.;]?)\s*$")
@@ -248,7 +253,8 @@ def fecha_publicacion(texto):
 
 
 def identificar_acto(clase, numero):
-    return f"{identificador(clase)}-{identificador(numero)}"
+    clave = f"{identificador(clase)}-{identificador(numero)}"
+    return RESOLUCION_SBS.sub(r"resolucion-sbs-\1", clave)
 
 
 def vigencia_anunciada(texto, publicacion):
@@ -321,9 +327,9 @@ def etiqueta(texto):
 
 
 def verbo(cambio):
-    """La raíz del participio de CAMBIO; «dejado sin efecto» deroga."""
+    """La raíz del participio de CAMBIO; «dejado sin efecto» y «eliminado» derogan, «incluido» incorpora."""
     raiz = cambio[3].lower()
-    return "derogad" if raiz == "dejad" else raiz
+    return {"dejad": "derogad", "eliminad": "derogad", "incluid": "incorporad"}.get(raiz, raiz)
 
 
 def es_rotulo(texto):
