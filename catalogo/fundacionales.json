@@ -2720,6 +2720,166 @@
       },
       "sha256": "5fe296ad7f0617766a66bd95ae511168afbf46f5d23e610e10e5c30a041f6293",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 12. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-firmas-certificados-digitales-ley-27269",
+      "title": "Ley de Firmas y Certificados Digitales",
+      "instrument": "Ley N.° 27269",
+      "location": "ediciones/fundacionales/pe-ley-firmas-certificados-digitales-ley-27269.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=21",
+        "format": "application/pdf",
+        "cover_date": "2024-08-06",
+        "text_cutoff_date": "2024-08-06",
+        "pdf_sha256": "56864e12d6455502f7ee58cf11746f3ee44e4bbe5e353ad3401c4bdef9bf2002"
+      },
+      "sha256": "86e2ff1cf22392c9a908c07499364d6b6665e8932a8e20bcae41b20c897ceaa3",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 4. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-firmas-certificados-digitales-ds-052-2008-pcm",
+      "title": "Reglamento de la Ley de Firmas y Certificados Digitales",
+      "instrument": "Decreto Supremo N.° 052-2008-PCM",
+      "location": "ediciones/fundacionales/pe-reglamento-firmas-certificados-digitales-ds-052-2008-pcm.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=21",
+        "format": "application/pdf",
+        "cover_date": "2024-08-06",
+        "text_cutoff_date": "2024-08-06",
+        "pdf_sha256": "56864e12d6455502f7ee58cf11746f3ee44e4bbe5e353ad3401c4bdef9bf2002"
+      },
+      "sha256": "fcc775055807d0fa690fa7dd68e1231d4fe4c21e4fde63441bff405ae2e4c6ea",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 31. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-correo-electronico-comercial-no-solicitado-ley-28493",
+      "title": "Ley que regula el uso del correo electrónico comercial no solicitado (SPAM)",
+      "instrument": "Ley N.° 28493",
+      "location": "ediciones/fundacionales/pe-ley-correo-electronico-comercial-no-solicitado-ley-28493.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=22",
+        "format": "application/pdf",
+        "cover_date": "2008-06-24",
+        "text_cutoff_date": "2008-06-24",
+        "pdf_sha256": "9b61ea311354280d153563527e5162d2c362bc53c2aea21902a6236e8945f6cf"
+      },
+      "sha256": "13cc05c0c7be481409106fbbce4ce271ba084dd45485fa29b276b5020794d9fc",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 3 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-correo-electronico-comercial-no-solicitado-ds-031-2005-mtc",
+      "title": "Reglamento de la Ley 28493, que regula el envío de correo electrónico comercial no solicitado (SPAM)",
+      "instrument": "Decreto Supremo N.° 031-2005-MTC",
+      "location": "ediciones/fundacionales/pe-reglamento-correo-electronico-comercial-no-solicitado-ds-031-2005-mtc.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=22",
+        "format": "application/pdf",
+        "cover_date": "2008-06-24",
+        "text_cutoff_date": "2008-06-24",
+        "pdf_sha256": "9b61ea311354280d153563527e5162d2c362bc53c2aea21902a6236e8945f6cf"
+      },
+      "sha256": "9d4112582b9b9c9b97769934023b02ef3ea0c0aeca5486a894f39fbf2e2fe2bb",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 6 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-proteccion-datos-personales-ds-016-2024-jus",
+      "title": "Reglamento de la Ley de Protección de Datos Personales",
+      "instrument": "Decreto Supremo N.° 016-2024-JUS",
+      "location": "ediciones/fundacionales/pe-reglamento-proteccion-datos-personales-ds-016-2024-jus.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=23",
+        "format": "application/pdf",
+        "cover_date": "2024-11-30",
+        "text_cutoff_date": "2024-11-30",
+        "pdf_sha256": "f92c4cccb60436bcf6132dd8f7e6ac2fdc9e24378f6a4522f5064c4d42f48b43"
+      },
+      "sha256": "91a2a582c4e19aaf0284c90c0e002935e2943d36f2038ef6422cc864eff83cf4",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 16 42. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-proteccion-datos-personales-ley-29733",
+      "title": "Ley de Protección de Datos Personales",
+      "instrument": "Ley N.° 29733",
+      "location": "ediciones/fundacionales/pe-ley-proteccion-datos-personales-ley-29733.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=23",
+        "format": "application/pdf",
+        "cover_date": "2024-11-30",
+        "text_cutoff_date": "2024-11-30",
+        "pdf_sha256": "f92c4cccb60436bcf6132dd8f7e6ac2fdc9e24378f6a4522f5064c4d42f48b43"
+      },
+      "sha256": "16d3e5cb92383c520010185e63729a1852f9512c39559527a2902ba2eb8973cc",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 12 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-banda-ancha-red-dorsal-ley-29904",
+      "title": "Ley de Promoción de la Banda Ancha y Construcción de la Red Dorsal Nacional de Fibra Óptica",
+      "instrument": "Ley N.° 29904",
+      "location": "ediciones/fundacionales/pe-ley-banda-ancha-red-dorsal-ley-29904.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=82",
+        "format": "application/pdf",
+        "cover_date": "2021-06-02",
+        "text_cutoff_date": "2021-06-02",
+        "pdf_sha256": "9c43ace8ccec2cbe45ff1009c2e77ffd02edb1340eeac865e09c769334528042"
+      },
+      "sha256": "ece1c6dd274f18fbfef1d3000a2b0034fec3bd215841724d6555fa799a90a8b9",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 9 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-banda-ancha-red-dorsal-ds-014-2013-mtc",
+      "title": "Reglamento de la Ley de Promoción de la Banda Ancha y Construcción de la Red Dorsal Nacional de Fibra Óptica",
+      "instrument": "Decreto Supremo N.° 014-2013-MTC",
+      "location": "ediciones/fundacionales/pe-reglamento-banda-ancha-red-dorsal-ds-014-2013-mtc.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=82",
+        "format": "application/pdf",
+        "cover_date": "2021-06-02",
+        "text_cutoff_date": "2021-06-02",
+        "pdf_sha256": "9c43ace8ccec2cbe45ff1009c2e77ffd02edb1340eeac865e09c769334528042"
+      },
+      "sha256": "9e3aa9dc197582e4e45e6c33530bf4ecff6c2f5708a72c10dff586f6c835d4ee",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 12 32 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-gobierno-digital-dleg-1412",
+      "title": "Ley de Gobierno Digital",
+      "instrument": "Decreto Legislativo N.° 1412",
+      "location": "ediciones/fundacionales/pe-ley-gobierno-digital-dleg-1412.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120013",
+        "format": "application/pdf",
+        "cover_date": "2025-07-31",
+        "text_cutoff_date": "2025-07-31",
+        "pdf_sha256": "7cccae4061a89ff7c8575106e10e3aa448935a63bbf4c66cccec98e19ce34e8f"
+      },
+      "sha256": "d3fd631079e7c34f0753d09df54d5c52c628425c42954241b57160995194fafb",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 9. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-gobierno-digital-ds-029-2021-pcm",
+      "title": "Reglamento de la Ley de Gobierno Digital",
+      "instrument": "Decreto Supremo N.° 029-2021-PCM",
+      "location": "ediciones/fundacionales/pe-reglamento-gobierno-digital-ds-029-2021-pcm.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120013",
+        "format": "application/pdf",
+        "cover_date": "2025-07-31",
+        "text_cutoff_date": "2025-07-31",
+        "pdf_sha256": "7cccae4061a89ff7c8575106e10e3aa448935a63bbf4c66cccec98e19ce34e8f"
+      },
+      "sha256": "314df074ea9cc81852e1d84eaea99fd28477e4ceeab52f81a718b9bf64b805ca",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 13 61. Retains amendment notes."
     }
   ]
 }

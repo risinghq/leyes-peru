@@ -2611,5 +2611,105 @@
     "publicacion": "2007-09-23",
     "captura": "2026-12-28",
     "sha256": "7ad6906ded03461929af64750ce3ce9eb271d9830a3927cd3230517b8194cca4"
+  },
+  "elperuano-ds-016-2024-jus": {
+    "archivo": "fuentes/elperuano/ds-016-2024-jus.txt",
+    "titulo": "Decreto Supremo 016-2024-JUS. Reglamento de la Ley 29733",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://www3.congreso.gob.pe/Docs/DGP/DIDP/files/ds_016-2024-jus.pdf",
+    "oficial": true,
+    "publicacion": "2024-11-30",
+    "captura": "2026-12-28",
+    "sha256": "a0163ea06c4fcf1aa6d0acf2b2d8f6ddad61d45c387cd49dc26ede104c979c4a"
+  },
+  "H791142": {
+    "archivo": "fuentes/spij/H791142.txt",
+    "titulo": "Ley de Firmas y Certificados Digitales",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H791142",
+    "oficial": true,
+    "publicacion": "2000-05-28",
+    "captura": "2026-12-28",
+    "sha256": "199eb609758569410a6e794700186fa3f5ad2d54947fa7b594702e10181a2661"
+  },
+  "H969081": {
+    "archivo": "fuentes/spij/H969081.txt",
+    "titulo": "Reglamento de la Ley de Firmas y Certificados Digitales",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H969081",
+    "oficial": true,
+    "publicacion": "2008-07-19",
+    "captura": "2026-12-28",
+    "sha256": "29f787c44d0e2a3b5f267d26fe879fd2faaf3e846c5ae8ecde049dac187c2033"
+  },
+  "H890031": {
+    "archivo": "fuentes/spij/H890031.txt",
+    "titulo": "Ley que regula el uso del correo electrónico comercial no solicitado (SPAM)",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H890031",
+    "oficial": true,
+    "publicacion": "2005-04-12",
+    "captura": "2026-12-28",
+    "sha256": "81543c3d479bafa7aa94e74bb1418a7f65f660a675ebb29fee1f0abcec59be5f"
+  },
+  "H907285": {
+    "archivo": "fuentes/spij/H907285.txt",
+    "titulo": "Reglamento de la Ley 28493, que regula el envío de correo electrónico comercial no solicitado (SPAM)",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H907285",
+    "oficial": true,
+    "publicacion": "2006-01-04",
+    "captura": "2026-12-28",
+    "sha256": "8323647fd84b08f23c6af5d36aa53acec2249cd8313f5d54aec55230c11efb2d"
+  },
+  "H1034642": {
+    "archivo": "fuentes/spij/H1034642.txt",
+    "titulo": "Ley de Protección de Datos Personales",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1034642",
+    "oficial": true,
+    "publicacion": "2011-07-03",
+    "captura": "2026-12-28",
+    "sha256": "9a96ecbe858de0a8d3b9be96f135def0258cdbb9c2a01b5fdc5ef611b6b52e52"
+  },
+  "H1059693": {
+    "archivo": "fuentes/spij/H1059693.txt",
+    "titulo": "Ley de Promoción de la Banda Ancha y Construcción de la Red Dorsal Nacional de Fibra Óptica",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1059693",
+    "oficial": true,
+    "publicacion": "2012-07-20",
+    "captura": "2026-12-28",
+    "sha256": "28a0d707f1cdb5062f0bec54eb068f03c1281309c1b867c31f23db47bcb3b1f9"
+  },
+  "H1089378": {
+    "archivo": "fuentes/spij/H1089378.txt",
+    "titulo": "Reglamento de la Ley de Promoción de la Banda Ancha y Construcción de la Red Dorsal Nacional de Fibra Óptica",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1089378",
+    "oficial": true,
+    "publicacion": "2013-11-04",
+    "captura": "2026-12-28",
+    "sha256": "7780ba0ef81620ac26bcb7e778934e4eb42e9de10d3a3f309b53cf7c272e9f9d"
+  },
+  "H1216097": {
+    "archivo": "fuentes/spij/H1216097.txt",
+    "titulo": "Ley de Gobierno Digital",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1216097",
+    "oficial": true,
+    "publicacion": "2018-09-13",
+    "captura": "2026-12-28",
+    "sha256": "12a66da081c366634c431d45df26edf43fac0b39c4e44febb4af677c34130063"
+  },
+  "H1277162": {
+    "archivo": "fuentes/spij/H1277162.txt",
+    "titulo": "Reglamento de la Ley de Gobierno Digital",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1277162",
+    "oficial": true,
+    "publicacion": "2021-02-19",
+    "captura": "2026-12-28",
+    "sha256": "a7d50475df84b99b15d3a2a11dbcb3f99e4a388ab1fcc0d03a8ad69911522195"
   }
 }

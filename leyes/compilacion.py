@@ -73,7 +73,8 @@ def corregir_lectura(renglones, correcciones):
             cuerpo = gramatica.compactar(renglon)
             resto = "" if correccion.get("linea_completa") else cuerpo[len(esperado):]
             lectura = correccion["leer"] + resto
-            renglones[posicion:posicion + 1] = [(numero, parte) for parte in lectura.split("\n")]
+            ultima = [linea for linea, _ in renglones].index(correccion.get("hasta", numero), posicion)
+            renglones[posicion:ultima + 1] = [(numero, parte) for parte in lectura.split("\n")]
 
 
 def reemplazar_referencias(renglones, sustituciones):

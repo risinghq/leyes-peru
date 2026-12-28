@@ -4144,5 +4144,276 @@
     "notas_al_pie": true,
     "edicion": true,
     "aviso": "Falta el Apéndice, con las operaciones exoneradas del Impuesto a las Transacciones Financieras."
+  },
+  "pe-ley-firmas-certificados-digitales-ley-27269": {
+    "titulo": "Ley de Firmas y Certificados Digitales",
+    "estado": "verificado",
+    "inventario": "21",
+    "desde": "2000-05-29",
+    "articulos": 16,
+    "capturas": [
+      {
+        "id": "H791142",
+        "inicio": "Artículo 1.- Objeto de la ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-firmas-certificados-digitales-ley-27269",
+      "fecha": "2024-08-07",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto)",
+        "^Comuníquese al señor[\\s\\S]*\\Z"
+      ]
+    },
+    "edicion": true
+  },
+  "pe-reglamento-firmas-certificados-digitales-ds-052-2008-pcm": {
+    "titulo": "Reglamento de la Ley de Firmas y Certificados Digitales",
+    "estado": "verificado",
+    "inventario": "21",
+    "desde": "2008-07-20",
+    "articulos": 75,
+    "capturas": [
+      {
+        "id": "H969081",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-firmas-certificados-digitales-ds-052-2008-pcm",
+      "fecha": "2024-08-07",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+      ]
+    },
+    "edicion": true
+  },
+  "pe-ley-correo-electronico-comercial-no-solicitado-ley-28493": {
+    "titulo": "Ley que regula el uso del correo electrónico comercial no solicitado (SPAM)",
+    "estado": "verificado",
+    "inventario": "22",
+    "desde": "2005-07-11",
+    "articulos": 11,
+    "capturas": [
+      {
+        "id": "H890031",
+        "inicio": "Artículo 1.- Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-correo-electronico-comercial-no-solicitado-ley-28493",
+      "fecha": "2008-06-25",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto)",
+        "^Comuníquese al señor[\\s\\S]*\\Z"
+      ]
+    },
+    "edicion": true
+  },
+  "pe-reglamento-correo-electronico-comercial-no-solicitado-ds-031-2005-mtc": {
+    "titulo": "Reglamento de la Ley 28493, que regula el envío de correo electrónico comercial no solicitado (SPAM)",
+    "estado": "verificado",
+    "inventario": "22",
+    "desde": "2006-01-05",
+    "articulos": 20,
+    "capturas": [
+      {
+        "id": "H907285",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-correo-electronico-comercial-no-solicitado-ds-031-2005-mtc",
+      "fecha": "2008-06-25",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+      ]
+    }
+  },
+  "pe-ley-proteccion-datos-personales-ley-29733": {
+    "titulo": "Ley de Protección de Datos Personales",
+    "estado": "verificado",
+    "inventario": "23",
+    "desde": "2013-05-08",
+    "articulos": 40,
+    "comienzos": [
+      {
+        "desde": "2011-07-04",
+        "unidades": [
+          "13", "14", "15", "16", "17",
+          "complementarias-finales-primera", "complementarias-finales-segunda", "complementarias-finales-tercera",
+          "complementarias-finales-cuarta", "complementarias-finales-novena", "complementarias-finales-decima",
+          "complementarias-finales-duodecima"
+        ],
+        "clausula": "Las disposiciones previstas en el Título II, en el primer párrafo del artículo 32 y en las primera, segunda, tercera, cuarta, novena y décima disposiciones complementarias finales rigen a partir del día siguiente de la publicación de esta Ley",
+        "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1034642",
+        "criterio": "La ley se publicó el 3 de julio de 2011. La disposición duodécima fija la vigencia y rige desde el mismo día. Las demás rigen a los treinta días hábiles de la publicación del reglamento, el 22 de marzo de 2013. El primer párrafo del artículo 32 también regía desde 2011; el archivo fecha artículos enteros y muestra el artículo desde 2013."
+      }
+    ],
+    "capturas": [
+      {
+        "id": "H1034642",
+        "inicio": "TÍTULO PRELIMINAR",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-proteccion-datos-personales-ley-29733",
+      "fecha": "2024-12-01",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+        "^Comuníquese al señor[\\s\\S]*\\Z"
+      ]
+    },
+    "edicion": true,
+    "aviso": "El primer párrafo del artículo 32 rige desde el 4 de julio de 2011; el archivo muestra el artículo desde el 8 de mayo de 2013, cuando empezó a regir entero."
+  },
+  "pe-reglamento-proteccion-datos-personales-ds-016-2024-jus": {
+    "titulo": "Reglamento de la Ley de Protección de Datos Personales",
+    "estado": "verificado",
+    "inventario": "23",
+    "desde": "2025-03-30",
+    "articulos": 135,
+    "comienzos": [
+      {
+        "desde": "2025-09-30",
+        "unidades": ["76"],
+        "clausula": "La disposición prevista en el artículo 76, referida la Portabilidad de Datos Personales, surte efecto a partir de los 6 meses posteriores a la entrada en vigencia del presente Reglamento",
+        "fuente": "https://www3.congreso.gob.pe/Docs/DGP/DIDP/files/ds_016-2024-jus.pdf"
+      }
+    ],
+    "capturas": [
+      {
+        "id": "elperuano-ds-016-2024-jus",
+        "inicio": "TÍTULO PRELIMINAR",
+        "ocurrencia": 1,
+        "fin": "2349653-1"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-proteccion-datos-personales-ds-016-2024-jus",
+      "fecha": "2024-12-01",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+      ]
+    },
+    "aviso": "El deber de designar un oficial de datos personales de los numerales 2 y 3 del párrafo 37.1 empieza entre el 30 de noviembre de 2025 y el 30 de noviembre de 2028, según las ventas anuales de la empresa: lo fija la primera disposición complementaria final."
+  },
+  "pe-ley-banda-ancha-red-dorsal-ley-29904": {
+    "titulo": "Ley de Promoción de la Banda Ancha y Construcción de la Red Dorsal Nacional de Fibra Óptica",
+    "estado": "verificado",
+    "inventario": "82",
+    "desde": "2012-07-21",
+    "articulos": 32,
+    "capturas": [
+      {
+        "id": "H1059693",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-banda-ancha-red-dorsal-ley-29904",
+      "fecha": "2021-06-03",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+        "^Comuníquese al señor[\\s\\S]*\\Z"
+      ]
+    },
+    "edicion": true
+  },
+  "pe-reglamento-banda-ancha-red-dorsal-ds-014-2013-mtc": {
+    "titulo": "Reglamento de la Ley de Promoción de la Banda Ancha y Construcción de la Red Dorsal Nacional de Fibra Óptica",
+    "estado": "verificado",
+    "inventario": "82",
+    "desde": "2013-11-05",
+    "articulos": 63,
+    "capturas": [
+      {
+        "id": "H1089378",
+        "inicio": "TÍTULO PRELIMINAR",
+        "ocurrencia": 1,
+        "fin": "ANEXO 1"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-banda-ancha-red-dorsal-ds-014-2013-mtc",
+      "fecha": "2021-06-03",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+        "^“ANEXO 1$[\\s\\S]*\\Z"
+      ]
+    },
+    "cuadros": ["H1089378:2100"],
+    "edicion": true,
+    "aviso": "Faltan los anexos 1 y 2, con las condiciones de uso de la infraestructura y su contraprestación."
+  },
+  "pe-ley-gobierno-digital-dleg-1412": {
+    "titulo": "Ley de Gobierno Digital",
+    "estado": "verificado",
+    "inventario": "120013",
+    "desde": "2018-09-14",
+    "articulos": 35,
+    "comienzos": [
+      {
+        "desde": "2021-02-20",
+        "unidades": ["11", "12", "14", "15", "19", "20", "21", "22", "25", "27", "31"],
+        "clausula": "con excepción de lo previsto en los artículos 11, 12, 14, 15, 19, 20, 21, 22, 25, 27, 31 y numerales 18.1, 18.5, 18.6 y 18.8 del artículo 18, que entrarán en vigor con la norma reglamentaria correspondiente",
+        "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1216097",
+        "criterio": "El reglamento, el Decreto Supremo 029-2021-PCM, se publicó el 19 de febrero de 2021 y rige desde el día siguiente."
+      }
+    ],
+    "capturas": [
+      {
+        "id": "H1216097",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-gobierno-digital-dleg-1412",
+      "fecha": "2025-08-01",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+        "^POR TANTO:[\\s\\S]*\\Z"
+      ]
+    },
+    "edicion": true,
+    "aviso": "Los numerales 18.1, 18.5, 18.6 y 18.8 rigen desde el 20 de febrero de 2021; el archivo muestra el artículo 18 entero desde el 14 de septiembre de 2018."
+  },
+  "pe-reglamento-gobierno-digital-ds-029-2021-pcm": {
+    "titulo": "Reglamento de la Ley de Gobierno Digital",
+    "estado": "verificado",
+    "inventario": "120013",
+    "desde": "2021-02-20",
+    "articulos": 121,
+    "capturas": [
+      {
+        "id": "H1277162",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "ANEXO"
+      }
+    ],
+    "citados": ["H1277162:3278", "H1277162:3292", "H1277162:3310", "H1277162:3317", "H1277162:3327", "H1277162:3343", "H1277162:3355", "H1277162:3431", "H1277162:3441", "H1277162:3453", "H1277162:3469", "H1277162:3482", "H1277162:3489", "H1277162:3507", "H1277162:3519", "H1277162:3534", "H1277162:3564", "H1277162:3601", "H1277162:3608", "H1277162:3618", "H1277162:3633", "H1277162:3645", "H1277162:3709"],
+    "contraste": {
+      "compilacion": "pe-reglamento-gobierno-digital-ds-029-2021-pcm",
+      "fecha": "2025-07-31",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+        "^ANEXO$[\\s\\S]*\\Z"
+      ]
+    },
+    "edicion": true,
+    "aviso": "Falta el anexo, un glosario de términos que el Decreto Supremo 098-2025-PCM modificó."
   }
 }

@@ -2603,5 +2603,48 @@
       "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2531901-11",
       "criterio": "Lo dice el artículo 29, dentro del Capítulo VI. La cuarta disposición final exceptúa las fechas de ese capítulo de la regla del día siguiente."
     }
+  },
+  "decreto-legislativo-1353": {
+    "titulo": "Decreto Legislativo 1353. Crea la Autoridad Nacional de Transparencia y fortalece el Régimen de Protección de Datos Personales",
+    "norma": "pe-ley-proteccion-datos-personales-ley-29733",
+    "publicacion": "2017-01-07",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Decretos/Legislativos/2017/01353.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2017-09-16",
+      "no_antes": "2017-01-08",
+      "clausula": "El presente Decreto Legislativo entra en vigencia al día siguiente de la publicación del Decreto Supremo que aprueba su Reglamento y la modificación del Reglamento de Organización y Funciones del Ministerio de Justicia y Derechos Humanos.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Decretos/Legislativos/2017/01353.pdf",
+      "criterio": "El Decreto Supremo 019-2017-JUS, que aprueba el reglamento, se publicó el 15 de septiembre de 2017. La modificación del Reglamento de Organización y Funciones es anterior."
+    }
+  },
+  "decreto-legislativo-1370": {
+    "titulo": "Decreto Legislativo 1370. Modifica la Ley de Firmas y Certificados Digitales y la Ley Marco de Comprobantes de Pago",
+    "norma": "pe-ley-firmas-certificados-digitales-ley-27269",
+    "publicacion": "2018-08-02",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Decretos/Legislativos/2018/01370.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2018-10-01",
+      "no_antes": "2018-08-03",
+      "clausula": "Lo dispuesto en el Decreto Legislativo entra en vigencia al día siguiente de su publicación, salvo lo regulado en el artículo 1 que entra en vigencia a los sesenta (60) días de su publicación.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Decretos/Legislativos/2018/01370.pdf",
+      "criterio": "El artículo 1 agrega la cuarta disposición complementaria de la Ley 27269. Los sesenta días son calendario y se cuentan desde el 2 de agosto de 2018.",
+      "unidades": ["complementarias-transitorias-y-finales-cuarta"]
+    }
+  },
+  "decreto-supremo-070-2011-pcm": {
+    "titulo": "Decreto Supremo 070-2011-PCM. Modifica el Reglamento de la Ley de Firmas y Certificados Digitales",
+    "norma": "pe-reglamento-firmas-certificados-digitales-ds-052-2008-pcm",
+    "publicacion": "2011-07-27",
+    "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1036307",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2011-09-13",
+      "no_antes": "2011-07-28",
+      "clausula": "El presente Decreto Supremo entrará en vigencia a los treinta (30) hábiles de su publicación en el Diario Oficial El Peruano.",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1036307",
+      "criterio": "Los treinta días hábiles se cuentan desde el día siguiente a la publicación. No cuentan los feriados del 28 y 29 de julio y del 30 de agosto, ni el 29 de agosto, que el Decreto Supremo 019-2011-PCM declaró no laborable para el sector público."
+    }
   }
 }

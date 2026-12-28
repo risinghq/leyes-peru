@@ -120,6 +120,9 @@ in the state `por revisar` needs a decision. These are the outcomes:
   `fuente`. `leer` takes the place of the words in `empieza` and keeps the rest
   of the line. Add `"linea_completa": true` to replace the whole line, or to
   remove it with an empty `leer`.
+- **SPIJ splits a table cell into several lines.** Add a correction with
+  `hasta`, the last line of the cell. `leer` takes the place of all the lines
+  from `linea` to `hasta`.
 - **A later act repealed the act that made the change.** SPIJ says so in the
   same annotation, after "Posteriormente". Add a correction that splits the line
   in two: one annotation for the change and one for the repeal, each with its

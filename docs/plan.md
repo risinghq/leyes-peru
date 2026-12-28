@@ -30,8 +30,8 @@ python -m leyes check
 | 3. Four laws, procedure       | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure       | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                      | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
-| 5. National inventory         | Laws verified                                            | 90 of 157      | Open   |
-| 5. National inventory         | Laws with dated text                                     | 90 of 157      | Open   |
+| 5. National inventory         | Laws verified                                            | 95 of 157      | Open   |
+| 5. National inventory         | Laws with dated text                                     | 95 of 157      | Open   |
 | 5. First wave, text           | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text           | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure      | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
@@ -46,6 +46,7 @@ python -m leyes check
 | 5. Third wave, Familia        | Inventory rows verified                                  | 6 of 6         | Closed |
 | 5. Third wave, Penal          | Inventory rows verified                                  | 5 of 5         | Closed |
 | 5. Third wave, Tributario     | Inventory rows verified                                  | 3 of 5         | Open   |
+| 5. Third wave, Digital        | Inventory rows verified                                  | 5 of 5         | Closed |
 
 ## Milestone 1: text of the Constitution
 
@@ -586,6 +587,19 @@ pending.
   appendix of D. S. 150-2007-EF, and both texts say so.
 - **The second vote on Law 28976.** The transcript says 12 abstentions and the
   sheet says 5. The archive uses the sheet.
+
+### Third wave: Digital
+
+The 5 rows are verified, each law with its regulation: digital signatures,
+commercial e-mail, broadband, personal data and digital government.
+
+- **Digital certificates.** SPIJ drops the last two paragraphs of article 16 of
+  D. S. 052-2008-PCM. D. S. 029-2021-PCM ends the article with an ellipsis, so
+  the paragraphs remain in force and the archive keeps them.
+- **Personal data.** D. S. 016-2024-JUS starts on March 30, 2025, 120 days after
+  its publication. A notice of El Peruano says March 31.
+- **Annex.** The archive leaves out the glossary of D. S. 029-2021-PCM, and the
+  text says so.
 
 ### Start clauses
 
