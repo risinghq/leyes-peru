@@ -166,6 +166,16 @@ class CorpusTest(unittest.TestCase):
         self.assertIn("podrán proseguirse", between.stdout)
         self.assertIn("pueden proseguirse", after.stdout)
 
+    def test_un_cuadro_nuevo_reemplaza_todo_el_anterior(self):
+        norma = ("--norma", "pe-reglamento-compensaciones-servicio-civil-ds-138-2014-ef")
+        before = consulta("ver", "8", *norma, "--fecha", "2015-12-27")
+        after = consulta("ver", "8", *norma, "--fecha", "2015-12-28")
+
+        self.assertIn("Programa / Proyecto", before.stdout)
+        self.assertEqual(after.returncode, 0, after.stderr)
+        self.assertNotIn("Programa / Proyecto", after.stdout)
+        self.assertEqual(after.stdout.count("Más de 20 Servidores"), 1)
+
     def test_un_texto_temporal_avisa_cuando_vence(self):
         norma = ("--norma", "pe-reglamento-inspeccion-trabajo-ds-019-2006-tr")
         before = consulta("ver", "finales-y-transitorias-novena", *norma, "--fecha", "2023-05-25")

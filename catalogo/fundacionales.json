@@ -1296,6 +1296,70 @@
       },
       "sha256": "14d3821cee0907049d688975680443105cfdb8736b23cac61f4c2423533ae177",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 22 39. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-servicio-civil-ley-30057",
+      "title": "Ley del Servicio Civil",
+      "instrument": "Ley N.° 30057",
+      "location": "ediciones/fundacionales/pe-ley-servicio-civil-ley-30057.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=78",
+        "format": "application/pdf",
+        "cover_date": "2026-06-05",
+        "text_cutoff_date": "2026-06-05",
+        "pdf_sha256": "018559c7bbb7bc990024216567ac9b6903bfa345eb29f07bdceb9786fba55de0"
+      },
+      "sha256": "411d9e50ee1687095e06d1d7d46b7d5651a5095b0dec6727cab3423fe9ca1740",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 26. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-servicio-civil-ds-040-2014-pcm",
+      "title": "Reglamento General de la Ley del Servicio Civil",
+      "instrument": "Decreto Supremo N.° 040-2014-PCM",
+      "location": "ediciones/fundacionales/pe-reglamento-servicio-civil-ds-040-2014-pcm.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=78",
+        "format": "application/pdf",
+        "cover_date": "2026-06-05",
+        "text_cutoff_date": "2026-06-05",
+        "pdf_sha256": "018559c7bbb7bc990024216567ac9b6903bfa345eb29f07bdceb9786fba55de0"
+      },
+      "sha256": "e99c6810c77fb31cd4f6b680f2e214b7c8726b5afc53b55301753a8f89db78b7",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 27 87. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-servicio-civil-locales-ds-041-2014-pcm",
+      "title": "Reglamento del Régimen Especial para Gobiernos Locales de la Ley del Servicio Civil",
+      "instrument": "Decreto Supremo N.° 041-2014-PCM",
+      "location": "ediciones/fundacionales/pe-reglamento-servicio-civil-locales-ds-041-2014-pcm.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=78",
+        "format": "application/pdf",
+        "cover_date": "2026-06-05",
+        "text_cutoff_date": "2026-06-05",
+        "pdf_sha256": "018559c7bbb7bc990024216567ac9b6903bfa345eb29f07bdceb9786fba55de0"
+      },
+      "sha256": "394ccdef01a17c89d74a445c9760edc841833356ae1fdc212365c7523dd4f2b6",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 88 97. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-compensaciones-servicio-civil-ds-138-2014-ef",
+      "title": "Reglamento de Compensaciones de la Ley del Servicio Civil",
+      "instrument": "Decreto Supremo N.° 138-2014-EF",
+      "location": "ediciones/fundacionales/pe-reglamento-compensaciones-servicio-civil-ds-138-2014-ef.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=78",
+        "format": "application/pdf",
+        "cover_date": "2026-06-05",
+        "text_cutoff_date": "2026-06-05",
+        "pdf_sha256": "018559c7bbb7bc990024216567ac9b6903bfa345eb29f07bdceb9786fba55de0"
+      },
+      "sha256": "f947eb25cf87621dbee7ff3edf09d23c03e88170d6d49e7ecf6ef8b185002947",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 97 126. Retains amendment notes."
     }
   ]
 }

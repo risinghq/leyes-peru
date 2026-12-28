@@ -79,7 +79,7 @@ CAMBIO_ANUNCIADO = re.compile(
     r"|\bse\s+dispone\s+la\s+derogaci[óo]n\s+del\s+art[íi]culo\s+\d",
     re.IGNORECASE | re.DOTALL,
 )
-INTERPRETACION = re.compile(r"\bse\s+resuelve\s+INTERPRETAR\b|\binfundada\s+la\s+demanda\b.{0,60}?\bdebiendo\s+interpretarse\b", re.DOTALL)
+INTERPRETACION = re.compile(r"\bse\s+resuelve\s+INTERPRETAR\b|\binfundada\s+la\s+demanda\b.{0,60}?\b(?:debiendo\s+interpretarse|debi[ée]ndose\s+INTERPRETAR)\b", re.DOTALL)
 CREDITO = re.compile(r"^\((?:Texto|Art[íi]culo|Numeral|P[áa]rrafo|Literal|Inciso)\b.*\bDecreto Legislativo\b.*\)$|^\(Texto seg[úu]n\b", re.DOTALL)
 ARTICULO_COMPLETO = re.compile(r"quedando redactado el artículo", re.IGNORECASE)
 NUMERAL_COMPLETO = re.compile(r"quedando redactado el numeral", re.IGNORECASE)
@@ -103,7 +103,7 @@ PUBLICACION_NUMERICA = re.compile(r"publicad[oa]s?\s*(?:el)?\s*(\d{1,2})[-/.](\d
 ACTO = re.compile(
     r"(Decreto Legislativo|Decreto de Urgencia|Decreto Ley|Decreto Supremo|Ley|Expediente|"
     r"Resoluci[óo]n(?: Administrativa| Ministerial| Legislativa)?)"
-    r"\s*(?:N\s*[°ºo.]*\s*)?(\d[0-9A-Z./-]*)",
+    r"s?\s*(?:N\s*[°ºo.]*\s*)?(\d[0-9A-Z./-]*)",
     re.IGNORECASE,
 )
 

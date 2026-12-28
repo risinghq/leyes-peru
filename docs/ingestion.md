@@ -97,6 +97,11 @@ in the state `por revisar` needs a decision. These are the outcomes:
   | `por-reglamentar` | Leaves the change out until the act that starts it is published                            |
   | `sin-efecto`      | Leaves the change out, because it never altered a dated text                               |
 
+  When the replaced text is a table, its cells repeat and first words do not
+  name one paragraph. Then `cerrar` and `sustituir` take `desde` in place of
+  `parrafo` or `parrafos`. It ends every live paragraph from the one that starts
+  with those words up to the annotation.
+
   An annotation that only mentions a ruling accepts `cerrar`, `suprimir` and
   `sin-efecto`. There, `cerrar` takes a list in `parrafos`. An annotation that
   repeals a whole chapter or title accepts only `sin-efecto`.

@@ -1917,5 +1917,127 @@
         "^POR TANTO[\\s\\S]*\\Z"
       ]
     }
+  },
+  "pe-ley-servicio-civil-ley-30057": {
+    "titulo": "Ley del Servicio Civil",
+    "estado": "verificado",
+    "inventario": "78",
+    "desde": "2014-06-14",
+    "articulos": 98,
+    "comienzos": [
+      {
+        "desde": "2013-07-05",
+        "unidades": [
+          "TP-III", "4", "5", "6", "7", "40", "41", "42", "43", "44", "45",
+          "complementarias-finales-tercera", "complementarias-finales-novena", "complementarias-finales-decima",
+          "complementarias-transitorias-sexta", "complementarias-modificatorias-segunda"
+        ],
+        "clausula": "A partir del día siguiente de la publicación de la Ley, entran en vigencia las disposiciones sobre el artículo III del Título Preliminar",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30057.pdf",
+        "criterio": "La ley se publicó el 4 de julio de 2013. Las disposiciones novena y décima fijan su vigencia y mandan reglamentarla: rigen desde el mismo día. Las demás rigen desde el día siguiente de la publicación de los tres reglamentos, el 13 de junio de 2014."
+      },
+      {
+        "desde": "2014-09-14",
+        "unidades": ["85", "86", "87", "88", "89", "90", "91", "92", "93", "94", "95", "96", "97", "98"],
+        "clausula": "el Título V, referido al Régimen Disciplinario y Procedimiento Sancionador, se aplican una vez que entren en vigencia las normas reglamentarias de dichas materias",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30057.pdf",
+        "criterio": "El reglamento general puso en vigor su título sobre el régimen disciplinario a los tres meses de publicado."
+      }
+    ],
+    "capturas": [
+      {
+        "id": "H1081863",
+        "inicio": "TÍTULO PRELIMINAR",
+        "ocurrencia": 1
+      }
+    ],
+    "aviso": "Cada entidad pasa a este régimen cuando concluye su tránsito. Los artículos 17 y 18 se aplican en una entidad desde su resolución de inicio. El literal l) del artículo 35 rige desde el 5 de julio de 2013, antes que el resto del artículo.",
+    "contraste": {
+      "compilacion": "pe-ley-servicio-civil-ley-30057",
+      "fecha": "2026-06-06",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+      ]
+    }
+  },
+  "pe-reglamento-servicio-civil-ds-040-2014-pcm": {
+    "titulo": "Reglamento General de la Ley del Servicio Civil",
+    "estado": "verificado",
+    "inventario": "78",
+    "desde": "2014-06-14",
+    "articulos": 270,
+    "comienzos": [
+      {
+        "desde": "2014-09-14",
+        "unidades": [
+          "90", "91", "92", "93", "94", "95", "96", "97", "98", "99", "100", "101", "102", "103", "104", "105", "106", "107", "108",
+          "109", "110", "111", "112", "113", "114", "115", "116", "117", "118", "119", "120", "121", "122", "123", "124", "125", "126", "127"
+        ],
+        "clausula": "a los tres (3) meses de publicado el presente reglamento",
+        "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1103689"
+      }
+    ],
+    "capturas": [
+      {
+        "id": "H1103689",
+        "inicio": "TÍTULO PRELIMINAR: DISPOSICIONES GENERALES",
+        "ocurrencia": 2
+      }
+    ],
+    "aviso": "SPIJ publica los anexos 1, 2 y 3 de este reglamento como archivos PDF. Este texto no los contiene.",
+    "contraste": {
+      "compilacion": "pe-reglamento-servicio-civil-ds-040-2014-pcm",
+      "fecha": "2026-06-06",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR:$)",
+        "^ANEXO 1\\. ÁMBITO DE ACCIÓN[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-reglamento-servicio-civil-locales-ds-041-2014-pcm": {
+    "titulo": "Reglamento del Régimen Especial para Gobiernos Locales de la Ley del Servicio Civil",
+    "estado": "verificado",
+    "inventario": "78",
+    "desde": "2014-06-14",
+    "articulos": 46,
+    "capturas": [
+      {
+        "id": "H1103690",
+        "inicio": "TÍTULO PRELIMINAR: DISPOSICIONES GENERALES",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-servicio-civil-locales-ds-041-2014-pcm",
+      "fecha": "2014-06-14",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR: DISPOSICIONES$\\s+GENERALES\\s+Artículo I\\.- Objeto\\s+El presente)",
+        "^REGLAMENTO DE COMPENSACIONES$[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-reglamento-compensaciones-servicio-civil-ds-138-2014-ef": {
+    "titulo": "Reglamento de Compensaciones de la Ley del Servicio Civil",
+    "estado": "verificado",
+    "inventario": "78",
+    "desde": "2014-06-14",
+    "articulos": 24,
+    "capturas": [
+      {
+        "id": "H1103718",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "cuadros": ["H1103718:304", "H1103718:678", "H1103718:1159"],
+    "aviso": "SPIJ publica los anexos de este reglamento, con los montos de cada puesto, como un archivo PDF. Este texto no los contiene.",
+    "contraste": {
+      "compilacion": "pe-reglamento-compensaciones-servicio-civil-ds-138-2014-ef",
+      "fecha": "2018-12-31",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+        "^ANEXO Nº 01$[\\s\\S]*\\Z"
+      ]
+    }
   }
 }

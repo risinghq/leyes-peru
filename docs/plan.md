@@ -30,8 +30,8 @@ python -m leyes check
 | 3. Four laws, procedure    | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure    | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
-| 5. National inventory      | Laws verified                                            | 49 of 157      | Open   |
-| 5. National inventory      | Laws with dated text                                     | 49 of 157      | Open   |
+| 5. National inventory      | Laws verified                                            | 50 of 157      | Open   |
+| 5. National inventory      | Laws with dated text                                     | 50 of 157      | Open   |
 | 5. First wave, text        | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text        | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure   | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
@@ -40,7 +40,7 @@ python -m leyes check
 | 5. Second wave, text       | Provisions without a known date of commencement          | 1 open         | Open   |
 | 5. Second wave, procedure  | Other amending laws with a bill and a dated approval     | 163 of 166     | Open   |
 | 5. Second wave, procedure  | Approvals with a tally, or a reason for the lack         | 163 of 163     | Closed |
-| 5. Third wave, Laboral     | Inventory rows verified                                  | 26 of 28       | Open   |
+| 5. Third wave, Laboral     | Inventory rows verified                                  | 28 of 28       | Closed |
 
 ## Milestone 1: text of the Constitution
 
@@ -461,8 +461,8 @@ Two first days in force needed a decision:
 
 ### Third wave: Laboral
 
-One of the 28 rows is pending: 78 of the inventory. A row closes when the law
-and its regulation are both in the archive.
+The 28 rows are verified. A row closes when the law and its regulation are both
+in the archive.
 
 - **Micro and small enterprises.** Ley 32353 replaces the consolidated text of
   D. S. 013-2013-PRODUCE from the day after its own regulation is published. No
@@ -478,6 +478,9 @@ and its regulation are both in the archive.
 - **Annexes of telework and of safety at work.** SPIJ links the annexes of D. S.
   002-2023-TR and the forms of D. S. 005-2012-TR as PDF files. The archive holds
   neither, and both texts say so.
+- **Annexes of the Servicio Civil.** SPIJ links annexes 1 to 3 of D. S.
+  040-2014-PCM and the amounts of D. S. 138-2014-EF as PDF files. The archive
+  holds neither, and both texts say so.
 - **Bills.** Ley 25224 has a recorded gap. The Senate index lists bill 3028 on
   the same article, but does not say that it became the law.
 

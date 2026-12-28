@@ -1571,5 +1571,45 @@
     "publicacion": "2025-05-27",
     "captura": "2026-12-28",
     "sha256": "6b751154794531ecceeefc6c358de995f810f10f890e10db337e1beda0402bdf"
+  },
+  "H1081863": {
+    "archivo": "fuentes/spij/H1081863.txt",
+    "titulo": "Ley del Servicio Civil",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1081863",
+    "oficial": true,
+    "publicacion": "2013-07-04",
+    "captura": "2026-12-28",
+    "sha256": "65a2b3dd8eb350194524795225683293ab0b06c7ec2372227a86dec8a1fdb148"
+  },
+  "H1103689": {
+    "archivo": "fuentes/spij/H1103689.txt",
+    "titulo": "Reglamento General de la Ley del Servicio Civil",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1103689",
+    "oficial": true,
+    "publicacion": "2014-06-13",
+    "captura": "2026-12-28",
+    "sha256": "8a51adbba5cb0933f396cd1486b6acb75050327ca869b345b4f14878457a45c8"
+  },
+  "H1103690": {
+    "archivo": "fuentes/spij/H1103690.txt",
+    "titulo": "Reglamento del Régimen Especial para Gobiernos Locales de la Ley del Servicio Civil",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1103690",
+    "oficial": true,
+    "publicacion": "2014-06-13",
+    "captura": "2026-12-28",
+    "sha256": "0ed1f4e0640252818703d0b63f26eea14e31570925944b53add8816e1c6cd4fd"
+  },
+  "H1103718": {
+    "archivo": "fuentes/spij/H1103718.txt",
+    "titulo": "Reglamento de Compensaciones de la Ley del Servicio Civil",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1103718",
+    "oficial": true,
+    "publicacion": "2014-06-13",
+    "captura": "2026-12-28",
+    "sha256": "f060c3a5c8e977b3639ca826ae25b491b5b39dd8ba444ffa77cadfdf4a784b12"
   }
 }

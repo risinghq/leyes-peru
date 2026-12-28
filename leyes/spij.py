@@ -324,7 +324,15 @@ class Lector:
             self.abrir(clave, "disposicion", numero, disposicion[0].strip(' "“'), sumilla, g.APERTURA.match(texto))
             self.agregar_resto(numero, texto, disposicion.end())
             return True
+        if disposicion and self.sustituye_la_disposicion(disposicion[1]):
+            self.agregar(numero, texto[: disposicion.start(1)] + texto[disposicion.end():])
+            self.reconocer_sumilla()
+            return True
         return False
+
+    def sustituye_la_disposicion(self, ordinal):
+        """El texto nuevo de una disposición repite su ordinal, que no es parte del texto."""
+        return self.espera is not None and self.actual is not None and self.actual.id.endswith(f"-{g.identificador(ordinal)}")
 
     def empezar_seccion(self, disposiciones):
         nombre = g.identificador(disposiciones[1])
@@ -351,7 +359,7 @@ class Lector:
 
     def leer_disposicion_titulada(self, numero, texto, titulada):
         ordinal = g.identificador(titulada[1])
-        if self.espera is not None and self.actual is not None and self.actual.id.endswith(f"-{ordinal}"):
+        if self.sustituye_la_disposicion(ordinal):
             self.agregar(numero, texto[: titulada.start(1)] + texto[titulada.end():])
             return
 
@@ -942,11 +950,23 @@ class Lector:
         if resolucion["accion"] not in {"cerrar", "sustituir"}:
             raise ValueError(f"acción de revisión desconocida: {resolucion['accion']}")
 
-        prefijos = resolucion["parrafos"] if resolucion["accion"] == "sustituir" else [resolucion["parrafo"]]
-        ultimo = self.cerrar_parrafos(resolucion, prefijos, espera.acto)
+        if "desde" in resolucion:
+            ultimo = self.cerrar_tramo(resolucion, espera.acto)
+        else:
+            prefijos = resolucion["parrafos"] if resolucion["accion"] == "sustituir" else [resolucion["parrafo"]]
+            ultimo = self.cerrar_parrafos(resolucion, prefijos, espera.acto)
         if resolucion["accion"] == "sustituir":
             self.apartar(ultimo)
             self.espera = replace(espera, sustituye=False)
+
+    def cerrar_tramo(self, resolucion, acto):
+        """Cierra desde el párrafo señalado hasta la anotación y devuelve el último. Sirve para cuadros con celdas iguales."""
+        primero = self.parrafo_vigente(resolucion, resolucion["desde"])
+        parrafos = self.actual.parrafos
+        tramo = [p for p in parrafos[parrafos.index(primero):] if p.hasta is None]
+        for parrafo in tramo:
+            parrafo.hasta, parrafo.acto_fin = acto.desde, acto.id
+        return tramo[-1]
 
     def cerrar_parrafos(self, resolucion, prefijos, acto):
         """Cierra los párrafos que empiezan así y devuelve el último."""
