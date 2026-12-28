@@ -114,7 +114,7 @@ RESOLUCION_SBS = re.compile(r"^resolucion-sbs-0*(\d+-\d{4})(?:-sbs)?$")
 # El Título Preliminar del Código Tributario llama «Norma I: …» a sus artículos.
 NORMA = re.compile(r"^\s*[\"“”«']?\s*Norma\s+[IVXL]+\s*:", re.IGNORECASE)
 ARTICULO = re.compile(
-    r"^\s*[\"“”«']?\s*(?:Art[íi]culo(?:\s+|(?=\d))|Norma\s+(?=[IVXL]+\s*:))(\d+(?:\s*-\s*[A-ZÑ]{1,2}(?![A-Za-záéíóúñ])|\s*\.\s*-\s*[A-Z](?=\s*\.\s*-)|\s+[A-Z](?=\s*\.\s*-))?|[IVXL]+)(?:\s*[°º]|o\b)?"
+    r"^\s*[\"“”«']?\s*(?:Art[íi]culo(?:\s+|(?=\d))|Norma\s+(?=[IVXL]+\s*:))(\d+(?:\s*-\s*[A-ZÑ]{1,2}(?![A-Za-záéíóúñ])(?:-\d{1,2}(?=\s*\.\s*-))?|\s*\.\s*-\s*[A-Z](?=\s*\.\s*-)|\s+[A-Z](?=\s*\.\s*-))?|[IVXL]+)(?:\s*[°º]|o\b)?"
     r"(?:\s*\(art[^)]{1,40}\))?\s*(?:\.\s*-|[.:]|-|–|(?=\s(?-i:[A-ZÁÉÍÓÚ])[^\s.;:]{1,}))\s*",
     re.IGNORECASE,
 )
@@ -169,7 +169,7 @@ PLURAL_DE_DISPOSICION = {
     "transitoria": "transitorias", "final": "finales", "complementaria": "complementarias", "derogatoria": "derogatorias",
 }
 ETIQUETA = re.compile(
-    r"^\s*[\"“”']?\s*(\d+(?:-[A-ZÑ]|\.[A-ZÑ](?=\.\d))?(?:\.\d+)+(?:-[A-ZÑ])?)(?:\.\s*-?\s*|\s+)(?=\S)"
+    r"^\s*[\"“”']?\s*(\d+(?:-[A-ZÑ](?:-\d{1,2})?|\.[A-ZÑ](?=\.\d))?(?:\.\d+)+(?:-[A-ZÑ])?)(?:\.\s*-?\s*|\s+)(?=\S)"
     r"|^\s*[\"“”']?\s*(\d{1,2}|[a-zñ]{1,2}|[IVX]{1,5})\s*(?:\)|\.\s*-|\.(?!\d|[A-Z]\d)|-)\s*\S"
 )
 # «Literales y párrafo» no cita el literal y.

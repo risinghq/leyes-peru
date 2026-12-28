@@ -419,8 +419,9 @@ Some captures need one more key in `catalogo/instrumentos.json`:
   key lists the heading line of the second one, and its unit takes the suffix
   `-repetido`.
 - `cuadros`: the article prints a table, and the capture gives one line per
-  cell. The key lists the heading line of each such unit. The check for a
-  repeated paragraph skips it.
+  cell, or it lists requirements for several cases and some of them repeat. The
+  key lists the heading line of each such unit. The check for a repeated
+  paragraph skips it.
 - `ocurrencia_fin`: in an entry of `capturas`, the closing line in `fin` appears
   more than once, and the number says which one ends the law.
 

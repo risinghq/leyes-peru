@@ -560,6 +560,19 @@ class CodigosTest(unittest.TestCase):
         self.assertNotIn(titulo, consulta("ver", "3", *norma).stdout)
         self.assertIn(titulo, consulta("ver", "4", *norma).stdout)
 
+    def test_el_texto_sin_punto_final_no_es_el_titulo_del_articulo_que_sigue(self):
+        norma = ("--norma", "pe-reglamento-patrimonio-cultural-ds-011-2006-ed")
+        texto = "Cualquier modalidad de proyecto de investigación relativa a patrimonio cultural subacuático"
+
+        self.assertIn(texto, consulta("ver", "73", *norma).stdout)
+        self.assertNotIn(texto, consulta("ver", "74", *norma).stdout)
+
+    def test_un_articulo_incorporado_con_letra_y_numero_conserva_su_titulo_y_sus_numerales(self):
+        articulo = consulta("ver", "28-A-1", "--norma", "pe-reglamento-patrimonio-cultural-ds-011-2006-ed").stdout
+
+        self.assertIn("\n*Autorización sectorial para la ejecución de inversiones en espacios públicos", articulo)
+        self.assertIn("\n28-A-1.2 La autorización del Ministerio de Cultura", articulo)
+
     def test_los_parrafos_agregados_a_un_texto_sustituido_no_fechan_a_sus_vecinos(self):
         norma = ("--norma", "pe-ley-organica-municipalidades-ley-27972")
         antes = consulta("ver", "133", *norma, "--fecha", "2025-06-16").stdout

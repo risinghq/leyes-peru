@@ -267,7 +267,7 @@ class Lector:
         if self.previa is None:
             return ""
         texto = g.RECTIFICACION.sub("", self.previa[1])
-        if self.falta_el_nombre_del_nivel() or not g.es_rotulo(texto):
+        if self.falta_el_nombre_del_nivel() or self.falta_el_texto_del_articulo() or not g.es_rotulo(texto):
             self.volcar_previa()
             return ""
         self.previa = None
@@ -275,6 +275,10 @@ class Lector:
 
     def falta_el_nombre_del_nivel(self):
         return self.actual is not None and self.actual.clase == "nivel" and not self.vivos()
+
+    def falta_el_texto_del_articulo(self):
+        """Tras el título de un artículo sin párrafos viene su texto, aunque la publicación omita el punto final."""
+        return self.actual is not None and self.actual.clase == "articulo" and not self.actual.parrafos
 
     def leer_encabezado(self, numero, texto):
         sin_marcas, _ = g.separar_marcas(g.RECTIFICACION.sub("", texto))
@@ -466,9 +470,12 @@ class Lector:
 
     def reconocer_sumilla(self):
         ultimo = self.actual.parrafos[-1]
-        if self.citas and ultimo.cita == self.citas[-1].numero and g.es_rotulo(ultimo.texto):
+        if self.citas and ultimo.cita == self.citas[-1].numero and self.es_titulo_de_la_unidad(ultimo.texto):
             ultimo.texto = ultimo.texto.removesuffix("-").rstrip(" .")
             ultimo.es_sumilla = True
+
+    def es_titulo_de_la_unidad(self, texto):
+        return g.es_rotulo(texto, maximo=300 if self.actual.clase == "articulo" else 220)
 
     def clave_articulo(self, articulo):
         if self.seccion:
@@ -480,8 +487,7 @@ class Lector:
     def agregar_resto(self, numero, texto, inicio):
         resto = texto[inicio:]
         sin_marcas, marcas = g.separar_marcas(g.RECTIFICACION.sub("", resto))
-        maximo = 300 if self.actual.clase == "articulo" else 220
-        if not sin_marcas or marcas or not g.es_rotulo(sin_marcas, maximo):
+        if not sin_marcas or marcas or not self.es_titulo_de_la_unidad(sin_marcas):
             if resto:
                 self.agregar(numero, resto)
             return

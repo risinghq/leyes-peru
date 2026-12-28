@@ -2616,5 +2616,57 @@
         "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
       ]
     }
+  },
+  "pe-ley-patrimonio-cultural-ley-28296": {
+    "titulo": "Ley General del Patrimonio Cultural de la Nación",
+    "estado": "verificado",
+    "inventario": "80006",
+    "desde": "2004-07-23",
+    "articulos": 54,
+    "capturas": [
+      {
+        "id": "H870717",
+        "inicio": "TÍTULO PRELIMINAR",
+        "ocurrencia": 1,
+        "fin": "POR TANTO"
+      }
+    ],
+    "incorporaciones": {
+      "H870717:1175": {"anotacion": "H870717:1191", "acto": "ley-31770"},
+      "H870717:1212": {"anotacion": "H870717:1224", "acto": "ley-31770"}
+    },
+    "contraste": {
+      "compilacion": "pe-ley-patrimonio-cultural-ley-28296",
+      "fecha": "2026-01-25",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+        "^POR TANTO:?[\\s\\S]*"
+      ]
+    }
+  },
+  "pe-reglamento-patrimonio-cultural-ds-011-2006-ed": {
+    "titulo": "Reglamento de la Ley General del Patrimonio Cultural de la Nación",
+    "estado": "verificado",
+    "inventario": "80006",
+    "desde": "2006-06-03",
+    "articulos": 105,
+    "capturas": [
+      {
+        "id": "H918351",
+        "inicio": "CAPÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "incorporaciones": {
+      "H918351:2053": {"anotacion": "H918351:2243", "acto": "decreto-supremo-007-2017-mc"}
+    },
+    "cuadros": ["H918351:1401"],
+    "contraste": {
+      "compilacion": "pe-reglamento-patrimonio-cultural-ds-011-2006-ed",
+      "fecha": "2026-01-24",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^CAPÍTULO 1$)"
+      ]
+    }
   }
 }

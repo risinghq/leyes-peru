@@ -13159,6 +13159,57 @@
       }
     ]
   },
+  "ley-30395": {
+    "proyecto": "04855/2015-CR",
+    "acumulados": [
+      "04865/2015-CR",
+      "04884/2015-CR",
+      "04890/2015-CR",
+      "04897/2015-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/04855",
+    "seguimientos": [
+      {
+        "fecha": "2015-10-22",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 56 votos a favor, 7 en contra y 3 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/39c13bc4524a7f850525810c004ea50b/$FILE/AV0485520151022.pdf#page=2",
+        "votos": {
+          "favor": 56,
+          "contra": 7,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2015-10-22",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 54 votos a favor, 12 en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/a537fa8f99d0d77e0525810c004f0ff2/$FILE/AV0485520151022.pdf#page=2",
+        "votos": {
+          "favor": 54,
+          "contra": 12,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2015-11-25",
+        "estado": "APROBADA LA INSISTENCIA",
+        "detalle": "El Pleno aprobó la insistencia en la autógrafa observada por 66 votos a favor, 8 en contra y 3 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/45a5f081a5976341052581090051826c/$FILE/AV0485520151125.pdf#page=2",
+        "votos": {
+          "favor": 66,
+          "contra": 8,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2015-12-22",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30395",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30395-LEY.pdf"
+      }
+    ]
+  },
   "ley-30403": {
     "proyecto": "00661/2011-CR",
     "acumulados": [
@@ -20846,6 +20897,114 @@
         "fecha": "2022-10-14",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE INCORPORA EL TITULO PRELIMINAR A LA LEY 26859, LEY ORGÁNICA DE ELECCIONES"
+      }
+    ]
+  },
+  "ley-31770": {
+    "proyecto": "00065/2021-CR",
+    "acumulados": [
+      "01357/2021-CR",
+      "01437/2021-CR",
+      "01856/2021-CR",
+      "02245/2021-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2023-06-05",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31770 - LEY QUE MODIFICA LA LEY 28296, LEY GENERAL DEL PATRIMONIO CULTURAL DE LA NACIÓN"
+      },
+      {
+        "fecha": "2023-06-05",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31770"
+      },
+      {
+        "fecha": "2023-05-15",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 220 - LEY QUE MODIFICA LA LEY 28296, LEY GENERAL DEL PATRIMONIO CULTURAL DE LA NACIÓN"
+      },
+      {
+        "fecha": "2023-04-28",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 82 votos a favor, 2 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTkzMzc=/pdf",
+        "votos": {
+          "favor": 82,
+          "contra": 2,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-04-28",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - NUEVO TEXTO SUSTITUTORIO · 83 votos a favor, 2 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTkzMzI=/pdf",
+        "votos": {
+          "favor": 83,
+          "contra": 2,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-04-27",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "NUEVO TEXTO SUSTITUTORIO DE LA COMISIÓN DE CULTURA - LEY QUE MODIFICA LA LEY 28296, LEY GENERAL DEL PATRIMONIO CULTURAL DE LA NACIÓN"
+      },
+      {
+        "fecha": "2023-04-27",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CULTURA - LEY QUE MODIFICA LA LEY 28296, LEY GENERAL DEL PATRIMONIO CULTURAL DE LA NACIÓN"
+      },
+      {
+        "fecha": "2023-04-27",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE CULTURA (RECHAZADA)"
+      },
+      {
+        "fecha": "2023-04-27",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 27 DE ABRIL DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-04-10",
+        "estado": "CON DICTAMEN",
+        "detalle": "Cultura y Patrimonio Cultural · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28296, LEY GENERAL DEL PATRIMONIO CULTURAL DE LA NACIÓN"
+      },
+      {
+        "fecha": "2023-01-06",
+        "estado": "EN COMISIÓN",
+        "detalle": "Cultura y Patrimonio Cultural · RETIRO DE LA SOLICITUD DE RECONSIDERACIÓN A LA VOTACIÓN, PRESENTADA POR EL CONGRESISTA PAREDES GONZALES"
+      },
+      {
+        "fecha": "2022-12-28",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN A LA VOTACIÓN PRESENTADA POR EL CONGRESISTA PAREDES GONZALES"
+      },
+      {
+        "fecha": "2022-12-28",
+        "estado": "PASA A COMISIÓN",
+        "detalle": "Cultura y Patrimonio Cultural · ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE CULTURA (APROBADA)"
+      },
+      {
+        "fecha": "2022-09-14",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE SETIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-06-22",
+        "estado": "CON DICTAMEN",
+        "detalle": "Cultura y Patrimonio Cultural · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28296, LEY GENERAL DEL PATRIMONIO CULTURAL DE LA NACIÓN (EN RELATORÍA 22/06/22)"
+      },
+      {
+        "fecha": "2021-08-26",
+        "estado": "EN COMISIÓN",
+        "detalle": "Cultura y Patrimonio Cultural"
+      },
+      {
+        "fecha": "2021-08-26",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY 28296, LEY GENERAL DEL PATRIMONIO CULTURAL DE LA NACIÓN"
       }
     ]
   },
