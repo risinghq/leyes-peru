@@ -90,7 +90,16 @@ def buscar(consulta="", estado=None, clase=None, clave=None):
 
 @cache
 def por_numero(clave):
-    return {numero_impreso(fila["proyecto"]): fila for codigo, fila in filas(clave) if codigo == "C"}
+    return {
+        numero_impreso(fila["proyecto"]): fila
+        for codigo, fila in filas(clave)
+        if codigo == "C" and not de_otro_periodo(fila["proyecto"], clave)
+    }
+
+
+def de_otro_periodo(impreso, clave):
+    """El registro de 2006 imprime 44 proyectos de 2011 en lugar de los suyos."""
+    return bool(IDENTIFICADOR.fullmatch(impreso)) and periodo_de(impreso) != clave
 
 
 def periodo_de(proyecto):
@@ -98,8 +107,11 @@ def periodo_de(proyecto):
     # El Congreso Constituyente siguió con su propia numeración hasta julio de 1995, cuando empezó otro período.
     if proyecto.endswith("-CCD"):
         return None
-    iniciados = [clave for clave in periodos() if int(clave) <= anio_de(proyecto)]
-    return max(iniciados, default=None)
+    return periodo_del_anio(anio_de(proyecto))
+
+
+def periodo_del_anio(anio):
+    return max((clave for clave in periodos() if int(clave) <= anio), default=None)
 
 
 def anios_posibles(presentacion):

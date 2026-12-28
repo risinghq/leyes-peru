@@ -57,7 +57,13 @@ def ubicar(ley):
 def seguir(numero, clave):
     """La ficha de seguimiento de un proyecto, con su dirección, o None si el registro no la tiene."""
     url = seguimiento.ubicar(proyectos.periodo(clave)["vista"], numero, pedir)
-    return url and {"url": url, **seguimiento.leer(digital.lineas(pagina(url), url))}
+    if url is None:
+        return None
+    ficha = seguimiento.leer(digital.lineas(pagina(url), url))
+    # Algunas fichas de 2006 son de un proyecto de 2011 con el mismo número.
+    if ficha["anio"] and proyectos.periodo_del_anio(ficha["anio"]) != clave:
+        return None
+    return {"url": url, **ficha}
 
 
 def identificador(numero, clave, presentado):
