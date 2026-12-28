@@ -1937,6 +1937,30 @@
       }
     ]
   },
+  "ley-27006": {
+    "proyecto": "03983/1998-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03983",
+    "seguimientos": [
+      {
+        "fecha": "1998-11-19",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 59 votos a favor, 2 en contra y 1 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/4026eba882b2b4490525800600780f0f/$FILE/AV0398319981119.pdf#page=2",
+        "votos": {
+          "favor": 59,
+          "contra": 2,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "1998-12-03",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27006",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/dab352136443b8440525800600798c70/$FILE/L27006.pdf"
+      }
+    ]
+  },
   "ley-27019": {
     "proyecto": "03440/1997-PE",
     "acumulados": [],
@@ -2873,6 +2897,32 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 27309, Ley que incorpora los delitos informáticos al Código Penal.",
         "fuente": "https://www.leyes.congreso.gob.pe/documentos/Leyes/27310.pdf#page=1"
+      }
+    ]
+  },
+  "ley-27326": {
+    "proyecto": "05153/1999-CR",
+    "acumulados": [
+      "05377/1999-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/05153",
+    "seguimientos": [
+      {
+        "fecha": "2000-07-11",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 60 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/cbb4859b989a889105257ead0067b975/$FILE/AV05153000711.PDF#page=2",
+        "votos": {
+          "favor": 60,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2000-07-24",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27326",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/8ce40fbc02dbaba605257ead00680d35/$FILE/27326-LEY.PDF"
       }
     ]
   },
@@ -4490,6 +4540,35 @@
       }
     ]
   },
+  "ley-28051": {
+    "proyecto": "01908/2001-CR",
+    "acumulados": [
+      "04255/2002-CR",
+      "04348/2002-CR",
+      "04633/2002-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/01908",
+    "seguimientos": [
+      {
+        "fecha": "2003-07-03",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el texto, salvo una disposición complementaria, por 14 votos a favor, 1 en contra y 0 abstenciones. Votó aparte la disposición que permite pactar el plazo para que el beneficio pase a la remuneración computable: el Diario de los Debates imprime 9 votos a favor y 7 en contra; el decreto de votación, 19 a favor y 7 en contra.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/8436a4f8a81d0cb9052574f30077e964/$FILE/DV01908030703.pdf#page=1",
+        "votos": {
+          "favor": 14,
+          "contra": 1,
+          "abstencion": 0
+        },
+        "sin_lista": "El decreto de votación de la Comisión Permanente solo da el total."
+      },
+      {
+        "fecha": "2003-08-02",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28051",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/4a9eb81840c76388052574ad0051f48c/$FILE/L28051.PDF"
+      }
+    ]
+  },
   "ley-28117": {
     "proyecto": "08029/2003-PJ",
     "acumulados": [],
@@ -5925,6 +6004,30 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 28582",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/ca2e9534c888037105257475007f709c/$FILE/28582.pdf"
+      }
+    ]
+  },
+  "ley-28584": {
+    "proyecto": "12839/2004-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/12839",
+    "seguimientos": [
+      {
+        "fecha": "2005-06-21",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 47 votos a favor, 3 en contra y 18 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/84c0147a061825550525746c005311d3/$FILE/AV12839210605.pdf#page=2",
+        "votos": {
+          "favor": 47,
+          "contra": 3,
+          "abstencion": 18
+        }
+      },
+      {
+        "fecha": "2005-07-21",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28584",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/4fb8d69a3ec564260525746c005367a0/$FILE/28584.pdf"
       }
     ]
   },
@@ -8268,6 +8371,43 @@
       }
     ]
   },
+  "ley-29463": {
+    "proyecto": "01474/2006-CR",
+    "acumulados": [
+      "02167/2007-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/01474",
+    "seguimientos": [
+      {
+        "fecha": "2009-11-19",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 51 votos a favor, 0 en contra y 1 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/73c9f229d64069b40525767a00582af2/$FILE/AV01474191109.pdf#page=2",
+        "votos": {
+          "favor": 51,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2009-11-19",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 52 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/0fe737c0bf24446e0525767a00584798/$FILE/AVSV01474191109.pdf#page=2",
+        "votos": {
+          "favor": 52,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2009-11-28",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29463",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/b74d566e8b5426920525767e00613ac2/$FILE/L29463.pdf"
+      }
+    ]
+  },
   "ley-29472": {
     "proyecto": "03551/2009-PE",
     "acumulados": [],
@@ -9375,6 +9515,55 @@
       }
     ]
   },
+  "ley-29849": {
+    "proyecto": "00086/2011-CR",
+    "acumulados": [
+      "00237/2011-CR",
+      "00367/2011-CR",
+      "00468/2011-CR",
+      "00514/2011-CR",
+      "00573/2011-CR",
+      "00666/2011-PE",
+      "00676/2011-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00086",
+    "seguimientos": [
+      {
+        "fecha": "2012-03-15",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 56 votos a favor, 22 en contra y 3 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/0be647779595e17b05257a0c0072af2e/$FILE/AV0008615032012.pdf#page=2",
+        "votos": {
+          "favor": 56,
+          "contra": 22,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2012-03-15",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 56 votos a favor, 20 en contra y 4 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/89da5530ac694cb605257a0c00731187/$FILE/ESV0008615032012.pdf#page=2",
+        "votos": {
+          "favor": 56,
+          "contra": 20,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2012-03-15",
+        "estado": "RECHAZADO",
+        "detalle": "El Pleno rechazó el dictamen en mayoría, que derogaba el Decreto Legislativo 1057, con 22 votos a favor, 60 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/723210be1ee57c5205257a0c0072e5de/$FILE/AV0008615032012.-.pdf#page=2"
+      },
+      {
+        "fecha": "2012-04-06",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29849",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos//ExpVirPal/Normas_Legales/29849-LEY.pdf"
+      }
+    ]
+  },
   "ley-29859": {
     "proyecto": "00103/2011-CR",
     "acumulados": [],
@@ -10185,6 +10374,47 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 30055",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos//ExpVirPal/Normas_Legales/30055-LEY.pdf"
+      }
+    ]
+  },
+  "ley-30057": {
+    "proyecto": "01846/2012-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01846",
+    "seguimientos": [
+      {
+        "fecha": "2013-06-26",
+        "estado": "RECHAZADO",
+        "detalle": "El Pleno rechazó el dictamen de la Comisión de Trabajo con 48 votos a favor, 54 en contra y 3 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/fd90bdaf678e661905257ba40057e24a/$FILE/AV0184626062013.pdf#page=2"
+      },
+      {
+        "fecha": "2013-07-02",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 57 votos a favor, 45 en contra y 3 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/43f285503ec0b34805257ba40059bf29/$FILE/AV0184602072013.pdf#page=2",
+        "votos": {
+          "favor": 57,
+          "contra": 45,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2013-07-02",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 57 votos a favor, 42 en contra y 6 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/cd2fcc497bda6b6c05257ba40059e484/$FILE/ESV0184602072013.pdf#page=2",
+        "votos": {
+          "favor": 57,
+          "contra": 42,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2013-07-04",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30057",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/7ce03f1da587b70705257baa004f1636/$FILE/FE30057.pdf"
       }
     ]
   },
@@ -11963,6 +12193,60 @@
         "fecha": "2016-01-08",
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "El expediente registra la publicación de la Ley 30407."
+      }
+    ]
+  },
+  "ley-30408": {
+    "proyecto": "02782/2013-CR",
+    "acumulados": [
+      "01424/2012-CR",
+      "01795/2012-CR",
+      "02953/2013-CR",
+      "03011/2013-CR",
+      "03027/2013-CR",
+      "03656/2013-CR",
+      "04080/2014-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01424",
+    "seguimientos": [
+      {
+        "fecha": "2015-10-15",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 69 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/6848c30736589cba052580c1006eb3d4/$FILE/AV0278220151015.pdf#page=2",
+        "votos": {
+          "favor": 69,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2015-10-15",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 67 votos a favor, 0 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/26dff9b5dffd83bf052580c1006edb55/$FILE/ESV0278220151015.pdf#page=2",
+        "votos": {
+          "favor": 67,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2015-12-11",
+        "estado": "APROBADA LA INSISTENCIA",
+        "detalle": "El Pleno aprobó la insistencia por 65 votos a favor, 1 en contra y 0 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/c79498a21ad53e9a052580c100693fbd/$FILE/AV0142420151211.pdf#page=2",
+        "votos": {
+          "favor": 65,
+          "contra": 1,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2016-01-08",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30408",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30408-LEY.pdf"
       }
     ]
   },
@@ -14582,6 +14866,71 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 31126",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31126-LEY.pdf"
+      }
+    ]
+  },
+  "ley-31131": {
+    "proyecto": "01455/2016-CR",
+    "acumulados": [
+      "01730/2017-CR",
+      "01744/2017-PJ",
+      "01844/2017-MP",
+      "01852/2017-CR",
+      "01888/2017-CR",
+      "02181/2017-CR",
+      "02580/2017-CR",
+      "05379/2020-CR",
+      "05418/2020-CR",
+      "05550/2020-CR",
+      "05605/2020-CR",
+      "06178/2020-CR",
+      "06255/2020-CR",
+      "06262/2020-CR",
+      "06319/2020-CR",
+      "06508/2020-CR",
+      "06585/2020-CR",
+      "06765/2020-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01455",
+    "seguimientos": [
+      {
+        "fecha": "2020-12-11",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 113 votos a favor, 1 en contra y 7 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNTS01455-20201211.pdf",
+        "votos": {
+          "favor": 113,
+          "contra": 1,
+          "abstencion": 7
+        }
+      },
+      {
+        "fecha": "2020-12-11",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 113 votos a favor, 1 en contra y 3 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNESVTS01455-20201211.pdf",
+        "votos": {
+          "favor": 113,
+          "contra": 1,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2021-03-04",
+        "estado": "APROBADA LA INSISTENCIA",
+        "detalle": "El Pleno aprobó la insistencia por 94 votos a favor, 0 en contra y 6 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0145520210304.pdf#page=2",
+        "votos": {
+          "favor": 94,
+          "contra": 0,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2021-03-09",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31131",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31131-LEY.pdf"
       }
     ]
   },
@@ -17771,6 +18120,140 @@
       }
     ]
   },
+  "ley-31703": {
+    "proyecto": "02875/2022-CR",
+    "acumulados": [
+      "02307/2021-CR",
+      "02509/2021-CR",
+      "02536/2021-CR",
+      "02684/2021-CR",
+      "02720/2021-CR",
+      "02749/2022-CR",
+      "02756/2022-CR",
+      "03352/2022-CR",
+      "03771/2022-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2023-03-10",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31703 - LEY QUE INCORPORA AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728, LEY DE PRODUCTIVIDAD Y COMPETITIVIDAD LABORAL, A LOS TRABAJADORES DEL SEGURO SOCIAL DE SALUD (ESSALUD) QUE SE ENCUENTRAN BAJO EL RÉGIMEN DEL CONTRATO ADMINISTRATIVO DE SERVICIOS (CAS) CON CONTRATO A PLAZO INDETERMINADO"
+      },
+      {
+        "fecha": "2023-03-09",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31703"
+      },
+      {
+        "fecha": "2023-03-09",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE INCORPORA AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728, LEY DE PRODUCTIVIDAD Y COMPETITIVIDAD LABORAL, A LOS TRABAJADORES DEL SEGURO SOCIAL DE SALUD (ESSALUD) QUE SE ENCUENTRAN BAJO EL RÉGIMEN DEL CONTRATO ADMINISTRATIVO DE SERVICIOS (CAS) CON CONTRATO A PLAZO INDETERMINADO (INSISTENCIA)"
+      },
+      {
+        "fecha": "2023-03-03",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 111 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTAyMDY=/pdf",
+        "votos": {
+          "favor": 111,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2023-03-03",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "CON ACUERDO DE LA JUNTA DE PORTAVOCES SE INCLUYÓ EN LA AGENDA DEL PLENO"
+      },
+      {
+        "fecha": "2023-02-17",
+        "estado": "CON DICTAMEN",
+        "detalle": "Salud y Población · POR UNANIMIDAD - INSISTENCIA - INSISTENCIA (EN RELATORÍA 17/02/2023)"
+      },
+      {
+        "fecha": "2023-02-16",
+        "estado": "CON DICTAMEN",
+        "detalle": "Trabajo y Seguridad Social · POR UNANIMIDAD - INSISTENCIA - INSISTENCIA"
+      },
+      {
+        "fecha": "2023-02-03",
+        "estado": "CON DICTAMEN",
+        "detalle": "Presupuesto y Cuenta General de la República · POR UNANIMIDAD - INSISTENCIA - INSISTENCIA"
+      },
+      {
+        "fecha": "2023-01-19",
+        "estado": "EN COMISIÓN",
+        "detalle": "Presupuesto y Cuenta General de la República · Trabajo y Seguridad Social · Salud y Población"
+      },
+      {
+        "fecha": "2023-01-18",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTE DE LA REPÚBLICA"
+      },
+      {
+        "fecha": "2023-01-18",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTE DE LA REPÚBLICA"
+      },
+      {
+        "fecha": "2022-12-28",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 105 - LEY QUE INCORPORA AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728, LEY DE PRODUCTIVIDAD Y COMPETITIVIDAD LABORAL, A LOS TRABAJADORES DEL SEGURO SOCIAL DE SALUD (ESSALUD) QUE SE ENCUENTRAN BAJO EL RÉGIMEN DEL CONTRATO ADMINISTRATIVO DE SERVICIOS (CAS) CON CONTRATO A PLAZO INDETERMINADO"
+      },
+      {
+        "fecha": "2022-12-21",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 109 votos a favor, 0 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzIzNjQ=/pdf",
+        "votos": {
+          "favor": 109,
+          "contra": 0,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2022-12-21",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 106 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzIzNDI=/pdf",
+        "votos": {
+          "favor": 106,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2022-12-21",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "SE ACUMULA EL PROYECTO DE LEY 3771 AL DICTAMEN DE LA COMISIÓN DE PRESUPUESTO RECAÍDO EN EL PROYECTO DE LEY 2307 Y OTROS"
+      },
+      {
+        "fecha": "2022-12-14",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 13 DE DICIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-11-16",
+        "estado": "CON DICTAMEN",
+        "detalle": "Presupuesto y Cuenta General de la República · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE INCORPORA AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728 \"LEY DE PRODUCTIVIDAD Y COMPETITIVIDAD LABORAL\" A LOS TRABAJADORES DE SEGURO SOCIAL DE SALUD (ESSALUD) QUE SE ENCUENTRAN BAJO EL RÉGIMEN DEL CONTRATO ADMINISTRATIVO DE SERVICIOS (CAS) CON CONTRATO A PLAZO INDETERMINADO"
+      },
+      {
+        "fecha": "2022-11-15",
+        "estado": "CON DICTAMEN",
+        "detalle": "Trabajo y Seguridad Social · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE PRECISA LOS REQUISITOS PARA INCORPORAR A LOS TRABAJADORES PROFESIONALES, NO PROFESIONALES, ASISTENCIALES Y ADMINISTRATIVOS DE ESSALUD, QUE SE ENCUENTRAN BAJO EL RÉGIMEN DE CONTRATACIÓN ADMINISTRATIVA DE SERVICIOS, AL RÉGIMEN DEL DECRETO LEGISLATIVO 728"
+      },
+      {
+        "fecha": "2022-08-24",
+        "estado": "EN COMISIÓN",
+        "detalle": "Presupuesto y Cuenta General de la República · Trabajo y Seguridad Social"
+      },
+      {
+        "fecha": "2022-08-23",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE PRORROGA LA VIGENCIA DE LA INCORPORACIÓN AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728 A LOS TRABAJADORES PROFESIONALES, NO PROFESIONALES, ASISTENCIALES Y ADMINISTRATIVOS DE ESSALUD QUE SE ENCUENTRAN BAJO EL RÉGIMEN DE CONTRATACIÓN ADMINISTRATIVA DE SERVICIOS"
+      }
+    ]
+  },
   "ley-31718": {
     "proyecto": "00836/2021-MP",
     "acumulados": [],
@@ -20476,6 +20959,112 @@
       }
     ]
   },
+  "ley-31991": {
+    "proyecto": "06275/2023-CR",
+    "acumulados": [
+      "05755/2023-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2024-03-23",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31991 - LEY DEL CUERPO DE GUARDAPARQUES DEL PERÚ"
+      },
+      {
+        "fecha": "2024-03-21",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31991"
+      },
+      {
+        "fecha": "2024-03-21",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY DEL CUERPO DE GUARDAPARQUES DEL PERÚ (INSISTENCIA)"
+      },
+      {
+        "fecha": "2024-03-13",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA · 100 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTczMDE3/pdf",
+        "votos": {
+          "favor": 100,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2024-03-13",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 13 DE MARZO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-02-26",
+        "estado": "CON DICTAMEN",
+        "detalle": "Trabajo y Seguridad Social · Pueblos Andinos, Amazónicos y Afroperuanos, Ambiente y Ecología · EN MAYORÍA - INSISTENCIA - DICTAMEN CONJUNTO DE LAS COMISIONES DE TRABAJO Y DE PUEBLOS ANDINOS (EN RELATORÍA 26/02/2024)"
+      },
+      {
+        "fecha": "2024-01-25",
+        "estado": "EN COMISIÓN",
+        "detalle": "Trabajo y Seguridad Social · Pueblos Andinos, Amazónicos y Afroperuanos, Ambiente y Ecología"
+      },
+      {
+        "fecha": "2024-01-25",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+      },
+      {
+        "fecha": "2024-01-10",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 133 - LEY DEL CUERPO DE GUARDAPARQUES DEL PERÚ"
+      },
+      {
+        "fecha": "2023-12-14",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERADO DE SEGUNDA VOTACIÓN · 111 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU1MDYy/pdf",
+        "votos": {
+          "favor": 111,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2023-12-14",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 112 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU1MDU0/pdf",
+        "votos": {
+          "favor": 112,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2023-12-14",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO CONJUNTO PRESENTADO POR LAS COMISIONES DE TRABAJO Y DE PUEBLOS ANDINOS - LEY DEL CUERPO DE GUARDAPARQUES DEL PERÚ"
+      },
+      {
+        "fecha": "2023-12-11",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE DICIEMBRE DE 2023, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN DEL DICTAMEN CONJUNTO DE LAS COMISIONES DE TRABAJO Y DE PUEBLOS ANDINOS Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-12-06",
+        "estado": "CON DICTAMEN",
+        "detalle": "Trabajo y Seguridad Social · Pueblos Andinos, Amazónicos y Afroperuanos, Ambiente y Ecología · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - DICTAMEN CONJUNTO DE LAS COMISIONES DE TRABAJO Y DE PUEBLOS ANDINOS - LEY DEL CUERPO DE GUARDAPARQUES DEL PERÚ (EN RELATORÍA 06/12/2023)"
+      },
+      {
+        "fecha": "2023-11-03",
+        "estado": "EN COMISIÓN",
+        "detalle": "Pueblos Andinos, Amazónicos y Afroperuanos, Ambiente y Ecología · Trabajo y Seguridad Social"
+      },
+      {
+        "fecha": "2023-10-31",
+        "estado": "PRESENTADO",
+        "detalle": "LEY DEL CUERPO DE GUARDAPARQUES DEL PERÚ"
+      }
+    ]
+  },
   "ley-32006": {
     "proyecto": "02209/2021-CR",
     "acumulados": [],
@@ -23071,6 +23660,103 @@
       }
     ]
   },
+  "ley-32223": {
+    "proyecto": "02806/2022-CR",
+    "acumulados": [
+      "02629/2021-CR",
+      "03849/2022-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2024-12-31",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32223 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1057, DECRETO LEGISLATIVO QUE REGULA EL RÉGIMEN ESPECIAL DE CONTRATACIÓN ADMINISTRATIVA DE SERVICIOS; Y EL DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y DE REMUNERACIONES DEL SECTOR PÚBLICO, PARA REGULAR EL DERECHO A LA ENCARGATURA Y DESIGNACIÓN DE CARGOS DE CONFIANZA Y DE PUESTOS DE DIRECCIÓN EN ENTIDADES PÚBLICAS"
+      },
+      {
+        "fecha": "2024-12-30",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 32223"
+      },
+      {
+        "fecha": "2024-12-03",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 108 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1057, DECRETO LEGISLATIVO QUE REGULA EL RÉGIMEN ESPECIAL DE CONTRATACIÓN ADMINISTRATIVA DE SERVICIOS; Y EL DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y DE REMUNERACIONES DEL SECTOR PÚBLICO, PARA REGULAR EL DERECHO A LA ENCARGATURA Y DESIGNACIÓN DE CARGOS DE CONFIANZA Y DE PUESTOS DE DIRECCIÓN EN ENTIDADES PÚBLICAS"
+      },
+      {
+        "fecha": "2024-11-21",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 75 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc1NzAy/pdf",
+        "votos": {
+          "favor": 75,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2024-11-21",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - NUEVO TEXTO SUSTITUTORIO · 77 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc1NzA2/pdf",
+        "votos": {
+          "favor": 77,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2024-11-21",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRABAJO - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1057, DECRETO LEGISLATIVO QUE REGULA EL RÉGIMEN ESPECIAL DE CONTRATACIÓN ADMINISTRATIVA DE SERVICIOS; Y EL DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y DE REMUNERACIONES DEL SECTOR PÚBLICO, PARA REGULAR EL DERECHO A LA ENCARGATURA Y DESIGNACIÓN DE CARGOS DE CONFIANZA Y DE PUESTOS DE DIRECCIÓN EN ENTIDADES PÚBLICAS"
+      },
+      {
+        "fecha": "2024-10-28",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 28 DE OCTUBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-07-31",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "POR CULMINACIÓN DE LEGISLATURA 2023-2024"
+      },
+      {
+        "fecha": "2024-04-04",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN – TEXTO SUSTITUTORIO · 55 votos a favor, 16 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc1NzE5/pdf",
+        "votos": {
+          "favor": 55,
+          "contra": 16,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2024-04-04",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRABAJO - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1057, DECRETO LEGISLATIVO QUE REGULA EL RÉGIMEN ESPECIAL DE CONTRATACIÓN ADMINISTRATIVA DE SERVICIOS; Y EL DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y DE REMUNERACIONES DEL SECTOR PÚBLICO, PARA REGULAR EL DERECHO A LA ENCARGATURA Y DESIGNACIÓN DE CARGOS DE CONFIANZA Y DE PUESTOS DE DIRECCIÓN EN ENTIDADES PÚBLICAS"
+      },
+      {
+        "fecha": "2024-04-02",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 2 DE ABRIL DE 2024, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE PRESUPUESTO RESPECTO DEL PROYECTO DE LEY 2806 Y LA AMPLIACIÓN DE AGENDA."
+      },
+      {
+        "fecha": "2023-06-21",
+        "estado": "CON DICTAMEN",
+        "detalle": "Trabajo y Seguridad Social · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1057, DECRETO LEGISLATIVO QUE REGULA EL RÉGIMEN ESPECIAL DE CONTRATACIÓN ADMINISTRATIVA DE SERVICIOS, Y EL DECRETO LEGISLATIVO 276, LEY DE BASES DE LA CARRERA ADMINISTRATIVA Y REMUNERACIONES DEL SECTOR PÚBLICO, PARA REGULAR EL DERECHO A LA ENCARGATURA Y DESIGNACIÓN DE CARGOS DE CONFIANZA Y PUESTOS DE DIRECCIÓN EN ENTIDADES PÚBLICAS"
+      },
+      {
+        "fecha": "2022-08-23",
+        "estado": "EN COMISIÓN",
+        "detalle": "Presupuesto y Cuenta General de la República · Trabajo y Seguridad Social"
+      },
+      {
+        "fecha": "2022-08-15",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY 29849, LEY QUE ESTABLECE LA ELIMINACIÓN PROGRESIVA DEL RÉGIMEN ESPECIAL DEL DECRETO LEGISLATIVO 1057 Y OTORGA DERECHOS LABORALES, QUE REGULA LA DESIGNACIÓN EN CARGOS DE CONFIANZA A TRABAJADORES DEL RÉGIMEN ESPACIAL DEL DECRETO LEGISLATIVO 1057"
+      }
+    ]
+  },
   "ley-32228": {
     "proyecto": "07491/2023-CR",
     "acumulados": [],
@@ -24499,6 +25185,90 @@
         "fecha": "2025-03-14",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA LOS ARTÍCULOS 217, 218, 219, 220, 220-A, 220-B Y 220- C DEL DECRETO LEGISLATIVO N° 635, CÓDIGO PENAL, A FIN DE OPTIMIZAR LA PROTECCIÓN DE LOS DERECHOS DE PROPIEDAD INTELECTUAL ANTE LOS RIESGOS DE LA INTELIGENCIA ARTIFICIAL, Y EL ARTICULO 402 DEL A FIN DE OPTIMIZAR LA PREVENCIÓN DE LA VIOLENCIA CONTRA LA MUJER Y LOS INTEGRANTES DEL GRUPO FAMILIAR Y LOS DELITOS DE CORRUPCIÓN DE FUNCIONARIOS"
+      }
+    ]
+  },
+  "ley-32322": {
+    "proyecto": "10023/2024-CR",
+    "acumulados": [
+      "00117/2021-CR",
+      "08565/2024-CR",
+      "09844/2024-CR",
+      "09896/2024-CR",
+      "09934/2024-CR",
+      "09948/2024-CR",
+      "09958/2024-CR",
+      "10066/2024-CR",
+      "10080/2024-CR",
+      "10216/2024-CR",
+      "10226/2024-CR",
+      "10398/2024-CR",
+      "10435/2024-CR",
+      "10548/2024-CR",
+      "10613/2024-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2025-05-09",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32322 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 650, LEY DE COMPENSACIÓN POR TIEMPO DE SERVICIOS, A EFECTOS DE FACULTAR EL RETIRO DE HASTA EL 100% DE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS PARA CASOS DE ENFERMEDAD TERMINAL O DIAGNÓSTICO DE CÁNCER, Y CUBRIR NECESIDADES POR LA CRISIS ECONÓMICA"
+      },
+      {
+        "fecha": "2025-04-29",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 268 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 650, LEY DE COMPENSACIÓN POR TIEMPO DE SERVICIOS, A EFECTOS DE FACULTAR EL RETIRO DE HASTA EL 100% DE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS PARA CASOS DE ENFERMEDAD TERMINAL O DIAGNÓSTICO DE CÁNCER, Y CUBRIR NECESIDADES POR LA CRISIS ECONÓMICA"
+      },
+      {
+        "fecha": "2025-04-16",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 79 votos a favor, 5 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE0NjU5/pdf",
+        "votos": {
+          "favor": 79,
+          "contra": 5,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2025-04-16",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 90 votos a favor, 6 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE0Njc5/pdf",
+        "votos": {
+          "favor": 90,
+          "contra": 6,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2025-04-16",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "DURANTE LA SESIÓN DEL PLENO SE ACUMULARON LOS PROYECTOS DE LEY 10548, 10613, 10668 Y 9990 AL TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRABAJO RECAÍDO EN EL PROYECTO DE LEY 117 Y OTROS"
+      },
+      {
+        "fecha": "2025-04-16",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRABAJO - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 650, LEY DE COMPENSACIÓN POR TIEMPO DE SERVICIOS, A EFECTOS DE FACULTAR EL RETIRO DE HASTA EL 100% DE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS PARA CASOS DE ENFERMEDAD TERMINAL O DIAGNÓSTICO DE CÁNCER, Y CUBRIR NECESIDADES POR LA CRISIS ECONÓMICA"
+      },
+      {
+        "fecha": "2025-04-16",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 16 DE ABRIL DE 2025, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE ECONOMÍA RESPECTO DE LOS PROYECTOS DE LEY 8565, 9844, 9896, 9934, 9948, 9958, 10023, 10066, 10080, 10216, 10226, 10398 Y 10435, Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2025-03-27",
+        "estado": "CON DICTAMEN",
+        "detalle": "Trabajo y Seguridad Social · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 650, LEY DE COMPENSACIÓN POR TIEMPO DE SERVICIOS, A EFECTOS DE FACULTAR EL RETIRO DE HASTA EL 100% DE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS (CTS) PARA CASOS DE ENFERMEDAD TERMINAL O DIAGNÓSTICO DE CÁNCER, Y CUBRIR NECESIDADES ANTE LA CRISIS ECONÓMICA (EN RELATORÍA 16/04/2025)"
+      },
+      {
+        "fecha": "2025-01-24",
+        "estado": "EN COMISIÓN",
+        "detalle": "Economía, Banca, Finanzas e Inteligencia Financiera · Trabajo y Seguridad Social"
+      },
+      {
+        "fecha": "2025-01-22",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO 650, LEY DE COMPENSACIÓN POR TIEMPO DE SERVICIOS, A EFECTOS DE FACULTAR EL RETIRO DE HASTA EL 100% DE LA COMPENSACIÓN POR TIEMPO DE · SERVICIOS (CTS) PARA CASOS DE ENFERMEDAD TERMINAL O DIAGNÓSTICO DE CÁNCER"
       }
     ]
   },
@@ -26775,6 +27545,132 @@
       }
     ]
   },
+  "ley-32563": {
+    "proyecto": "03117/2022-CR",
+    "acumulados": [
+      "01901/2021-CR",
+      "02290/2021-CR",
+      "03473/2022-CR",
+      "05003/2022-CR",
+      "06234/2023-CR",
+      "06368/2023-CR",
+      "06630/2023-CR",
+      "06761/2023-CR",
+      "06895/2023-CR",
+      "07234/2023-CR",
+      "07326/2023-CR",
+      "07484/2023-CR",
+      "07657/2023-CR",
+      "08861/2024-CR",
+      "09841/2024-CR",
+      "11058/2024-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2026-03-23",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32563 - LEY QUE REGULA LOS DERECHOS Y OBLIGACIONES DE LOS SERVIDORES SUJETOS AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 1057"
+      },
+      {
+        "fecha": "2026-03-20",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 138 - LEY QUE REGULA LOS DERECHOS Y OBLIGACIONES DE LOS SERVIDORES SUJETOS AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 1057"
+      },
+      {
+        "fecha": "2026-03-19",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN (APROBADA) · 69 votos a favor, 0 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk5ODU0/pdf",
+        "votos": {
+          "favor": 69,
+          "contra": 0,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2026-03-18",
+        "estado": "ACLARACIÓN",
+        "detalle": "LOS PRESIDENTES DE LAS COMISIONES DE TRABAJO Y DE PRESUPUESTO SOLICITAN SE CONSULTE LA ACLARACIÓN DE ERRORES MATERIALES EN EL TEXTO DE LA AUTÓGRAFA RESPECTO DEL PROYECTO DE LEY 1901 Y OTROS (DERIVADO A RELATORÍA 18/03/2026)"
+      },
+      {
+        "fecha": "2026-03-12",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 86 votos a favor, 0 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk5NjU5/pdf",
+        "votos": {
+          "favor": 86,
+          "contra": 0,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2025-09-17",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO CONSENSUADO · 76 votos a favor, 1 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzI4NTQx/pdf",
+        "votos": {
+          "favor": 76,
+          "contra": 1,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2025-09-17",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 6630 AL TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE TRABAJO Y DE PRESUPUESTO RECAÍDO EN EL PROYECTO DE LEY 1901 Y OTROS"
+      },
+      {
+        "fecha": "2025-09-17",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE TRABAJO Y PRESUPUESTO - LEY QUE REGULA LOS DERECHOS Y OBLIGACIONES DE LOS SERVIDORES SUJETOS AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 1057"
+      },
+      {
+        "fecha": "2025-09-17",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RATIFICACIÓN DEL ACUERDO DE JUNTA DE PORTAVOCES (APROBADA)"
+      },
+      {
+        "fecha": "2025-08-13",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 13 DE AGOSTO DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2025-07-26",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "POR CULMINACIÓN DE LEGISLATURA 2024 -2025"
+      },
+      {
+        "fecha": "2025-06-13",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 13 DE JUNIO DE 2025, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE SALUD RESPECTO DEL PROYECTO DE LEY 3473; LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE PRESUPUESTO RESPECTO DEL PROYECTO DE LEY 5003; LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN RESPECTO DE LOS PROYECTOS DE LEY 6761, 7234, 7326, 7484 Y 7657; LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE TRABAJO RESPECTO DE LOS PROYECTOS DE LEY 8861, 9841 Y 11058; LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE PRESUPUESTO, Y LA AMPLIACIÓN DE AGENDA (EN RELATORÍA 16/6/2025)"
+      },
+      {
+        "fecha": "2025-06-10",
+        "estado": "CON DICTAMEN",
+        "detalle": "Presupuesto y Cuenta General de la República · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE REGULA LOS DERECHOS Y OBLIGACIONES DE LOS SERVIDORES SUJETOS AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 1057"
+      },
+      {
+        "fecha": "2024-06-13",
+        "estado": "CON DICTAMEN",
+        "detalle": "Trabajo y Seguridad Social · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE RECONOCE AL DECRETO LEGISLATIVO 1057, DECRETO LEGISLATIVO QUE REGULA EL RÉGIMEN ESPECIAL DE CONTRATACIÓN ADMINISTRATIVA DE SERVICIOS, COMO RÉGIMEN LABORAL Y ESTABLECE DELEGAR AL PODER EJECUTIVO LA ARMONIZACIÓN DE LOS DERECHOS LABORALES COMPRENDIDOS EN ESTE"
+      },
+      {
+        "fecha": "2023-10-13",
+        "estado": "EN COMISIÓN",
+        "detalle": "Trabajo y Seguridad Social · EL CONSEJO DIRECTIVO, EN SESIÓN DEL 10 DE OCTUBRE DE 2023, ACORDÓ QUE PASE A LA COMISIÓN DE TRABAJO COMO SEGUNDA COMISIÓN"
+      },
+      {
+        "fecha": "2022-09-23",
+        "estado": "EN COMISIÓN",
+        "detalle": "Presupuesto y Cuenta General de la República"
+      },
+      {
+        "fecha": "2022-09-20",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE REGULA LA IGUALDAD DE BENEFICIOS SOCIALES PARA LOS TRABAJADORES DEL RÉGIMEN DEL DECRETO LEGISLATIVO 1057"
+      }
+    ]
+  },
   "ley-32594": {
     "proyecto": "14251/2025-DP",
     "acumulados": [],
@@ -27278,6 +28174,63 @@
         "fecha": "2025-05-06",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA EL NUEVO CÓDIGO PROCESAL PENAL, APROBADO POR DECRETO LEGISLATIVO N° 957 Y EL CÓDIGO DE EJECUCIÓN PENAL, APROBADO POR DECRETO LEGISLATIVO N° 654, A FIN DE FORTALECER LAS ACCIONES DE INTELIGENCIA E INVESTIGACIÓN DEL DELITO EN EL ÁMBITO PENITENCIARIO"
+      }
+    ]
+  },
+  "ley-32732": {
+    "proyecto": "14799/2025-PE",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2026-07-19",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32732 - LEY QUE APRUEBA CRÉDITOS SUPLEMENTARIOS PARA EL FINANCIAMIENTO DE INVERSIONES PÚBLICAS ORIENTADAS AL CIERRE DE BRECHAS, LA CONTINUIDAD DE LOS SERVICIOS DEL ESTADO Y GARANTIZAR LA TRANSICIÓN DEMOCRÁTICA; Y DICTA OTRAS MEDIDAS"
+      },
+      {
+        "fecha": "2026-07-17",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 315 - LEY QUE APRUEBA CRÉDITOS SUPLEMENTARIOS PARA EL FINANCIAMIENTO DE INVERSIONES PÚBLICAS ORIENTADAS AL CIERRE DE BRECHAS, LA CONTINUIDAD DE LOS SERVICIOS DEL ESTADO Y GARANTIZAR LA TRANSICIÓN DEMOCRÁTICA; Y DICTA OTRAS MEDIDAS"
+      },
+      {
+        "fecha": "2026-07-14",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO (APROBADO) · Comisión Permanente: 17 votos a favor, 5 en contra y 4 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDExMzEw/pdf",
+        "votos": {
+          "favor": 17,
+          "contra": 5,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2026-07-14",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE PRESUPUESTO - LEY QUE APRUEBA CRÉDITOS SUPLEMENTARIOS PARA EL FINANCIAMIENTO DE INVERSIONES PÚBLICAS ORIENTADAS AL CIERRE DE BRECHAS, LA CONTINUIDAD DE LOS SERVICIOS DEL ESTADO Y GARANTIZAR LA TRANSICIÓN DEMOCRÁTICA; Y DICTA OTRAS MEDIDAS"
+      },
+      {
+        "fecha": "2026-07-09",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "SE INICIÓ EL DEBATE Y PASÓ A UN CUARTO INTERMEDIO"
+      },
+      {
+        "fecha": "2026-07-08",
+        "estado": "EN AGENDA DE LA COMISIÓN PERMANENTE",
+        "detalle": "CONSIDERADO EN LA AGENDA DE LA COMISIÓN PERMANENTE PROGRAMADA PARA EL DÍA 09 DE JULIO DE 2026"
+      },
+      {
+        "fecha": "2026-07-01",
+        "estado": "CON DICTAMEN",
+        "detalle": "Presupuesto y Cuenta General de la República · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE APRUEBA CRÉDITOS SUPLEMENTARIOS PARA EL FINANCIAMIENTO DE INVERSIONES PÚBLICAS ORIENTADAS AL CIERRE DE BRECHAS, LA CONTINUIDAD DE LOS SERVICIOS DEL ESTADO Y GARANTIZAR LA TRANSICIÓN DEMOCRÁTICA; Y DICTA OTRAS MEDIDAS (DERIVADO A RELATORÍA EL 01/07/2026 CON RU 2361811)"
+      },
+      {
+        "fecha": "2026-06-12",
+        "estado": "EN COMISIÓN",
+        "detalle": "Presupuesto y Cuenta General de la República · PROYECTO DE LEY QUE APRUEBA CRÉDITOS SUPLEMENTARIOS PARA EL FINANCIAMIENTO DE INVERSIONES PÚBLICAS ORIENTADAS AL CIERRE DE BRECHAS, LA CONTINUIDAD DE LOS SERVICIOS DEL ESTADO Y GARANTIZAR LA TRANSICIÓN DEMOCRÁTICA; Y DICTA OTRAS MEDIDAS"
+      },
+      {
+        "fecha": "2026-06-12",
+        "estado": "PRESENTADO",
+        "detalle": "PROYECTO DE LEY QUE APRUEBA CRÉDITOS SUPLEMENTARIOS PARA EL FINANCIAMIENTO DE INVERSIONES PÚBLICAS ORIENTADAS AL CIERRE DE BRECHAS, LA CONTINUIDAD DE LOS SERVICIOS DEL ESTADO Y GARANTIZAR LA TRANSICIÓN DEMOCRÁTICA; Y DICTA OTRAS MEDIDAS"
       }
     ]
   },
