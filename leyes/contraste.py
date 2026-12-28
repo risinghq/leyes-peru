@@ -119,8 +119,9 @@ def revisar_decision(clave, decision):
 def decidir(clave, distintos, decisiones):
     """La decisión de cada diferencia.
 
-    Una decisión sobre un párrafo corresponde a una sola diferencia. Una sobre la
-    referencia puede cubrir varias, porque la edición repite sus propias notas.
+    Una decisión sobre un párrafo corresponde a una sola diferencia, o a las de
+    un párrafo que el artículo repite con el mismo texto. Una sobre la referencia
+    puede cubrir varias, porque la edición repite sus propias notas.
     """
     halladas = {}
     for decision in decisiones:
@@ -130,8 +131,9 @@ def decidir(clave, distintos, decisiones):
             for lugar, (unidad, parrafo) in enumerate(distintos)
             if unidad == decision["unidad"] and parrafo.startswith(decision["empieza"])
         ]
-        repetida = len(lugares) > 1 and decision["unidad"] != SOLO_EN_LA_REFERENCIA
-        if not lugares or repetida or halladas.keys() & set(lugares):
+        textos = {distintos[lugar][1] for lugar in lugares}
+        ambigua = len(textos) > 1 and decision["unidad"] != SOLO_EN_LA_REFERENCIA
+        if not lugares or ambigua or halladas.keys() & set(lugares):
             raise ValueError(
                 f"la decisión no corresponde a una sola diferencia de {clave}: {decision['unidad']} «{decision['empieza']}»"
             )

@@ -54,6 +54,7 @@ CAMBIO = re.compile(
     r"al\s+agregarse\s+[^,.]{1,40}?\s+)?(?:por|mediante|con|de\s+conformidad\s+con)\b",
     re.IGNORECASE | re.DOTALL,
 )
+DEFINICION = re.compile(r"^Definici[óo]n\b", re.IGNORECASE)
 DEROGACION_DEL_NIVEL = re.compile(r"^DEROGADO por\b")
 """Bajo el encabezado de un capítulo, anuncia la derogación que la anotación final del capítulo fecha."""
 BLOQUE_REEMPLAZADO = re.compile(r"^(?:(?:SUB)?CAP[ÍI]TULO|T[ÍI]TULO)\s+(?:[IVXL]+|\d+)\s+MODIFICADO de conformidad", re.IGNORECASE)
@@ -164,7 +165,7 @@ PLURAL_DE_DISPOSICION = {
     "transitoria": "transitorias", "final": "finales", "complementaria": "complementarias", "derogatoria": "derogatorias",
 }
 ETIQUETA = re.compile(
-    r"^\s*[\"“”']?\s*(\d+(?:-[A-ZÑ]|\.[A-ZÑ](?=\.\d))?(?:\.\d+)+)(?:\.\s*-?\s*|\s+)(?=\S)"
+    r"^\s*[\"“”']?\s*(\d+(?:-[A-ZÑ]|\.[A-ZÑ](?=\.\d))?(?:\.\d+)+(?:-[A-ZÑ])?)(?:\.\s*-?\s*|\s+)(?=\S)"
     r"|^\s*[\"“”']?\s*(\d{1,2}|[a-zñ]{1,2}|[IVX]{1,5})\s*(?:\)|\.\s*-|\.(?!\d)|-)\s*\S"
 )
 # «Literales y párrafo» no cita el literal y.
@@ -310,6 +311,10 @@ def denominacion(texto):
     return "Norma" if NORMA.match(texto) else "Artículo"
 
 
+def palabras(texto):
+    return re.findall(r"\w+", texto.lower())
+
+
 def etiqueta(texto):
     hallazgo = ETIQUETA.match(texto)
     return (hallazgo[1] or hallazgo[2]).lower() if hallazgo else None
@@ -333,7 +338,7 @@ def ambito(unidad):
         return "etiqueta"
     if re.search(r"extremo|definicion", plano):
         return "extremo"
-    if re.search(r"epigrafe|sumilla|rubro|^nombre$", plano):
+    if re.search(r"epigrafe|sumilla|rubro|^(nombre|denominacion)$", plano):
         return "epigrafe"
     if plano.startswith("nombre"):
         return "unidad"

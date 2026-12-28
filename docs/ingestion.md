@@ -105,9 +105,10 @@ in the state `por revisar` needs a decision. These are the outcomes:
   If only some articles start on that day, list them in `vigencia.unidades`. The
   others keep the ordinary date of the act. If the act gives a second date to
   other articles, add that clause to `vigencia.aparte` with its own `unidades`.
-  If it defers a single paragraph, add its first words as `parrafo`. If the date
-  applies only in some districts, name them in `territorio` and explain the
-  others in `resto`.
+  If it defers a single paragraph, add its first words as `parrafo`. If it
+  repeals a single paragraph on another day, add the first words of the repealed
+  text as `derogado`. If the date applies only in some districts, name them in
+  `territorio` and explain the others in `resto`.
 - **SPIJ omits a change that the gazette prints.** Add a correction to
   `catalogo/correcciones/<capture>.json`. Its `leer` repeats the line, then adds
   the missing annotation and the new text after `\n`. Give the gazette as
@@ -448,7 +449,8 @@ and read it:
   then disappears.
 - **The archive is right, or no publication settles it.** Add a decision to
   `catalogo/contrastes/<law>.json` with `unidad`, `empieza`, `clase` and
-  `detalle`. `empieza` holds the first words of the paragraph.
+  `detalle`. `empieza` holds the first words of the paragraph. One decision
+  covers a paragraph that the article repeats word for word.
 
 For a row whose unit is `referencia`, the edition prints a passage that no
 current paragraph contains. It can be text that the archive lost, so look for it

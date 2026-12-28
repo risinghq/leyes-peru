@@ -1232,6 +1232,38 @@
       },
       "sha256": "521ea2e11ae8cd7e506f188c3488e0346c97a0ae2d3032c2a741873024321a00",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 22 55. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-inspeccion-trabajo-ley-28806",
+      "title": "Ley General de Inspección del Trabajo",
+      "instrument": "Ley N.° 28806",
+      "location": "ediciones/fundacionales/pe-ley-inspeccion-trabajo-ley-28806.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=47",
+        "format": "application/pdf",
+        "cover_date": "2023-02-26",
+        "text_cutoff_date": "2023-02-26",
+        "pdf_sha256": "bdb255171a878c2c2dba1c942e39786fdb11dd6d64425af0469936cb9536797e"
+      },
+      "sha256": "3d8c771199675817ad08c1112ac456a3c4c67731a1906900914bd09b5e2e22bf",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 19. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-inspeccion-trabajo-ds-019-2006-tr",
+      "title": "Reglamento de la Ley 28806, Ley General de Inspección del Trabajo",
+      "instrument": "Decreto Supremo N.° 019-2006-TR",
+      "location": "ediciones/fundacionales/pe-reglamento-inspeccion-trabajo-ds-019-2006-tr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=47",
+        "format": "application/pdf",
+        "cover_date": "2023-02-26",
+        "text_cutoff_date": "2023-02-26",
+        "pdf_sha256": "bdb255171a878c2c2dba1c942e39786fdb11dd6d64425af0469936cb9536797e"
+      },
+      "sha256": "dfca3b70fbec67de3194ffc90d384a1e2b80e9cce8cc0d55e5bbba35d0d36a3d",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 21 44. Retains amendment notes."
     }
   ]
 }

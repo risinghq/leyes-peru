@@ -1827,5 +1827,50 @@
       ]
     },
     "aviso": "Faltan los formularios de notificación de accidentes, incidentes y enfermedades, con sus tablas."
+  },
+  "pe-ley-inspeccion-trabajo-ley-28806": {
+    "titulo": "Ley General de Inspección del Trabajo",
+    "estado": "verificado",
+    "inventario": "47",
+    "desde": "2006-10-17",
+    "articulos": 49,
+    "capturas": [
+      {
+        "id": "H921718",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-inspeccion-trabajo-ley-28806",
+      "fecha": "2023-02-27",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+        "^POR TANTO[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-reglamento-inspeccion-trabajo-ds-019-2006-tr": {
+    "titulo": "Reglamento de la Ley 28806, Ley General de Inspección del Trabajo",
+    "estado": "verificado",
+    "inventario": "47",
+    "desde": "2006-10-30",
+    "articulos": 55,
+    "capturas": [
+      {
+        "id": "H930717",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "cuadros": ["H930717:2495"],
+    "contraste": {
+      "compilacion": "pe-reglamento-inspeccion-trabajo-ds-019-2006-tr",
+      "fecha": "2023-02-27",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+      ]
+    }
   }
 }

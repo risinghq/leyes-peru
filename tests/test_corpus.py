@@ -154,6 +154,27 @@ class CorpusTest(unittest.TestCase):
         self.assertEqual(after.returncode, 0, after.stderr)
         self.assertIn("grasas trans", after.stdout)
 
+    def test_un_parrafo_puede_derogarse_antes_que_cambie_el_resto_del_articulo(self):
+        norma = ("--norma", "pe-ley-inspeccion-trabajo-ley-28806")
+        before = consulta("ver", "11", *norma, "--fecha", "2020-05-10")
+        between = consulta("ver", "11", *norma, "--fecha", "2020-05-11")
+        after = consulta("ver", "11", *norma, "--fecha", "2021-07-05")
+
+        self.assertIn("Las funciones de orientación", before.stdout)
+        self.assertEqual(between.returncode, 0, between.stderr)
+        self.assertNotIn("Las funciones de orientación", between.stdout)
+        self.assertIn("podrán proseguirse", between.stdout)
+        self.assertIn("pueden proseguirse", after.stdout)
+
+    def test_un_texto_temporal_avisa_cuando_vence(self):
+        norma = ("--norma", "pe-reglamento-inspeccion-trabajo-ds-019-2006-tr")
+        before = consulta("ver", "finales-y-transitorias-novena", *norma, "--fecha", "2023-05-25")
+        after = consulta("ver", "finales-y-transitorias-novena", *norma, "--fecha", "2023-05-26")
+
+        self.assertEqual(after.returncode, 0, after.stderr)
+        self.assertNotIn("sin vigencia", before.stderr)
+        self.assertIn("Artículo sin vigencia desde 2023-05-26 por decreto-supremo-010-2020-tr", after.stderr)
+
     def test_el_decreto_legislativo_1390_reemplaza_el_literal_por_un_numeral(self):
         result = consulta("ver", "106", "--norma", "pe-codigo-consumidor-ley-29571")
 

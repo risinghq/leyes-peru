@@ -178,7 +178,7 @@ class Lector:
         self.cerrar_unidad(None)
         for derogacion in self.bloques_derogados:
             self.cerrar_ruta(*derogacion)
-        self.diferir_parrafos()
+        self.fechar_parrafos()
         self.revisar_versiones()
         self.revisar_publicaciones()
         for unidad, linea, anotacion in self.derogaciones_anunciadas.values():
@@ -390,17 +390,21 @@ class Lector:
         """El acto con la fecha que su norma fija solo para esa unidad, si fija alguna."""
         vigencia = self.actos.get(acto.id, {}).get("vigencia", {})
         for clausula in (vigencia, *vigencia.get("aparte", ())):
-            if unidad in clausula.get("unidades", ()) and "parrafo" not in clausula:
+            if unidad in clausula.get("unidades", ()) and not clausula.keys() & {"parrafo", "derogado"}:
                 return replace(acto, desde=clausula["desde"], fechado=True)
         return acto
 
-    def diferir_parrafos(self):
-        """Fecha los párrafos que su norma pone en vigor después que el resto del artículo."""
+    def fechar_parrafos(self):
+        """Fecha los párrafos que su norma pone en vigor o deroga otro día que el resto del artículo."""
         for unidad in self.unidades.values():
-            for clave in {parrafo.acto for parrafo in unidad.parrafos}:
+            for clave in {acto for parrafo in unidad.parrafos for acto in (parrafo.acto, parrafo.acto_fin)}:
                 for clausula in self.actos.get(clave, {}).get("vigencia", {}).get("aparte", ()):
-                    if "parrafo" in clausula and unidad.id in clausula["unidades"]:
+                    if unidad.id not in clausula.get("unidades", ()):
+                        continue
+                    if "parrafo" in clausula:
                         diferir(unidad, clave, clausula)
+                    if "derogado" in clausula:
+                        fechar_derogacion(unidad, clave, clausula)
 
     def clase_de_nivel(self, nivel):
         return g.identificador(nivel[1]).replace("sub-capitulo", "subcapitulo")
@@ -712,6 +716,8 @@ class Lector:
         vivos = self.vivos()
         if not vivos or espera.marca not in vivos[-1].marcas or g.OMISION.search(cuerpo):
             return False
+        if g.DEFINICION.match(espera.anotacion):
+            return g.palabras(cuerpo)[:3] == g.palabras(vivos[-1].texto)[:3]
         return cuerpo.split()[:5] == vivos[-1].texto.split()[:5]
 
     def leer_anotacion(self, numero, marca, texto):
@@ -811,6 +817,9 @@ class Lector:
     def cambiar(self, numero, marca, texto, acto, cambio):
         verbo = g.verbo(cambio)
         ambito = g.ambito(cambio[1])
+        if ambito == "epigrafe" and self.actual.clase == "nivel":
+            # Un título o capítulo no tiene más texto que su nombre.
+            ambito = "unidad"
         if ambito == "epigrafe" and self.actual.parrafos:
             encabezado = self.actual.parrafos[-1]
             if encabezado.linea == self.actual.linea and marca in encabezado.marcas:
@@ -1177,6 +1186,13 @@ def diferir(unidad, clave, clausula):
     if len(hallados) != 1 or hallados[0].hasta and hallados[0].hasta <= clausula["desde"]:
         raise ValueError(f"la cláusula de {clave} no señala un único párrafo vigente: {unidad.id}")
     hallados[0].desde = clausula["desde"]
+
+
+def fechar_derogacion(unidad, clave, clausula):
+    hallados = [p for p in unidad.parrafos if p.acto_fin == clave and p.texto.startswith(clausula["derogado"])]
+    if len(hallados) != 1 or hallados[0].desde >= clausula["desde"]:
+        raise ValueError(f"la cláusula de {clave} no señala un único párrafo derogado: {unidad.id}")
+    hallados[0].hasta = clausula["desde"]
 
 
 def suprimir_expresiones(unidad, anterior, expresiones, fallo, aviso=""):

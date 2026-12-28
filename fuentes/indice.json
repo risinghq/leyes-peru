@@ -1531,5 +1531,25 @@
     "publicacion": "2012-04-25",
     "captura": "2026-12-28",
     "sha256": "c81a2e3fbc2825a8719ef32f3017731d24faa427eb2e04c876d0b6983d2c4596"
+  },
+  "H921718": {
+    "archivo": "fuentes/spij/H921718.txt",
+    "titulo": "Ley General de Inspección del Trabajo",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H921718",
+    "oficial": true,
+    "publicacion": "2006-07-22",
+    "captura": "2026-12-28",
+    "sha256": "2313147e691102279c2047d21afca4e1cf94d59d417b2d12ac00630b23a9d392"
+  },
+  "H930717": {
+    "archivo": "fuentes/spij/H930717.txt",
+    "titulo": "Reglamento de la Ley 28806, Ley General de Inspección del Trabajo",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H930717",
+    "oficial": true,
+    "publicacion": "2006-10-29",
+    "captura": "2026-12-28",
+    "sha256": "7f2411d0ec73e1e73cb4c0d8a2fbff99dc45fb5e9aebda03a39df2ac12c675d9"
   }
 }

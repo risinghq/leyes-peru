@@ -1,4 +1,60 @@
 {
+  "pe-ley-inspeccion-trabajo-ley-28806": [
+    {
+      "acto": "ley-30814",
+      "desde": "2018-07-10",
+      "hasta": "2026-07-10",
+      "clausula": "déjanse en suspenso lo dispuesto en los artículos 23 y el segundo párrafo del artículo 41 de la Ley 28806",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30814-LEY.pdf",
+      "cese": {
+        "acto": "ley-30814",
+        "clausula": "su eficacia culmina a los ocho (8) años calendario contados desde la entrada en vigencia de la presente ley",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30814-LEY.pdf"
+      },
+      "nota": "En cada región, la suspensión empezó al concluir la transferencia de recursos del gobierno regional a la Sunafil. El archivo cuenta el periodo desde la vigencia de la ley.",
+      "partes": {
+        "41": "Segundo párrafo"
+      },
+      "unidades": [
+        "23",
+        "41"
+      ]
+    }
+  ],
+  "pe-reglamento-inspeccion-trabajo-ds-019-2006-tr": [
+    {
+      "acto": "decreto-supremo-010-2020-tr",
+      "vencimiento": true,
+      "desde": "2023-05-26",
+      "clausula": "rige por el periodo que dure la emergencia sanitaria declarada por el Ministerio de Salud debido a la existencia del COVID-19",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H930717",
+      "nota": "La última prórroga de la emergencia sanitaria, por el Decreto Supremo 003-2023-SA, terminó el 25 de mayo de 2023. https://img.lpderecho.pe/wp-content/uploads/2023/02/Decretos-Supremo-003-2023-SA-LPDerecho.pdf",
+      "unidades": [
+        "finales-y-transitorias-novena"
+      ]
+    }
+  ],
+  "pe-ley-organica-gobiernos-regionales-ley-27867": [
+    {
+      "acto": "ley-30814",
+      "desde": "2018-07-10",
+      "hasta": "2026-07-10",
+      "clausula": "Déjanse en suspenso la parte pertinente a los procedimientos de supervisión, control e inspección de las normas de trabajo respecto de las microempresas, dispuesto en el inciso f) del artículo 48 de la Ley 27867",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30814-LEY.pdf",
+      "cese": {
+        "acto": "ley-30814",
+        "clausula": "su eficacia culmina a los ocho (8) años calendario contados desde la entrada en vigencia de la presente ley",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30814-LEY.pdf"
+      },
+      "nota": "En cada región, la suspensión empezó al concluir la transferencia de recursos del gobierno regional a la Sunafil. El archivo cuenta el periodo desde la vigencia de la ley.",
+      "partes": {
+        "48": "Inciso f), en lo que toca a las microempresas,"
+      },
+      "unidades": [
+        "48"
+      ]
+    }
+  ],
   "pe-ley-organica-ministerio-publico-dl-52": [
     {
       "acto": "ley-26623",
