@@ -840,5 +840,181 @@
         "\\A[\\s\\S]*?(?=^Artículo 1\\.-)"
       ]
     }
+  },
+  "pe-ley-cts-tuo-ds-001-97-tr": {
+    "titulo": "Texto Único Ordenado de la Ley de Compensación por Tiempo de Servicios",
+    "estado": "verificado",
+    "inventario": "37",
+    "desde": "1997-03-02",
+    "articulos": 58,
+    "capturas": [
+      {
+        "id": "H773977",
+        "inicio": "NATURALEZA DE LA COMPENSACION POR TIEMPO DE SERVICIOS",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-cts-tuo-ds-001-97-tr",
+      "fecha": "2025-05-10",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^NATURALEZA DE LA COMPENSACIÓN$)"
+      ]
+    },
+    "edicion": true
+  },
+  "pe-reglamento-cts-ds-004-97-tr": {
+    "titulo": "Reglamento de la Ley de Compensación por Tiempo de Servicios",
+    "estado": "verificado",
+    "inventario": "37",
+    "desde": "1997-04-16",
+    "articulos": 21,
+    "capturas": [
+      {
+        "id": "H774417",
+        "inicio": "Artículo 1.-",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-cts-ds-004-97-tr",
+      "fecha": "2025-12-18",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\.- Cuando)"
+      ]
+    }
+  },
+  "pe-ley-trabajadoras-hogar-ley-31047": {
+    "titulo": "Ley de las trabajadoras y trabajadores del hogar",
+    "estado": "verificado",
+    "inventario": "43",
+    "desde": "2020-10-02",
+    "articulos": 25,
+    "capturas": [
+      {
+        "id": "H1267429",
+        "inicio": "CAPÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su promulgación."
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-trabajadoras-hogar-ley-31047",
+      "fecha": "2020-10-02",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+      ]
+    }
+  },
+  "pe-reglamento-trabajadoras-hogar-ds-009-2021-tr": {
+    "titulo": "Reglamento de la Ley de las trabajadoras y trabajadores del hogar",
+    "estado": "verificado",
+    "inventario": "43",
+    "desde": "2021-04-18",
+    "articulos": 63,
+    "capturas": [
+      {
+        "id": "H1280674",
+        "inicio": "CAPÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-trabajadoras-hogar-ds-009-2021-tr",
+      "fecha": "2021-12-08",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+      ]
+    }
+  },
+  "pe-ley-relaciones-colectivas-trabajo-tuo-ds-010-2003-tr": {
+    "titulo": "Texto Único Ordenado de la Ley de Relaciones Colectivas de Trabajo",
+    "estado": "verificado",
+    "inventario": "46",
+    "desde": "2003-10-06",
+    "articulos": 86,
+    "capturas": [
+      {
+        "id": "H852062",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-relaciones-colectivas-trabajo-tuo-ds-010-2003-tr",
+      "fecha": "2022-07-25",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+        "^REGLAMENTO DE LA LEY DE\\nRELACIONES COLECTIVAS DE TRABAJO[\\s\\S]*\\Z"
+      ]
+    },
+    "edicion": true
+  },
+  "pe-reglamento-relaciones-colectivas-trabajo-ds-011-92-tr": {
+    "titulo": "Reglamento de la Ley de Relaciones Colectivas de Trabajo",
+    "estado": "verificado",
+    "inventario": "46",
+    "desde": "1992-10-16",
+    "articulos": 73,
+    "capturas": [
+      {
+        "id": "H756295",
+        "inicio": "TITULO I",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-relaciones-colectivas-trabajo-ds-011-92-tr",
+      "fecha": "2024-04-20",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+      ]
+    }
+  },
+  "pe-ley-cas-dl-1057": {
+    "titulo": "Ley del régimen especial de contratación administrativa de servicios",
+    "estado": "verificado",
+    "inventario": "64",
+    "desde": "2008-06-29",
+    "articulos": 7,
+    "capturas": [
+      {
+        "id": "H967699",
+        "inicio": "Artículo 1.-",
+        "ocurrencia": 1,
+        "fin": "POR TANTO"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-cas-dl-1057",
+      "fecha": "2026-07-20",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^Artículo 1\\.- Finalidad)",
+        "^POR TANTO:[\\s\\S]*\\Z"
+      ]
+    }
+  },
+  "pe-reglamento-cas-ds-075-2008-pcm": {
+    "titulo": "Reglamento del régimen especial de contratación administrativa de servicios",
+    "estado": "verificado",
+    "inventario": "64",
+    "desde": "2008-11-26",
+    "articulos": 16,
+    "capturas": [
+      {
+        "id": "H976489",
+        "inicio": "CAPITULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-cas-ds-075-2008-pcm",
+      "fecha": "2013-12-15",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+      ]
+    }
   }
 }

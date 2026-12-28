@@ -9,7 +9,7 @@ PIE_MAS_ALTO = 700
 FIN_DE_PAGINA = 779
 ANCHO = 489
 CENTRO = range(225, 266)
-AVISO = ("USO", "DEL", "SISTEMA")
+AVISOS = ("USO DEL SISTEMA", "¿DESEAS MANTENER A")
 
 
 def columna(pdf, pagina, inicio, ancho, alto=696):
@@ -86,10 +86,11 @@ def borde_del_pie(palabras):
 
 def borde_del_aviso(palabras):
     """La altura del aviso de la editorial, que cruza las dos columnas al final de algunas normas."""
-    for lugar, (_, arriba, _, _) in enumerate(palabras):
-        if tuple(palabra for *_, palabra in palabras[lugar:lugar + len(AVISO)]) == AVISO:
-            return int(arriba) - 1
-    return FIN_DE_PAGINA
+    alturas = [
+        arriba for lugar, (_, arriba, _, _) in enumerate(palabras)
+        if " ".join(palabra for *_, palabra in palabras[lugar:lugar + 3]) in AVISOS
+    ]
+    return int(min(alturas)) - 1 if alturas else FIN_DE_PAGINA
 
 
 def corredor(palabras, pie):

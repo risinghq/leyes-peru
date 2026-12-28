@@ -332,7 +332,7 @@ class Lector:
             return
 
         sumilla = self.tomar_sumilla()
-        self.seccion = g.PLURAL_DE_DISPOSICION[titulada[2].lower()]
+        self.seccion = "-".join(g.PLURAL_DE_DISPOSICION[clase] for clase in titulada[2].lower().split())
         self.abrir(f"{self.seccion}-{ordinal}", "disposicion", numero, titulada[1], sumilla, g.APERTURA.match(texto))
         self.agregar_resto(numero, texto, titulada.end())
 
@@ -717,7 +717,8 @@ class Lector:
             if resolucion:
                 self.resolver_mencion(resolucion, numero, texto, acto)
                 return
-        if g.FALLO_EN_UNA_MENCION.search(texto):
+        interpreta = acto and self.actual and self.vivos() and g.INTERPRETACION.search(texto)
+        if g.FALLO_EN_UNA_MENCION.search(texto) and not interpreta:
             self.pendiente(numero, FALLO_SIN_DELIMITAR, texto)
             return
         if acto and self.actual and self.actual.clase == "nivel" and g.DEROGACION_DEL_NIVEL.match(texto):
@@ -727,7 +728,7 @@ class Lector:
             self.anuncio = Espera(acto, "unidad", marca, texto, numero, True)
         if not g.NOTA.match(texto):
             self.pendiente(numero, "anotación sin forma reconocida", texto)
-        elif acto and self.actual and self.vivos() and g.INTERPRETACION.search(texto):
+        elif interpreta:
             self.actual.interpretaciones.append(Interpretacion(self.vivos()[-1], acto.desde, texto))
         elif g.CAMBIO_ANUNCIADO.search(texto) and not g.ANUNCIA_TEXTO.search(texto):
             self.pendiente(numero, "modificación anunciada sin su texto", texto)

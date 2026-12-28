@@ -528,6 +528,134 @@
       },
       "sha256": "e085240d22d551df62dd2b8f9bb76d5381c29f78cbcc3b120f36688dc3be6d11",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 7. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-cts-tuo-ds-001-97-tr",
+      "title": "Texto Único Ordenado de la Ley de Compensación por Tiempo de Servicios",
+      "instrument": "Decreto Supremo N.° 001-97-TR",
+      "location": "ediciones/fundacionales/pe-ley-cts-tuo-ds-001-97-tr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=37",
+        "format": "application/pdf",
+        "cover_date": "2025-12-17",
+        "text_cutoff_date": "2025-12-17",
+        "pdf_sha256": "eb60de74b07977877e0ca9211494a721aa8fc2ca7877d0f7b6670256fbb0f06e"
+      },
+      "sha256": "3ebb0c5711e58bcd9f34fe842896202e12b438cd59218a068b624db743add168",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 10 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-cts-ds-004-97-tr",
+      "title": "Reglamento de la Ley de Compensación por Tiempo de Servicios",
+      "instrument": "Decreto Supremo N.° 004-97-TR",
+      "location": "ediciones/fundacionales/pe-reglamento-cts-ds-004-97-tr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=37",
+        "format": "application/pdf",
+        "cover_date": "2025-12-17",
+        "text_cutoff_date": "2025-12-17",
+        "pdf_sha256": "eb60de74b07977877e0ca9211494a721aa8fc2ca7877d0f7b6670256fbb0f06e"
+      },
+      "sha256": "073dbf9fa79c935e899e0e7c91d8e1fead1cf7eb262349a2ee756f3e37597804",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 11 14 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-trabajadoras-hogar-ley-31047",
+      "title": "Ley de las trabajadoras y trabajadores del hogar",
+      "instrument": "Ley N.° 31047",
+      "location": "ediciones/fundacionales/pe-ley-trabajadoras-hogar-ley-31047.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=43",
+        "format": "application/pdf",
+        "cover_date": "2020-10-01",
+        "text_cutoff_date": "2020-10-01",
+        "pdf_sha256": "66e67ef8c27499202dcf2644fb03fbd6705dcc2211b763f02d77cd8f6bb5c8be"
+      },
+      "sha256": "dde330118f825be4755de5372fbe4dd64b873bb871b8899bbc84f34330572583",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 6 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-trabajadoras-hogar-ds-009-2021-tr",
+      "title": "Reglamento de la Ley de las trabajadoras y trabajadores del hogar",
+      "instrument": "Decreto Supremo N.° 009-2021-TR",
+      "location": "ediciones/fundacionales/pe-reglamento-trabajadoras-hogar-ds-009-2021-tr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=43",
+        "format": "application/pdf",
+        "cover_date": "2020-10-01",
+        "text_cutoff_date": "2020-10-01",
+        "pdf_sha256": "66e67ef8c27499202dcf2644fb03fbd6705dcc2211b763f02d77cd8f6bb5c8be"
+      },
+      "sha256": "f570ece2816a011e83355eff63f886bcfb541d4488fe0dd34e2aee99e302bd42",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 7 23 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-relaciones-colectivas-trabajo-tuo-ds-010-2003-tr",
+      "title": "Texto Único Ordenado de la Ley de Relaciones Colectivas de Trabajo",
+      "instrument": "Decreto Supremo N.° 010-2003-TR",
+      "location": "ediciones/fundacionales/pe-ley-relaciones-colectivas-trabajo-tuo-ds-010-2003-tr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=46",
+        "format": "application/pdf",
+        "cover_date": "2024-04-19",
+        "text_cutoff_date": "2024-04-19",
+        "pdf_sha256": "42bfa4363844f43f369faf1ef8ea3bfa27aa9c31784b946648fc18ee497c5790"
+      },
+      "sha256": "70992d7109968f96a90ad59c8f72b27ce5159b445204c046f5cfa17c600fc6c9",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 11. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-relaciones-colectivas-trabajo-ds-011-92-tr",
+      "title": "Reglamento de la Ley de Relaciones Colectivas de Trabajo",
+      "instrument": "Decreto Supremo N.° 011-92-TR",
+      "location": "ediciones/fundacionales/pe-reglamento-relaciones-colectivas-trabajo-ds-011-92-tr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=46",
+        "format": "application/pdf",
+        "cover_date": "2024-04-19",
+        "text_cutoff_date": "2024-04-19",
+        "pdf_sha256": "42bfa4363844f43f369faf1ef8ea3bfa27aa9c31784b946648fc18ee497c5790"
+      },
+      "sha256": "6c254b6c184b255ff098dd463e1cedfd8f199710a07d9e3ff0de45c53b9666c4",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 11 25. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-cas-dl-1057",
+      "title": "Ley del régimen especial de contratación administrativa de servicios",
+      "instrument": "Decreto Legislativo N.° 1057",
+      "location": "ediciones/fundacionales/pe-ley-cas-dl-1057.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=64",
+        "format": "application/pdf",
+        "cover_date": "2026-07-19",
+        "text_cutoff_date": "2026-07-19",
+        "pdf_sha256": "3db3e9159338725c4f765db7136f8e1bdba18e034c42a6d962fa1fcbc4c83445"
+      },
+      "sha256": "acfcccf54b69d7f711b568c52dbdb34dbc0bdd584684f188eed4a0dd857b9896",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 5. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-cas-ds-075-2008-pcm",
+      "title": "Reglamento del régimen especial de contratación administrativa de servicios",
+      "instrument": "Decreto Supremo N.° 075-2008-PCM",
+      "location": "ediciones/fundacionales/pe-reglamento-cas-ds-075-2008-pcm.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=64",
+        "format": "application/pdf",
+        "cover_date": "2026-07-19",
+        "text_cutoff_date": "2026-07-19",
+        "pdf_sha256": "3db3e9159338725c4f765db7136f8e1bdba18e034c42a6d962fa1fcbc4c83445"
+      },
+      "sha256": "9c5c774de45253b632605116b99121bd813e7abbe6b3a32cf0f0ed671b6a46e5",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 13. Retains amendment notes."
     }
   ]
 }

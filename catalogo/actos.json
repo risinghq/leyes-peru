@@ -1632,5 +1632,35 @@
         }
       ]
     }
+  },
+  "ley-29463": {
+    "titulo": "Ley 29463. Permite a las cooperativas de ahorro y crédito captar depósitos de compensación por tiempo de servicios",
+    "publicacion": "2009-11-28",
+    "clase": "reforma",
+    "norma": "pe-ley-cts-tuo-ds-001-97-tr",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29463.pdf",
+    "vigencia": {
+      "unidades": ["32"],
+      "desde": "2010-10-08",
+      "no_antes": "2009-11-29",
+      "clausula": "entra en vigencia el día siguiente de la publicación en el Diario Oficial El Peruano de la resolución SBS referida en la disposición precedente",
+      "fuente": "https://andina.pe/agencia/noticia-cooperativas-ahorro-no-autorizadas-a-operar-recursos-del-publico-podran-captar-cts-socios-321413.aspx",
+      "criterio": "Día siguiente de la publicación de la Resolución SBS 12321-2010. La agencia Andina informa el 7 de octubre de 2010 que la resolución se publicó ese día."
+    }
+  },
+  "decreto-supremo-003-2017-tr": {
+    "titulo": "Decreto Supremo 003-2017-TR. Modifica el Reglamento de la Ley de Relaciones Colectivas de Trabajo",
+    "publicacion": "2017-03-06",
+    "clase": "reforma",
+    "norma": "pe-reglamento-relaciones-colectivas-trabajo-ds-011-92-tr",
+    "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H756295",
+    "vigencia": {
+      "unidades": ["16", "16-A", "65"],
+      "desde": "2017-04-21",
+      "no_antes": "2017-03-07",
+      "clausula": "entró en vigencia pasados cuarenta y cinco (45) días calendario desde su publicación",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H756295",
+      "criterio": "Los cuarenta y cinco días se cuentan desde el 7 de marzo de 2017 y terminan el 20 de abril. El decreto rige pasado ese plazo."
+    }
   }
 }

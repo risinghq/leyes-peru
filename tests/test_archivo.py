@@ -193,10 +193,24 @@ class IngestaTest(ConDirectorio):
         self.assertIn("Derogado desde 2026-12-20 por [decreto-legislativo-1761]", derogado.stdout)
 
     def test_la_interpretacion_de_una_sentencia_se_avisa_desde_que_obliga(self):
-        for dia, avisa in (("2021-10-13", False), ("2021-10-14", True)):
-            with self.subTest(dia=dia):
-                resultado = consulta("ver", "20", "--fecha", dia, "--norma", "pe-codigo-civil-dl-295")
-                self.assertEqual("orden de prelación entre los apellidos" in resultado.stderr, avisa)
+        casos = (
+            ("20", "pe-codigo-civil-dl-295", "orden de prelación entre los apellidos", "2021-10-13", "2021-10-14"),
+            ("1", "pe-ley-cas-dl-1057", "régimen “especial” de contratación laboral", "2010-09-20", "2010-09-21"),
+        )
+        for articulo, norma, interpretacion, antes, desde in casos:
+            for dia, avisa in ((antes, False), (desde, True)):
+                with self.subTest(norma=norma, dia=dia):
+                    resultado = consulta("ver", articulo, "--fecha", dia, "--norma", norma)
+                    self.assertEqual(interpretacion in resultado.stderr, avisa)
+
+    def test_una_disposicion_complementaria_transitoria_rige_desde_que_se_incorpora(self):
+        quinta = ("ver", "complementarias-transitorias-quinta", "--norma", "pe-reglamento-cas-ds-075-2008-pcm", "--fecha")
+
+        antes = consulta(*quinta, "2011-07-27")
+        despues = consulta(*quinta, "2011-07-28")
+
+        self.assertIn("incorporado desde 2011-07-28", antes.stdout + antes.stderr)
+        self.assertIn("*Competencia del Tribunal del Servicio Civil*", despues.stdout)
 
     def test_las_reformas_procesales_conservan_los_parrafos_vecinos(self):
         casos = (

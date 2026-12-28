@@ -31,7 +31,7 @@ ANOTACION = re.compile(rf"^\s*({MARCA})\s*(\S.*)$", re.DOTALL)
 NOTA = re.compile(
     r"^(De conformidad|De acuerdo|Para efectos|Confrontar|Mediante|Por medio|Hacer Click|NOTA|La referencia|Ver|"
     r"Posteriormente|Vigencia|El presente art[íi]culo entr|RECTIFICADO|Rectificad|Extracto|Expresi|Texto del|Entra|Nota|"
-    r"Art[íi]culo (?:suspendido|dejado en suspenso) por)",
+    r"Incorporadas? Fe de Erratas|Art[íi]culo (?:suspendido|dejado en suspenso) por)",
     re.IGNORECASE,
 )
 SUSPENSION = re.compile(
@@ -77,7 +77,7 @@ CAMBIO_ANUNCIADO = re.compile(
     r"|\bse\s+dispone\s+la\s+derogaci[óo]n\s+del\s+art[íi]culo\s+\d",
     re.IGNORECASE | re.DOTALL,
 )
-INTERPRETACION = re.compile(r"\bse\s+resuelve\s+INTERPRETAR\b")
+INTERPRETACION = re.compile(r"\bse\s+resuelve\s+INTERPRETAR\b|\binfundada\s+la\s+demanda\b.{0,60}?\bdebiendo\s+interpretarse\b", re.DOTALL)
 CREDITO = re.compile(r"^\((?:Texto|Art[íi]culo|Numeral|P[áa]rrafo|Literal|Inciso)\b.*\bDecreto Legislativo\b.*\)$|^\(Texto seg[úu]n\b", re.DOTALL)
 ARTICULO_COMPLETO = re.compile(r"quedando redactado el artículo", re.IGNORECASE)
 NUMERAL_COMPLETO = re.compile(r"quedando redactado el numeral", re.IGNORECASE)
@@ -150,13 +150,16 @@ ORDINAL_DE_DISPOSICION = (
 )
 DISPOSICION = re.compile(rf"^\s*[\"“]?\s*({ORDINAL_DE_DISPOSICION})\s*(?:\.\s*-|[.:]|-|–)\s*", re.IGNORECASE)
 DISPOSICION_TITULADA = re.compile(
-    rf"^\s*[\"“]?\s*({ORDINAL_DE_DISPOSICION})\s+DISPOSICI[ÓO]N\s+(TRANSITORIA|FINAL|COMPLEMENTARIA)\s*(?:$|\.\s*-\s*)",
+    rf"^\s*[\"“]?\s*({ORDINAL_DE_DISPOSICION})\s+DISPOSICI[ÓO]N\s+"
+    r"((?:COMPLEMENTARIA\s+)?(?:TRANSITORIA|FINAL|DEROGATORIA)|COMPLEMENTARIA)\s*(?:$|\.\s*-\s*|:\s*)",
     re.IGNORECASE,
 )
 """«Quinta Disposición Transitoria»: la clase va en cada rótulo y no solo en un título común."""
-PLURAL_DE_DISPOSICION = {"transitoria": "transitorias", "final": "finales", "complementaria": "complementarias"}
+PLURAL_DE_DISPOSICION = {
+    "transitoria": "transitorias", "final": "finales", "complementaria": "complementarias", "derogatoria": "derogatorias",
+}
 ETIQUETA = re.compile(
-    r"^\s*[\"“”']?\s*(\d+(?:-[A-ZÑ])?(?:\.\d+)+)(?:\.\s*-?\s*|\s+)(?=\S)"
+    r"^\s*[\"“”']?\s*(\d+(?:-[A-ZÑ]|\.[A-ZÑ](?=\.\d))?(?:\.\d+)+)(?:\.\s*-?\s*|\s+)(?=\S)"
     r"|^\s*[\"“”']?\s*(\d{1,2}|[a-zñ]{1,2}|[IVX]{1,5})\s*(?:\)|\.\s*-|\.(?!\d)|-)\s*\S"
 )
 # «Literales y párrafo» no cita el literal y.

@@ -30,8 +30,8 @@ python -m leyes check
 | 3. Four laws, procedure    | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure    | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                   | Parliamentary periods since 1980 with a register         | 8 of 12        | Open   |
-| 5. National inventory      | Laws verified                                            | 27 of 157      | Open   |
-| 5. National inventory      | Laws with dated text                                     | 27 of 157      | Open   |
+| 5. National inventory      | Laws verified                                            | 31 of 157      | Open   |
+| 5. National inventory      | Laws with dated text                                     | 31 of 157      | Open   |
 | 5. First wave, text        | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text        | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure   | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
@@ -40,7 +40,7 @@ python -m leyes check
 | 5. Second wave, text       | Provisions without a known date of commencement          | 1 open         | Open   |
 | 5. Second wave, procedure  | Other amending laws with a bill and a dated approval     | 163 of 166     | Open   |
 | 5. Second wave, procedure  | Approvals with a tally, or a reason for the lack         | 163 of 163     | Closed |
-| 5. Third wave, Laboral     | Inventory rows verified                                  | 5 of 28        | Open   |
+| 5. Third wave, Laboral     | Inventory rows verified                                  | 9 of 28        | Open   |
 
 ## Milestone 1: text of the Constitution
 
@@ -336,7 +336,7 @@ waves, and finish the open annotations of a wave before the next one:
    Público, Elecciones, Jurado Nacional de Elecciones, Municipalidades,
    Gobiernos Regionales, Defensoría del Pueblo and Contraloría, with the rules
    of the Congress and its two chambers.
-3. **The other subjects**, by number of pending rows: Laboral (23),
+3. **The other subjects**, by number of pending rows: Laboral (19),
    Administrativo, Medio Ambiente, Familia and the rest.
 
 Codes come first because many other laws refer to them.

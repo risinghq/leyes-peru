@@ -1091,5 +1091,85 @@
     "publicacion": "2002-07-04",
     "captura": "2026-12-28",
     "sha256": "2844e43d4c152a38dab3566a455e98722a0ad3697b99765d2854f01635df072a"
+  },
+  "H773977": {
+    "archivo": "fuentes/spij/H773977.txt",
+    "titulo": "Texto Único Ordenado de la Ley de Compensación por Tiempo de Servicios",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H773977",
+    "oficial": true,
+    "publicacion": "1997-03-01",
+    "captura": "2026-12-28",
+    "sha256": "fd57c0b8290d4ce65cb42d39dffdf2322ba041cac5695b16c72eaf187c984823"
+  },
+  "H774417": {
+    "archivo": "fuentes/spij/H774417.txt",
+    "titulo": "Reglamento de la Ley de Compensación por Tiempo de Servicios",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H774417",
+    "oficial": true,
+    "publicacion": "1997-04-15",
+    "captura": "2026-12-28",
+    "sha256": "bb27e4ab57a1cab25ffae053067c23e32965e80ed005d563ebf096e9f31312fb"
+  },
+  "H1267429": {
+    "archivo": "fuentes/spij/H1267429.txt",
+    "titulo": "Ley de las trabajadoras y trabajadores del hogar",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1267429",
+    "oficial": true,
+    "publicacion": "2020-10-01",
+    "captura": "2026-12-28",
+    "sha256": "f6a6bfd9f994b992a7e76ede0df57ce986bae912f120076c31ce3ded8320f027"
+  },
+  "H1280674": {
+    "archivo": "fuentes/spij/H1280674.txt",
+    "titulo": "Reglamento de la Ley de las trabajadoras y trabajadores del hogar",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1280674",
+    "oficial": true,
+    "publicacion": "2021-04-17",
+    "captura": "2026-12-28",
+    "sha256": "5418ce9eac9323dbac0ebd8c189cccc5d062e247e8cdcbf189a8ababa785726f"
+  },
+  "H852062": {
+    "archivo": "fuentes/spij/H852062.txt",
+    "titulo": "Texto Único Ordenado de la Ley de Relaciones Colectivas de Trabajo",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H852062",
+    "oficial": true,
+    "publicacion": "2003-10-05",
+    "captura": "2026-12-28",
+    "sha256": "723ad732d43fc24adfc8253e377240022570bf77889cb07d6ad3f36d79eae24e"
+  },
+  "H756295": {
+    "archivo": "fuentes/spij/H756295.txt",
+    "titulo": "Reglamento de la Ley de Relaciones Colectivas de Trabajo",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H756295",
+    "oficial": true,
+    "publicacion": "1992-10-15",
+    "captura": "2026-12-28",
+    "sha256": "e90dea4a0f971fc3e6ef78c00b2c5f797c0a7c2eae861f2f1fe171097d2ab8c9"
+  },
+  "H967699": {
+    "archivo": "fuentes/spij/H967699.txt",
+    "titulo": "Ley del régimen especial de contratación administrativa de servicios",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H967699",
+    "oficial": true,
+    "publicacion": "2008-06-28",
+    "captura": "2026-12-28",
+    "sha256": "268f619441d42cc3188418ed99f6113101206004a8c33425cb9a28a135f3f025"
+  },
+  "H976489": {
+    "archivo": "fuentes/spij/H976489.txt",
+    "titulo": "Reglamento del régimen especial de contratación administrativa de servicios",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H976489",
+    "oficial": true,
+    "publicacion": "2008-11-25",
+    "captura": "2026-12-28",
+    "sha256": "80c330e45e087ab4602c2b134759371733ab1528c9c172788857deb7d8ba57bf"
   }
 }
