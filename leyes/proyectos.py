@@ -7,9 +7,13 @@ from functools import cache
 from leyes.corpus import ROOT, exigir_https, leer_json, plano, registros
 
 CAMPOS = ("proyecto", "presentacion", "estado", "titulo")
+CAMPOS_DE_INDICE = (*CAMPOS, "autores", "fecha_impresa", "pagina")
 IDENTIFICADOR = re.compile(r"(\d{5})(?:/(\d{4})|-(\d{4})-\d{4})-[A-Z]+")
 # Los registros antiguos imprimen el número solo, o con un sufijo incompleto.
 IMPRESO = re.compile(r"(\d{5})(?:[/-].*)?")
+# Los índices de 1980 a 1992 numeran por cámara, con copias, prefijos, números de oficio
+# (64/81-CD-SEN) y proyectos sin número (SN).
+DE_INDICE = re.compile(r"(?:SN|[A-Z]+/\d+|\d+(?:-[A-Z])?/\d\d-[A-Za-z.-]+|\d{5}(?:-\d+|[A-Z])?)/(\d{4})-[SD]")
 PORTAL = "https://wb2server.congreso.gob.pe/spley-portal/#/expediente"
 CAMARAS = {"C": "Congreso", "S": "Senado", "D": "Cámara de Diputados"}
 
@@ -28,17 +32,28 @@ def periodo(clave):
     return periodos()[clave]
 
 
-def leer_registro(ruta):
+def es_indice(camara):
+    """Un índice del Archivo solo lista los expedientes que conserva y no indica su resultado."""
+    return "indice" in camara
+
+
+def periodos_con_registro():
+    """Los períodos cuyo registro sirve para confirmar un número de proyecto."""
+    return [clave for clave, datos in periodos().items() if not any(map(es_indice, datos["camaras"].values()))]
+
+
+def leer_registro(ruta, campos=CAMPOS):
     with ruta.open(encoding="utf-8", newline="") as flujo:
         lector = csv.DictReader(flujo)
-        if tuple(lector.fieldnames or ()) != CAMPOS:
+        if tuple(lector.fieldnames or ()) != campos:
             raise ValueError(f"encabezado de registro inválido: {ruta.name}")
         yield from lector
 
 
 def filas(clave):
     for codigo, camara in periodo(clave)["camaras"].items():
-        for fila in leer_registro(ROOT / camara["archivo"]):
+        campos = CAMPOS_DE_INDICE if es_indice(camara) else CAMPOS
+        for fila in leer_registro(ROOT / camara["archivo"], campos):
             yield codigo, fila
 
 
@@ -73,19 +88,26 @@ def enlace(clave, proyecto):
     return f"{PORTAL}/{clave}/{numero(proyecto)}" if clave == "2021" else f"{PORTAL}/search"
 
 
+def enlace_de_fila(clave, codigo, fila):
+    camara = periodo(clave)["camaras"][codigo]
+    if es_indice(camara):
+        return f"{camara['indice']}#page={fila['pagina']}"
+    return enlace(clave, fila["proyecto"])
+
+
 def buscar(consulta="", estado=None, clase=None, clave=None):
     if clase is not None and clase not in catalogo()["disposiciones"]:
         raise ValueError(f"disposición desconocida: {clase}. Opciones: {', '.join(catalogo()['disposiciones'])}")
 
     aguja = plano(consulta)
     for elegido in [clave] if clave else periodos():
-        for _, fila in filas(elegido):
+        for codigo, fila in filas(elegido):
             if estado and fila["estado"].casefold() != estado.casefold():
                 continue
             if clase and disposicion(fila["estado"]) != clase:
                 continue
             if aguja in plano(f'{fila["proyecto"]} {fila["titulo"]}'):
-                yield elegido, fila
+                yield elegido, codigo, fila
 
 
 @cache
@@ -111,7 +133,7 @@ def periodo_de(proyecto):
 
 
 def periodo_del_anio(anio):
-    return max((clave for clave in periodos() if int(clave) <= anio), default=None)
+    return max((clave for clave in periodos_con_registro() if int(clave) <= anio), default=None)
 
 
 def anios_posibles(presentacion):
@@ -192,7 +214,11 @@ def revisar_registros():
         revisar_leidos(clave)
         for codigo, camara in captura["camaras"].items():
             date.fromisoformat(camara["captura"])
-            total = revisar_registro(ROOT / camara["archivo"], historico="vista" in captura)
+            if es_indice(camara):
+                exigir_https(camara["indice"])
+                total = revisar_indice(ROOT / camara["archivo"], clave)
+            else:
+                total = revisar_registro(ROOT / camara["archivo"], historico="vista" in captura)
             if total != camara["registros"]:
                 raise ValueError(f"total de proyectos distinto del publicado para {clave}, {CAMARAS[codigo]}")
             yield clave, CAMARAS[codigo], total
@@ -210,6 +236,21 @@ def revisar_registro(ruta, historico):
             raise ValueError(f"registro de proyecto incompleto o duplicado: {proyecto}")
         vistos.add(proyecto)
     return len(vistos)
+
+
+def revisar_indice(ruta, clave):
+    """Cuenta las filas de un índice, que repite números y deja celdas vacías."""
+    total = 0
+    for fila in leer_registro(ruta, CAMPOS_DE_INDICE):
+        disposicion(fila["estado"])
+        if fila["presentacion"]:
+            date.fromisoformat(fila["presentacion"])
+        for proyecto in fila["proyecto"].split(","):
+            forma = DE_INDICE.fullmatch(proyecto)
+            if forma is None or forma[1] != clave:
+                raise ValueError(f"número inválido en el índice {ruta.name}: {proyecto}")
+        total += 1
+    return total
 
 
 def revisar_fichas(votaciones):

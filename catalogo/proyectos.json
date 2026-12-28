@@ -79,9 +79,60 @@
     "anulado": [
       "Anulado",
       "ANULADO"
+    ],
+    "sin resultado": [
+      "El índice no indica resultado"
     ]
   },
   "periodos": {
+    "1980": {
+      "camaras": {
+        "S": {
+          "archivo": "proyectos/registro-1980-senado.csv",
+          "indice": "https://www3.congreso.gob.pe/Docs/Archivo/files/proyectos_ley-senado_republica_1980-1985.pdf",
+          "captura": "2026-12-28",
+          "registros": 1113
+        },
+        "D": {
+          "archivo": "proyectos/registro-1980-diputados.csv",
+          "indice": "https://www3.congreso.gob.pe/Docs/Archivo/files/diputados-1980-1985-1.pdf",
+          "captura": "2026-12-28",
+          "registros": 1629
+        }
+      }
+    },
+    "1985": {
+      "camaras": {
+        "S": {
+          "archivo": "proyectos/registro-1985-senado.csv",
+          "indice": "https://www3.congreso.gob.pe/Docs/Archivo/files/proyectos_ley_senado_1985-1990.pdf",
+          "captura": "2026-12-27",
+          "registros": 1478
+        },
+        "D": {
+          "archivo": "proyectos/registro-1985-diputados.csv",
+          "indice": "https://www3.congreso.gob.pe/Docs/Archivo/files/c%C3%A1mara_de_diputados_1985-1990.pdf",
+          "captura": "2026-12-27",
+          "registros": 2435
+        }
+      }
+    },
+    "1990": {
+      "camaras": {
+        "S": {
+          "archivo": "proyectos/registro-1990-senado.csv",
+          "indice": "https://www3.congreso.gob.pe/Docs/Archivo/files/senado_90-92.pdf",
+          "captura": "2026-12-27",
+          "registros": 1478
+        },
+        "D": {
+          "archivo": "proyectos/registro-1990-diputados.csv",
+          "indice": "https://www3.congreso.gob.pe/Docs/Archivo/files/copia_de_diputados_90-92.pdf",
+          "captura": "2026-12-27",
+          "registros": 2609
+        }
+      }
+    },
     "1995": {
       "vista": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso",
       "pagina": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/",

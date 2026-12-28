@@ -98,7 +98,7 @@ def actualizar(periodo, camara, registro):
 
 def main():
     analizador = argparse.ArgumentParser(description="Actualizar los registros de proyectos desde los servidores del Congreso.")
-    analizador.add_argument("periodo", choices=proyectos.periodos())
+    analizador.add_argument("periodo", choices=proyectos.periodos_con_registro())
     periodo = analizador.parse_args().periodo
 
     catalogo = json.loads(CATALOGO.read_text(encoding="utf-8"))

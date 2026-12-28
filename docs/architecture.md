@@ -257,6 +257,15 @@ add up to its tally. A tally since 2001 without a list gives the reason in
 python -m leyes proyectos "reforma constitucional" --periodo 2021 --estado "Al Archivo"
 ```
 
+The registers of 1980, 1985 and 1990 are indexes of the files that the Archive
+of Congress keeps. A bill missing from them may still have existed, so the check
+does not use them to confirm a number. Each chamber numbers its own bills: `-S`
+is the Senate and `-D` the Chamber of Deputies. The index of the Deputies for
+1990 also lists bills of the Senate, and bills of ministries that restart the
+numbering, so a number can have more than one row. The index of the Deputies for
+1980 lists the bills that came from the Senate by the number of the letter that
+sent them, such as `64/81-CD-SEN`. `SN` marks a bill without a number.
+
 ## National inventory
 
 [`catalogo/inventario.csv`](../catalogo/inventario.csv) is the list of laws that

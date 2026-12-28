@@ -184,6 +184,19 @@ the historical archive, and the others come from the portal. If Congress prints
 a new state, the command or the check fails until you give it a class in that
 file.
 
+The registers of 1980 to 1992 come from six PDF indexes of the Archive of
+Congress, which do not change. Run this only after a change in the importer:
+
+```sh
+uv run herramientas/importar-indices.py capturas/indices
+```
+
+It downloads the missing PDFs, writes one CSV per chamber and prints the row
+count of each, which you copy to `registros` in the catalog. It also lists what
+to look at on the page: repeated numbers, dates that do not exist or fall
+outside the period, and empty cells. A date it cannot accept stays as printed in
+`fecha_impresa`.
+
 When a register contradicts the first page of a bill, add the number and the URL
 of its PDF to `leidos` in the period. The check then takes the number as read.
 

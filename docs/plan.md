@@ -29,7 +29,7 @@ python -m leyes check
 | 3. Four laws, procedure    | Amending laws with a bill and a dated approval           | 294 of 302     | Open   |
 | 3. Four laws, procedure    | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure    | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
-| 4. Bills                   | Parliamentary periods since 1980 with a register         | 8 of 12        | Open   |
+| 4. Bills                   | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
 | 5. National inventory      | Laws verified                                            | 36 of 157      | Open   |
 | 5. National inventory      | Laws with dated text                                     | 36 of 157      | Open   |
 | 5. First wave, text        | Codes verified                                           | 7 of 7         | Closed |
@@ -307,12 +307,30 @@ then gives its proposer, its legislature and its date.
 
 Closes when each period since 1980 has a register or a statement that none
 exists. The eight periods since 1995 are complete, with 57,026 bills, and keep
-rejected, archived and withdrawn bills. The four periods from 1980 to 1995 are
-open: the historical archive of Congress has no view of them. For 1985 to 1992
-the Archive of Congress publishes scanned indexes of the bills of each chamber.
-They give the number, date, author and subject of a bill, and seldom its
-outcome. For 1993 to 1995 the Diario names the bill in each debate, and no index
-was found.
+rejected, archived and withdrawn bills. The periods 1980-1985, 1985-1990 and
+1990-1992 have the 10,742 rows of the six indexes that the Archive of Congress
+publishes. An index gives the number, date, author and subject of a bill, and
+not its outcome. In 126 rows the printed date is missing, does not exist or
+falls outside the period.
+
+An index lists only the files the Archive keeps. These numbers are missing, up
+to the last number of each chamber:
+
+| Period    | Senate | Deputies |
+| --------- | ------ | -------- |
+| 1980-1985 | 1,459  | 480      |
+| 1985-1990 | 1,624  | 656      |
+| 1990-1992 | 280    | 191      |
+
+The file of the Deputies for 1980-1985 has 170 pages, and each says "of 340".
+Its name ends in `-1`, but the Archive links no second part.
+
+The period 1992-1995 is open: the historical archive has no view of it and no
+index was found. For 1993 to 1995 the Diario names the bill in each debate.
+
+The six indexes:
+[Senate, 1980-1985](https://www3.congreso.gob.pe/Docs/Archivo/files/proyectos_ley-senado_republica_1980-1985.pdf),
+[Chamber of Deputies, 1980-1985](https://www3.congreso.gob.pe/Docs/Archivo/files/diputados-1980-1985-1.pdf),
 [Senate, 1985-1990](https://www3.congreso.gob.pe/Docs/Archivo/files/proyectos_ley_senado_1985-1990.pdf),
 [Chamber of Deputies, 1985-1990](https://www3.congreso.gob.pe/Docs/Archivo/files/c%C3%A1mara_de_diputados_1985-1990.pdf),
 [Senate, 1990-1992](https://www3.congreso.gob.pe/Docs/Archivo/files/senado_90-92.pdf),

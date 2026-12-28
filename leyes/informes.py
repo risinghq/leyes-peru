@@ -225,8 +225,10 @@ def votacion(clave):
 
 
 def lista_de_proyectos(consulta, estado, clase, periodo):
-    for clave, fila in proyectos.buscar(consulta, estado, clase, periodo):
-        yield *(fila[campo] for campo in proyectos.CAMPOS), proyectos.enlace(clave, fila["proyecto"])
+    for clave, camara, fila in proyectos.buscar(consulta, estado, clase, periodo):
+        presentacion = fila["presentacion"] or fila["fecha_impresa"]
+        url = proyectos.enlace_de_fila(clave, camara, fila)
+        yield fila["proyecto"], presentacion, fila["estado"], fila["titulo"], url, fila.get("autores", "")
 
 
 def lista_de_fichas():
