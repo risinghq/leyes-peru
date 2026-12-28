@@ -2336,5 +2336,68 @@
     "publicacion": "2021-04-12",
     "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1280332",
     "clase": "otra norma"
+  },
+  "ley-31439": {
+    "titulo": "Ley 31439. Fortalece las instancias de concertación contra la violencia familiar",
+    "norma": "pe-tuo-ley-violencia-mujeres-familia-ds-004-2020-mimp",
+    "publicacion": "2022-04-07",
+    "captura": "congreso-ley-31439",
+    "clase": "modificación"
+  },
+  "ley-31613": {
+    "titulo": "Ley 31613. Hogares de refugio temporal",
+    "norma": "pe-tuo-ley-violencia-mujeres-familia-ds-004-2020-mimp",
+    "publicacion": "2022-11-11",
+    "captura": "congreso-ley-31613",
+    "clase": "modificación"
+  },
+  "ley-31715": {
+    "titulo": "Ley 31715. Elimina obstáculos y fortalece la ejecución de la Ley 30364",
+    "norma": "pe-tuo-ley-violencia-mujeres-familia-ds-004-2020-mimp",
+    "publicacion": "2023-03-22",
+    "captura": "congreso-ley-31715",
+    "clase": "modificación"
+  },
+  "decreto-legislativo-1551": {
+    "titulo": "Decreto Legislativo 1551. Registro y acreditación de los hogares de refugio temporal",
+    "norma": "pe-tuo-ley-violencia-mujeres-familia-ds-004-2020-mimp",
+    "publicacion": "2023-04-28",
+    "captura": "elperuano-decreto-legislativo-1551",
+    "clase": "modificación"
+  },
+  "ley-32298": {
+    "titulo": "Ley 32298. Intérpretes de lengua de señas peruana en las denuncias",
+    "norma": "pe-tuo-ley-violencia-mujeres-familia-ds-004-2020-mimp",
+    "publicacion": "2025-04-11",
+    "captura": "congreso-ley-32298",
+    "clase": "modificación"
+  },
+  "ley-32351": {
+    "titulo": "Ley 32351. Obligaciones de los medios de comunicación ante la violencia familiar",
+    "norma": "pe-tuo-ley-violencia-mujeres-familia-ds-004-2020-mimp",
+    "publicacion": "2025-05-27",
+    "captura": "congreso-ley-32351",
+    "clase": "modificación"
+  },
+  "decreto-legislativo-1703": {
+    "titulo": "Decreto Legislativo 1703. Crea la Superintendencia de Defensa Pública y Acceso a la Justicia",
+    "norma": "pe-tuo-ley-violencia-mujeres-familia-ds-004-2020-mimp",
+    "publicacion": "2026-01-24",
+    "captura": "elperuano-decreto-legislativo-1703",
+    "clase": "otra norma"
+  },
+  "ley-30690": {
+    "titulo": "Ley 30690. Modifica los artículos 96, 123, 124 y 140 del Decreto Legislativo 1297",
+    "norma": "pe-ley-ninos-sin-cuidados-parentales-dleg-1297",
+    "publicacion": "2017-12-05",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Boletin_de_Normas_Legales/NL20171205.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2018-02-11",
+      "no_antes": "2017-12-06",
+      "clausula": "La presente Ley entra en vigencia a partir del día siguiente de la publicación de su reglamento.",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1170899",
+      "criterio": "La cláusula es del Decreto Legislativo 1297, que la ley modificó antes de su entrada en vigencia. El texto modificado rige desde el primer día del decreto legislativo."
+    }
   }
 }

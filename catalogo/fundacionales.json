@@ -2480,6 +2480,70 @@
       },
       "sha256": "4cdce49fd01adb32148eb49f9686d55fb35bd04d0601f5220b6c89a29f0435c6",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 9 45 --sin-pie. Page 46: its two columns, then its table cell by cell, one row per line. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-ninos-sin-cuidados-parentales-dleg-1297",
+      "title": "Decreto Legislativo para la protección de niñas, niños y adolescentes sin cuidados parentales o en riesgo de perderlos",
+      "instrument": "Decreto Legislativo N.° 1297",
+      "location": "ediciones/fundacionales/pe-ley-ninos-sin-cuidados-parentales-dleg-1297.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100013",
+        "format": "application/pdf",
+        "cover_date": "2024-10-03",
+        "text_cutoff_date": "2024-10-03",
+        "pdf_sha256": "fc098c67b9c52b7886e7911cdef7616f58e52615ff45856545e84fb3a794355f"
+      },
+      "sha256": "209cf31fd8218012b738d3c2770d7c0be64ce3adfcb463c98dac91e4a3ba2aa3",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 34. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-ninos-sin-cuidados-parentales-ds-001-2018-mimp",
+      "title": "Reglamento del Decreto Legislativo 1297, para la protección de niñas, niños y adolescentes sin cuidados parentales o en riesgo de perderlos",
+      "instrument": "Decreto Supremo N.° 001-2018-MIMP",
+      "location": "ediciones/fundacionales/pe-reglamento-ninos-sin-cuidados-parentales-ds-001-2018-mimp.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100013",
+        "format": "application/pdf",
+        "cover_date": "2024-10-03",
+        "text_cutoff_date": "2024-10-03",
+        "pdf_sha256": "fc098c67b9c52b7886e7911cdef7616f58e52615ff45856545e84fb3a794355f"
+      },
+      "sha256": "44d30fe89225a500ffdac71c0508a4c56de4fb596d3b6987817e918687bf5a1b",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 39 85. Retains amendment notes."
+    },
+    {
+      "id": "pe-tuo-ley-violencia-mujeres-familia-ds-004-2020-mimp",
+      "title": "Texto Único Ordenado de la Ley 30364, Ley para prevenir, sancionar y erradicar la violencia contra las mujeres y los integrantes del grupo familiar",
+      "instrument": "Decreto Supremo N.° 004-2020-MIMP",
+      "location": "ediciones/fundacionales/pe-tuo-ley-violencia-mujeres-familia-ds-004-2020-mimp.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=9",
+        "format": "application/pdf",
+        "cover_date": "2025-05-27",
+        "text_cutoff_date": "2025-05-27",
+        "pdf_sha256": "61d90c3c6ab6ed898403aa47142d4aa212677c2ad21891b277f1b1a627694dd7"
+      },
+      "sha256": "357c680d8059a1bc169c7d4a4d60683b2d215256ae2ef0d0066a8aaad47d9774",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 23. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-ley-violencia-mujeres-familia-ds-009-2016-mimp",
+      "title": "Reglamento de la Ley 30364, Ley para prevenir, sancionar y erradicar la violencia contra las mujeres y los integrantes del grupo familiar",
+      "instrument": "Decreto Supremo N.° 009-2016-MIMP",
+      "location": "ediciones/fundacionales/pe-reglamento-ley-violencia-mujeres-familia-ds-009-2016-mimp.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=9",
+        "format": "application/pdf",
+        "cover_date": "2025-05-27",
+        "text_cutoff_date": "2025-05-27",
+        "pdf_sha256": "61d90c3c6ab6ed898403aa47142d4aa212677c2ad21891b277f1b1a627694dd7"
+      },
+      "sha256": "b5d8cfd67c18379da256b157566136db707340d4c8740aff0448883f3663fccb",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 25 53. Retains amendment notes."
     }
   ]
 }

@@ -871,6 +871,56 @@
     "captura": "2026-12-26",
     "sha256": "a1aae5f4a10f6fbc0ea9c4b1a354f2b306e2232a87ee42e9019831f0bc3823a1"
   },
+  "congreso-ley-31439": {
+    "archivo": "fuentes/congreso/ley-31439.txt",
+    "titulo": "Ley 31439. Modifica la Ley 30364 para fortalecer las instancias de concertación",
+    "editor": "Congreso de la República, Archivo Digital de la Legislación del Perú",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31439-TXM.pdf",
+    "oficial": true,
+    "publicacion": "2022-04-07",
+    "captura": "2026-12-28",
+    "sha256": "a6ac53c839ec998f59b1e4c5b3f481734da324c74252cacfe9d0e19bb707239c"
+  },
+  "congreso-ley-31613": {
+    "archivo": "fuentes/congreso/ley-31613.txt",
+    "titulo": "Ley 31613. Modifica la Ley 30364 y otras sobre los hogares de refugio temporal",
+    "editor": "Congreso de la República, Archivo Digital de la Legislación del Perú",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31613-TXM.pdf",
+    "oficial": true,
+    "publicacion": "2022-11-11",
+    "captura": "2026-12-28",
+    "sha256": "315aef771fd3f1927e3bcc9809d97e5fa4dbdebb03d911a5f8fffba615118086"
+  },
+  "congreso-ley-31715": {
+    "archivo": "fuentes/congreso/ley-31715.txt",
+    "titulo": "Ley 31715. Modifica la Ley 30364 para eliminar obstáculos y fortalecer su ejecución",
+    "editor": "Congreso de la República, Archivo Digital de la Legislación del Perú",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31715-TXM.pdf",
+    "oficial": true,
+    "publicacion": "2023-03-22",
+    "captura": "2026-12-28",
+    "sha256": "b7382a0038024c621acde1651e24abb3db6cecf1a9e7c281d6132942d04ffff8"
+  },
+  "congreso-ley-32298": {
+    "archivo": "fuentes/congreso/ley-32298.txt",
+    "titulo": "Ley 32298. Modifica la Ley 30364 sobre intérpretes de lengua de señas en las denuncias",
+    "editor": "Congreso de la República, Archivo Digital de la Legislación del Perú",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32298-TXM.pdf",
+    "oficial": true,
+    "publicacion": "2025-04-11",
+    "captura": "2026-12-28",
+    "sha256": "1f1096224b64ce6670ebdc4ab0fd48d88c038d208f721d31a3ab5fc6e634ad2f"
+  },
+  "congreso-ley-32351": {
+    "archivo": "fuentes/congreso/ley-32351.txt",
+    "titulo": "Ley 32351. Modifica la Ley 30364 sobre los medios de comunicación",
+    "editor": "Congreso de la República, Archivo Digital de la Legislación del Perú",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32351-TXM.pdf",
+    "oficial": true,
+    "publicacion": "2025-05-27",
+    "captura": "2026-12-28",
+    "sha256": "70f8e3163b3e313fd1f73d1b2616691ffa7f2469a6a69b0f12772cdf7571bda4"
+  },
   "congreso-decreto-legislativo-768": {
     "archivo": "fuentes/congreso/decreto-legislativo-768.txt",
     "titulo": "Decreto Legislativo 768. Código Procesal Civil, con el proceso de expropiación anterior a la Ley 27117",
@@ -2391,5 +2441,65 @@
     "publicacion": "2021-07-27",
     "captura": "2026-12-28",
     "sha256": "b8f08a56fff645403f2da92e627d962d02bd1b8a6265b2a88f811b1a68c96928"
+  },
+  "elperuano-decreto-legislativo-1551": {
+    "archivo": "fuentes/elperuano/decreto-legislativo-1551.txt",
+    "titulo": "Decreto Legislativo 1551. Modifica la Ley 30364 y deroga la Ley 28236, de hogares de refugio temporal",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2173389-1",
+    "oficial": true,
+    "publicacion": "2023-04-28",
+    "captura": "2026-12-28",
+    "sha256": "6ee5ab4bec12f7fda4750921b8177d14b34a24a7b54ac048707fe5d6be7650c5"
+  },
+  "elperuano-decreto-legislativo-1703": {
+    "archivo": "fuentes/elperuano/decreto-legislativo-1703.txt",
+    "titulo": "Decreto Legislativo 1703. Crea la Superintendencia de Defensa Pública y Acceso a la Justicia",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2480387-5",
+    "oficial": true,
+    "publicacion": "2026-01-24",
+    "captura": "2026-12-28",
+    "sha256": "cd19a938065fe381fcf0c206aa54b4124383c9f1e34890d5c72a2ee114f56e1b"
+  },
+  "H1170899": {
+    "archivo": "fuentes/spij/H1170899.txt",
+    "titulo": "Decreto Legislativo para la protección de niñas, niños y adolescentes sin cuidados parentales o en riesgo de perderlos",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1170899",
+    "oficial": true,
+    "publicacion": "2016-12-30",
+    "captura": "2026-12-28",
+    "sha256": "58a37690d328167a3e6b467c7a4a24a712822b4e721b2fb511afc4b8132d5734"
+  },
+  "H1200248": {
+    "archivo": "fuentes/spij/H1200248.txt",
+    "titulo": "Reglamento del Decreto Legislativo 1297, para la protección de niñas, niños y adolescentes sin cuidados parentales o en riesgo de perderlos",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1200248",
+    "oficial": true,
+    "publicacion": "2018-02-10",
+    "captura": "2026-12-28",
+    "sha256": "258aa446e7edc762e5efbe45dafe753ca3c86f4e314f502b641e0d9fa47a8aa0"
+  },
+  "H1265883": {
+    "archivo": "fuentes/spij/H1265883.txt",
+    "titulo": "Texto Único Ordenado de la Ley 30364, Ley para prevenir, sancionar y erradicar la violencia contra las mujeres y los integrantes del grupo familiar",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1265883",
+    "oficial": true,
+    "publicacion": "2020-09-06",
+    "captura": "2026-12-28",
+    "sha256": "a0b269f9e2ad869627534576b3049299cdfbe9515f9bd68b0b5971a3ed5ba2ca"
+  },
+  "H1159087": {
+    "archivo": "fuentes/spij/H1159087.txt",
+    "titulo": "Reglamento de la Ley 30364, Ley para prevenir, sancionar y erradicar la violencia contra las mujeres y los integrantes del grupo familiar",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1159087",
+    "oficial": true,
+    "publicacion": "2016-07-27",
+    "captura": "2026-12-28",
+    "sha256": "85d2c962c2cce207915f58131112767428624867367ea95b80931b7df5135629"
   }
 }
