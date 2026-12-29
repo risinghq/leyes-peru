@@ -3824,6 +3824,150 @@
       },
       "sha256": "2ccc4375957322cd019a7b5cb59d7e77c6db04e5c5d69bbc53fea89630935a78",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 23. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-general-sociedades-ley-26887",
+      "title": "Ley General de Sociedades",
+      "instrument": "Ley N.° 26887",
+      "location": "ediciones/fundacionales/pe-ley-general-sociedades-ley-26887.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=15",
+        "format": "application/pdf",
+        "cover_date": "2021-05-14",
+        "text_cutoff_date": "2021-05-14",
+        "pdf_sha256": "ed9b8cc5cac700ad85bdca05a5f0ac68ce4e616532c5616051d9c488002b3f6d"
+      },
+      "sha256": "34f616f148487f36ec94d990ef67778bc1f171f183b34a0bbe6b6ec5ff80eac1",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 59. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-general-sistema-concursal-ley-27809",
+      "title": "Ley General del Sistema Concursal",
+      "instrument": "Ley N.° 27809",
+      "location": "ediciones/fundacionales/pe-ley-general-sistema-concursal-ley-27809.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=16",
+        "format": "application/pdf",
+        "cover_date": "2020-05-11",
+        "text_cutoff_date": "2020-05-11",
+        "pdf_sha256": "ceadd55202152a84eee707c6cf0871ab2f78408f728bdc01c14eb5bf8d8a387f"
+      },
+      "sha256": "fa4493e13ca073c856408f5985690c167671eda9f0424873a553c5c638c07ee5",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 38 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-titulos-valores-ley-27287",
+      "title": "Ley de Títulos Valores",
+      "instrument": "Ley N.° 27287",
+      "location": "ediciones/fundacionales/pe-ley-titulos-valores-ley-27287.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=63",
+        "format": "application/pdf",
+        "cover_date": "2020-05-10",
+        "text_cutoff_date": "2020-05-10",
+        "pdf_sha256": "d1ecf4e8e6a64c23d38a77cc34979eefb75e9ed8ba8818ea70402e63dad3c1e6"
+      },
+      "sha256": "52e468b403a7ab341bc4f60a3fa6272feb51eb3c2800ac658ef38332b6cc81e6",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 53 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-servicio-militar-ley-29248",
+      "title": "Ley del Servicio Militar",
+      "instrument": "Ley N.° 29248",
+      "location": "ediciones/fundacionales/pe-ley-servicio-militar-ley-29248.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90018",
+        "format": "application/pdf",
+        "cover_date": "2026-01-01",
+        "text_cutoff_date": "2026-01-01",
+        "pdf_sha256": "a4a95c53a7c2dcdc0fbe33463926a47689683771cb02f2d9c6e3d045f2c928fd"
+      },
+      "sha256": "23a8620a6d4095cd6ad041679f6af04026b0b89c10d12ee42fbf1c3a942e30e6",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 14. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-ley-servicio-militar-ds-003-2013-de",
+      "title": "Reglamento de la Ley del Servicio Militar",
+      "instrument": "Decreto Supremo N.° 003-2013-DE",
+      "location": "ediciones/fundacionales/pe-reglamento-ley-servicio-militar-ds-003-2013-de.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90018",
+        "format": "application/pdf",
+        "cover_date": "2026-01-01",
+        "text_cutoff_date": "2026-01-01",
+        "pdf_sha256": "a4a95c53a7c2dcdc0fbe33463926a47689683771cb02f2d9c6e3d045f2c928fd"
+      },
+      "sha256": "60b7575d40d1661ba17029e3fc1820b70472df10cf2e5e0e7504e520b15e2cf7",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 18 44. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-regimen-disciplinario-policia-ley-30714",
+      "title": "Ley que regula el Régimen Disciplinario de la Policía Nacional del Perú",
+      "instrument": "Ley N.° 30714",
+      "location": "ediciones/fundacionales/pe-ley-regimen-disciplinario-policia-ley-30714.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120023",
+        "format": "application/pdf",
+        "cover_date": "2026-01-24",
+        "text_cutoff_date": "2026-01-24",
+        "pdf_sha256": "cbaa1f90225316ac3cab5a274732b3a0483bad513e85db893e6c030b05f6ac85"
+      },
+      "sha256": "967922f486114b64ab916c57dc6170971832841eb16feeb9bc18d7b63813cd53",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 20. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-aseguramiento-universal-salud-tuo-ds-020-2014-sa",
+      "title": "Texto Único Ordenado de la Ley Marco de Aseguramiento Universal en Salud",
+      "instrument": "Decreto Supremo N.° 020-2014-SA",
+      "location": "ediciones/fundacionales/pe-ley-aseguramiento-universal-salud-tuo-ds-020-2014-sa.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120043",
+        "format": "application/pdf",
+        "cover_date": "2024-05-09",
+        "text_cutoff_date": "2024-05-09",
+        "pdf_sha256": "e9b6d5171d76a0b6781ec4d45397c9989563cd6a787f70252de24cc78549c819"
+      },
+      "sha256": "345f75ba2784f9697fcb0de836a42e41c2bdd0fcff4c92582874ec04339fca29",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 11. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-aseguramiento-universal-salud-ds-008-2010-sa",
+      "title": "Reglamento de la Ley Marco de Aseguramiento Universal en Salud",
+      "instrument": "Decreto Supremo N.° 008-2010-SA",
+      "location": "ediciones/fundacionales/pe-reglamento-aseguramiento-universal-salud-ds-008-2010-sa.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120043",
+        "format": "application/pdf",
+        "cover_date": "2024-05-09",
+        "text_cutoff_date": "2024-05-09",
+        "pdf_sha256": "e9b6d5171d76a0b6781ec4d45397c9989563cd6a787f70252de24cc78549c819"
+      },
+      "sha256": "0b7110ce0012a046a9693a32c0feb9a1dbcba1fe17190412a946e48e2bdec05a",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 15 37. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-universitaria-ley-30220",
+      "title": "Ley Universitaria",
+      "instrument": "Ley N.° 30220",
+      "location": "ediciones/fundacionales/pe-ley-universitaria-ley-30220.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=50",
+        "format": "application/pdf",
+        "cover_date": "2026-07-02",
+        "text_cutoff_date": "2026-07-02",
+        "pdf_sha256": "f1f8ea03fc47c00acff86f70a22df2ecb60af64750b4ceb6cf3f389f11ba39b3"
+      },
+      "sha256": "f85d915c0b3f1939fb2f6b2ee1c9253fef2cd1cc6cfb24e73d01134836ffc77c",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 35. Retains amendment notes."
     }
   ]
 }

@@ -921,6 +921,16 @@
     "captura": "2026-12-28",
     "sha256": "1f1096224b64ce6670ebdc4ab0fd48d88c038d208f721d31a3ab5fc6e634ad2f"
   },
+  "congreso-ley-32016": {
+    "archivo": "fuentes/congreso/ley-32016.txt",
+    "titulo": "Ley 32016. Modifica la Ley 29344 para incorporar al Seguro Integral de Salud a los peruanos residentes en el exterior",
+    "editor": "Congreso de la República, Archivo Digital de la Legislación del Perú",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32016-TXM.pdf",
+    "oficial": true,
+    "publicacion": "2024-05-09",
+    "captura": "2026-12-29",
+    "sha256": "c5454f8d042ce67072cb080747f5d40f61260ba07c98a36b67c061ad8cc86d9b"
+  },
   "congreso-ley-32351": {
     "archivo": "fuentes/congreso/ley-32351.txt",
     "titulo": "Ley 32351. Modifica la Ley 30364 sobre los medios de comunicación",
@@ -3361,5 +3371,115 @@
     "publicacion": "2001-07-27",
     "captura": "2026-12-29",
     "sha256": "721756fe381ae9d71f7288ebe80bb4ebc63841a0c0c11111fd47a29c2d9f4382"
+  },
+  "elperuano-ds-003-2020-in": {
+    "archivo": "fuentes/elperuano/ds-003-2020-in.txt",
+    "titulo": "Decreto Supremo 003-2020-IN. Reglamento de la Ley que regula el Régimen Disciplinario de la Policía Nacional del Perú, páginas 31 a 76 del boletín diario",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://spij.minjus.gob.pe/Normas/textos/140320T.pdf",
+    "oficial": true,
+    "publicacion": "2020-03-14",
+    "captura": "2026-12-29",
+    "sha256": "b2806ffb3cbe31e668479d063d47be38f9ffa877bfc516d332b5d0cdd796de2b"
+  },
+  "H777285": {
+    "archivo": "fuentes/spij/H777285.txt",
+    "titulo": "Ley General de Sociedades",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H777285",
+    "oficial": true,
+    "publicacion": "1997-12-09",
+    "captura": "2026-12-29",
+    "sha256": "e4717a7882dc020e142019bf7b8c4cde088407bafab5894126c5057bb92a4259"
+  },
+  "H830198": {
+    "archivo": "fuentes/spij/H830198.txt",
+    "titulo": "Ley General del Sistema Concursal",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H830198",
+    "oficial": true,
+    "publicacion": "2002-08-08",
+    "captura": "2026-12-29",
+    "sha256": "0c90a89b7e255cc8d333a913b32aada2e02b55a0ce1fbd1386e57fc10a036f57"
+  },
+  "H1105565": {
+    "archivo": "fuentes/spij/H1105565.txt",
+    "titulo": "Ley Universitaria",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1105565",
+    "oficial": true,
+    "publicacion": "2014-07-09",
+    "captura": "2026-12-29",
+    "sha256": "f3a2bf552b05ee7d738ed00d4738fabb8c23f946a7defec4818c07dd4c78c730"
+  },
+  "H792056": {
+    "archivo": "fuentes/spij/H792056.txt",
+    "titulo": "Ley de Títulos Valores",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H792056",
+    "oficial": true,
+    "publicacion": "2000-06-19",
+    "captura": "2026-12-29",
+    "sha256": "6cbfe88af26b7ccbcb941ab09a637497e0ceb0d4260faa78c49ab4d3193c64b6"
+  },
+  "H967696": {
+    "archivo": "fuentes/spij/H967696.txt",
+    "titulo": "Ley del Servicio Militar",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H967696",
+    "oficial": true,
+    "publicacion": "2008-06-28",
+    "captura": "2026-12-29",
+    "sha256": "9f327fe85f5ccf09de243e8fa7379d854fd9b509ed74b5de1b113295c7321cbc"
+  },
+  "H1079953": {
+    "archivo": "fuentes/spij/H1079953.txt",
+    "titulo": "Reglamento de la Ley del Servicio Militar",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1079953",
+    "oficial": true,
+    "publicacion": "2013-06-03",
+    "captura": "2026-12-29",
+    "sha256": "43d3b1036520a67c56c746a0f72bc046e2d5f5ab5cd50efb46aae4f0901c68e5"
+  },
+  "H1197214": {
+    "archivo": "fuentes/spij/H1197214.txt",
+    "titulo": "Ley que regula el Régimen Disciplinario de la Policía Nacional del Perú",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1197214",
+    "oficial": true,
+    "publicacion": "2017-12-30",
+    "captura": "2026-12-29",
+    "sha256": "606d41b8fe05df97f569e17495995d897899419cf57c4eae5f310e090b5d5e18"
+  },
+  "H1256975": {
+    "archivo": "fuentes/spij/H1256975.txt",
+    "titulo": "Reglamento de la Ley que regula el Régimen Disciplinario de la Policía Nacional del Perú",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1256975",
+    "oficial": true,
+    "publicacion": "2020-03-14",
+    "captura": "2026-12-29",
+    "sha256": "eda2a7245707776b41d0976b21d32631197a07fbc2108df3efd637574f68d476"
+  },
+  "H1105967": {
+    "archivo": "fuentes/spij/H1105967.txt",
+    "titulo": "Texto Único Ordenado de la Ley Marco de Aseguramiento Universal en Salud",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1105967",
+    "oficial": true,
+    "publicacion": "2014-07-13",
+    "captura": "2026-12-29",
+    "sha256": "81afbb0087129e1c39a4600ed0e8fbb2ae65b4b692ba2cd24a6e34043d1f4b54"
+  },
+  "H1006222": {
+    "archivo": "fuentes/spij/H1006222.txt",
+    "titulo": "Reglamento de la Ley Marco de Aseguramiento Universal en Salud",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1006222",
+    "oficial": true,
+    "publicacion": "2010-04-03",
+    "captura": "2026-12-29",
+    "sha256": "9e92976aa5ea0f4ec11e2d15bdf73311cc9504fb678bdafdff3d44acb4534dac"
   }
 }

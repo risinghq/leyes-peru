@@ -291,6 +291,8 @@ class Lector:
             self.seccion = None
             self.abrir(self.secciones[sin_marcas], "seccion", numero, sin_marcas)
             return True
+        if numero in self.citados:
+            return False
 
         disposiciones = g.SECCION_DE_DISPOSICIONES.match(sin_marcas)
         titula_un_nivel = self.previa is None and self.falta_el_nombre_del_nivel()
@@ -300,8 +302,6 @@ class Lector:
             self.actual = None
             return True
 
-        if numero in self.citados:
-            return False
         nivel = g.NIVEL.match(sin_marcas) or g.NIVEL_SUELTO.match(sin_marcas)
         if nivel and self.espera is not None and self.espera.ambito == "bloque" and g.APERTURA.match(texto):
             self.sustituir_bloque(nivel)
@@ -630,8 +630,14 @@ class Lector:
     def derogacion_registrada(self, unidad, version):
         return any(
             cambio.unidad == unidad.id and cambio.acto.desde == version["desde"]
-            and (cambio.verbo in {BLOQUE_SUSTITUIDO, *ANULA} or self.deroga(cambio))
+            and (cambio.verbo in {BLOQUE_SUSTITUIDO, *ANULA} or self.deroga(cambio) or self.se_reincorpora(cambio))
             for cambio in self.cambios
+        )
+
+    def se_reincorpora(self, derogacion):
+        """Una ley posterior incorpora otra vez el artículo, así que el intervalo sin texto es real."""
+        return derogacion.verbo == "derogad" and any(
+            cambio.unidad == derogacion.unidad and cambio.linea in self.reincorporaciones_leidas for cambio in self.cambios
         )
 
     def deroga(self, cambio):

@@ -3378,5 +3378,56 @@
       "fuente": "https://spij.minjus.gob.pe/Normas/textos/251126T.pdf",
       "criterio": "Artículo 4. Los artículos 35, 35-A y 122 esperan las funcionalidades informáticas del artículo 5."
     }
+  },
+  "decreto-legislativo-1511": {
+    "titulo": "Decreto Legislativo 1511. Crea el Procedimiento Acelerado de Refinanciación Concursal",
+    "norma": "pe-ley-general-sistema-concursal-ley-27809",
+    "publicacion": "2020-05-11",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Decretos/Legislativos/2020/DL-1511.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2020-06-08",
+      "no_antes": "2020-05-12",
+      "clausula": "El presente Decreto Legislativo entra en vigencia al día siguiente de la publicación del Decreto Supremo que aprueba su reglamento",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Decretos/Legislativos/2020/DL-1511.pdf",
+      "criterio": "El Decreto Supremo 102-2020-PCM aprueba el reglamento y se publicó el 7 de junio de 2020 (https://busquedas.elperuano.pe/dispositivo/NL/1867439-1)."
+    }
+  },
+  "decreto-legislativo-1189": {
+    "titulo": "Decreto Legislativo 1189. Modifica la Ley General del Sistema Concursal",
+    "norma": "pe-ley-general-sistema-concursal-ley-27809",
+    "publicacion": "2015-08-21",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01189.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2015-10-20",
+      "no_antes": "2015-08-22",
+      "clausula": "Las disposiciones de la presente Ley entrarán en vigencia a los sesenta (60) días calendarios siguientes de su publicación en el Diario Oficial El Peruano",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01189.pdf",
+      "aparte": [
+        {
+          "unidades": ["74"],
+          "desde": "2015-08-22",
+          "no_antes": "2015-08-22",
+          "clausula": "con excepción de la disposición modificatoria contenida en el artículo 22 de la presente Ley, la misma que entra en vigencia al día siguiente de su publicación",
+          "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01189.pdf",
+          "criterio": "El artículo 22 del decreto modifica los numerales del artículo 74."
+        }
+      ]
+    }
+  },
+  "ley-30050": {
+    "titulo": "Ley 30050. Ley de Promoción del Mercado de Valores",
+    "norma": "pe-ley-general-sociedades-ley-26887",
+    "publicacion": "2013-06-26",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/260613T.pdf",
+    "clase": "modificación"
+  },
+  "ley-32016": {
+    "titulo": "Ley 32016. Modifica la Ley 29344 para incorporar al Seguro Integral de Salud a los peruanos residentes en el exterior",
+    "norma": "pe-ley-aseguramiento-universal-salud-tuo-ds-020-2014-sa",
+    "publicacion": "2024-05-09",
+    "captura": "congreso-ley-32016",
+    "clase": "modificación"
   }
 }

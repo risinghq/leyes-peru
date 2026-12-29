@@ -149,6 +149,9 @@
       "vista": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso",
       "pagina": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso/",
       "expedientes": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2000.nsf/ProyectosExpDigital",
+      "leidos": {
+        "00921/2000-CR": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/4ef68c9a34c771a6052576be006fa6bf/$FILE/00921.pdf"
+      },
       "camaras": {
         "C": {
           "archivo": "proyectos/registro-2000.csv",

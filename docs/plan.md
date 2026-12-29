@@ -30,8 +30,8 @@ python -m leyes check
 | 3. Four laws, procedure       | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure       | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                      | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
-| 5. National inventory         | Laws verified                                            | 133 of 157     | Open   |
-| 5. National inventory         | Laws with dated text                                     | 133 of 157     | Open   |
+| 5. National inventory         | Laws verified                                            | 140 of 157     | Open   |
+| 5. National inventory         | Laws with dated text                                     | 140 of 157     | Open   |
 | 5. First wave, text           | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text           | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure      | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
@@ -48,7 +48,7 @@ python -m leyes check
 | 5. Third wave, Tributario     | Inventory rows verified                                  | 5 of 5         | Closed |
 | 5. Third wave, Digital        | Inventory rows verified                                  | 5 of 5         | Closed |
 | 5. Third wave, short texts    | Inventory rows verified                                  | 30 of 30       | Closed |
-| 5. Third wave, medium texts   | Inventory rows verified                                  | 6 of 29        | Open   |
+| 5. Third wave, medium texts   | Inventory rows verified                                  | 13 of 29       | Open   |
 
 ## Milestone 1: text of the Constitution
 
@@ -662,10 +662,12 @@ buildings, the compensation fund for traffic accidents, and mining rights.
 
 ### Third wave: medium and long texts
 
-Six rows are verified, seven texts in total: political organizations, the career
-of prosecutors, the law and the general regulation of the public registries, and
-the regulations of the registries of real property, vehicles and companies.
-Twenty-three rows are pending.
+Thirteen rows are verified, seventeen texts in total: political organizations,
+the career of prosecutors, the law and the general regulation of the public
+registries, the regulations of the registries of real property, vehicles and
+companies, companies, insolvency, universities, negotiable instruments, military
+service, police discipline and universal health insurance. The last three have
+their regulation too. Sixteen rows are pending.
 
 - **Political organizations.** Law 28711 starts on July 28, 2006, the day its
   article 2 names. Two changes of Law 29490 waited for the end of the elections
@@ -675,6 +677,11 @@ Twenty-three rows are pending.
   date, so the archive shows them as pending.
 - **Vehicle registry.** Resolution 165-2013-SUNARP-SN changed the regulation
   before it started and moved its start to August 15, 2013.
+- **Insolvency.** D. Leg. 1511 starts on June 8, 2020, the day after its
+  regulation was published. D. Leg. 1189 starts 60 days after publication,
+  except its change of article 74, which starts on August 22, 2015.
+- **Votes.** The Permanent Commission marks some votes by hand on a printed
+  table. Those lists were read by eye and add up to the totals on the sheet.
 
 ### Start clauses
 

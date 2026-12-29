@@ -6,6 +6,8 @@ from pathlib import Path
 PALABRA = re.compile(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="[\d.]+">(.*?)</word>')
 CABECERA = 70
 PIE_MAS_ALTO = 700
+# Algunas ediciones imprimen el título 12 puntos por encima del enlace «Inicio» y cruzan con él las dos columnas.
+RENGLON_DEL_TITULO = 13
 FIN_DE_PAGINA = 779
 ANCHO = 489
 CENTRO = range(225, 266)
@@ -117,6 +119,9 @@ def codigo(pdf, primera, ultima, con_pie=True):
 
         pie = min(borde_del_aviso(palabras), borde_del_pie(palabras) if con_pie else FIN_DE_PAGINA)
         separacion = corredor(palabras, pie)
+        if separacion is None and (separacion := corredor(palabras, pie - RENGLON_DEL_TITULO)):
+            pie -= RENGLON_DEL_TITULO
+
         cortes = [(0, separacion), (separacion, ANCHO - separacion)] if separacion else [(0, ANCHO)]
 
         partes += [columna(pdf, pagina, inicio, ancho, alto=pie - CABECERA) for inicio, ancho in cortes]
