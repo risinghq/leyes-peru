@@ -148,7 +148,9 @@ repair the grammar of what is left.
 ## Comparison with a reference edition
 
 [`leyes/contraste.py`](../leyes/contraste.py) compares each law with an official
-consolidated edition, on the date of that edition. It works in both directions:
+consolidated edition, on the date of that edition. A law without an edition has
+no comparison, so it cannot take the state `verificado`. The comparison works in
+both directions:
 
 - Each paragraph in force must appear in the edition.
 - Each passage of the edition must appear in a paragraph in force. This finds
@@ -277,7 +279,8 @@ sent them, such as `64/81-CD-SEN`. `SN` marks a bill without a number.
 
 [`catalogo/inventario.csv`](../catalogo/inventario.csv) is the list of laws that
 El Peruano keeps up to date. It is the denominator of the national backlog. A
-law of the archive points to its row, and every other row is pending.
+law of the archive points to its row, and every other row is pending. A law that
+the list leaves out has no row, and must be in the index below.
 
 [`catalogo/indice-spij.csv`](../catalogo/indice-spij.csv) is a second, wider
 list: every norm of the public subject index of SPIJ, one row each, with its

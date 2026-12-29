@@ -88,10 +88,10 @@ def cola(clave):
 
 
 def derivados(clave):
-    return {
-        ROOT / "revision" / f"{clave}.tsv": cola(clave),
-        ROOT / "revision" / f"{clave}-contraste.tsv": contraste.tabla(clave),
-    }
+    archivos = {ROOT / "revision" / f"{clave}.tsv": cola(clave)}
+    if contraste.tiene_referencia(clave):
+        archivos[ROOT / "revision" / f"{clave}-contraste.tsv"] = contraste.tabla(clave)
+    return archivos
 
 
 def al_dia(ruta, contenido):
@@ -114,6 +114,8 @@ def revisar_codigo(clave):
         raise ValueError(f"artículos ausentes de {clave}: {ausentes[:5]}")
     if registro["estado"] == "verificado" and compilacion.lectura(clave).por_revisar:
         raise ValueError(f"{clave} figura como verificado y conserva anotaciones sin resolver")
+    if registro["estado"] == "verificado" and not contraste.tiene_referencia(clave):
+        raise ValueError(f"{clave} figura como verificado y no tiene un texto de referencia")
     if registro["estado"] == "verificado" and contraste.por_decidir(clave):
         raise ValueError(f"{clave} figura como verificado y conserva diferencias por decidir")
     calendario.revisar(clave, articulos)

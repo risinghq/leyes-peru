@@ -111,6 +111,14 @@ def estados():
             yield fila, "solo como acto" if clave in como_acto else "ausente"
 
 
+def fuera_de_las_listas(identificadores):
+    return [
+        clave
+        for clave, registro in compilacion.instrumentos().items()
+        if "inventario" not in registro and identificadores.isdisjoint(captura["id"] for captura in registro["capturas"])
+    ]
+
+
 def revisar():
     exigir_https(catalogo()["fuente"])
     date.fromisoformat(catalogo()["captura"])
@@ -121,4 +129,6 @@ def revisar():
         raise ValueError("el índice del SPIJ no tiene las filas que declara")
     if ajenas := {materia for fila in registradas for materia in fila["materias"].split()} - catalogo()["materias"].keys():
         raise ValueError(f"materias sin nombre en el índice del SPIJ: {sorted(ajenas)}")
+    if sueltos := fuera_de_las_listas({fila["identificador"] for fila in registradas}):
+        raise ValueError(f"instrumentos sin fila en el inventario ni en el índice del SPIJ: {sueltos}")
     return len(registradas)

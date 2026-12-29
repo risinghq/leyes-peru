@@ -418,12 +418,26 @@ blank, run the tool on another computer and copy the directory of captures.
      --url https://busquedas.elperuano.pe/dispositivo/NL/2039240-2 --fecha 2022-02-15
    ```
 
-2. Add it to `catalogo/instrumentos.json` with its inventory row, its first day
-   in force, its number of articles, and the first and last lines of its text.
-   Use the state `en revisión`. If the law puts some articles in force on
-   another day, list them in `comienzos` with that day, the clause and its
-   source. When the clause delays one paragraph and not the whole article, add
-   `parrafo` with the first words of that paragraph.
+2. Add it to `catalogo/instrumentos.json` with the tool below. The two numbers
+   are the first line of the text in the capture and the line that follows its
+   last one:
+
+   ```sh
+   python herramientas/registrar-instrumento.py pe-ley-control-tabaco-ley-32159 H1388988 22 258 \
+     --titulo "Ley del Control del Consumo de Productos de Tabaco, Nicotina o Sucedáneos de Ambos"
+   ```
+
+   The tool counts the articles and takes the ordinary first day in force. Pass
+   `--desde` when the law or its regulation sets another day. If the law has a
+   row in `catalogo/inventario.csv`, name it in `inventario`. A law without that
+   row must be in the subject index of SPIJ.
+
+   If the law puts some articles in force on another day, list them in
+   `comienzos` with that day, the clause and its source. A range such as
+   `143..311` names every article between the two numbers. When the clause
+   delays one paragraph and not the whole article, add `parrafo` with the first
+   words of that paragraph.
+
 3. If El Peruano has a compilation, extract the pages of the law from the PDF
    with `herramientas/extraer-codigos.py`, into a file with the key of the law
    as its name. Use `--sin-pie` when its pages have no footer. Then run
@@ -431,6 +445,7 @@ blank, run the tool on another computer and copy the directory of captures.
    [`catalogo/fundacionales.json`](../catalogo/fundacionales.json), and name it
    in `contraste`. Add to `cabeceras` a regular expression for each thing the
    edition prints around the law, such as page headers and the approving decree.
+   Without a compilation the law has no `contraste` and stays `en revisión`.
 4. Run `python -m leyes construir`, then `python -m leyes cobertura`. The count
    of articles must match the official text.
 5. Work through the review entries.

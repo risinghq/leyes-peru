@@ -24,7 +24,8 @@ def cubiertas():
     """Los instrumentos de cada fila: el Diario Oficial reúne varios en una sola edición."""
     por_fila = {}
     for clave, registro in compilacion.instrumentos().items():
-        por_fila.setdefault(registro["inventario"], {})[clave] = registro["estado"]
+        if "inventario" in registro:
+            por_fila.setdefault(registro["inventario"], {})[clave] = registro["estado"]
     return por_fila
 
 

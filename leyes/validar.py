@@ -39,7 +39,7 @@ def del_cotejo():
         iguales, total = (sum(columna) for columna in zip(*pares))
         yield f"Cotejo de la Constitución, {grupo}. Coinciden: {iguales} de {total}."
     yield f"Diferencias del cotejo registradas: {registradas}. De metadatos: {len(cotejo.metadatos())}."
-    for clave in normas.codigos():
+    for clave in filter(contraste.tiene_referencia, normas.codigos()):
         distintos, ausentes = len(contraste.acuerdo(clave)[1]), len(contraste.ausentes(clave))
         yield (
             f"Contraste de {clave}. Párrafos distintos: {distintos}. Tramos solo en la referencia: {ausentes}. "

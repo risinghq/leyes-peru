@@ -57,6 +57,10 @@ def sin_cabeceras(impreso, patrones):
     return impreso
 
 
+def tiene_referencia(clave):
+    return "contraste" in compilacion.instrumento(clave)
+
+
 def referencia(clave):
     contraste = compilacion.instrumento(clave)["contraste"]
     impreso = texto_compilado(contraste["compilacion"]) if "compilacion" in contraste else fuentes.texto(contraste["fuente"])

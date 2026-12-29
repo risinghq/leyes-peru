@@ -165,6 +165,18 @@ def incorporaciones(registro, lineas):
         yield inicio, spij.Incorporacion(fin, acto)
 
 
+def desplegar(unidades):
+    """Un tramo como `143..311` nombra todos los artículos entre esos dos números."""
+    for unidad in unidades:
+        primero, tramo, ultimo = unidad.partition("..")
+        if not tramo:
+            yield unidad
+            continue
+        if int(primero) >= int(ultimo):
+            raise ValueError(f"tramo de artículos al revés: {unidad}")
+        yield from map(str, range(int(primero), int(ultimo) + 1))
+
+
 def comienzos(registro):
     """Las unidades que la propia norma pone en vigor en una fecha distinta de la general."""
     inicios = {}
@@ -172,7 +184,7 @@ def comienzos(registro):
         exigir_https(comienzo["fuente"])
         if "parrafo" in comienzo:
             continue
-        for unidad in comienzo["unidades"]:
+        for unidad in desplegar(comienzo["unidades"]):
             if unidad in inicios:
                 raise ValueError(f"unidad con dos fechas de inicio: {unidad}")
             inicios[unidad] = comienzo["desde"]
@@ -196,7 +208,10 @@ def fechar_parrafos(norma, registro):
 
 
 def leer(clave, textos=None):
-    registro = instrumento(clave)
+    return componer(clave, instrumento(clave), textos)
+
+
+def componer(clave, registro, textos=None):
     lineas = renglones(registro, textos)
     if registro.get("notas_al_pie"):
         lineas = list(notas_al_pie.separar(lineas, registro["desde"], vigencias()))

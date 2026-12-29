@@ -49,12 +49,14 @@ def proporcion(parte, total):
 def concordancia(clave):
     if clave == CONSTITUCION:
         return "véase «check»"
+    if not contraste.tiene_referencia(clave):
+        return "sin referencia"
     iguales, distintos = contraste.acuerdo(clave)
     return proporcion(iguales, iguales + len(distintos))
 
 
 def diferencias_por_decidir(clave):
-    return 0 if clave == CONSTITUCION else contraste.por_decidir(clave)
+    return contraste.por_decidir(clave) if contraste.tiene_referencia(clave) else 0
 
 
 def instrumentos():
