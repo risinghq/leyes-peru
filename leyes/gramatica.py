@@ -236,7 +236,7 @@ def identificador(texto):
     return re.sub(r"[^a-z0-9]+", "-", plano).strip("-")
 
 
-RENGLON_DE_LISTA = re.compile(r"\s{16}")
+RENGLON_DE_LISTA = re.compile(r"\s{15}")
 """El SPIJ alinea con esta sangría los renglones de una lista de concordancias; los párrafos de la ley llevan cinco espacios."""
 
 

@@ -1024,6 +1024,13 @@ class CodigosTest(unittest.TestCase):
         self.assertIn("A partir de la convocatoria de las elecciones", electoral.stdout)
         self.assertNotIn("0304-2015-JNE", electoral.stdout)
 
+    def test_la_segunda_linea_de_una_concordancia_no_abre_otra_seccion(self):
+        norma = ("--norma", "pe-ley-regularizacion-edificaciones-ley-27157", "--fecha", "2026-01-01")
+
+        resultado = consulta("ver", "finales-cuarta", *norma)
+
+        self.assertIn("se aplican en todo lo que no se oponga", resultado.stdout)
+
     def test_el_articulo_sin_fecha_de_inicio_no_figura_en_el_texto_original(self):
         resultado = consulta("ver", "29-A", "--norma", "pe-codigo-penal-dl-635", "--fecha", "2000-01-01")
 
