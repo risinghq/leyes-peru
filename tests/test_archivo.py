@@ -497,9 +497,25 @@ class ExpedientesTest(ConCopia):
 
         for motivo, votos in casos.items():
             with self.subTest(motivo):
-                paso = {"fecha": "2008-11-06", "estado": "APROBADO EN PRIMERA VOTACIÓN", "detalle": "56 a favor", "votos": votos}
+                detalle = "20 votos a favor y 44 en contra"
+                paso = {"fecha": "2008-11-06", "estado": "APROBADO EN PRIMERA VOTACIÓN", "detalle": detalle, "votos": votos}
                 resultado = self.incorporar(registro | {"seguimientos": [paso, publicada]})
                 self.assertIn(motivo, resultado.stderr)
+
+    def test_los_votos_orales_explican_una_aprobacion_que_el_tablero_no_da(self):
+        publicada = {"fecha": "2008-11-27", "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO", "detalle": "Ley 29282"}
+        fuente = "https://www2.congreso.gob.pe/ley/29282"
+        registro = {"proyecto": "00155/2006-CR", "acumulados": [], "fuente": fuente}
+        detalle = "35 votos a favor y 35 en contra; con los votos orales, 43 a favor y 37 en contra"
+        paso = {"fecha": "2008-11-06", "estado": "APROBADO EN PRIMERA VOTACIÓN", "detalle": detalle}
+        empate, aprobada = {"favor": 35, "contra": 35}, {"favor": 43, "contra": 37}
+
+        explicada = self.incorporar(registro | {"seguimientos": [paso | {"votos": empate, "votos_finales": aprobada}, publicada]})
+        sobrante = self.incorporar(registro | {"seguimientos": [paso | {"votos": aprobada, "votos_finales": aprobada}, publicada]})
+
+        self.assertNotIn("recuento", explicada.stderr)
+        self.assertNotIn("votos finales", explicada.stderr)
+        self.assertIn("votos finales que no deciden la aprobación", sobrante.stderr)
 
     def test_la_cobertura_cuenta_las_aprobaciones_y_no_los_dictamenes(self):
         registros = self.leer("catalogo/expedientes.json")

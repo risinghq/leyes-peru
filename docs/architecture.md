@@ -252,7 +252,9 @@ is not a zero. An approval without `votos` has no printed count, or one that
 nobody has read yet.
 
 `votos` is the printed electronic result. It leaves out the votes stated aloud
-afterwards.
+afterwards. When those votes decided the approval, as in the 35 to 35 of the
+first vote of Law 32434, `votos_finales` holds the result of the minutes that
+counts them, and that result must approve. The check rejects it anywhere else.
 
 [`votaciones/leyes/`](../votaciones/leyes/) holds the vote of each member, one
 CSV per vote sheet. [`leyes/hojas.py`](../leyes/hojas.py) finds the list of a

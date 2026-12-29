@@ -290,6 +290,9 @@ Complete the draft by eye. It has the format of
   `fuente`. `votos` is the result printed on the sheet. It leaves out the votes
   stated aloud afterwards. An approval without `votos` stays in the table of
   `python -m leyes cobertura` as a vote to find.
+- If the printed result does not approve, read the minutes on the last page.
+  When the votes stated aloud decided, put their total in `votos_finales` and in
+  `detalle`.
 - A rejected motion has no `votos`. Its count goes in `detalle`.
 - A sheet can cover several bills. Check that it names the bill of this law, and
   whether the Pleno or the Comisión Permanente voted.

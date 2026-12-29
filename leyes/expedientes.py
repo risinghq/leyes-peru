@@ -85,20 +85,37 @@ def verificar_fuente(url):
 
 
 def verificar_votos(ley, paso):
-    """Exige un recuento posible, que apruebe lo que el paso da por aprobado y coincida con su detalle.
+    """Exige recuentos posibles y que el último apruebe lo que el paso da por aprobado.
+
+    El último es `votos_finales`, que suma los votos orales, y solo consta si el electrónico no basta para aprobar.
+    """
+    if not APROBACION.search(paso["estado"]):
+        raise ValueError(f"recuento en un paso que no es una aprobación en {ley}, {paso['fecha']}: {paso['estado']}")
+    verificar_recuento(ley, paso, paso["votos"])
+    if "votos_finales" not in paso:
+        if not aprueba(paso["votos"]):
+            raise ValueError(f"recuento contrario a la aprobación en {ley}, {paso['fecha']}: {paso['votos']}")
+        return
+
+    verificar_recuento(ley, paso, paso["votos_finales"])
+    if aprueba(paso["votos"]) or not aprueba(paso["votos_finales"]):
+        raise ValueError(f"votos finales que no deciden la aprobación en {ley}, {paso['fecha']}: {paso['votos_finales']}")
+
+
+def aprueba(votos):
+    return votos["favor"] > votos.get("contra", 0)
+
+
+def verificar_recuento(ley, paso, votos):
+    """Exige un recuento bien formado, que quepa en el número legal y coincida con el detalle del paso.
 
     Si la fuente no imprime los votos en contra o las abstenciones, el recuento omite esa cifra.
     """
-    votos = paso["votos"]
     ajenos = votos.keys() - set(recuentos.SENTIDOS)
-    if not APROBACION.search(paso["estado"]):
-        raise ValueError(f"recuento en un paso que no es una aprobación en {ley}, {paso['fecha']}: {paso['estado']}")
     if "favor" not in votos or ajenos or any(type(total) is not int or total < 0 for total in votos.values()):
         raise ValueError(f"recuento mal formado en {ley}, {paso['fecha']}: {votos}")
     if sum(votos.values()) > recuentos.numero_legal(ley, paso["fecha"], paso.get("camara")):
         raise ValueError(f"recuento mayor que el número legal de miembros en {ley}, {paso['fecha']}: {votos}")
-    if votos["favor"] <= votos.get("contra", 0):
-        raise ValueError(f"recuento contrario a la aprobación en {ley}, {paso['fecha']}: {votos}")
     if not {total for total in votos.values() if total > 1} <= {int(cifra) for cifra in re.findall(r"\d+", paso["detalle"])}:
         raise ValueError(f"recuento distinto de su detalle en {ley}, {paso['fecha']}: {votos}")
 
