@@ -38,9 +38,9 @@ def lecturas(direccion, leer):
     raise PaginaSinCargar(f"{direccion} no terminó de cargar en {INTENTOS} intentos")
 
 
-def capturar(direccion, extraer):
+def capturar(direccion, extraer, leer=texto_visible):
     anterior = None
-    for pagina in lecturas(direccion, texto_visible):
+    for pagina in lecturas(direccion, leer):
         reciente = extraer(pagina)
         if reciente and reciente == anterior:
             return reciente

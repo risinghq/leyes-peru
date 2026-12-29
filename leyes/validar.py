@@ -8,6 +8,7 @@ from leyes import (
     expedientes,
     fuentes,
     hojas,
+    indice,
     inventario,
     normas,
     proyectos,
@@ -59,6 +60,7 @@ def del_procedimiento():
     listas, votos = hojas.revisar()
     yield f"Votaciones de esas leyes con lista de nombres: {listas}. Votos individuales: {votos}."
     yield f"Inventario nacional. Normas: {inventario.revisar()}."
+    yield f"Índice por materia del SPIJ. Normas: {indice.revisar()}."
 
 
 def revisar():

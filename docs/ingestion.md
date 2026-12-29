@@ -7,7 +7,7 @@ rebuilt by command. Never edit `normas/`, `versiones/` or the tables in
 
 ## Requirements
 
-`mise install` installs Python and the documentation formatter. The two capture
+`mise install` installs Python and the documentation formatter. The capture
 tools also need [agent-browser](https://github.com/vercel-labs/agent-browser),
 because SPIJ and the Congress portal draw their pages with JavaScript. Set
 `NAVEGADOR` to use another command that accepts the same orders:
@@ -387,7 +387,18 @@ writing if the response omits a law already recorded. The server sometimes drops
 the connection. If it does, wait a few seconds and run it again, or download the
 response and pass it with `--captura FILE`.
 
-## Add a law
+## Update the subject index of SPIJ
+
+```sh
+python herramientas/capturar-indice-spij.py capturas/indice-spij
+python -m leyes indice --estado ausente
+```
+
+The tool reads the 94 subjects of the index and rewrites
+`catalogo/indice-spij.csv`. It saves one file per subject and does not read
+again a subject whose file exists, so run it again if it stops, and use an empty
+directory for a new copy. SPIJ does not answer every network: if the pages stay
+blank, run the tool on another computer and copy the directory of captures.
 
 1. Capture it from SPIJ and store it in the archive. The name of the file is its
    SPIJ identifier:

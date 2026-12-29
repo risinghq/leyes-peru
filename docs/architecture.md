@@ -279,6 +279,14 @@ sent them, such as `64/81-CD-SEN`. `SN` marks a bill without a number.
 El Peruano keeps up to date. It is the denominator of the national backlog. A
 law of the archive points to its row, and every other row is pending.
 
+[`catalogo/indice-spij.csv`](../catalogo/indice-spij.csv) is a second, wider
+list: every norm of the public subject index of SPIJ, one row each, with its
+number, its title and its subjects. Its identifier is the one of the SPIJ
+captures. `leyes/indice.py` compares its laws, decree laws and legislative
+decrees with the archive. A law has a text when an archived norm, or its row in
+the inventory, names it, so a consolidated text covers the law it orders. Laws
+and decree laws share one numbering. Legislative decrees have their own.
+
 ## Git history
 
 `python -m leyes historia DIRECTORY` writes the Constitution as a new Git

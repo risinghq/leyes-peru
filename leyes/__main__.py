@@ -10,6 +10,7 @@ from leyes import (
     contraste,
     ediciones,
     historia,
+    indice,
     informes,
     ingesta,
     inventario,
@@ -118,6 +119,14 @@ def inventario_nacional(args):
     for fila, estado, clave in inventario.estados():
         if args.estado in (None, estado):
             yield "\t".join((fila["id"], estado, fila["materia"], fila["titulo"], fila["norma"], clave))
+
+
+def indice_del_spij(args):
+    materias = indice.catalogo()["materias"]
+    for fila, estado in indice.estados():
+        if args.estado in (None, estado):
+            nombres = "; ".join(materias[clave] for clave in fila["materias"].split())
+            yield "\t".join((fila["identificador"], estado, fila["norma"], fila["titulo"], nombres))
 
 
 def revision(args):
@@ -265,6 +274,8 @@ def ordenes_del_archivo(ordenes):
 
     nacional = orden(ordenes, "inventario", inventario_nacional, "Listar el inventario nacional y su estado.")
     nacional.add_argument("--estado", choices=inventario.ESTADOS)
+    por_materia = orden(ordenes, "indice", indice_del_spij, "Listar las leyes del índice del SPIJ y su estado.")
+    por_materia.add_argument("--estado", choices=indice.ESTADOS)
     pendientes = orden(ordenes, "revision", revision, "Contar o listar las anotaciones por revisar.")
     pendientes.add_argument("norma", nargs="?")
     desacuerdos = orden(

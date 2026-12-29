@@ -351,12 +351,32 @@ The six indexes:
 The denominator is the list of El Peruano in
 [`catalogo/inventario.csv`](../catalogo/inventario.csv), with 157 rows. One row,
 the reader's guide, is not a law: it stays pending in the inventory and out of
-the count, which leaves 156 laws. The list does not contain every law in force.
-Before this milestone closes, compare it with the index of SPIJ, which was not
-obtained.
+the count, which leaves 156 laws. The archive holds the 156.
 
-`python -m leyes inventario --estado pendiente` prints the backlog. Take it in
-waves, and finish the open annotations of a wave before the next one:
+The list does not contain every law in force. On December 29, 2026 it was
+compared with the subject index of SPIJ, which
+[`catalogo/indice-spij.csv`](../catalogo/indice-spij.csv) keeps:
+
+| Laws, decree laws and legislative decrees in the index | Entries |
+| ------------------------------------------------------ | ------- |
+| Total                                                  | 2,181   |
+| With text in the archive                               | 123     |
+| Only as an act that amends an archived text            | 29      |
+| Absent                                                 | 2,029   |
+
+Of the absent entries, 858 appear only under territorial demarcation, and most
+of them create a district or a province. The other 1,171 are the backlog that
+the list of El Peruano does not show. SPIJ does not say in the index which ones
+were repealed, so confirm that before you archive one. The Código de Comercio is
+in the index without a number, so these counts leave it out.
+
+`python -m leyes indice --estado ausente` prints them with their subjects. The
+next wave is the 143 absent laws that appear under three or more subjects, among
+them the Código Penal Militar Policial and the Código de Procedimientos Penales,
+with the Código de Comercio and the Código de Justicia Militar Policial.
+
+`python -m leyes inventario --estado pendiente` prints the rows of El Peruano
+without a text. They were taken in waves:
 
 1. **Codes**: Procesal Constitucional, Procesal Civil, Tributario, Niños y
    Adolescentes, Ejecución Penal, Responsabilidad de Adolescentes and Protección
