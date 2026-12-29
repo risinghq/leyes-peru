@@ -5,8 +5,9 @@ import shutil
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
-from http.client import HTTPException
+from http.client import HTTPException, IncompleteRead
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.parse import quote
 from urllib.request import urlopen
 
@@ -20,14 +21,22 @@ from leyes.corpus import a_json
 
 # El servidor deja de responder con más pedidos a la vez.
 A_LA_VEZ = 5
+INTENTOS = 4
 LEY = re.compile(r"\bLey\D{1,8}(\d{5})\b")
 PROGRAMAS = ("pdftoppm", "pdftotext")
 PAGINAS_DE_VOTACION = "8"
 
 
 def pedir(url):
-    with urlopen(quote(url, safe="/:?&=$%"), timeout=120) as respuesta:
-        return respuesta.read()
+    """El contenido de una página. Repite el pedido si el servidor, que falla a ratos, lo deja a medias."""
+    for restantes in reversed(range(INTENTOS)):
+        try:
+            with urlopen(quote(url, safe="/:?&=$%"), timeout=120) as respuesta:
+                return respuesta.read()
+        except (HTTPError, IncompleteRead) as error:
+            pasajero = isinstance(error, IncompleteRead) or error.code >= 500
+            if not pasajero or not restantes:
+                raise
 
 
 def pagina(url):
