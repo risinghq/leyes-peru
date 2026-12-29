@@ -373,7 +373,7 @@ class Lector:
             return
 
         sumilla = self.tomar_sumilla()
-        self.seccion = "-".join(g.PLURAL_DE_DISPOSICION[clase] for clase in titulada[2].lower().split())
+        self.seccion = "-".join(g.PLURAL_DE_DISPOSICION.get(clase, clase) for clase in titulada[2].lower().split())
         self.abrir(f"{self.seccion}-{ordinal}", "disposicion", numero, titulada[1], sumilla, g.APERTURA.match(texto))
         self.agregar_resto(numero, texto, titulada.end())
 

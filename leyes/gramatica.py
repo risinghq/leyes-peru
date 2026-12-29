@@ -110,6 +110,7 @@ PUBLICACION_NUMERICA = re.compile(r"publicad[oa]s?\s*(?:el)?\s*(\d{1,2})[-/.](\d
 ACTO = re.compile(
     r"(Decreto Legislativo|Decreto de Urgencia|Decreto Ley|Decreto Supremo|Ley|Expediente|"
     r"Resoluci[óo]n(?: Administrativa| Ministerial| Legislativa| SBS| de Superintendencia)?)"
+    r"(?: del? (?:la )?Superintenden(?:te|cia) Nacional de los Registros P[úu]blicos)?"
     r"s?\s*(?:N\s*[°ºo.]*\s*)?(\d[0-9A-Z./-]*)",
     re.IGNORECASE,
 )
@@ -175,7 +176,7 @@ ORDINAL_DE_DISPOSICION = (
 DISPOSICION = re.compile(rf"^\s*[\"“]?\s*({ORDINAL_DE_DISPOSICION})\s*(?:\.\s*-|[.:]|-|–)\s*", re.IGNORECASE)
 DISPOSICION_TITULADA = re.compile(
     rf"^\s*[\"“]?\s*({ORDINAL_DE_DISPOSICION})\s+DISPOSICI[ÓO]N\s+"
-    r"((?:COMPLEMENTARIA\s+)?(?:TRANSITORIA|FINAL|DEROGATORIA)|COMPLEMENTARIA)\s*(?:$|\.\s*-\s*|:\s*)",
+    r"((?:COMPLEMENTARIA\s+(?:Y\s+)?)?(?:TRANSITORIA|FINAL|DEROGATORIA)|COMPLEMENTARIA)\s*(?:$|\.\s*-\s*|:\s*)",
     re.IGNORECASE,
 )
 """«Quinta Disposición Transitoria»: la clase va en cada rótulo y no solo en un título común."""
@@ -183,7 +184,7 @@ PLURAL_DE_DISPOSICION = {
     "transitoria": "transitorias", "final": "finales", "complementaria": "complementarias", "derogatoria": "derogatorias",
 }
 ETIQUETA = re.compile(
-    r"^\s*[\"“”']?\s*((?:\d+(?:-[A-ZÑ](?:-\d{1,2})?|\.[A-ZÑ](?=\.\d))?|[a-zñ])(?:\.\d+)+(?:-[A-ZÑ])?)(?:\.\s*-?\s*|\s+)(?=\S)"
+    r"^\s*[\"“”']?\s*((?:\d+(?:-[A-ZÑ](?:-\d{1,2})?|\.[A-Za-zÑñ](?=\.\d))?|[a-zñ])(?:\.\d+)+(?:-[A-ZÑ])?)(?:\.\s*-?\s*|\s+)(?=\S)"
     r"|^\s*[\"“”']?\s*(\d{1,2}(?:-[A-ZÑ](?=\.))?|[a-zñ]{1,2}|[IVX]{1,5})\s*(?:\)|\.\s*-|\.(?!\d|[A-Z]\d)|-)\s*\S"
 )
 # «Literales y párrafo» no cita el literal y.

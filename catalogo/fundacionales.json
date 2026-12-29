@@ -3712,6 +3712,118 @@
       },
       "sha256": "5b16d9376ea8b7684c62214cd132ff3d96e6e1f123f020c050974ab962fb6d86",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 46. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-organizaciones-politicas-ley-28094",
+      "title": "Ley de Organizaciones Políticas",
+      "instrument": "Ley N.° 28094",
+      "location": "ediciones/fundacionales/pe-ley-organizaciones-politicas-ley-28094.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=4",
+        "format": "application/pdf",
+        "cover_date": "2026-06-15",
+        "text_cutoff_date": "2026-06-15",
+        "pdf_sha256": "edb40673815abb46cb031229dbe9fca19a0f9312b2f2d702b383be685f4400e5"
+      },
+      "sha256": "59c5a4b599fa8aacf6bbc6f66c4f074d2c55eba4fc9333b274cdbfc56046c7ad",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 19. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-carrera-fiscal-ley-30483",
+      "title": "Ley de la Carrera Fiscal",
+      "instrument": "Ley N.° 30483",
+      "location": "ediciones/fundacionales/pe-ley-carrera-fiscal-ley-30483.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120009",
+        "format": "application/pdf",
+        "cover_date": "2024-12-11",
+        "text_cutoff_date": "2024-12-11",
+        "pdf_sha256": "233b670b621198f9cd4e4e71179b55c1714d01d99b345925d9a9045c6c930397"
+      },
+      "sha256": "7742a3f00d5cd965dad9c808582ddacba4da3d2b316d8ecdbffe53213486acb4",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 24. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-registro-predios-res-097-2013-sunarp",
+      "title": "Reglamento de Inscripciones del Registro de Predios",
+      "instrument": "Resolución N.° 097-2013-SUNARP/SN",
+      "location": "ediciones/fundacionales/pe-reglamento-registro-predios-res-097-2013-sunarp.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120015",
+        "format": "application/pdf",
+        "cover_date": "2026-05-07",
+        "text_cutoff_date": "2026-05-07",
+        "pdf_sha256": "da836a90a879cd8cbdce89a0c2478820b6e1d2b48954b0241f5d6512f44d8ea5"
+      },
+      "sha256": "7c11b9557e4bd363a6c8dc57a2e75d6398e3ddc30518e08faaa2e89b26d39d22",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 30. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-registro-propiedad-vehicular-res-039-2013-sunarp",
+      "title": "Reglamento de Inscripciones del Registro de Propiedad Vehicular",
+      "instrument": "Resolución N.° 039-2013-SUNARP/SN",
+      "location": "ediciones/fundacionales/pe-reglamento-registro-propiedad-vehicular-res-039-2013-sunarp.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120016",
+        "format": "application/pdf",
+        "cover_date": "2025-01-23",
+        "text_cutoff_date": "2025-01-23",
+        "pdf_sha256": "6368b3277cc3ba12cf06b03a30467c54d4692941fba4b296d59b4990cc64a0d2"
+      },
+      "sha256": "a8764ad87ae4382163a4e0d8ef80ca5dc9318f3661a500661e90f870a4f8f41b",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 32. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-sistema-nacional-registros-publicos-ley-26366",
+      "title": "Ley de creación del Sistema Nacional de los Registros Públicos y de la Superintendencia Nacional de los Registros Públicos",
+      "instrument": "Ley N.° 26366",
+      "location": "ediciones/fundacionales/pe-ley-sistema-nacional-registros-publicos-ley-26366.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120017",
+        "format": "application/pdf",
+        "cover_date": "2025-09-30",
+        "text_cutoff_date": "2025-09-30",
+        "pdf_sha256": "4ecbe12dd16e8a6ff80706aa5fc10b1c7d6a20c318cfa21a9ac7bfefd0a4d31e"
+      },
+      "sha256": "1fa2d8b59abb6fe24c6de6d3807630aa16f66c723ada7ff50ca5776c6250c06f",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 9. Retains amendment notes."
+    },
+    {
+      "id": "pe-tuo-reglamento-general-registros-publicos-res-126-2012-sunarp",
+      "title": "Texto Único Ordenado del Reglamento General de los Registros Públicos",
+      "instrument": "Resolución N.° 126-2012-SUNARP-SN",
+      "location": "ediciones/fundacionales/pe-tuo-reglamento-general-registros-publicos-res-126-2012-sunarp.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120017",
+        "format": "application/pdf",
+        "cover_date": "2025-09-30",
+        "text_cutoff_date": "2025-09-30",
+        "pdf_sha256": "4ecbe12dd16e8a6ff80706aa5fc10b1c7d6a20c318cfa21a9ac7bfefd0a4d31e"
+      },
+      "sha256": "7685a63e54a2f28195d1df9d5a75228d2defb0c507f94083350fc30b37f10c54",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 12 42. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-registro-sociedades-res-200-2001-sunarp",
+      "title": "Reglamento del Registro de Sociedades",
+      "instrument": "Resolución N.° 200-2001-SUNARP/SN",
+      "location": "ediciones/fundacionales/pe-reglamento-registro-sociedades-res-200-2001-sunarp.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120022",
+        "format": "application/pdf",
+        "cover_date": "2021-04-29",
+        "text_cutoff_date": "2021-04-29",
+        "pdf_sha256": "ba36146c42fcd5080f5a91f6d390b6617ee83f343c31a433f46f9d6d09c5fdf3"
+      },
+      "sha256": "2ccc4375957322cd019a7b5cb59d7e77c6db04e5c5d69bbc53fea89630935a78",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 23. Retains amendment notes."
     }
   ]
 }

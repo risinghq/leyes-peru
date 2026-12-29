@@ -3215,5 +3215,168 @@
         }
       ]
     }
+  },
+  "ley-28711": {
+    "titulo": "Ley 28711. Modifica la Ley de Partidos Políticos para la entrega y publicación del Plan de Gobierno",
+    "norma": "pe-ley-organizaciones-politicas-ley-28094",
+    "publicacion": "2006-04-18",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/180406T.pdf",
+    "clase": "reforma",
+    "vigencia": {
+      "desde": "2006-07-28",
+      "no_antes": "2006-04-19",
+      "clausula": "La presente Ley tiene vigencia a partir del 28 de julio de 2006, y se aplicará a los procesos electorales que se realicen con posterioridad a esa fecha.",
+      "fuente": "https://spij.minjus.gob.pe/Normas/textos/180406T.pdf",
+      "criterio": "El artículo 2 de la ley fija el día en que empieza a regir."
+    }
+  },
+  "ley-29490": {
+    "titulo": "Ley 29490. Modifica la Ley de Partidos Políticos",
+    "norma": "pe-ley-organizaciones-politicas-ley-28094",
+    "publicacion": "2009-12-25",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/251209T.pdf",
+    "clase": "reforma",
+    "vigencia": {
+      "unidades": ["5", "17"],
+      "desde": "2011-12-13",
+      "no_antes": "2009-12-26",
+      "clausula": "Las reformas de los artículos 5, inciso b), y 17, inciso a), entrarán en vigencia una vez concluidos los procesos electorales del año 2011.",
+      "fuente": "https://spij.minjus.gob.pe/Normas/textos/131211T.pdf",
+      "criterio": "La Resolución 0814-2011-JNE, publicada el 13 de diciembre de 2011, da por concluido el último proceso electoral de ese año. El resto de la ley rige desde el día siguiente de su publicación."
+    }
+  },
+  "resolucion-165-2013-sunarp-sn": {
+    "titulo": "Resolución 165-2013-SUNARP-SN. Modifica el Reglamento de Inscripciones del Registro de Propiedad Vehicular y aplaza su entrada en vigencia",
+    "norma": "pe-reglamento-registro-propiedad-vehicular-res-039-2013-sunarp",
+    "publicacion": "2013-07-13",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/130713T.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2013-08-15",
+      "no_antes": "2013-07-14",
+      "clausula": "El presente Reglamento entrará en vigencia de manera progresiva de acuerdo al siguiente detalle: el 15 de agosto de 2013, en la Zona Registral Nº IX - Sede Lima, y el 02 de setiembre de 2013, en las demás Zonas Registrales.",
+      "fuente": "https://spij.minjus.gob.pe/Normas/textos/130713T.pdf",
+      "criterio": "La resolución cambia un reglamento que aún no regía y aplaza su comienzo. Sus cambios rigen junto con el reglamento."
+    }
+  },
+  "resolucion-188-2009-sunarp-sn": {
+    "titulo": "Resolución 188-2009-SUNARP-SN. Modifica el Reglamento del Registro de Sociedades",
+    "norma": "pe-reglamento-registro-sociedades-res-200-2001-sunarp",
+    "publicacion": "2009-07-07",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/070709T.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2009-10-01",
+      "no_antes": "2009-07-08",
+      "clausula": "La modificación y derogatoria dispuestas en los artículos precedentes entrará en vigencia conjuntamente con el inicio de funcionamiento del Índice Nacional del Registro de Personas Jurídicas.",
+      "fuente": "https://spij.minjus.gob.pe/Normas/textos/230609T.pdf",
+      "criterio": "La Resolución 172-2009-SUNARP/SN prorroga hasta el 1 de octubre de 2009 el inicio de funcionamiento del índice."
+    }
+  },
+  "resolucion-226-2014-sunarp-sn": {
+    "titulo": "Resolución 226-2014-SUNARP-SN. Incorpora reglas sobre laudos arbitrales al TUO del Reglamento General de los Registros Públicos",
+    "norma": "pe-tuo-reglamento-general-registros-publicos-res-126-2012-sunarp",
+    "publicacion": "2014-09-10",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/100914T.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2014-09-19",
+      "no_antes": "2014-09-11",
+      "clausula": "entrará en vigencia a los siete (7) días hábiles contados desde el día siguiente de su publicación en el Diario Oficial “El Peruano”",
+      "fuente": "https://spij.minjus.gob.pe/Normas/textos/100914T.pdf",
+      "criterio": "El 11 de setiembre de 2014 es el primer día hábil y el 19 es el séptimo."
+    }
+  },
+  "resolucion-196-2015-sunarp-sn": {
+    "titulo": "Resolución 196-2015-SUNARP-SN. Modifica los artículos 10-A y 32-A del TUO del Reglamento General de los Registros Públicos",
+    "norma": "pe-tuo-reglamento-general-registros-publicos-res-126-2012-sunarp",
+    "publicacion": "2015-08-15",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/150815T.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2015-09-25",
+      "no_antes": "2015-08-16",
+      "clausula": "entre en vigencia a los treinta (30) días hábiles siguientes a su publicación en el diario oficial “El Peruano”",
+      "fuente": "https://spij.minjus.gob.pe/Normas/textos/150815T.pdf",
+      "criterio": "El 17 de agosto de 2015 es el primer día hábil y el 25 de setiembre es el trigésimo. El 30 de agosto fue domingo."
+    }
+  },
+  "resolucion-146-2020-sunarp-sn": {
+    "titulo": "Resolución 146-2020-SUNARP-SN. Modifica el TUO del Reglamento General de los Registros Públicos",
+    "norma": "pe-tuo-reglamento-general-registros-publicos-res-126-2012-sunarp",
+    "publicacion": "2020-10-15",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/151020T.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "unidades": ["29", "29-A", "43-A", "162", "164"],
+      "desde": "2020-12-01",
+      "no_antes": "2020-10-16",
+      "clausula": "con excepción de los artículos 29, 29-A, 43-A, 162 y 164 del TUO del Reglamento General de los Registros Públicos, los que entrarán en vigencia el primero (01) de diciembre del presente año",
+      "fuente": "https://spij.minjus.gob.pe/Normas/textos/151020T.pdf",
+      "criterio": "Artículo 3. Las demás modificaciones rigen desde el día siguiente de la publicación."
+    }
+  },
+  "resolucion-042-2021-sunarp-sa": {
+    "titulo": "Resolución 042-2021-SUNARP/SA. Modifica el TUO del Reglamento General de los Registros Públicos",
+    "norma": "pe-tuo-reglamento-general-registros-publicos-res-126-2012-sunarp",
+    "publicacion": "2021-03-26",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/260321T.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "unidades": ["32"],
+      "desde": "2021-03-27",
+      "no_antes": "2021-03-27",
+      "clausula": "Las modificaciones señaladas en el artículo 1 de la presente resolución entran en vigencia al día siguiente de la publicación",
+      "fuente": "https://spij.minjus.gob.pe/Normas/textos/260321T.pdf",
+      "criterio": "Artículo 2. Los dos párrafos sobre la extinción de oficio de mandatos y poderes tienen su propia fecha.",
+      "aparte": [
+        {
+          "unidades": ["32"],
+          "parrafo": "Cuando la calificación comprenda títulos referidos a sucesión intestada",
+          "desde": "2021-04-16",
+          "no_antes": "2021-03-27",
+          "clausula": "con excepción de aquella vinculada a la extinción de oficio de mandatos y poderes señalada en el artículo 32 del TUO del Reglamento General de los Registros Públicos, la cual entrará en vigencia con la aprobación de los lineamientos",
+          "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1943923-1",
+          "criterio": "La Resolución 062-2021-SUNARP/SA aprueba los lineamientos. Se publicó el 15 de abril de 2021 y rige desde el día siguiente."
+        },
+        {
+          "unidades": ["32"],
+          "parrafo": "La anotación de oficio de la extinción del mandato o poder",
+          "desde": "2021-04-16",
+          "no_antes": "2021-03-27",
+          "clausula": "con excepción de aquella vinculada a la extinción de oficio de mandatos y poderes señalada en el artículo 32 del TUO del Reglamento General de los Registros Públicos, la cual entrará en vigencia con la aprobación de los lineamientos",
+          "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1943923-1",
+          "criterio": "La Resolución 062-2021-SUNARP/SA aprueba los lineamientos. Se publicó el 15 de abril de 2021 y rige desde el día siguiente."
+        }
+      ]
+    }
+  },
+  "resolucion-00019-2024-sunarp-sn": {
+    "titulo": "Resolución 00019-2024-SUNARP/SN. Modifica el Reglamento de Inscripciones del Registro de Propiedad Vehicular",
+    "norma": "pe-reglamento-registro-propiedad-vehicular-res-039-2013-sunarp",
+    "publicacion": "2024-02-12",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/120224T.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2025-03-03",
+      "no_antes": "2024-02-13",
+      "clausula": "La presente resolución entra en vigencia a partir del día hábil siguiente del funcionamiento de la base de datos del Sistema Informativo de Garantías Mobiliarias-SIGM.",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2364343-1",
+      "criterio": "La Resolución 00011-2025-SUNARP/SN dispone el inicio del sistema el 2 de marzo de 2025, que fue domingo. El día hábil siguiente es el 3 de marzo."
+    }
+  },
+  "resolucion-00272-2026-sunarp-sn": {
+    "titulo": "Resolución 00272-2026-SUNARP/SN. Modifica el Reglamento del Registro de Sociedades",
+    "norma": "pe-reglamento-registro-sociedades-res-200-2001-sunarp",
+    "publicacion": "2026-11-25",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/251126T.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2027-01-01",
+      "no_antes": "2026-11-26",
+      "clausula": "Las disposiciones de la presente resolución, así como las modificaciones dispuestas en el artículo 1, entran en vigencia el 1 de enero de 2027, con excepción de las modificaciones a los artículos 35 y 122, y la incorporación del artículo 35-A",
+      "fuente": "https://spij.minjus.gob.pe/Normas/textos/251126T.pdf",
+      "criterio": "Artículo 4. Los artículos 35, 35-A y 122 esperan las funcionalidades informáticas del artículo 5."
+    }
   }
 }

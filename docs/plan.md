@@ -30,8 +30,8 @@ python -m leyes check
 | 3. Four laws, procedure       | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure       | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                      | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
-| 5. National inventory         | Laws verified                                            | 127 of 157     | Open   |
-| 5. National inventory         | Laws with dated text                                     | 127 of 157     | Open   |
+| 5. National inventory         | Laws verified                                            | 133 of 157     | Open   |
+| 5. National inventory         | Laws with dated text                                     | 133 of 157     | Open   |
 | 5. First wave, text           | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text           | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure      | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
@@ -48,6 +48,7 @@ python -m leyes check
 | 5. Third wave, Tributario     | Inventory rows verified                                  | 5 of 5         | Closed |
 | 5. Third wave, Digital        | Inventory rows verified                                  | 5 of 5         | Closed |
 | 5. Third wave, short texts    | Inventory rows verified                                  | 30 of 30       | Closed |
+| 5. Third wave, medium texts   | Inventory rows verified                                  | 6 of 29        | Open   |
 
 ## Milestone 1: text of the Constitution
 
@@ -659,6 +660,22 @@ buildings, the compensation fund for traffic accidents, and mining rights.
 - **Dates not confirmed.** No official PDF was found for Laws 32598 and 32616 or
   for D. Leg. 1707 and 1758. They have the ordinary date.
 
+### Third wave: medium and long texts
+
+Six rows are verified, seven texts in total: political organizations, the career
+of prosecutors, the law and the general regulation of the public registries, and
+the regulations of the registries of real property, vehicles and companies.
+Twenty-three rows are pending.
+
+- **Political organizations.** Law 28711 starts on July 28, 2006, the day its
+  article 2 names. Two changes of Law 29490 waited for the end of the elections
+  of 2011, which the electoral court declared on December 13 of that year.
+- **Company registry.** Resolution 00272-2026-SUNARP/SN starts on January
+  1, 2027. Its articles 35, 35-A and 122 wait for computer systems that have no
+  date, so the archive shows them as pending.
+- **Vehicle registry.** Resolution 165-2013-SUNARP-SN changed the regulation
+  before it started and moved its start to August 15, 2013.
+
 ### Start clauses
 
 On December 28, 2026 the start clause of each amending law was read again in its
@@ -668,9 +685,11 @@ Fourteen laws have no official PDF at the address of Congress.
 
 The same comparison covered the 101 legislative decrees with a PDF at Congress.
 Two had the ordinary date: 822, on copyright, starts 30 days after publication,
-and 861, on the securities market, 45 days after. They are fixed. Still to
-compare are 55 legislative decrees without a PDF there, 75 supreme decrees and
-36 emergency decrees.
+and 861, on the securities market, 45 days after. They are fixed.
+
+On December 29 the comparison went on with 191 other acts, taken from the daily
+gazettes of SPIJ. It read 169 and found no difference. The text of the other 22
+was not found.
 
 ## Routine work
 

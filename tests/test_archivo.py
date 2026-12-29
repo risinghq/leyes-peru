@@ -593,6 +593,27 @@ class CodigosTest(unittest.TestCase):
         self.assertIn("\n*Autorización sectorial para la ejecución de inversiones en espacios públicos", articulo)
         self.assertIn("\n28-A-1.2 La autorización del Ministerio de Cultura", articulo)
 
+    def test_un_numeral_con_letra_minuscula_lleva_la_fecha_de_su_cambio(self):
+        tacha = ("ver", "43-A", "--norma", "pe-tuo-reglamento-general-registros-publicos-res-126-2012-sunarp", "--fecha")
+        numeral = "\n43.a.2 En los supuestos antes mencionados"
+
+        self.assertNotIn(numeral, consulta(*tacha, "2025-07-31").stdout)
+        self.assertIn(numeral, consulta(*tacha, "2025-08-01").stdout)
+
+    def test_una_resolucion_del_superintendente_de_registros_deroga_el_articulo(self):
+        vehicular = "pe-reglamento-registro-propiedad-vehicular-res-039-2013-sunarp"
+        ultima = consulta("historial", "18", "--norma", vehicular).stdout.splitlines()[-1]
+
+        self.assertTrue(ultima.startswith("2014-09-19\tresolucion-226-2014-sunarp-sn"), ultima)
+        self.assertTrue(ultima.endswith("derogado"), ultima)
+
+    def test_una_disposicion_complementaria_y_final_es_una_unidad(self):
+        vehicular = ("--norma", "pe-reglamento-registro-propiedad-vehicular-res-039-2013-sunarp")
+        octava = consulta("ver", "complementarias-y-finales-octava", *vehicular).stdout
+
+        self.assertIn("\nEl presente Reglamento entrará en vigencia de manera progresiva", octava)
+        self.assertNotIn("Expedición de publicidad masiva", octava)
+
     def test_un_articulo_incorporado_bajo_un_rotulo_nace_con_el_acto_que_lo_incorpora(self):
         norma = ("--norma", "pe-reglamento-ley-gas-natural-ds-040-99-em")
         antes = consulta("ver", "19", *norma, "--fecha", "2009-06-09").stdout
