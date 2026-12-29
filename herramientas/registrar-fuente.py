@@ -16,6 +16,12 @@ INDICE = "fuentes/indice.json"
 EDICIONES = "catalogo/fundacionales.json"
 PORTAL = "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/"
 DIARIO = "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma="
+EDITORES = {
+    "elperuano": ("elperuano", "Diario Oficial El Peruano"),
+    "elperuano-en-congreso": ("elperuano", "Diario Oficial El Peruano, publicado por el Congreso de la República"),
+    "congreso": ("congreso", "Congreso de la República, Archivo Digital de la Legislación del Perú"),
+}
+"""Carpeta y nombre de quien imprimió el texto."""
 PUBLICACION = re.compile(r"\AFecha de Publicación: (\d{1,2}) de (\w+) de (\d{4})\n")
 MESES = (
     "enero", "febrero", "marzo", "abril", "mayo", "junio",
@@ -64,20 +70,23 @@ def registrar_publicacion(opciones):
     if opciones.archivo.suffix == ".html":
         texto = texto_html.extraer(texto)
     contenido = texto.encode()
-    ubicacion = f"fuentes/elperuano/{nombre}.txt"
+    carpeta, editor = EDITORES[opciones.editor]
+    ubicacion = f"fuentes/{carpeta}/{nombre}.txt"
     registro = {
         "archivo": ubicacion,
         "titulo": opciones.titulo,
-        "editor": "Diario Oficial El Peruano",
+        "editor": editor,
         "url": opciones.url,
         "oficial": True,
         "publicacion": opciones.fecha.isoformat(),
         "captura": opciones.captura.isoformat(),
         "sha256": resumen(contenido),
     }
+    if opciones.metodo:
+        registro["metodo"] = opciones.metodo
 
     guardar(ubicacion, contenido)
-    (ROOT / INDICE).write_text(a_json(leer_json(INDICE) | {f"elperuano-{nombre}": registro}), encoding="utf-8")
+    (ROOT / INDICE).write_text(a_json(leer_json(INDICE) | {f"{carpeta}-{nombre}": registro}), encoding="utf-8")
 
 
 def registrar_edicion(opciones):
@@ -127,6 +136,8 @@ def main():
     publicacion.add_argument("--url", required=True)
     publicacion.add_argument("--fecha", type=date.fromisoformat, required=True, help="el día de la publicación")
     publicacion.add_argument("--captura", type=date.fromisoformat, default=date.today(), help="el día de la captura")
+    publicacion.add_argument("--editor", choices=EDITORES, default="elperuano", help="quién imprimió el texto y quién lo sirve")
+    publicacion.add_argument("--metodo", help="cómo se leyó el texto, si la fuente es una imagen")
     publicacion.set_defaults(registrar=registrar_publicacion)
 
     edicion = ordenes.add_parser("edicion",help="una edición de El Peruano, en un archivo con la clave de la norma por nombre")

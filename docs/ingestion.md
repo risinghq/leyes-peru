@@ -451,7 +451,26 @@ blank, run the tool on another computer and copy the directory of captures.
    [`catalogo/fundacionales.json`](../catalogo/fundacionales.json), and name it
    in `contraste`. Add to `cabeceras` a regular expression for each thing the
    edition prints around the law, such as page headers and the approving decree.
-   Without a compilation the law has no `contraste` and stays `en revisión`.
+
+   Without a compilation, a law that no act has amended is compared with its own
+   publication, on the first day in force. Register the text of the publication
+   and name it in `contraste`:
+
+   ```sh
+   python herramientas/registrar-fuente.py publicacion capturas/ley-27304.txt --titulo "Ley 27304" \
+     --url https://leyes.congreso.gob.pe/Documentos/Leyes/27304.pdf --fecha 2000-07-12 \
+     --editor elperuano-en-congreso --metodo "Lectura óptica de la imagen del PDF"
+   ```
+
+   `--editor` says who printed the text: `elperuano`, `elperuano-en-congreso`
+   for a page of the gazette that Congress keeps, or `congreso` for a copy that
+   Congress typed. `--metodo` says how a scan was read. Read on the image each
+   passage where the scan and the capture differ, and correct the reading, never
+   the capture, unless the image proves the capture wrong.
+
+   A law that was amended and has no compilation has no `contraste` and stays
+   `en revisión`: its publication proves only the first text.
+
 4. Run `python -m leyes construir`, then `python -m leyes cobertura`. The count
    of articles must match the official text.
 5. Work through the review entries.
