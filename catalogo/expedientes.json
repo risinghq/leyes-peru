@@ -939,6 +939,30 @@
       }
     ]
   },
+  "ley-26530": {
+    "proyecto": "00155/1995-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/00155",
+    "seguimientos": [
+      {
+        "fecha": "1995-09-07",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 70 votos a favor, 23 en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/03da280eb3748f290525775a0071fe15/$FILE/AV0015519950907.pdf#page=1",
+        "votos": {
+          "favor": 70,
+          "contra": 23,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "1995-09-10",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26530",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/d0202bbab92cd0e8052577460052890b/$FILE/26530.pdf"
+      }
+    ]
+  },
   "ley-26535": {
     "proyecto": "00255/1995-CR",
     "acumulados": [],
@@ -974,6 +998,30 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 26567",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/5673a9b3c7b36de005257754005cf1d6/$FILE/26567-LEY.PDF"
+      }
+    ]
+  },
+  "ley-26570": {
+    "proyecto": "00275/1995-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/00275",
+    "seguimientos": [
+      {
+        "fecha": "1995-12-14",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 70 votos a favor, 11 en contra y 9 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/5F38FEECE6B069A005257816005A1BFD/$FILE/PLO-1995-20.pdf#page=42",
+        "votos": {
+          "favor": 70,
+          "contra": 11,
+          "abstencion": 9
+        }
+      },
+      {
+        "fecha": "1996-01-04",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26570",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/3e95acfd09fafbcb05257757005b10e7/$FILE/26570-LEY.PDF"
       }
     ]
   },
@@ -1056,6 +1104,32 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 26592",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/00fc11311b66c20d0525775f00613016/$FILE/26592-LEY.pdf"
+      }
+    ]
+  },
+  "ley-26597": {
+    "proyecto": "01100/1995-CR",
+    "acumulados": [
+      "01076/1995-PE"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/01076",
+    "seguimientos": [
+      {
+        "fecha": "1996-04-03",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 69 votos a favor, 5 en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/EB190B4C9DB9EE40052578160059FBC0/$FILE/SLO-1995-4C.pdf#page=148",
+        "votos": {
+          "favor": 69,
+          "contra": 5,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "1996-04-24",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26597",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/de79cdb71594b3ee052577460078a5e4/$FILE/L26597.pdf"
       }
     ]
   },
@@ -2162,6 +2236,41 @@
       }
     ]
   },
+  "ley-26845": {
+    "proyecto": "02354/1996-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/02354",
+    "seguimientos": [
+      {
+        "fecha": "1997-04-30",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 63 votos a favor, 23 en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/BE6D3310ED6304C105257816005973B9/$FILE/SLO-1996-15A.pdf#page=56",
+        "votos": {
+          "favor": 63,
+          "contra": 23,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "1997-07-02",
+        "estado": "APROBADA LA INSISTENCIA",
+        "detalle": "El Pleno aprobó la insistencia por 64 votos a favor, 16 en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/019f6340f46a6cce052580d600587c52/$FILE/DV0235419970702.pdf#page=1",
+        "votos": {
+          "favor": 64,
+          "contra": 16,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "1997-07-26",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26845",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/c099e6429daebbb2052580d600580f10/$FILE/26845.pdf"
+      }
+    ]
+  },
   "ley-26846": {
     "proyecto": "01669/1996-CR",
     "acumulados": [],
@@ -2323,6 +2432,31 @@
       }
     ]
   },
+  "ley-26881": {
+    "proyecto": "03012/1997-CR",
+    "acumulados": [
+      "03020/1997-CR",
+      "03026/1997-CR",
+      "03040/1997-CR",
+      "03076/1997-CR",
+      "03102/1997-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03012",
+    "seguimientos": [
+      {
+        "fecha": "1997-11-12",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por unanimidad. El Diario de los Debates no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052565680069DD9B/$FILE/PLO-1997-23B.pdf#page=2"
+      },
+      {
+        "fecha": "1997-11-29",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26881",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/663327bf159ac20405257ad20076c98f/$FILE/26881.pdf"
+      }
+    ]
+  },
   "ley-26890": {
     "proyecto": "03078/1997-PE",
     "acumulados": [],
@@ -2339,6 +2473,25 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 26890, que modifica el artículo 52 del Código Penal.",
         "fuente": "https://www.leyes.congreso.gob.pe/documentos/Leyes/26890.pdf#page=1"
+      }
+    ]
+  },
+  "ley-26896": {
+    "proyecto": "03208/1997-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03208",
+    "seguimientos": [
+      {
+        "fecha": "1997-12-03",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto. El decreto de votación no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/9c1141ad2438e51f052580a500746d71/$FILE/AV0320819971203.pdf#page=1"
+      },
+      {
+        "fecha": "1997-12-12",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26896",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/60eeb8010008b907052580a500740fb6/$FILE/L26896.pdf"
       }
     ]
   },
@@ -2533,6 +2686,30 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 26977",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/c8f7645f4d2c05d30525800600517e95/$FILE/L26977.pdf"
+      }
+    ]
+  },
+  "ley-26980": {
+    "proyecto": "03563/1997-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03563",
+    "seguimientos": [
+      {
+        "fecha": "1998-09-24",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 80 votos a favor, ninguno en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/215cfc9bb6664c01052580060061159c/$FILE/AV0356319980924.pdf#page=2",
+        "votos": {
+          "favor": 80,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "1998-09-27",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26980",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/2eddd0692764be19052580060060763f/$FILE/L26980.pdf"
       }
     ]
   },
@@ -3024,6 +3201,30 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 27074, Ley que modifica el artículo 397 del Código Penal.",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27074.pdf#page=1"
+      }
+    ]
+  },
+  "ley-27075": {
+    "proyecto": "03481/1997-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03481",
+    "seguimientos": [
+      {
+        "fecha": "1999-03-11",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 67 votos a favor, 2 en contra y 5 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/8df165c4c1270c4405257dc8007546db/$FILE/AV03481110399.pdf#page=2",
+        "votos": {
+          "favor": 67,
+          "contra": 2,
+          "abstencion": 5
+        }
+      },
+      {
+        "fecha": "1999-03-26",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27075",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/ea23b068535a098705257dc800743de1/$FILE/L27075.pdf"
       }
     ]
   },
@@ -4505,6 +4706,44 @@
       }
     ]
   },
+  "ley-27373": {
+    "proyecto": "00678/2000-CR",
+    "acumulados": [
+      "00396/2000-CR",
+      "00696/2000-CR",
+      "00763/2000-CR",
+      "00816/2000-CR",
+      "00840/2000-CR",
+      "00841/2000-CR",
+      "00846/2000-CR",
+      "00853/2000-CR",
+      "00868/2000-PE",
+      "00871/2000-CR",
+      "00876/2000-CR",
+      "00877/2000-CR",
+      "00895/2000-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2000.nsf/ProyectosExpDigital/00678",
+    "seguimientos": [
+      {
+        "fecha": "2000-11-30",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 56 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/e1073ef7c2d059f605257c3e0070f372/$FILE/V0067830112000.pdf#page=1",
+        "votos": {
+          "favor": 56,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2000-12-01",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27373",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/6617991c47f11b4f05257c3e0071202f/$FILE/L27373.pdf"
+      }
+    ]
+  },
   "ley-27376": {
     "proyecto": "00907/2000-CR",
     "acumulados": [],
@@ -4648,6 +4887,59 @@
       }
     ]
   },
+  "ley-27391": {
+    "proyecto": "01063/2000-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso/119695914F5269E905256CE1006D592E",
+    "seguimientos": [
+      {
+        "fecha": "2000-12-28",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 62 votos a favor, ninguno en contra y una abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/052564B400212FE1052569C40081084A/$FILE/SLO-2000-13C.pdf#page=41",
+        "votos": {
+          "favor": 62,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2000-12-30",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27391",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27391.pdf"
+      }
+    ]
+  },
+  "ley-27393": {
+    "proyecto": "01136/2000-PE",
+    "acumulados": [
+      "00964/2000-CR",
+      "00966/2000-CR",
+      "01020/2000-CR",
+      "01080/2000-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso/B8FDE65E6B40266F05256CE1006D5884",
+    "seguimientos": [
+      {
+        "fecha": "2000-12-28",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto, con modificaciones, por 67 votos a favor, ninguno en contra y 3 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/052564B400212FE1052569C40081084A/$FILE/SLO-2000-13C.pdf#page=90",
+        "votos": {
+          "favor": 67,
+          "contra": 0,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2000-12-30",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27393",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27393.pdf"
+      }
+    ]
+  },
   "ley-27398": {
     "proyecto": "00284/2000-CR",
     "acumulados": [
@@ -4774,6 +5066,25 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 27420",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/8c811f34b6d3c29805257a9900545ae2/$FILE/27420.pdf"
+      }
+    ]
+  },
+  "ley-27435": {
+    "proyecto": "01195/2000-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2000.nsf/ProyectosExpDigital/01195",
+    "seguimientos": [
+      {
+        "fecha": "2001-03-01",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el texto. El Diario de los Debates no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/0/c237c99f33ca788c05257c9b00629c1e/$FILE/TSCP18A010301.pdf#page=79"
+      },
+      {
+        "fecha": "2001-03-16",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27435",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/22a8bb68c8f1b32e05257a99006c197f/$FILE/27435.pdf"
       }
     ]
   },
@@ -5047,6 +5358,30 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 27507",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/64b661dd9d8f33d305257a9800738a2f/$FILE/27507.pdf"
+      }
+    ]
+  },
+  "ley-27511": {
+    "proyecto": "00441/2001-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00441",
+    "seguimientos": [
+      {
+        "fecha": "2001-08-23",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 84 votos a favor, ninguno en contra y 12 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/7458ed4b43038f58052575d9005ae89f/$FILE/AV00441240801.pdf#page=2",
+        "votos": {
+          "favor": 84,
+          "contra": 0,
+          "abstencion": 12
+        }
+      },
+      {
+        "fecha": "2001-08-28",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27511",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/a4a42f8275bf9ae9052574ab004f2c46/$FILE/27511.pdf"
       }
     ]
   },
@@ -6709,6 +7044,30 @@
       }
     ]
   },
+  "ley-27842": {
+    "proyecto": "02735/2001-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/02735",
+    "seguimientos": [
+      {
+        "fecha": "2002-09-18",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 63 votos a favor, 5 en contra y 8 abstenciones. La hoja deja constancia del voto oral a favor de Jurado Adriazola.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/189911209712b18d0525752300750f96/$FILE/AV02735180902.pdf#page=2",
+        "votos": {
+          "favor": 63,
+          "contra": 5,
+          "abstencion": 8
+        }
+      },
+      {
+        "fecha": "2002-10-13",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27842",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/4722c6d0c447e06b052574ac005c0d09/$FILE/L%2027842.pdf"
+      }
+    ]
+  },
   "ley-27851": {
     "proyecto": "02806/2001-CR",
     "acumulados": [
@@ -8126,6 +8485,55 @@
       }
     ]
   },
+  "ley-28245": {
+    "proyecto": "01935/2001-CR",
+    "acumulados": [
+      "02850/2001-CR",
+      "02956/2001-CR",
+      "03021/2001-CR",
+      "03240/2001-CR",
+      "04371/2002-CR",
+      "04653/2002-CR",
+      "05022/2002-CR",
+      "05090/2002-CR",
+      "05140/2002-CR",
+      "05440/2002-CR",
+      "05669/2002-CR",
+      "05670/2002-CR",
+      "06083/2002-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/01935",
+    "seguimientos": [
+      {
+        "fecha": "2003-06-05",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto por 60 votos a favor, 6 en contra y 9 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/27a8e6745aca9679052574bb0055992c/$FILE/AV01935050603.pdf#page=2",
+        "votos": {
+          "favor": 60,
+          "contra": 6,
+          "abstencion": 9
+        }
+      },
+      {
+        "fecha": "2004-06-03",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el allanamiento a las observaciones del Poder Ejecutivo por 75 votos a favor, ninguno en contra y una abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/59e9481e4a19fad0052574bb00566715/$FILE/AV01935030604.pdf#page=2",
+        "votos": {
+          "favor": 75,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2004-06-08",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28245",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c052fbf6c6c4b2c0052574a2005aad0d/$FILE/L%2028245.pdf"
+      }
+    ]
+  },
   "ley-28251": {
     "proyecto": "00287/2001-CR",
     "acumulados": [
@@ -8244,6 +8652,45 @@
       }
     ]
   },
+  "ley-28274": {
+    "proyecto": "07715/2003-CR",
+    "acumulados": [
+      "08335/2003-CR",
+      "08473/2003-CR",
+      "10379/2003-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/07715",
+    "seguimientos": [
+      {
+        "fecha": "2004-06-10",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 70 votos a favor, 2 en contra y 13 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/e1dfa17b01fc25e6052574bf006fdda0/$FILE/AV07715100604.pdf#page=2",
+        "votos": {
+          "favor": 70,
+          "contra": 2,
+          "abstencion": 13
+        }
+      },
+      {
+        "fecha": "2004-06-16",
+        "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en segunda votación por 64 votos a favor, 5 en contra y 10 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/96695096c72df351052574bf006f5439/$FILE/AV07715160604.pdf#page=2",
+        "votos": {
+          "favor": 64,
+          "contra": 5,
+          "abstencion": 10
+        }
+      },
+      {
+        "fecha": "2004-07-09",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28274",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/98244cfd24ad11b0052574a2005cdf07/$FILE/L28274.pdf"
+      }
+    ]
+  },
   "ley-28289": {
     "proyecto": "09283/2003-CR",
     "acumulados": [
@@ -8309,6 +8756,38 @@
       }
     ]
   },
+  "ley-28302": {
+    "proyecto": "10126/2003-CR",
+    "acumulados": [
+      "10401/2003-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/10126",
+    "seguimientos": [
+      {
+        "fecha": "2004-06-23",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 63 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/223b6edcb2923cf5052574c2005a9d31/$FILE/AV10126230604.pdf#page=2",
+        "votos": {
+          "favor": 63,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2004-07-21",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó por unanimidad el allanamiento a las observaciones del Poder Ejecutivo. El decreto de votación no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/6ac023ea912455ab052574c20060c1b2/$FILE/DV10126210704.pdf#page=1"
+      },
+      {
+        "fecha": "2004-07-27",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28302",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/1ebfe8278e4a6228052574a200605521/$FILE/L28302.pdf"
+      }
+    ]
+  },
   "ley-28306": {
     "proyecto": "07984/2003-CR",
     "acumulados": [
@@ -8371,6 +8850,87 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 28316",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/51db92aa0a389400052574a200618ce9/$FILE/L28316.pdf"
+      }
+    ]
+  },
+  "ley-28322": {
+    "proyecto": "08039/2003-CR",
+    "acumulados": [
+      "08465/2003-CR",
+      "09536/2003-CR",
+      "09779/2003-CR",
+      "09813/2003-CR",
+      "09905/2003-CR",
+      "10004/2003-CR",
+      "10035/2003-CR",
+      "10056/2003-CR",
+      "10065/2003-CR",
+      "10112/2003-CR",
+      "10121/2003-CR",
+      "10191/2003-CR",
+      "10212/2003-CR",
+      "10244/2003-CR",
+      "10271/2003-CR",
+      "10346/2003-CR",
+      "10385/2003-CR",
+      "10427/2003-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/08039",
+    "seguimientos": [
+      {
+        "fecha": "2004-07-08",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "La Comisión Permanente aprobó el texto en primera votación por 17 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/40bb57360a076e5505257483005695ea/$FILE/TSCP29080704.pdf#page=40",
+        "votos": {
+          "favor": 17,
+          "contra": 0,
+          "abstencion": 0
+        },
+        "sin_lista": "La Comisión Permanente votó a mano alzada y la transcripción solo da el total."
+      },
+      {
+        "fecha": "2004-07-15",
+        "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+        "detalle": "La Comisión Permanente aprobó el texto en segunda votación, por unanimidad. El Diario de los Debates no imprime cifras.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256ED2007C2954"
+      },
+      {
+        "fecha": "2004-08-10",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28322",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/5f4f0a22141fa3e2052574a20061dfee/$FILE/L%2028322.pdf"
+      }
+    ]
+  },
+  "ley-28329": {
+    "proyecto": "08550/2003-CR",
+    "acumulados": [
+      "08551/2003-CR",
+      "08553/2003-CR",
+      "08576/2003-CR",
+      "08893/2003-GR",
+      "08934/2003-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/08550",
+    "seguimientos": [
+      {
+        "fecha": "2004-07-22",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el texto por 18 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/1d28e0a4f036a5ae052574b10057f854/$FILE/DV08550220704.pdf#page=1",
+        "votos": {
+          "favor": 18,
+          "contra": 0,
+          "abstencion": 0
+        },
+        "sin_lista": "El decreto de votación de la Comisión Permanente solo da el total."
+      },
+      {
+        "fecha": "2004-08-14",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28329",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/1fadbd8b35293ab8052574a200625650/$FILE/L%2028329.pdf"
       }
     ]
   },
@@ -10316,6 +10876,41 @@
       }
     ]
   },
+  "ley-28651": {
+    "proyecto": "12674/2004-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/12674",
+    "seguimientos": [
+      {
+        "fecha": "2005-06-21",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 61 votos a favor, ninguno en contra y 6 abstenciones. La Comisión Permanente ratificó la aprobación el 20 de julio de 2005, por 13 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/13e5c2518a9f8b8305257467004e0d19/$FILE/AV12674210605.pdf#page=2",
+        "votos": {
+          "favor": 61,
+          "contra": 0,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2005-12-15",
+        "estado": "APROBADA LA INSISTENCIA",
+        "detalle": "El Pleno aprobó la insistencia por 60 votos a favor, 7 en contra y 12 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/4986a6166f83475c05257467004cd8ab/$FILE/AV12674151205.pdf#page=2",
+        "votos": {
+          "favor": 60,
+          "contra": 7,
+          "abstencion": 12
+        }
+      },
+      {
+        "fecha": "2005-12-19",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28651",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/2c408d2acecb312305257467004af636/$FILE/28651.pdf"
+      }
+    ]
+  },
   "ley-28657": {
     "proyecto": "13853/2001-CR",
     "acumulados": [
@@ -10548,6 +11143,66 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 28678",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/17bf86e8cc0cc9d005257a36005c0fa7/$FILE/28678.pdf"
+      }
+    ]
+  },
+  "ley-28683": {
+    "proyecto": "11326/2004-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/11326",
+    "seguimientos": [
+      {
+        "fecha": "2005-05-18",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 58 votos a favor, 2 en contra y 16 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/d75cdbf83f27ae880525745200700828/$FILE/AV11326180505.pdf#page=2",
+        "votos": {
+          "favor": 58,
+          "contra": 2,
+          "abstencion": 16
+        }
+      },
+      {
+        "fecha": "2006-02-16",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el texto. El Diario de los Debates no imprime cifras. La transcripción nombra a once congresistas que votaron a favor.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/201c5ea29586e13b05257482005d23a2/$FILE/TSCP09160206.pdf#page=84"
+      },
+      {
+        "fecha": "2006-03-11",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28683",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/1e5b48699d5fe56605257a36005e03af/$FILE/28683.pdf"
+      }
+    ]
+  },
+  "ley-28685": {
+    "proyecto": "11172/2004-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/11172",
+    "seguimientos": [
+      {
+        "fecha": "2006-02-16",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "La Comisión Permanente aprobó el texto en primera votación por 12 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/201c5ea29586e13b05257482005d23a2/$FILE/TSCP09160206.pdf#page=80",
+        "votos": {
+          "favor": 12,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2006-02-23",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "La Junta de Portavoces exoneró el proyecto de la segunda votación. La Comisión Permanente no votó la exoneración.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/11e92481521ebe20052574ce00734551/$FILE/DV11172160206.pdf#page=1"
+      },
+      {
+        "fecha": "2006-03-14",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28685",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/4443de9e947c622105257a36005e71fc/$FILE/28685.pdf"
       }
     ]
   },
@@ -10931,6 +11586,67 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 28733",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/8ff82213b3a9fbe805257a390060e083/$FILE/28733.pdf"
+      }
+    ]
+  },
+  "ley-28740": {
+    "proyecto": "07486/2002-CR",
+    "acumulados": [
+      "09568/2003-CR",
+      "09715/2003-CR",
+      "09754/2003-CR",
+      "10077/2003-CR",
+      "10134/2003-CR",
+      "10183/2003-CR",
+      "10240/2003-CR",
+      "10357/2003-CR",
+      "10617/2003-CR",
+      "10658/2003-CR",
+      "10691/2003-CR",
+      "10753/2003-CR",
+      "10928/2003-CR",
+      "11201/2004-CR",
+      "11525/2004-CR",
+      "11573/2004-CR",
+      "11601/2004-CR",
+      "11803/2004-CR",
+      "12004/2004-CR",
+      "12297/2004-CR",
+      "12435/2004-PE",
+      "12510/2004-CR",
+      "12702/2004-CR",
+      "13128/2004-CR",
+      "13505/2005-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/07486",
+    "seguimientos": [
+      {
+        "fecha": "2005-12-01",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 62 votos a favor, ninguno en contra y 4 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/cad439c792b0f37905257441007a9b0d/$FILE/AV09715011205.pdf#page=2",
+        "votos": {
+          "favor": 62,
+          "contra": 0,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2006-05-18",
+        "estado": "APROBADA LA INSISTENCIA",
+        "detalle": "El Pleno aprobó la insistencia por 67 votos a favor, ninguno en contra y 2 abstenciones. La votación se rectificó; la primera cuenta dio 53 votos a favor y 8 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/38a5a354b4ff8a8705257441007c02e4/$FILE/RC07486180506.pdf#page=2",
+        "votos": {
+          "favor": 67,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2006-05-23",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28740",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/d15ba3249558029c05257441007e6c25/$FILE/L%2028740.pdf"
       }
     ]
   },
@@ -11544,6 +12260,36 @@
       }
     ]
   },
+  "ley-28872": {
+    "proyecto": "14735/2005-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/14735",
+    "seguimientos": [
+      {
+        "fecha": "2006-07-21",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "La Comisión Permanente aprobó el texto en primera votación por 12 votos a favor, ninguno en contra y 4 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/58538cfed0a590bd05257430006e3303/$FILE/AV14735210706.pdf#page=1",
+        "votos": {
+          "favor": 12,
+          "contra": 0,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2006-07-21",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "La ficha de seguimiento del Proyecto 14735/2005-CR imprime «Dispensado 2da Votación - Ac. JUNTA PORTAVOCES».",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/655047EF2F29CB4A0525717E005AC59C"
+      },
+      {
+        "fecha": "2006-08-15",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28872",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/a3820e797301658c0525732500608916/$FILE/28872.pdf"
+      }
+    ]
+  },
   "ley-28878": {
     "proyecto": "05261/2002-CR",
     "acumulados": [
@@ -12121,6 +12867,41 @@
       }
     ]
   },
+  "ley-28997": {
+    "proyecto": "00328/2006-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00328",
+    "seguimientos": [
+      {
+        "fecha": "2007-03-22",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 79 votos a favor, ninguno en contra y una abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/18b990911a30b680052572d1007cc881/$FILE/AV00328220307.pdf#page=2",
+        "votos": {
+          "favor": 79,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2007-03-22",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 73 votos a favor, ninguno en contra y 4 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/574b6d75d07c8702052572d1007bd68e/$FILE/AVSV00328220307.pdf#page=2",
+        "votos": {
+          "favor": 73,
+          "contra": 0,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2007-04-04",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28997",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/28997-LEY.pdf"
+      }
+    ]
+  },
   "ley-29032": {
     "proyecto": "00291/2006-CR",
     "acumulados": [
@@ -12470,6 +13251,52 @@
       }
     ]
   },
+  "ley-29125": {
+    "proyecto": "01187/2006-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/01187",
+    "seguimientos": [
+      {
+        "fecha": "2007-06-13",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 89 votos a favor, ninguno en contra y una abstención. La última disposición derogatoria se votó aparte: 78 votos a favor, ninguno en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/227b8866a7568f0e05257307005a1be7/$FILE/AVEUD01187130607.pdf#page=2",
+        "votos": {
+          "favor": 89,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2007-07-19",
+        "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+        "detalle": "La Comisión Permanente aprobó el texto en segunda votación por 15 votos a favor, ninguno en contra y ninguna abstención. La ficha de seguimiento anota ese día una dispensa de la segunda votación por la Junta de Portavoces.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/97a3aaf1e033902c052573e90065ede0/$FILE/AV01187190707.pdf#page=1",
+        "votos": {
+          "favor": 15,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2007-10-25",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el allanamiento a las observaciones del Poder Ejecutivo por 47 votos a favor, ninguno en contra y 10 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/84a56d5da429698a05257384006c1ad5/$FILE/AV01187251007.pdf#page=2",
+        "votos": {
+          "favor": 47,
+          "contra": 0,
+          "abstencion": 10
+        }
+      },
+      {
+        "fecha": "2007-10-31",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29125",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29125-LEY.pdf"
+      }
+    ]
+  },
   "ley-29168": {
     "proyecto": "01309/2006-CR",
     "acumulados": [
@@ -12544,6 +13371,41 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 29177",
         "fuente": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29177-LEY.pdf"
+      }
+    ]
+  },
+  "ley-29178": {
+    "proyecto": "01209/2006-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/01209",
+    "seguimientos": [
+      {
+        "fecha": "2007-12-06",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 54 votos a favor, 13 en contra y 4 abstenciones. El mismo día el Pleno rechazó exonerarlo de la segunda votación, por 39 votos a favor, 40 en contra y una abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/e3a79f911bac667b0525740a006af50e/$FILE/SP9X061207.pdf#page=71",
+        "votos": {
+          "favor": 54,
+          "contra": 13,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2007-12-13",
+        "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en segunda votación por 58 votos a favor, 22 en contra y 10 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/4228982ab54c87f1052573e00063e4a6/$FILE/AVSV01209131207.pdf#page=2",
+        "votos": {
+          "favor": 58,
+          "contra": 22,
+          "abstencion": 10
+        }
+      },
+      {
+        "fecha": "2008-01-03",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29178",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/69a8fde52c1ca22205257a1d00765870/$FILE/29178.pdf"
       }
     ]
   },
@@ -12847,6 +13709,41 @@
       }
     ]
   },
+  "ley-29261": {
+    "proyecto": "02440/2007-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/02440",
+    "seguimientos": [
+      {
+        "fecha": "2008-08-22",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 62 votos a favor, 27 en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/f1d6e83ae89fa7fb052574b8007e9615/$FILE/AV02440220808.pdf#page=2",
+        "votos": {
+          "favor": 62,
+          "contra": 27,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2008-08-22",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 58 votos a favor, 21 en contra y una abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/e96d6152b49015ff052574b8007eba7f/$FILE/AVSV02440220808.pdf#page=2",
+        "votos": {
+          "favor": 58,
+          "contra": 21,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2008-09-21",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29261",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/79147a1ae53543fc052574da005e373d/$FILE/29261.pdf"
+      }
+    ]
+  },
   "ley-29263": {
     "proyecto": "00728/2006-CR",
     "acumulados": [
@@ -13079,6 +13976,47 @@
       }
     ]
   },
+  "ley-29281": {
+    "proyecto": "02713/2008-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/02713",
+    "seguimientos": [
+      {
+        "fecha": "2008-10-30",
+        "estado": "RECONSIDERACIÓN RECHAZADA EN EL PLENO",
+        "detalle": "El Pleno rechazó la reconsideración de la votación: 44 votos a favor, 34 en contra y 4 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/755e9d5ab96c891305257559007c4f8c/$FILE/RC02713301008.pdf#page=2"
+      },
+      {
+        "fecha": "2008-10-30",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 35 votos a favor, uno en contra y 13 abstenciones. Con los votos orales el Presidente anunció 51 a favor, 2 en contra y 18 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/319491691e47bf4b05257559007b91bd/$FILE/AV02713301008.pdf#page=2",
+        "votos": {
+          "favor": 35,
+          "contra": 1,
+          "abstencion": 13
+        }
+      },
+      {
+        "fecha": "2008-10-30",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 40 votos a favor, 39 en contra y 15 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/74feb775888bfa6905257559007c9af8/$FILE/AVSV02713301008.pdf#page=2",
+        "votos": {
+          "favor": 40,
+          "contra": 39,
+          "abstencion": 15
+        }
+      },
+      {
+        "fecha": "2008-11-25",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29281",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/432ff82d6a510cad05257524006fd200/$FILE/29281.pdf"
+      }
+    ]
+  },
   "ley-29282": {
     "proyecto": "00155/2006-CR",
     "acumulados": [
@@ -13180,6 +14118,41 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 29287",
         "fuente": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29287-LEY.pdf"
+      }
+    ]
+  },
+  "ley-29298": {
+    "proyecto": "00796/2006-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00796",
+    "seguimientos": [
+      {
+        "fecha": "2008-11-13",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 80 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/d3fe32b619dc27e305257555006bee9b/$FILE/AV00796131108.pdf#page=2",
+        "votos": {
+          "favor": 80,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2008-11-13",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 71 votos a favor, ninguno en contra y 5 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/192ff09cb04bf2b905257555006c0bd8/$FILE/AVSV00796131108.pdf#page=2",
+        "votos": {
+          "favor": 71,
+          "contra": 0,
+          "abstencion": 5
+        }
+      },
+      {
+        "fecha": "2008-12-17",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29298",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29298-LEY.pdf"
       }
     ]
   },
@@ -20247,6 +21220,55 @@
       }
     ]
   },
+  "ley-30357": {
+    "proyecto": "04726/2015-CR",
+    "acumulados": [
+      "04749/2015-CR",
+      "04750/2015-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/04726",
+    "seguimientos": [
+      {
+        "fecha": "2015-09-03",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 65 votos a favor, 10 en contra y 12 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/contdoc03_2011.nsf/Docpub/BE5F17E5C0D125590525812F0071C077/$FILE/AV0472620150903.pdf#page=2",
+        "votos": {
+          "favor": 65,
+          "contra": 10,
+          "abstencion": 12
+        }
+      },
+      {
+        "fecha": "2015-09-03",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 66 votos a favor, 10 en contra y 11 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/contdoc03_2011.nsf/Docpub/449A3020E6A817BA0525812F0072342A/$FILE/ESV0472620150903.pdf#page=2",
+        "votos": {
+          "favor": 66,
+          "contra": 10,
+          "abstencion": 11
+        }
+      },
+      {
+        "fecha": "2015-10-22",
+        "estado": "APROBADA LA INSISTENCIA",
+        "detalle": "El Pleno aprobó la insistencia por 73 votos a favor, 10 en contra y 4 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/contdoc03_2011.nsf/Docpub/E49DCF50C1AF14790525812F00796708/$FILE/AV0472620151022.pdf#page=2",
+        "votos": {
+          "favor": 73,
+          "contra": 10,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2015-11-06",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30357",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30357-LEY.pdf"
+      }
+    ]
+  },
   "ley-30364": {
     "proyecto": "04219/2014-CR",
     "acumulados": [
@@ -20481,6 +21503,41 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 30395",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30395-LEY.pdf"
+      }
+    ]
+  },
+  "ley-30399": {
+    "proyecto": "04409/2014-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/04409",
+    "seguimientos": [
+      {
+        "fecha": "2015-12-10",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 66 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/e114a8e22efb6f2a05258042005d0e0e/$FILE/AV0440920151210.PDF#page=2",
+        "votos": {
+          "favor": 66,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2015-12-10",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 64 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/a4d6d29e5654580005258042005d5e6a/$FILE/ESV0440920151210.PDF#page=2",
+        "votos": {
+          "favor": 64,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2015-12-27",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30399",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30399-LEY.pdf"
       }
     ]
   },
@@ -20848,6 +21905,41 @@
       }
     ]
   },
+  "ley-30432": {
+    "proyecto": "01552/2012-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01552",
+    "seguimientos": [
+      {
+        "fecha": "2016-04-14",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 71 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/7e3333ab29178914052580450057e2a3/$FILE/AV0155220160414.PDF#page=2",
+        "votos": {
+          "favor": 71,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2016-04-14",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 69 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/c23e3006277ca3030525804500580116/$FILE/ESV0155220160414.PDF#page=2",
+        "votos": {
+          "favor": 69,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2016-05-14",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30432",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30432-LEY.pdf"
+      }
+    ]
+  },
   "ley-30473": {
     "proyecto": "01917/2012-CR",
     "acumulados": [],
@@ -20978,6 +22070,60 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 30483",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30483-LEY.pdf"
+      }
+    ]
+  },
+  "ley-30485": {
+    "proyecto": "02660/2013-CR",
+    "acumulados": [
+      "05275/2015-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/02660",
+    "seguimientos": [
+      {
+        "fecha": "2016-05-12",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 79 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/113d83c65d20d59a0525807b006917eb/$FILE/AV0266020160512.pdf#page=2",
+        "votos": {
+          "favor": 79,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2016-05-12",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 79 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/44f47a9d150d7ce70525807b00694928/$FILE/ESV0266020160512.pdf#page=2",
+        "votos": {
+          "favor": 79,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2016-06-09",
+        "estado": "ACLARACIÓN APROBADA EN EL PLENO",
+        "detalle": "El Pleno aprobó la aclaración del texto por 80 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/a5b5ea111181ca330525807b006af1b3/$FILE/AV0266020160609.pdf#page=2",
+        "votos": {
+          "favor": 80,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2016-06-09",
+        "estado": "APROBADO",
+        "detalle": "La ficha de seguimiento del Proyecto 02660/2013-CR imprime «Aprobado - Aclaración sobre la rectificación de errores materiales contenidos en el texto sustitutorio del Proyecto de Ley».",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/B2F32B94EDDF03E9052583850063A72B"
+      },
+      {
+        "fecha": "2016-07-07",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30485",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30485-LEY.pdf"
       }
     ]
   },
@@ -21113,6 +22259,52 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 30514",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30514-LEY.pdf"
+      }
+    ]
+  },
+  "ley-30521": {
+    "proyecto": "00023/2016-CGR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00023",
+    "seguimientos": [
+      {
+        "fecha": "2016-10-27",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 98 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0002320161027..pdf#page=2",
+        "votos": {
+          "favor": 98,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2016-11-10",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 110 votos a favor, ninguno en contra y ninguna abstención. Es un texto nuevo, con cambios sobre el aprobado el 27 de octubre.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0002320161110.pdf#page=2",
+        "votos": {
+          "favor": 110,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2016-11-10",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 107 votos a favor, ninguno en contra y 2 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/EAV0002320161110..pdf#page=2",
+        "votos": {
+          "favor": 107,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2016-12-09",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30521",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30521-LEY.pdf"
       }
     ]
   },
@@ -21304,6 +22496,36 @@
       }
     ]
   },
+  "ley-30552": {
+    "proyecto": "00976/2016-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00976",
+    "seguimientos": [
+      {
+        "fecha": "2017-02-28",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el texto por 13 votos a favor, uno en contra y 3 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0097620170228.pdf#page=2",
+        "votos": {
+          "favor": 13,
+          "contra": 1,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2017-02-28",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "La Junta de Portavoces exoneró el proyecto de la segunda votación. La Comisión Permanente no votó la exoneración.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052580D600053FAA/$FILE/PER-2016-10.pdf#page=53"
+      },
+      {
+        "fecha": "2017-04-07",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30552",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30552-LEY.pdf"
+      }
+    ]
+  },
   "ley-30556": {
     "proyecto": "01249/2016-PE",
     "acumulados": [
@@ -21444,6 +22666,41 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 30607",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30607-LEY.pdf"
+      }
+    ]
+  },
+  "ley-30608": {
+    "proyecto": "00697/2016-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00697",
+    "seguimientos": [
+      {
+        "fecha": "2017-06-08",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 70 votos a favor, 10 en contra y 4 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0069720170608.PDF#page=2",
+        "votos": {
+          "favor": 70,
+          "contra": 10,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2017-06-08",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 67 votos a favor, 8 en contra y 10 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0069720170608.PDF#page=2",
+        "votos": {
+          "favor": 67,
+          "contra": 8,
+          "abstencion": 10
+        }
+      },
+      {
+        "fecha": "2017-07-13",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30608",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30608-LEY.pdf"
       }
     ]
   },
@@ -21667,6 +22924,41 @@
       }
     ]
   },
+  "ley-30680": {
+    "proyecto": "01980/2017-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01980",
+    "seguimientos": [
+      {
+        "fecha": "2017-11-09",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 81 votos a favor, uno en contra y una abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0198020171109..pdf#page=2",
+        "votos": {
+          "favor": 81,
+          "contra": 1,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2017-11-09",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 79 votos a favor, 2 en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0198020171109.pdf#page=2",
+        "votos": {
+          "favor": 79,
+          "contra": 2,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2017-11-14",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30680",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30680-LEY.pdf"
+      }
+    ]
+  },
   "ley-30681": {
     "proyecto": "00982/2016-PE",
     "acumulados": [
@@ -21878,6 +23170,41 @@
       }
     ]
   },
+  "ley-30692": {
+    "proyecto": "01840/2017-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01840",
+    "seguimientos": [
+      {
+        "fecha": "2017-11-15",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 89 votos a favor, 9 en contra y 5 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0184020171115.pdf#page=2",
+        "votos": {
+          "favor": 89,
+          "contra": 9,
+          "abstencion": 5
+        }
+      },
+      {
+        "fecha": "2017-11-15",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 85 votos a favor, 14 en contra y una abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0184020171115..pdf#page=2",
+        "votos": {
+          "favor": 85,
+          "contra": 14,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2017-12-05",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30692",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30692-LEY.pdf"
+      }
+    ]
+  },
   "ley-30697": {
     "proyecto": "00503/2016-CR",
     "acumulados": [
@@ -22084,6 +23411,46 @@
       }
     ]
   },
+  "ley-30731": {
+    "proyecto": "00323/2016-CR",
+    "acumulados": [
+      "01352/2016-CR",
+      "01749/2017-CR",
+      "01857/2017-CR",
+      "02167/2017-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00323",
+    "seguimientos": [
+      {
+        "fecha": "2018-01-09",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 95 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0032320180109.pdf#page=2",
+        "votos": {
+          "favor": 95,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-01-09",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 93 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0032320180109.pdf#page=2",
+        "votos": {
+          "favor": 93,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-02-21",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30731",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30731-LEY.pdf"
+      }
+    ]
+  },
   "ley-30734": {
     "proyecto": "02346/2017-CR",
     "acumulados": [],
@@ -22228,6 +23595,36 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 30742",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30742-LEY.pdf"
+      }
+    ]
+  },
+  "ley-30744": {
+    "proyecto": "01760/2017-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01760",
+    "seguimientos": [
+      {
+        "fecha": "2018-02-21",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el texto por 11 votos a favor, 4 en contra y 5 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVCP0176020180221.pdf#page=2",
+        "votos": {
+          "favor": 11,
+          "contra": 4,
+          "abstencion": 5
+        }
+      },
+      {
+        "fecha": "2018-02-28",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "La ficha de seguimiento del Proyecto 01760/2017-CR imprime «Dispensado 2da Votación - por Acuerdo de la Junta de Portavoces».",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/6A6E747E9259BC720525817900572284"
+      },
+      {
+        "fecha": "2018-04-03",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30744",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30744-LEY.pdf"
       }
     ]
   },
@@ -22463,6 +23860,41 @@
       }
     ]
   },
+  "ley-30797": {
+    "proyecto": "01674/2016-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01674",
+    "seguimientos": [
+      {
+        "fecha": "2018-05-10",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 85 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/AVES01674_20180510.pdf#page=2",
+        "votos": {
+          "favor": 85,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-05-10",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 81 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV01674_20180510.pdf#page=2",
+        "votos": {
+          "favor": 81,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-06-21",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30797",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30797-LEY.pdf"
+      }
+    ]
+  },
   "ley-30807": {
     "proyecto": "01412/2016-CR",
     "acumulados": [
@@ -22499,6 +23931,36 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 30807",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30807-LEY.pdf"
+      }
+    ]
+  },
+  "ley-30810": {
+    "proyecto": "01859/2017-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01859",
+    "seguimientos": [
+      {
+        "fecha": "2018-05-03",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 62 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0185920180503..pdf#page=2",
+        "votos": {
+          "favor": 62,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-06-07",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "La ficha de seguimiento del Proyecto 01859/2017-CR imprime «Dispensado 2da Votación - por Acuerdo de la Junta de Portavoces/12.06.18 Of. 1194-2017-2018-ADP-D/CR O.M. comunica a Pdta. Com. Educación que J.Portavoces exoneró de segunda votación al proyecto».",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/9EE18CB4AC55E2920525819500768756"
+      },
+      {
+        "fecha": "2018-07-07",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30810",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30810-LEY.pdf"
       }
     ]
   },
@@ -22677,6 +24139,36 @@
       }
     ]
   },
+  "ley-30831": {
+    "proyecto": "01147/2016-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01147",
+    "seguimientos": [
+      {
+        "fecha": "2018-06-26",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el texto por 23 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVCP0114720180626.pdf#page=2",
+        "votos": {
+          "favor": 23,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-06-26",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "La ficha de seguimiento del Proyecto 01147/2016-CR imprime «Dispensado 2da Votación - por Acuerdo de la Junta de Portavoces/28.06.18 Of. 1240-2017-2018-ADP-D/CR O.M. a Pdte. Com. Def. Nacional le comunica que J.Portavoces exoneró de segunda votación al proyecto».",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/CE9C5016EC748524052580F90071022A"
+      },
+      {
+        "fecha": "2018-07-27",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30831",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30831-LEY..pdf"
+      }
+    ]
+  },
   "ley-30833": {
     "proyecto": "03126/2017-CR",
     "acumulados": [],
@@ -22799,6 +24291,41 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 30844",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30844-LEY.pdf"
+      }
+    ]
+  },
+  "ley-30848": {
+    "proyecto": "00245/2016-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00245",
+    "seguimientos": [
+      {
+        "fecha": "2018-08-16",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 98 votos a favor, ninguno en contra y una abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0024520180816.pdf#page=2",
+        "votos": {
+          "favor": 98,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2018-08-16",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 77 votos a favor, ninguno en contra y 4 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0024520180816..pdf#page=2",
+        "votos": {
+          "favor": 77,
+          "contra": 0,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2018-09-20",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30848",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30848-LEY.pdf"
       }
     ]
   },
@@ -23361,6 +24888,45 @@
       }
     ]
   },
+  "ley-30933": {
+    "proyecto": "03312/2018-CR",
+    "acumulados": [
+      "00393/2016-CR",
+      "03643/2018-CR",
+      "03663/2018-PE"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/03312",
+    "seguimientos": [
+      {
+        "fecha": "2019-04-10",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 79 votos a favor, 6 en contra y 2 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0331220190410.pdf#page=2",
+        "votos": {
+          "favor": 79,
+          "contra": 6,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2019-04-10",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 74 votos a favor, 6 en contra y 7 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0331220190410.pdf#page=2",
+        "votos": {
+          "favor": 74,
+          "contra": 6,
+          "abstencion": 7
+        }
+      },
+      {
+        "fecha": "2019-04-24",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30933",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30933-LEY.pdf"
+      }
+    ]
+  },
   "ley-30936": {
     "proyecto": "02211/2017-CR",
     "acumulados": [
@@ -23646,6 +25212,43 @@
       }
     ]
   },
+  "ley-30953": {
+    "proyecto": "02917/2017-CR",
+    "acumulados": [
+      "03224/2018-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/02917",
+    "seguimientos": [
+      {
+        "fecha": "2019-05-02",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 70 votos a favor, 2 en contra y 2 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0291720190502.pdf#page=2",
+        "votos": {
+          "favor": 70,
+          "contra": 2,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2019-05-02",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 70 votos a favor, ninguno en contra y 6 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0291720190502.pdf#page=2",
+        "votos": {
+          "favor": 70,
+          "contra": 0,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2019-05-31",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30953",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30953-LEY.pdf"
+      }
+    ]
+  },
   "ley-30963": {
     "proyecto": "01536/2016-CR",
     "acumulados": [
@@ -23771,6 +25374,76 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 30968",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30968-LEY.pdf"
+      }
+    ]
+  },
+  "ley-30980": {
+    "proyecto": "03462/2018-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/03462",
+    "seguimientos": [
+      {
+        "fecha": "2019-06-14",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 56 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0346220190614.pdf#page=2",
+        "votos": {
+          "favor": 56,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2019-06-14",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 56 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0346220190614.pdf#page=2",
+        "votos": {
+          "favor": 56,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2019-07-10",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30980",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30980-LEY.pdf"
+      }
+    ]
+  },
+  "ley-30982": {
+    "proyecto": "02148/2017-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/02148",
+    "seguimientos": [
+      {
+        "fecha": "2019-06-14",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 65 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0214820190614.pdf#page=2",
+        "votos": {
+          "favor": 65,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2019-06-14",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 63 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0214820190614.pdf#page=2",
+        "votos": {
+          "favor": 63,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2019-07-18",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30982",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30982-LEY.pdf"
       }
     ]
   },
@@ -24117,6 +25790,41 @@
         "fecha": "2020-03-28",
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 31012"
+      }
+    ]
+  },
+  "ley-31025": {
+    "proyecto": "05098/2020-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05098",
+    "seguimientos": [
+      {
+        "fecha": "2020-05-21",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 128 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV05098-20200521.pdf#page=1",
+        "votos": {
+          "favor": 128,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2020-05-21",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 118 votos a favor, ninguno en contra y 10 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/AVESV05098-20200521.pdf#page=1",
+        "votos": {
+          "favor": 118,
+          "contra": 0,
+          "abstencion": 10
+        }
+      },
+      {
+        "fecha": "2020-07-18",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31025",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31025-LEY.pdf"
       }
     ]
   },
@@ -24879,6 +26587,41 @@
       }
     ]
   },
+  "ley-31140": {
+    "proyecto": "05510/2020-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05510",
+    "seguimientos": [
+      {
+        "fecha": "2021-02-18",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 95 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0551020210218.pdf#page=2",
+        "votos": {
+          "favor": 95,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2021-02-18",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 90 votos a favor, ninguno en contra y una abstención.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0551020210218--.pdf#page=2",
+        "votos": {
+          "favor": 90,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2021-03-17",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31140",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31140-LEY.pdf"
+      }
+    ]
+  },
   "ley-31143": {
     "proyecto": "05250/2020-CR",
     "acumulados": [
@@ -25222,6 +26965,41 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 31166",
         "fuente": "https://www2.congreso.gob.pe/sicr/cendocbib/con5_uibd.nsf/CEAFD605354D264E052589BA007955AB/%24FILE/Reporte_Lavado_de_activos_y_crimen_organizado.pdf#page=5"
+      }
+    ]
+  },
+  "ley-31167": {
+    "proyecto": "05019/2020-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05019",
+    "seguimientos": [
+      {
+        "fecha": "2021-02-18",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 73 votos a favor, ninguno en contra y 17 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0501920210218.pdf#page=2",
+        "votos": {
+          "favor": 73,
+          "contra": 0,
+          "abstencion": 17
+        }
+      },
+      {
+        "fecha": "2021-02-18",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 71 votos a favor, ninguno en contra y 17 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0501920210218.pdf#page=2",
+        "votos": {
+          "favor": 71,
+          "contra": 0,
+          "abstencion": 17
+        }
+      },
+      {
+        "fecha": "2021-04-14",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31167",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31167-LEY.pdf"
       }
     ]
   },
@@ -25671,6 +27449,41 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 31212. El expediente identifica 05289/2020-CR, ‘Ley que propone modificar el artículo 196 del Código Procesal Penal, derogar el artículo 179 del Código de Procedimientos Penales, así como los artículos 239 y 240 del Código Procesal Penal de 1991’. No enumera otros proyectos bajo ese expediente. La ficha técnica atribuye la iniciativa al Ministerio Público.",
         "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/31212-FTE.pdf#page=1"
+      }
+    ]
+  },
+  "ley-31224": {
+    "proyecto": "07114/2020-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/07114",
+    "seguimientos": [
+      {
+        "fecha": "2021-05-31",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 68 votos a favor, 15 en contra y 25 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0711420210531.pdf#page=2",
+        "votos": {
+          "favor": 68,
+          "contra": 15,
+          "abstencion": 25
+        }
+      },
+      {
+        "fecha": "2021-05-31",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 69 votos a favor, 14 en contra y 27 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0711420210531.pdf#page=2",
+        "votos": {
+          "favor": 69,
+          "contra": 14,
+          "abstencion": 27
+        }
+      },
+      {
+        "fecha": "2021-06-19",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31224",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31224-LEY.pdf"
       }
     ]
   },
@@ -26250,6 +28063,76 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 31313",
         "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31313-LEY.pdf"
+      }
+    ]
+  },
+  "ley-31317": {
+    "proyecto": "07582/2020-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/07582",
+    "seguimientos": [
+      {
+        "fecha": "2021-07-16",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 91 votos a favor, ninguno en contra y 8 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0758220210716.pdf#page=2",
+        "votos": {
+          "favor": 91,
+          "contra": 0,
+          "abstencion": 8
+        }
+      },
+      {
+        "fecha": "2021-07-16",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 93 votos a favor, ninguno en contra y 4 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0758220210716.pdf#page=2",
+        "votos": {
+          "favor": 93,
+          "contra": 0,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2021-07-27",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31317",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31317-LEY.pdf"
+      }
+    ]
+  },
+  "ley-31329": {
+    "proyecto": "06204/2020-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/06204",
+    "seguimientos": [
+      {
+        "fecha": "2021-07-01",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 108 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0620420210701.pdf#page=2",
+        "votos": {
+          "favor": 108,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2021-07-01",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 102 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Exoneracion_de_Segunda_Votacion/ESV0620420210701.pdf#page=2",
+        "votos": {
+          "favor": 102,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2021-08-06",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31329",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31329-LEY.pdf"
       }
     ]
   },

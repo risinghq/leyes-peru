@@ -24,6 +24,17 @@ class ExpedienteDigitalTest(unittest.TestCase):
         self.assertEqual(proyectos, {5982: {"fecha": "2003-05-07", "url": PROYECTO}})
         self.assertEqual(documentos, [])
 
+    def test_lee_la_lista_que_solo_tiene_encabezado(self):
+        pagina = f"""
+        <table><tr><td><div>Número de<br>Proyecto</div></td><td><div>Título</div></td></tr>
+        <tr><td><div>05982</div></td><td><div>07/05/03</div></td><td><a href="{PROYECTO}">Ley</a></td></tr></table>
+        """
+
+        proyectos, documentos = digital.leer(digital.lineas(pagina, EXPEDIENTE))
+
+        self.assertEqual(proyectos, {5982: {"fecha": "2003-05-07", "url": PROYECTO}})
+        self.assertEqual(documentos, [])
+
 
 if __name__ == "__main__":
     unittest.main()

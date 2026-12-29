@@ -54,7 +54,8 @@ def leer(renglones):
         if en_proyectos:
             linea = unir_numero(linea)
 
-        if re.fullmatch(r"Proyectos? de [Ll]ey", linea):
+        # Una lista sin el título "Proyectos de Ley" empieza en su encabezado "Número de / Proyecto".
+        if re.fullmatch(r"Proyectos? de [Ll]ey|Proyecto", linea):
             en_proyectos = True
         elif re.match(r"Document(ación|os) Anex", linea):
             en_proyectos = False
