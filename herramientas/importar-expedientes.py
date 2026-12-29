@@ -33,6 +33,8 @@ def leer_paso(seguimiento, recuentos):
         "estado": seguimiento["desEstado"].strip().upper(),
         "detalle": leer_detalle(seguimiento),
     }
+    if seguimiento.get("codTipoParl", "C") != "C":
+        paso["camara"] = seguimiento["codTipoParl"]
     hojas = [enlace(documento) for documento in seguimiento["archivos"] or [] if documento["publico"]]
     if not hojas or not expedientes.APROBACION.search(paso["estado"]):
         return paso
@@ -60,10 +62,26 @@ def recuentos_leidos(registros):
     }
 
 
+def juntar_camaras(revision, origen):
+    """Desde 2026 una cámara aprueba y la otra revisa, cada una con su expediente: la ley reúne los pasos de ambas."""
+    return origen | {
+        "revision": revision["proyecto"],
+        "seguimientos": revision["seguimientos"] + origen["seguimientos"],
+    }
+
+
 def reunir(directorio, vinculables, recuentos):
+    capturas = [json.loads(ruta.read_text(encoding="utf-8")) for ruta in sorted(directorio.glob("*.json"))]
+    leidos = {datos["general"]["proyectoLey"]: leer_expediente(datos, recuentos) for datos in capturas}
+
     porley = {}
-    for ruta in sorted(directorio.glob("*.json")):
-        expediente, leyes = leer_expediente(json.loads(ruta.read_text(encoding="utf-8")), recuentos)
+    for datos in capturas:
+        expediente, leyes = leidos[datos["general"]["proyectoLey"]]
+        if leyes and datos["general"].get("remitidaSentido") == "POR":
+            origen = datos["general"]["remitidaProyectoLey"]
+            if origen not in leidos:
+                raise ValueError(f"falta capturar {origen}, el proyecto que {expediente['proyecto']} revisa")
+            expediente = juntar_camaras(expediente, leidos[origen][0])
         for ley in leyes:
             if f"ley-{ley}" in vinculables:
                 porley.setdefault(f"ley-{ley}", []).append(expediente)
@@ -92,7 +110,10 @@ def main():
     directorio = analizador.parse_args().directorio
 
     anteriores = expedientes.catalogo() if (ROOT / expedientes.ARCHIVO).is_file() else {}
-    hallados = reunir(directorio, expedientes.leyes_modificatorias(), recuentos_leidos(anteriores))
+    try:
+        hallados = reunir(directorio, expedientes.leyes_modificatorias(), recuentos_leidos(anteriores))
+    except ValueError as error:
+        sys.exit(f"Error: {error}")
     nuevos = {ley: unir(anteriores.get(ley), candidatos) for ley, candidatos in hallados.items()}
     unidos = dict(sorted((anteriores | nuevos).items()))
     (ROOT / expedientes.ARCHIVO).write_text(a_json(unidos), encoding="utf-8")

@@ -236,6 +236,12 @@ so the check cannot look them up. The `estado` of a step decides whether it is
 an approval. The words of `detalle` do not, because committee reports also say
 "por unanimidad".
 
+A law of the two chambers that started in July 2026 has two dockets. `proyecto`
+is the bill of the chamber that approved it first, and `revision` is its number
+in the chamber that reviewed it. Each step names its chamber in `camara`: `D` or
+`S`. That field decides the legal number, 130 or 60, and the member list of the
+vote: `2026-2031-D` or `2026-2031-S`.
+
 An approval holds its tally as numbers in `votos`. The check accepts a tally
 only on an approval. The votes in favor must exceed those against, the sum must
 fit in the legal number, and each number must appear in `detalle`. A source that

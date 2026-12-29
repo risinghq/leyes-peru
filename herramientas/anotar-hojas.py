@@ -85,7 +85,7 @@ def main():
     for clave, lectura in leer(opciones.lectura).items():
         paso = pasos[clave]
         try:
-            votos = aplicar(seguros_de(clave, opciones.seguros), lectura, congresistas.miembros(paso["fecha"]))
+            votos = aplicar(seguros_de(clave, opciones.seguros), lectura, congresistas.miembros(paso))
         except ValueError as error:
             print(f"{clave}: {error}")
             fallas += 1

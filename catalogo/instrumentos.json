@@ -6315,5 +6315,74 @@
       "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)"]
     },
     "edicion": true
+  },
+  "pe-ley-general-contrataciones-publicas-ley-32069": {
+    "titulo": "Ley General de Contrataciones Públicas",
+    "estado": "verificado",
+    "inventario": "25",
+    "desde": "2025-04-22",
+    "articulos": 100,
+    "capturas": [{ "id": "H1379381", "inicio": "TÍTULO I", "ocurrencia": 1, "fin": "Comuníquese a la señora" }],
+    "comienzos": [
+      {
+        "desde": "2024-06-25",
+        "unidades": ["complementarias-finales-decima-tercera", "complementarias-finales-decima-sexta", "complementarias-finales-decima-novena", "complementarias-finales-vigesima-octava", "complementaria-modificatoria-unica"],
+        "clausula": "La presente norma entra en vigor a los noventa días calendario contados a partir del día siguiente a la publicación de su reglamento, excepto la décima tercera, décima sexta, décima novena y vigésima octava disposiciones complementarias finales, así como la única disposición complementaria modificatoria, que entran en vigor a partir del día siguiente de la publicación de la presente ley en el diario oficial El Peruano.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32069-TXM.pdf"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-general-contrataciones-publicas-ley-32069",
+      "fecha": "2026-10-22",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^Comuníquese a la señora[\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-reglamento-ley-general-contrataciones-publicas-ds-009-2025-ef": {
+    "titulo": "Reglamento de la Ley General de Contrataciones Públicas",
+    "estado": "verificado",
+    "inventario": "25",
+    "desde": "2025-04-22",
+    "articulos": 389,
+    "capturas": [{ "id": "H1394934", "inicio": "TÍTULO I", "ocurrencia": 1, "fin": "Enlace Web: Anexos" }],
+    "cuadros": ["H1394934:1430", "H1394934:1493", "H1394934:3509", "H1394934:3968", "H1394934:4087", "H1394934:6279", "H1394934:6666", "H1394934:7506"],
+    "contraste": {
+      "compilacion": "pe-reglamento-ley-general-contrataciones-publicas-ds-009-2025-ef",
+      "fecha": "2026-10-22",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^ANEXO I$[\\s\\S]*\\Z", "^Reglamento de la Ley General$", "^de Contrataciones Públicas +Inicio$"]
+    },
+    "edicion": true,
+    "aviso": "Los anexos, con las definiciones de términos, quedan fuera de este archivo."
+  },
+  "pe-ley-policia-nacional-dleg-1267": {
+    "titulo": "Ley de la Policía Nacional del Perú",
+    "estado": "verificado",
+    "inventario": "49",
+    "desde": "2016-12-19",
+    "articulos": 45,
+    "capturas": [{ "id": "H1170025", "inicio": "TÍTULO PRELIMINAR", "ocurrencia": 1, "fin": "POR TANTO" }],
+    "citados": ["H1170025:2062"],
+    "contraste": {
+      "compilacion": "pe-ley-policia-nacional-dleg-1267",
+      "fecha": "2026-07-06",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)", "^POR TANTO:[\\s\\S]*\\Z"]
+    },
+    "edicion": true,
+    "aviso": "El numeral 47.1 del Decreto Legislativo 1451 cambia los nombres «Alta Dirección», «Dirección General», «Sub Dirección» y «Comité de Asesoramiento» por «Alto Mando», «Comandancia General», «Sub Comandancia General» y «Estado Mayor General» en toda la ley. Este archivo aplica el cambio solo en los párrafos en que lo hace el SPIJ."
+  },
+  "pe-reglamento-ley-policia-nacional-ds-012-2025-in": {
+    "titulo": "Reglamento de la Ley de la Policía Nacional del Perú",
+    "estado": "verificado",
+    "inventario": "49",
+    "desde": "2025-11-06",
+    "articulos": 312,
+    "capturas": [{ "id": "elperuano-ds-012-2025-in", "inicio": "TÍTULO I", "ocurrencia": 1 }],
+    "cuadros": ["elperuano-ds-012-2025-in:79", "elperuano-ds-012-2025-in:5192"],
+    "contraste": {
+      "compilacion": "pe-reglamento-ley-policia-nacional-ds-012-2025-in",
+      "fecha": "2026-07-06",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)"]
+    },
+    "edicion": true
   }
 }

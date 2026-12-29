@@ -17,6 +17,7 @@ SENTIDOS = ("favor", "contra", "abstencion")
 ROTULOS = {"favor": "a favor", "contra": "en contra", "abstencion": "de abstención"}
 # Hasta 1992 el tope es el de la cámara mayor, la de Diputados.
 NUMERO_LEGAL = (("1992-12-30", 180), ("1995-07-26", 80), ("2011-07-26", 120), ("2026-07-26", 130))
+MIEMBROS_DE_CAMARA = {"D": 130, "S": 60}
 
 
 @cache
@@ -94,7 +95,9 @@ def favorables(clave):
     return max((recuento["favor"] for recuento in registro.get("recuentos", ())), default=None)
 
 
-def numero_legal(clave, fecha):
+def numero_legal(clave, fecha, camara=None):
+    if camara:
+        return MIEMBROS_DE_CAMARA[camara]
     for limite, total in NUMERO_LEGAL:
         if fecha < limite:
             return total

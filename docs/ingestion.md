@@ -185,10 +185,10 @@ the columns `name,vote`. The vote is `favor`, `contra` or `abstencion`.
   sheet in the file of the bill: the Diario often omits names that the sheet
   prints.
 
-The check compares each round with the legal number of members on its date. The
-archive has no number from 26 July 2026, when the two chambers start. A round
-from that date fails the check until the number of its chamber is added to
-`NUMERO_LEGAL` in `leyes/votaciones.py`.
+The check compares each round with the legal number of members on its date. From
+26 July 2026 that number depends on the chamber, and the file of a round does
+not name one. A round from that date fails the check until the file has that
+field.
 
 Then add the identifier to the reform in `catalogo/tramites.json` or to the file
 of the failed bill in `proyectos/`.
@@ -229,6 +229,16 @@ Find the candidate bills, capture their data and import it:
 python -m leyes proyectos "código penal" --disposicion publicado --periodo 2021
 python herramientas/capturar-expedientes.py capturas/expedientes 1011 2280
 python herramientas/importar-expedientes.py capturas/expedientes
+```
+
+Since July 2026 each chamber numbers its own bills. One chamber approves a bill
+and the other reviews it under another number. Capture both dockets in the same
+folder, each with its chamber: `D` for the Deputies, `S` for the Senate. The
+importer joins them, and stops if the original bill is missing:
+
+```sh
+python herramientas/capturar-expedientes.py capturas/expedientes 535 --periodo 2026 --camara D
+python herramientas/capturar-expedientes.py capturas/expedientes 41 --periodo 2026 --camara S
 ```
 
 The capture saves, for each bill, the JSON data that the portal page loads. Each

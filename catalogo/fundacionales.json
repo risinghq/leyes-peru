@@ -4464,6 +4464,70 @@
       },
       "sha256": "d738c2612a605186adeb745ef14b39d8d17934c7907075c3bc5dce2cbd81d023",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 35 79. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-general-contrataciones-publicas-ley-32069",
+      "title": "Ley General de Contrataciones Públicas",
+      "instrument": "Ley N.° 32069",
+      "location": "ediciones/fundacionales/pe-ley-general-contrataciones-publicas-ley-32069.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=25",
+        "format": "application/pdf",
+        "cover_date": "2026-10-21",
+        "text_cutoff_date": "2026-10-21",
+        "pdf_sha256": "afff4b884fbc462a82bf9ea961bc09eb5c9c8dfd6c2859bdafc5cf72529b6ed4"
+      },
+      "sha256": "3698bb78d0d95c3f3c3da4b0d979df69a59c830b212a51350046ceed2abf1fac",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 52. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-ley-policia-nacional-ds-012-2025-in",
+      "title": "Reglamento de la Ley de la Policía Nacional del Perú",
+      "instrument": "Decreto Supremo N.° 012-2025-IN",
+      "location": "ediciones/fundacionales/pe-reglamento-ley-policia-nacional-ds-012-2025-in.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=49",
+        "format": "application/pdf",
+        "cover_date": "2026-07-05",
+        "text_cutoff_date": "2026-07-05",
+        "pdf_sha256": "808f0008f39d8a6d04b8ca3f3c840a88a981b17cddf82bae400efb692e8048da"
+      },
+      "sha256": "d6e2dc6be6070fba2c093b6cd77e988c596b38a2b80444be2519ca0262ec9ecf",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 20 237. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-ley-general-contrataciones-publicas-ds-009-2025-ef",
+      "title": "Reglamento de la Ley General de Contrataciones Públicas",
+      "instrument": "Decreto Supremo N.° 009-2025-EF",
+      "location": "ediciones/fundacionales/pe-reglamento-ley-general-contrataciones-publicas-ds-009-2025-ef.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=25",
+        "format": "application/pdf",
+        "cover_date": "2026-10-21",
+        "text_cutoff_date": "2026-10-21",
+        "pdf_sha256": "afff4b884fbc462a82bf9ea961bc09eb5c9c8dfd6c2859bdafc5cf72529b6ed4"
+      },
+      "sha256": "051c7da386915885965b319dbe82cf9c117132399eb452b5753282ec5be8fd98",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 58 197 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-policia-nacional-dleg-1267",
+      "title": "Ley de la Policía Nacional del Perú",
+      "instrument": "Decreto Legislativo N.° 1267",
+      "location": "ediciones/fundacionales/pe-ley-policia-nacional-dleg-1267.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=49",
+        "format": "application/pdf",
+        "cover_date": "2026-07-05",
+        "text_cutoff_date": "2026-07-05",
+        "pdf_sha256": "808f0008f39d8a6d04b8ca3f3c840a88a981b17cddf82bae400efb692e8048da"
+      },
+      "sha256": "25747c9be6cc0c6d14b4a287ff2ada4de65f2142871b419c36add824cee7f14d",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 17. Retains amendment notes."
     }
   ]
 }

@@ -24516,6 +24516,69 @@
       }
     ]
   },
+  "ley-31379": {
+    "proyecto": "00433/2021-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2021-12-23",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31379 - LEY QUE MODIFICA LOS ARTÍCULOS 7, 8, 10, 13 Y 26 DEL DECRETO LEGISLATIVO 1267, LEY DE LA POLICÍA NACIONAL DEL PERÚ, ASÍ COMO EL ARTÍCULO 86 DEL DECRETO LEGISLATIVO 1149, LEY DE LA CARRERA Y SITUACIÓN DEL PERSONAL DE LA POLICÍA NACIONAL DEL PERÚ"
+      },
+      {
+        "fecha": "2021-12-22",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31379"
+      },
+      {
+        "fecha": "2021-12-22",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE MODIFICA LOS ARTÍCULOS 7, 8, 10, 13 Y 26 DEL DECRETO LEGISLATIVO 1267, LEY DE LA POLICÍA NACIONAL DEL PERÚ, ASÍ COMO EL ARTÍCULO 86 DEL DECRETO LEGISLATIVO 1149, LEY DE LA CARRERA Y SITUACIÓN DEL PERSONAL DE LA POLICÍA NACIONAL DEL PERÚ (INSISTENCIA)"
+      },
+      {
+        "fecha": "2021-12-18",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN RECHAZADA · 32 votos a favor, 72 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTY0NA==/pdf"
+      },
+      {
+        "fecha": "2021-12-18",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN A LA VOTACIÓN PRESENTADA POR LA CONGRESISTA LUQUE IBARRA"
+      },
+      {
+        "fecha": "2021-12-17",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA · 85 votos a favor, 24 en contra y 5 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTYzNQ==/pdf",
+        "votos": {
+          "favor": 85,
+          "contra": 24,
+          "abstencion": 5
+        }
+      },
+      {
+        "fecha": "2021-12-09",
+        "estado": "CON DICTAMEN",
+        "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · POR UNANIMIDAD - INSISTENCIA - LEY QUE MODIFICA LOS ARTÍCULOS 7, 8, 10, 13 Y 26 DEL DECRETO LEGISLATIVO 1267, LEY DE LA POLICÍA NACIONAL DEL PERÚ, ASÍ COMO EL ARTÍCULO 86 DEL DECRETO LEGISLATIVO 1149, LEY DE LA CARRERA Y SITUACIÓN DEL PERSONAL DE LA POLICÍA NACIONAL DEL PERÚ (EN RELATORÍA 09/12/21)"
+      },
+      {
+        "fecha": "2021-11-15",
+        "estado": "EN COMISIÓN",
+        "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · POR ACUERDO DE CONSEJO DIRECTIVO, PROSIGUE SU TRÁMITE EN EL ESTADO DE EVALUACIÓN DE LAS OBSERVACIONES FORMULADAS POR EL SEÑOR PRESIDENTE DE LA REPÚBLICA"
+      },
+      {
+        "fecha": "2021-10-18",
+        "estado": "EN COMISIÓN",
+        "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+      },
+      {
+        "fecha": "2021-10-12",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA EL ARTÍCULO 8 DEL DECRETO LEGISLATIVO 1267, LEY DE LA POLICÍA NACIONAL DEL PERÚ"
+      }
+    ]
+  },
   "ley-31381": {
     "proyecto": "00684/2021-CR",
     "acumulados": [
@@ -26813,6 +26876,103 @@
         "fecha": "2021-11-30",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA LA LEY N°27972, LEY ORGÁNICA DE MUNICIPALIDADES Y OTORGA FUNCIONES COMPARTIDAS A LAS MUNICIPALIDADES DISTRITALES RESPECTO A LOS PROCESOS DE TITULACIÓN DE PREDIOS URBANOS"
+      }
+    ]
+  },
+  "ley-31570": {
+    "proyecto": "01036/2021-CR",
+    "acumulados": [
+      "00614/2021-CR",
+      "00946/2021-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2022-09-09",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31570 - LEY QUE MODIFICA LOS ARTÍCULOS 8 Y 18 DEL DECRETO LEGISLATIVO 1267, LEY DE LA POLICÍA NACIONAL DEL PERÚ"
+      },
+      {
+        "fecha": "2022-09-05",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31570"
+      },
+      {
+        "fecha": "2022-09-05",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE MODIFICA LOS ARTÍCULOS 8 Y 18 DEL DECRETO LEGISLATIVO 1267, LEY DE LA POLICÍA NACIONAL DEL PERÚ (INSISTENCIA)"
+      },
+      {
+        "fecha": "2022-09-01",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 82 votos a favor, 25 en contra y 7 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTczOTk=/pdf",
+        "votos": {
+          "favor": 82,
+          "contra": 25,
+          "abstencion": 7
+        }
+      },
+      {
+        "fecha": "2022-08-31",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 31 DE AGOSTO DE 2022, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DEFENSA NACIONAL Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-07-11",
+        "estado": "EN COMISIÓN",
+        "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+      },
+      {
+        "fecha": "2022-07-08",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO (EN RELATORÍA 31/08/22)"
+      },
+      {
+        "fecha": "2022-06-15",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 176 - LEY QUE MODIFICA LOS ARTÍCULOS 8 Y 18 DEL DECRETO LEGISLATIVO 1267, LEY DE LA POLICÍA NACIONAL DEL PERÚ"
+      },
+      {
+        "fecha": "2022-06-02",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 82 votos a favor, 16 en contra y 8 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTc0MDI=/pdf",
+        "votos": {
+          "favor": 82,
+          "contra": 16,
+          "abstencion": 8
+        }
+      },
+      {
+        "fecha": "2022-06-02",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 85 votos a favor, 16 en contra y 7 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzQ2MDk=/pdf",
+        "votos": {
+          "favor": 85,
+          "contra": 16,
+          "abstencion": 7
+        }
+      },
+      {
+        "fecha": "2022-05-31",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 31 DE MAYO DE 2022, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE ECONOMÍA RESPECTO DEL PROYECTO DE LEY 946 Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-04-05",
+        "estado": "CON DICTAMEN",
+        "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LOS ARTÍCULOS 8 Y 18 DEL DECRETO LEGISLATIVO Nº 1267, LEY DE LA POLICÍA NACIONAL DEL PERÚ (EN RELATORÍA 31/05/22)"
+      },
+      {
+        "fecha": "2021-12-22",
+        "estado": "EN COMISIÓN",
+        "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+      },
+      {
+        "fecha": "2021-12-20",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA EL ARTÍCULO 8 DEL DECRETO LEGISLATIVO 1267 - LEY DE LA POLICÍA NACIONAL DEL PERÚ"
       }
     ]
   },
@@ -47166,6 +47326,175 @@
       }
     ]
   },
+  "ley-32712": {
+    "proyecto": "08453/2023-CR",
+    "acumulados": [
+      "03485/2022-CR",
+      "04226/2022-CR",
+      "09159/2024-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2026-07-05",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32712 - LEY QUE FOMENTA LA COLABORACIÓN ENTRE LOS GOBIERNOS REGIONALES Y LOS GOBIERNOS LOCALES A FAVOR DE LA POLICÍA NACIONAL DEL PERÚ Y LA AUTORIDAD MARÍTIMA NACIONAL CON LA FINALIDAD DE FORTALECER LA SEGURIDAD CIUDADANA"
+      },
+      {
+        "fecha": "2026-06-30",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 291 - LEY QUE FOMENTA LA COLABORACIÓN ENTRE LOS GOBIERNOS REGIONALES Y LOS GOBIERNOS LOCALES A FAVOR DE LA POLICÍA NACIONAL DEL PERÚ Y LA AUTORIDAD MARÍTIMA NACIONAL CON LA FINALIDAD DE FORTALECER LA SEGURIDAD CIUDADANA"
+      },
+      {
+        "fecha": "2026-06-23",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 75 votos a favor, 11 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEwMDc1/pdf",
+        "votos": {
+          "favor": 75,
+          "contra": 11,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2026-06-23",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 80 votos a favor, 12 en contra y 5 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEwMDcx/pdf",
+        "votos": {
+          "favor": 80,
+          "contra": 12,
+          "abstencion": 5
+        }
+      },
+      {
+        "fecha": "2026-06-23",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "EN SESIÓN DL PLENO, DEL 23 DE JUNIO DE 2O26, A SOLICITUD DEL CONGRESISTA MONTALVO CUBAS, SE ACUMULÓ EL PROYECTO DE LEY 4226, AL TEXTO SUSTITUTORIO DE LA COMISIÓN DE DESCENTRALIZACIÓN, RECAÍDO EN EL PROYECTO DE LEY 3485 Y OTROS"
+      },
+      {
+        "fecha": "2026-06-23",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO (18:36 HORAS) - LEY QUE FOMENTA LA COLABORACIÓN ENTRE LOS GOBIERNOS REGIONALES Y LOS GOBIERNOS LOCALES A FAVOR DE LA POLICÍA NACIONAL DEL PERÚ CON LA FINALIDAD DE FORTALECER LA SEGURIDAD CIUDADANA"
+      },
+      {
+        "fecha": "2026-06-23",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO - LEY QUE FOMENTA LA COLABORACIÓN ENTRE LOS GOBIERNOS REGIONALES Y LOS GOBIERNOS LOCALES A FAVOR DE LA POLICÍA NACIONAL DEL PERÚ CON LA FINALIDAD DE FORTALECER LA SEGURIDAD CIUDADANA"
+      },
+      {
+        "fecha": "2026-03-19",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO (11:29 H) - LEY QUE FOMENTA LA COLABORACIÓN ENTRE LOS GOBIERNOS REGIONALES Y LOS GOBIERNOS LOCALES A FAVOR DE LA POLICÍA NACIONAL DEL PERÚ CON LA FINALIDAD DE FORTALECER LA SEGURIDAD CIUDADANA"
+      },
+      {
+        "fecha": "2026-03-19",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO - LEY QUE FOMENTA LA COLABORACIÓN ENTRE LOS GOBIERNOS REGIONALES Y LOS GOBIERNOS LOCALES A FAVOR DE LA POLICÍA NACIONAL DEL PERÚ CON LA FINALIDAD DE FORTALECER LA SEGURIDAD CIUDADANA"
+      },
+      {
+        "fecha": "2026-03-10",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 10 DE MARZO DE 2026, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2025-11-07",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 7 DE NOVIEMBRE DE 2025, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2025-10-28",
+        "estado": "CON DICTAMEN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - INSISTENCIA - LEY QUE FOMENTA LA COLABORACIÓN ENTRE LOS GOBIERNOS REGIONALES Y LOS GOBIERNOS LOCALES A FAVOR DE LA POLICÍA NACIONAL DEL PERÚ CON LA FINALIDAD DE FORTALECER LA SEGURIDAD CIUDADANA (DERIVADO A RELATORÍA 28/10/2025)"
+      },
+      {
+        "fecha": "2025-10-03",
+        "estado": "EN COMISIÓN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · AUTÓGRAFA OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+      },
+      {
+        "fecha": "2025-10-01",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+      },
+      {
+        "fecha": "2025-09-10",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 31 - LEY QUE FOMENTA LA COLABORACIÓN ENTRE LOS GOBIERNOS REGIONALES Y LOS GOBIERNOS LOCALES A FAVOR DE LA POLICÍA NACIONAL DEL PERÚ CON LA FINALIDAD DE FORTALECER LA SEGURIDAD CIUDADANA"
+      },
+      {
+        "fecha": "2025-09-03",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 98 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzUxNjQ4/pdf",
+        "votos": {
+          "favor": 98,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2025-08-21",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 66 votos a favor, 0 en contra y 13 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzUxNjcw/pdf",
+        "votos": {
+          "favor": 66,
+          "contra": 0,
+          "abstencion": 13
+        }
+      },
+      {
+        "fecha": "2025-08-21",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DESCENTRALIZACIÓN (20:54 HORAS) - LEY QUE FOMENTA LA COLABORACIÓN ENTRE LOS GOBIERNOS REGIONALES Y LOS GOBIERNOS LOCALES A FAVOR DE LA POLICÍA NACIONAL DEL PERÚ CON LA FINALIDAD DE FORTALECER LA SEGURIDAD CIUDADANA CIUDADANA"
+      },
+      {
+        "fecha": "2025-08-21",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DESCENTRALIZACIÓN - LEY QUE FOMENTA LA COLABORACIÓN ENTRE LOS GOBIERNOS REGIONALES Y LOS GOBIERNOS LOCALES A FAVOR DE LA POLICÍA NACIONAL DEL PERÚ CON LA FINALIDAD DE FORTALECER LA SEGURIDAD CIUDADANA · CIUDADANA"
+      },
+      {
+        "fecha": "2025-08-21",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 3485 AL TEXTO SUSTITUTORIO DE LA COMISIÓN DE DESCENTRALIZACIÓN RECAÍDO EN LOS PROYECTOS DE LEY 8453 Y 9159"
+      },
+      {
+        "fecha": "2025-08-18",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 18 DE AGOSTO DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2025-07-26",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "POR CULMINACIÓN DE LEGISLATURA 2024 -2025"
+      },
+      {
+        "fecha": "2025-04-07",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE ABRIL DE 2025, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN RESPECTO DEL PROYECTO DE LEY 9159 Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-10-29",
+        "estado": "CON DICTAMEN",
+        "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE FACULTA A LOS GOBIERNOS REGIONALES Y GOBIERNOS LOCALES PARA DISPONER RECURSOS EN FAVOR DE LA POLICÍA NACIONAL DEL PERÚ Y DE LAS JUNTAS VECINALES PARA FORTALECER LA SEGURIDAD CIUDADANA (EN RELATORÍA 08/04/2025)"
+      },
+      {
+        "fecha": "2024-10-21",
+        "estado": "CON DICTAMEN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE FOMENTA LA COLABORACIÓN ENTRE LOS GOBIERNOS REGIONALES Y LOS GOBIERNOS LOCALES A FAVOR DE LA POLICÍA NACIONAL DEL PERÚ CON LA FINALIDAD DE FORTALECER LA SEGURIDAD CIUDADANA"
+      },
+      {
+        "fecha": "2024-07-25",
+        "estado": "EN COMISIÓN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+      },
+      {
+        "fecha": "2024-07-22",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE FORTALECE LA LEY 29010, LEY QUE FACULTA A LOS GOBIERNOS LOCALES Y REGIONALES A DISPONER RECURSOS A FAVOR DE LA POLICÍA NACIONAL CON LA FINALIDAD DE FORTALECER LA SEGURIDAD CIUDADANA"
+      }
+    ]
+  },
   "ley-32724": {
     "proyecto": "14501/2025-CR",
     "acumulados": [],
@@ -47391,5 +47720,100 @@
         "detalle": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO 957, CÓDIGO PROCESAL PENAL, EL DECRETO LEGISLATIVO 1094, CÓDIGO PENAL MILITAR POLICIAL Y ESTABLECE LA JURISDICCIÓN MILITAR - POLICIAL EN EL CASO QUE LOS MIEMBROS DE LAS FUERZAS ARMADAS Y POLICÍA NACIONAL DEL PERÚ SEAN DENUNCIADOS, INVESTIGADOS Y PROCESADOS POR AQUELLOS ACTOS REALIZADOS EN CUMPLIMIENTO DE SUS FUNCIONES DURANTE LA VIGENCIA DE UN RÉGIMEN DE EXCEPCIÓN"
       }
     ]
+  },
+  "ley-32758": {
+    "proyecto": "00535-2026-2031-CD",
+    "acumulados": [
+      "00706-2026-2031-CD",
+      "00816-2026-2031-CD"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2026-12-24",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32758 - LEY QUE MODIFICA LA LEY 32712 —LEY QUE FOMENTA LA COLABORACIÓN ENTRE LOS GOBIERNOS REGIONALES Y LOS GOBIERNOS LOCALES A FAVOR DE LA POLICÍA NACIONAL DEL PERÚ Y LA AUTORIDAD MARÍTIMA NACIONAL CON LA FINALIDAD DE FORTALECER LA SEGURIDAD CIUDADANA— Y EL DECRETO LEGISLATIVO 1267, LEY DE LA POLICÍA NACIONAL DEL PERÚ, PARA PRECISAR EL ÁMBITO DE LA REFERIDA COLABORACIÓN, IMPULSAR LA SUSCRIPCIÓN DE LOS CONVENIOS Y DAR CONTINUIDAD A LAS INVERSIONES EN TRÁMITE",
+        "camara": "S"
+      },
+      {
+        "fecha": "2026-12-14",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 14 - LEY QUE MODIFICA LA LEY 32712 - PROYECTO DE LEY QUE FOMENTA LA COLABORACIÓN ENTRE LOS GOBIERNOS REGIONALES Y LOS GOBIERNOS LOCALES A FAVOR DE LA POLICÍA NACIONAL DEL PERÚ Y LA AUTORIDAD MARÍTIMA NACIONAL, CON LA FINALIDAD DE FORTALECER LA SEGURIDAD CIUDADANA- Y EL DECRETO LEGISLATIVO 1267, LEY DE LA POLICÍA NACIONAL DEL PERÚ, PARA PRECISAR EL ÁMBITO DE LA REFERIDA COLABORACIÓN, IMPULSAR LA SUSCRIPCIÓN DE LOS CONVENIOS Y DAR CONTINUIDAD A LAS INVERSIONES EN TRÁMITE",
+        "camara": "S"
+      },
+      {
+        "fecha": "2026-12-12",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN · 52 votos a favor, 0 en contra y 0 abstenciones",
+        "camara": "S",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE4Mzkx/pdf",
+        "votos": {
+          "favor": 52,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2026-12-10",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES DEL SENADO, EN SESIÓN DEL 10 DE DICIEMBRE DE 2026, ACORDÓ LA EXONERACIÓN DE ENVÍO A COMISIÓN, LA EXONERACIÓN DEL PLAZO DE PUBLICACIÓN EN EL PORTAL DEL SENADO Y LA AMPLIACIÓN DE AGENDA, DE CONFORMIDAD CON LO ESTABLECIDO EN EL ARTÍCULO 116 DEL REGLAMENTO DEL SENADO.",
+        "camara": "S"
+      },
+      {
+        "fecha": "2026-12-10",
+        "estado": "PRESENTADO",
+        "detalle": "PROPUESTA LEGISLATIVA REMITIDA POR LA CÁMARA DE DIPUTADOS - LEY QUE MODIFICA LA LEY 32712 - PROYECTO DE LEY QUE FOMENTA LA COLABORACIÓN ENTRE LOS GOBIERNOS REGIONALES Y LOS GOBIERNOS LOCALES A FAVOR DE LA POLICÍA NACIONAL DEL PERÚ Y LA AUTORIDAD MARÍTIMA NACIONAL, CON LA FINALIDAD DE FORTALECER LA SEGURIDAD CIUDADANA- Y EL DECRETO LEGISLATIVO 1267, LEY DE LA POLICÍA NACIONAL DEL PERÚ, PARA PRECISAR EL ÁMBITO DE LA REFERIDA COLABORACIÓN, IMPULSAR LA SUSCRIPCIÓN DE LOS CONVENIOS Y DAR CONTINUIDAD A LAS INVERSIONES EN TRÁMITE",
+        "camara": "S"
+      },
+      {
+        "fecha": "2026-12-07",
+        "estado": "EXPEDIENTE DE PROPUESTA LEGISLATIVA REMITIDA AL SENADO DE LA REPÚBLICA",
+        "detalle": "EXPEDIENTE REMITIDO POR EL SISTEMA DE TRÁMITE DOCUMENTARIO MEDIANTE RU 85566-CD",
+        "camara": "D"
+      },
+      {
+        "fecha": "2026-12-07",
+        "estado": "PROPUESTA LEGISLATIVA APROBADA",
+        "detalle": "OFICIO 064-2026-2027-ADP-P/CD, SE REMITE, EN TEXTO ADJUNTO, LA PROPUESTA LEGISLATIVA APROBADA EN EL PLENO DE LA CÁMARA DE DIPUTADOS EN SU SESIÓN DEL 3 DE DICIEMBRE DE 2026, POR LA CUAL SE PROPONE MODIFICAR LA LEY 32712 —LEY QUE FOMENTA LA COLABORACIÓN ENTRE LOS GOBIERNOS REGIONALES Y LOS GOBIERNOS LOCALES A FAVOR DE LA POLICÍA NACIONAL DEL PERÚ Y LA AUTORIDAD MARÍTIMA NACIONAL CON LA FINALIDAD DE FORTALECER LA SEGURIDAD CIUDADANA— Y EL DECRETO LEGISLATIVO 1267, LEY DE LA POLICÍA NACIONAL DEL PERÚ, PARA PRECISAR EL ÁMBITO DE LA REFERIDA COLABORACIÓN, IMPULSAR LA SUSCRIPCIÓN DE LOS CONVENIOS Y DAR CONTINUIDAD A LAS INVERSIONES EN TRÁMITE",
+        "camara": "D",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3NTIy/pdf"
+      },
+      {
+        "fecha": "2026-12-03",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - APROBADO · 109 votos a favor, 0 en contra y 0 abstenciones",
+        "camara": "D",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3NDI5/pdf",
+        "votos": {
+          "favor": 109,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2026-12-01",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 1 DE DICIEMBRE DE 2026, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN LA AGENDA DEL PLENO",
+        "camara": "D"
+      },
+      {
+        "fecha": "2026-11-27",
+        "estado": "CON DICTAMEN",
+        "detalle": "Modernización de la Gestión del Estado y Contraloría · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 32712 —LEY QUE FOMENTA LA COLABORACIÓN ENTRE LOS GOBIERNOS REGIONALES Y LOS GOBIERNOS LOCALES A FAVOR DE LA POLICÍA NACIONAL DEL PERÚ Y LA AUTORIDAD MARÍTIMA NACIONAL CON LA FINALIDAD DE FORTALECER LA SEGURIDAD CIUDADANA— Y EL DECRETO LEGISLATIVO 1267, LEY DE LA POLICÍA NACIONAL DEL PERÚ, PARA PRECISAR EL ÁMBITO DE LA REFERIDA COLABORACIÓN, IMPULSAR LA SUSCRIPCIÓN DE LOS CONVENIOS Y DAR CONTINUIDAD A LAS INVERSIONES EN TRÁMITE. (DERIVADO A RELATORIA CON FECHA 27 DE NOVIEMBRE DE 2026 CON RU 77699-CD).",
+        "camara": "D"
+      },
+      {
+        "fecha": "2026-10-09",
+        "estado": "EN COMISIÓN",
+        "detalle": "Modernización de la Gestión del Estado y Contraloría · PROPOSICIÓN LEGISLATIVA QUE MODIFICA LOS ARTÍCULOS 2 Y 3 DE LA LEY N.° 32712 PARA AMPLIAR EL ÁMBITO DE COLABORACIÓN DE LOS GOBIERNOS REGIONALES Y LOCALES EN FAVOR DE LA POLICÍA NACIONAL DEL PERÚ Y LA AUTORIDAD MARÍTIMA NACIONAL; Y GARANTIZAR LA CONTINUIDAD DE LAS INVERSIONES, CONVENIOS Y PROCEDIMIENTOS ADMINISTRATIVOS EN TRÁMITE. · LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 27 DE OCTUBRE DE 2026, ACORDÓ DAR CARÁCTER DE URGENTE",
+        "camara": "D"
+      },
+      {
+        "fecha": "2026-10-06",
+        "estado": "PRESENTADO",
+        "detalle": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LOS ARTÍCULOS 2 Y 3 DE LA LEY N.° 32712 PARA AMPLIAR EL ÁMBITO DE COLABORACIÓN DE LOS GOBIERNOS REGIONALES Y LOCALES EN FAVOR DE LA POLICÍA NACIONAL DEL PERÚ Y LA AUTORIDAD MARÍTIMA NACIONAL; Y GARANTIZAR LA CONTINUIDAD DE LAS INVERSIONES, CONVENIOS Y PROCEDIMIENTOS ADMINISTRATIVOS EN TRÁMITE",
+        "camara": "D"
+      }
+    ],
+    "revision": "00041-2026-2031-S"
   }
 }

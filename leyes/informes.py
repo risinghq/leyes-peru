@@ -255,6 +255,9 @@ def expediente(ley):
         yield f'{ley} · proyecto {registro["proyecto"]} · {expedientes.enlace(ley)}'
         if registro["acumulados"]:
             yield f'Proyectos acumulados · {", ".join(registro["acumulados"])}'
+        if revision := registro.get("revision"):
+            camara = proyectos.CAMARAS[proyectos.camara_de(revision)]
+            yield f"Revisión · {camara} · {revision} · {proyectos.enlace(proyectos.periodo_de(revision), revision)}"
     else:
         yield f"{ley} · sin proyecto identificado"
         yield f'Brecha · {registro["brecha"]["detalle"]}'
@@ -268,6 +271,8 @@ def expediente(ley):
     yield ""
     for paso in registro["seguimientos"]:
         campos = [paso["fecha"], paso["estado"], paso["detalle"]]
+        if "camara" in paso:
+            campos.insert(1, proyectos.CAMARAS[paso["camara"]])
         if "fuente" in paso:
             campos.append(paso["fuente"])
         if hojas.tiene_lista(paso):

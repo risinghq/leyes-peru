@@ -30,8 +30,8 @@ python -m leyes check
 | 3. Four laws, procedure       | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure       | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                      | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
-| 5. National inventory         | Laws verified                                            | 154 of 157     | Open   |
-| 5. National inventory         | Laws with dated text                                     | 154 of 157     | Open   |
+| 5. National inventory         | Laws verified                                            | 156 of 156     | Closed |
+| 5. National inventory         | Laws with dated text                                     | 156 of 156     | Closed |
 | 5. First wave, text           | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text           | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure      | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
@@ -48,7 +48,7 @@ python -m leyes check
 | 5. Third wave, Tributario     | Inventory rows verified                                  | 5 of 5         | Closed |
 | 5. Third wave, Digital        | Inventory rows verified                                  | 5 of 5         | Closed |
 | 5. Third wave, short texts    | Inventory rows verified                                  | 30 of 30       | Closed |
-| 5. Third wave, medium texts   | Inventory rows verified                                  | 27 of 29       | Open   |
+| 5. Third wave, medium texts   | Inventory rows verified                                  | 29 of 29       | Closed |
 
 ## Milestone 1: text of the Constitution
 
@@ -69,8 +69,10 @@ vote sheet of those years was found.
 Votes since 2014 have their names on the signed vote sheet in the file of the
 bill, even when the Diario prints none.
 
-The first reform that passes through the Senate and the Chamber of Deputies
-needs the legal number of each chamber in `leyes/votaciones.py`.
+The legal number of the Senate and of the Chamber of Deputies is in
+`leyes/votaciones.py`, and the steps of an amending law use it. The vote files
+of a reform do not name a chamber yet. The first reform that passes through both
+needs that field.
 
 ## Milestone 3: the four laws
 
@@ -348,7 +350,8 @@ The six indexes:
 
 The denominator is the list of El Peruano in
 [`catalogo/inventario.csv`](../catalogo/inventario.csv), with 157 rows. One row,
-the reader's guide, is not a law. The list does not contain every law in force.
+the reader's guide, is not a law: it stays pending in the inventory and out of
+the count, which leaves 156 laws. The list does not contain every law in force.
 Before this milestone closes, compare it with the index of SPIJ, which was not
 obtained.
 
@@ -662,17 +665,16 @@ buildings, the compensation fund for traffic accidents, and mining rights.
 
 ### Third wave: medium and long texts
 
-Twenty-seven rows are verified, forty-eight texts in total: political
-organizations, the career of prosecutors, the law and the general regulation of
-the public registries, the regulations of the registries of real property,
-vehicles and companies, companies, insolvency, universities, negotiable
-instruments, military service, police discipline, universal health insurance,
-general health, the identity registry, the career of teachers, casinos,
-copyright, the regularization of buildings, conciliation, access to public
-information, urban development and building permits, fishing, the traffic
-regulation, migration, the national pension system and civil aviation. From
-military service on, each row has its regulations too. Two rows are pending: the
-police and public procurement.
+The 29 rows are verified, 52 texts in total: political organizations, the career
+of prosecutors, the law and the general regulation of the public registries, the
+regulations of the registries of real property, vehicles and companies,
+companies, insolvency, universities, negotiable instruments, military service,
+police discipline, universal health insurance, general health, the identity
+registry, the career of teachers, casinos, copyright, the regularization of
+buildings, conciliation, access to public information, urban development and
+building permits, fishing, the traffic regulation, migration, the national
+pension system, civil aviation, the police and public procurement. From military
+service on, each row has its regulations too.
 
 - **Political organizations.** Law 28711 starts on July 28, 2006, the day its
   article 2 names. Two changes of Law 29490 waited for the end of the elections
@@ -715,6 +717,13 @@ police and public procurement.
 - **Civil aviation.** SPIJ cut four provisions of Law 28525, and the archive
   takes them from the gazette. The regulation's technical annexes and the
   resolution printed with it are not in the archive.
+- **Public procurement.** Law 32069 and its regulation start on April 22, 2025.
+  Four final provisions and the amending one start on June 25, 2024. The change
+  of Law 32732 waits for the regulation, so the archive shows it as pending.
+  SPIJ prints it as in force. The annexes of the regulation are not in the
+  archive.
+- **Police.** Law 32758, on article 45, is the first archived law that passed
+  through both chambers. Its record joins the docket of each one.
 - **One date for each act.** SPIJ printed a wrong publication date for Law 27616
   and D. Leg. 1451 in four texts. They are fixed, and the check now stops when
   two texts give one act different dates.

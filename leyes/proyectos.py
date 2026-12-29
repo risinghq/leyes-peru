@@ -14,8 +14,11 @@ IMPRESO = re.compile(r"(\d{5})(?:[/-].*)?")
 # Los índices de 1980 a 1992 numeran por cámara, con copias, prefijos, números de oficio
 # (64/81-CD-SEN) y proyectos sin número (SN).
 DE_INDICE = re.compile(r"(?:SN|[A-Z]+/\d+|\d+(?:-[A-Z])?/\d\d-[A-Za-z.-]+|\d{5}(?:-\d+|[A-Z])?)/(\d{4})-[SD]")
-PORTAL = "https://wb2server.congreso.gob.pe/spley-portal/#/expediente"
+PORTAL = "https://wb2server.congreso.gob.pe/spley-portal/#"
 CAMARAS = {"C": "Congreso", "S": "Senado", "D": "Cámara de Diputados"}
+RUTAS = {"C": "congreso", "S": "senado", "D": "diputados"}
+# Desde 2026 cada cámara numera sus proyectos. Los del Congreso en pleno y los anteriores llevan otros sufijos.
+SUFIJOS = {"S": "S", "CD": "D"}
 
 
 def catalogo():
@@ -82,10 +85,18 @@ def numero_impreso(proyecto):
     return int(IMPRESO.fullmatch(proyecto)[1])
 
 
+def camara_de(proyecto):
+    return SUFIJOS.get(proyecto.rpartition("-")[2], "C")
+
+
+def enlace_del_portal(clave, camara, numero):
+    return f"{PORTAL}/{RUTAS[camara]}/expediente/{clave}/{numero}"
+
+
 def enlace(clave, proyecto):
     if "pagina" in periodo(clave):
         return f"{periodo(clave)['pagina']}{numero_impreso(proyecto):05d}"
-    return f"{PORTAL}/{clave}/{numero(proyecto)}" if clave == "2021" else f"{PORTAL}/search"
+    return enlace_del_portal(clave, camara_de(proyecto), numero(proyecto))
 
 
 def enlace_de_fila(clave, codigo, fila):
@@ -111,11 +122,11 @@ def buscar(consulta="", estado=None, clase=None, clave=None):
 
 
 @cache
-def por_numero(clave):
+def por_numero(clave, camara="C"):
     return {
         numero_impreso(fila["proyecto"]): fila
         for codigo, fila in filas(clave)
-        if codigo == "C" and not de_otro_periodo(fila["proyecto"], clave)
+        if codigo == camara and not de_otro_periodo(fila["proyecto"], clave)
     }
 
 
@@ -152,7 +163,7 @@ def verificar(proyecto):
 
 
 def contrastar(proyecto, clave):
-    fila = por_numero(clave).get(numero(proyecto))
+    fila = por_numero(clave, camara_de(proyecto)).get(numero(proyecto))
     if fila is None:
         raise ValueError(f"proyecto ausente del registro {clave}: {proyecto}")
     impreso = fila["proyecto"]

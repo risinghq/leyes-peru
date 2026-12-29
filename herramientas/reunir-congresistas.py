@@ -27,13 +27,13 @@ def parecido(uno, otro):
 
 def lecturas(directorio):
     """Los nombres de cada página que trae una tabla completa, por período."""
-    fechas = {hojas.documento(paso["fuente"]): paso["fecha"] for _, paso in hojas.pasos_con_recuento()}
+    pasos = {hojas.documento(paso["fuente"]): paso for _, paso in hojas.pasos_con_recuento()}
     for ruta in sorted(directorio.glob("*.tsv")):
-        fecha = fechas.get(ruta.stem.rsplit("-", 1)[0])
+        paso = pasos.get(ruta.stem.rsplit("-", 1)[0])
         with ruta.open(encoding="utf-8", newline="") as flujo:
             nombres = {fila.nombre for fila in lectura_hojas.leer(flujo)}
-        if fecha and len(nombres) >= 110:
-            yield congresistas.periodo_de(fecha), nombres
+        if paso and len(nombres) >= 110:
+            yield congresistas.relacion(paso["fecha"], paso.get("camara")), nombres
 
 
 def reunir(paginas):

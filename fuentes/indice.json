@@ -3901,5 +3901,45 @@
     "publicacion": "2001-12-26",
     "captura": "2026-12-29",
     "sha256": "3b82b1562931e0309417ca0b4d60e2abce7ba23bddd297f14b560e17fa88ede1"
+  },
+  "H1379381": {
+    "archivo": "fuentes/spij/H1379381.txt",
+    "titulo": "Ley General de Contrataciones Públicas",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1379381",
+    "oficial": true,
+    "publicacion": "2024-06-24",
+    "captura": "2026-12-29",
+    "sha256": "216ffcf09fd22d98424bde73f176b3d9efcbe62f84c8d879a26aca07b8dc5b1c"
+  },
+  "H1394934": {
+    "archivo": "fuentes/spij/H1394934.txt",
+    "titulo": "Reglamento de la Ley General de Contrataciones Públicas",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1394934",
+    "oficial": true,
+    "publicacion": "2025-01-22",
+    "captura": "2026-12-29",
+    "sha256": "47090cd900c500eedc5b6226bf7dfb996f950a700c9025e0aa20cb99b3776319"
+  },
+  "elperuano-ds-012-2025-in": {
+    "archivo": "fuentes/elperuano/ds-012-2025-in.txt",
+    "titulo": "Reglamento del Decreto Legislativo 1267, Ley de la Policía Nacional del Perú",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/SE/2454899-1",
+    "oficial": true,
+    "publicacion": "2025-11-05",
+    "captura": "2026-12-29",
+    "sha256": "abdc9e9d827f988f6a7cd0d2f81c2d929535b96e6599d7692437c92afdf5b5aa"
+  },
+  "H1170025": {
+    "archivo": "fuentes/spij/H1170025.txt",
+    "titulo": "Ley de la Policía Nacional del Perú",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1170025",
+    "oficial": true,
+    "publicacion": "2016-12-18",
+    "captura": "2026-12-29",
+    "sha256": "03f146a68491f70879f0c1315c1878fd159c5cce89b67ced158e40aa77afe572"
   }
 }

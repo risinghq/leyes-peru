@@ -122,7 +122,7 @@ def main():
         ruta = opciones.textos / f"{hojas.documento(paso['fuente'])}.txt"
         if hojas.tiene_lista(paso) or not ruta.is_file():
             continue
-        texto, miembros = ordenar(ruta.read_text(encoding="utf-8")), congresistas.miembros(paso["fecha"])
+        texto, miembros = ordenar(ruta.read_text(encoding="utf-8")), congresistas.miembros(paso)
         todas = votaciones(texto, miembros)
         exactas = [(inicio, listas) for inicio, listas in todas if coincide(listas, paso["votos"])]
         print(f"{hojas.clave(paso)} {ley} {paso['votos']}: {len(exactas)} de {len(todas)} votaciones suman el recuento")

@@ -32,7 +32,7 @@ def lecturas(directorios, paso):
         for ruta in sorted(directorio.glob(f'{hojas.documento(paso["fuente"])}-*.tsv')):
             with ruta.open(encoding="utf-8", newline="") as flujo:
                 if filas := lectura_hojas.leer(flujo):
-                    nombres = reconocer([fila.nombre for fila in filas], congresistas.miembros(paso["fecha"]))
+                    nombres = reconocer([fila.nombre for fila in filas], congresistas.miembros(paso))
                     yield ruta, filas, nombres
 
 

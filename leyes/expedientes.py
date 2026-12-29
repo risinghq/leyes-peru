@@ -7,7 +7,6 @@ from leyes import votaciones as recuentos
 from leyes.corpus import exigir_https, leer_json
 
 ARCHIVO = "catalogo/expedientes.json"
-PERIODO = "2021"
 INICIO_DEL_PERIODO = "2021-07-27"
 PUBLICADA = "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO"
 APROBACION = re.compile(r"\bAPROBAD[OA]\b|^EXONERADO DE SEGUNDA VOTACIÓN")
@@ -28,7 +27,7 @@ def enlace(ley):
     if "fuente" in registro:
         return registro["fuente"]
     if "proyecto" in registro:
-        return proyectos.enlace(PERIODO, registro["proyecto"])
+        return proyectos.enlace(proyectos.periodo_de(registro["proyecto"]), registro["proyecto"])
     return None
 
 
@@ -96,7 +95,7 @@ def verificar_votos(ley, paso):
         raise ValueError(f"recuento en un paso que no es una aprobación en {ley}, {paso['fecha']}: {paso['estado']}")
     if "favor" not in votos or ajenos or any(type(total) is not int or total < 0 for total in votos.values()):
         raise ValueError(f"recuento mal formado en {ley}, {paso['fecha']}: {votos}")
-    if sum(votos.values()) > recuentos.numero_legal(ley, paso["fecha"]):
+    if sum(votos.values()) > recuentos.numero_legal(ley, paso["fecha"], paso.get("camara")):
         raise ValueError(f"recuento mayor que el número legal de miembros en {ley}, {paso['fecha']}: {votos}")
     if votos["favor"] <= votos.get("contra", 0):
         raise ValueError(f"recuento contrario a la aprobación en {ley}, {paso['fecha']}: {votos}")
@@ -136,7 +135,10 @@ def verificar_pasos(ley, registro, publicacion):
 
 
 def numeros(registro):
-    return (registro["proyecto"], *registro["acumulados"]) if "proyecto" in registro else ()
+    if "proyecto" not in registro:
+        return ()
+    revision = [registro["revision"]] if "revision" in registro else []
+    return (registro["proyecto"], *registro["acumulados"], *revision)
 
 
 def revisar(registros):

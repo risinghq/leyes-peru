@@ -346,19 +346,50 @@ class IngestaTest(ConDirectorio):
 
 
 class ExpedientesTest(ConCopia):
-    def importar(self, proyecto, *pasos):
-        """Importa un expediente del portal. Cada paso es (fecha, estado, detalle, archivos)."""
+    def capturar(self, proyecto, pasos, camara="C", revisa=None):
+        """Guarda un expediente del portal. Cada paso es (fecha, estado, detalle, archivos)."""
         campos = ("fecha", "desEstado", "detalle", "archivos")
-        seguimientos = [{"desComisiones": None} | dict(zip(campos, paso)) for paso in pasos]
-        datos = {"general": {"proyectoLey": proyecto}, "acumulados": None, "seguimientos": seguimientos}
-        capturas = self.directorio / "capturas"
-        capturas.mkdir()
-        (capturas / "expediente.json").write_text(json.dumps(datos), encoding="utf-8")
+        comunes = {"desComisiones": None, "codTipoParl": camara}
+        general = {"proyectoLey": proyecto}
+        if revisa:
+            general |= {"remitidaSentido": "POR", "remitidaProyectoLey": revisa}
+        datos = {
+            "general": general,
+            "acumulados": None,
+            "seguimientos": [comunes | dict(zip(campos, paso)) for paso in pasos],
+        }
 
+        capturas = self.directorio / "capturas"
+        capturas.mkdir(exist_ok=True)
+        (capturas / f'{proyecto.replace("/", "-")}.json').write_text(json.dumps(datos), encoding="utf-8")
+        return capturas
+
+    def importar(self, proyecto, *pasos):
+        capturas = self.capturar(proyecto, pasos)
         resultado = ejecutar(self.copia, "herramientas/importar-expedientes.py", str(capturas))
 
         self.assertEqual(resultado.returncode, 0, resultado.stderr)
         return self.leer("catalogo/expedientes.json")
+
+    def test_importar_reune_los_expedientes_de_las_dos_camaras(self):
+        publicada = ("2026-12-24T09:00:00.000-05:00", "Publicada en el Diario Oficial El Peruano", "LEY N° 32758", None)
+        aprobada = ("2026-12-03T15:46:00.000-05:00", "Aprobado", "ASISTENCIA Y VOTACIÓN", None)
+        importador = "herramientas/importar-expedientes.py"
+
+        capturas = self.capturar("00041-2026-2031-S", [publicada], camara="S", revisa="00535-2026-2031-CD")
+        sin_origen = ejecutar(self.copia, importador, str(capturas))
+        self.capturar("00535-2026-2031-CD", [aprobada], camara="D")
+        completa = ejecutar(self.copia, importador, str(capturas))
+        registro = self.leer("catalogo/expedientes.json")["ley-32758"]
+
+        self.assertEqual(sin_origen.returncode, 1)
+        self.assertIn("falta capturar 00535-2026-2031-CD", sin_origen.stderr)
+        self.assertEqual(completa.returncode, 0, completa.stderr)
+        self.assertEqual((registro["proyecto"], registro["revision"]), ("00535-2026-2031-CD", "00041-2026-2031-S"))
+        self.assertEqual(
+            [(paso["fecha"], paso["camara"]) for paso in registro["seguimientos"]],
+            [("2026-12-24", "S"), ("2026-12-03", "D")],
+        )
 
     def test_importar_un_acumulado_conserva_el_expediente_registrado(self):
         anteriores = self.leer("catalogo/expedientes.json")
@@ -610,6 +641,17 @@ class CodigosTest(unittest.TestCase):
 
         self.assertNotIn(numeral, consulta(*tacha, "2025-07-31").stdout)
         self.assertIn(numeral, consulta(*tacha, "2025-08-01").stdout)
+
+    def test_un_numeral_con_letra_y_parentesis_no_cierra_el_que_lo_precede(self):
+        funciones = ("ver", "2", "--norma", "pe-ley-policia-nacional-dleg-1267", "--fecha")
+        anterior, agregado = "\n7) Prevenir, combatir, investigar", "\n7-A) Prevenir e investigar"
+
+        antes, despues = consulta(*funciones, "2018-09-16").stdout, consulta(*funciones, "2018-09-17").stdout
+
+        self.assertIn(anterior, antes)
+        self.assertNotIn(agregado, antes)
+        self.assertIn(anterior, despues)
+        self.assertIn(agregado, despues)
 
     def test_una_resolucion_del_superintendente_de_registros_deroga_el_articulo(self):
         vehicular = "pe-reglamento-registro-propiedad-vehicular-res-039-2013-sunarp"

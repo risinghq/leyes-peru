@@ -66,7 +66,7 @@ def revisar_lista(ley, paso):
     cuentas = Counter(voto for _, voto in filas)
     if "sin_lista" in paso:
         raise ValueError(f"lista de un recuento que se declara sin lista en {ley}, {paso['fecha']}: {ruta(paso).name}")
-    if ajenos := set(nombres) - congresistas.miembros(paso["fecha"]).keys():
+    if ajenos := set(nombres) - congresistas.miembros(paso).keys():
         raise ValueError(f"nombres fuera de la relación de congresistas en {ruta(paso).name}: {sorted(ajenos)}")
     if len(set(nombres)) != len(nombres):
         raise ValueError(f"nombres duplicados: {ruta(paso).name}")
