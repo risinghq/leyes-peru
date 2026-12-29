@@ -28,6 +28,7 @@ def del_texto():
     yield f"Constitución reproducida desde la captura. Unidades: {unidades}. Versiones: {versiones}."
     for clave in normas.codigos():
         yield f"{clave} reproducida desde la captura. Artículos: {normas.revisar_codigo(clave)}."
+    yield f"Actos con una sola fecha de publicación en todos los textos: {len(expedientes.publicaciones_de_actos())}."
 
 
 def del_cotejo():

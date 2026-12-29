@@ -3968,6 +3968,262 @@
       },
       "sha256": "f85d915c0b3f1939fb2f6b2ee1c9253fef2cd1cc6cfb24e73d01134836ffc77c",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 35. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-general-salud-ley-26842",
+      "title": "Ley General de Salud",
+      "instrument": "Ley N.° 26842",
+      "location": "ediciones/fundacionales/pe-ley-general-salud-ley-26842.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=30001",
+        "format": "application/pdf",
+        "cover_date": "2026-05-16",
+        "text_cutoff_date": "2026-05-16",
+        "pdf_sha256": "b0a6490a68c019073fa1aeb64036e1b76cfd84658cd271f57c4c66821f0c10a5"
+      },
+      "sha256": "ae9e5d284975fb742d57f1c8d992aab46fb90e69ddc0eaa0a0790e2849e94a92",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 15. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-estupefacientes-psicotropicos-ds-023-2001-sa",
+      "title": "Reglamento de Estupefacientes, Psicotrópicos y Otras Sustancias Sujetas a Fiscalización Sanitaria",
+      "instrument": "Decreto Supremo N.° 023-2001-SA",
+      "location": "ediciones/fundacionales/pe-reglamento-estupefacientes-psicotropicos-ds-023-2001-sa.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=30001",
+        "format": "application/pdf",
+        "cover_date": "2026-05-16",
+        "text_cutoff_date": "2026-05-16",
+        "pdf_sha256": "b0a6490a68c019073fa1aeb64036e1b76cfd84658cd271f57c4c66821f0c10a5"
+      },
+      "sha256": "6df90f8e97e276537d1c37113f59955e999f4797e10ff2cdbf576b6c94e6ac87",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 16 27. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-establecimientos-salud-ds-013-2006-sa",
+      "title": "Reglamento de Establecimientos de Salud y Servicios Médicos de Apoyo",
+      "instrument": "Decreto Supremo N.° 013-2006-SA",
+      "location": "ediciones/fundacionales/pe-reglamento-establecimientos-salud-ds-013-2006-sa.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=30001",
+        "format": "application/pdf",
+        "cover_date": "2026-05-16",
+        "text_cutoff_date": "2026-05-16",
+        "pdf_sha256": "b0a6490a68c019073fa1aeb64036e1b76cfd84658cd271f57c4c66821f0c10a5"
+      },
+      "sha256": "525306d87e9303f35edb9521819f0bdc58c861da10f8f6c3c04fa3307d7bc568",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 31 47. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-articulo-50-ley-general-salud-ds-001-2009-sa",
+      "title": "Reglamento del artículo 50 de la Ley General de Salud",
+      "instrument": "Decreto Supremo N.° 001-2009-SA",
+      "location": "ediciones/fundacionales/pe-reglamento-articulo-50-ley-general-salud-ds-001-2009-sa.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=30001",
+        "format": "application/pdf",
+        "cover_date": "2026-05-16",
+        "text_cutoff_date": "2026-05-16",
+        "pdf_sha256": "b0a6490a68c019073fa1aeb64036e1b76cfd84658cd271f57c4c66821f0c10a5"
+      },
+      "sha256": "3751252f7acc9c24d738921934b970c3b4f08e0c05e54706ff61afcd7805b384",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 48 49. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-organica-reniec-ley-26497",
+      "title": "Ley Orgánica del Registro Nacional de Identificación y Estado Civil",
+      "instrument": "Ley N.° 26497",
+      "location": "ediciones/fundacionales/pe-ley-organica-reniec-ley-26497.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=30002",
+        "format": "application/pdf",
+        "cover_date": "2025-03-20",
+        "text_cutoff_date": "2025-03-20",
+        "pdf_sha256": "b7c38b27f5c112d2c9d6d86e17cd65aa11d598157aa9cec60b620c5b4c52a6c5"
+      },
+      "sha256": "f46de72658a707e9415485a9d9c699b8fba2306fec5ab89141d9dde83e41aef9",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 10. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-inscripciones-reniec-ds-015-98-pcm",
+      "title": "Reglamento de Inscripciones del Registro Nacional de Identificación y Estado Civil",
+      "instrument": "Decreto Supremo N.° 015-98-PCM",
+      "location": "ediciones/fundacionales/pe-reglamento-inscripciones-reniec-ds-015-98-pcm.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=30002",
+        "format": "application/pdf",
+        "cover_date": "2025-03-20",
+        "text_cutoff_date": "2025-03-20",
+        "pdf_sha256": "b7c38b27f5c112d2c9d6d86e17cd65aa11d598157aa9cec60b620c5b4c52a6c5"
+      },
+      "sha256": "b5938196a122b70280c698c0cc39f9eb22cdab68bfb9ba42ad2cd4037c6fb47a",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 13 25. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-reforma-magisterial-ley-29944",
+      "title": "Ley de Reforma Magisterial",
+      "instrument": "Ley N.° 29944",
+      "location": "ediciones/fundacionales/pe-ley-reforma-magisterial-ley-29944.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=50001",
+        "format": "application/pdf",
+        "cover_date": "2026-05-30",
+        "text_cutoff_date": "2026-05-30",
+        "pdf_sha256": "e6fcda6b1618d5457540a0b70f6b25f6497bb9d63cb8708d2e166295db9ed170"
+      },
+      "sha256": "aa430a59b401e05358839f812a89f17363778d0ff64ecfcc1c0916d3fe1c0972",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 19. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-ley-reforma-magisterial-ds-004-2013-ed",
+      "title": "Reglamento de la Ley de Reforma Magisterial",
+      "instrument": "Decreto Supremo N.° 004-2013-ED",
+      "location": "ediciones/fundacionales/pe-reglamento-ley-reforma-magisterial-ds-004-2013-ed.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=50001",
+        "format": "application/pdf",
+        "cover_date": "2026-05-30",
+        "text_cutoff_date": "2026-05-30",
+        "pdf_sha256": "e6fcda6b1618d5457540a0b70f6b25f6497bb9d63cb8708d2e166295db9ed170"
+      },
+      "sha256": "58cfa1c9e78bb4d121ec30f27757d8652e0d225b66dc598fe04056be9f693505",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 20 70. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-casinos-tragamonedas-ley-27153",
+      "title": "Ley que regula la explotación de los juegos de casino y máquinas tragamonedas",
+      "instrument": "Ley N.° 27153",
+      "location": "ediciones/fundacionales/pe-ley-casinos-tragamonedas-ley-27153.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120028",
+        "format": "application/pdf",
+        "cover_date": "2020-05-03",
+        "text_cutoff_date": "2020-05-03",
+        "pdf_sha256": "8ea674861651b3eb94a6a14c40f04230c8463dbb6a7aba8ed498a55b2cbdab78"
+      },
+      "sha256": "8a99585b75697a717025509e409224bde0e4157f4bed2ec332d4d249aa1d2d21",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 14. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-casinos-tragamonedas-ds-009-2002-mincetur",
+      "title": "Reglamento para la explotación de juegos de casino y máquinas tragamonedas",
+      "instrument": "Decreto Supremo N.° 009-2002-MINCETUR",
+      "location": "ediciones/fundacionales/pe-reglamento-casinos-tragamonedas-ds-009-2002-mincetur.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120028",
+        "format": "application/pdf",
+        "cover_date": "2020-05-03",
+        "text_cutoff_date": "2020-05-03",
+        "pdf_sha256": "8ea674861651b3eb94a6a14c40f04230c8463dbb6a7aba8ed498a55b2cbdab78"
+      },
+      "sha256": "5c4a5a3e36a0598ab5a48818278d25ce21ad8d8ec0b8ed1f95a44846466c0da9",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 15 38. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-derecho-autor-dleg-822",
+      "title": "Ley sobre el Derecho de Autor",
+      "instrument": "Decreto Legislativo N.° 822",
+      "location": "ediciones/fundacionales/pe-ley-derecho-autor-dleg-822.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120026",
+        "format": "application/pdf",
+        "cover_date": "2026-02-07",
+        "text_cutoff_date": "2026-02-07",
+        "pdf_sha256": "3aaf5a3a3b81bb971a3dbce617ff1f7654e7b48471fa84892f2ce4a8c99323cd"
+      },
+      "sha256": "0b8abb32a1bbe20e3306ce7cec75889f2fc176e260930870f9fc26019bd89230",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 41. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-registro-derecho-autor-ds-053-2017-pcm",
+      "title": "Reglamento del Registro Nacional del Derecho de Autor y Derechos Conexos",
+      "instrument": "Decreto Supremo N.° 053-2017-PCM",
+      "location": "ediciones/fundacionales/pe-reglamento-registro-derecho-autor-ds-053-2017-pcm.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120026",
+        "format": "application/pdf",
+        "cover_date": "2026-02-07",
+        "text_cutoff_date": "2026-02-07",
+        "pdf_sha256": "3aaf5a3a3b81bb971a3dbce617ff1f7654e7b48471fa84892f2ce4a8c99323cd"
+      },
+      "sha256": "3353eae0439fae687cca51185099d63b50553ab2e1ccfa9a3d186a7c003ee59e",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 43 54. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-artista-interprete-ley-28131",
+      "title": "Ley del Artista Intérprete y Ejecutante",
+      "instrument": "Ley N.° 28131",
+      "location": "ediciones/fundacionales/pe-ley-artista-interprete-ley-28131.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120026",
+        "format": "application/pdf",
+        "cover_date": "2026-02-07",
+        "text_cutoff_date": "2026-02-07",
+        "pdf_sha256": "3aaf5a3a3b81bb971a3dbce617ff1f7654e7b48471fa84892f2ce4a8c99323cd"
+      },
+      "sha256": "7d3ecb2535447ca0beb1a7e2f9f5fd49ed60c014ec805ab5c9a1061122128e39",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 57 64. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-ley-artista-ds-058-2004-pcm",
+      "title": "Reglamento de la Ley del Artista Intérprete y Ejecutante",
+      "instrument": "Decreto Supremo N.° 058-2004-PCM",
+      "location": "ediciones/fundacionales/pe-reglamento-ley-artista-ds-058-2004-pcm.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120026",
+        "format": "application/pdf",
+        "cover_date": "2026-02-07",
+        "text_cutoff_date": "2026-02-07",
+        "pdf_sha256": "3aaf5a3a3b81bb971a3dbce617ff1f7654e7b48471fa84892f2ce4a8c99323cd"
+      },
+      "sha256": "9aeebf82b1cb69d957f3bea23cdb919483d3305970573e5408fe2c1f05a00a22",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 66 72. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-regularizacion-edificaciones-ley-27157",
+      "title": "Ley de Regularización de Edificaciones, del Procedimiento para la Declaratoria de Fábrica y del Régimen de Unidades Inmobiliarias de Propiedad Exclusiva y de Propiedad Común",
+      "instrument": "Ley N.° 27157",
+      "location": "ediciones/fundacionales/pe-ley-regularizacion-edificaciones-ley-27157.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=54",
+        "format": "application/pdf",
+        "cover_date": "2023-12-17",
+        "text_cutoff_date": "2023-12-17",
+        "pdf_sha256": "9ad58b16475a23d3ef309494c9e4373f69f67bf8b5c517c388f7d3861abe8f48"
+      },
+      "sha256": "f737b0c7adaab09e3c92a02ce128dd51e62bd5cc0c5ee76d0c6ef00efa3f5301",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 7 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-ley-27157-tuo-ds-035-2006-vivienda",
+      "title": "Texto Único Ordenado del Reglamento de la Ley de Regularización de Edificaciones y del Régimen de Propiedad Exclusiva y Común",
+      "instrument": "Decreto Supremo N.° 035-2006-VIVIENDA",
+      "location": "ediciones/fundacionales/pe-reglamento-ley-27157-tuo-ds-035-2006-vivienda.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=54",
+        "format": "application/pdf",
+        "cover_date": "2023-12-17",
+        "text_cutoff_date": "2023-12-17",
+        "pdf_sha256": "9ad58b16475a23d3ef309494c9e4373f69f67bf8b5c517c388f7d3861abe8f48"
+      },
+      "sha256": "6f768fc78be3ee3e2f3f41493eb0bc8adf3b37d683d61a2aa6dbbb8f069f2ef0",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 8 81 --sin-pie. Retains amendment notes."
     }
   ]
 }

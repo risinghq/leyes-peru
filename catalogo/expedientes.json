@@ -1552,6 +1552,30 @@
       }
     ]
   },
+  "ley-26745": {
+    "proyecto": "02331/1996-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/02331",
+    "seguimientos": [
+      {
+        "fecha": "1997-01-06",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 92 votos a favor, ninguno en contra y 1 abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/3146DB93B7C1377C052578160059BD3C/$FILE/PLO-1996-25A.pdf#page=6",
+        "votos": {
+          "favor": 92,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "1997-01-19",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 26745",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/20579cb40e10bad4052581f30053f875/$FILE/26745.pdf"
+      }
+    ]
+  },
   "ley-26758": {
     "proyecto": "00187/1995-CR",
     "acumulados": [
@@ -2994,6 +3018,57 @@
       }
     ]
   },
+  "ley-27178": {
+    "proyecto": "03929/1998-CR",
+    "acumulados": [
+      "03965/1998-CR",
+      "04175/1998-CR",
+      "04177/1998-CR",
+      "04528/1998-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03929",
+    "seguimientos": [
+      {
+        "fecha": "1999-06-10",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 88 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/7c21fd947fb07d7205257e9f004bf378/$FILE/AV0392919990610---.pdf#page=2",
+        "votos": {
+          "favor": 88,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "1999-07-15",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 73 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/a295a51734001f1c05257e9f004834fd/$FILE/AV0392919990715.-.pdf#page=2",
+        "votos": {
+          "favor": 73,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "1999-09-09",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 96 votos a favor, ninguno en contra y 1 abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/2eb93aa505c1e8d705257e9e006c5752/$FILE/AV0392919990909-.-.pdf#page=2",
+        "votos": {
+          "favor": 96,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "1999-09-29",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27178",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/8235d703ae5a937905257e9e006adceb/$FILE/L27178.pdf"
+      }
+    ]
+  },
   "ley-27184": {
     "proyecto": "04607/1998-CR",
     "acumulados": [],
@@ -3170,6 +3245,30 @@
       }
     ]
   },
+  "ley-27222": {
+    "proyecto": "05427/1999-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/05427",
+    "seguimientos": [
+      {
+        "fecha": "1999-12-10",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 78 votos a favor, ninguno en contra y 5 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/e01da116b972e1c705257e97004ee012/$FILE/AV05427991210.PDF",
+        "votos": {
+          "favor": 78,
+          "contra": 0,
+          "abstencion": 5
+        }
+      },
+      {
+        "fecha": "1999-12-14",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27222",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/133e9927fb7de4e605257e97004f28fe/$FILE/27222-LEY.PDF"
+      }
+    ]
+  },
   "ley-27225": {
     "proyecto": "05509/1999-PE",
     "acumulados": [],
@@ -3287,6 +3386,32 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 27231",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/68ff8a71fc7c070305257e5f00686313/$FILE/L27231.pdf"
+      }
+    ]
+  },
+  "ley-27232": {
+    "proyecto": "05383/1999-CR",
+    "acumulados": [
+      "05399/1999-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/05383",
+    "seguimientos": [
+      {
+        "fecha": "1999-12-03",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 52 votos a favor, 4 en contra y 6 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/94da8918f55c955e05257e5f006cc97e/$FILE/AV0538319991203.PDF#page=2",
+        "votos": {
+          "favor": 52,
+          "contra": 4,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "1999-12-18",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27232",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/8aa160ee8d2f0b7305257e5f006d0db2/$FILE/L2723219991218.PDF"
       }
     ]
   },
@@ -3637,6 +3762,33 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 27331",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/7cee08f5368eb1f405257eb50067a33b/$FILE/27331LEY.PDF"
+      }
+    ]
+  },
+  "ley-27333": {
+    "proyecto": "05322/1999-CR",
+    "acumulados": [
+      "05347/1999-CR",
+      "05355/1999-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/05322",
+    "seguimientos": [
+      {
+        "fecha": "2000-07-13",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 64 votos a favor, 1 en contra y 8 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/88b59bd40a69ad6405257eb6006568cf/$FILE/AV05322000713.PDF#page=2",
+        "votos": {
+          "favor": 64,
+          "contra": 1,
+          "abstencion": 8
+        }
+      },
+      {
+        "fecha": "2000-07-30",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27333",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/b067c96d43ff8d4605257eb600663842/$FILE/27333LEY.PDF"
       }
     ]
   },
@@ -4550,6 +4702,41 @@
       }
     ]
   },
+  "ley-27604": {
+    "proyecto": "00039/2001-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00039",
+    "seguimientos": [
+      {
+        "fecha": "2001-10-04",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 66 votos a favor, ninguno en contra y 1 abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/33947fef01e0d34c052575c10061e911/$FILE/AV00039041001.pdf#page=2",
+        "votos": {
+          "favor": 66,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2001-12-18",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó la insistencia por 62 votos a favor, ninguno en contra y 1 abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/49fc6afaeecba454052575c100624624/$FILE/AV00039181201.pdf#page=2",
+        "votos": {
+          "favor": 62,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2001-12-22",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27604",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/1313ae8f3560590c052574ab005bf85d/$FILE/L27604.pdf"
+      }
+    ]
+  },
   "ley-27606": {
     "proyecto": "00379/2001-CR",
     "acumulados": [],
@@ -4597,6 +4784,45 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 27610",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/ce717919ae5d5acf052574ab005c4f2e/$FILE/L27610.pdf"
+      }
+    ]
+  },
+  "ley-27616": {
+    "proyecto": "00024/2001-CR",
+    "acumulados": [
+      "00343/2001-CR",
+      "00344/2001-CR",
+      "00571/2001-CR",
+      "00675/2001-CR",
+      "00771/2001-CR",
+      "00774/2001-CR",
+      "00892/2001-GL",
+      "00893/2001-GL",
+      "00929/2001-CR",
+      "00934/2001-GL",
+      "01048/2001-CR",
+      "01049/2001-CR",
+      "01074/2001-GL",
+      "01096/2001-CR",
+      "01119/2001-CR",
+      "01130/2001-GL",
+      "01131/2001-GL",
+      "01138/2001-CR",
+      "01181/2001-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00024",
+    "seguimientos": [
+      {
+        "fecha": "2001-12-27",
+        "estado": "APROBADO",
+        "detalle": "La Comisión Permanente aprobó el texto por 19 votos a favor, salvo las partes que votó por separado. La transcripción no dice cuántos votaron en contra ni cuántos se abstuvieron.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/74e69f2f410dc5e305257479005f1fbb/$FILE/TSCP01-H271201.pdf#page=191"
+      },
+      {
+        "fecha": "2001-12-29",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27616",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/b4ddace4c3425c3a052574ab005cd275/$FILE/L27616.pdf"
       }
     ]
   },
@@ -5320,6 +5546,64 @@
       }
     ]
   },
+  "ley-27796": {
+    "proyecto": "00380/2001-CR",
+    "acumulados": [
+      "00381/2001-CR",
+      "00605/2001-CR",
+      "00621/2001-CR",
+      "00798/2001-GL",
+      "00835/2001-CR",
+      "00924/2001-PE",
+      "01017/2001-PE",
+      "01069/2001-CR",
+      "01070/2001-CR",
+      "01170/2001-CR",
+      "01580/2001-GL",
+      "01760/2001-CR",
+      "01859/2001-GL",
+      "02247/2001-GL",
+      "02432/2001-GL"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00380",
+    "seguimientos": [
+      {
+        "fecha": "2002-04-24",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 35 votos a favor, 33 en contra y 16 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/10ef609983e7c1ac05257590006a95b6/$FILE/AV00380240402.pdf#page=2",
+        "votos": {
+          "favor": 35,
+          "contra": 33,
+          "abstencion": 16
+        }
+      },
+      {
+        "fecha": "2002-07-16",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el texto por 19 votos a favor, 1 en contra y 1 abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/d7e3a5dd31615cfa052575900079395a/$FILE/DV00380160702.pdf",
+        "votos": {
+          "favor": 19,
+          "contra": 1,
+          "abstencion": 1
+        },
+        "sin_lista": "La hoja de la Comisión Permanente solo lleva el total, escrito a mano."
+      },
+      {
+        "fecha": "2002-07-17",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "La ficha de seguimiento del Proyecto 00380/2001-CR imprime «Dispensado 2da Votación - Ac.Junta de Portavoces».",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/AA4830636175535205256D24007A85C0"
+      },
+      {
+        "fecha": "2002-07-26",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27796",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/42382a54ad2fa011052574ac00556155/$FILE/L%2027796.pdf"
+      }
+    ]
+  },
   "ley-27809": {
     "proyecto": "00141/2001-CR",
     "acumulados": [
@@ -5463,6 +5747,70 @@
       }
     ]
   },
+  "ley-27853": {
+    "proyecto": "02553/2001-CR",
+    "acumulados": [
+      "02404/2001-CR",
+      "02729/2001-CR",
+      "03119/2001-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/02553",
+    "seguimientos": [
+      {
+        "fecha": "2002-07-18",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el texto por 16 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/be5dd6669243627b0525751b006c20f1/$FILE/DV02553180702.pdf",
+        "votos": {
+          "favor": 16,
+          "contra": 0,
+          "abstencion": 0
+        },
+        "sin_lista": "La hoja de la Comisión Permanente solo da el total."
+      },
+      {
+        "fecha": "2002-09-26",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 50 votos a favor, 1 en contra y 10 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/95347c58fb45650b0525751c00543799/$FILE/AV02553260902...pdf#page=2",
+        "votos": {
+          "favor": 50,
+          "contra": 1,
+          "abstencion": 10
+        }
+      },
+      {
+        "fecha": "2002-10-23",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27853",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/f02dfe6596c14c6d052574ac005d559a/$FILE/L%2027853.pdf"
+      }
+    ]
+  },
+  "ley-27861": {
+    "proyecto": "02542/2001-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/02542",
+    "seguimientos": [
+      {
+        "fecha": "2002-10-23",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto por 81 votos a favor, ninguno en contra y 6 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/f9ef96fc830697d805257521005e08c9/$FILE/AV02542231002.pdf#page=2",
+        "votos": {
+          "favor": 81,
+          "contra": 0,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2002-11-12",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27861",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/e767de92252b8a5a052574ac005e1a85/$FILE/L27861.pdf"
+      }
+    ]
+  },
   "ley-27865": {
     "proyecto": "03986/2002-CR",
     "acumulados": [],
@@ -5587,6 +5935,40 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 27902",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/3b53223ae9206581052574ac0063bb6e/$FILE/L27902.pdf"
+      }
+    ]
+  },
+  "ley-27932": {
+    "proyecto": "03999/2002-CR",
+    "acumulados": [
+      "04004/2002-CR",
+      "04026/2002-CR",
+      "04036/2002-CR",
+      "04060/2002-CR",
+      "04065/2002-CR",
+      "04077/2002-CR",
+      "04089/2002-CR",
+      "04100/2002-CR",
+      "04103/2002-CR",
+      "04144/2002-CR",
+      "04152/2002-CR",
+      "04156/2002-CR",
+      "04182/2002-CR",
+      "04278/2002-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/03999",
+    "seguimientos": [
+      {
+        "fecha": "2003-01-17",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el texto por unanimidad. La transcripción no da el recuento.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/f2a5fd53da0bc323052574830058c4a6/$FILE/TSCP17170103.pdf#page=58"
+      },
+      {
+        "fecha": "2003-02-11",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27932",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/a841d0f4c39c2912052574ac006704b7/$FILE/L27932.pdf"
       }
     ]
   },
@@ -6565,6 +6947,39 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 28306",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/6d97fa6d2a77f786052574a20060ca71/$FILE/28306.pdf"
+      }
+    ]
+  },
+  "ley-28316": {
+    "proyecto": "09083/2003-CR",
+    "acumulados": [
+      "09698/2003-CR",
+      "10437/2003-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/09083",
+    "seguimientos": [
+      {
+        "fecha": "2004-07-01",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto por 92 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/bb0d91f95ec2dd66052574ad007761d9/$FILE/AV09083010704.pdf#page=2",
+        "votos": {
+          "favor": 92,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2004-07-08",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "La ficha de seguimiento del Proyecto 09083/2003-CR imprime «Dispensado 2da Votación - Ac. Junta Portavoces 97-2003-2004».",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/7EDBDE53B8FE648605256DE4007723A2"
+      },
+      {
+        "fecha": "2004-08-05",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28316",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/51db92aa0a389400052574a200618ce9/$FILE/L28316.pdf"
       }
     ]
   },
@@ -7693,6 +8108,30 @@
       }
     ]
   },
+  "ley-28571": {
+    "proyecto": "06625/2002-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/06625",
+    "seguimientos": [
+      {
+        "fecha": "2005-06-09",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 55 votos a favor, ninguno en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/429b4594e576e67e05257472005395c9/$FILE/AV06625090605.pdf#page=2",
+        "votos": {
+          "favor": 55,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2005-07-06",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28571",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/1c122d48f8ee7e17052574720053b558/$FILE/28571.pdf"
+      }
+    ]
+  },
   "ley-28577": {
     "proyecto": "13223/2004-CR",
     "acumulados": [
@@ -8629,6 +9068,39 @@
       }
     ]
   },
+  "ley-28733": {
+    "proyecto": "12094/2004-CR",
+    "acumulados": [
+      "12179/2004-CR",
+      "13762/2005-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/12094",
+    "seguimientos": [
+      {
+        "fecha": "2006-04-19",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto por 71 votos a favor, ninguno en contra y 3 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/17b22eee24cc0d3e0525744300685416/$FILE/AV12094190406.pdf#page=2",
+        "votos": {
+          "favor": 71,
+          "contra": 0,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2006-04-20",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "La ficha de seguimiento del Proyecto 12094/2004-CR imprime «Dispensado 2da Votación - Ac. JUNTA PORTAVOCES».",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/9813E2412B6E7F8905256F5F007A1D39"
+      },
+      {
+        "fecha": "2006-05-13",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28733",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/8ff82213b3a9fbe805257a390060e083/$FILE/28733.pdf"
+      }
+    ]
+  },
   "ley-28755": {
     "proyecto": "04622/2002-PE",
     "acumulados": [
@@ -9028,6 +9500,57 @@
       }
     ]
   },
+  "ley-28859": {
+    "proyecto": "02817/2001-PE",
+    "acumulados": [
+      "01849/2001-CR",
+      "01986/2001-CR",
+      "11248/2004-CR",
+      "11507/2004-CR",
+      "12538/2004-CR",
+      "12795/2004-CR",
+      "12920/2004-CR",
+      "13492/2005-CR",
+      "13575/2005-CR",
+      "13815/2005-CR",
+      "13841/2005-CR",
+      "13932/2005-CR",
+      "13961/2005-CR",
+      "13971/2005-CR",
+      "14771/2005-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/02817",
+    "seguimientos": [
+      {
+        "fecha": "2005-11-10",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el título II (artículos 2 y 39) del texto, tras rectificar la votación, por 67 votos a favor, 3 en contra y 14 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/28c30a1fdc203e73052584ee006a5855/$FILE/AVR0281720051110.pdf#page=2",
+        "votos": {
+          "favor": 67,
+          "contra": 3,
+          "abstencion": 14
+        }
+      },
+      {
+        "fecha": "2006-07-06",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 53 votos a favor, 3 en contra y 14 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/8366144d82a0356e0525742e00665a73/$FILE/AV02817060706.pdf#page=2",
+        "votos": {
+          "favor": 53,
+          "contra": 3,
+          "abstencion": 14
+        }
+      },
+      {
+        "fecha": "2006-08-03",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28859",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/3d1b68a4a6d9068105257a3a006ecd4b/$FILE/28859.pdf"
+      }
+    ]
+  },
   "ley-28867": {
     "proyecto": "01866/2001-CR",
     "acumulados": [
@@ -9237,6 +9760,47 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 28926",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/28926-LEY.pdf"
+      }
+    ]
+  },
+  "ley-28945": {
+    "proyecto": "00030/2006-CR",
+    "acumulados": [
+      "00096/2006-CR",
+      "00163/2006-CR",
+      "00339/2006-CR",
+      "00357/2006-CR",
+      "00377/2006-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00030",
+    "seguimientos": [
+      {
+        "fecha": "2006-12-20",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 53 votos a favor, 19 en contra y 6 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/a5328ae72980840d05257250005f5244/$FILE/AV00030201206.pdf#page=2",
+        "votos": {
+          "favor": 53,
+          "contra": 19,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2006-12-20",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 54 votos a favor, 27 en contra y 4 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/2c4586014ca2104e052572db00552fcc/$FILE/AVSV00030201206.pdf#page=2",
+        "votos": {
+          "favor": 54,
+          "contra": 27,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2006-12-24",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28945",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/28945-LEY.pdf"
       }
     ]
   },
@@ -9699,6 +10263,41 @@
       }
     ]
   },
+  "ley-29090": {
+    "proyecto": "00583/2006-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00583",
+    "seguimientos": [
+      {
+        "fecha": "2007-09-13",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 53 votos a favor, ninguno en contra y 1 abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/aab680153b8388040525736300624c86/$FILE/AV00583130907.pdf#page=2",
+        "votos": {
+          "favor": 53,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2007-09-13",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 39 votos a favor, 14 en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/b758d8dc53668c260525736300623a4b/$FILE/AVSV00583130907.pdf#page=2",
+        "votos": {
+          "favor": 39,
+          "contra": 14,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2007-09-25",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29090",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29090-LEY.pdf"
+      }
+    ]
+  },
   "ley-29094": {
     "proyecto": "00751/2006-CR",
     "acumulados": [],
@@ -9937,6 +10536,74 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 29209",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/ea2c01e8a44a7fca05257435005c72ad/$FILE/29209.pdf"
+      }
+    ]
+  },
+  "ley-29222": {
+    "proyecto": "01674/2007-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/01674",
+    "seguimientos": [
+      {
+        "fecha": "2008-04-10",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 91 votos a favor, 1 en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/00f7ebb8ed8111360525742b005f62f5/$FILE/AV01674100408.pdf#page=2",
+        "votos": {
+          "favor": 91,
+          "contra": 1,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2008-04-10",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 78 votos a favor, 1 en contra y 3 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/91cd51df996830400525742b005f8916/$FILE/AVSV01674100408.pdf#page=2",
+        "votos": {
+          "favor": 78,
+          "contra": 1,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2008-04-30",
+        "estado": "APROBADA LA RECONSIDERACIÓN",
+        "detalle": "El Pleno aprobó la reconsideración de la votación por 80 votos a favor, ninguno en contra y 4 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/145ae2f69ea27c4f052574400071a852/$FILE/RC01674300408.pdf#page=2",
+        "votos": {
+          "favor": 80,
+          "contra": 0,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2008-04-30",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "Tras la reconsideración, el Pleno volvió a votar y aprobó el texto en primera votación por 88 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/b7db139212da54490525744000720ee5/$FILE/AV01674300408.pdf#page=2",
+        "votos": {
+          "favor": 88,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2008-04-30",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 87 votos a favor, ninguno en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/d8161e9e4a705d810525744000722fdb/$FILE/AVSV01674300408.pdf#page=2",
+        "votos": {
+          "favor": 87,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2008-05-02",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29222",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/afc690448ec3b427052574400050bdff/$FILE/29222.pdf"
       }
     ]
   },
@@ -10518,6 +11185,43 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 29307",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/be4c0795957142dd05257a16007372f9/$FILE/29307.pdf"
+      }
+    ]
+  },
+  "ley-29312": {
+    "proyecto": "01890/2007-RENIEC",
+    "acumulados": [
+      "02240/2007-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/01890",
+    "seguimientos": [
+      {
+        "fecha": "2008-12-10",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 73 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/3b1e36e28d40a3c00525755900507dec/$FILE/AV01890101208.pdf#page=2",
+        "votos": {
+          "favor": 73,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2008-12-10",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 72 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/323f3ec372888eb6052575590050a3be/$FILE/AVSV01890101208.pdf#page=2",
+        "votos": {
+          "favor": 72,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2009-01-07",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29312",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/6530ce6832442a3605257554006df985/$FILE/29312.pdf"
       }
     ]
   },
@@ -11152,6 +11856,54 @@
       }
     ]
   },
+  "ley-29414": {
+    "proyecto": "00205/2006-CR",
+    "acumulados": [
+      "00077/2006-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00205",
+    "seguimientos": [
+      {
+        "fecha": "2008-12-04",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 81 votos a favor, ninguno en contra y 6 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/f4c52ec645b8f0ff0525755b006ca1df/$FILE/AV00205041208.pdf#page=2",
+        "votos": {
+          "favor": 81,
+          "contra": 0,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2008-12-04",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 63 votos a favor, 9 en contra y 9 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/349acc160e72fd210525755b006cc730/$FILE/AVSV00205041208.pdf#page=2",
+        "votos": {
+          "favor": 63,
+          "contra": 9,
+          "abstencion": 9
+        }
+      },
+      {
+        "fecha": "2009-09-17",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el allanamiento a las observaciones del Poder Ejecutivo por 71 votos a favor, ninguno en contra y 4 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/f84ce9702a932b2f05257639005a9cca/$FILE/AV00205170909.pdf#page=2",
+        "votos": {
+          "favor": 71,
+          "contra": 0,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2009-10-02",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29414",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29414-LEY.pdf"
+      }
+    ]
+  },
   "ley-29430": {
     "proyecto": "02200/2007-CR",
     "acumulados": [],
@@ -11263,6 +12015,48 @@
       }
     ]
   },
+  "ley-29459": {
+    "proyecto": "00023/2006-CR",
+    "acumulados": [
+      "00491/2006-CR",
+      "00625/2006-CR",
+      "00670/2006-CR",
+      "00959/2006-PE",
+      "01170/2006-CR",
+      "02216/2007-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00023",
+    "seguimientos": [
+      {
+        "fecha": "2009-10-29",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 62 votos a favor, ninguno en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/302d5a2f6d889e2f052576640053917b/$FILE/AV00023291009.pdf#page=2",
+        "votos": {
+          "favor": 62,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2009-10-29",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 47 votos a favor, 16 en contra y 1 abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/43d19bd0416a13540525766400552f7d/$FILE/AVSV00023291009.pdf#page=2",
+        "votos": {
+          "favor": 47,
+          "contra": 16,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2009-11-26",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29459",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29459-LEY.pdf"
+      }
+    ]
+  },
   "ley-29460": {
     "proyecto": "02102/2007-CR",
     "acumulados": [
@@ -11297,6 +12091,49 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 29460",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/bfaa481e3da08f810525767e006102b3/$FILE/L29460.pdf"
+      }
+    ]
+  },
+  "ley-29462": {
+    "proyecto": "00402/2006-CR",
+    "acumulados": [
+      "01156/2006-CR",
+      "01274/2006-RENIEC",
+      "01449/2006-PE",
+      "01562/2007-CR",
+      "01925/2007-CR",
+      "03018/2008-RENIEC",
+      "03471/2009-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00402",
+    "seguimientos": [
+      {
+        "fecha": "2009-11-19",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 76 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/0ff623712d22bc1c0525767a0053c78f/$FILE/AV00402191109.pdf#page=2",
+        "votos": {
+          "favor": 76,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2009-11-19",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 69 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/843264b45d54ef940525767a0053e554/$FILE/AVSV00402191109.pdf#page=2",
+        "votos": {
+          "favor": 69,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2009-11-28",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29462",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29462-LEY.pdf"
       }
     ]
   },
@@ -12003,6 +12840,55 @@
       }
     ]
   },
+  "ley-29587": {
+    "proyecto": "02183/2007-CR",
+    "acumulados": [
+      "03477/2009-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/02183",
+    "seguimientos": [
+      {
+        "fecha": "2010-03-17",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 73 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/84431d2dcd9f7c97052576f3006aca90/$FILE/AV0218317032010.pdf#page=2",
+        "votos": {
+          "favor": 73,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2010-03-17",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 71 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/90548e39494f4c1d052576f3006b0b5a/$FILE/AV0218317032010..pdf#page=2",
+        "votos": {
+          "favor": 71,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2010-09-23",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó la insistencia por 61 votos a favor, 9 en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/81a49cf3efd0a5f7052579f30061895e/$FILE/AV02183230910.pdf#page=4",
+        "votos": {
+          "favor": 61,
+          "contra": 9,
+          "abstencion": 0
+        },
+        "sin_lista": "La fuente es el Diario de los Debates, que solo da el total."
+      },
+      {
+        "fecha": "2010-09-28",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29587",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/8a61548038e3c142052577ac006fd37a/$FILE/29587.pdf"
+      }
+    ]
+  },
   "ley-29604": {
     "proyecto": "04254/2010-PE",
     "acumulados": [],
@@ -12478,6 +13364,65 @@
       }
     ]
   },
+  "ley-29712": {
+    "proyecto": "03303/2008-CR",
+    "acumulados": [
+      "03946/2009-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/03303",
+    "seguimientos": [
+      {
+        "fecha": "2011-03-03",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 62 votos a favor, 4 en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/5a0c72606152f3a50525784d00508af4/$FILE/AV0330303032011.pdf#page=2",
+        "votos": {
+          "favor": 62,
+          "contra": 4,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2011-03-03",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 62 votos a favor, 2 en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/09fb343a0aad26a40525784d005172bf/$FILE/AV0330303032011-.pdf#page=2",
+        "votos": {
+          "favor": 62,
+          "contra": 2,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2011-06-08",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó la reconsideración de la votación por 83 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/50c848222347eeb5052578ee0058105c/$FILE/AVR0330308062011.pdf#page=2",
+        "votos": {
+          "favor": 83,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2011-06-08",
+        "estado": "APROBADA LA INSISTENCIA",
+        "detalle": "El Pleno aprobó la insistencia por 80 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/44963ddf53c89006052578ee0058400d/$FILE/AV0330308062011.pdf#page=2",
+        "votos": {
+          "favor": 80,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2011-06-18",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29712",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/ed2342fcef923a0805257a0600718729/$FILE/29712.pdf"
+      }
+    ]
+  },
   "ley-29715": {
     "proyecto": "02969/2008-CR",
     "acumulados": [
@@ -12523,6 +13468,44 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 29715",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/ab0831c6478f6e3d05257a060071c1ed/$FILE/29715.pdf"
+      }
+    ]
+  },
+  "ley-29737": {
+    "proyecto": "00119/2006-CR",
+    "acumulados": [
+      "02465/2007-CR",
+      "03302/2008-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00119",
+    "seguimientos": [
+      {
+        "fecha": "2011-06-07",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 57 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/6d2007c084d2edf4052578ee006ee8d5/$FILE/AV0011907062011.pdf#page=2",
+        "votos": {
+          "favor": 57,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2011-06-07",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 53 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/764f8ebfdde576f1052578ee006f0d37/$FILE/AV0011907062011.-.pdf#page=2",
+        "votos": {
+          "favor": 53,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2011-07-06",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29737",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29737-LEY.pdf"
       }
     ]
   },
@@ -13211,6 +14194,41 @@
       }
     ]
   },
+  "ley-29889": {
+    "proyecto": "00418/2011-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00418",
+    "seguimientos": [
+      {
+        "fecha": "2012-05-24",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 91 votos a favor, ninguno en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/9ec5c99986507c5105257a14006fc777/$FILE/AV0041824052012.pdf#page=2",
+        "votos": {
+          "favor": 91,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2012-05-24",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 92 votos a favor, 1 en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/328fed8f69f6bb4205257a140070021c/$FILE/ESV0041824052012.pdf#page=2",
+        "votos": {
+          "favor": 92,
+          "contra": 1,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2012-06-24",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29889",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos//ExpVirPal/Normas_Legales/29889-LEY.pdf"
+      }
+    ]
+  },
   "ley-29895": {
     "proyecto": "00003/2011-CR",
     "acumulados": [
@@ -13287,6 +14305,43 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 29903",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos//ExpVirPal/Normas_Legales/29903-LEY.pdf"
+      }
+    ]
+  },
+  "ley-29907": {
+    "proyecto": "00650/2011-CR",
+    "acumulados": [
+      "01219/2011-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00650",
+    "seguimientos": [
+      {
+        "fecha": "2012-06-14",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 86 votos a favor, 1 en contra y 4 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/b815ebfff9afaa8505257ae70054a95e/$FILE/AV0065014062012.pdf#page=2",
+        "votos": {
+          "favor": 86,
+          "contra": 1,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2012-06-14",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 93 votos a favor, 2 en contra y 6 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/4ecd5934952b1e2705257ae70054ddd1/$FILE/ESV0065014062012.pdf#page=2",
+        "votos": {
+          "favor": 93,
+          "contra": 2,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2012-07-20",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29907",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/5236620ee9d819ce05257a410060fe11/$FILE/L29907.pdf"
       }
     ]
   },
@@ -13791,6 +14846,44 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 30011",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/682b02e375035e6b05257b5c005b2bc0/$FILE/30011.pdf"
+      }
+    ]
+  },
+  "ley-30024": {
+    "proyecto": "00897/2011-CR",
+    "acumulados": [
+      "01036/2011-CR",
+      "01243/2011-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00897",
+    "seguimientos": [
+      {
+        "fecha": "2013-04-11",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 83 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/f7918b6d002c991705257b5200585ee0/$FILE/AV0089711042013.pdf#page=2",
+        "votos": {
+          "favor": 83,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2013-04-11",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 76 votos a favor, 4 en contra y 3 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/b0ecf44a3f566c4105257b5200589606/$FILE/ESV0089711042013.pdf#page=2",
+        "votos": {
+          "favor": 76,
+          "contra": 4,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2013-05-22",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30024",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/67d612984a00924d05257b73004df170/$FILE/30024.pdf"
       }
     ]
   },
@@ -15530,6 +16623,41 @@
       }
     ]
   },
+  "ley-30276": {
+    "proyecto": "02314/2012-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/02314",
+    "seguimientos": [
+      {
+        "fecha": "2014-11-06",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 72 votos a favor, ninguno en contra y 6 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/d75a8291bec02c2205257da900561d78/$FILE/AV0231406112014.pdf#page=2",
+        "votos": {
+          "favor": 72,
+          "contra": 0,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2014-11-06",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 71 votos a favor, 2 en contra y 4 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/d99575da99ebfbe305256f2e006d1cf0/175323dfa955a3b205257da90056d442/$FILE/ESV0231406112014.-.pdf#page=2",
+        "votos": {
+          "favor": 71,
+          "contra": 2,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2014-12-03",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30276",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos//ExpVirPal/Normas_Legales/30276.pdf"
+      }
+    ]
+  },
   "ley-30292": {
     "proyecto": "00742/2011-CR",
     "acumulados": [],
@@ -15998,6 +17126,41 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 30327",
         "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/30327-FTE.pdf#page=1"
+      }
+    ]
+  },
+  "ley-30328": {
+    "proyecto": "04483/2014-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/04483",
+    "seguimientos": [
+      {
+        "fecha": "2015-05-14",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 87 votos a favor, 3 en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/ddbe0bc99471cae805257eab0067695e/$FILE/AV04483150514.PDF#page=2",
+        "votos": {
+          "favor": 87,
+          "contra": 3,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2015-05-14",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 83 votos a favor, 3 en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/4fdfd651885ee9fa05257eab006799d2/$FILE/AVESV04483150514.PDF#page=2",
+        "votos": {
+          "favor": 83,
+          "contra": 3,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2015-05-29",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30328",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30328.pdf"
       }
     ]
   },
@@ -16669,6 +17832,43 @@
       }
     ]
   },
+  "ley-30423": {
+    "proyecto": "05151/2015-PE",
+    "acumulados": [
+      "05170/2015-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/05151",
+    "seguimientos": [
+      {
+        "fecha": "2016-03-17",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 67 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/dff31fef3f6852be05257e22000b22a3/1681c6072836cb1b05258036006565e4/$FILE/AV0515120160317.pdf#page=2",
+        "votos": {
+          "favor": 67,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2016-03-17",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 63 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/dff31fef3f6852be05257e22000b22a3/b2bf2fd77ffc6c4e052580360065d4f0/$FILE/AV0515120160317.pdf#page=2",
+        "votos": {
+          "favor": 63,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2016-04-20",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30423",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30423-LEY.pdf"
+      }
+    ]
+  },
   "ley-30424": {
     "proyecto": "04054/2014-PE",
     "acumulados": [],
@@ -16912,6 +18112,30 @@
       }
     ]
   },
+  "ley-30512": {
+    "proyecto": "00315/2016-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00315",
+    "seguimientos": [
+      {
+        "fecha": "2016-10-20",
+        "estado": "APROBADA LA INSISTENCIA",
+        "detalle": "El Pleno aprobó la insistencia por 83 votos a favor, 1 en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0031520161020.pdf#page=2",
+        "votos": {
+          "favor": 83,
+          "contra": 1,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2016-11-02",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30512",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30512-LEY.pdf"
+      }
+    ]
+  },
   "ley-30524": {
     "proyecto": "00017/2016-CR",
     "acumulados": [],
@@ -16992,6 +18216,77 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 30534",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30534-LEY.pdf"
+      }
+    ]
+  },
+  "ley-30541": {
+    "proyecto": "00737/2016-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00737",
+    "seguimientos": [
+      {
+        "fecha": "2017-01-13",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "La Comisión Permanente aprobó el texto por 16 votos a favor, 4 en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVCP0073720170113.pdf#page=2",
+        "votos": {
+          "favor": 16,
+          "contra": 4,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2017-01-13",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "La ficha de seguimiento del Proyecto 00737/2016-PE imprime «Dispensado 2da Votación - por Acuerdo de la Junta de Portavoces».",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/7583BDFFAA7F8BEB052580820080615C"
+      },
+      {
+        "fecha": "2017-01-31",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó una aclaración del texto por 21 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVCP0073720170131.pdf#page=2",
+        "votos": {
+          "favor": 21,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2017-02-23",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30541",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30541-LEY.pdf"
+      }
+    ]
+  },
+  "ley-30546": {
+    "proyecto": "00940/2016-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00940",
+    "seguimientos": [
+      {
+        "fecha": "2017-02-28",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "La Comisión Permanente aprobó el texto por 18 votos a favor, 2 en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0094020170228.pdf#page=2",
+        "votos": {
+          "favor": 18,
+          "contra": 2,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2017-02-28",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "La ficha de seguimiento del Proyecto 00940/2016-CR imprime «Dispensado 2da Votación - por Acuerdo de la Junta de Portavoces».",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/3F7C95E8672FD5E2052580C0007DE3DA"
+      },
+      {
+        "fecha": "2017-04-05",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30546",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30546-LEY.pdf"
       }
     ]
   },
@@ -17956,6 +19251,36 @@
       }
     ]
   },
+  "ley-30747": {
+    "proyecto": "02319/2017-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/02319",
+    "seguimientos": [
+      {
+        "fecha": "2018-03-15",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 99 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0231920180315..pdf#page=2",
+        "votos": {
+          "favor": 99,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-03-15",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "La ficha de seguimiento del Proyecto 02319/2017-PE imprime «Dispensado 2da Votación - por Acuerdo de la Junta de Portavoces».",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/66962E159D3064890525821300644A19"
+      },
+      {
+        "fecha": "2018-04-05",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30747",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30747-LEY.pdf"
+      }
+    ]
+  },
   "ley-30754": {
     "proyecto": "00270/2016-CR",
     "acumulados": [
@@ -18339,6 +19664,36 @@
         "fecha": "2018-07-19",
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 30822"
+      }
+    ]
+  },
+  "ley-30830": {
+    "proyecto": "02172/2017-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/02172",
+    "seguimientos": [
+      {
+        "fecha": "2018-06-13",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 75 votos a favor, 6 en contra y 8 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0217220180613.pdf#page=2",
+        "votos": {
+          "favor": 75,
+          "contra": 6,
+          "abstencion": 8
+        }
+      },
+      {
+        "fecha": "2018-06-13",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "La ficha de seguimiento del Proyecto 02172/2017-CR imprime «Dispensado 2da Votación - por Acuerdo de la Junta de Portavoces».",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/D701420E8A946313052581E70056186A"
+      },
+      {
+        "fecha": "2018-07-27",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30830",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30830-LEY..pdf"
       }
     ]
   },
@@ -18823,6 +20178,52 @@
         "fecha": "2018-12-29",
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 30901"
+      }
+    ]
+  },
+  "ley-30903": {
+    "proyecto": "00766/2016-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00766",
+    "seguimientos": [
+      {
+        "fecha": "2018-10-11",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 76 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0076620181011..pdf#page=2",
+        "votos": {
+          "favor": 76,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-11-22",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 92 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0076620181122..pdf#page=2",
+        "votos": {
+          "favor": 92,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-11-22",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 86 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0076620181122..pdf#page=2",
+        "votos": {
+          "favor": 86,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-12-30",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30903",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30903-ley..pdf"
       }
     ]
   },
@@ -20316,6 +21717,36 @@
       }
     ]
   },
+  "ley-31117": {
+    "proyecto": "04208/2018-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/04208",
+    "seguimientos": [
+      {
+        "fecha": "2021-01-15",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "La Comisión Permanente aprobó el texto por 28 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVCP04208-20210115.pdf#page=2",
+        "votos": {
+          "favor": 28,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2021-01-19",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "La ficha de seguimiento del Proyecto 04208/2018-PE imprime «Dispensado 2da Votación - por Acuerdo de la Junta de Portavoces».",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/04E0A1C7F54B1A81052583DA0001122C"
+      },
+      {
+        "fecha": "2021-01-30",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31117",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31117-LEY.pdf"
+      }
+    ]
+  },
   "ley-31126": {
     "proyecto": "03803/2018-CR",
     "acumulados": [
@@ -21290,6 +22721,41 @@
       }
     ]
   },
+  "ley-31264": {
+    "proyecto": "05240/2020-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05240",
+    "seguimientos": [
+      {
+        "fecha": "2021-06-01",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 104 votos a favor, ninguno en contra y 2 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0524020210601.pdf#page=2",
+        "votos": {
+          "favor": 104,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2021-06-01",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 103 votos a favor, ninguno en contra y 3 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0524020210601.pdf#page=2",
+        "votos": {
+          "favor": 103,
+          "contra": 0,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2021-07-09",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31264",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31264-LEY.pdf"
+      }
+    ]
+  },
   "ley-31270": {
     "proyecto": "05100/2020-CR",
     "acumulados": [
@@ -21918,6 +23384,77 @@
       }
     ]
   },
+  "ley-31352": {
+    "proyecto": "00195/2021-CR",
+    "acumulados": [
+      "00191/2021-MP",
+      "00203/2021-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2021-09-17",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31352 - LEY QUE INCORPORA EL ARTÍCULO 112-A A LA LEY 26842, LEY GENERAL DE SALUD, A FIN DE ESTABLECER EL DESTINO DE CADÁVERES DE INTERNOS QUE VENÍAN CUMPLIENDO CONDENA POR LOS DELITOS DE TRAICIÓN A LA PATRIA O DE TERRORISMO EN SU CONDICIÓN DE LÍDER, CABECILLA O INTEGRANTE DE LA CÚPULA DE ORGANIZACIONES TERRORISTAS"
+      },
+      {
+        "fecha": "2021-09-17",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31352"
+      },
+      {
+        "fecha": "2021-09-17",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 4 - LEY QUE INCORPORA EL ARTÍCULO 112-A A LA LEY 26842, LEY GENERAL DE SALUD, A FIN DE ESTABLECER EL DESTINO DE CADÁVERES DE INTERNOS QUE VENÍAN CUMPLIENDO CONDENA POR LOS DELITOS DE TRAICIÓN A LA PATRIA O DE TERRORISMO EN SU CONDICIÓN DE LÍDER, CABECILLA O INTEGRANTE DE LA CÚPULA DE ORGANIZACIONES TERRORISTAS"
+      },
+      {
+        "fecha": "2021-09-16",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE SEGUNDA VOTACIÓN · 81 votos a favor, 37 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjAzNg==/pdf",
+        "votos": {
+          "favor": 81,
+          "contra": 37,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2021-09-16",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - PRIMERA VOTACIÓN · 70 votos a favor, 32 en contra y 14 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjAzMw==/pdf",
+        "votos": {
+          "favor": 70,
+          "contra": 32,
+          "abstencion": 14
+        }
+      },
+      {
+        "fecha": "2021-09-16",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA Y DERECHOS HUMANOS (7:56 P.M.)"
+      },
+      {
+        "fecha": "2021-09-16",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA Y DERECHOS HUMANOS"
+      },
+      {
+        "fecha": "2021-09-15",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "LA JUNTA DE PORTAVOCES ACORDÓ, LA EXONERACIÓN DEL TRÁMITE DE ENVÍO A COMISIÓN, EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO Y AMPLIACIÓN DE AGENDA."
+      },
+      {
+        "fecha": "2021-09-15",
+        "estado": "EN COMISIÓN",
+        "detalle": "Justicia y Derechos Humanos"
+      },
+      {
+        "fecha": "2021-09-15",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA EL ARTÍCULO 114 DE LA LEY 26842, LEY GENERAL DE SALUD, REFERIDO A LA DISPOSICIÓN Y DESTINO FINAL DE LOS CADÁVERES DE LOS CONDENADOS POR EL DELITO DE TERRORISMO Y TRAICIÓN A LA PATRIA"
+      }
+    ]
+  },
   "ley-31354": {
     "proyecto": "00136/2021-CR",
     "acumulados": [
@@ -22360,6 +23897,74 @@
       }
     ]
   },
+  "ley-31378": {
+    "proyecto": "00495/2021-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2021-12-23",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31378 - LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, PARA INCORPORAR EN SUS ALCANCES A LOS PROFESORES DE LAS INSTITUCIONES EDUCATIVAS PÚBLICAS DE EDUCACIÓN BÁSICA Y TÉCNICO-PRODUCTIVA ADMINISTRADAS POR EL MINISTERIO DE DEFENSA Y EL MINISTERIO DEL INTERIOR"
+      },
+      {
+        "fecha": "2021-12-22",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31378"
+      },
+      {
+        "fecha": "2021-12-21",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 41 - LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, PARA INCORPORAR EN SUS ALCANCES A LOS PROFESORES DE LAS INSTITUCIONES EDUCATIVAS PÚBLICAS DE EDUCACIÓN BÁSICA Y TÉCNICO-PRODUCTIVA ADMINISTRADAS POR EL MINISTERIO DE DEFENSA Y EL MINISTERIO DEL INTERIOR"
+      },
+      {
+        "fecha": "2021-12-17",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 100 votos a favor, 3 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTYyOQ==/pdf",
+        "votos": {
+          "favor": 100,
+          "contra": 3,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2021-12-17",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 104 votos a favor, 5 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTYyOA==/pdf",
+        "votos": {
+          "favor": 104,
+          "contra": 5,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2021-12-09",
+        "estado": "CON DICTAMEN",
+        "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · EN MAYORÍA - INHIBICIÓN - INHIBICIÓN DE DICTAMEN DE LA COMISIÓN DE DEFENSA NACIONAL, ORDEN INTERNO, DESARROLLO ALTERNATIVO Y LUCHA CONTRA LAS DROGAS"
+      },
+      {
+        "fecha": "2021-11-25",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES - LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DE DEFENSA NACIONAL"
+      },
+      {
+        "fecha": "2021-11-23",
+        "estado": "CON DICTAMEN",
+        "detalle": "Educación, Juventud y Deporte · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, PARA INCORPORAR EN SUS ALCANCES A LOS PROFESORES DE LAS INSTITUCIONES EDUCATIVAS PÚBLICAS DE EDUCACIÓN BÁSICA Y TÉCNICO-PRODUCTIVA ADMINISTRADAS POR EL MINISTERIO DE DEFENSA Y EL MINISTERIO DEL INTERIOR"
+      },
+      {
+        "fecha": "2021-10-21",
+        "estado": "EN COMISIÓN",
+        "detalle": "Educación, Juventud y Deporte · Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+      },
+      {
+        "fecha": "2021-10-19",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE INCORPORA A LOS PROFESORES DE LAS INSTITUCIONES DE EDUCACIÓN BÁSICA REGULAR ADMINISTRADOS POR EL SECTOR DEFENSA E INTERIOR A LOS ALCANCES DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL"
+      }
+    ]
+  },
   "ley-31381": {
     "proyecto": "00684/2021-CR",
     "acumulados": [
@@ -22437,6 +24042,69 @@
         "fecha": "2021-11-10",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE DECLARA FERIADO NACIONAL EL 9 DE DICIEMBRE EN CONMEMORACIÓN A LA BATALLA DE AYACUCHO QUE CONSOLIDÓ LA INDEPENDENCIA DE AMÉRICA"
+      }
+    ]
+  },
+  "ley-31395": {
+    "proyecto": "00984/2021-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2022-01-18",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31395 - LEY QUE MODIFICA EL ARTÍCULO 19 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL"
+      },
+      {
+        "fecha": "2022-01-18",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31395"
+      },
+      {
+        "fecha": "2021-12-22",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 53 - LEY QUE MODIFICA EL ARTÍCULO 19 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL"
+      },
+      {
+        "fecha": "2021-12-17",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 89 votos a favor, 4 en contra y 6 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTY2Mg==/pdf",
+        "votos": {
+          "favor": 89,
+          "contra": 4,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2021-12-17",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 89 votos a favor, 4 en contra y 5 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTY2MQ==/pdf",
+        "votos": {
+          "favor": 89,
+          "contra": 4,
+          "abstencion": 5
+        }
+      },
+      {
+        "fecha": "2021-12-17",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN"
+      },
+      {
+        "fecha": "2021-12-17",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE PASE A LA COMISIÓN DE EDUCACIÓN (RECHAZADA)"
+      },
+      {
+        "fecha": "2021-12-16",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "LA JUNTA DE PORTAVOCES ACORDÓ LA EXONERACIÓN DE ENVÍO A COMISIÓN Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2021-12-13",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE INCORPORA UNA DISPOSICIÓN COMPLEMENTARIA, TRANSITORIA Y FINAL A LA LEY 29944, LEY DE LA REFORMA MAGISTERIAL"
       }
     ]
   },
@@ -22611,6 +24279,64 @@
         "fecha": "2021-10-18",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1297, PARA ABREVIAR LA DURACIÓN DEL PROCESO DE DECLARACIÓN JUDICIAL DE DESPROTECCIÓN FAMILIAR Y ADOPTABILIDAD DE NIÑAS, NIÑOS Y ADOLESCENTES"
+      }
+    ]
+  },
+  "ley-31421": {
+    "proyecto": "00115/2021-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2022-02-15",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31421 - LEY QUE MODIFICA LA LEY 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, A FIN DE AMPLIAR LA INFORMACIÓN PERSONAL QUE DEBE CONTENER EL DOCUMENTO NACIONAL DE IDENTIDAD"
+      },
+      {
+        "fecha": "2022-02-14",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31421"
+      },
+      {
+        "fecha": "2022-01-25",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 76 - LEY QUE MODIFICA LA LEY 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, A FIN DE AMPLIAR LA INFORMACIÓN PERSONAL QUE DEBE CONTENER EL DOCUMENTO NACIONAL DE IDENTIDAD"
+      },
+      {
+        "fecha": "2022-01-21",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 108 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIyOTE=/pdf",
+        "votos": {
+          "favor": 108,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2022-01-21",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 109 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIyOTA=/pdf",
+        "votos": {
+          "favor": 109,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2021-12-13",
+        "estado": "CON DICTAMEN",
+        "detalle": "Justicia y Derechos Humanos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, A FIN DE AMPLIAR LA INFORMACIÓN PERSONAL QUE DEBE CONTENER EL DOCUMENTO NACIONAL DE IDENTIDAD"
+      },
+      {
+        "fecha": "2021-09-06",
+        "estado": "EN COMISIÓN",
+        "detalle": "Justicia y Derechos Humanos"
+      },
+      {
+        "fecha": "2021-09-02",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE ESTABLECE LA INCORPORACIÓN DE LOS DATOS SANGUÍNEOS EN EL DOCUMENTO NACIONAL DE IDENTIDAD"
       }
     ]
   },
@@ -23032,6 +24758,124 @@
         "fecha": "2021-12-28",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA LA LEY N° 30364, LEY PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES Y LOS INTEGRANTES DEL GRUPO FAMILIAR, PARA ESTABLECER LA OBLIGACIÓN A GOBERNADORES REGIONALES Y ALCALDES DE CREAR, INSTALAR, CONVOCAR Y DIRIGIR LAS INSTANCIAS DE CONCERTACIÓN"
+      }
+    ]
+  },
+  "ley-31451": {
+    "proyecto": "00129/2021-CR",
+    "acumulados": [
+      "00337/2021-CR",
+      "00429/2021-CR",
+      "00432/2021-CR",
+      "00443/2021-CR",
+      "00444/2021-CR",
+      "00445/2021-CR",
+      "00446/2021-CR",
+      "00508/2021-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2022-04-13",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31451 - LEY QUE REVALORIZA LA CARRERA DOCENTE, MODIFICANDO LOS ARTÍCULOS 53 Y 63 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL, SOBRE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS"
+      },
+      {
+        "fecha": "2022-04-11",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31451"
+      },
+      {
+        "fecha": "2022-04-11",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE REVALORIZA LA CARRERA DOCENTE, MODIFICANDO LOS ARTÍCULOS 53 Y 63 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL, SOBRE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS (ALLANAMIENTO)"
+      },
+      {
+        "fecha": "2022-03-31",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "EXONERACIÓN DE PLAZO DE PUBLICACIÓN DEL DICTAMEN DE LA COMISIÓN DE ECONOMÍA Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-03-31",
+        "estado": "CON DICTAMEN",
+        "detalle": "Economía, Banca, Finanzas e Inteligencia Financiera · POR UNANIMIDAD - INHIBICIÓN - INHIBICIÓN DE DICTAMINAR LA AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO SOBRE EL PROYECTO DE LEY 129/2021-CR Y OTROS, QUE PROPONE LA “LEY QUE REVALORIZA LA CARRERA DOCENTE, MODIFICANDO ELARTÍCULO 63 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL\" SOBRE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS (EN RELATORÍA 31/03/2022)"
+      },
+      {
+        "fecha": "2022-03-31",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - ALLANAMIENTO A LAS OBSERVACIONES FORMULADAS A LA AUTÓGRAFA · 106 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTM1OTM=/pdf",
+        "votos": {
+          "favor": 106,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2022-03-21",
+        "estado": "CON DICTAMEN",
+        "detalle": "Educación, Juventud y Deporte · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE REVALORIZA LA CARRERA DOCENTE, MODIFICANDO LOS ARTÍCULOS 53 Y 63 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL, SOBRE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS"
+      },
+      {
+        "fecha": "2022-02-25",
+        "estado": "EN COMISIÓN",
+        "detalle": "Educación, Juventud y Deporte · Economía, Banca, Finanzas e Inteligencia Financiera"
+      },
+      {
+        "fecha": "2022-02-25",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA DE LEY OBSERVADA POR EL PODER EJECUTIVO"
+      },
+      {
+        "fecha": "2022-02-04",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 85 - LEY QUE REVALORIZA LA CARRERA DOCENTE, MODIFICANDO EL ARTÍCULO 63 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL, SOBRE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS"
+      },
+      {
+        "fecha": "2022-02-02",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE 2DA. VOTACIÓN · 111 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTM2MDc=/pdf",
+        "votos": {
+          "favor": 111,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2022-02-02",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN · 112 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTM2MTY=/pdf",
+        "votos": {
+          "favor": 112,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2022-02-02",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "AMPLIACIÓN DE AGENDA (JUNTA DE PORTAVOCES)"
+      },
+      {
+        "fecha": "2022-01-21",
+        "estado": "CON DICTAMEN",
+        "detalle": "Economía, Banca, Finanzas e Inteligencia Financiera · POR UNANIMIDAD - INHIBICIÓN - INHIBICIÓN - LEY QUE MODIFICA EL ARTÍCULO 63, DE LA LEY 29944, LEY DE LA REFORMA MAGISTERIAL SOBRE EL CALCULO DE BENEFICIO SOCIAL DE LA COMPENSACIÓN POR TIEMPO DE SERVICIO EN BASE A LA REMUNERACIÓN INTEGRA MENSUAL - RIM POR AÑO VIGENTE AL MOMENTO DE SU CESE."
+      },
+      {
+        "fecha": "2021-12-20",
+        "estado": "CON DICTAMEN",
+        "detalle": "Educación, Juventud y Deporte · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE REVALORIZA LA CARRERA DOCENTE, MODIFICANDO EL ARTÍCULO 63 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL, SOBRE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS - (CON FECHA 01/02/2022, POR ACUERDO DE LA COMISIÓN DE EDUCACIÓN, FUE DESACUMULADO EL PROYECTO 653 DEL DICTAMEN)"
+      },
+      {
+        "fecha": "2021-09-07",
+        "estado": "EN COMISIÓN",
+        "detalle": "Educación, Juventud y Deporte · Economía, Banca, Finanzas e Inteligencia Financiera"
+      },
+      {
+        "fecha": "2021-09-03",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA EL ARTÍCULO 63, DE LA LEY 29944, LEY DE LA REFORMA MAGISTERIAL SOBRE EL CÁLCULO DE BENEFICIO SOCIAL DE LA COMPENSACIÓN POR TIEMPO DE SERVICIO EN BASE A LA REMUNERACIÓN INTEGRA MENSUAL - RIM POR AÑO VIGENTE AL MOMENTO DE SU CESE."
       }
     ]
   },
@@ -25754,6 +27598,122 @@
       }
     ]
   },
+  "ley-31695": {
+    "proyecto": "00847/2021-CR",
+    "acumulados": [
+      "00329/2021-CR",
+      "00829/2021-CR",
+      "01285/2021-CR",
+      "01702/2021-CR",
+      "01725/2021-CR",
+      "01927/2021-CR",
+      "02121/2021-CR",
+      "02265/2021-CR",
+      "02873/2022-CR",
+      "02969/2022-CR",
+      "03372/2022-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2023-02-27",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31695 - LEY QUE MODIFICA EL ARTÍCULO 33 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL, A FIN DE AMPLIAR LA PERMANENCIA DE LOS DIRECTIVOS DE INSTITUCIONES EDUCATIVAS Y ESPECIALISTAS EN EDUCACIÓN EN SUS CARGOS, SUJETA A LA APROBACIÓN DE LA EVALUACIÓN DE DESEMPEÑO"
+      },
+      {
+        "fecha": "2023-02-27",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31695"
+      },
+      {
+        "fecha": "2023-02-16",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 153 - LEY QUE MODIFICA EL ARTÍCULO 33 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL, A FIN DE AMPLIAR LA PERMANENCIA DE LOS DIRECTIVOS DE INSTITUCIONES EDUCATIVAS Y ESPECIALISTAS EN EDUCACIÓN EN SUS CARGOS, SUJETA A LA APROBACIÓN DE LA EVALUACIÓN DE DESEMPEÑO"
+      },
+      {
+        "fecha": "2023-02-09",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA SEGUNDA VOTACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTg0Nzg=/pdf"
+      },
+      {
+        "fecha": "2023-01-16",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN A LA VOTACIÓN DE LA SEGUNDA VOTACIÓN, PRESENTADA POR EL CONGRESISTA PAREDES GONZALES"
+      },
+      {
+        "fecha": "2023-01-16",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 75 votos a favor, 28 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTg0NDU=/pdf",
+        "votos": {
+          "favor": 75,
+          "contra": 28,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2023-01-05",
+        "estado": "PENDIENTE 2DA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN DEL TEXTO SUSTITUTORIO (RECHAZADA)"
+      },
+      {
+        "fecha": "2023-01-05",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN A LA VOTACIÓN DEL PROYECTO DE LEY 329 Y OTROS, PRESENTADA POR EL CONGRESISTA TELLO MONTES"
+      },
+      {
+        "fecha": "2023-01-05",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 63 votos a favor, 40 en contra y 9 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTg0MDE=/pdf",
+        "votos": {
+          "favor": 63,
+          "contra": 40,
+          "abstencion": 9
+        }
+      },
+      {
+        "fecha": "2023-01-05",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN A LA VOTACIÓN DE LA CUESTIÓN PREVIA, PRESENTADA POR EL CONGRESISTA TELLO MONTES"
+      },
+      {
+        "fecha": "2023-01-05",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE EDUCACIÓN (RECHAZADA)"
+      },
+      {
+        "fecha": "2023-01-05",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE EDUCACIÓN (RECHAZADA)"
+      },
+      {
+        "fecha": "2023-01-05",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 3372 AL DICTAMEN DE LA COMISIÓN DE EDUCACIÓN RECAÍDO EN EL PROYECTO DE LEY 329 Y OTROS"
+      },
+      {
+        "fecha": "2022-11-15",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 15 DE NOVIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-10-27",
+        "estado": "CON DICTAMEN",
+        "detalle": "Educación, Juventud y Deporte · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL ARTÍCULO 33 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL, A FIN DE AMPLIAR LA PERMANENCIA DE LOS DIRECTIVOS DE INSTITUCIONES EDUCATIVAS Y ESPECIALISTAS EN EDUCACIÓN EN SUS CARGOS, SUJETA A LA APROBACIÓN DE LA EVALUACIÓN DE DESEMPEÑO (EN RELATORÍA 27/20/2022)"
+      },
+      {
+        "fecha": "2021-11-30",
+        "estado": "EN COMISIÓN",
+        "detalle": "Educación, Juventud y Deporte"
+      },
+      {
+        "fecha": "2021-11-25",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE DEFIENDE EL PRINCIPIO DE PROGRESIÓN Y MERITOCRACIA PARA DIRECTORES DE COLEGIOS PÚBLICOS Y MODIFICA EL ARTÍCULO 33 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL"
+      }
+    ]
+  },
   "ley-31699": {
     "proyecto": "00930/2021-PJ",
     "acumulados": [],
@@ -27207,6 +29167,105 @@
         "fecha": "2023-02-07",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1256, LEY DE PREVENCIÓN Y ELIMINACIÓN DE BARRERAS BUROCRÁTICAS, A FIN DE IMPLEMENTAR EL ANÁLISIS DE IMPACTO REGULATORIO COMO METODOLOGÍA QUE PERMITA IDENTIFICAR Y ELIMINAR BARRERAS BUROCRÁTICAS ILEGALES DESDE SU GÉNESIS"
+      }
+    ]
+  },
+  "ley-31756": {
+    "proyecto": "02584/2021-CR",
+    "acumulados": [
+      "02356/2021-CR",
+      "03191/2022-CR",
+      "03450/2022-CR",
+      "03721/2022-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2023-05-30",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31756 - LEY QUE PROMUEVE LA DONACIÓN DE ÓRGANOS Y TEJIDOS HUMANOS PARA TRASPLANTE CON FINES TERAPÉUTICOS"
+      },
+      {
+        "fecha": "2023-05-27",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31756"
+      },
+      {
+        "fecha": "2023-05-09",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 212 - LEY QUE PROMUEVE LA DONACIÓN DE ÓRGANOS Y TEJIDOS HUMANOS PARA TRASPLANTE CON FINES TERAPÉUTICOS"
+      },
+      {
+        "fecha": "2023-05-03",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN DEL TEXTO SUSTITUTORIO APROBADO · 75 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA2OTI3/pdf",
+        "votos": {
+          "favor": 75,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-04-26",
+        "estado": "ACLARACIÓN",
+        "detalle": "ACLARACIÓN AL TEXTO APROBADO, PRESENTADA POR LA PRESIDENTA DE LA COMISIÓN DE SALUD Y POBLACIÓN, CONGRESISTA JULÓN IRIGOÍN (EN RELATORÍA 26/04/2023)"
+      },
+      {
+        "fecha": "2023-04-12",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 95 votos a favor, 0 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA2OTM3/pdf",
+        "votos": {
+          "favor": 95,
+          "contra": 0,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2023-04-12",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 94 votos a favor, 0 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA2OTQz/pdf",
+        "votos": {
+          "favor": 94,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2023-04-12",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE SALUD Y JUSTICIA (RECHAZADA)"
+      },
+      {
+        "fecha": "2023-04-12",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO PRESENTADO POR LAS COMISIONES DE SALUD Y DE JUSTICIA (ACUMULA PL 2356, 2584 Y 3191) - LEY QUE PROMUEVE LA DONACIÓN DE ÓRGANOS Y TEJIDOS HUMANOS PARA TRASPLANTE CON FINES TERAPÉUTICOS"
+      },
+      {
+        "fecha": "2023-03-09",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "EN LA SESIÓN DEL PLENO DEL 9 DE MARZO DE 2023 SE INICIÓ EL DEBATE Y SE PASÓ A UN CUARTO INTERMEDIO."
+      },
+      {
+        "fecha": "2023-01-05",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 5 DE ENERO DE 2023, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE SALUD Y POBLACIÓN RESPECTO DE LOS PROYECTOS DE LEY 2584 Y 3191, Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-11-30",
+        "estado": "CON DICTAMEN",
+        "detalle": "Justicia y Derechos Humanos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28189, LEY GENERAL DE DONACIÓN Y TRASPLANTE DE ÓRGANOS Y/O TEJIDOS HUMANOS, A FIN DE INCORPORAR CAMPAÑAS DE CONCIENTIZACIÓN Y OTRAS DISPOSICIONES SOBRE LA DONACIÓN Y EL TRASPLANTE (EN RELATORÍA 05/01/2023)"
+      },
+      {
+        "fecha": "2022-07-15",
+        "estado": "EN COMISIÓN",
+        "detalle": "Salud y Población · Justicia y Derechos Humanos"
+      },
+      {
+        "fecha": "2022-07-13",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE PROMUEVE Y REGULA LA DONACIÓN DE ÓRGANOS Y/O TEJIDOS HUMANOS CON FINES DE TRASPLANTE"
       }
     ]
   },
@@ -30936,6 +32995,77 @@
       }
     ]
   },
+  "ley-31987": {
+    "proyecto": "06287/2023-CR",
+    "acumulados": [
+      "05373/2022-CR",
+      "05728/2023-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2024-03-20",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31987 - LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, A FIN DE FORTALECER LA MERITOCRACIA EN EL ACCESO AL CARGO DE DIRECTIVO DE LAS INSITITUCIONES EDUCATIVAS"
+      },
+      {
+        "fecha": "2024-03-19",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31987"
+      },
+      {
+        "fecha": "2024-03-04",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 141 - LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, A FIN DE FORTALECER LA MERITOCRACIA EN EL ACCESO AL CARGO DE DIRECTIVO DE LAS INSTITUCIONES EDUCATIVAS"
+      },
+      {
+        "fecha": "2024-02-26",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN · 26 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTY4NDI1/pdf",
+        "votos": {
+          "favor": 26,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2024-02-15",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN · 24 votos a favor, 1 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTY4NDI4/pdf",
+        "votos": {
+          "favor": 24,
+          "contra": 1,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2024-02-15",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 15 DE FEBRERO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-12-28",
+        "estado": "CON DICTAMEN",
+        "detalle": "Presupuesto y Cuenta General de la República · EN MAYORÍA - INHIBICIÓN - LEY QUE ESTABLECE EL CONCURSO EXCEPCIONAL PARA LOS PROFESORES QUE SE DESEMPEÑARON COMO DIRECTOR O SUBDIRECTORES EN INSTITUCIONES EDUCATIVAS QUE CULMINARÓN SU MANDATO EL 30 DE SETIEMBRE DE 2022 (EN RELATORÍA 29/12/2023)"
+      },
+      {
+        "fecha": "2023-11-30",
+        "estado": "CON DICTAMEN",
+        "detalle": "Educación, Juventud y Deporte · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, A FIN DE FORTALECER LA MERITOCRACIA EN EL ACCESO AL CARGO DE DIRECTIVOS DE LAS INSTITUCIONES EDUCATIVAS"
+      },
+      {
+        "fecha": "2023-11-03",
+        "estado": "EN COMISIÓN",
+        "detalle": "Presupuesto y Cuenta General de la República · Educación, Juventud y Deporte"
+      },
+      {
+        "fecha": "2023-11-02",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, A FIN DE FORTALECER LA MERITOCRACIA EN EL ACCESO AL CARGO DE LOS DIRECTIVOS DE LAS INSTITUCIONES EDUCATIVAS"
+      }
+    ]
+  },
   "ley-31990": {
     "proyecto": "00565/2021-CR",
     "acumulados": [],
@@ -31257,6 +33387,154 @@
         "fecha": "2023-03-09",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE PROHIBE EL INGRESO DE NIÑOS Y ADOLESCENTES A CENTROS DE ACOGIDA RESIDENCIAL QUE NO CUENTEN CON ACREDITACIÓN DEL ESTADO"
+      }
+    ]
+  },
+  "ley-31996": {
+    "proyecto": "00973/2021-CR",
+    "acumulados": [
+      "00043/2021-CR",
+      "00761/2021-CR",
+      "01361/2021-CR",
+      "02367/2021-CR",
+      "02542/2021-CR",
+      "04464/2022-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2024-04-10",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31996 - LEY QUE PROMUEVE EL INGRESO A LA CARRERA PÚBLICA MAGISTERIAL DE LOS PROFESORES NOMBRADOS INTERINAMENTE QUE FUERON RETIRADOS POR APLICACIÓN DE LA RESOLUCIÓN DE SECRETARÍA GENERAL 2078-2014-MINEDU"
+      },
+      {
+        "fecha": "2024-04-09",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31996"
+      },
+      {
+        "fecha": "2024-04-09",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE PROMUEVE EL INGRESO A LA CARRERA PÚBLICA MAGISTERIAL DE LOS PROFESORES NOMBRADOS INTERINAMENTE QUE FUERON RETIRADOS POR APLICACIÓN DE LA RESOLUCIÓN DE SECRETARÍA GENERAL 2078-2014-MINEDU (INSISTENCIA)"
+      },
+      {
+        "fecha": "2024-04-04",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN – RECONSIDERACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc4MjA1/pdf"
+      },
+      {
+        "fecha": "2024-04-04",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN PRESENTADA POR LA CONGRESISTA PABLO MEDINA A LA VOTACIÓN SOBRE EL DICTAMEN DE INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO"
+      },
+      {
+        "fecha": "2024-04-04",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN – INSISTENCIA · 90 votos a favor, 6 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM4OTk0/pdf",
+        "votos": {
+          "favor": 90,
+          "contra": 6,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2024-03-25",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 25 DE MARZO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-02-28",
+        "estado": "CON DICTAMEN",
+        "detalle": "Educación, Juventud y Deporte · EN MAYORÍA - INSISTENCIA - LEY QUE PROMUEVE EL INGRESO A LA CARRERA PÚBLICA MAGISTERIAL DE LOS PROFESORES NOMBRADOS INTERINAMENTE QUE FUERON RETIRADOS POR APLICACIÓN DE LA RESOLUCIÓN DE SECRETARÍA GENERAL 2078-2014-MINEDU (EN RELATORÍA 29/02/2024)"
+      },
+      {
+        "fecha": "2023-12-22",
+        "estado": "EN COMISIÓN",
+        "detalle": "Educación, Juventud y Deporte · LEY QUE PROMUEVE EL INGRESO A LA CARRERA PÚBLICA MAGISTERIAL DE LOS PROFESORES NOMBRADOS INTERINAMENTE QUE FUERON RETIRADOS POR APLICACIÓN DE LA RESOLUCIÓN DE SECRETARÍA GENERAL 2078-2014-MINEDU"
+      },
+      {
+        "fecha": "2023-12-21",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA OBSERVADA POR LA PRESIDENTA DEL PODER EJECUTIVO"
+      },
+      {
+        "fecha": "2023-12-05",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 108 - · LEY QUE PROMUEVE EL INGRESO A LA CARRERA PÚBLICA MAGISTERIAL DE LOS PROFESORES NOMBRADOS INTERINAMENTE QUE FUERON RETIRADOS POR APLICACIÓN DE LA RESOLUCIÓN DE SECRETARÍA GENERAL 2078-2014-MINEDU"
+      },
+      {
+        "fecha": "2023-11-30",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN – RECONSIDERACIÓN RECHAZADA",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3MTcz/pdf"
+      },
+      {
+        "fecha": "2023-09-11",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN A LA VOTACIÓN, PRESENTADA POR EL CONGRESISTA MEDINA MINAYA"
+      },
+      {
+        "fecha": "2023-09-07",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN A LA VOTACIÓN, PRESENTADA POR LA CONGRESISTA PAREDES PIQUÉ"
+      },
+      {
+        "fecha": "2023-09-07",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN PRESENTADA POR LA CONGRESISTA PABLO MEDINA"
+      },
+      {
+        "fecha": "2023-08-31",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 95 votos a favor, 7 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3MTgy/pdf",
+        "votos": {
+          "favor": 95,
+          "contra": 7,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-08-31",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 93 votos a favor, 10 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3MTkw/pdf",
+        "votos": {
+          "favor": 93,
+          "contra": 10,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-08-29",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 29 DE AGOSTO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-06-21",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 21 DE JUNIO DE 2023, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE PRESUPUESTO RESPECTO DE LOS PROYECTOS DE LEY 2367, 2542 Y 4464, LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE PRESUPUESTO, Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-04-11",
+        "estado": "CON DICTAMEN",
+        "detalle": "Educación, Juventud y Deporte · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE PROMUEVE EL INGRESO A LA CARRERA PÚBLICA MAGISTERIAL DE LOS PROFESORES NOMBRADOS INTERINAMENTE QUE FUERON RETIRADOS POR APLICACIÓN DE LA RESOLUCIÓN DE · SECRETARÍA GENERAL 2078-2014-MINEDU (EN RELATORÍA 28/06/2023)"
+      },
+      {
+        "fecha": "2022-06-14",
+        "estado": "CON DICTAMEN",
+        "detalle": "Presupuesto y Cuenta General de la República · EN MAYORÍA - INHIBICIÓN - INHIBICIÓN"
+      },
+      {
+        "fecha": "2021-12-17",
+        "estado": "EN COMISIÓN",
+        "detalle": "Presupuesto y Cuenta General de la República · Educación, Juventud y Deporte"
+      },
+      {
+        "fecha": "2021-12-13",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE DISPONE LA REINCORPORACIÓN EXCEPCIONAL DE LOS DOCENTES INTERINOS QUE FUERON CESADOS A RAÍZ DE LA DACIÓN DE LA LEY 29062-LEY DE LA CARRERA PÚBLICA MAGISTERIAL DE LA LEY 29944-LEY DE REFORMA MAGISTERIAL, Y NORMAS COMPLEMENTARIAS, QUE A LA FECHA CUENTEN CON TÍTULO PROFESIONAL EMITIDO POR INSTITUTOS SUPERIOR PEDAGÓGICO Y UNIVERSIDAD"
       }
     ]
   },
@@ -32089,6 +34367,125 @@
         "fecha": "2023-11-07",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA LA LEY N° 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR A FIN DE SIMPLIFICAR EL ACCESO A LOS PROCEDIMIENTOS DE BAJA Y SUSPENSIÓN DE SERVICIOS PÚBLICOS"
+      }
+    ]
+  },
+  "ley-32033": {
+    "proyecto": "07211/2023-CR",
+    "acumulados": [
+      "01614/2021-CR",
+      "04542/2022-CR",
+      "04969/2022-CR",
+      "06076/2023-CR",
+      "06273/2023-CR",
+      "07176/2023-CR",
+      "07254/2023-CR",
+      "07276/2023-CR",
+      "07286/2023-CR",
+      "07288/2023-CR",
+      "07289/2023-CR",
+      "07290/2023-CR",
+      "07295/2023-CR",
+      "07296/2023-CR",
+      "07297/2023-CR",
+      "07306/2023-CR",
+      "07307/2023-CR",
+      "07309/2023-CR",
+      "07313/2023-CR",
+      "07357/2023-CR",
+      "07378/2023-CR",
+      "07380/2023-CR",
+      "07384/2023-CR",
+      "07392/2023-CR",
+      "07408/2023-CR",
+      "07416/2023-CR",
+      "07423/2023-CR",
+      "07428/2023-CR",
+      "07456/2023-CR",
+      "07457/2023-CR",
+      "07459/2023-CR",
+      "07514/2023-CR",
+      "07516/2023-CR",
+      "07531/2023-CR",
+      "07641/2023-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2024-05-20",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32033 - LEY QUE GARANTIZA Y PROMUEVE EL ACCESO Y USO A LOS MEDICAMENTOS GENÉRICOS EN DENOMINACIÓN COMÚN INTERNACIONAL (DCI) Y FORTALECE LA REGULACIÓN DE LOS PRODUCTOS FAMACÉUTICOS Y DISPOSITIVOS MÉDICOS EN BENEFICIO DE LOS PACIENTES Y USUARIOS"
+      },
+      {
+        "fecha": "2024-05-19",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 32033"
+      },
+      {
+        "fecha": "2024-05-15",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 193 - LEY QUE GARANTIZA Y PROMUEVE EL ACCESO Y USO A LOS MEDICAMENTOS GENÉRICOS EN DENOMINACIÓN COMÚN INTERNACIONAL (DCI) Y FORTALECE LA REGULACIÓN DE LOS PRODUCTOS FARMACÉUTICOS Y DISPOSITIVOS MÉDICOS EN BENEFICIO DE LOS PACIENTES Y USUARIOS"
+      },
+      {
+        "fecha": "2024-05-09",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 92 votos a favor, 1 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ4NjA0/pdf",
+        "votos": {
+          "favor": 92,
+          "contra": 1,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2024-05-09",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 92 votos a favor, 1 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTg2NTc4/pdf",
+        "votos": {
+          "favor": 92,
+          "contra": 1,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2024-05-09",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE SALUD Y DE DEFENSA DEL CONSUMIDOR - LEY QUE GARANTIZA Y PROMUEVE EL ACCESO Y USO A LOS · MEDICAMENTOS GENÉRICOS EN DENOMINACIÓN COMÚN INTERNACIONAL (DCI) Y FORTALECE LA REGULACIÓN DE LOS PRODUCTOS FARMACÉUTICOS Y DISPOSITIVOS MÉDICOS EN BENEFICIO DE LOS PACIENTES Y USUARIOS (19:25 HORAS)"
+      },
+      {
+        "fecha": "2024-05-09",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE SALUD Y DE DEFENSA DEL CONSUMIDOR - LEY QUE GARANTIZA Y PROMUEVE EL ACCESO Y USO A LOS MEDICAMENTOS GENÉRICOS EN DENOMINACIÓN COMÚN INTERNACIONAL (DCI) Y FORTALECE LA REGULACIÓN DE LOS PRODUCTOS FARMACÉUTICOS Y DISPOSITIVOS MÉDICOS EN BENEFICIO DE LOS PACIENTES Y USUARIOS (EN RELATORÍA 09/05/2024)"
+      },
+      {
+        "fecha": "2024-05-07",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE MAYO DE 2024, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE JUSTICIA RESPECTO DEL PROYECTO DE LEY 7378; LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE SALUD, Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-04-30",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 30 DE ABRIL DE 2024, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE SALUD RESPECTO DE LOS PROYECTOS DE LEY 6273, 7176, 7211, 7254, 7307 Y 7457; Y LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE ECONOMÍA RESPECTO DEL PROYECTO DE LEY 7211, Y LA AMPLIACIÓN DE AGENDA."
+      },
+      {
+        "fecha": "2024-04-19",
+        "estado": "CON DICTAMEN",
+        "detalle": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29459, LEY DE LOS PRODUCTOS FARMACÉUTICOS, DISPOSITIVOS MÉDICOS Y PRODUCTOS SANITARIOS, A FIN DE AMPLIAR LA PROTECCIÓN AL CONSUMIDOR"
+      },
+      {
+        "fecha": "2024-04-16",
+        "estado": "EN COMISIÓN",
+        "detalle": "Economía, Banca, Finanzas e Inteligencia Financiera · EL CONSEJO DIRECTIVO, EN SESIÓN DEL 16 DE ABRIL DE 2024, ACORDÓ QUE, EN FORMA EXCEPCIONAL, PASE PARA ESTUDIO Y DICTAMEN DE LA COMISIÓN DE ECONOMÍA, COMO TERCERA COMISIÓN"
+      },
+      {
+        "fecha": "2024-03-11",
+        "estado": "EN COMISIÓN",
+        "detalle": "Salud y Población · Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
+      },
+      {
+        "fecha": "2024-03-07",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE FACILITA EL ACCESO UNIVERSAL DE LA POBLACIÓN A MEDICAMENTOS GENÉRICOS Y PROMUEVE LA INFORMACIÓN ADECUADA AL USUARIO"
       }
     ]
   },
@@ -35708,6 +38105,304 @@
       }
     ]
   },
+  "ley-32237": {
+    "proyecto": "05341/2022-CR",
+    "acumulados": [
+      "01539/2021-CR",
+      "03710/2022-CR",
+      "04681/2022-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2025-01-10",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32237 - LEY QUE MODIFICA LA LEY 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, CON EL OBJETO DE FORTALECER EL DERECHO FUNDAMENTAL A LA IDENTIDAD"
+      },
+      {
+        "fecha": "2025-01-09",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 32237"
+      },
+      {
+        "fecha": "2024-12-16",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 133 - LEY QUE MODIFICA LA LEY 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, CON EL OBJETO DE FORTALECER EL DERECHO FUNDAMENTAL A LA IDENTIDAD"
+      },
+      {
+        "fecha": "2024-12-11",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 97 votos a favor, 0 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc4NzEx/pdf",
+        "votos": {
+          "favor": 97,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2024-12-11",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 100 votos a favor, 0 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ3MzM5/pdf",
+        "votos": {
+          "favor": 100,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2024-12-11",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, CON EL OBJETO DE · FORTALECER EL DERECHO FUNDAMENTAL A LA IDENTIDAD"
+      },
+      {
+        "fecha": "2024-08-20",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 20 DE AGOSTO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-07-31",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "POR CULMINACIÓN DE LEGISLATURA 2023-2024"
+      },
+      {
+        "fecha": "2023-11-07",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE NOVIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-11-06",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 6 DE NOVIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2023-10-23",
+        "estado": "CON DICTAMEN",
+        "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, CON EL OBJETO DE FORTALECER EL DERECHO FUNDAMENTAL A LA IDENTIDAD DE LAS PERSONAS (EN RELATORÍA 23/10/2023)"
+      },
+      {
+        "fecha": "2023-06-15",
+        "estado": "EN COMISIÓN",
+        "detalle": "Constitución y Reglamento"
+      },
+      {
+        "fecha": "2023-06-14",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE ESTABLECE LA GRATUIDAD EN EL TRÁMITE DE ACTUALIZACIÓN DE DATOS EN EL DNI CUANDO EL TITULAR RECTIFIQUE SU DECISIÓN INICIAL Y SE CONSTITUYA EN DONANTE DE ÓRGANOS Y TEJIDOS."
+      }
+    ]
+  },
+  "ley-32238": {
+    "proyecto": "07712/2023-CR",
+    "acumulados": [
+      "08306/2023-CR",
+      "08354/2023-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2025-01-10",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32238 - LEY QUE PROMUEVE LA UNIDAD FAMILIAR EN LA CARRERA PÚBLICA MAGISTERIAL, MODIFICANDO EL ARTÍCULO 68 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL"
+      },
+      {
+        "fecha": "2025-01-09",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 32238"
+      },
+      {
+        "fecha": "2024-12-16",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 134 - LEY QUE PROMUEVE LA UNIDAD FAMILIAR EN LA CARRERA PÚBLICA MAGISTERIAL, MODIFICANDO EL ARTÍCULO 68 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL"
+      },
+      {
+        "fecha": "2024-11-29",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 97 votos a favor, 0 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU3ODAy/pdf",
+        "votos": {
+          "favor": 97,
+          "contra": 0,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2024-11-29",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 102 votos a favor, 0 en contra y 3 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQwOTk2/pdf",
+        "votos": {
+          "favor": 102,
+          "contra": 0,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2024-11-29",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN - LEY QUE PROMUEVE LA UNIDAD FAMILIAR EN LA CARRERA PÚBLICA MAGISTERIAL, MODIFICANDO EL ARTÍCULO 68 DE LA LEY 29944, LEY · DE REFORMA MAGISTERIAL"
+      },
+      {
+        "fecha": "2024-11-29",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 29 DE NOVIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-09-03",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 3 DE SETIEMBRE DE 2024, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2024-08-07",
+        "estado": "CON DICTAMEN",
+        "detalle": "Educación, Juventud y Deporte · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE PROMUEVE LA UNIDAD FAMILIAR EN LA CARRERA PÚBLICA MAGISTERIAL, MODIFICANDO EL ARTÍCULO 68 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL (EN RELATORÍA 07/08/2024)"
+      },
+      {
+        "fecha": "2024-05-02",
+        "estado": "EN COMISIÓN",
+        "detalle": "Educación, Juventud y Deporte"
+      },
+      {
+        "fecha": "2024-04-29",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE PROMUEVE LA UNIDAD FAMILIAR EN LA CARRERA PÚBLICA MAGISTERIAL, MODIFICANDO EL ARTÍCULO 68° DE LA LEY N° 29944, LEY DE REFORMA MAGISTERIAL"
+      }
+    ]
+  },
+  "ley-32242": {
+    "proyecto": "05588/2022-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2025-01-11",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32242 - LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, PARA ASEGURAR LA DESTITUCIÓN AUTOMÁTICA DEL DIRECTOR, DEL PROFESOR, DEL AUXILIAR O DEL PERSONAL ADMINISTRATIVO DE UN CENTRO EDUCATIVO PÚBLICO O PRIVADO CON CONDENA PRIVATIVA DE LIBERTAD EFECTIVA O SUSPENDIDA E IMPEDIR DE MANERA PERMANENTE SU INGRESO A LA CARRERA PÚBLICA MAGISTERIAL"
+      },
+      {
+        "fecha": "2025-01-10",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 32242"
+      },
+      {
+        "fecha": "2025-01-10",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, PARA ASEGURAR LA DESTITUCIÓN AUTOMÁTICA DEL DIRECTOR, DEL PROFESOR, DEL AUXILIAR O DEL PERSONAL ADMINISTRATIVO DE UN CENTRO EDUCATIVO PÚBLICO O PRIVADO CON CONDENA PRIVATIVA DE LIBERTAD EFECTIVA O SUSPENDIDA E IMPEDIR DE MANERA PERMANENTE SU INGRESO A LA CARRERA PÚBLICA MAGISTERIAL (PROMULGACIÓN)"
+      },
+      {
+        "fecha": "2024-12-02",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 104 - LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, PARA ASEGURAR LA DESTITUCIÓN AUTOMÁTICA DEL DIRECTOR, DEL PROFESOR, DEL AUXILIAR O DEL PERSONAL ADMINISTRATIVO DE UN CENTRO EDUCATIVO PÚBLICO O PRIVADO CON CONDENA PRIVATIVA DE LIBERTAD EFECTIVA O SUSPENDIDA E IMPEDIR DE MANERA PERMANENTE SU INGRESO A LA CARRERA PÚBLICA MAGISTERIAL"
+      },
+      {
+        "fecha": "2024-11-21",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc1Nzcz/pdf"
+      },
+      {
+        "fecha": "2024-11-21",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN PRESENTADA POR EL CONGRESISTA QUIROZ BARBOZA A LA SEGUNDA VOTACIÓN"
+      },
+      {
+        "fecha": "2024-11-21",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA) · 52 votos a favor, 29 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc1Nzky/pdf",
+        "votos": {
+          "favor": 52,
+          "contra": 29,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2024-11-07",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (NO APROBADA)",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc1Nzk3/pdf"
+      },
+      {
+        "fecha": "2024-11-07",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "EL CONGRESISTA SÁNCHEZ PALOMINO PRESENTÓ RECONSIDERACIÓN A LA PRIMERA VOTACIÓN"
+      },
+      {
+        "fecha": "2024-11-07",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 43 votos a favor, 10 en contra y 17 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc1ODEz/pdf",
+        "votos": {
+          "favor": 43,
+          "contra": 10,
+          "abstencion": 17
+        }
+      },
+      {
+        "fecha": "2024-11-07",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE SE AGOTE EL DEBATE Y PASE A VOTACIÓN EL TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN (APROBADA)"
+      },
+      {
+        "fecha": "2024-10-31",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN - LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, PARA ASEGURAR LA DESTITUCIÓN AUTOMÁTICA DEL DIRECTOR, DEL PROFESOR, DEL AUXILIAR O DEL PERSONAL ADMINISTRATIVO DE UN CENTRO EDUCATIVO PÚBLICO O PRIVADO CON CONDENA PRIVATIVA DE LIBERTAD EFECTIVA O SUSPENDIDA E IMPEDIR DE MANERA PERMANENTE SU INGRESO A LA CARRERA PÚBLICA MAGISTERIAL"
+      },
+      {
+        "fecha": "2024-10-17",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "PASÓ A UN CUARTO INTERMEDIO"
+      },
+      {
+        "fecha": "2024-10-17",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE EDUCACIÓN (RECHAZADA)"
+      },
+      {
+        "fecha": "2024-10-10",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN - LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, PARA ASEGURAR LA DESTITUCIÓN AUTOMÁTICA DEL DIRECTOR, DEL PROFESOR O DEL PERSONAL ADMINISTRATIVO DE UN CENTRO EDUCATIVO PÚBLICO O PRIVADO CON CONDENA PRIVATIVA DE LIBERTAD EFECTIVA O SUSPENDIDA E IMPEDIR DE MANERA PERMANENTE SU INGRESO A LA CARRERA PÚBLICA MAGISTERIAL"
+      },
+      {
+        "fecha": "2024-09-18",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "PASÓ A UN CUARTO INTERMEDIO"
+      },
+      {
+        "fecha": "2024-09-18",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE EDUCACIÓN (RECHAZADA)"
+      },
+      {
+        "fecha": "2024-09-18",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN - LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, PARA ASEGURAR LA DESTITUCIÓN AUTOMÁTICA DEL DIRECTOR, DEL PROFESOR O DEL PERSONAL ADMINISTRATIVO DE UN CENTRO EDUCATIVO PÚBLICO O PRIVADO CON CONDENA PRIVATIVA DE LIBERTAD EFECTIVA O SUSPENDIDA E IMPEDIR DE MANERA PERMANENTE SU INGRESO A LA CARRERA PÚBLICA MAGISTERIAL"
+      },
+      {
+        "fecha": "2024-09-09",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 9 DE SETIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-09-03",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 3 DE SETIEMBRE DE 2024, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2024-07-04",
+        "estado": "CON DICTAMEN",
+        "detalle": "Educación, Juventud y Deporte · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, PARA ASEGURAR LA DESTITUCIÓN AUTOMÁTICA DEL DIRECTOR, DEL PROFESOR O DEL PERSONAL ADMINISTRATIVO DE UN CENTRO EDUCATIVO PÚBLICO O PRIVADO CON CONDENA PRIVATIVA DE LIBERTAD EFECTIVA O SUSPENDIDA E IMPEDIR DE MANERA PERMANENTE SU INGRESO A LA CARRERA PÚBLICA MAGISTERIAL (EN RELATORÍA EL 04/07/2024)"
+      },
+      {
+        "fecha": "2023-07-20",
+        "estado": "EN COMISIÓN",
+        "detalle": "Educación, Juventud y Deporte"
+      },
+      {
+        "fecha": "2023-07-18",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA EL ARTÍCULO 49 DE LA LEY 29944, \"LEY DE REFORMA MAGISTERIAL\", QUE ASEGURA LA DESTITUCIÓN AUTOMÁTICA E IMPIDE DE MANERA PERMANENTE EL INGRESO O REINGRESO A LA CARRERA PÚBLICA MAGISTERIAL DEL DIRECTOR, PROFESOR Y/0 PERSONAL ADMINISTRATIVO DE UN CENTRO EDUCATIVO PÚBLICO O PRIVADO, CON CONDENA PRIVATIVA DE LA LIBERTAD, EFECTIVA O SUSPENDIDA"
+      }
+    ]
+  },
   "ley-32243": {
     "proyecto": "01964/2021-CR",
     "acumulados": [],
@@ -37468,6 +40163,140 @@
         "fecha": "2025-02-25",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, PARA GARANTIZAR LA INTEGRIDAD DEL VOTO"
+      }
+    ]
+  },
+  "ley-32304": {
+    "proyecto": "00758/2021-CR",
+    "acumulados": [
+      "00968/2021-CR",
+      "03305/2022-CR",
+      "04127/2022-CR",
+      "04370/2022-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2025-04-29",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "FE DE ERRATAS"
+      },
+      {
+        "fecha": "2025-04-17",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32304 - LEY QUE REGULA LAS ESCUELAS SUPERIORES DE FORMACIÓN ARTÍSTICA Y LA CARRERA PÚBLICA DE SUS DOCENTES, Y DICTA OTRAS DISPOSICIONES"
+      },
+      {
+        "fecha": "2025-04-16",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE REGULA LAS ESCUELAS SUPERIORES DE FORMACIÓN ARTÍSTICA Y LA CARRERA PÚBLICA DE SUS DOCENTES, Y DICTA OTRAS DISPOSICIONES (INSISTENCIA)"
+      },
+      {
+        "fecha": "2025-04-10",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA (APROBADA) · 61 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIyNjg2/pdf",
+        "votos": {
+          "favor": 61,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2025-04-10",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 10 DE ABRIL DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2025-03-10",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 10 DE MARZO DE 2025, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2025-01-07",
+        "estado": "CON DICTAMEN",
+        "detalle": "Educación, Juventud y Deporte · POR UNANIMIDAD - INSISTENCIA - LEY QUE REGULA LAS ESCUELAS SUPERIORES DE FORMACIÓN ARTÍSTICA Y LA CARRERA PÚBLICA DE SUS DOCENTES, Y DICTA OTRAS DISPOSICIONES (EN RELATORÍA 7/1/2025)"
+      },
+      {
+        "fecha": "2024-07-04",
+        "estado": "EN COMISIÓN",
+        "detalle": "Educación, Juventud y Deporte"
+      },
+      {
+        "fecha": "2024-07-04",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "LEY QUE REGULA LAS ESCUELAS SUPERIORES DE FORMACIÓN ARTÍSTICA Y LA CARRERA PÚBLICA DE SUS DOCENTES, Y DICTA OTRAS DISPOSICIONES"
+      },
+      {
+        "fecha": "2024-06-13",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 231 - LEY QUE REGULA LAS ESCUELAS SUPERIORES DE FORMACIÓN ARTÍSTICA Y LA CARRERA PÚBLICA DE SUS DOCENTES, Y DICTA OTRAS DISPOSICIONES"
+      },
+      {
+        "fecha": "2024-05-30",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 78 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIyNzI3/pdf",
+        "votos": {
+          "favor": 78,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2024-05-30",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 83 votos a favor, 0 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc2Mjc5/pdf",
+        "votos": {
+          "favor": 83,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2024-05-30",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN (19:40 H) - LEY QUE REGULA LAS ESCUELAS SUPERIORES DE FORMACIÓN ARTÍSTICA Y LA CARRERA PÚBLICA DE SUS DOCENTES, Y DICTA OTRAS DISPOSICIONES"
+      },
+      {
+        "fecha": "2024-05-30",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN - LEY QUE REGULA LAS ESCUELAS SUPERIORES DE FORMACIÓN ARTÍSTICA Y LA CARRERA PÚBLICA DE SUS DOCENTES, Y DICTA OTRAS DISPOSICIONES"
+      },
+      {
+        "fecha": "2024-05-09",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "SE INICIÓ EL DEBATE Y PASÓ A UN CUARTO INTERMEDIO"
+      },
+      {
+        "fecha": "2023-12-14",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN - LEY QUE REGULA LAS ESCUELAS SUPERIORES DE FORMACIÓN ARTÍSTICA Y LA CARRERA PÚBLICA DE SUS DOCENTES, Y DICTA · OTRAS DISPOSICIONES"
+      },
+      {
+        "fecha": "2023-12-11",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE DICIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-12-04",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 4 DE DICIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2023-05-08",
+        "estado": "CON DICTAMEN",
+        "detalle": "Educación, Juventud y Deporte · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE REGULA LAS ESCUELAS SUPERIORES DE FORMACIÓN ARTÍSTICA Y LA CARRERA PÚBLICA DE SUS DOCENTES, Y DICTA OTRAS DISPOSICIONES.- CON FECHA 21 DE NOVIEMBRE DE 2023 LA COMISIÓN DE EDUCACIÓN ACORDÓ LA DESACUMULACIÓN DEL PROYECTO DE LEY 3305 DEL DICTAMEN RECAÍDO EN EL PROYECTO DE LEY 758 Y OTROS (EN RELATORÍA 22/11/2023)"
+      },
+      {
+        "fecha": "2021-11-19",
+        "estado": "EN COMISIÓN",
+        "detalle": "Educación, Juventud y Deporte"
+      },
+      {
+        "fecha": "2021-11-17",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE REGULA A LAS ESCUELAS DE EDUCACIÓN SUPERIOR PROFESIONAL ARTÍSTICA"
       }
     ]
   },
@@ -39558,6 +42387,93 @@
         "fecha": "2022-06-09",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA LA LEY UNIVERSITARIA LEY Nº 30220 Y LA LEY 28238, LEY GENERAL DEL VOLUNTARIADO"
+      }
+    ]
+  },
+  "ley-32409": {
+    "proyecto": "02891/2022-CR",
+    "acumulados": [
+      "00807/2021-CR",
+      "03310/2022-CR",
+      "06165/2023-CR",
+      "06199/2023-CR",
+      "06293/2023-CR",
+      "07026/2023-CR",
+      "07027/2023-CR",
+      "07055/2023-CR",
+      "07711/2023-CR",
+      "09719/2024-CR",
+      "10167/2024-CR",
+      "10475/2024-CR",
+      "10992/2024-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2025-07-08",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32409 - LEY QUE MODIFICA LA LEY 28131, LEY DEL ARTISTA INTÉRPRETE Y EJECUTANTE, A FIN DE FORTALECER SUS DERECHOS"
+      },
+      {
+        "fecha": "2025-06-17",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 351 - LEY QUE MODIFICA LA LEY 28131, LEY DEL ARTISTA INTÉRPRETE Y EJECUTANTE, A FIN DE FORTALECER SUS DERECHOS"
+      },
+      {
+        "fecha": "2025-06-11",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 95 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE0OTA3/pdf",
+        "votos": {
+          "favor": 95,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2025-06-11",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRABAJO · 101 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzAyNjMw/pdf",
+        "votos": {
+          "favor": 101,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2025-06-11",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRABAJO - LEY QUE MODIFICA LA LEY 28131, LEY DEL ARTISTA INTÉRPRETE Y EJECUTANTE, A FIN DE FORTALECER SUS DERECHOS"
+      },
+      {
+        "fecha": "2025-06-10",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 10 DE JUNIO DE 2025, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DEFENSA DEL CONSUMIDOR RESPECTO DEL PROYECTO DE LEY 7055, LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE ECONOMÍA RESPECTO DEL PROYECTO DE LEY 7711, Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2025-05-21",
+        "estado": "CON DICTAMEN",
+        "detalle": "Cultura y Patrimonio Cultural · EN MAYORÍA - FÓRMULA SUSTITUTORIA - NUEVA LEY DEL ARTISTA (EN RELATORÍA 10/06/2025)"
+      },
+      {
+        "fecha": "2025-05-08",
+        "estado": "CON DICTAMEN",
+        "detalle": "Trabajo y Seguridad Social · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28131, LEY DEL ARTISTA INTÉRPRETE Y EJECUTANTE, A FIN DE FORTALECER SUS DERECHOS"
+      },
+      {
+        "fecha": "2025-03-10",
+        "estado": "EN COMISIÓN",
+        "detalle": "Cultura y Patrimonio Cultural · EL CONSEJO DIRECTIVO, EN SESIÓN DEL 10 DE MARZO DE 2025, ACORDÓ QUE EL PROYECTO DE LEY 2891 PASE A LA COMISIÓN DE CULTURA, COMO SEGUNDA COMISIÓN"
+      },
+      {
+        "fecha": "2022-08-26",
+        "estado": "EN COMISIÓN",
+        "detalle": "Trabajo y Seguridad Social"
+      },
+      {
+        "fecha": "2022-08-25",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY 28131, LEY DEL ARTISTA INTÉRPRETE Y EJECUTANTE"
       }
     ]
   },
@@ -41711,6 +44627,85 @@
         "fecha": "2022-08-02",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA LA LEY 27337, NUEVO CÓDIGO DE NIÑOS Y ADOLESCENTE, A EFECTO DE GARANTIZAR LOS DERECHOS DE PARTICIPACIÓN Y LIBERTAD DE EXPRESIÓN DE LOS MENORES"
+      }
+    ]
+  },
+  "ley-32618": {
+    "proyecto": "11100/2024-CR",
+    "acumulados": [
+      "05665/2023-CR",
+      "06284/2023-CR",
+      "09623/2024-CR",
+      "11745/2024-CR",
+      "13282/2025-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2026-05-30",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32618 - LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, PARA INCORPORAR EN SUS ALCANCES A LOS PROFESORES DE LAS INSTITUCIONES EDUCATIVAS DE EDUCACIÓN BÁSICA Y DE EDUCACIÓN TÉCNICO-PRODUCTIVA DE LOS ESTABLECIMIENTOS PENITENCIARIOS Y UNIVERSIDADES PÚBLICAS"
+      },
+      {
+        "fecha": "2026-05-15",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 183 - LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, PARA INCORPORAR EN SUS ALCANCES A LOS PROFESORES DE LAS INSTITUCIONES EDUCATIVAS DE EDUCACIÓN BÁSICA Y DE EDUCACIÓN TÉCNICO-PRODUCTIVA DE LOS ESTABLECIMIENTOS PENITENCIARIOS Y UNIVERSIDADES PÚBLICAS"
+      },
+      {
+        "fecha": "2026-05-07",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 75 votos a favor, 10 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk0MTky/pdf",
+        "votos": {
+          "favor": 75,
+          "contra": 10,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2026-05-07",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 76 votos a favor, 10 en contra y 4 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk0MTg2/pdf",
+        "votos": {
+          "favor": 76,
+          "contra": 10,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2026-05-07",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO - LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, PARA INCORPORAR EN SUS ALCANCES A LOS PROFESORES DE LAS INSTITUCIONES EDUCATIVAS DE EDUCACIÓN BÁSICA Y DE EDUCACIÓN TÉCNICO-PRODUCTIVA DE LOS ESTABLECIMIENTOS PENITENCIARIOS Y UNIVERSIDADES PÚBLICAS"
+      },
+      {
+        "fecha": "2026-05-07",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RATIFICACIÓN DEL ACUERDO DE LA JUNTA DE PORTAVOCES (APROBADA)"
+      },
+      {
+        "fecha": "2026-05-07",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA, RESPECTO DE LOS PROYECTOS DE LEY 5665 Y 9623 - LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, PARA · INCORPORAR EN SUS ALCANCES A LOS PROFESORES DE LAS INSTITUCIONES EDUCATIVAS DE EDUCACIÓN BÁSICA Y DE EDUCACIÓN DE TÉCNICOPRODUCTIVA DE LOS ESTABLECIMIENTOS PENITENCIARIOS (DERIVADO A RELATORÍA 7/05/2026)"
+      },
+      {
+        "fecha": "2026-04-30",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 30 DE ABRIL DE 2026, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE EDUCACIÓN RESPECTO DEL PROYECTO DE LEY 5665, LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE PRESUPUESTO SOBRE LOS PROYECTOS DE LEY 11100, 11745 Y 13282, Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2025-12-04",
+        "estado": "CON DICTAMEN",
+        "detalle": "Educación, Juventud y Deporte · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, PARA INCORPORAR A LOS DOCENTES DE EDUCACIÓN BÁSICA Y TÉCNICO-PRODUCTIVA DEL INSTITUTO NACIONAL PENITENCIARIO (INPE) Y DE LAS INSTITUCIONES EDUCATIVAS ADMINISTRADAS POR LAS UNIVERSIDADES PÚBLICAS DENTRO DE SUS ALCANCES"
+      },
+      {
+        "fecha": "2025-05-13",
+        "estado": "EN COMISIÓN",
+        "detalle": "Presupuesto y Cuenta General de la República · Educación, Juventud y Deporte"
+      },
+      {
+        "fecha": "2025-05-12",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE INCORPORA A LOS DOCENTES DE LAS INSTITUCIONES DE EDUCACIÓN BÁSICA REGULAR ADMINISTRADOS POR LAS UNIVERSIDADES PÚBLICAS, DENTRO DE LOS ALCANCES DE LA LEY N°29944 Y LEY N°31378, LEY DE REFORMA MAGISTERIAL"
       }
     ]
   },

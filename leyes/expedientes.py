@@ -36,13 +36,23 @@ def actos_modificatorios(clave):
     return {cambio.acto.id: cambio.acto.publicacion.isoformat() for cambio in compilacion.lectura(clave).cambios}
 
 
-def leyes_modificatorias():
+def reunir_publicaciones(por_norma):
+    """Give each act its publication date, which must be the same in every text the act modifies."""
     halladas = {}
-    for clave in normas.codigos():
-        for acto, publicacion in actos_modificatorios(clave).items():
-            if acto.startswith("ley-"):
-                halladas.setdefault(acto, publicacion)
-    return halladas
+    for clave, actos in por_norma:
+        for acto, publicacion in actos.items():
+            anterior, donde = halladas.setdefault(acto, (publicacion, clave))
+            if anterior != publicacion:
+                raise ValueError(f"{acto} con dos fechas de publicación: {anterior} en {donde}, {publicacion} en {clave}")
+    return {acto: publicacion for acto, (publicacion, _) in halladas.items()}
+
+
+def publicaciones_de_actos():
+    return reunir_publicaciones((clave, actos_modificatorios(clave)) for clave in normas.codigos())
+
+
+def leyes_modificatorias():
+    return {acto: publicacion for acto, publicacion in publicaciones_de_actos().items() if acto.startswith("ley-")}
 
 
 def unidades(ley):

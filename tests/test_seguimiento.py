@@ -44,6 +44,11 @@ class SeguimientoTest(unittest.TestCase):
         self.assertEqual(seguimiento.ubicar("vista", 1524, lambda url: entrada.encode()), "vista/C91DF2DC")
         self.assertIsNone(seguimiento.ubicar("vista", 1523, lambda url: entrada.encode()))
 
+    def test_un_proyecto_municipal_lleva_el_sufijo_gl(self):
+        renglones = [renglon.replace("Proponente: Congreso", "Proponente: Municipalidades") for renglon in FICHA]
+
+        self.assertEqual(seguimiento.leer(renglones)["sufijo"], "GL")
+
     def test_un_proponente_desconocido_deja_el_numero_sin_sufijo(self):
         renglones = [renglon.replace("Proponente: Congreso", "Proponente: Colegio Profesional") for renglon in FICHA]
 

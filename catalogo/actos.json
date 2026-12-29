@@ -3429,5 +3429,101 @@
     "publicacion": "2024-05-09",
     "captura": "congreso-ley-32016",
     "clase": "modificación"
+  },
+  "expediente-009-2001-ai-tc": {
+    "titulo": "Sentencia del Tribunal Constitucional sobre la Ley 27153, de juegos de casino y máquinas tragamonedas",
+    "norma": "pe-ley-casinos-tragamonedas-ley-27153",
+    "publicacion": "2002-02-02",
+    "fuente": "https://www.tc.gob.pe/jurisprudencia/2002/00009-2001-AI.html",
+    "clase": "sentencia"
+  },
+  "expediente-0021-2012-pi-tc": {
+    "titulo": "Sentencia del Tribunal Constitucional sobre la Ley 29944, de Reforma Magisterial",
+    "norma": "pe-ley-reforma-magisterial-ley-29944",
+    "publicacion": "2015-04-24",
+    "fuente": "https://www.tc.gob.pe/jurisprudencia/2015/00021-2012-AI%2000008-2013-AI%2000009-2013-AI%2000010-2013-AI%2000013-2013-AI.html",
+    "clase": "sentencia"
+  },
+  "ley-29459": {
+    "titulo": "Ley 29459. Ley de los Productos Farmacéuticos, Dispositivos Médicos y Productos Sanitarios",
+    "norma": "pe-ley-general-salud-ley-26842",
+    "publicacion": "2009-11-26",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29459.pdf",
+    "clase": "derogación"
+  },
+  "ley-32304": {
+    "titulo": "Ley 32304. Ley que regula las escuelas superiores de formación artística y la carrera pública de sus docentes, y dicta otras disposiciones",
+    "norma": "pe-ley-reforma-magisterial-ley-29944",
+    "publicacion": "2025-04-17",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32304-TXM.pdf",
+    "clase": "derogación",
+    "vigencia": {
+      "desde": "2025-04-18",
+      "no_antes": "2025-04-18",
+      "clausula": "La presente ley se ejecuta al día siguiente de la publicación de su reglamento.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32304-TXM.pdf",
+      "criterio": "Rige desde el día siguiente de su publicación. La disposición decimocuarta aplaza su ejecución, no su vigencia: la decimotercera cuenta el plazo para aprobar el reglamento desde la entrada en vigor de la ley."
+    }
+  },
+  "ley-29090": {
+    "titulo": "Ley 29090. Ley de Regulación de Habilitaciones Urbanas y de Edificaciones",
+    "norma": "pe-ley-regularizacion-edificaciones-ley-27157",
+    "publicacion": "2007-09-25",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29090.pdf",
+    "clase": "derogación",
+    "vigencia": {
+      "desde": "2008-09-28",
+      "no_antes": "2007-09-26",
+      "clausula": "La presente Ley entra en vigencia al día siguiente de la publicación de los Reglamentos, para cuyo efecto el plazo se encuentra establecido en la Primera Disposición Final",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29090.pdf",
+      "criterio": "Novena disposición final. Los tres reglamentos, los Decretos Supremos 024, 025 y 026-2008-VIVIENDA, se publicaron el 27 de septiembre de 2008."
+    }
+  },
+  "ley-27178": {
+    "titulo": "Ley 27178. Ley del Servicio Militar",
+    "norma": "pe-ley-organica-reniec-ley-26497",
+    "publicacion": "1999-09-29",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27178.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2000-01-01",
+      "no_antes": "1999-09-30",
+      "clausula": "La presente ley entrará en vigencia a partir del 1 de enero del año 2000, salvo la Segunda y Cuarta Disposiciones Finales, que entrarán en vigencia al día siguiente de la publicación",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27178.pdf"
+    }
+  },
+  "decreto-supremo-031-2014-sa": {
+    "titulo": "Decreto Supremo 031-2014-SA. Reglamento de Infracciones y Sanciones de la Superintendencia Nacional de Salud",
+    "norma": "pe-reglamento-establecimientos-salud-ds-013-2006-sa",
+    "publicacion": "2014-11-06",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/061114T.pdf",
+    "clase": "derogación",
+    "vigencia": {
+      "desde": "2014-12-06",
+      "no_antes": "2014-11-07",
+      "clausula": "entrará en vigencia a los treinta (30) días calendario posteriores a su publicación en el diario oficial “El Peruano”",
+      "fuente": "https://spij.minjus.gob.pe/Normas/textos/061114T.pdf"
+    }
+  },
+  "ley-27796": {
+    "titulo": "Ley 27796. Modifica la Ley 27153, que regula la explotación de los juegos de casino y máquinas tragamonedas",
+    "norma": "pe-ley-casinos-tragamonedas-ley-27153",
+    "publicacion": "2002-07-26",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27796.pdf",
+    "clase": "modificación"
+  },
+  "decreto-supremo-008-2014-minedu": {
+    "titulo": "Decreto Supremo 008-2014-MINEDU. Modifica el Reglamento de la Ley de Reforma Magisterial",
+    "norma": "pe-reglamento-ley-reforma-magisterial-ds-004-2013-ed",
+    "publicacion": "2014-12-13",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/131214T.pdf",
+    "clase": "modificación"
+  },
+  "decreto-legislativo-1724": {
+    "titulo": "Decreto Legislativo 1724. Modifica la Ley sobre el Derecho de Autor en materia de proveedores de servicios digitales",
+    "norma": "pe-ley-derecho-autor-dleg-822",
+    "publicacion": "2026-02-07",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/Boletin_de_Normas_Legales/2026/NL20260207.pdf",
+    "clase": "modificación"
   }
 }

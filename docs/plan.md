@@ -30,8 +30,8 @@ python -m leyes check
 | 3. Four laws, procedure       | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure       | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                      | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
-| 5. National inventory         | Laws verified                                            | 140 of 157     | Open   |
-| 5. National inventory         | Laws with dated text                                     | 140 of 157     | Open   |
+| 5. National inventory         | Laws verified                                            | 146 of 157     | Open   |
+| 5. National inventory         | Laws with dated text                                     | 146 of 157     | Open   |
 | 5. First wave, text           | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text           | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure      | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
@@ -48,7 +48,7 @@ python -m leyes check
 | 5. Third wave, Tributario     | Inventory rows verified                                  | 5 of 5         | Closed |
 | 5. Third wave, Digital        | Inventory rows verified                                  | 5 of 5         | Closed |
 | 5. Third wave, short texts    | Inventory rows verified                                  | 30 of 30       | Closed |
-| 5. Third wave, medium texts   | Inventory rows verified                                  | 13 of 29       | Open   |
+| 5. Third wave, medium texts   | Inventory rows verified                                  | 19 of 29       | Open   |
 
 ## Milestone 1: text of the Constitution
 
@@ -662,12 +662,14 @@ buildings, the compensation fund for traffic accidents, and mining rights.
 
 ### Third wave: medium and long texts
 
-Thirteen rows are verified, seventeen texts in total: political organizations,
-the career of prosecutors, the law and the general regulation of the public
-registries, the regulations of the registries of real property, vehicles and
-companies, companies, insolvency, universities, negotiable instruments, military
-service, police discipline and universal health insurance. The last three have
-their regulation too. Sixteen rows are pending.
+Nineteen rows are verified, thirty-three texts in total: political
+organizations, the career of prosecutors, the law and the general regulation of
+the public registries, the regulations of the registries of real property,
+vehicles and companies, companies, insolvency, universities, negotiable
+instruments, military service, police discipline, universal health insurance,
+general health, the identity registry, the career of teachers, casinos,
+copyright and the regularization of buildings. From military service on, each
+row has its regulations too. Ten rows are pending.
 
 - **Political organizations.** Law 28711 starts on July 28, 2006, the day its
   article 2 names. Two changes of Law 29490 waited for the end of the elections
@@ -680,6 +682,16 @@ their regulation too. Sixteen rows are pending.
 - **Insolvency.** D. Leg. 1511 starts on June 8, 2020, the day after its
   regulation was published. D. Leg. 1189 starts 60 days after publication,
   except its change of article 74, which starts on August 22, 2015.
+- **General health.** Law 26842 starts on January 16, 1998, but its articles 49
+  to 75 and 88 to 95 start on July 21, 1997.
+- **Waiting for a regulation.** D. Leg. 1568 and 1595, on buildings, start a
+  number of days after their regulations. No approved regulation was found, so
+  the archive shows their changes as pending.
+- **Casinos.** Law 28945 repeals Law 28872 and keeps the text it gave to
+  articles 36 to 39.
+- **One date for each act.** SPIJ printed a wrong publication date for Law 27616
+  and D. Leg. 1451 in four texts. They are fixed, and the check now stops when
+  two texts give one act different dates.
 - **Votes.** The Permanent Commission marks some votes by hand on a printed
   table. Those lists were read by eye and add up to the totals on the sheet.
 

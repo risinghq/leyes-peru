@@ -6,8 +6,9 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from leyes import expedientes
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT =Path(__file__).resolve().parents[1]
 CAPTURA = "H682678"
 CAPTURA_PENAL = "H682692"
 EPIGRAFE = '"Artículo 108-B.- Feminicidio'
@@ -404,6 +405,16 @@ class ExpedientesTest(ConCopia):
         self.assertEqual(aceptado.returncode, 0, aceptado.stderr)
         self.assertEqual(self.leer("catalogo/expedientes.json"), anteriores | {"ley-25291": registro})
 
+    def test_un_acto_tiene_la_misma_fecha_de_publicacion_en_todos_los_textos(self):
+        predial = ("tributacion", {"ley-27616": "2001-12-29", "ley-27305": "2000-07-14"})
+
+        self.assertEqual(
+            expedientes.reunir_publicaciones([predial, ("municipalidades", {"ley-27616": "2001-12-29"})]),
+            {"ley-27616": "2001-12-29", "ley-27305": "2000-07-14"},
+        )
+        with self.assertRaisesRegex(ValueError, "ley-27616.*2001-12-29 en tributacion, 2004-12-29 en municipalidades"):
+            expedientes.reunir_publicaciones([predial, ("municipalidades", {"ley-27616": "2004-12-29"})])
+
     def test_una_ley_cuya_anotacion_solo_anuncia_el_texto_figura_entre_las_que_reforman(self):
         for ley, reforma in (
             ("ley-26182", "pe-ley-beneficios-sociales-dl-688 · 11"),
@@ -435,11 +446,11 @@ class ExpedientesTest(ConCopia):
         registro = {"proyecto": "00155/2006-CR", "acumulados": [], "fuente": fuente, "seguimientos": [publicada]}
 
         otro_anio = self.incorporar(registro | {"proyecto": "00155/2008-CR"}, "ley-29282")
-        omitido = self.incorporar(registro | {"acumulados": ["00030/2006-CR"]}, "ley-29282")
+        omitido = self.incorporar(registro | {"acumulados": ["09999/2006-CR"]}, "ley-29282")
         ajeno = self.incorporar(registro | {"proyecto": "00311/2006-CR"}, "ley-29282")
 
         self.assertIn("proyecto distinto del registro 2006: 00155/2008-CR, impreso 00155/2006-CR", otro_anio.stderr)
-        self.assertIn("proyecto ausente del registro 2006: 00030/2006-CR", omitido.stderr)
+        self.assertIn("proyecto ausente del registro 2006: 09999/2006-CR", omitido.stderr)
         self.assertIn("proyecto 00155 del período 2006 ausente del registro de ley-29282", ajeno.stderr)
 
     def test_incorporar_rechaza_un_recuento_que_no_aprueba_o_no_es_el_de_su_detalle(self):

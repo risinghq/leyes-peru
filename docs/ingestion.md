@@ -77,6 +77,10 @@ a new reform:
 A deferred act of a code uses the same `vigencia` entry. It clears the review
 entry that says the commencement date cannot be calculated.
 
+An act has one publication date in every text it modifies. `check` stops when
+two annotations give the same act different dates. Read the date in the gazette
+and correct the annotation that is wrong.
+
 ## Resolve a review entry
 
 Read the entry in `revision/<law>.tsv` and find the amending law. Only an entry
@@ -107,7 +111,8 @@ in the state `por revisar` needs a decision. These are the outcomes:
 
   An annotation that only mentions a ruling accepts `cerrar`, `suprimir` and
   `sin-efecto`. There, `cerrar` takes a list in `parrafos`. An annotation that
-  repeals a whole chapter or title accepts only `sin-efecto`.
+  repeals a whole chapter or title accepts only `sin-efecto` and
+  `por-reglamentar`.
 
 - **The date is known but SPIJ does not print it.** Add `vigencia` to the act.
   If only some articles start on that day, list them in `vigencia.unidades`. The
@@ -425,9 +430,9 @@ Some captures need one more key in `catalogo/instrumentos.json`:
 - `titulos_con_punto`: the capture prints the title of an article on the line
   above it and ends it with a period. `salvo` lists the lines that look like a
   title and are the end of the previous article.
-- `numeros_repetidos`: the publication gives two articles the same number. The
-  key lists the heading line of the second one, and its unit takes the suffix
-  `-repetido`.
+- `numeros_repetidos`: two articles or two dispositions of the law carry the
+  same number. The key lists the heading line of the second one, and its unit
+  takes the suffix `-repetido`.
 - `cuadros`: the article prints a table, and the capture gives one line per
   cell, or it lists requirements for several cases and some of them repeat. The
   key lists the heading line of each such unit. The checks for a repeated

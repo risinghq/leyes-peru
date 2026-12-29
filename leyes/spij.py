@@ -330,6 +330,8 @@ class Lector:
         if disposicion and self.espera is None:
             sumilla = self.tomar_sumilla()
             clave = f"{self.seccion}-{g.identificador(disposicion[1])}"
+            if numero in self.repetidos:
+                clave += "-repetido"
             self.abrir(clave, "disposicion", numero, disposicion[0].strip(' "“'), sumilla, g.APERTURA.match(texto))
             self.agregar_resto(numero, texto, disposicion.end())
             return True
@@ -948,9 +950,9 @@ class Lector:
             return False
         resolucion = self.resoluciones.pop((self.actual.id, texto), None)
         if resolucion:
-            if resolucion["accion"] != "sin-efecto":
+            if resolucion["accion"] not in {"sin-efecto", "por-reglamentar"}:
                 raise ValueError(f"acción inválida para la derogación de un bloque: {resolucion['unidad']}")
-            self.pendiente(linea, resolucion["motivo"], texto, SIN_EFECTO)
+            self.registrar_sin_aplicar(resolucion, linea, texto)
         elif not acto.fechado or acto.id not in self.actos:
             self.pendiente(linea, "derogación de un bloque por una norma sin registrar en catalogo/actos.json", texto)
         else:
@@ -1043,12 +1045,13 @@ class Lector:
             raise ValueError(f"la resolución no señala un único párrafo vigente: {resolucion['unidad']}, {prefijo}")
         return hallados[0]
 
+    def registrar_sin_aplicar(self, resolucion, linea, anotacion):
+        """El motivo de la resolución reemplaza los avisos que la misma anotación ya dejó."""
+        self.pendientes[:] = [p for p in self.pendientes if (p.unidad, p.linea) != (self.actual.id, linea)]
+        self.pendiente(linea, resolucion["motivo"], anotacion, ESTADO_DE_LA_ACCION[resolucion["accion"]])
+
     def dejar_sin_aplicar(self, resolucion, espera):
-        self.pendientes[:] = [
-            pendiente for pendiente in self.pendientes
-            if (pendiente.unidad, pendiente.linea) != (self.actual.id, espera.linea)
-        ]
-        self.pendiente(espera.linea, resolucion["motivo"], espera.anotacion, ESTADO_DE_LA_ACCION[resolucion["accion"]])
+        self.registrar_sin_aplicar(resolucion, espera.linea, espera.anotacion)
         if g.ANUNCIA_TEXTO.search(espera.anotacion):
             self.espera = replace(espera, ambito="vigencia-pendiente")
         elif resolucion["accion"] != "sin-efecto" and not espera.sustituye:

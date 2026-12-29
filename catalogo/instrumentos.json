@@ -5821,5 +5821,255 @@
       "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^ANEXO \\(\\*\\)$[\\s\\S]*\\Z"]
     },
     "edicion": true
+  },
+  "pe-ley-general-salud-ley-26842": {
+    "titulo": "Ley General de Salud",
+    "estado": "verificado",
+    "inventario": "30001",
+    "desde": "1998-01-16",
+    "articulos": 137,
+    "comienzos": [
+      {
+        "desde": "1997-07-21",
+        "unidades": [
+          "49", "50", "51", "52", "53", "54", "55", "56", "57", "58", "59", "60", "61", "62", "63", "64", "65", "66",
+          "67", "68", "69", "70", "71", "72", "73", "74", "75", "88", "89", "90", "91", "92", "93", "94", "95"
+        ],
+        "clausula": "con excepción de los Capítulos III y V del Título Segundo, que rigen desde el día siguiente a la publicación de esta Ley",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26842.pdf"
+      }
+    ],
+    "capturas": [{ "id": "H775516", "inicio": "TITULO PRELIMINAR", "ocurrencia": 1, "fin": "Comuníquese al señor" }],
+    "contraste": {
+      "compilacion": "pe-ley-general-salud-ley-26842",
+      "fecha": "2026-05-17",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)", "^POR TANTO:[\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-reglamento-estupefacientes-psicotropicos-ds-023-2001-sa": {
+    "titulo": "Reglamento de Estupefacientes, Psicotrópicos y Otras Sustancias Sujetas a Fiscalización Sanitaria",
+    "estado": "verificado",
+    "inventario": "30001",
+    "desde": "2001-07-23",
+    "articulos": 67,
+    "capturas": [{ "id": "H810725", "inicio": "TITULO PRIMERO", "ocurrencia": 1, "fin": "ANEXO Nº 1" }],
+    "contraste": {
+      "compilacion": "pe-reglamento-estupefacientes-psicotropicos-ds-023-2001-sa",
+      "fecha": "2026-05-17",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO PRIMERO$)", "^ANEXO N° 1[\\s\\S]*\\Z"]
+    },
+    "edicion": true,
+    "aviso": "Los anexos, con las definiciones y las listas de sustancias, quedan fuera de este archivo."
+  },
+  "pe-reglamento-establecimientos-salud-ds-013-2006-sa": {
+    "titulo": "Reglamento de Establecimientos de Salud y Servicios Médicos de Apoyo",
+    "estado": "verificado",
+    "inventario": "30001",
+    "desde": "2006-07-25",
+    "articulos": 134,
+    "capturas": [{ "id": "H920066", "inicio": "TÍTULO PRIMERO", "ocurrencia": 1, "fin": "ANEXO" }],
+    "contraste": {
+      "compilacion": "pe-reglamento-establecimientos-salud-ds-013-2006-sa",
+      "fecha": "2026-05-17",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO PRIMERO$)", "^ANEXO$[\\s\\S]*\\Z"]
+    },
+    "edicion": true,
+    "aviso": "El anexo queda fuera de este archivo. El primer párrafo del artículo 8 rige en forma gradual, según se aprueban las normas técnicas sobre categorización (décimo cuarta disposición complementaria)."
+  },
+  "pe-reglamento-articulo-50-ley-general-salud-ds-001-2009-sa": {
+    "titulo": "Reglamento del artículo 50 de la Ley General de Salud",
+    "estado": "verificado",
+    "inventario": "30001",
+    "desde": "2009-02-01",
+    "articulos": 7,
+    "capturas": [
+      { "id": "H979619", "inicio": "REGLAMENTO DEL ARTÍCULO 50 DE LA LEY Nº 26842, LEY GENERAL DE SALUD", "ocurrencia": 1 }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-articulo-50-ley-general-salud-ds-001-2009-sa",
+      "fecha": "2026-05-17",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^LEY N° 26842, LEY GENERAL DE SALUD$)"]
+    },
+    "edicion": true
+  },
+  "pe-ley-organica-reniec-ley-26497": {
+    "titulo": "Ley Orgánica del Registro Nacional de Identificación y Estado Civil",
+    "estado": "verificado",
+    "inventario": "30002",
+    "desde": "1995-07-13",
+    "articulos": 59,
+    "capturas": [{ "id": "H767677", "inicio": "TITULO I", "ocurrencia": 1, "fin": "Comuníquese al Presidente" }],
+    "contraste": {
+      "compilacion": "pe-ley-organica-reniec-ley-26497",
+      "fecha": "2025-03-21",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^POR TANTO:[\\s\\S]*\\Z"]
+    },
+    "edicion": true,
+    "citados": ["H767677:1014", "H767677:1029"],
+    "aviso": "Los anexos, con los formatos de solicitud, quedan fuera de este archivo."
+  },
+  "pe-reglamento-inscripciones-reniec-ds-015-98-pcm": {
+    "titulo": "Reglamento de Inscripciones del Registro Nacional de Identificación y Estado Civil",
+    "estado": "verificado",
+    "inventario": "30002",
+    "desde": "1998-04-26",
+    "articulos": 98,
+    "capturas": [{ "id": "H779063", "inicio": "CAPITULO I", "ocurrencia": 1 }],
+    "contraste": {
+      "compilacion": "pe-reglamento-inscripciones-reniec-ds-015-98-pcm",
+      "fecha": "2025-03-21",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^CAPÍTULO I$)"]
+    },
+    "edicion": true
+  },
+  "pe-ley-reforma-magisterial-ley-29944": {
+    "titulo": "Ley de Reforma Magisterial",
+    "estado": "verificado",
+    "inventario": "50001",
+    "desde": "2012-11-26",
+    "articulos": 79,
+    "capturas": [{ "id": "H1067993", "inicio": "TÍTULO PRIMERO", "ocurrencia": 1, "fin": "Comuníquese al señor" }],
+    "contraste": {
+      "compilacion": "pe-ley-reforma-magisterial-ley-29944",
+      "fecha": "2026-05-31",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO PRIMERO$)", "^POR TANTO:[\\s\\S]*\\Z"]
+    },
+    "edicion": true,
+    "cuadros": ["H1067993:325"],
+    "numeros_repetidos": ["H1067993:2369"]
+  },
+  "pe-reglamento-ley-reforma-magisterial-ds-004-2013-ed": {
+    "titulo": "Reglamento de la Ley de Reforma Magisterial",
+    "estado": "verificado",
+    "inventario": "50001",
+    "desde": "2013-05-04",
+    "articulos": 237,
+    "capturas": [{ "id": "H1077920", "inicio": "TÍTULO I", "ocurrencia": 2 }],
+    "contraste": {
+      "compilacion": "pe-reglamento-ley-reforma-magisterial-ds-004-2013-ed",
+      "fecha": "2026-05-31",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)"]
+    },
+    "edicion": true,
+    "cuadros": ["H1077920:669", "H1077920:4510"],
+    "incorporaciones": { "H1077920:6393": { "anotacion": "H1077920:6705", "acto": "decreto-supremo-008-2014-minedu" } }
+  },
+  "pe-ley-casinos-tragamonedas-ley-27153": {
+    "titulo": "Ley que regula la explotación de los juegos de casino y máquinas tragamonedas",
+    "estado": "verificado",
+    "inventario": "120028",
+    "desde": "1999-07-10",
+    "articulos": 51,
+    "capturas": [{ "id": "H785638", "inicio": "TITULO I", "ocurrencia": 1, "fin": "Comuníquese al señor" }],
+    "contraste": {
+      "compilacion": "pe-ley-casinos-tragamonedas-ley-27153",
+      "fecha": "2020-05-04",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^POR TANTO:[\\s\\S]*\\Z"]
+    },
+    "edicion": true,
+    "incorporaciones": { "H785638:1733": { "anotacion": "H785638:1817", "acto": "ley-27796" } }
+  },
+  "pe-reglamento-casinos-tragamonedas-ds-009-2002-mincetur": {
+    "titulo": "Reglamento para la explotación de juegos de casino y máquinas tragamonedas",
+    "estado": "verificado",
+    "inventario": "120028",
+    "desde": "2002-11-14",
+    "articulos": 79,
+    "capturas": [{ "id": "H835452", "inicio": "TÍTULO I", "ocurrencia": 2, "fin": "ANEXO “A”" }],
+    "contraste": {
+      "compilacion": "pe-reglamento-casinos-tragamonedas-ds-009-2002-mincetur",
+      "fecha": "2020-05-04",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^ANEXO .A.[\\s\\S]*\\Z"]
+    },
+    "edicion": true,
+    "aviso": "Los anexos quedan fuera de este archivo."
+  },
+  "pe-ley-derecho-autor-dleg-822": {
+    "titulo": "Ley sobre el Derecho de Autor",
+    "estado": "verificado",
+    "inventario": "120026",
+    "desde": "1996-05-24",
+    "articulos": 218,
+    "capturas": [{ "id": "H770838", "inicio": "TITULO PRELIMINAR", "ocurrencia": 1, "fin": "POR TANTO" }],
+    "contraste": {
+      "compilacion": "pe-ley-derecho-autor-dleg-822",
+      "fecha": "2026-02-08",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)", "^POR TANTO:[\\s\\S]*\\Z"]
+    },
+    "edicion": true,
+    "incorporaciones": { "H770838:2383": { "anotacion": "H770838:2587", "acto": "decreto-legislativo-1724" } }
+  },
+  "pe-reglamento-registro-derecho-autor-ds-053-2017-pcm": {
+    "titulo": "Reglamento del Registro Nacional del Derecho de Autor y Derechos Conexos",
+    "estado": "verificado",
+    "inventario": "120026",
+    "desde": "2017-05-22",
+    "articulos": 86,
+    "capturas": [{ "id": "H1180882", "inicio": "TÍTULO PRELIMINAR", "ocurrencia": 1 }],
+    "contraste": {
+      "compilacion": "pe-reglamento-registro-derecho-autor-ds-053-2017-pcm",
+      "fecha": "2026-02-08",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"]
+    },
+    "edicion": true
+  },
+  "pe-ley-artista-interprete-ley-28131": {
+    "titulo": "Ley del Artista Intérprete y Ejecutante",
+    "estado": "verificado",
+    "inventario": "120026",
+    "desde": "2003-12-20",
+    "articulos": 55,
+    "capturas": [{ "id": "H856129", "inicio": "TÍTULO I", "ocurrencia": 1, "fin": "Comuníquese al señor" }],
+    "contraste": {
+      "compilacion": "pe-ley-artista-interprete-ley-28131",
+      "fecha": "2026-02-08",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^POR TANTO:[\\s\\S]*\\Z"]
+    },
+    "edicion": true,
+    "aviso": "El anexo con el glosario de la ley queda fuera de este archivo."
+  },
+  "pe-reglamento-ley-artista-ds-058-2004-pcm": {
+    "titulo": "Reglamento de la Ley del Artista Intérprete y Ejecutante",
+    "estado": "verificado",
+    "inventario": "120026",
+    "desde": "2004-07-30",
+    "articulos": 51,
+    "capturas": [{ "id": "H871235", "inicio": "TÍTULO I", "ocurrencia": 1 }],
+    "contraste": {
+      "compilacion": "pe-reglamento-ley-artista-ds-058-2004-pcm",
+      "fecha": "2026-02-08",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)"]
+    },
+    "edicion": true
+  },
+  "pe-ley-regularizacion-edificaciones-ley-27157": {
+    "titulo": "Ley de Regularización de Edificaciones, del Procedimiento para la Declaratoria de Fábrica y del Régimen de Unidades Inmobiliarias de Propiedad Exclusiva y de Propiedad Común",
+    "estado": "verificado",
+    "inventario": "54",
+    "desde": "1999-07-21",
+    "articulos": 51,
+    "capturas": [{ "id": "H785818", "inicio": "TITULO PRELIMINAR", "ocurrencia": 1, "fin": "Comuníquese al señor" }],
+    "contraste": {
+      "compilacion": "pe-ley-regularizacion-edificaciones-ley-27157",
+      "fecha": "2023-12-18",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)", "^POR TANTO:[\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-reglamento-ley-27157-tuo-ds-035-2006-vivienda": {
+    "titulo": "Texto Único Ordenado del Reglamento de la Ley de Regularización de Edificaciones y del Régimen de Propiedad Exclusiva y Común",
+    "estado": "verificado",
+    "inventario": "54",
+    "desde": "2006-11-09",
+    "articulos": 157,
+    "capturas": [{ "id": "H931323", "inicio": "SECCIÓN PRELIMINAR", "ocurrencia": 1 }],
+    "contraste": {
+      "compilacion": "pe-reglamento-ley-27157-tuo-ds-035-2006-vivienda",
+      "fecha": "2023-12-18",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^SECCIÓN PRELIMINAR$)"]
+    },
+    "edicion": true,
+    "sin_punto_final": ["H931323:2425"]
   }
 }
