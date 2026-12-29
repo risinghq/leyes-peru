@@ -240,18 +240,18 @@
       "camaras": {
         "C": {
           "archivo": "proyectos/registro-2026.csv",
-          "captura": "2026-12-25",
+          "captura": "2026-12-29",
           "registros": 7
         },
         "S": {
           "archivo": "proyectos/registro-2026-senado.csv",
-          "captura": "2026-12-25",
+          "captura": "2026-12-29",
           "registros": 63
         },
         "D": {
           "archivo": "proyectos/registro-2026-diputados.csv",
-          "captura": "2026-12-25",
-          "registros": 1240
+          "captura": "2026-12-29",
+          "registros": 1263
         }
       }
     }

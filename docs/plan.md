@@ -316,7 +316,7 @@ then gives its proposer, its legislature and its date.
 ## Milestone 4: bill registers
 
 Closes when each period since 1980 has a register or a statement that none
-exists. The eight periods since 1995 are complete, with 57,026 bills, and keep
+exists. The eight periods since 1995 are complete, with 57,049 bills, and keep
 rejected, archived and withdrawn bills. The periods 1980-1985, 1985-1990 and
 1990-1992 have the 10,742 rows of the six indexes that the Archive of Congress
 publishes. An index gives the number, date, author and subject of a bill, and
