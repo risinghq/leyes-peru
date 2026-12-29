@@ -4186,5 +4186,61 @@
       "fuente": "https://sinia.minam.gob.pe/sites/default/files/sinia/archivos/public/docs/d.s_013-2019-minagri.pdf",
       "criterio": "El reglamento, el Decreto Supremo 013-2019-MINAGRI, se publicó el 1 de enero de 2020."
     }
+  },
+  "ley-7566": {
+    "titulo": "Ley 7566. Ley Procesal de Quiebras",
+    "norma": "pe-codigo-comercio-1902",
+    "publicacion": "1932-08-27",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/07566.pdf",
+    "clase": "derogación"
+  },
+  "ley-16123": {
+    "titulo": "Ley 16123. Autoriza a promulgar el Libro de Sociedades Mercantiles del Código de Comercio",
+    "norma": "pe-codigo-comercio-1902",
+    "publicacion": "1966-05-10",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/16123.pdf",
+    "clase": "derogación",
+    "vigencia": {
+      "desde": "1967-08-02",
+      "no_antes": "1966-07-27",
+      "clausula": "Libro de Sociedades Mercantiles del Código de Comercio promulgado por Decreto Supremo del 27 de Julio de 1966, de acuerdo a la Ley N° 16123",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/16677.pdf",
+      "criterio": "La ley solo autoriza a promulgar el libro, que deroga estos títulos. No se halló el día en que el libro entró en vigor. La Ley 16677, del 2 de agosto de 1967, amplía un plazo que ya corría según el libro: es la primera fecha en que consta que regía."
+    }
+  },
+  "ley-16587": {
+    "titulo": "Ley 16587. Ley de Títulos Valores",
+    "norma": "pe-codigo-comercio-1902",
+    "publicacion": "1967-06-22",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/16587.pdf",
+    "clase": "derogación",
+    "vigencia": {
+      "desde": "1968-01-01",
+      "no_antes": "1967-06-23",
+      "clausula": "Prorróguese hasta el 1º de Enero de 1968 el plazo para que entre en vigencia el Libro de los Títulos Valores del Código de Comercio",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/16687.pdf",
+      "criterio": "La Ley 16587 debía regir desde el 15 de setiembre de 1967. La Ley 16687 aplazó esa fecha."
+    }
+  },
+  "decreto-legislativo-295": {
+    "titulo": "Decreto Legislativo 295. Código Civil",
+    "norma": "pe-codigo-comercio-1902",
+    "publicacion": "1984-07-25",
+    "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682684",
+    "clase": "derogación",
+    "vigencia": {
+      "desde": "1984-11-14",
+      "no_antes": "1984-07-26",
+      "clausula": "El nuevo Código Civil entrará en vigencia el 14 de noviembre de 1984.",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682684",
+      "criterio": "Artículo 2 del decreto legislativo."
+    }
+  },
+  "decreto-ley-18353": {
+    "titulo": "Decreto Ley 18353. Amplía las atribuciones de la Comisión Nacional de Valores",
+    "norma": "pe-codigo-comercio-1902",
+    "publicacion": "1970-08-05",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/18353.pdf",
+    "clase": "derogación"
   }
 }

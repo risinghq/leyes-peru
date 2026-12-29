@@ -8444,5 +8444,19 @@
         "fin": "POR TANTO:"
       }
     ]
+  },
+  "pe-codigo-comercio-1902": {
+    "titulo": "Código de Comercio",
+    "estado": "en revisión",
+    "desde": "1902-07-01",
+    "articulos": 63,
+    "capturas": [
+      {
+        "id": "H682686",
+        "inicio": "LIBRO PRIMERO",
+        "ocurrencia": 1,
+        "fin": "CUADRO DE MODIFICACIONES DEL CODIGO DE COMERCIO"
+      }
+    ]
   }
 }
