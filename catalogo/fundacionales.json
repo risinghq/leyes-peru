@@ -4224,6 +4224,182 @@
       },
       "sha256": "6f768fc78be3ee3e2f3f41493eb0bc8adf3b37d683d61a2aa6dbbb8f069f2ef0",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 8 81 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-conciliacion-ley-26872",
+      "title": "Ley de Conciliación",
+      "instrument": "Ley N.° 26872",
+      "location": "ediciones/fundacionales/pe-ley-conciliacion-ley-26872.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=13",
+        "format": "application/pdf",
+        "cover_date": "2021-11-17",
+        "text_cutoff_date": "2021-11-17",
+        "pdf_sha256": "f6474ecd1c9e46913a831fedfd8fe3db9f6bce9b157847fe619aca2954b6926c"
+      },
+      "sha256": "fc611b21d442e40486e4e91119ae130697c7f8993d0f2b4b38dcd9d9faf6af00",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 9. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-ley-transparencia-ds-007-2024-jus",
+      "title": "Reglamento de la Ley de Transparencia y Acceso a la Información Pública",
+      "instrument": "Decreto Supremo N.° 007-2024-JUS",
+      "location": "ediciones/fundacionales/pe-reglamento-ley-transparencia-ds-007-2024-jus.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=20",
+        "format": "application/pdf",
+        "cover_date": "2024-10-02",
+        "text_cutoff_date": "2024-10-02",
+        "pdf_sha256": "376f1b53673a726a6630d6a90b8cbd410e62a1f10e33a33c25dbc7c85b452291"
+      },
+      "sha256": "e7c02e3f03dfa043b92f6ed6326a22842893505b38a51c4342d07f0a9a232aea",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 17 34. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-transparencia-tuo-ds-021-2019-jus",
+      "title": "Texto Único Ordenado de la Ley de Transparencia y Acceso a la Información Pública",
+      "instrument": "Decreto Supremo N.° 021-2019-JUS",
+      "location": "ediciones/fundacionales/pe-ley-transparencia-tuo-ds-021-2019-jus.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=20",
+        "format": "application/pdf",
+        "cover_date": "2024-10-02",
+        "text_cutoff_date": "2024-10-02",
+        "pdf_sha256": "376f1b53673a726a6630d6a90b8cbd410e62a1f10e33a33c25dbc7c85b452291"
+      },
+      "sha256": "79aa70d3eb6417ac5850a129038ed0511033d6e34f420eeb99c84771cc3e3b97",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 13. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-habilitaciones-urbanas-edificaciones-tuo-ds-006-2017-vivienda",
+      "title": "Texto Único Ordenado de la Ley de Regulación de Habilitaciones Urbanas y de Edificaciones",
+      "instrument": "Decreto Supremo N.° 006-2017-VIVIENDA",
+      "location": "ediciones/fundacionales/pe-ley-habilitaciones-urbanas-edificaciones-tuo-ds-006-2017-vivienda.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=32",
+        "format": "application/pdf",
+        "cover_date": "2024-09-28",
+        "text_cutoff_date": "2024-09-28",
+        "pdf_sha256": "c766f28c35ff80b1e5c890b0a381ed65c3ce7079891c4d5a4dd6b7e6134bb1d6"
+      },
+      "sha256": "8a900099f7145ff3e8b6ff5d097fda708f74419d8c37f5ee0f64ca39cc3c8813",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 22. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-licencias-habilitacion-edificacion-ds-029-2019-vivienda",
+      "title": "Reglamento de Licencias de Habilitación Urbana y Licencias de Edificación",
+      "instrument": "Decreto Supremo N.° 029-2019-VIVIENDA",
+      "location": "ediciones/fundacionales/pe-reglamento-licencias-habilitacion-edificacion-ds-029-2019-vivienda.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=32",
+        "format": "application/pdf",
+        "cover_date": "2024-09-28",
+        "text_cutoff_date": "2024-09-28",
+        "pdf_sha256": "c766f28c35ff80b1e5c890b0a381ed65c3ce7079891c4d5a4dd6b7e6134bb1d6"
+      },
+      "sha256": "3d840f3eec598eb91302c7ead6dfd448599afbd2c0afa0986e4975b29453840d",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 24 70. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-general-pesca-dl-25977",
+      "title": "Ley General de Pesca",
+      "instrument": "Decreto Ley N.° 25977",
+      "location": "ediciones/fundacionales/pe-ley-general-pesca-dl-25977.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=51",
+        "format": "application/pdf",
+        "cover_date": "2026-04-29",
+        "text_cutoff_date": "2026-04-29",
+        "pdf_sha256": "8044c7bb70eafd58d2b3a50f43592b50ce52b00c259c63e0c715df68cedce90f"
+      },
+      "sha256": "d2266c104ab90722b1d4064732a383f899db6434e47a05394d6970fe49eda508",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 12. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-ley-general-pesca-ds-012-2001-pe",
+      "title": "Reglamento de la Ley General de Pesca",
+      "instrument": "Decreto Supremo N.° 012-2001-PE",
+      "location": "ediciones/fundacionales/pe-reglamento-ley-general-pesca-ds-012-2001-pe.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=51",
+        "format": "application/pdf",
+        "cover_date": "2026-04-29",
+        "text_cutoff_date": "2026-04-29",
+        "pdf_sha256": "8044c7bb70eafd58d2b3a50f43592b50ce52b00c259c63e0c715df68cedce90f"
+      },
+      "sha256": "8a27e8e1c3bf80aff2c29cdf5a4a83efaf023a2aad268c40af6f11e2ed8cfadd",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 15 53. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc",
+      "title": "Texto Único Ordenado del Reglamento Nacional de Tránsito, Código de Tránsito",
+      "instrument": "Decreto Supremo N.° 016-2009-MTC",
+      "location": "ediciones/fundacionales/pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=53",
+        "format": "application/pdf",
+        "cover_date": "2026-04-21",
+        "text_cutoff_date": "2026-04-21",
+        "pdf_sha256": "20152b17146e3a5777240a4e09888b8d3dc11a51c3084922db4fdf011ddf0d70"
+      },
+      "sha256": "4c87e34076cc00f0ef35f4f6cb5c4e01f4429d35558f65d7a3091f131c056d68",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 52. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-migraciones-dleg-1350",
+      "title": "Decreto Legislativo de Migraciones",
+      "instrument": "Decreto Legislativo N.° 1350",
+      "location": "ediciones/fundacionales/pe-ley-migraciones-dleg-1350.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=73",
+        "format": "application/pdf",
+        "cover_date": "2025-09-30",
+        "text_cutoff_date": "2025-09-30",
+        "pdf_sha256": "7c2d67d9f52d6834ab7a1ed65419210838023b6aa2155719a77dab92a177e129"
+      },
+      "sha256": "071ffcbec1cb22d8078f995366f24e9be164285f14459cdd2e55613c74f88eea",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 27. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-migraciones-ds-007-2017-in",
+      "title": "Reglamento del Decreto Legislativo de Migraciones",
+      "instrument": "Decreto Supremo N.° 007-2017-IN",
+      "location": "ediciones/fundacionales/pe-reglamento-migraciones-ds-007-2017-in.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=73",
+        "format": "application/pdf",
+        "cover_date": "2025-09-30",
+        "text_cutoff_date": "2025-09-30",
+        "pdf_sha256": "7c2d67d9f52d6834ab7a1ed65419210838023b6aa2155719a77dab92a177e129"
+      },
+      "sha256": "025fa3a4913f24e6eb3d7b0c44221194fee44617e805c3128f7c0e9ef13680f0",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 32 120. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-ley-conciliacion-tuo-ds-017-2021-jus",
+      "title": "Texto Único Ordenado del Reglamento de la Ley de Conciliación",
+      "instrument": "Decreto Supremo N.° 017-2021-JUS",
+      "location": "ediciones/fundacionales/pe-reglamento-ley-conciliacion-tuo-ds-017-2021-jus.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=13",
+        "format": "application/pdf",
+        "cover_date": "2021-11-17",
+        "text_cutoff_date": "2021-11-17",
+        "pdf_sha256": "f6474ecd1c9e46913a831fedfd8fe3db9f6bce9b157847fe619aca2954b6926c"
+      },
+      "sha256": "3c7220af91eaadbfb519f17d25a3588169837124130f368882ee96c78d03a3a6",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 10 67. Retains amendment notes."
     }
   ]
 }

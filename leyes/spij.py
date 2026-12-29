@@ -903,7 +903,9 @@ class Lector:
             return
         if not acto.fechado:
             self.pendiente(numero, "entrada en vigor sin fecha calculable: se cuenta desde el día siguiente a la publicación", texto)
-        if verbo == "derogad" and ambito == "bloque" and acto.fechado and acto.id in self.actos:
+        # Bajo el encabezado, la anotación precede a los artículos que cierra: la aplica «derogar_bloque» al final.
+        tras_los_articulos = self.actual.clase != "nivel"
+        if verbo == "derogad" and ambito == "bloque" and tras_los_articulos and acto.fechado and acto.id in self.actos:
             nivel = g.NIVEL.match((cambio[1] + cambio[2]).upper())
             citada = tuple(self.ruta_de_nivel(nivel).items()) if nivel else None
             if citada and tuple(self.ruta.items())[:len(citada)] == citada:
@@ -948,8 +950,11 @@ class Lector:
             citada = ruta[: clases.index(clase) + 1] if clase in clases else ()
         if not citada or ruta[: len(citada)] != citada:
             return False
-        resolucion = self.resoluciones.pop((self.actual.id, texto), None)
+        resolucion = self.resoluciones.get((self.actual.id, texto))
+        if resolucion and resolucion["accion"] == "cerrar":
+            return False  # La norma deroga solo el encabezado y deja vigentes sus artículos.
         if resolucion:
+            del self.resoluciones[self.actual.id, texto]
             if resolucion["accion"] not in {"sin-efecto", "por-reglamentar"}:
                 raise ValueError(f"acción inválida para la derogación de un bloque: {resolucion['unidad']}")
             self.registrar_sin_aplicar(resolucion, linea, texto)

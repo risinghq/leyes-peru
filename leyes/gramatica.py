@@ -79,7 +79,11 @@ CAMBIO_ANUNCIADO = re.compile(
     r"|\bincorporando\s+el\s+art[íi]culo\s+\d"
     r"|\bse\s+dispone\s+la\s+derogaci[óo]n\s+del\s+art[íi]culo\s+\d"
     r"|\bse\s+disp(?:one|uso)\s+la\s+incorporaci[óo]n\s+del\s+\w+\s+[\w.]+\s+al\s+art[íi]culo\s+\d"
-    r"|\bse\s+disp(?:one|uso)\s+la\s+incorporaci[óo]n\s+del\s+(?:t[íi]tulo|cap[íi]tulo)\s+[IVXLC]+\b",
+    r"|\bse\s+disp(?:one|uso)\s+la\s+incorporaci[óo]n\s+del\s+(?:t[íi]tulo|cap[íi]tulo)\s+[IVXLC]+\b"
+    r"|\bse\s+disp(?:one|uso)\s+(?:(?:modificar|incorporar|derogar)|la\s+(?:modificaci[óo]n|incorporaci[óo]n|derogaci[óo]n)\s+de)"
+    r"\s*(?:el|la|l|los|las)\s+(?:art[íi]culo|numeral|literal|inciso|p[áa]rrafo|definici[óo]n)"
+    # Un cambio al artículo de otra ley o de otro decreto no toca este texto.
+    r"(?!\s+\S+\s+de(?:\s+la\s+ley|l\s+[“\"]?decreto)\b)",
     re.IGNORECASE | re.DOTALL,
 )
 INTERPRETACION = re.compile(r"\bse\s+resuelve\s+INTERPRETAR\b|\binfundada\s+la\s+demanda\b.{0,60}?\b(?:debiendo\s+interpretarse|debi[ée]ndose\s+INTERPRETAR)\b", re.DOTALL)
@@ -149,7 +153,7 @@ PLAZOS = {"quince": 15, "treinta": 30, "sesenta": 60, "noventa": 90}
 CONSTITUCION_DE_1979 = date(1980, 7, 28)
 CONSTITUCION_DE_1993 = date(1993, 12, 31)
 AL_DIA_SIGUIENTE = re.compile(r"d[íi]a\s+siguiente\s+(?:de|a)\s+su\s+publicaci[óo]n", re.IGNORECASE)
-MENCION_DE_VIGENCIA = re.compile(r"\bentr(?:a|ó|ará|an|aron|arán|en)\s+en\s+vig(?:encia|or)\b|\ben\s+vigencia\s+desde\b", re.IGNORECASE)
+MENCION_DE_VIGENCIA = re.compile(r"\bentr(?:a|ó|ará|an|aron|arán|en)\s+en\s+vig(?:encia|or)\b|\ben\s+vigencia\s+desde\b|\bvigentes?\s+a\s+(?:los?|partir)\b", re.IGNORECASE)
 VIGENCIA_POR_DECRETO = re.compile(
     r"\bvigencia (?:a partir del día siguiente de la publicación del decreto supremo que"
     r"|al día siguiente de la publicación de su reglamento)\b",
@@ -185,7 +189,7 @@ PLURAL_DE_DISPOSICION = {
 }
 ETIQUETA = re.compile(
     r"^\s*[\"“”']?\s*((?:\d+(?:-[A-ZÑ](?:-\d{1,2})?|\.[A-Za-zÑñ](?=\.\d))?|[a-zñ])(?:\.\d+)+(?:-[A-ZÑ])?)(?:\.\s*-?\s*|\s+)(?=\S)"
-    r"|^\s*[\"“”']?\s*(\d{1,2}(?:-[A-ZÑ](?=\.))?|[a-zñ]{1,2}|[IVX]{1,5})\s*(?:\)|\.\s*-|\.(?!\d|[A-Z]\d)|-)\s*\S"
+    r"|^\s*[\"“”']?\s*(\d{1,2}(?:-[A-ZÑ](?=\.))?|1\d{2}(?=\.\s)|[a-zñ]{1,2}|[IVX]{1,5})\s*(?:\)|\.\s*-|\.(?!\d|[A-Z]\d)|-)\s*\S"
 )
 # «Literales y párrafo» no cita el literal y.
 ETIQUETA_CITADA = re.compile(r"\b(?!y\s+p[áa]rrafo)(\d{1,3}(?:\.\d{1,2})+|\d{1,2}|[a-zñ])\b\s*\)?")

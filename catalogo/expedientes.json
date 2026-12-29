@@ -3877,6 +3877,30 @@
       }
     ]
   },
+  "ley-27363": {
+    "proyecto": "00228/2000-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2000.nsf/ProyectosExpDigital/00228",
+    "seguimientos": [
+      {
+        "fecha": "2000-10-19",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 57 votos a favor, 1 en contra y 6 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/afd0c73709e4212b052576be006de0f6/$FILE/AV00228191000.pdf#page=2",
+        "votos": {
+          "favor": 57,
+          "contra": 1,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2000-11-01",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27363",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/24c0f8721a8e1294052576be006d69ad/$FILE/L27363.pdf"
+      }
+    ]
+  },
   "ley-27369": {
     "proyecto": "00737/2000-CR",
     "acumulados": [
@@ -4060,6 +4084,35 @@
       }
     ]
   },
+  "ley-27398": {
+    "proyecto": "00284/2000-CR",
+    "acumulados": [
+      "00454/2000-CR",
+      "00455/2000-CR",
+      "00715/2000-CR",
+      "00793/2000-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2000.nsf/ProyectosExpDigital/00284",
+    "seguimientos": [
+      {
+        "fecha": "2001-01-10",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 51 votos a favor, ninguno en contra y 1 abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/a109a682247f7151052576c0007ad4a4/$FILE/AV00284100101.pdf#page=2",
+        "votos": {
+          "favor": 51,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2001-01-13",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27398",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/fed00875cbdf779305257a99004efdb8/$FILE/27398.pdf"
+      }
+    ]
+  },
   "ley-27402": {
     "proyecto": "00262/2000-CR",
     "acumulados": [],
@@ -4195,6 +4248,32 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 27459, que modifica los artículos 176-A y 183 e incorpora el artículo 183-A del Código Penal.",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27459.pdf#page=1"
+      }
+    ]
+  },
+  "ley-27460": {
+    "proyecto": "00363/2000-CR",
+    "acumulados": [
+      "01313/2000-PE"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2000.nsf/ProyectosExpDigital/00363",
+    "seguimientos": [
+      {
+        "fecha": "2001-05-17",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 78 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/c6d2e387c82b2937052576cb00614dd6/$FILE/AV00363170501.pdf#page=2",
+        "votos": {
+          "favor": 78,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2001-05-26",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27460",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/54db79c8fe5ce1ee05257a99006fbc1f/$FILE/27460.pdf"
       }
     ]
   },
@@ -6425,6 +6504,55 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 28160",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/37fc630f8c75396f052574a20051df70/$FILE/28160.pdf"
+      }
+    ]
+  },
+  "ley-28163": {
+    "proyecto": "00387/2001-CR",
+    "acumulados": [
+      "00485/2001-CR",
+      "00488/2001-CR",
+      "00962/2001-CR",
+      "01172/2001-CR",
+      "01630/2001-CR",
+      "01777/2001-CR",
+      "01868/2001-CP",
+      "01952/2001-CR",
+      "01988/2001-CR",
+      "02008/2001-CR",
+      "02046/2001-PE",
+      "02139/2001-CR",
+      "02166/2001-CR",
+      "02216/2001-CR",
+      "02217/2001-CR",
+      "02218/2001-CR",
+      "02353/2001-CR",
+      "02588/2001-CR",
+      "03148/2001-CR",
+      "03695/2002-CR",
+      "03967/2002-CR",
+      "06529/2002-CR",
+      "08661/2003-CR",
+      "09048/2003-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00387",
+    "seguimientos": [
+      {
+        "fecha": "2003-12-11",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto por 63 votos a favor, 5 en contra y 17 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/710e6cb4b2cc6abb052574de0074050b/$FILE/AV00387111203.pdf#page=2",
+        "votos": {
+          "favor": 63,
+          "contra": 5,
+          "abstencion": 17
+        }
+      },
+      {
+        "fecha": "2004-01-10",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28163",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c6457cb9154a5614052574a2005208b6/$FILE/L%2028163.pdf"
       }
     ]
   },
@@ -14046,6 +14174,41 @@
       }
     ]
   },
+  "ley-29876": {
+    "proyecto": "00563/2011-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00563",
+    "seguimientos": [
+      {
+        "fecha": "2012-05-17",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 75 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/3d1f60ee10047e3a05257a10006004d0/$FILE/AV0056317052012.pdf#page=2",
+        "votos": {
+          "favor": 75,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2012-05-17",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 69 votos a favor, 1 en contra y 5 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/6e0d17e4f722b79205257a1000603ce3/$FILE/ESV0056317052012.pdf#page=2",
+        "votos": {
+          "favor": 69,
+          "contra": 1,
+          "abstencion": 5
+        }
+      },
+      {
+        "fecha": "2012-06-05",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29876",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/de1080943518f41e05257a14004f1e4d/$FILE/L29876.pdf"
+      }
+    ]
+  },
   "ley-29878": {
     "proyecto": "00010/2011-CR",
     "acumulados": [],
@@ -18136,6 +18299,41 @@
       }
     ]
   },
+  "ley-30514": {
+    "proyecto": "00030/2016-CGR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00030",
+    "seguimientos": [
+      {
+        "fecha": "2016-10-13",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 89 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0003020161013.pdf#page=2",
+        "votos": {
+          "favor": 89,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2016-10-20",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto en segunda votación por 94 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0003020161020.pdf#page=2",
+        "votos": {
+          "favor": 94,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2016-11-10",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30514",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30514-LEY.pdf"
+      }
+    ]
+  },
   "ley-30524": {
     "proyecto": "00017/2016-CR",
     "acumulados": [],
@@ -22127,6 +22325,43 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 31156",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31156-LEY.pdf"
+      }
+    ]
+  },
+  "ley-31165": {
+    "proyecto": "05803/2020-CR",
+    "acumulados": [
+      "06609/2020-PE"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05803",
+    "seguimientos": [
+      {
+        "fecha": "2021-03-11",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 79 votos a favor, 1 en contra y 12 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0580320210311.pdf#page=2",
+        "votos": {
+          "favor": 79,
+          "contra": 1,
+          "abstencion": 12
+        }
+      },
+      {
+        "fecha": "2021-03-11",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 79 votos a favor, 1 en contra y 10 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0580320210311.pdf#page=2",
+        "votos": {
+          "favor": 79,
+          "contra": 1,
+          "abstencion": 10
+        }
+      },
+      {
+        "fecha": "2021-04-13",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31165",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31165-LEY.pdf"
       }
     ]
   },
@@ -27598,6 +27833,202 @@
       }
     ]
   },
+  "ley-31678": {
+    "proyecto": "03011/2022-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2023-02-01",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31678 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, A FIN DE ESTABLECER LA VIGENCIA DEL PASAPORTE ELECTRÓNICO ORDINARIO POR 10 AÑOS"
+      },
+      {
+        "fecha": "2023-01-31",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31678"
+      },
+      {
+        "fecha": "2023-01-12",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 125 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, A FIN DE ESTABLECER LA VIGENCIA DEL PASAPORTE ELECTRÓNICO ORDINARIO POR 10 AÑOS"
+      },
+      {
+        "fecha": "2022-12-28",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 96 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjgyMDM=/pdf",
+        "votos": {
+          "favor": 96,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2022-12-28",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 101 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjgyMDE=/pdf",
+        "votos": {
+          "favor": 101,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2022-11-23",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 23 DE NOVIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-11-11",
+        "estado": "CON DICTAMEN",
+        "detalle": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, A FIN DE ESTABLECER LA VIGENCIA DEL PASAPORTE ELECTRÓNICO ORDINARIO POR 10 AÑOS (EN RELATORÍA 11/11/2022)"
+      },
+      {
+        "fecha": "2022-11-08",
+        "estado": "CON DICTAMEN",
+        "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · EN MAYORÍA - INHIBICIÓN - INHIBICIÓN"
+      },
+      {
+        "fecha": "2022-09-12",
+        "estado": "EN COMISIÓN",
+        "detalle": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+      },
+      {
+        "fecha": "2022-09-08",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE AMPLÍA LA VIGENCIA DEL PASAPORTE ELECTRÓNICO ORDINARIO A DIEZ (10) AÑOS, EN FAVOR DE LOS USUARIOS Y CONSUMIDOR"
+      }
+    ]
+  },
+  "ley-31689": {
+    "proyecto": "01714/2021-CR",
+    "acumulados": [
+      "00074/2021-CR",
+      "00773/2021-CR",
+      "01280/2021-CR",
+      "01309/2021-CR",
+      "01354/2021-CR",
+      "01432/2021-CR",
+      "01476/2021-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2023-02-15",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31689 - LEY QUE MODIFICA LOS ARTÍCULOS 10, 45, 61 Y 63 DEL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, EN EL MARCO DE LA SEGURIDAD"
+      },
+      {
+        "fecha": "2023-02-14",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31689"
+      },
+      {
+        "fecha": "2023-02-14",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE MODIFICA LOS ARTÍCULOS 10, 45, 61 Y 63 DEL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, EN EL MARCO DE LA SEGURIDAD CIUDADANA (INSISTENCIA)"
+      },
+      {
+        "fecha": "2023-01-26",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - APROBADA LA ACLARACIÓN · 103 votos a favor, 10 en contra y 2 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/ODk4OTI=/pdf",
+        "votos": {
+          "favor": 103,
+          "contra": 10,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2023-01-26",
+        "estado": "ACLARACIÓN",
+        "detalle": "ACLARACION AL TEXTO APROBADO, PRESENTADA POR LA CONGRESISTA ALVA PRIETO, PRESIDENTA DE LA COMISIÓN DE RELACIONES EXTERIORES"
+      },
+      {
+        "fecha": "2023-01-12",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR EL PRESIDENTE DE LA REPÚBLICA · 79 votos a favor, 15 en contra y 9 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/ODkyNDM=/pdf",
+        "votos": {
+          "favor": 79,
+          "contra": 15,
+          "abstencion": 9
+        }
+      },
+      {
+        "fecha": "2023-01-11",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE ENERO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-11-18",
+        "estado": "CON DICTAMEN",
+        "detalle": "Relaciones Exteriores · POR UNANIMIDAD - INSISTENCIA - INSISTENCIA (EN RELATORÍA 18/11/2022)"
+      },
+      {
+        "fecha": "2022-08-09",
+        "estado": "EN COMISIÓN",
+        "detalle": "Relaciones Exteriores"
+      },
+      {
+        "fecha": "2022-08-09",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA DE LAY OBSERVADA POR EL PODER EJECUTIVO"
+      },
+      {
+        "fecha": "2022-07-15",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 217 - LEY QUE MODIFICA LOS ARTÍCULOS 10, 45, 61 Y 63 DEL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, EN EL MARCO DE LA SEGURIDAD CIUDADANA"
+      },
+      {
+        "fecha": "2022-07-07",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 100 votos a favor, 3 en contra y 7 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEzMjQ=/pdf",
+        "votos": {
+          "favor": 100,
+          "contra": 3,
+          "abstencion": 7
+        }
+      },
+      {
+        "fecha": "2022-07-07",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 105 votos a favor, 2 en contra y 7 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEzMzI=/pdf",
+        "votos": {
+          "favor": 105,
+          "contra": 2,
+          "abstencion": 7
+        }
+      },
+      {
+        "fecha": "2022-07-07",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE RELACIONES EXTERIORES"
+      },
+      {
+        "fecha": "2022-06-16",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE JUSTICIA RESPECTO DE LOS PROYECTOS 773 Y 1476, LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DEFENSA NACIONAL RESPECTO DEL PROYECTO 1309, Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2022-06-06",
+        "estado": "CON DICTAMEN",
+        "detalle": "Relaciones Exteriores · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LOS ARTÍCULOS 10, 45, 61 Y 63 DEL DECRETO LEGISLATIVO N° 1350, DECRETO LEGISLATIVO DE MIGRACIONES, EN EL MARCO DE LA SEGURIDAD CIUDADANA (EN RELATORÍA 16/06/22)"
+      },
+      {
+        "fecha": "2022-04-13",
+        "estado": "EN COMISIÓN",
+        "detalle": "Relaciones Exteriores"
+      },
+      {
+        "fecha": "2022-04-11",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE FORTALECE LOS CONTROLES MIGRATORIOS PARA COMBATIR LA DELINCUENCIA Y GARANTIZAR LA SEGURIDAD CIUDADANA"
+      }
+    ]
+  },
   "ley-31695": {
     "proyecto": "00847/2021-CR",
     "acumulados": [
@@ -28658,6 +29089,74 @@
       }
     ]
   },
+  "ley-31732": {
+    "proyecto": "02848/2022-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2023-04-27",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31732 - LEY QUE OTORGA AMNISTÍA DE MULTAS A LAS PERSONAS EXTRANJERAS"
+      },
+      {
+        "fecha": "2023-04-26",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31732"
+      },
+      {
+        "fecha": "2023-04-10",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 177 - LEY QUE OTORGA AMNISTÍA DE MULTA A LAS PERSONAS EXTRANJERAS"
+      },
+      {
+        "fecha": "2023-03-23",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 78 votos a favor, 16 en contra y 11 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA1MjA5/pdf",
+        "votos": {
+          "favor": 78,
+          "contra": 16,
+          "abstencion": 11
+        }
+      },
+      {
+        "fecha": "2023-03-23",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 82 votos a favor, 17 en contra y 7 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA1MjEw/pdf",
+        "votos": {
+          "favor": 82,
+          "contra": 17,
+          "abstencion": 7
+        }
+      },
+      {
+        "fecha": "2023-03-23",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO - LEY QUE OTORGA AMNISTÍA DE MULTA A LAS PERSONAS EXTRANJERAS"
+      },
+      {
+        "fecha": "2023-01-24",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 24 DE ENERO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-01-10",
+        "estado": "CON DICTAMEN",
+        "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE OTORGA AMNISTÍA DE MULTA A LAS PERSONAS EXTRANJERAS (EN RELATORÍA 10/01/2023)"
+      },
+      {
+        "fecha": "2022-08-23",
+        "estado": "EN COMISIÓN",
+        "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+      },
+      {
+        "fecha": "2022-08-18",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE REGULA LA CALIDAD MIGRATORIA DE CIUDADANOS EXTRANJEROS EN EL MARCO DE LA SEGURIDAD CIUDADANA Y LUCHA CONTRA LA VIOLENCIA HACIA LA MUJER"
+      }
+    ]
+  },
   "ley-31733": {
     "proyecto": "01157/2021-CR",
     "acumulados": [],
@@ -28997,6 +29496,106 @@
         "fecha": "2022-09-06",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA EL ARTÍCULO 32 DE LA LEY DE ORGANIZACIONES POLÍTICAS PARA CONSOLIDAR EL FINANCIAMIENTO TRANSPARENTE DE LA ACTIVIDAD PARTIDARIA"
+      }
+    ]
+  },
+  "ley-31749": {
+    "proyecto": "03650/2022-CR",
+    "acumulados": [
+      "00828/2021-CR",
+      "02236/2021-CR",
+      "02413/2021-CR",
+      "02887/2022-CR",
+      "03065/2022-CR",
+      "03232/2022-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2023-05-20",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31749 - LEY QUE RECONOCE LA PESCA TRADICIONAL ANCESTRAL Y LA PESCA TRADICIONAL ARTESANAL E IMPULSA SU PRESERVACIÓN DENTRO DE LAS CINCO MILLAS MARÍTIMAS PERUANAS"
+      },
+      {
+        "fecha": "2023-05-19",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31749"
+      },
+      {
+        "fecha": "2023-04-27",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 199 - LEY QUE RECONOCE LA PESCA TRADICIONAL ANCESTRAL Y LA PESCA TRADICIONAL ARTESANAL E IMPULSA SU PRESERVACIÓN DENTRO DE LAS CINCO MILLAS MARÍTIMAS PERUANAS"
+      },
+      {
+        "fecha": "2023-04-12",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 93 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA2OTg0/pdf",
+        "votos": {
+          "favor": 93,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-03-29",
+        "estado": "PENDIENTE 2DA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (NO APROBADA)"
+      },
+      {
+        "fecha": "2023-03-29",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 74 votos a favor, 3 en contra y 27 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA3MDAx/pdf",
+        "votos": {
+          "favor": 74,
+          "contra": 3,
+          "abstencion": 27
+        }
+      },
+      {
+        "fecha": "2023-03-29",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "EL PROYECTO DE LEY 828 SE ACUMULÓ AL TEXTO SUSTITUTORIO DE LA COMISIÓN DE PRODUCCIÓN RECAÍDO EN EL PROYECTO DE LEY 2236 Y OTROS"
+      },
+      {
+        "fecha": "2023-03-29",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE PRODUCCIÓN (RECHAZADA)"
+      },
+      {
+        "fecha": "2023-03-23",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE PRODUCCIÓN - LEY QUE RECONOCE LA PESCA TRADICIONAL ANCESTRAL Y LA PESCA TRADICIONAL ARTESANAL E IMPULSA SU PRESERVACIÓN DENTRO DE LAS CINCO MILLAS MARÍTIMAS PERUANAS"
+      },
+      {
+        "fecha": "2023-03-23",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "EN LA SESIÓN DEL PLENO DEL 3 DE MARZO DE 2023 SE INICIÓ EL DEBATE Y SE PASÓ A UN CUARTO INTERMEDIO."
+      },
+      {
+        "fecha": "2023-03-09",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE PRODUCCIÓN"
+      },
+      {
+        "fecha": "2023-03-03",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 3 DE MARZO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-02-08",
+        "estado": "CON DICTAMEN",
+        "detalle": "Producción, Micro y Pequeña Empresa y Cooperativas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE RECONOCE LA LABOR DE LOS PESCADORES TRADICIONALES ANCESTRALES Y ARTESANALES E IMPULSA SU PRESERVACIÓN DENTRO DE LAS CINCO MILLAS MARÍTIMAS PERUANAS (EN RELATORÍA 08/02/2023)"
+      },
+      {
+        "fecha": "2022-11-28",
+        "estado": "EN COMISIÓN",
+        "detalle": "Producción, Micro y Pequeña Empresa y Cooperativas"
+      },
+      {
+        "fecha": "2022-11-23",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE REGULA LA PESCA ARTESANAL Y ANCESTRAL"
       }
     ]
   },
@@ -29618,6 +30217,69 @@
         "fecha": "2022-11-25",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE FORTALECE LA LABOR DEL INDECOPI PARA COMBATIR LAS PRÁCTICAS ANTICOMPETITIVAS"
+      }
+    ]
+  },
+  "ley-31783": {
+    "proyecto": "03642/2022-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2023-06-13",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31783 - LEY QUE MODIFICA LA LEY 27806, LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA"
+      },
+      {
+        "fecha": "2023-06-12",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 31783"
+      },
+      {
+        "fecha": "2023-05-23",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 251 - LEY QUE MODIFICA LA LEY 27806, LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA"
+      },
+      {
+        "fecha": "2023-05-11",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 100 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTE4MjQ3/pdf",
+        "votos": {
+          "favor": 100,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2023-05-11",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 98 votos a favor, 1 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTE4MjQ4/pdf",
+        "votos": {
+          "favor": 98,
+          "contra": 1,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2023-05-10",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 10 DE MAYO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-04-26",
+        "estado": "CON DICTAMEN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27806, LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA (EN RELATORÍA 26/04/2023)"
+      },
+      {
+        "fecha": "2022-11-25",
+        "estado": "EN COMISIÓN",
+        "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+      },
+      {
+        "fecha": "2022-11-23",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE FORTALECE LA IMPLEMENTACIÓN, ACTUALIZACIÓN Y SUPERVISIÓN DE LOS PORTALES DE TRANSPARENCIA ESTÁNDAR DE LAS ENTIDADES PÚBLICAS"
       }
     ]
   },
@@ -37317,6 +37979,71 @@
       }
     ]
   },
+  "ley-32192": {
+    "proyecto": "08653/2024-CR",
+    "acumulados": [
+      "08530/2024-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2024-12-15",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32192 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, Y EL DECRETO LEGISLATIVO 1582 -DECRETO LEGISLATIVO QUE MODIFICA EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES-, PARA DISPONER LA OBLIGATORIEDAD DE IDENTIFICACIÓN DE LAS PERSONAS EXTRANJERAS"
+      },
+      {
+        "fecha": "2024-12-13",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 32192"
+      },
+      {
+        "fecha": "2024-11-21",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 79 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, Y EL DECRETO LEGISLATIVO 1582 —DECRETO LEGISLATIVO QUE MODIFICA EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES—, PARA DISPONER LA OBLIGATORIEDAD DE IDENTIFICACIÓN DE LAS PERSONAS EXTRANJERAS"
+      },
+      {
+        "fecha": "2024-11-06",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 87 votos a favor, 2 en contra y 9 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjUwODI0/pdf",
+        "votos": {
+          "favor": 87,
+          "contra": 2,
+          "abstencion": 9
+        }
+      },
+      {
+        "fecha": "2024-11-06",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 88 votos a favor, 2 en contra y 10 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjUwODI3/pdf",
+        "votos": {
+          "favor": 88,
+          "contra": 2,
+          "abstencion": 10
+        }
+      },
+      {
+        "fecha": "2024-11-05",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 5 DE NOVIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-10-28",
+        "estado": "CON DICTAMEN",
+        "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, Y EL DECRETO LEGISLATIVO 1582, DECRETO LEGISLATIVO QUE MODIFICA EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, PARA DISPONER LA OBLIGATORIEDAD DE IDENTIFICACIÓN DE LAS PERSONAS EXTRANJERAS (EN RELATORIA 28/10/2024)"
+      },
+      {
+        "fecha": "2024-08-19",
+        "estado": "EN COMISIÓN",
+        "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+      },
+      {
+        "fecha": "2024-08-19",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA EL ARTÍCULO 55° DEL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES"
+      }
+    ]
+  },
   "ley-32195": {
     "proyecto": "03962/2022-CR",
     "acumulados": [
@@ -37949,6 +38676,74 @@
         "fecha": "2024-04-08",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE AÑADE EL ARTÍCULO 233-A EN EL CÓDIGO CIVIL ESTABLECIENDO LOS PRINCIPIOS GENERALES DE LOS PROCESOS DE FAMILIA"
+      }
+    ]
+  },
+  "ley-32229": {
+    "proyecto": "07530/2023-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2025-01-08",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32229 - LEY QUE MODIFICA EL ARTÍCULO 27 DEL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, A FIN DE DISPONER QUE LAS OFICINAS CONSULARES EMITAN VISAS EN FORMATO ELECTRÓNICO Y DE TRANSEÚNTES"
+      },
+      {
+        "fecha": "2025-01-07",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 32229"
+      },
+      {
+        "fecha": "2024-12-11",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 117 - LEY QUE MODIFICA EL ARTÍCULO 27 DEL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, A FIN DE DISPONER QUE LAS OFICINAS CONSULARES EMITAN VISAS EN FORMATO ELECTRÓNICO Y DE TRANSEÚNTES"
+      },
+      {
+        "fecha": "2024-12-04",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 95 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjcwOTY3/pdf",
+        "votos": {
+          "favor": 95,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2024-12-04",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 95 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ2OTAx/pdf",
+        "votos": {
+          "favor": 95,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2024-12-04",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE RELACIONES EXTERIORES - LEY QUE MODIFICA EL ARTÍCULO 27 DEL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, A FIN DE DISPONER QUE LAS OFICINAS CONSULARES EMITAN VISAS EN FORMATO ELECTRÓNICO Y DE TRANSEÚNTES"
+      },
+      {
+        "fecha": "2024-12-02",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 2 DE DICIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-11-19",
+        "estado": "CON DICTAMEN",
+        "detalle": "Relaciones Exteriores · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL NUMERAL 27.2 DEL ARTÍCULO 27 DEL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIRACIONES (EN RELATORÍA 19/11/2024)"
+      },
+      {
+        "fecha": "2024-04-16",
+        "estado": "EN COMISIÓN",
+        "detalle": "Relaciones Exteriores"
+      },
+      {
+        "fecha": "2024-04-10",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA EL NUMERAL 27.2 DEL ARTICULO 27° DEL DECRETO LEGISLATIVO N° 1350, DECRETO LEGISLATIVO DE MIGRACIONES"
       }
     ]
   },
@@ -43113,6 +43908,74 @@
         "fecha": "2024-10-17",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE SANCIONA LA TENENCIA ILEGAL DE DISPOSITIVOS MÓVILES DE COMUNICACIÓN Y TARJETA SIM"
+      }
+    ]
+  },
+  "ley-32457": {
+    "proyecto": "10636/2024-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2025-09-30",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32457 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, PARA AUTORIZAR LA EXPEDICIÓN DEL PASAPORTE OFICIAL Y DEL PASAPORTE DE EMERGENCIA"
+      },
+      {
+        "fecha": "2025-09-09",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 25 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, PARA AUTORIZAR LA EXPEDICIÓN DEL PASAPORTE OFICIAL Y DEL PASAPORTE DE EMERGENCIA"
+      },
+      {
+        "fecha": "2025-08-21",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 84 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzUzMTUw/pdf",
+        "votos": {
+          "favor": 84,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2025-08-21",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 87 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIxMjAz/pdf",
+        "votos": {
+          "favor": 87,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2025-08-20",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DEFENSA NACIONAL - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, PARA AUTORIZAR LA EXPEDICIÓN DEL PASAPORTE OFICIAL Y DEL PASAPORTE DE EMERGENCIA"
+      },
+      {
+        "fecha": "2025-08-20",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "SE INICIÓ EL DEBATE Y PASÓ A UN CUARTO INTERMEDIO"
+      },
+      {
+        "fecha": "2025-08-13",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 13 DE AGOSTO DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2025-06-26",
+        "estado": "CON DICTAMEN",
+        "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES QUE AUTORIZA EXPEDIR EL PASAPORTE OFICIAL Y PASAPORTE DE EMERGENCIA (EN RELATORÍA 26/6/2025)"
+      },
+      {
+        "fecha": "2025-03-28",
+        "estado": "EN COMISIÓN",
+        "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+      },
+      {
+        "fecha": "2025-03-27",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE AUTORIZA EXPEDIR EL PASAPORTE OFICIAL Y PASAPORTE DE EMERGENCIA, MODIFICA LOS ARTÍCULOS 20, 21 Y 22 DEL DECRETO LEGISLATIVO Nº 1350, DECRETO LEGISLATIVO DE MIGRACIONES"
       }
     ]
   },

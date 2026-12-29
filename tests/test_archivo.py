@@ -1130,6 +1130,22 @@ class CodigosTest(unittest.TestCase):
             self.assertIn("capacitación", antes.stdout)
             self.assertIn("Derogado desde 2010-01-18", despues.stdout)
 
+    def test_la_derogacion_anotada_bajo_el_titulo_del_capitulo_cierra_sus_articulos(self):
+        conciliacion = ("--norma", "pe-ley-conciliacion-ley-26872")
+
+        for articulo in ("31", "32"):
+            antes = consulta("ver", articulo, *conciliacion, "--fecha", "2008-08-26")
+            despues = consulta("ver", articulo, *conciliacion, "--fecha", "2008-08-27")
+
+            self.assertIn("Junta Nacional", antes.stdout)
+            self.assertIn("Derogado desde 2008-08-27", despues.stdout)
+
+    def test_la_derogacion_del_solo_titulo_de_un_capitulo_conserva_sus_articulos(self):
+        articulo = consulta("ver", "129", "--norma", "pe-codigo-penal-dl-635", "--fecha", "2000-01-01")
+
+        self.assertIn("Formas agravadas", articulo.stdout)
+        self.assertNotIn("Derogado", articulo.stdout)
+
     def test_la_derogacion_de_la_norma_que_incorporo_un_texto_lo_retira(self):
         disposicion = ("ver", "complementaria-final-unica", "--norma", "pe-reglamento-cts-ds-004-97-tr")
         articulo = ("ver", "139", "--norma", "pe-reglamento-carrera-administrativa-ds-005-90-pcm")

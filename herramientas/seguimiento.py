@@ -14,6 +14,7 @@ SUFIJOS = {
     "corte suprema de justicia": "PJ",
     "gobiernos locales": "GL",
     "municipalidades": "GL",
+    "colegios profesionales": "CP",
 }
 
 UNID = re.compile(r'<viewentry [^>]*\bunid="(\w+)"')

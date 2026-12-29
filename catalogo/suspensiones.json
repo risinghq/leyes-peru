@@ -16,6 +16,68 @@
       ]
     }
   ],
+  "pe-ley-conciliacion-ley-26872": [
+    {
+      "acto": "ley-27398",
+      "desde": "2001-01-14",
+      "hasta": "2008-08-27",
+      "clausula": "El derecho de optar a que se refiere el Artículo 7º de la Ley de Conciliación queda en suspenso; en consecuencia, el proceso de conciliación ante los Jueces de Paz Letrado y de Paz sólo podrá ponerse en vigencia una vez que se implementen los medios necesarios",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27398.pdf",
+      "cese": {
+        "acto": "decreto-legislativo-1070",
+        "clausula": "Son materia de conciliación las pretensiones determinadas o determinables que versen sobre derechos disponibles de las partes",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01070.pdf"
+      },
+      "nota": "El Decreto Legislativo 1070 sustituyó el artículo 7 y el nuevo texto ya no trata de esa opción.",
+      "partes": {
+        "7": "Derecho de optar"
+      },
+      "unidades": [
+        "7"
+      ]
+    }
+  ],
+  "pe-ley-general-pesca-dl-25977": [
+    {
+      "acto": "decreto-de-urgencia-014-2001",
+      "desde": "2001-02-01",
+      "hasta": "2002-01-01",
+      "clausula": "Suspéndase hasta el 31 de diciembre del año 2001 los efectos de las disposiciones contenidas en el segundo y tercer párrafo del Artículo 24 del Decreto Ley Nº 25977",
+      "fuente": "https://faolex.fao.org/docs/pdf/per23857.pdf",
+      "cese": {
+        "acto": "decreto-de-urgencia-014-2001",
+        "clausula": "hasta el 31 de diciembre del año 2001",
+        "fuente": "https://faolex.fao.org/docs/pdf/per23857.pdf"
+      },
+      "nota": "Durante ese periodo rigió el texto temporal del artículo 1 del mismo decreto de urgencia.",
+      "partes": {
+        "24": "Segundo y tercer párrafo"
+      },
+      "unidades": [
+        "24"
+      ]
+    }
+  ],
+  "pe-reglamento-migraciones-ds-007-2017-in": [
+    {
+      "acto": "resolucion-de-superintendencia-000104-2020-migraciones",
+      "desde": "2020-03-16",
+      "hasta": "2021-08-16",
+      "clausula": "Suspender con eficacia anticipada al 16 de marzo de 2020, los plazos administrativos, y la multa por exceso de permanencia en relación a la regularización migratoria establecida en el artículo 220° del Decreto Supremo N° 007-2017-IN",
+      "fuente": "https://www.migraciones.gob.pe/Normativa%20Interna/Resoluciones%20de%20Superintendencia/2020/RS104-2020.pdf",
+      "cese": {
+        "acto": "resolucion-de-superintendencia-000170-2021-migraciones",
+        "clausula": "El cómputo de la multa por exceso de permanencia, se reanudará a partir del décimo día de publicada la presente resolución",
+        "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1979058-1"
+      },
+      "partes": {
+        "220": "Plazos y multa"
+      },
+      "unidades": [
+        "220"
+      ]
+    }
+  ],
   "pe-reglamento-patrimonio-cultural-ds-011-2006-ed": [
     {
       "acto": "decreto-supremo-002-2021-mc",

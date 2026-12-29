@@ -111,8 +111,8 @@ in the state `por revisar` needs a decision. These are the outcomes:
 
   An annotation that only mentions a ruling accepts `cerrar`, `suprimir` and
   `sin-efecto`. There, `cerrar` takes a list in `parrafos`. An annotation that
-  repeals a whole chapter or title accepts only `sin-efecto` and
-  `por-reglamentar`.
+  repeals a whole chapter or title accepts `sin-efecto` and `por-reglamentar`,
+  and `cerrar` when the act repeals the heading and keeps the articles.
 
 - **The date is known but SPIJ does not print it.** Add `vigencia` to the act.
   If only some articles start on that day, list them in `vigencia.unidades`. The
@@ -469,7 +469,7 @@ add it to `catalogo/actos.json` and write one entry per article in the
 | `renumerar`       | The number the act cites and the number the archive uses                                                   |
 | `nota`            | The line of the annotation that announces the change, when it is not in the article                        |
 | `sin_nota`        | The act is later than the capture, so no annotation exists. Its date comes from `catalogo/actos.json`      |
-| `nota_parcial`    | The capture notes the act in the article and leaves out this part of the change                            |
+| `nota_parcial`    | The capture notes the act in the article, or in the line of `nota`, and leaves out this part of the change |
 
 A passage of `tramos` goes to the end of the article unless `desde` and `hasta`
 give the first words of the paragraph it replaces and of the one that follows.

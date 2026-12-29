@@ -3525,5 +3525,365 @@
     "publicacion": "2026-02-07",
     "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/Boletin_de_Normas_Legales/2026/NL20260207.pdf",
     "clase": "modificación"
+  },
+  "decreto-legislativo-1675": {
+    "titulo": "Decreto Legislativo 1675. Modifica la Ley de Regulación de Habilitaciones Urbanas y de Edificaciones",
+    "norma": "pe-ley-habilitaciones-urbanas-edificaciones-tuo-ds-006-2017-vivienda",
+    "publicacion": "2024-09-28",
+    "captura": "elperuano-decreto-legislativo-1675",
+    "clase": "modificación"
+  },
+  "decreto-supremo-003-2023-in": {
+    "titulo": "Decreto Supremo 003-2023-IN. Modifica el Reglamento del Decreto Legislativo de Migraciones sobre la calidad especial residente y el permiso temporal de permanencia",
+    "norma": "pe-reglamento-migraciones-ds-007-2017-in",
+    "publicacion": "2023-04-27",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2172936-3",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2023-10-23",
+      "no_antes": "2023-04-28",
+      "clausula": "al día siguiente de publicada la modificación del Texto Único de Procedimientos Administrativos de la Superintendencia Nacional de Migraciones – MIGRACIONES, con excepción del numeral 67.5 del artículo 67",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2227334-1",
+      "criterio": "El Decreto Supremo 008-2023-IN, publicado el 22 de octubre de 2023, actualiza ese texto único. El artículo 67 no figura en la lista porque su numeral 67.5 rige desde el 28 de abril de 2023.",
+      "unidades": ["12-A", "56-C", "56-D", "56-E", "56-F", "63-A", "64", "64-A", "66", "98-A", "98-B", "156-A", "190", "200"]
+    }
+  },
+  "decreto-supremo-009-2023-in": {
+    "titulo": "Decreto Supremo 009-2023-IN. Modifica el Reglamento del Decreto Legislativo de Migraciones sobre el pasaporte electrónico ordinario",
+    "norma": "pe-reglamento-migraciones-ds-007-2017-in",
+    "publicacion": "2023-12-16",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2245169-3",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2024-04-28",
+      "no_antes": "2023-12-17",
+      "clausula": "al día siguiente de publicada la modificación del Texto Único de Procedimientos Administrativos de la Superintendencia Nacional de Migraciones - MIGRACIONES que incorpore la modificación de los procedimientos administrativos prevista en la presente norma",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2283828-1",
+      "criterio": "El Decreto Supremo 003-2024-IN, publicado el 27 de abril de 2024, incorpora esos procedimientos de pasaporte y cita este decreto en sus considerandos. La fecha se cuenta desde su publicación, como dice la cláusula, aunque él rija cinco días hábiles después."
+    }
+  },
+  "decreto-supremo-011-2024-in": {
+    "titulo": "Decreto Supremo 011-2024-IN. Modifica el Reglamento del Decreto Legislativo de Migraciones sobre la identificación de extranjeros y las obligaciones de los hospedajes",
+    "norma": "pe-reglamento-migraciones-ds-007-2017-in",
+    "publicacion": "2024-10-22",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2337115-1",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2025-09-21",
+      "no_antes": "2024-10-23",
+      "clausula": "Los artículos 21-D y 21-E entran en vigencia al día siguiente de publicada la modificación al Texto Único de Procedimientos Administrativos de la Superintendencia Nacional de Migraciones – MIGRACIONES",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2440724-1",
+      "criterio": "Artículo 6, numeral 6.1. El Decreto Supremo 008-2025-IN, publicado el 20 de septiembre de 2025, incorpora los dos servicios de esos artículos en el texto único.",
+      "unidades": ["21-D", "21-E"],
+      "aparte": [
+        {
+          "desde": "2024-12-04",
+          "clausula": "Las disposiciones sobre las obligaciones de los hospedajes y arrendadores entran en vigencia a los treinta (30) días hábiles de publicado el presente decreto supremo",
+          "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2337115-1",
+          "criterio": "Artículo 6, numeral 6.2. Fecha calculada: treinta días hábiles desde la publicación, sin contar el feriado del 1 de noviembre. No se descuentan el 14 y el 15 de noviembre, que el Decreto Supremo 110-2024-PCM declaró no laborables solo en Lima y Callao.",
+          "unidades": ["182"]
+        }
+      ]
+    }
+  },
+  "decreto-legislativo-1582": {
+    "titulo": "Decreto Legislativo 1582. Modifica el Decreto Legislativo de Migraciones",
+    "norma": "pe-ley-migraciones-dleg-1350",
+    "publicacion": "2023-11-14",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/Boletin_de_Normas_Legales/2023/NL20231114.pdf",
+    "clase": "modificación"
+  },
+  "ley-31783": {
+    "titulo": "Ley 31783. Modifica la Ley de Transparencia y Acceso a la Información Pública sobre el informe anual y la fiscalización",
+    "norma": "pe-ley-transparencia-tuo-ds-021-2019-jus",
+    "publicacion": "2023-06-13",
+    "captura": "elperuano-ley-31783",
+    "clase": "modificación"
+  },
+  "decreto-supremo-023-2006-produce": {
+    "titulo": "Decreto Supremo 023-2006-PRODUCE. Modifica el Reglamento de Inspecciones y Sanciones Pesqueras y Acuícolas y el Reglamento de la Ley General de Pesca",
+    "norma": "pe-reglamento-ley-general-pesca-ds-012-2001-pe",
+    "publicacion": "2006-11-15",
+    "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H931843",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2006-11-30",
+      "no_antes": "2006-11-16",
+      "clausula": "entrará en vigencia a partir de los quince (15) días calendario siguientes a la fecha de su publicación",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H931843",
+      "criterio": "Segunda disposición final. Fecha calculada: quince días calendario desde la publicación."
+    }
+  },
+  "decreto-supremo-011-2011-produce": {
+    "titulo": "Decreto Supremo 011-2011-PRODUCE. Modifica el Reglamento de la Ley General de Pesca",
+    "norma": "pe-reglamento-ley-general-pesca-ds-012-2001-pe",
+    "publicacion": "2011-07-22",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/220711T.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2011-08-01",
+      "no_antes": "2011-07-23",
+      "clausula": "El presente Decreto Supremo entrará en vigencia a los diez días siguientes de su publicación en el Diario Oficial El Peruano",
+      "fuente": "https://spij.minjus.gob.pe/Normas/textos/220711T.pdf",
+      "criterio": "Artículo 3. Fecha calculada: diez días calendario desde la publicación."
+    }
+  },
+  "decreto-supremo-008-2013-produce": {
+    "titulo": "Decreto Supremo 008-2013-PRODUCE. Modifica el Reglamento de la Ley General de Pesca y otras normas del sector",
+    "norma": "pe-reglamento-ley-general-pesca-ds-012-2001-pe",
+    "publicacion": "2013-10-29",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/291013T.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2013-11-20",
+      "no_antes": "2013-10-30",
+      "clausula": "con excepción de las Disposiciones Transitorias y Finales Quinta, Sexta, Sétima y Octava que entrarán en vigencia a los quince (15) días hábiles contados a partir del día siguiente de la publicación de la presente norma",
+      "fuente": "https://spij.minjus.gob.pe/Normas/textos/291013T.pdf",
+      "criterio": "Fecha calculada: quince días hábiles desde el 30 de octubre de 2013, sin contar el feriado del 1 de noviembre.",
+      "unidades": ["134"]
+    }
+  },
+  "decreto-supremo-017-2017-produce": {
+    "titulo": "Decreto Supremo 017-2017-PRODUCE. Aprueba el Reglamento de Fiscalización y Sanción de las Actividades Pesqueras y Acuícolas",
+    "norma": "pe-reglamento-ley-general-pesca-ds-012-2001-pe",
+    "publicacion": "2017-11-10",
+    "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1193675",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2017-12-01",
+      "no_antes": "2017-11-11",
+      "clausula": "entra en vigencia a los quince (15) días hábiles contados a partir del día siguiente de su publicación en el diario oficial El Peruano",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1193675",
+      "criterio": "Fecha calculada: quince días hábiles desde el 13 de noviembre de 2017."
+    }
+  },
+  "decreto-supremo-007-2019-produce": {
+    "titulo": "Decreto Supremo 007-2019-PRODUCE. Modifica el Reglamento de la Ley General de Pesca sobre los derechos de pesca",
+    "norma": "pe-reglamento-ley-general-pesca-ds-012-2001-pe",
+    "publicacion": "2019-07-10",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/100719T.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2019-11-16",
+      "no_antes": "2019-07-11",
+      "clausula": "entra en vigencia a partir del inicio de la Segunda Temporada de Pesca de 2019",
+      "fuente": "https://faolex.fao.org/docs/pdf/per193526.pdf",
+      "criterio": "La Resolución Ministerial 483-2019-PRODUCE autoriza la segunda temporada de 2019 de la zona norte-centro desde las 00:00 horas del 16 de noviembre de 2019.",
+      "unidades": ["45"]
+    }
+  },
+  "decreto-supremo-024-2021-produce": {
+    "titulo": "Decreto Supremo 024-2021-PRODUCE. Dispone el registro obligatorio de información en el SITRAPESCA y el SIGPESCA y modifica el Reglamento de la Ley General de Pesca",
+    "norma": "pe-reglamento-ley-general-pesca-ds-012-2001-pe",
+    "publicacion": "2021-11-16",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2011619-9",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2022-01-06",
+      "no_antes": "2021-11-17",
+      "clausula": "salvo las Disposiciones Complementarias Modificatorias las cuales entran en vigencia a partir de la fecha en que resulta obligatorio el uso del SITRAPESCA y SIGPESCA, según corresponda, conforme a lo señalado en la Tercera Disposición Complementaria Final del presente Decreto Supremo",
+      "fuente": "https://www.gob.pe/institucion/produce/normas-legales/2522594-130-2021-produce-dgsfs-pa",
+      "criterio": "Fecha de los primeros obligados: embarcaciones de mayor escala y plantas industriales de consumo indirecto, treinta días calendario después de los lineamientos de uso, que la Resolución Directoral 130-2021-PRODUCE/DGSFS-PA aprobó el 6 de diciembre de 2021. Las plantas de consumo directo y las embarcaciones extranjeras tuvieron ciento cincuenta días; la pesca artesanal y de menor escala se incorpora según resoluciones ministeriales."
+    }
+  },
+  "decreto-supremo-022-2009-mtc": {
+    "titulo": "Decreto Supremo 022-2009-MTC. Modifica el Reglamento Nacional de Tránsito",
+    "norma": "pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc",
+    "publicacion": "2009-06-29",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/290609T.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2009-07-21",
+      "no_antes": "2009-06-30",
+      "clausula": "El presente Decreto Supremo entrará en vigencia a partir del día siguiente de su publicación en el diario oficial “El Peruano”",
+      "fuente": "https://spij.minjus.gob.pe/Normas/textos/290609T.pdf",
+      "criterio": "Artículo 8. El decreto rige desde el 30 de junio de 2009, antes de que empiece el texto único, el 21 de julio de 2009. Sus cambios a estos artículos se fechan el primer día del texto único.",
+      "unidades": ["236", "243", "246", "249"]
+    }
+  },
+  "decreto-supremo-025-2009-mtc": {
+    "titulo": "Decreto Supremo 025-2009-MTC. Modifica el Reglamento Nacional de Tránsito",
+    "norma": "pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc",
+    "publicacion": "2009-06-29",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/290609T.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2009-07-21",
+      "no_antes": "2009-06-30",
+      "clausula": "El presente Decreto supremo entrará en vigencia el 21 de julio de 2009.",
+      "fuente": "https://spij.minjus.gob.pe/Normas/textos/290609T.pdf",
+      "criterio": "Artículo 4."
+    }
+  },
+  "decreto-supremo-009-2010-mtc": {
+    "titulo": "Decreto Supremo 009-2010-MTC. Modifica el artículo 105 del Reglamento Nacional de Tránsito",
+    "norma": "pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc",
+    "publicacion": "2010-02-11",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/110210T.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2010-06-22",
+      "no_antes": "2010-02-12",
+      "clausula": "El presente Decreto Supremo será aplicable a los 90 días útiles de su entrada en vigencia.",
+      "fuente": "https://spij.minjus.gob.pe/Normas/textos/110210T.pdf",
+      "criterio": "Artículo 4. Fecha calculada: noventa días hábiles desde el 12 de febrero de 2010, sin contar los feriados del 1 y el 2 de abril.",
+      "unidades": ["105"]
+    }
+  },
+  "decreto-supremo-015-2016-mtc": {
+    "titulo": "Decreto Supremo 015-2016-MTC. Modifica el Reglamento Nacional de Tránsito",
+    "norma": "pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc",
+    "publicacion": "2016-07-28",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/280716T.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2017-07-29",
+      "no_antes": "2016-07-29",
+      "clausula": "disposiciones que entrarán en vigencia en el plazo de un (1) año contado a partir del día siguiente de la publicación de la presente norma",
+      "fuente": "https://spij.minjus.gob.pe/Normas/textos/280716T.pdf",
+      "criterio": "Artículo 11. Los demás artículos rigen desde el día siguiente de la publicación.",
+      "unidades": ["91", "285"]
+    }
+  },
+  "decreto-supremo-004-2020-mtc": {
+    "titulo": "Decreto Supremo 004-2020-MTC. Aprueba el Texto Único Ordenado del procedimiento administrativo sancionador especial de tramitación sumaria en transporte y tránsito",
+    "norma": "pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc",
+    "publicacion": "2020-02-02",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/020220T.pdf",
+    "clase": "derogación",
+    "vigencia": {
+      "desde": "2020-03-18",
+      "no_antes": "2020-02-03",
+      "clausula": "El presente Decreto Supremo entra en vigencia a los cuarenta y cinco (45) días calendarios desde su publicación",
+      "fuente": "https://spij.minjus.gob.pe/Normas/textos/020220T.pdf",
+      "criterio": "Artículo 5. Fecha calculada: cuarenta y cinco días calendario desde la publicación."
+    }
+  },
+  "decreto-supremo-034-2019-mtc": {
+    "titulo": "Decreto Supremo 034-2019-MTC. Modifica el Reglamento Nacional de Tránsito",
+    "norma": "pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc",
+    "publicacion": "2019-11-10",
+    "captura": "elperuano-ds-034-2019-mtc",
+    "clase": "modificación"
+  },
+  "decreto-supremo-012-2020-mtc": {
+    "titulo": "Decreto Supremo 012-2020-MTC. Aprueba el Reglamento de la Ley 30936, que promueve y regula el uso de la bicicleta como medio de transporte sostenible",
+    "norma": "pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc",
+    "publicacion": "2020-06-03",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/030620T.pdf",
+    "clase": "incorporación"
+  },
+  "decreto-supremo-026-2020-mtc": {
+    "titulo": "Decreto Supremo 026-2020-MTC. Modifica normas de transporte y tránsito sobre la licencia de conducir electrónica y otros documentos",
+    "norma": "pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc",
+    "publicacion": "2020-12-20",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1913580-1",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2021-03-20",
+      "no_antes": "2020-12-21",
+      "clausula": "El presente Decreto Supremo entra en vigencia al día siguiente de la publicación en el Diario Oficial “El Peruano” de la Resolución Directoral que aprueba el cronograma de implementación de la Licencia de Conducir electrónica, de la Tarjeta Única de Circulación electrónica y del Certificado de Habilitación Vehicular Especial electrónico, así como los formatos de dichos documentos.",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1936418-1",
+      "criterio": "La Resolución Directoral 11-2021-MTC/18, publicada el 19 de marzo de 2021, aprueba ese cronograma y los formatos."
+    }
+  },
+  "decreto-supremo-023-2021-mtc": {
+    "titulo": "Decreto Supremo 023-2021-MTC. Modifica el Reglamento Nacional de Tránsito y el Reglamento Nacional de Vehículos",
+    "norma": "pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc",
+    "publicacion": "2021-07-03",
+    "captura": "elperuano-ds-023-2021-mtc",
+    "clase": "modificación"
+  },
+  "decreto-supremo-025-2021-mtc": {
+    "titulo": "Decreto Supremo 025-2021-MTC. Aprueba el Reglamento del Sistema de Control de Licencias de Conducir por Puntos y modifica el Reglamento Nacional de Tránsito",
+    "norma": "pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc",
+    "publicacion": "2021-07-17",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/170721T.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2022-07-18",
+      "no_antes": "2021-07-18",
+      "clausula": "La aplicación de los numerales 1 y 2 del literal a) del artículo 162 y del artículo 163 del Reglamento Nacional de Tránsito, modificados por el presente Decreto Supremo, entra en vigencia a partir del día siguiente de vencido plazo establecido en la Tercera Disposición Complementaria Final del presente Decreto Supremo.",
+      "fuente": "https://spij.minjus.gob.pe/Normas/textos/170721T.pdf",
+      "criterio": "El plazo de esa disposición es de trescientos sesenta y cinco días calendario y vence el 17 de julio de 2022. Los demás artículos rigen desde el día siguiente de la publicación.",
+      "unidades": ["162", "163"]
+    }
+  },
+  "decreto-supremo-018-2024-mtc": {
+    "titulo": "Decreto Supremo 018-2024-MTC. Modifica el Reglamento Nacional de Tránsito",
+    "norma": "pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc",
+    "publicacion": "2024-10-29",
+    "captura": "H1387988",
+    "clase": "modificación"
+  },
+  "decreto-supremo-006-2025-mtc": {
+    "titulo": "Decreto Supremo 006-2025-MTC. Modifica el Reglamento Nacional de Tránsito",
+    "norma": "pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc",
+    "publicacion": "2025-04-17",
+    "captura": "elperuano-ds-006-2025-mtc",
+    "clase": "modificación"
+  },
+  "decreto-supremo-012-2025-mtc": {
+    "titulo": "Decreto Supremo 012-2025-MTC. Modifica el Reglamento Nacional de Tránsito y el Reglamento del Sistema de Control de Licencias de Conducir por Puntos",
+    "norma": "pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc",
+    "publicacion": "2025-08-15",
+    "captura": "H1413101",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2025-10-20",
+      "no_antes": "2025-08-16",
+      "clausula": "El presente Decreto Supremo entra en vigencia a los cuarenta y cinco (45) días hábiles contados a partir del día siguiente de su publicación en el diario oficial “El Peruano”, a excepción de su Primera, Segunda y Tercera Disposiciones Complementarias Finales, las cuales entran en vigencia al día siguiente de su publicación.",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1413101",
+      "criterio": "Quinta disposición complementaria final. Fecha calculada: cuarenta y cinco días hábiles desde el 18 de agosto de 2025, sin contar los feriados."
+    }
+  },
+  "decreto-supremo-018-2025-mtc": {
+    "titulo": "Decreto Supremo 018-2025-MTC. Modifica el Reglamento Nacional de Tránsito",
+    "norma": "pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc",
+    "publicacion": "2025-11-08",
+    "captura": "elperuano-ds-018-2025-mtc",
+    "clase": "modificación"
+  },
+  "decreto-supremo-001-2026-mtc": {
+    "titulo": "Decreto Supremo 001-2026-MTC. Modifica el Reglamento Nacional de Tránsito",
+    "norma": "pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc",
+    "publicacion": "2026-01-11",
+    "captura": "elperuano-ds-001-2026-mtc",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2026-01-16",
+      "no_antes": "2026-01-12",
+      "clausula": "El presente Decreto Supremo entra en vigencia a los cinco (5) días calendario contados a partir del día siguiente de su publicación en el diario oficial El Peruano, a excepción de su Primera y Segunda Disposiciones Complementarias Finales, las cuales entran en vigencia al día siguiente de su publicación.",
+      "fuente": "https://spij.minjus.gob.pe/Normas/textos/110126T.pdf",
+      "criterio": "Fecha calculada: cinco días calendario desde el 12 de enero de 2026."
+    }
+  },
+  "decreto-supremo-002-2026-mtc": {
+    "titulo": "Decreto Supremo 002-2026-MTC. Modifica el Reglamento Nacional de Tránsito",
+    "norma": "pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc",
+    "publicacion": "2026-01-15",
+    "captura": "elperuano-ds-002-2026-mtc",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2026-01-20",
+      "no_antes": "2026-01-16",
+      "clausula": "El presente Decreto Supremo entra en vigencia a los cinco (5) días calendario contados a partir del día siguiente de su publicación en el diario oficial El Peruano.",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2477311-1",
+      "criterio": "Fecha calculada: cinco días calendario desde el 16 de enero de 2026."
+    }
+  },
+  "decreto-supremo-011-2026-mtc": {
+    "titulo": "Decreto Supremo 011-2026-MTC. Modifica el Reglamento Nacional de Tránsito",
+    "norma": "pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc",
+    "publicacion": "2026-04-21",
+    "captura": "H1437042",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2026-10-16",
+      "no_antes": "2026-04-22",
+      "clausula": "El presente Decreto Supremo entra en vigencia a los ciento veinte (120) días hábiles contados desde el día siguiente de su publicación en el diario oficial El Peruano, con excepción de la Segunda, Cuarta y Quinta Disposiciones Complementarias Finales, las cuales entran en vigencia al día siguiente de su publicación.",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1437042",
+      "criterio": "Fecha calculada: ciento veinte días hábiles desde el 22 de abril de 2026, sin contar los feriados del 1 de mayo, 29 de junio, 23, 28 y 29 de julio, 6 de agosto y 8 de octubre, ni el lunes 27 de julio, no laborable en el sector público de todo el país por el Decreto Supremo 075-2026-PCM."
+    }
   }
 }

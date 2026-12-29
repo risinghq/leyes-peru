@@ -25,7 +25,7 @@ def aplicar(norma, enmiendas, actos):
         elif enmienda.get("sin_nota"):
             acto = acto_posterior(norma, clave, actos[clave])
         elif enmienda.get("nota_parcial"):
-            acto = acto_anotado(norma, unidad, clave)
+            acto = acto_anotado(norma, unidad, clave, enmienda.get("nota"))
         else:
             anuncios, acto = acto_anunciado(norma, unidad, enmienda, actos[clave])
             atendidas.update(anuncio.anotacion for anuncio in anuncios)
@@ -132,10 +132,11 @@ def acto_posterior(norma, clave, registro):
     return registrado(clave, registro)
 
 
-def acto_anotado(norma, unidad, clave):
-    """El acto que la captura ya anota en la unidad, aunque no recoja todo lo que cambió."""
+def acto_anotado(norma, unidad, clave, nota=None):
+    """El acto que la captura ya anota, en la unidad o en la línea «nota», aunque no recoja todo lo que cambió."""
     for cambio in norma.cambios:
-        if cambio.unidad == unidad.id and cambio.acto.id == clave:
+        anotado = cambio.linea == nota if nota else cambio.unidad == unidad.id
+        if anotado and cambio.acto.id == clave:
             return cambio.acto
     raise ValueError(f"la captura no anota en la unidad el acto de la enmienda: {clave}, {unidad.id}")
 

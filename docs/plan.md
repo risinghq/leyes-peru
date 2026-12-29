@@ -30,8 +30,8 @@ python -m leyes check
 | 3. Four laws, procedure       | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure       | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                      | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
-| 5. National inventory         | Laws verified                                            | 146 of 157     | Open   |
-| 5. National inventory         | Laws with dated text                                     | 146 of 157     | Open   |
+| 5. National inventory         | Laws verified                                            | 152 of 157     | Open   |
+| 5. National inventory         | Laws with dated text                                     | 152 of 157     | Open   |
 | 5. First wave, text           | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text           | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure      | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
@@ -48,7 +48,7 @@ python -m leyes check
 | 5. Third wave, Tributario     | Inventory rows verified                                  | 5 of 5         | Closed |
 | 5. Third wave, Digital        | Inventory rows verified                                  | 5 of 5         | Closed |
 | 5. Third wave, short texts    | Inventory rows verified                                  | 30 of 30       | Closed |
-| 5. Third wave, medium texts   | Inventory rows verified                                  | 19 of 29       | Open   |
+| 5. Third wave, medium texts   | Inventory rows verified                                  | 25 of 29       | Open   |
 
 ## Milestone 1: text of the Constitution
 
@@ -662,14 +662,16 @@ buildings, the compensation fund for traffic accidents, and mining rights.
 
 ### Third wave: medium and long texts
 
-Nineteen rows are verified, thirty-three texts in total: political
+Twenty-five rows are verified, forty-four texts in total: political
 organizations, the career of prosecutors, the law and the general regulation of
 the public registries, the regulations of the registries of real property,
 vehicles and companies, companies, insolvency, universities, negotiable
 instruments, military service, police discipline, universal health insurance,
 general health, the identity registry, the career of teachers, casinos,
-copyright and the regularization of buildings. From military service on, each
-row has its regulations too. Ten rows are pending.
+copyright, the regularization of buildings, conciliation, access to public
+information, urban development and building permits, fishing, the traffic
+regulation and migration. From military service on, each row has its regulations
+too. Four rows are pending.
 
 - **Political organizations.** Law 28711 starts on July 28, 2006, the day its
   article 2 names. Two changes of Law 29490 waited for the end of the elections
@@ -689,6 +691,19 @@ row has its regulations too. Ten rows are pending.
   the archive shows their changes as pending.
 - **Casinos.** Law 28945 repeals Law 28872 and keeps the text it gave to
   articles 36 to 39.
+- **Conciliation.** Law 26872 starts on January 12, 1998. D. Leg. 1070 repealed
+  its chapters V and VI on August 27, 2008. Its regulation is the consolidated
+  text of 2021, read from a copy of the official supplement.
+- **Changes that SPIJ omits.** Two decrees change the traffic regulation without
+  a note there: D. S. 034-2019-MTC, article 299, and D. S. 006-2025-MTC,
+  article 105. SPIJ also leaves out article 2 of D. S. 023-2021-MTC. The archive
+  takes the three from the gazette.
+- **Traffic annexes.** The tables of infractions are not in the archive. Only
+  the articles are.
+- **Migration.** The changes of D. S. 003-2023-IN and 004-2023-IN start on
+  October 23, 2023, except item 67.5 of the regulation, which starts on
+  April 28. The changes of D. Leg. 1687 wait for the regulation to be amended,
+  so the archive shows them as pending.
 - **One date for each act.** SPIJ printed a wrong publication date for Law 27616
   and D. Leg. 1451 in four texts. They are fixed, and the check now stops when
   two texts give one act different dates.
