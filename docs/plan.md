@@ -5,7 +5,7 @@ official source, and every amendment by Congress leads to its bill and its
 votes. A milestone closes when its measure reaches its denominator. An example
 never closes one.
 
-The figures here are from 28 December 2026. These commands print the current
+The figures here are from 29 December 2026. These commands print the current
 ones:
 
 ```sh
@@ -26,8 +26,8 @@ python -m leyes check
 | 3. Four laws, text            | Differences with the reference edition without a reason  | 0 open         | Closed |
 | 3. Four laws, text            | Provisions without a known date of commencement          | 9 open         | Open   |
 | 3. Four laws, procedure       | Amending laws since July 2021 linked to a bill           | 57 of 57       | Closed |
-| 3. Four laws, procedure       | Amending laws with a bill and a dated approval           | 294 of 302     | Open   |
-| 3. Four laws, procedure       | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
+| 3. Four laws, procedure       | Amending laws with a bill and a dated approval           | 298 of 306     | Open   |
+| 3. Four laws, procedure       | Amending laws with a tally as numbers                    | 260 of 306     | Open   |
 | 3. Four laws, procedure       | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                      | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
 | 5. National inventory         | Laws verified                                            | 156 of 156     | Closed |
@@ -49,6 +49,10 @@ python -m leyes check
 | 5. Third wave, Digital        | Inventory rows verified                                  | 5 of 5         | Closed |
 | 5. Third wave, short texts    | Inventory rows verified                                  | 30 of 30       | Closed |
 | 5. Third wave, medium texts   | Inventory rows verified                                  | 29 of 29       | Closed |
+| 5. Fourth wave, text          | Laws archived with every annotation resolved             | 138 of 138     | Closed |
+| 5. Fourth wave, text          | Texts compared with a reference edition                  | 0 of 138       | Open   |
+| 5. Fourth wave, procedure     | Other amending laws with a bill and a dated approval     | 164 of 173     | Open   |
+| 5. Fourth wave, procedure     | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 
 ## Milestone 1: text of the Constitution
 
@@ -286,8 +290,8 @@ the Ley 30171 wording in 2016, which agrees with that rule.
 
 ### Congressional links and coverage
 
-Of the 302 laws that amend these four, 294 have a bill and a dated approval, and
-256 a tally. The 97 laws that amend only the codes of milestone 5 are counted
+Of the 306 laws that amend these four, 298 have a bill and a dated approval, and
+260 a tally. The 97 laws that amend only the codes of milestone 5 are counted
 there. [`catalogo/expedientes.json`](../catalogo/expedientes.json) holds the
 facts, the sources and the doubts of each law. This plan does not repeat them.
 `python -m leyes expediente ley-<number>` prints one law. The coverage counts
@@ -303,7 +307,7 @@ What is missing:
   place to ask is the Archive of Congress.
 - **Tallies before 2007.** 39 laws with a dated approval. The Diario prints no
   count for the approvals whose `detalle` says so. They stay without `votos`.
-- **Lists of names.** 211 laws have at least one, in 418 lists. Congress
+- **Lists of names.** 214 laws have at least one, in 422 lists. Congress
   publishes names since 2001. Thirteen tallies since then have no list, and
   `sin_lista` gives the reason for each.
 
@@ -360,23 +364,22 @@ compared with the subject index of SPIJ, which
 | Laws, decree laws and legislative decrees in the index | Entries |
 | ------------------------------------------------------ | ------- |
 | Total                                                  | 2,181   |
-| With text in the archive                               | 123     |
-| Only as an act that amends an archived text            | 29      |
-| Absent                                                 | 2,029   |
+| With text in the archive                               | 261     |
+| Only as an act that amends an archived text            | 30      |
+| Absent                                                 | 1,890   |
 
 Of the absent entries, 858 appear only under territorial demarcation, and most
-of them create a district or a province. The other 1,171 are the backlog that
+of them create a district or a province. The other 1,032 are the backlog that
 the list of El Peruano does not show. SPIJ does not say in the index which ones
 were repealed, so confirm that before you archive one. The Código de Comercio is
 in the index without a number, so these counts leave it out.
 
-`python -m leyes indice --estado ausente` prints them with their subjects. The
-next wave is the 143 absent laws that appear under three or more subjects, among
-them the Código Penal Militar Policial and the Código de Procedimientos Penales,
-with the Código de Comercio and the Código de Justicia Militar Policial.
+`python -m leyes indice --estado ausente` prints them with their subjects. Those
+that remain appear under one or two subjects, except five that the fourth wave
+left out because they are repealed.
 
 `python -m leyes inventario --estado pendiente` prints the rows of El Peruano
-without a text. They were taken in waves:
+without a text. The laws were taken in waves:
 
 1. **Codes**: Procesal Constitucional, Procesal Civil, Tributario, Niños y
    Adolescentes, Ejecución Penal, Responsabilidad de Adolescentes and Protección
@@ -387,6 +390,7 @@ without a text. They were taken in waves:
    of the Congress and its two chambers.
 3. **The other subjects**, by number of pending rows. Laboral, Administrativo,
    Medio Ambiente, Familia, Penal, Tributario and Digital are closed.
+4. **Laws that only SPIJ lists**: the absent ones under three or more subjects.
 
 Codes come first because many other laws refer to them.
 
@@ -749,6 +753,56 @@ service on, each row has its regulations too.
   two texts give one act different dates.
 - **Votes.** The Permanent Commission marks some votes by hand on a printed
   table. Those lists were read by eye and add up to the totals on the sheet.
+
+### Fourth wave: the laws that only SPIJ lists
+
+The wave took the 143 absent laws that the index prints under three or more
+subjects, the Código de Comercio and the Código de Justicia Militar Policial.
+Seven of the 145 are not archived. The other 138 are, with 3,325 articles.
+
+They stay `en revisión`. No annotation is open and none lacks a date: 15 wait
+for a regulation and 14 have no effect on the dated text. The archive has no
+reference edition for any of them, so nothing outside SPIJ confirms the whole
+text. Each takes the state `verificado` after that comparison.
+
+The seven left out:
+
+| Law         | Reason                                                                                                                                |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Ley 28237   | Ley 31307 repealed it, published on July 23, 2021                                                                                     |
+| Ley 9024    | D. Leg. 957 repealed it district by district. Old cases may still use it                                                              |
+| D. Leg. 638 | The same rule as Ley 9024                                                                                                             |
+| D. Leg. 961 | D. Leg. 1094 replaced it, with a generic clause. It may still govern earlier cases                                                    |
+| Ley 29426   | Ley 32114 repealed it, published on September 3, 2024, from 90 days later                                                             |
+| Ley 28411   | D. Leg. 1440 repealed it from January 1, 2019, except final provisions 4, 7, 8, 10, 12 and 13 and transitory ones 2, 3, 4, 6, 7 and 9 |
+| Ley 26891   | Leyes 27082 and 29477 repealed it. The index prints it as Ley 26821 (H661021). The real Ley 26821 is H775246, and it is archived      |
+
+The index has a second wrong number: H921099 is Ley 28778, not Ley 28779.
+
+- **Votes.** 173 laws of Congress amend only texts of this wave. Of these, 164
+  have a bill and a dated approval, and 159 a tally. 132 have a list of names,
+  in 264 lists. Nine have a recorded gap: 6190, 6500, 7566, 13253, 16123, 16587,
+  23327, 25008 and 25411. The record of the Permanent Commission gives only the
+  total for 27887, 28322, 28329 and 28337.
+- **A tie on the board.** The board of Ley 32434 shows 35 to 35. The law passed
+  with the votes stated aloud, which `votos_finales` holds.
+- **Código de Comercio.** SPIJ omits the text of repealed sections, so articles
+  64 to 115, 119, 434 to 556 and 883 to 952 are missing. Why article 119 is
+  missing was not checked. The corrections of Ley 1175 apply from the start.
+- **Companies book.** Ley 16123 only authorised it, and no source gives the day
+  it started. The archive uses August 2, 1967, the first date that proves it was
+  in force. Earlier dates show a notice.
+- **Own start dates.** Among others, D. Leg. 1278 starts on December 22, 2017,
+  D. Leg. 1435 on January 5, 2019 and D. Leg. 932 on September 20, 2004. The
+  date of Ley 26361, June 24, 1995, comes from a search summary. The decree
+  itself, D. S. 105-95-EF, was not opened.
+- **Acts not found.** The decree that regulates article 9 of D. Leg. 1310, and
+  the act that completes the restructuring named by Ley 27617. Both texts show a
+  notice. Only a draft of the regulation of D. Leg. 1670 was found.
+- **No deferral clause found.** D. L. 770, D. L. 26002 and Leyes 13253 and 27728
+  have the ordinary date. Their scans were read only in part.
+- **Laws without a repeal.** Some of these laws approve a treaty or ruled for a
+  limited time. No act repeals them, so the archive keeps them.
 
 ### Start clauses
 
