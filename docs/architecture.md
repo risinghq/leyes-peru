@@ -148,9 +148,11 @@ repair the grammar of what is left.
 ## Comparison with a reference edition
 
 [`leyes/contraste.py`](../leyes/contraste.py) compares each law with an official
-consolidated edition, on the date of that edition. A law without an edition has
-no comparison, so it cannot take the state `verificado`. The comparison works in
-both directions:
+consolidated edition, on the date of that edition. A law that no act has amended
+is compared with its own publication instead. A law with neither has no
+comparison, so it cannot take the state `verificado`. When the publication is a
+scan, `metodo` in `fuentes/indice.json` says how it was read. The comparison
+works in both directions:
 
 - Each paragraph in force must appear in the edition.
 - Each passage of the edition must appear in a paragraph in force. This finds

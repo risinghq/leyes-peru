@@ -18,7 +18,8 @@ class RegistroTest(ConCopia):
 
     def test_registrar_una_captura_repone_la_entrada_que_se_quito(self):
         catalogo = self.leer(CATALOGO)
-        esperada = catalogo.pop(CLAVE)
+        esperada = catalogo.pop(CLAVE) | {"estado": "en revisión"}
+        esperada.pop("contraste", None)
         (self.copia / CATALOGO).write_text(json.dumps(catalogo, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
         resultado = self.registrar(esperada["titulo"])
@@ -37,6 +38,7 @@ class RegistroTest(ConCopia):
     def test_una_ley_sin_texto_de_referencia_no_puede_figurar_como_verificada(self):
         catalogo = self.leer(CATALOGO)
         catalogo[CLAVE]["estado"] = "verificado"
+        catalogo[CLAVE].pop("contraste", None)
         self.escribir(CATALOGO, catalogo)
 
         resultado = ejecutar(self.copia, "-c", f"from leyes import normas; normas.revisar_codigo('{CLAVE}')")

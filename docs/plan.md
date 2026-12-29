@@ -50,7 +50,7 @@ python -m leyes check
 | 5. Third wave, short texts    | Inventory rows verified                                  | 30 of 30       | Closed |
 | 5. Third wave, medium texts   | Inventory rows verified                                  | 29 of 29       | Closed |
 | 5. Fourth wave, text          | Laws archived with every annotation resolved             | 138 of 138     | Closed |
-| 5. Fourth wave, text          | Texts compared with a reference edition                  | 0 of 138       | Open   |
+| 5. Fourth wave, text          | Texts compared with a reference edition                  | 53 of 138      | Open   |
 | 5. Fourth wave, procedure     | Other amending laws with a bill and a dated approval     | 164 of 173     | Open   |
 | 5. Fourth wave, procedure     | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 
@@ -760,10 +760,17 @@ The wave took the 143 absent laws that the index prints under three or more
 subjects, the Código de Comercio and the Código de Justicia Militar Policial.
 Seven of the 145 are not archived. The other 138 are, with 3,325 articles.
 
-They stay `en revisión`. No annotation is open and none lacks a date: 15 wait
-for a regulation and 14 have no effect on the dated text. The archive has no
-reference edition for any of them, so nothing outside SPIJ confirms the whole
-text. Each takes the state `verificado` after that comparison.
+No annotation is open and none lacks a date: 15 wait for a regulation and 14
+have no effect on the dated text.
+
+The state of each depends on a text outside SPIJ:
+
+- **Never amended, 53 laws.** Each was compared with its publication and is
+  `verificado`. Those publications are scans. A program read them, and every
+  passage that differed from the archive was then read on the image. A mistake
+  that the program and SPIJ share would not show.
+- **Amended, 85 laws.** They stay `en revisión`. El Peruano has no compilation
+  of them, and their publication proves only the first text.
 
 The seven left out:
 
@@ -796,6 +803,9 @@ The index has a second wrong number: H921099 is Ley 28778, not Ley 28779.
   D. Leg. 1435 on January 5, 2019 and D. Leg. 932 on September 20, 2004. The
   date of Ley 26361, June 24, 1995, comes from a search summary. The decree
   itself, D. S. 105-95-EF, was not opened.
+- **Two dates for D. L. 25950.** The copy of Congress says it was published on
+  December 14, 1992, and SPIJ says December 13. The archive follows SPIJ. The
+  gazette of those days was not seen.
 - **Acts not found.** The decree that regulates article 9 of D. Leg. 1310, and
   the act that completes the restructuring named by Ley 27617. Both texts show a
   notice. Only a draft of the regulation of D. Leg. 1670 was found.
