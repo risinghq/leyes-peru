@@ -93,8 +93,12 @@ def renglones(registro, textos=None):
     for parte in registro["capturas"]:
         propios = fuentes.lineas(parte["id"], (textos or {}).get(parte["id"]))
         fin = ubicar(propios, parte["fin"], parte.get("ocurrencia_fin", 1)) if "fin" in parte else len(propios)
-        acotados = propios[ubicar(propios, parte["inicio"], parte["ocurrencia"]):fin]
-        corregir_lectura(acotados, leer_lista(f"catalogo/correcciones/{parte['id']}.json"))
+        inicio = ubicar(propios, parte["inicio"], parte["ocurrencia"])
+        acotados = propios[inicio:fin]
+        # Otra norma puede leer de la misma captura un tramo distinto, con sus propias correcciones.
+        ajenas = {linea for linea, _ in propios[:inicio] + propios[fin:]}
+        correcciones = leer_lista(f"catalogo/correcciones/{parte['id']}.json")
+        corregir_lectura(acotados, [c for c in correcciones if c.get("linea") not in ajenas])
         leidos += reemplazar_referencias(acotados, parte.get("sustituciones", ()))
     for inserto in registro.get("insertos", ()):
         posicion = ubicar(leidos, inserto["antes_de"], 1)
@@ -239,11 +243,12 @@ def clausulas_de_vigencia(clave):
     return (vigencia, *vigencia.get("aparte", ())) if vigencia else ()
 
 
-def avisos_territoriales(claves):
-    """Los actos cuya fecha en el archivo vale solo para una parte del territorio."""
+def avisos_territoriales(claves, identificador):
+    """Los actos cuya fecha para la unidad vale solo en una parte del territorio."""
     for clave in claves:
         for vigencia in clausulas_de_vigencia(clave):
-            if "territorio" in vigencia:
+            rige_la_unidad = "unidades" not in vigencia or identificador in vigencia["unidades"]
+            if "territorio" in vigencia and rige_la_unidad:
                 yield (
                     f"{clave} rige desde {vigencia['desde']} solo en {vigencia['territorio']}. "
                     f"{vigencia['resto']} Fuente: {vigencia['fuente']}"

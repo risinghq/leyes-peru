@@ -881,6 +881,16 @@
     "captura": "2026-12-28",
     "sha256": "a6ac53c839ec998f59b1e4c5b3f481734da324c74252cacfe9d0e19bb707239c"
   },
+  "congreso-ley-31914": {
+    "archivo": "fuentes/congreso/ley-31914.txt",
+    "titulo": "Ley 31914. Modifica la Ley 28976 para regular los supuestos de clausura de establecimientos",
+    "editor": "Congreso de la República, Archivo Digital de la Legislación del Perú",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31914-TXM.pdf",
+    "oficial": true,
+    "publicacion": "2023-10-28",
+    "captura": "2026-12-28",
+    "sha256": "4dc2b1ec6519ab6f4d156fd1823517759aaa0cd9b40b6775ba7df7458c26afc8"
+  },
   "congreso-ley-31613": {
     "archivo": "fuentes/congreso/ley-31613.txt",
     "titulo": "Ley 31613. Modifica la Ley 30364 y otras sobre los hogares de refugio temporal",
@@ -2981,5 +2991,235 @@
     "publicacion": "2005-07-21",
     "captura": "2026-12-28",
     "sha256": "11dfb016f285a0deeefa497ef1be4b601983ef0e663dadda2700acf4f89d67e3"
+  },
+  "H965101": {
+    "archivo": "fuentes/spij/H965101.txt",
+    "titulo": "Ley que regula el Procedimiento No Contencioso de la Separación Convencional y Divorcio Ulterior en las Municipalidades y Notarías",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H965101",
+    "oficial": true,
+    "publicacion": "2008-05-16",
+    "captura": "2026-12-28",
+    "sha256": "6d7e6b124101c6d39306434351bd737621028fddef30fd6ada4a103768f6bc25"
+  },
+  "H966764": {
+    "archivo": "fuentes/spij/H966764.txt",
+    "titulo": "Reglamento de la Ley que regula el Procedimiento No Contencioso de la Separación Convencional y Divorcio Ulterior en las Municipalidades y Notarías",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H966764",
+    "oficial": true,
+    "publicacion": "2008-06-13",
+    "captura": "2026-12-28",
+    "sha256": "6c6c96ecf054c5203268002b93a9e6809237f844353eac81fa5c24e58539ff93"
+  },
+  "H1234787": {
+    "archivo": "fuentes/spij/H1234787.txt",
+    "titulo": "Texto Único Ordenado de la Ley que regula el Proceso Contencioso Administrativo",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1234787",
+    "oficial": true,
+    "publicacion": "2019-05-04",
+    "captura": "2026-12-28",
+    "sha256": "06fd94fa80a5bfde6585271fb75f643a104ea1ebee56cdbd9267c35a1d216ade"
+  },
+  "H967354": {
+    "archivo": "fuentes/spij/H967354.txt",
+    "titulo": "Ley que regula los Servicios de Tercerización",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H967354",
+    "oficial": true,
+    "publicacion": "2008-06-24",
+    "captura": "2026-12-28",
+    "sha256": "97294511fd7c3951f2bedc284b039110e9f6e56901a50e8ff788cb4411165ebb"
+  },
+  "H967431": {
+    "archivo": "fuentes/spij/H967431.txt",
+    "titulo": "Decreto Legislativo que precisa los alcances de la Ley que regula los Servicios de Tercerización",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H967431",
+    "oficial": true,
+    "publicacion": "2008-06-25",
+    "captura": "2026-12-28",
+    "sha256": "a44ab9d57a2612f499008a5761d04679278c4772e851f8f882efb9d46528c313"
+  },
+  "H972230": {
+    "archivo": "fuentes/spij/H972230.txt",
+    "titulo": "Reglamento de la Ley que regula los Servicios de Tercerización",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H972230",
+    "oficial": true,
+    "publicacion": "2008-09-12",
+    "captura": "2026-12-28",
+    "sha256": "f3e406dfd841f9a72a6ca600ab3ffae5525bcefbb4255eb48f1adb90162abe11"
+  },
+  "H1267673": {
+    "archivo": "fuentes/spij/H1267673.txt",
+    "titulo": "Texto Único Ordenado de la Ley Marco de Licencia de Funcionamiento",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1267673",
+    "oficial": true,
+    "publicacion": "2020-10-03",
+    "captura": "2026-12-28",
+    "sha256": "7ddc753f3b8f677ef695b5f65c1a4ec8c558fbe0d8d69dc06f7736f2c92064ea"
+  },
+  "H1215997": {
+    "archivo": "fuentes/spij/H1215997.txt",
+    "titulo": "Decreto Legislativo de la Sociedad por Acciones Cerrada Simplificada",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1215997",
+    "oficial": true,
+    "publicacion": "2018-09-12",
+    "captura": "2026-12-28",
+    "sha256": "0135207e5ca9ee1c30a7991ad9caf66fc5b8f8fffcb682dceea2a1dcd008fef9"
+  },
+  "H1244854": {
+    "archivo": "fuentes/spij/H1244854.txt",
+    "titulo": "Reglamento de la Sociedad por Acciones Cerrada Simplificada",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1244854",
+    "oficial": true,
+    "publicacion": "2019-10-01",
+    "captura": "2026-12-28",
+    "sha256": "6d5d9b36e0114c6fb9962c2232dcd6ec7ce0b7d654ad8d204d49ac1e3052ec47"
+  },
+  "H786969": {
+    "archivo": "fuentes/spij/H786969.txt",
+    "titulo": "Ley General de Transporte y Tránsito Terrestre",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H786969",
+    "oficial": true,
+    "publicacion": "1999-10-08",
+    "captura": "2026-12-28",
+    "sha256": "940fcfa2673e0cf5ad02da9ab52273844813cf041949cbd30bcb3cc7e370715c"
+  },
+  "H784174": {
+    "archivo": "fuentes/spij/H784174.txt",
+    "titulo": "Texto Único Ordenado de la Ley de Promoción del Acceso a la Propiedad Formal",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H784174",
+    "oficial": true,
+    "publicacion": "1999-04-11",
+    "captura": "2026-12-28",
+    "sha256": "f66a2c9b9882e79c6d8356667a2442cd6993ba15fcae493b89bd47100e0011b8"
+  },
+  "H1150256": {
+    "archivo": "fuentes/spij/H1150256.txt",
+    "titulo": "Ley Marco de Telesalud",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1150256",
+    "oficial": true,
+    "publicacion": "2016-04-02",
+    "captura": "2026-12-28",
+    "sha256": "ecb918535aefff439ff1cee69aae0ec08be9c43045aa872b0e04e21d3bb4d6b4"
+  },
+  "H1258939": {
+    "archivo": "fuentes/spij/H1258939.txt",
+    "titulo": "Decreto Legislativo que fortalece los alcances de la Telesalud",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1258939",
+    "oficial": true,
+    "publicacion": "2020-05-10",
+    "captura": "2026-12-28",
+    "sha256": "31e16ac95bf78522742c743208c46b1a7d1a747ab62f2d834c1fabdf1dc3f275"
+  },
+  "H1275384": {
+    "archivo": "fuentes/spij/H1275384.txt",
+    "titulo": "Reglamento de la Ley Marco de Telesalud",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1275384",
+    "oficial": true,
+    "publicacion": "2021-01-23",
+    "captura": "2026-12-28",
+    "sha256": "89f65ca94b7d4bc0e69db02ea0e4913fd626baee07ab71f9e39c09b86ce38b0f"
+  },
+  "H721897": {
+    "archivo": "fuentes/spij/H721897.txt",
+    "titulo": "Ley del Colegio de Periodistas del Perú",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H721897",
+    "oficial": true,
+    "publicacion": "1980-10-02",
+    "captura": "2026-12-28",
+    "sha256": "994a44393502b68b16881ced0b2dd04221d18172624a277f20a1a1b8dc5066ff"
+  },
+  "H723859": {
+    "archivo": "fuentes/spij/H723859.txt",
+    "titulo": "Normas Reglamentarias de la Ley del Colegio de Periodistas del Perú",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H723859",
+    "oficial": true,
+    "publicacion": "1981-10-01",
+    "captura": "2026-12-28",
+    "sha256": "6bad52cc345806363c8da98f52753f493779efa9e605c84573e0483abc032a8d"
+  },
+  "H726235": {
+    "archivo": "fuentes/spij/H726235.txt",
+    "titulo": "Estatutos del Colegio de Periodistas del Perú",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H726235",
+    "oficial": true,
+    "publicacion": "1982-09-25",
+    "captura": "2026-12-28",
+    "sha256": "e644ba89e46fb6ff1b40d67cc4cbd31d74ab7e869d83bda7d47f836e99b9cb6e"
+  },
+  "H1216407": {
+    "archivo": "fuentes/spij/H1216407.txt",
+    "titulo": "Decreto Legislativo del Sistema Nacional de Abastecimiento",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1216407",
+    "oficial": true,
+    "publicacion": "2018-09-16",
+    "captura": "2026-12-28",
+    "sha256": "be9b8c92c43e57504ae8bf3796a95c92ea2730677f18c8ac6edec8d2218efb71"
+  },
+  "H1239703": {
+    "archivo": "fuentes/spij/H1239703.txt",
+    "titulo": "Reglamento del Sistema Nacional de Abastecimiento",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1239703",
+    "oficial": true,
+    "publicacion": "2019-07-15",
+    "captura": "2026-12-28",
+    "sha256": "b87fac611e802d2732abe2aa993a858d3369be245fb0f8530a77239126706611"
+  },
+  "H1197583": {
+    "archivo": "fuentes/spij/H1197583.txt",
+    "titulo": "Nuevo Reglamento de Inspecciones Técnicas de Seguridad en Edificaciones",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1197583",
+    "oficial": true,
+    "publicacion": "2018-01-05",
+    "captura": "2026-12-28",
+    "sha256": "bccfad1030254f485e90b33ec7790d729a61509447bfa8abddbddb65adfa379d"
+  },
+  "H867995": {
+    "archivo": "fuentes/spij/H867995.txt",
+    "titulo": "Reglamento del Fondo de Compensación del Seguro Obligatorio de Accidentes de Tránsito y del Certificado contra Accidentes de Tránsito",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H867995",
+    "oficial": true,
+    "publicacion": "2004-06-12",
+    "captura": "2026-12-28",
+    "sha256": "107b41f3b57af41235ca6b752e943809b20131d605ab74827dd41b451a457d25"
+  },
+  "H859402": {
+    "archivo": "fuentes/spij/H859402.txt",
+    "titulo": "Reglamento de Inscripciones del Registro de Derechos Mineros",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H859402",
+    "oficial": true,
+    "publicacion": "2004-02-12",
+    "captura": "2026-12-28",
+    "sha256": "3885be4032a21d62fe75271d87148a3e146fe06ce99a61bd77d13fb06b8ff2d0"
+  },
+  "elperuano-decreto-legislativo-1657": {
+    "archivo": "fuentes/elperuano/decreto-legislativo-1657.txt",
+    "titulo": "Decreto Legislativo 1657. Modificación del requisito d.4 del artículo 7 de la Ley Marco de Licencia de Funcionamiento",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2327170-4",
+    "oficial": true,
+    "publicacion": "2024-09-20",
+    "captura": "2026-12-28",
+    "sha256": "8072a4394d5ed873d7d7fcdf0d1a7f9062c4bce24aca9850d6c0285774d6b3b5"
   }
 }

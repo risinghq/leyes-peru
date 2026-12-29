@@ -15,6 +15,25 @@
       }
     ]
   },
+  "ley-25002": {
+    "brecha": {
+      "detalle": "Los índices del Archivo del Congreso identifican tres proyectos para modificar el artículo 3 de la Ley 23221 antes de la Ley 25002: el Proyecto 855 del Senado, presentado el 19/08/1986 por Roger Cáceres Velásquez, y los proyectos 1965 y 2010 de la Cámara de Diputados, presentados el 21/09/1988 por Edmundo Panay Lazo y el 03/10/1988 por Pedro Cáceres Velásquez. Los índices no dicen si alguno fue aprobado ni cuál originó esa ley. El vínculo legislativo queda sin confirmar.",
+      "fuentes": [
+        "https://www3.congreso.gob.pe/Docs/Archivo/files/proyectos_ley_senado_1985-1990.pdf#page=39",
+        "https://www3.congreso.gob.pe/Docs/Archivo/files/c%C3%A1mara_de_diputados_1985-1990.pdf#page=377",
+        "https://www3.congreso.gob.pe/Docs/Archivo/files/c%C3%A1mara_de_diputados_1985-1990.pdf#page=388",
+        "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25002.pdf"
+      ]
+    },
+    "seguimientos": [
+      {
+        "fecha": "1989-01-21",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 25002",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25002.pdf"
+      }
+    ]
+  },
   "ley-25037": {
     "brecha": {
       "detalle": "El índice de la Cámara de Diputados del Archivo del Congreso identifica el Proyecto 2077, presentado el 25/10/1988 por Flavio Núñez Izaga y otros, para modificar el artículo 12 del Decreto Legislativo 052. Esa es la materia de la Ley 25037, pero el índice no dice si el proyecto fue aprobado ni si originó esa ley. El vínculo legislativo queda sin confirmar.",
@@ -4935,6 +4954,44 @@
       }
     ]
   },
+  "ley-27755": {
+    "proyecto": "01797/2001-PE",
+    "acumulados": [
+      "01845/2001-CR",
+      "02605/2001-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/01797",
+    "seguimientos": [
+      {
+        "fecha": "2002-05-16",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto, salvo el segundo párrafo del artículo 7, por 78 votos a favor, ninguno en contra y 3 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/210f6ef586bbdcc9052575ad0075c1a0/$FILE/AV01797160502..pdf#page=2",
+        "votos": {
+          "favor": 78,
+          "contra": 0,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2002-05-23",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó, en reconsideración, el artículo 7 por 76 votos a favor, ninguno en contra y 4 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/1c7460dc200f491f052575ad00757778/$FILE/AV01797230502.pdf#page=2",
+        "votos": {
+          "favor": 76,
+          "contra": 0,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2002-06-15",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27755",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/35951a6b1d038728052574ac00514469/$FILE/27755.pdf"
+      }
+    ]
+  },
   "ley-27765": {
     "proyecto": "01084/2001-CR",
     "acumulados": [
@@ -5708,6 +5765,45 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 28165",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/b9c74726382b538b052574a200522026/$FILE/L%2028165.pdf"
+      }
+    ]
+  },
+  "ley-28172": {
+    "proyecto": "03442/2002-CR",
+    "acumulados": [
+      "03501/2002-CR",
+      "05995/2002-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/03442",
+    "seguimientos": [
+      {
+        "fecha": "2003-06-24",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el texto por 12 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/f0d18d4020bcf105052574d70050e10b/$FILE/DV03442240603.pdf",
+        "votos": {
+          "favor": 12,
+          "contra": 0,
+          "abstencion": 0
+        },
+        "sin_lista": "El decreto de votación de la Comisión Permanente solo da el total."
+      },
+      {
+        "fecha": "2004-01-22",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto por 80 votos a favor, ninguno en contra y 4 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/96fa943424ca7ea6052574d70051d827/$FILE/AV03442220104.pdf#page=2",
+        "votos": {
+          "favor": 80,
+          "contra": 0,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2004-02-17",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28172",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/06a01cca7fbe1a99052574a200546445/$FILE/L%2028172.pdf"
       }
     ]
   },
@@ -8371,6 +8467,41 @@
       }
     ]
   },
+  "ley-28923": {
+    "proyecto": "00599/2006-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00599",
+    "seguimientos": [
+      {
+        "fecha": "2006-12-05",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 75 votos a favor, 2 en contra y 4 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/09ed33e9dbe3eb8905257242006a0f42/$FILE/AV00599051206.pdf#page=2",
+        "votos": {
+          "favor": 75,
+          "contra": 2,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2006-12-05",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 70 votos a favor, 6 en contra y 4 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/d24568667a25108005257242006ab684/$FILE/AVDSV00599051206.pdf#page=2",
+        "votos": {
+          "favor": 70,
+          "contra": 6,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2006-12-08",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28923",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/e57bc72479d9f05f05257329005b75df/$FILE/28923.pdf"
+      }
+    ]
+  },
   "ley-28924": {
     "proyecto": "00366/2006-CR",
     "acumulados": [],
@@ -9281,6 +9412,41 @@
       }
     ]
   },
+  "ley-29259": {
+    "proyecto": "02570/2007-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/02570",
+    "seguimientos": [
+      {
+        "fecha": "2008-08-28",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 77 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/c80a15c8642f4f43052574b80080a3ba/$FILE/AV02570280808.pdf#page=2",
+        "votos": {
+          "favor": 77,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2008-08-28",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 72 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/16ba228194ac3f50052574b80080c108/$FILE/AVSV02570280808.pdf#page=2",
+        "votos": {
+          "favor": 72,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2008-09-14",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29259",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/21f0525060dba2c2052574da005e1351/$FILE/29259.pdf"
+      }
+    ]
+  },
   "ley-29263": {
     "proyecto": "00728/2006-CR",
     "acumulados": [
@@ -9940,6 +10106,43 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 29364",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29364-LEY.pdf"
+      }
+    ]
+  },
+  "ley-29365": {
+    "proyecto": "01812/2007-CR",
+    "acumulados": [
+      "03178/2008-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/01812",
+    "seguimientos": [
+      {
+        "fecha": "2009-05-06",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 75 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/da8a4db8b47f2144052575ba0062cbf1/$FILE/AV01812060509.pdf#page=2",
+        "votos": {
+          "favor": 75,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2009-05-06",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 78 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/1b7ab366b45ead4f052575ba0062ee19/$FILE/AVSV01812060509.pdf#page=2",
+        "votos": {
+          "favor": 78,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2009-05-28",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29365",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/cea11043a5adf31d052575ca0055e4c2/$FILE/L29365--.pdf"
       }
     ]
   },
@@ -10689,6 +10892,43 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 29549",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/89ae96bf28c6b0720525775700582d67/$FILE/29549.pdf"
+      }
+    ]
+  },
+  "ley-29559": {
+    "proyecto": "03338/2008-PE",
+    "acumulados": [
+      "02636/2008-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/02636",
+    "seguimientos": [
+      {
+        "fecha": "2010-06-22",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 71 votos a favor, ninguno en contra y 3 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/403012e246a55a8a05257761004f5c34/$FILE/AV0333822062010.pdf#page=2",
+        "votos": {
+          "favor": 71,
+          "contra": 0,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2010-06-22",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 59 votos a favor, 1 en contra y 4 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/0cb298aaefcc123205257761004f8064/$FILE/AV0333822062010..pdf#page=2",
+        "votos": {
+          "favor": 59,
+          "contra": 1,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2010-07-16",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29559",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/fbf9f930c29aca3905257765007210a5/$FILE/L29559.pdf"
       }
     ]
   },
@@ -12235,6 +12475,41 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 29903",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos//ExpVirPal/Normas_Legales/29903-LEY.pdf"
+      }
+    ]
+  },
+  "ley-29937": {
+    "proyecto": "00840/2011-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00840",
+    "seguimientos": [
+      {
+        "fecha": "2012-10-11",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 55 votos a favor, ninguno en contra y 13 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/935cc53d2bb12ff705257abb005700b0/$FILE/AV0084011102012.pdf#page=2",
+        "votos": {
+          "favor": 55,
+          "contra": 0,
+          "abstencion": 13
+        }
+      },
+      {
+        "fecha": "2012-10-11",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 39 votos a favor, 24 en contra y 3 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/9c911c16b5f93e8b05257abb005722d0/$FILE/ESV0084011102012.pdf#page=2",
+        "votos": {
+          "favor": 39,
+          "contra": 24,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2012-11-21",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29937",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/2cf31beaf4e62d0305257abd007497a5/$FILE/L29937.pdf"
       }
     ]
   },
@@ -17410,6 +17685,52 @@
       }
     ]
   },
+  "ley-30936": {
+    "proyecto": "02211/2017-CR",
+    "acumulados": [
+      "02946/2017-CR",
+      "03138/2017-CR",
+      "03140/2017-CR",
+      "03309/2018-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/02211",
+    "seguimientos": [
+      {
+        "fecha": "2018-11-22",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 70 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0221120181122..pdf#page=2",
+        "votos": {
+          "favor": 70,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-12-18",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "La ficha de seguimiento del Proyecto 02211/2017-CR imprime «Dispensado 2da Votación - por Acuerdo de la Junta de Portavoces/ 19.12.18 Of. 739-2018-2019-ADP-D/CR O.M. comunica a Pdte. Com. de Transportes J.Portavoces exoneró exoneró de segunda votación».",
+        "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/9C07AD3A28A1879C052581ED007BF65C"
+      },
+      {
+        "fecha": "2019-04-11",
+        "estado": "APROBADA LA INSISTENCIA",
+        "detalle": "El Pleno aprobó la insistencia por 68 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0221120190411..pdf#page=2",
+        "votos": {
+          "favor": 68,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2019-04-24",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30936",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30936-LEY.pdf"
+      }
+    ]
+  },
   "ley-30937": {
     "proyecto": "00077/2016-CR",
     "acumulados": [
@@ -18324,6 +18645,51 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 31041",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31041-LEY.pdf"
+      }
+    ]
+  },
+  "ley-31056": {
+    "proyecto": "04458/2018-CR",
+    "acumulados": [
+      "04870/2020-CR",
+      "04922/2020-CR",
+      "05010/2020-CR",
+      "05083/2020-CR",
+      "05218/2020-CR",
+      "05262/2020-CR",
+      "05563/2020-CR",
+      "05687/2020-CR",
+      "05896/2020-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/04458",
+    "seguimientos": [
+      {
+        "fecha": "2020-09-14",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 109 votos a favor, ninguno en contra y 11 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VN04458-20200914.pdf",
+        "votos": {
+          "favor": 109,
+          "contra": 0,
+          "abstencion": 11
+        }
+      },
+      {
+        "fecha": "2020-09-14",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 104 votos a favor, 5 en contra y 11 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNESV04458-20200914.pdf",
+        "votos": {
+          "favor": 104,
+          "contra": 5,
+          "abstencion": 11
+        }
+      },
+      {
+        "fecha": "2020-10-21",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31056",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31056-LEY.pdf"
       }
     ]
   },
@@ -19351,6 +19717,61 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 31246",
         "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31246-LEY.pdf"
+      }
+    ]
+  },
+  "ley-31248": {
+    "proyecto": "04943/2020-CR",
+    "acumulados": [
+      "05067/2020-CR",
+      "05387/2020-CR",
+      "05943/2020-CR",
+      "06021/2020-CR",
+      "06276/2020-CR",
+      "07305/2020-PE",
+      "07629/2020-CR",
+      "07633/2020-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/04943",
+    "seguimientos": [
+      {
+        "fecha": "2021-05-14",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 105 votos a favor, ninguno en contra y 5 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0494320210514.pdf#page=2",
+        "votos": {
+          "favor": 105,
+          "contra": 0,
+          "abstencion": 5
+        }
+      },
+      {
+        "fecha": "2021-05-14",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 104 votos a favor, ninguno en contra y 5 abstenciones.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0494320210514.pdf#page=2",
+        "votos": {
+          "favor": 104,
+          "contra": 0,
+          "abstencion": 5
+        }
+      },
+      {
+        "fecha": "2021-06-09",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó la aclaración del texto por 111 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVA0494320210609.pdf#page=2",
+        "votos": {
+          "favor": 111,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2021-06-30",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 31248",
+        "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31248-LEY.pdf"
       }
     ]
   },
@@ -26411,6 +26832,122 @@
       }
     ]
   },
+  "ley-31910": {
+    "proyecto": "02850/2022-CR",
+    "acumulados": [
+      "04043/2022-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2023-10-26",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 31910 - LEY QUE MODIFICA LA LEY 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE, A FIN DE GARANTIZAR LA SEGURIDAD JURÍDICA EN LAS CONDICIONES DEL MERCADO DE TRANSPORTE Y TRÁNSITO TERRESTRE"
+      },
+      {
+        "fecha": "2023-10-25",
+        "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+        "detalle": "LEY N° 31910"
+      },
+      {
+        "fecha": "2023-10-25",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE MODIFICA LA LEY 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE, A FIN DE GARANTIZAR LA SEGURIDAD JURÍDICA EN LAS CONDICIONES DEL MERCADO DE TRANSPORTE Y TRÁNSITO TERRESTRE (INSISTENCIA)"
+      },
+      {
+        "fecha": "2023-10-18",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN – AUTÓGRAFA OBSERVADA (INSISTENCIA) · 91 votos a favor, 8 en contra y 4 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3NTE2/pdf",
+        "votos": {
+          "favor": 91,
+          "contra": 8,
+          "abstencion": 4
+        }
+      },
+      {
+        "fecha": "2023-10-17",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 17 DE OCTUBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-08-29",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": ""
+      },
+      {
+        "fecha": "2023-06-21",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 21 DE JUNIO DE 2023, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE TRANSPORTES Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-06-14",
+        "estado": "CON DICTAMEN",
+        "detalle": "Transportes y Comunicaciones · POR UNANIMIDAD - INSISTENCIA - LEY QUE MODIFICA LA LEY 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE, A FIN DE GARANTIZAR LA SEGURIDAD JURÍDICA EN LAS CONDICIONES DEL MERCADO DE TRANSPORTE Y · TRÁNSITO TERRESTRE (EN RELATORÍA 14/06/2023)"
+      },
+      {
+        "fecha": "2023-05-02",
+        "estado": "EN COMISIÓN",
+        "detalle": "Transportes y Comunicaciones"
+      },
+      {
+        "fecha": "2023-05-02",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO"
+      },
+      {
+        "fecha": "2023-04-05",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 176 - LEY QUE MODIFICA LA LEY 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE, A FIN DE GARANTIZAR LA SEGURIDAD JURÍDICA EN LAS CONDICIONES DEL MERCADO DE TRANSPORTE Y TRÁNSITO TERRESTRE"
+      },
+      {
+        "fecha": "2023-03-23",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 79 votos a favor, 19 en contra y 9 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA0ODYz/pdf",
+        "votos": {
+          "favor": 79,
+          "contra": 19,
+          "abstencion": 9
+        }
+      },
+      {
+        "fecha": "2023-03-23",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 78 votos a favor, 18 en contra y 10 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA0ODY1/pdf",
+        "votos": {
+          "favor": 78,
+          "contra": 18,
+          "abstencion": 10
+        }
+      },
+      {
+        "fecha": "2023-03-23",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRANSPORTES Y COMUNICACIONES QUE ACUMULA PROYECTO DE LEY 4043 - LEY QUE MODIFICA LA LEY 27181, LEY GENERAL DE TRANSPORTE Y · TRÁNSITO TERRESTRE, A FIN DE GARANTIZAR LA SEGURIDAD JURÍDICA EN LAS CONDICIONES DEL MERCADO DEL TRANSPORTE Y TRÁNSITO TERRESTRE"
+      },
+      {
+        "fecha": "2023-03-07",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE MARZO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA."
+      },
+      {
+        "fecha": "2022-11-23",
+        "estado": "CON DICTAMEN",
+        "detalle": "Transportes y Comunicaciones · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE, A FIN DE GARANTIZAR LA SEGURIDAD JURÍDICA EN LAS CONDICIONES DEL MERCADO DEL TRANSPORTE Y TRÁNSITO TERRESTRE (EN RELATORÍA 23/11/2022)"
+      },
+      {
+        "fecha": "2022-08-23",
+        "estado": "EN COMISIÓN",
+        "detalle": "Transportes y Comunicaciones"
+      },
+      {
+        "fecha": "2022-08-18",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA EL NUMERAL 5.2 DEL ARTÍCULO 5 DE LA LEY N° 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE, A FIN DE PRESERVAR LA ESTABILIDAD JURÍDICA DEL SECTOR TRANSPORTE Y TRÁNSITO TERRESTRE"
+      }
+    ]
+  },
   "ley-31913": {
     "proyecto": "01122/2021-CR",
     "acumulados": [],
@@ -30605,6 +31142,162 @@
         "fecha": "2024-04-18",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE INCORPORA EL ARTÍCULO 200°-A AL CÓDIGO PENAL PARA SANCIONAR LA EXTORSIÓN BAJO LA MODALIDAD DE USURA GOTA A GOTA"
+      }
+    ]
+  },
+  "ley-32184": {
+    "proyecto": "07477/2023-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2024-12-11",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32184 - LEY QUE MODIFICA LA LEY 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE, PARA FORTALECER LA IDENTIFICACIÓN VISUAL DE LOS VEHÍCULOS MENORES MOTORIZADOS DE LA CATEGORÍA L CON CAMBIOS DE CARACTERÍSTICAS DE SU PLACA ÚNICA NACIONAL DE RODAJE"
+      },
+      {
+        "fecha": "2024-12-05",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 32184"
+      },
+      {
+        "fecha": "2024-11-18",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 76 - LEY QUE MODIFICA LA LEY 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE, PARA FORTALECER LA IDENTIFICACIÓN VISUAL DE LOS VEHÍCULOS MENORES MOTORIZADOS DE LA CATEGORÍA L CON CAMBIOS DE CARACTERÍSTICAS DE SU PLACA ÚNICA NACIONAL DE RODAJE"
+      },
+      {
+        "fecha": "2024-11-06",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 85 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM2ODI0/pdf",
+        "votos": {
+          "favor": 85,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2024-11-06",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 88 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjMzMDg0/pdf",
+        "votos": {
+          "favor": 88,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2024-11-06",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRANSPORTES - LEY QUE MODIFICA LA LEY 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE, PARA FORTALECER LA IDENTIFICACIÓN VISUAL DE LOS VEHÍCULOS MENORES MOTORIZADOS DE LA CATEGORÍA L CON CAMBIOS DE CARACTERÍSTICAS DE SU PLACA ÚNICA DE RODAJE"
+      },
+      {
+        "fecha": "2024-10-17",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 17 DE OCTUBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-09-03",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 3 DE SETIEMBRE DE 2024, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2024-06-12",
+        "estado": "CON DICTAMEN",
+        "detalle": "Transportes y Comunicaciones · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE FORTALECE LA IDENTIFICACIÓN VISUAL DE LOS VEHÍCULOS MENORES MOTORIZADOS CATEGORÍA L, ESTABLECIENDO EL CAMBIO DE CARACTERÍSTICAS DE SU PLACA ÚNICA DE RODAJE (EN RELATORÍA 12/06/2024)"
+      },
+      {
+        "fecha": "2024-04-05",
+        "estado": "EN COMISIÓN",
+        "detalle": "Transportes y Comunicaciones"
+      },
+      {
+        "fecha": "2024-04-04",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE FORTALECE LA IDENTIFICACIÓN DE LOS VEHÍCULOS MENORES MOTORIZADOS, DISPONIENDO LA MEJORA Y CAMBIO DE LAS PLACAS ÚNICAS DE RODAJE"
+      }
+    ]
+  },
+  "ley-32187": {
+    "proyecto": "08760/2024-PE",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2024-12-11",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32187 - LEY DE ENDEUDAMIENTO DEL SECTOR PÚBLICO PARA EL AÑO FISCAL 2025"
+      },
+      {
+        "fecha": "2024-12-05",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 32187"
+      },
+      {
+        "fecha": "2024-11-30",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 94 - LEY DE ENDEUDAMIENTO DEL SECTOR PÚBLICO PARA EL AÑO FISCAL 2025"
+      },
+      {
+        "fecha": "2024-11-30",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - CUARTA DISPOSICIÓN COMPLEMENTARIA MODIFICATORIA (APROBADA) · 98 votos a favor, 12 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE3Njkx/pdf",
+        "votos": {
+          "favor": 98,
+          "contra": 12,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2024-11-30",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 97 votos a favor, 11 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE3Njk4/pdf",
+        "votos": {
+          "favor": 97,
+          "contra": 11,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2024-11-30",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE PRESUPUESTO - LEY DE ENDEUDAMIENTO DEL SECTOR PÚBLICO PARA EL AÑO FISCAL 2025"
+      },
+      {
+        "fecha": "2024-11-29",
+        "estado": "EN CUARTO INTERMEDIO",
+        "detalle": "SE REANUDÓ EL DEBATE Y PASÓ A UN CUARTO INTERMEDIO"
+      },
+      {
+        "fecha": "2024-11-28",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "CONTINUÓ EL DEBATE"
+      },
+      {
+        "fecha": "2024-11-27",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "SE INICIÓ EL DEBATE"
+      },
+      {
+        "fecha": "2024-11-26",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 26 DE NOVIEMBRE DE 2024, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN, RESPECTO AL PROYECTO DE LEY 8760, Y LA AMPLIACIÓN DE AGENDA."
+      },
+      {
+        "fecha": "2024-11-22",
+        "estado": "CON DICTAMEN",
+        "detalle": "Presupuesto y Cuenta General de la República · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY DE ENDEUDAMIENTO DEL SECTOR PÚBLICO PARA EL AÑO FISCAL 2025 (EN RELATORÍA 22/11/2024)"
+      },
+      {
+        "fecha": "2024-09-05",
+        "estado": "EN COMISIÓN",
+        "detalle": "Presupuesto y Cuenta General de la República"
+      },
+      {
+        "fecha": "2024-08-29",
+        "estado": "PRESENTADO",
+        "detalle": "LEY DE ENDEUDAMIENTO DEL SECTOR PÚBLICO PARA EL AÑO FISCAL 2025"
       }
     ]
   },
@@ -36560,6 +37253,110 @@
       }
     ]
   },
+  "ley-32598": {
+    "proyecto": "07258/2023-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2026-05-16",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32598 - LEY QUE MODIFICA LA LEY 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE, A FIN DE PRECISAR LAS AUTORIDADES COMPETENTES Y EL RÉGIMEN DE APROBACIÓN DE LA JERARQUIZACIÓN VIAL"
+      },
+      {
+        "fecha": "2026-05-15",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE MODIFICA LA LEY 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE, A FIN DE ESTABLECER LAS AUTORIDADES COMPETENTES PARA LA JERARQUIZACIÓN DE LAS CARRETERAS QUE CONFORMAN EL SISTEMA NACIONAL DE CARRETERAS (ALLANAMIENTO)"
+      },
+      {
+        "fecha": "2026-05-07",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - ALLANAMIENTO (APROBADO) · 87 votos a favor, 0 en contra y 1 abstención",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk0MjAw/pdf",
+        "votos": {
+          "favor": 87,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2026-05-05",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 5 DE MAYO DE 2026, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2026-03-03",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 3 DE MARZO DE 2026, TOMÓ CONOCIMIENTO DEL DICTAMEN Y ACORDÓ QUE PASE AL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2025-12-17",
+        "estado": "CON DICTAMEN",
+        "detalle": "Transportes y Comunicaciones · POR UNANIMIDAD - ALLANAMIENTO - LEY QUE MODIFICA LA LEY 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE, A FIN DE PRECISAR LAS AUTORIDADES COMPETENTES Y EL RÉGIMEN DE APROBACIÓN DE LA JERARQUIZACIÓN VIAL (DERIVADO A RELATORÍA 17/12/2025)"
+      },
+      {
+        "fecha": "2025-07-16",
+        "estado": "EN COMISIÓN",
+        "detalle": "Transportes y Comunicaciones · LEY QUE MODIFICA LA LEY 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE, A FIN DE ESTABLECER LAS AUTORIDADES COMPETENTES PARA LA JERARQUIZACIÓN DE LAS CARRETERAS QUE CONFORMAN EL SISTEMA NACIONAL DE CARRETERAS"
+      },
+      {
+        "fecha": "2025-07-15",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTÓGRAFA OBSERVADA POR LA PRESIDENCIA DE LA REPÚBLICA"
+      },
+      {
+        "fecha": "2025-06-25",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 362 - LEY QUE MODIFICA LA LEY 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE, A FIN DE ESTABLECER LAS AUTORIDADES COMPETENTES PARA LA JERARQUIZACIÓN DE LAS CARRETERAS QUE CONFORMAN EL SISTEMA NACIONAL DE CARRETERAS"
+      },
+      {
+        "fecha": "2025-06-11",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 84 votos a favor, 0 en contra y 11 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEzNjk2/pdf",
+        "votos": {
+          "favor": 84,
+          "contra": 0,
+          "abstencion": 11
+        }
+      },
+      {
+        "fecha": "2025-06-11",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 86 votos a favor, 2 en contra y 12 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEzNjk3/pdf",
+        "votos": {
+          "favor": 86,
+          "contra": 2,
+          "abstencion": 12
+        }
+      },
+      {
+        "fecha": "2025-06-11",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRANSPORTES - LEY QUE MODIFICA LA LEY 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE, A FIN DE ESTABLECER LAS AUTORIDADES · COMPETENTES PARA LA JERARQUIZACIÓN DE LAS CARRETERAS QUE CONFORMAN EL SISTEMA NACIONAL DE CARRETERAS"
+      },
+      {
+        "fecha": "2025-06-10",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 10 DE JUNIO DE 2025, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN, LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE TRANSPORTES, Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2025-06-03",
+        "estado": "CON DICTAMEN",
+        "detalle": "Transportes y Comunicaciones · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE, ESTABLECIENDO LAS AUTORIDADES COMPETENTES PARA LA JERARQUIZACIÓN DE LAS CARRETERAS QUE CONFORMAN EL SISTEMA NACIONAL DE CARRETERAS (EN RELATORÍA 10/06/2025)"
+      },
+      {
+        "fecha": "2024-03-13",
+        "estado": "EN COMISIÓN",
+        "detalle": "Transportes y Comunicaciones · Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+      },
+      {
+        "fecha": "2024-03-11",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE"
+      }
+    ]
+  },
   "ley-32615": {
     "proyecto": "06265/2023-CR",
     "acumulados": [
@@ -36686,6 +37483,69 @@
         "fecha": "2023-10-30",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE GARANTIZA LA PROTECCIÓN DE LAS VICUÑAS FRENTE A LA CAZA FURTIVA"
+      }
+    ]
+  },
+  "ley-32616": {
+    "proyecto": "13047/2025-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2026-05-29",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32616 - LEY QUE MODIFICA LA LEY 29365, LEY QUE ESTABLECE EL SISTEMA DE CONTROL DE LICENCIAS DE CONDUCIR POR PUNTOS, Y LA LEY 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE"
+      },
+      {
+        "fecha": "2026-05-15",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 187 - LEY QUE MODIFICA LA LEY 29365, LEY QUE ESTABLECE EL SISTEMA DE CONTROL DE LICENCIAS DE CONDUCIR POR PUNTOS Y LA LEY 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE"
+      },
+      {
+        "fecha": "2026-05-07",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 77 votos a favor, 8 en contra y 8 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk0MjU0/pdf",
+        "votos": {
+          "favor": 77,
+          "contra": 8,
+          "abstencion": 8
+        }
+      },
+      {
+        "fecha": "2026-05-07",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 80 votos a favor, 8 en contra y 8 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk0MjUz/pdf",
+        "votos": {
+          "favor": 80,
+          "contra": 8,
+          "abstencion": 8
+        }
+      },
+      {
+        "fecha": "2026-05-07",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 7 DE MAYO DE 2026, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2026-03-03",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 3 DE MARZO DE 2026, TOMÓ CONOCIMIENTO DEL DICTAMEN Y ACORDÓ QUE PASE AL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2025-12-04",
+        "estado": "CON DICTAMEN",
+        "detalle": "Transportes y Comunicaciones · EN MAYORÍA - LEY QUE MODIFICA LA LEY 29365, LEY QUE ESTABLECE EL SISTEMA DE CONTROL DE LICENCIAS DE CONDUCIR POR PUNTOS Y LA LEY 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE (DERIVADO A RELATORÍA 4/12/2025)"
+      },
+      {
+        "fecha": "2025-11-03",
+        "estado": "EN COMISIÓN",
+        "detalle": "Transportes y Comunicaciones · PROYECTO DE LEY QUE MODIFICA LA LEY 29365, LEY QUE ESTABLECE EL SISTEMA DE CONTROL DE LICENCIAS DE CONDUCIR POR PUNTOS Y LA LEY 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE"
+      },
+      {
+        "fecha": "2025-10-31",
+        "estado": "PRESENTADO",
+        "detalle": "PROYECTO DE LEY QUE MODIFICA LA LEY 29365, LEY QUE ESTABLECE EL SISTEMA DE CONTROL DE LICENCIAS DE CONDUCIR POR PUNTOS Y LA LEY 27181, LEY GENERAL DE TRANSPORTE Y TRÁNSITO TERRESTRE"
       }
     ]
   },

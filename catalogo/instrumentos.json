@@ -4459,7 +4459,7 @@
     "contraste": {
       "compilacion": "pe-ley-consulta-previa-ley-29785",
       "fecha": "2022-01-15",
-      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^Comun[íi][qc][\\s\\S]*\\Z"]
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^Comun[íi]qu[\\s\\S]*\\Z"]
     },
     "edicion": true
   },
@@ -4500,7 +4500,7 @@
     "contraste": {
       "compilacion": "pe-ley-igualdad-oportunidades-ley-32535",
       "fecha": "2025-12-25",
-      "cabeceras": ["\\A[\\s\\S]*?(?=^Artículo 1\\. Objeto)", "^Comun[íi][qc][\\s\\S]*\\Z"]
+      "cabeceras": ["\\A[\\s\\S]*?(?=^Artículo 1\\. Objeto)", "^Comun[íi]qu[\\s\\S]*\\Z"]
     },
     "edicion": true,
     "comienzos": [
@@ -4531,7 +4531,7 @@
     "contraste": {
       "compilacion": "pe-ley-lectura-libro-ley-31053",
       "fecha": "2026-02-15",
-      "cabeceras": ["\\A[\\s\\S]*?(?=^DISPOSICIONES GENERALES\\s+Artículo 1\\. Finalidad)", "^Comun[íi][qc][\\s\\S]*\\Z"]
+      "cabeceras": ["\\A[\\s\\S]*?(?=^DISPOSICIONES GENERALES\\s+Artículo 1\\. Finalidad)", "^Comun[íi]qu[\\s\\S]*\\Z"]
     },
     "edicion": true,
     "aviso": "Falta el anexo, un glosario de términos. Los beneficios tributarios de los artículos 29 y 30 duraban tres años y vencieron en octubre de 2023; la Ley 31893, que no está archivada, fija los posteriores."
@@ -4573,7 +4573,7 @@
     "contraste": {
       "compilacion": "pe-ley-rondas-campesinas-ley-27908",
       "fecha": "2008-08-11",
-      "cabeceras": ["\\A[\\s\\S]*?(?=^Artículo 1\\.- Personalidad)", "^Comun[íi][qc][\\s\\S]*\\Z"]
+      "cabeceras": ["\\A[\\s\\S]*?(?=^Artículo 1\\.- Personalidad)", "^Comun[íi]qu[\\s\\S]*\\Z"]
     },
     "edicion": true
   },
@@ -4614,7 +4614,7 @@
     "contraste": {
       "compilacion": "pe-ley-competencia-notarial-ley-26662",
       "fecha": "2025-06-08",
-      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^Comun[íi][qc][\\s\\S]*\\Z"]
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^Comun[íi]qu[\\s\\S]*\\Z"]
     },
     "edicion": true
   },
@@ -4635,7 +4635,7 @@
     "contraste": {
       "compilacion": "pe-ley-nacionalidad-ley-26574",
       "fecha": "2024-05-27",
-      "cabeceras": ["\\A[\\s\\S]*?(?=^Artículo 1\\.- La presente Ley)", "^Comun[íi][qc][\\s\\S]*\\Z"]
+      "cabeceras": ["\\A[\\s\\S]*?(?=^Artículo 1\\.- La presente Ley)", "^Comun[íi]qu[\\s\\S]*\\Z"]
     },
     "edicion": true,
     "aviso": "La Ley 32421, publicada el 15 de agosto de 2025, derogará esta ley el día siguiente de la publicación de su reglamento, que aún no se publica."
@@ -4677,7 +4677,7 @@
     "contraste": {
       "compilacion": "pe-ley-cementerios-ley-26298",
       "fecha": "2023-10-01",
-      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^Comun[íi][qc][\\s\\S]*\\Z"]
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^Comun[íi]qu[\\s\\S]*\\Z"]
     },
     "edicion": true
   },
@@ -4720,7 +4720,7 @@
     "contraste": {
       "compilacion": "pe-ley-participacion-control-ciudadanos-ley-26300",
       "fecha": "2022-01-31",
-      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^Comun[íi][qc][\\s\\S]*\\Z"]
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^Comun[íi]qu[\\s\\S]*\\Z"]
     },
     "edicion": true
   },
@@ -4741,7 +4741,7 @@
     "contraste": {
       "compilacion": "pe-ley-trabajo-portuario-ley-27866",
       "fecha": "2018-06-14",
-      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^Comun[íi][qc][\\s\\S]*\\Z"]
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^Comun[íi]qu[\\s\\S]*\\Z"]
     },
     "edicion": true
   },
@@ -5007,7 +5007,497 @@
     "contraste": {
       "compilacion": "pe-ley-proteccion-consumidor-servicios-financieros-ley-28587",
       "fecha": "2025-05-11",
-      "cabeceras": ["\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto)", "^Comun[íi][qc][\\s\\S]*\\Z"]
+      "cabeceras": ["\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto)", "^Comun[íi]qu[\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-ley-separacion-divorcio-notarial-ley-29227": {
+    "titulo": "Ley que regula el Procedimiento No Contencioso de la Separación Convencional y Divorcio Ulterior en las Municipalidades y Notarías",
+    "estado": "verificado",
+    "inventario": "10",
+    "desde": "2008-05-17",
+    "articulos": 8,
+    "capturas": [
+      {
+        "id": "H965101",
+        "inicio": "Artículo 1.- Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-separacion-divorcio-notarial-ley-29227",
+      "fecha": "2008-05-17",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto de la Ley)", "^Comun[íi]qu[\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-reglamento-separacion-divorcio-notarial-ds-009-2008-jus": {
+    "titulo": "Reglamento de la Ley que regula el Procedimiento No Contencioso de la Separación Convencional y Divorcio Ulterior en las Municipalidades y Notarías",
+    "estado": "verificado",
+    "inventario": "10",
+    "desde": "2008-06-14",
+    "articulos": 16,
+    "comienzos": [
+      {
+        "desde": "2008-07-13",
+        "unidades": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "complementarias-finales-primera", "complementarias-finales-segunda"],
+        "clausula": "Con excepción de lo dispuesto en su artículo décimo sexto, el Reglamento de la Ley Nº 29227, Ley que regula el procedimiento no contencioso de la separación convencional y divorcio ulterior en las municipalidades y notarías, que se aprueba con la presente norma, entrará en vigencia al trigésimo día siguiente a su publicación en el Diario Oficial El Peruano.",
+        "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H966764"
+      }
+    ],
+    "capturas": [
+      {
+        "id": "H966764",
+        "inicio": "Artículo 1.- Objeto y Ámbito de Aplicación",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-separacion-divorcio-notarial-ds-009-2008-jus",
+      "fecha": "2020-12-30",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto y Ámbito)"]
+    },
+    "edicion": true
+  },
+  "pe-tuo-proceso-contencioso-administrativo-ds-011-2019-jus": {
+    "titulo": "Texto Único Ordenado de la Ley que regula el Proceso Contencioso Administrativo",
+    "estado": "verificado",
+    "inventario": "14",
+    "desde": "2019-05-05",
+    "articulos": 49,
+    "capturas": [
+      {
+        "id": "H1234787",
+        "inicio": "CAPÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-tuo-proceso-contencioso-administrativo-ds-011-2019-jus",
+      "fecha": "2022-04-02",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^CAPÍTULO I$)"]
+    },
+    "edicion": true
+  },
+  "pe-ley-tercerizacion-ley-29245": {
+    "titulo": "Ley que regula los Servicios de Tercerización",
+    "estado": "verificado",
+    "inventario": "27",
+    "desde": "2008-06-25",
+    "articulos": 9,
+    "capturas": [
+      {
+        "id": "H967354",
+        "inicio": "Artículo 1.- Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-tercerizacion-ley-29245",
+      "fecha": "2026-05-25",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto de la Ley)", "^Comun[íi]qu[\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-ley-alcances-tercerizacion-dleg-1038": {
+    "titulo": "Decreto Legislativo que precisa los alcances de la Ley que regula los Servicios de Tercerización",
+    "estado": "verificado",
+    "inventario": "27",
+    "desde": "2008-06-26",
+    "articulos": 4,
+    "capturas": [
+      {
+        "id": "H967431",
+        "inicio": "Artículo 1.- Plazo para adecuación",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-alcances-tercerizacion-dleg-1038",
+      "fecha": "2026-05-25",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^Artículo 1º?\\.- Plazo para)", "^POR TANTO:[\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-reglamento-tercerizacion-ds-006-2008-tr": {
+    "titulo": "Reglamento de la Ley que regula los Servicios de Tercerización",
+    "estado": "verificado",
+    "inventario": "27",
+    "desde": "2008-09-13",
+    "articulos": 10,
+    "enmiendas": "catalogo/enmiendas-tercerizacion.json",
+    "capturas": [
+      {
+        "id": "H972230",
+        "inicio": "Artículo 1.- Definiciones",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-tercerizacion-ds-006-2008-tr",
+      "fecha": "2026-05-25",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^Artículo 1\\.- Definiciones)", "^Dado en la Casa[\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-tuo-licencia-funcionamiento-ds-163-2020-pcm": {
+    "titulo": "Texto Único Ordenado de la Ley Marco de Licencia de Funcionamiento",
+    "estado": "verificado",
+    "inventario": "30",
+    "desde": "2020-10-04",
+    "articulos": 24,
+    "enmiendas": "catalogo/enmiendas-licencia-funcionamiento.json",
+    "capturas": [
+      {
+        "id": "H1267673",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Enlace Web: Anexos"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-tuo-licencia-funcionamiento-ds-163-2020-pcm",
+      "fecha": "2024-09-21",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)"]
+    },
+    "edicion": true,
+    "aviso": "Faltan los anexos 1 a 3, formatos de declaración jurada."
+  },
+  "pe-ley-sociedad-acciones-cerrada-simplificada-dleg-1409": {
+    "titulo": "Decreto Legislativo de la Sociedad por Acciones Cerrada Simplificada",
+    "estado": "verificado",
+    "inventario": "31",
+    "desde": "2018-09-13",
+    "articulos": 16,
+    "capturas": [
+      {
+        "id": "H1215997",
+        "inicio": "CAPÍTULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-sociedad-acciones-cerrada-simplificada-dleg-1409",
+      "fecha": "2018-09-13",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^CAPÍTULO I$)", "^POR TANTO:?[\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-reglamento-sociedad-acciones-cerrada-simplificada-ds-312-2019-ef": {
+    "titulo": "Reglamento de la Sociedad por Acciones Cerrada Simplificada",
+    "estado": "verificado",
+    "inventario": "31",
+    "desde": "2019-10-02",
+    "articulos": 25,
+    "capturas": [
+      {
+        "id": "H1244854",
+        "inicio": "CAPÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-sociedad-acciones-cerrada-simplificada-ds-312-2019-ef",
+      "fecha": "2019-10-02",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^CAPÍTULO I$)"]
+    },
+    "edicion": true
+  },
+  "pe-ley-transporte-transito-terrestre-ley-27181": {
+    "titulo": "Ley General de Transporte y Tránsito Terrestre",
+    "estado": "verificado",
+    "inventario": "52",
+    "desde": "1999-10-09",
+    "articulos": 36,
+    "capturas": [
+      {
+        "id": "H786969",
+        "inicio": "TITULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-transporte-transito-terrestre-ley-27181",
+      "fecha": "2026-05-30",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)", "^Comun[íi]qu[\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-tuo-propiedad-formal-ds-009-99-mtc": {
+    "titulo": "Texto Único Ordenado de la Ley de Promoción del Acceso a la Propiedad Formal",
+    "estado": "verificado",
+    "inventario": "61",
+    "desde": "1999-04-12",
+    "articulos": 50,
+    "capturas": [
+      {
+        "id": "H784174",
+        "inicio": "TITULO PRIMERO",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-tuo-propiedad-formal-ds-009-99-mtc",
+      "fecha": "2020-10-22",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO PRIMERO$)"]
+    },
+    "edicion": true
+  },
+  "pe-ley-telesalud-ley-30421": {
+    "titulo": "Ley Marco de Telesalud",
+    "estado": "verificado",
+    "inventario": "69",
+    "desde": "2016-04-03",
+    "articulos": 13,
+    "capturas": [
+      {
+        "id": "H1150256",
+        "inicio": "TÍTULO PRELIMINAR",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-telesalud-ley-30421",
+      "fecha": "2021-01-24",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)", "^POR TANTO:[\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-ley-fortalece-telesalud-dleg-1490": {
+    "titulo": "Decreto Legislativo que fortalece los alcances de la Telesalud",
+    "estado": "verificado",
+    "inventario": "69",
+    "desde": "2020-05-11",
+    "articulos": 13,
+    "citados": ["H1258939:75", "H1258939:85"],
+    "capturas": [
+      {
+        "id": "H1258939",
+        "inicio": "Articulo 1.- Objeto",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-fortalece-telesalud-dleg-1490",
+      "fecha": "2021-01-24",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto)", "^POR TANTO:[\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-reglamento-telesalud-ds-005-2021-sa": {
+    "titulo": "Reglamento de la Ley Marco de Telesalud",
+    "estado": "verificado",
+    "inventario": "69",
+    "desde": "2021-01-24",
+    "articulos": 47,
+    "capturas": [
+      {
+        "id": "H1275384",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-telesalud-ds-005-2021-sa",
+      "fecha": "2021-01-24",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)"]
+    },
+    "edicion": true
+  },
+  "pe-ley-colegio-periodistas-ley-23221": {
+    "titulo": "Ley del Colegio de Periodistas del Perú",
+    "estado": "verificado",
+    "inventario": "77",
+    "desde": "1980-10-03",
+    "articulos": 6,
+    "capturas": [
+      {
+        "id": "H721897",
+        "inicio": "Artículo Primero.-",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al Presidente"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-colegio-periodistas-ley-23221",
+      "fecha": "1993-01-14",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^Artículo Primero\\.-)", "^Comun[íi]qu[\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-reglamento-colegio-periodistas-ds-003-81-coms": {
+    "titulo": "Normas Reglamentarias de la Ley del Colegio de Periodistas del Perú",
+    "estado": "verificado",
+    "inventario": "77",
+    "desde": "1981-10-02",
+    "articulos": 19,
+    "capturas": [
+      {
+        "id": "H723859",
+        "inicio": "Artículo 1.- El Colegio",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-colegio-periodistas-ds-003-81-coms",
+      "fecha": "1992-12-29",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^Artículo 1°?\\.- El Colegio)", "^Dado en la Casa[\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-estatuto-colegio-periodistas-ds-006-82-coms": {
+    "titulo": "Estatutos del Colegio de Periodistas del Perú",
+    "estado": "verificado",
+    "inventario": "77",
+    "desde": "1982-09-26",
+    "articulos": 110,
+    "capturas": [
+      {
+        "id": "H726235",
+        "inicio": "TITULO I",
+        "ocurrencia": 2,
+        "fin": "CODIGO DE ETICA PROFESIONAL",
+        "ocurrencia_fin": 2
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-estatuto-colegio-periodistas-ds-006-82-coms",
+      "fecha": "1992-12-29",
+      "cabeceras": [
+        "\\A[\\s\\S]*?(?=^TÍTULO I\\s+DEL COLEGIO, CONSTITUCIÓN Y FINES\\s+CAPÍTULO I\\s+CONSTITUCIÓN Y FINES\\s+Artículo 1)",
+        "^CÓDIGO DE ÉTICA PROFESIONAL$[\\s\\S]*\\Z"
+      ]
+    },
+    "edicion": true
+  },
+  "pe-codigo-etica-periodistas-ds-006-82-coms": {
+    "titulo": "Código de Ética Profesional del Colegio de Periodistas del Perú",
+    "estado": "verificado",
+    "inventario": "77",
+    "desde": "1982-09-26",
+    "articulos": 9,
+    "capturas": [
+      {
+        "id": "H726235",
+        "inicio": "CODIGO DE ETICA PROFESIONAL",
+        "ocurrencia": 2
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-codigo-etica-periodistas-ds-006-82-coms",
+      "fecha": "1992-12-29",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^CAPÍTULO I$)"]
+    },
+    "edicion": true
+  },
+  "pe-ley-sistema-nacional-abastecimiento-dleg-1439": {
+    "titulo": "Decreto Legislativo del Sistema Nacional de Abastecimiento",
+    "estado": "verificado",
+    "inventario": "87",
+    "desde": "2019-10-12",
+    "articulos": 27,
+    "capturas": [
+      {
+        "id": "H1216407",
+        "inicio": "CAPÍTULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-ley-sistema-nacional-abastecimiento-dleg-1439",
+      "fecha": "2024-12-31",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^CAPÍTULO I$)", "^POR TANTO:[\\s\\S]*\\Z"]
+    },
+    "edicion": true
+  },
+  "pe-reglamento-sistema-nacional-abastecimiento-ds-217-2019-ef": {
+    "titulo": "Reglamento del Sistema Nacional de Abastecimiento",
+    "estado": "verificado",
+    "inventario": "87",
+    "desde": "2019-10-13",
+    "articulos": 29,
+    "capturas": [
+      {
+        "id": "H1239703",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-sistema-nacional-abastecimiento-ds-217-2019-ef",
+      "fecha": "2025-03-23",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)"]
+    },
+    "aviso": "La primera disposición complementaria final no fija fecha para el numeral 6 del artículo 5, el numeral 7 del párrafo 6.2, los numerales 1 y 3 del artículo 8 ni los artículos 9 a 13, 15, 18, 19, 21, 22, 26 y 28: cada uno rige desde que la Dirección General de Abastecimiento aprueba la directiva correspondiente. El archivo los muestra desde el 13 de octubre de 2019, porque la norma no dice qué directiva corresponde a cada uno.",
+    "edicion": true
+  },
+  "pe-reglamento-inspecciones-seguridad-edificaciones-ds-002-2018-pcm": {
+    "titulo": "Nuevo Reglamento de Inspecciones Técnicas de Seguridad en Edificaciones",
+    "estado": "verificado",
+    "inventario": "88",
+    "desde": "2018-01-24",
+    "articulos": 76,
+    "capturas": [
+      {
+        "id": "H1197583",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-inspecciones-seguridad-edificaciones-ds-002-2018-pcm",
+      "fecha": "2018-06-24",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)"]
+    },
+    "edicion": true
+  },
+  "pe-reglamento-fondo-compensacion-soat-ds-024-2004-mtc": {
+    "titulo": "Reglamento del Fondo de Compensación del Seguro Obligatorio de Accidentes de Tránsito y del Certificado contra Accidentes de Tránsito",
+    "estado": "verificado",
+    "inventario": "90019",
+    "desde": "2004-06-13",
+    "articulos": 24,
+    "capturas": [
+      {
+        "id": "H867995",
+        "inicio": "TÍTULO I:",
+        "ocurrencia": 1
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-fondo-compensacion-soat-ds-024-2004-mtc",
+      "fecha": "2022-11-20",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I:?$)"]
+    },
+    "edicion": true
+  },
+  "pe-reglamento-registro-derechos-mineros-res-052-2004-sunarp": {
+    "titulo": "Reglamento de Inscripciones del Registro de Derechos Mineros",
+    "estado": "verificado",
+    "inventario": "120010",
+    "desde": "2004-04-01",
+    "articulos": 47,
+    "capturas": [
+      {
+        "id": "H859402",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 2
+      }
+    ],
+    "contraste": {
+      "compilacion": "pe-reglamento-registro-derechos-mineros-res-052-2004-sunarp",
+      "fecha": "2026-05-20",
+      "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)"]
     },
     "edicion": true
   }

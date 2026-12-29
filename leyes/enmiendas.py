@@ -1,6 +1,7 @@
 """Cambios que la captura anuncia sin su texto, o que son posteriores a ella, leídos en su publicación."""
 
 import re
+from dataclasses import replace
 
 from leyes import fuentes, gramatica, spij
 
@@ -49,6 +50,8 @@ def efectuar(norma, unidad, enmienda, acto, registro):
         else:
             cerrar([parrafo], acto)
         return [(linea_de_la_nota(norma, enmienda["nota"], acto.id), spij.INCONSTITUCIONAL)]
+    if "restituir" in enmienda:
+        return [(linea, "modificado") for linea in restituir(unidad, enmienda["restituir"], acto)]
 
     impreso = publicacion(acto.id, registro)
     if "por_reglamentar" in enmienda:
@@ -74,6 +77,24 @@ def reescribir(unidad, enmienda, acto, impreso):
         modifica = enmienda.get("entero") or "desde" in tramo or tramo.get("sumilla")
         cambios.append((nuevos[0].linea, "modificado" if modifica and "tras" not in enmienda else "incorporado"))
     return cambios
+
+
+def restituir(unidad, anulado, acto):
+    """Cierra el texto que dio el acto anulado y repone, en su sitio, el que ese acto había reemplazado."""
+    cerrar([parrafo for parrafo in unidad.parrafos if parrafo.acto == anulado and not parrafo.hasta], acto)
+
+    repuestos, parrafos = [], []
+    for parrafo in unidad.parrafos:
+        parrafos.append(parrafo)
+        if parrafo.acto_fin == anulado:
+            repuesto = replace(parrafo, desde=acto.desde, acto=acto.id, hasta=None, acto_fin=None)
+            repuestos.append(repuesto)
+            parrafos.append(repuesto)
+    if not repuestos:
+        raise ValueError(f"la unidad no tiene texto que reponer: {anulado}, {unidad.id}")
+
+    unidad.parrafos[:] = parrafos
+    return [parrafo.linea for parrafo in repuestos]
 
 
 def publicacion(clave, registro):
@@ -162,7 +183,7 @@ def transcribir(impreso, tramo, acto, renumerar):
         cuerpo = limpiar_sumilla(linea, texto) if es_sumilla else limpiar_parrafo(texto)
         if renumerar:
             origen, destino = renumerar
-            cuerpo = re.sub(rf"^{re.escape(origen)}(?=\.\d)", destino, cuerpo)
+            cuerpo = re.sub(rf"^{re.escape(origen)}(?=\.\d|\))", destino, cuerpo)
         if cuerpo:
             nuevos.append(spij.Parrafo(cuerpo, acto.desde, acto.id, es_sumilla=es_sumilla, linea=linea))
 

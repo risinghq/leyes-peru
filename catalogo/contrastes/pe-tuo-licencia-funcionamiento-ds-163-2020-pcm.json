@@ -1,0 +1,29 @@
+[
+  {
+    "unidad": "3",
+    "empieza": "El cambio de giro es de aprobación automática; solo requiere que el titular de la licencia",
+    "clase": "errata de la referencia",
+    "detalle": "La edición dice «riego», como el Decreto Legislativo 1497; el texto ordenado dice «riesgo»."
+  },
+  {
+    "unidad": "7",
+    "empieza": "(Texto según el artículo 7 de la Ley Nº 28976, modificado según el artículo 2 del Decreto",
+    "clase": "variante",
+    "detalle": "La edición redacta de otro modo la nota de origen que el texto ordenado incluye en el artículo."
+  },
+  {
+    "unidad": "8",
+    "empieza": "El plazo máximo para la emisión de la licencia es de hasta ocho (8) días hábiles, contados",
+    "clase": "fondo",
+    "detalle": "La edición añade «y su notificación», del Decreto Legislativo 1497; el texto ordenado publicado no lo recoge.",
+    "fuentes": [
+      "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Boletin_de_Normas_Legales/NL20201003.pdf"
+    ]
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "texto segun los incisos f g h i j k y l del articulo 2 de la ley n 28976 modificado segun",
+    "clase": "ajeno a la ley",
+    "detalle": "Nota del editor sobre el origen o la redacción del texto."
+  }
+]

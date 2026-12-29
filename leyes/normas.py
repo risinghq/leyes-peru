@@ -60,7 +60,7 @@ def avisos(clave, identificador, dia):
         yield f'La captura llega al {registro["corte"]}. No recoge cambios posteriores.'
     hallada = unidad(clave, identificador)
     yield from spij.lecturas_en(hallada, dia)
-    yield from compilacion.avisos_territoriales(actos_en(hallada, dia))
+    yield from compilacion.avisos_territoriales(actos_en(hallada, dia), hallada.id)
     yield from suspensiones.avisos(clave, identificador, dia)
     for pendiente in compilacion.lectura(clave).pendientes:
         if pendiente.unidad == identificador:

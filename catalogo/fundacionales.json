@@ -3312,6 +3312,374 @@
       },
       "sha256": "2ee9f1f7fe49ed1c899d74e918a60bb09571035c5975500cdc2c2359690d5054",
       "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 4 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-separacion-divorcio-notarial-ley-29227",
+      "title": "Ley que regula el Procedimiento No Contencioso de la Separación Convencional y Divorcio Ulterior en las Municipalidades y Notarías",
+      "instrument": "Ley N.° 29227",
+      "location": "ediciones/fundacionales/pe-ley-separacion-divorcio-notarial-ley-29227.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=10",
+        "format": "application/pdf",
+        "cover_date": "2008-05-16",
+        "text_cutoff_date": "2008-05-16",
+        "pdf_sha256": "a0b32daf13ca3dfbe021cdf832cbe714cbdf31eecd6a7c45f966883b86ae0b00"
+      },
+      "sha256": "884fbc14bdeafd01a4c972b47edceb594a39dbee51ceb464a08cc9fd1b5be0a5",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 3 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-separacion-divorcio-notarial-ds-009-2008-jus",
+      "title": "Reglamento de la Ley que regula el Procedimiento No Contencioso de la Separación Convencional y Divorcio Ulterior en las Municipalidades y Notarías",
+      "instrument": "Decreto Supremo N.° 009-2008-JUS",
+      "location": "ediciones/fundacionales/pe-reglamento-separacion-divorcio-notarial-ds-009-2008-jus.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=10",
+        "format": "application/pdf",
+        "cover_date": "2008-05-16",
+        "text_cutoff_date": "2008-05-16",
+        "pdf_sha256": "a0b32daf13ca3dfbe021cdf832cbe714cbdf31eecd6a7c45f966883b86ae0b00"
+      },
+      "sha256": "31d77f1539f084badc1dba5e6e4c2d3f815f9052111949fa12c0e8182a6aa09c",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 7 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-tuo-proceso-contencioso-administrativo-ds-011-2019-jus",
+      "title": "Texto Único Ordenado de la Ley que regula el Proceso Contencioso Administrativo",
+      "instrument": "Decreto Supremo N.° 011-2019-JUS",
+      "location": "ediciones/fundacionales/pe-tuo-proceso-contencioso-administrativo-ds-011-2019-jus.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=14",
+        "format": "application/pdf",
+        "cover_date": "2021-12-08",
+        "text_cutoff_date": "2021-12-08",
+        "pdf_sha256": "b7b9cd56a9a3396992cc07b0fd4193c35b9446b02e9d46f3feec45f85509a73f"
+      },
+      "sha256": "e42b81e647cdb9c46324e33331e766dab4dd16407196ecb904d82d9413ac981d",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 11 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-tercerizacion-ley-29245",
+      "title": "Ley que regula los Servicios de Tercerización",
+      "instrument": "Ley N.° 29245",
+      "location": "ediciones/fundacionales/pe-ley-tercerizacion-ley-29245.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=27",
+        "format": "application/pdf",
+        "cover_date": "2026-05-24",
+        "text_cutoff_date": "2026-05-24",
+        "pdf_sha256": "a39db0baced9a7024bf9e4a3ac25b547856d99f31ae1ce38ddac923ff58581c3"
+      },
+      "sha256": "a7e2df721e635323dcf45d7fae4103074d6ffdc53d986e2d47ccfdf941270a2d",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 3 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-alcances-tercerizacion-dleg-1038",
+      "title": "Decreto Legislativo que precisa los alcances de la Ley que regula los Servicios de Tercerización",
+      "instrument": "Decreto Legislativo N.° 1038",
+      "location": "ediciones/fundacionales/pe-ley-alcances-tercerizacion-dleg-1038.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=27",
+        "format": "application/pdf",
+        "cover_date": "2026-05-24",
+        "text_cutoff_date": "2026-05-24",
+        "pdf_sha256": "a39db0baced9a7024bf9e4a3ac25b547856d99f31ae1ce38ddac923ff58581c3"
+      },
+      "sha256": "badf8978956e354eefbfab724fbe300f4259c3a842d734fef1115540ba7a3fef",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 4 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-tercerizacion-ds-006-2008-tr",
+      "title": "Reglamento de la Ley que regula los Servicios de Tercerización",
+      "instrument": "Decreto Supremo N.° 006-2008-TR",
+      "location": "ediciones/fundacionales/pe-reglamento-tercerizacion-ds-006-2008-tr.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=27",
+        "format": "application/pdf",
+        "cover_date": "2026-05-24",
+        "text_cutoff_date": "2026-05-24",
+        "pdf_sha256": "a39db0baced9a7024bf9e4a3ac25b547856d99f31ae1ce38ddac923ff58581c3"
+      },
+      "sha256": "f2b5a29e3ba44befd393ef86e43d1413dd101caef04e4bfe98369cf41199bf92",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 7 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-tuo-licencia-funcionamiento-ds-163-2020-pcm",
+      "title": "Texto Único Ordenado de la Ley Marco de Licencia de Funcionamiento",
+      "instrument": "Decreto Supremo N.° 163-2020-PCM",
+      "location": "ediciones/fundacionales/pe-tuo-licencia-funcionamiento-ds-163-2020-pcm.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=30",
+        "format": "application/pdf",
+        "cover_date": "2024-09-20",
+        "text_cutoff_date": "2024-09-20",
+        "pdf_sha256": "54c9053873c4aef2c361d032c50e40a0ca5ad835de6f613e364be9775eaaac2f"
+      },
+      "sha256": "b30d260bab101c5b4fe79088f7310dfd8cedde3d99ab225cdb21d6ff245ab8a3",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 9. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-sociedad-acciones-cerrada-simplificada-dleg-1409",
+      "title": "Decreto Legislativo de la Sociedad por Acciones Cerrada Simplificada",
+      "instrument": "Decreto Legislativo N.° 1409",
+      "location": "ediciones/fundacionales/pe-ley-sociedad-acciones-cerrada-simplificada-dleg-1409.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=31",
+        "format": "application/pdf",
+        "cover_date": "2018-09-11",
+        "text_cutoff_date": "2018-09-11",
+        "pdf_sha256": "62928ea2206de4044751e3a50dca434b727b6b3eae1e8f73bc571ef7e56109a4"
+      },
+      "sha256": "0e688b1d19f1e64cbb2a11d816580fff08efac0f2e60f2e89004aa8d2e9d0924",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 4 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-sociedad-acciones-cerrada-simplificada-ds-312-2019-ef",
+      "title": "Reglamento de la Sociedad por Acciones Cerrada Simplificada",
+      "instrument": "Decreto Supremo N.° 312-2019-EF",
+      "location": "ediciones/fundacionales/pe-reglamento-sociedad-acciones-cerrada-simplificada-ds-312-2019-ef.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=31",
+        "format": "application/pdf",
+        "cover_date": "2018-09-11",
+        "text_cutoff_date": "2018-09-11",
+        "pdf_sha256": "62928ea2206de4044751e3a50dca434b727b6b3eae1e8f73bc571ef7e56109a4"
+      },
+      "sha256": "33e90e38d919ae7d945d5ea51206de5bef832dbf8d88378ef1c1a554678cc2b7",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 9 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-transporte-transito-terrestre-ley-27181",
+      "title": "Ley General de Transporte y Tránsito Terrestre",
+      "instrument": "Ley N.° 27181",
+      "location": "ediciones/fundacionales/pe-ley-transporte-transito-terrestre-ley-27181.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=52",
+        "format": "application/pdf",
+        "cover_date": "2026-05-29",
+        "text_cutoff_date": "2026-05-29",
+        "pdf_sha256": "fca3f8dde229a9d16e0c3546f073edee47b44be0d48a0d4629060f72c3e95918"
+      },
+      "sha256": "a090e9aaeedab9436b26684572bc6f954079ab72dfa57f10f6dc6d8f9f0b2caf",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 13. Retains amendment notes."
+    },
+    {
+      "id": "pe-tuo-propiedad-formal-ds-009-99-mtc",
+      "title": "Texto Único Ordenado de la Ley de Promoción del Acceso a la Propiedad Formal",
+      "instrument": "Decreto Supremo N.° 009-99-MTC",
+      "location": "ediciones/fundacionales/pe-tuo-propiedad-formal-ds-009-99-mtc.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=61",
+        "format": "application/pdf",
+        "cover_date": "2020-10-21",
+        "text_cutoff_date": "2020-10-21",
+        "pdf_sha256": "2710a1bdea4316401ce07d741809de46f3c238a637e7ba251c43f5876fbf634e"
+      },
+      "sha256": "da1f883cba7cbad29a9060e3a4b8a1239ee34e394181f564476e1f57276f7ec4",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 12 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-telesalud-ley-30421",
+      "title": "Ley Marco de Telesalud",
+      "instrument": "Ley N.° 30421",
+      "location": "ediciones/fundacionales/pe-ley-telesalud-ley-30421.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=69",
+        "format": "application/pdf",
+        "cover_date": "2021-01-23",
+        "text_cutoff_date": "2021-01-23",
+        "pdf_sha256": "a24cd6b2fc844971e2691a316ca764e3d8987d95b7b42186f1b36ea88762b95d"
+      },
+      "sha256": "aec6653be8641267d4deff149ba886006234a90a701e3c500f4d94c78e5c32ef",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 4 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-fortalece-telesalud-dleg-1490",
+      "title": "Decreto Legislativo que fortalece los alcances de la Telesalud",
+      "instrument": "Decreto Legislativo N.° 1490",
+      "location": "ediciones/fundacionales/pe-ley-fortalece-telesalud-dleg-1490.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=69",
+        "format": "application/pdf",
+        "cover_date": "2021-01-23",
+        "text_cutoff_date": "2021-01-23",
+        "pdf_sha256": "a24cd6b2fc844971e2691a316ca764e3d8987d95b7b42186f1b36ea88762b95d"
+      },
+      "sha256": "bbb0e2c0fb72480cd9e8df2a6a08e0ce86163b78efb63c6f20788cd705ff4a87",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 6 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-telesalud-ds-005-2021-sa",
+      "title": "Reglamento de la Ley Marco de Telesalud",
+      "instrument": "Decreto Supremo N.° 005-2021-SA",
+      "location": "ediciones/fundacionales/pe-reglamento-telesalud-ds-005-2021-sa.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=69",
+        "format": "application/pdf",
+        "cover_date": "2021-01-23",
+        "text_cutoff_date": "2021-01-23",
+        "pdf_sha256": "a24cd6b2fc844971e2691a316ca764e3d8987d95b7b42186f1b36ea88762b95d"
+      },
+      "sha256": "0d4236fa149c36885868c311451477459e1c9cac9092f9c6f96f0def23cc7692",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 7 19 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-colegio-periodistas-ley-23221",
+      "title": "Ley del Colegio de Periodistas del Perú",
+      "instrument": "Ley N.° 23221",
+      "location": "ediciones/fundacionales/pe-ley-colegio-periodistas-ley-23221.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=77",
+        "format": "application/pdf",
+        "cover_date": "1992-12-28",
+        "text_cutoff_date": "1992-12-28",
+        "pdf_sha256": "dc89f6da1dfc8b5870505b8e36c57b286d75af27ab4ee6ea85a6f16b24f2e12b"
+      },
+      "sha256": "73b6afdaae76a9f2dfad7743c4ba1394ba9529728ef57264fc982da0c58912af",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 2 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-colegio-periodistas-ds-003-81-coms",
+      "title": "Normas Reglamentarias de la Ley del Colegio de Periodistas del Perú",
+      "instrument": "Decreto Supremo N.° 003-81-COMS",
+      "location": "ediciones/fundacionales/pe-reglamento-colegio-periodistas-ds-003-81-coms.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=77",
+        "format": "application/pdf",
+        "cover_date": "1992-12-28",
+        "text_cutoff_date": "1992-12-28",
+        "pdf_sha256": "dc89f6da1dfc8b5870505b8e36c57b286d75af27ab4ee6ea85a6f16b24f2e12b"
+      },
+      "sha256": "82ec45ac6140690cef885f32c733ad3ef9671aa8daeed671895086a3c795dceb",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 5--sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-estatuto-colegio-periodistas-ds-006-82-coms",
+      "title": "Estatutos del Colegio de Periodistas del Perú",
+      "instrument": "Decreto Supremo N.° 006-82-COMS",
+      "location": "ediciones/fundacionales/pe-estatuto-colegio-periodistas-ds-006-82-coms.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=77",
+        "format": "application/pdf",
+        "cover_date": "1992-12-28",
+        "text_cutoff_date": "1992-12-28",
+        "pdf_sha256": "dc89f6da1dfc8b5870505b8e36c57b286d75af27ab4ee6ea85a6f16b24f2e12b"
+      },
+      "sha256": "1cd63464d93a866aaa8066702c5e1eb0418c1162837bca255f6e03d963eae6bd",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 14 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-codigo-etica-periodistas-ds-006-82-coms",
+      "title": "Código de Ética Profesional del Colegio de Periodistas del Perú",
+      "instrument": "Decreto Supremo N.° 006-82-COMS",
+      "location": "ediciones/fundacionales/pe-codigo-etica-periodistas-ds-006-82-coms.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=77",
+        "format": "application/pdf",
+        "cover_date": "1992-12-28",
+        "text_cutoff_date": "1992-12-28",
+        "pdf_sha256": "dc89f6da1dfc8b5870505b8e36c57b286d75af27ab4ee6ea85a6f16b24f2e12b"
+      },
+      "sha256": "b2f04c85f03866a240ed2e08c71c9dfd0aa0b3bea5731fbdd18353afca14fc5a",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 14 14 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-ley-sistema-nacional-abastecimiento-dleg-1439",
+      "title": "Decreto Legislativo del Sistema Nacional de Abastecimiento",
+      "instrument": "Decreto Legislativo N.° 1439",
+      "location": "ediciones/fundacionales/pe-ley-sistema-nacional-abastecimiento-dleg-1439.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=87",
+        "format": "application/pdf",
+        "cover_date": "2025-03-22",
+        "text_cutoff_date": "2025-03-22",
+        "pdf_sha256": "afa4c159857f71234e657fa2d995a50b7cf3942ec14a1b73d34b6cbc83312209"
+      },
+      "sha256": "a327175066d4d9477b27d8bf8ebcf118142cd8ffd791a0a8e1dc6a310e617bb9",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 7 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-sistema-nacional-abastecimiento-ds-217-2019-ef",
+      "title": "Reglamento del Sistema Nacional de Abastecimiento",
+      "instrument": "Decreto Supremo N.° 217-2019-EF",
+      "location": "ediciones/fundacionales/pe-reglamento-sistema-nacional-abastecimiento-ds-217-2019-ef.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=87",
+        "format": "application/pdf",
+        "cover_date": "2025-03-22",
+        "text_cutoff_date": "2025-03-22",
+        "pdf_sha256": "afa4c159857f71234e657fa2d995a50b7cf3942ec14a1b73d34b6cbc83312209"
+      },
+      "sha256": "ef20575195f660b2b35237f7057a183aadbb1aad3636cc4c581264709b561ef1",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 8 17 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-inspecciones-seguridad-edificaciones-ds-002-2018-pcm",
+      "title": "Nuevo Reglamento de Inspecciones Técnicas de Seguridad en Edificaciones",
+      "instrument": "Decreto Supremo N.° 002-2018-PCM",
+      "location": "ediciones/fundacionales/pe-reglamento-inspecciones-seguridad-edificaciones-ds-002-2018-pcm.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=88",
+        "format": "application/pdf",
+        "cover_date": "2018-06-23",
+        "text_cutoff_date": "2018-06-23",
+        "pdf_sha256": "7b9a05db691f2814afd154fb6817fff60126596e2ac7ae8e4f854cbd8fc57735"
+      },
+      "sha256": "17e6fa65eb86522f3ff683a6f4eecc88902934ced1dcc1e646dcc88f3c6bf1b4",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 21 --sin-pie. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-fondo-compensacion-soat-ds-024-2004-mtc",
+      "title": "Reglamento del Fondo de Compensación del Seguro Obligatorio de Accidentes de Tránsito y del Certificado contra Accidentes de Tránsito",
+      "instrument": "Decreto Supremo N.° 024-2004-MTC",
+      "location": "ediciones/fundacionales/pe-reglamento-fondo-compensacion-soat-ds-024-2004-mtc.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90019",
+        "format": "application/pdf",
+        "cover_date": "2022-10-05",
+        "text_cutoff_date": "2022-10-05",
+        "pdf_sha256": "6e292d6bb77b1e8c0cd45ed94824a3bb28ab15d2c9858a582c917bb2348aedf0"
+      },
+      "sha256": "4a0113cb724cc363a46df11e9ed3cfce4ca5f464758cf617fa79588d3098fde6",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 9. Retains amendment notes."
+    },
+    {
+      "id": "pe-reglamento-registro-derechos-mineros-res-052-2004-sunarp",
+      "title": "Reglamento de Inscripciones del Registro de Derechos Mineros",
+      "instrument": "Resolución N.° 052-2004-SUNARP/SN",
+      "location": "ediciones/fundacionales/pe-reglamento-registro-derechos-mineros-res-052-2004-sunarp.txt",
+      "source": {
+        "publisher": "Diario Oficial El Peruano / Editora Perú",
+        "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120010",
+        "format": "application/pdf",
+        "cover_date": "2026-05-19",
+        "text_cutoff_date": "2026-05-19",
+        "pdf_sha256": "8543656781ddea5f20fec77e14f2ccef52c707ee357a48a7643a0bc4fb43d6f4"
+      },
+      "sha256": "aa6887f36556558549a70993fea54ccb352d5b73652bc22b9d6fbfebdf568c16",
+      "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 10. Retains amendment notes."
     }
   ]
 }

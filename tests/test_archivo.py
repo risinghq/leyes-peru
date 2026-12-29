@@ -858,6 +858,22 @@ class CodigosTest(unittest.TestCase):
         self.assertEqual(resultado.returncode, 0, resultado.stderr)
         self.assertIn("decreto-legislativo-1070 rige desde 2008-08-27 solo en los distritos conciliatorios de Lima", resultado.stderr)
 
+    def test_un_aviso_territorial_solo_acompana_a_los_articulos_que_alcanza(self):
+        mineros = ("--norma", "pe-reglamento-registro-derechos-mineros-res-052-2004-sunarp", "--fecha", "2026-06-01")
+        alcanzado, ajeno = (consulta("ver", articulo, *mineros) for articulo in ("10", "5"))
+
+        self.assertIn("solo en la Oficina Registral de Trujillo", alcanzado.stderr)
+        self.assertEqual(ajeno.returncode, 0, ajeno.stderr)
+        self.assertNotIn("Trujillo", ajeno.stderr)
+
+    def test_la_nulidad_de_un_reglamento_devuelve_el_texto_anterior(self):
+        tercerizacion = ("ver", "5", "--norma", "pe-reglamento-tercerizacion-ds-006-2008-tr", "--fecha")
+        original, anulado, repuesto = (consulta(*tercerizacion, dia).stdout for dia in ("2022-02-23", "2026-05-24", "2026-05-25"))
+
+        self.assertIn("núcleo del negocio", anulado)
+        self.assertNotIn("núcleo del negocio", repuesto)
+        self.assertEqual(repuesto, original)
+
     def test_una_lista_de_concordancias_no_absorbe_el_parrafo_que_cita_un_inciso(self):
         for norma, articulo, texto in (
             ("pe-codigo-tributario-dl-816", "29", "La SUNAT podrá establecer cronogramas de pagos"),

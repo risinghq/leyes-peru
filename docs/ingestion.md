@@ -113,13 +113,15 @@ in the state `por revisar` needs a decision. These are the outcomes:
   If it defers a single paragraph, add its first words as `parrafo`. If it
   repeals a single paragraph on another day, add the first words of the repealed
   text as `derogado`. If the date applies only in some districts, name them in
-  `territorio` and explain the others in `resto`.
+  `territorio` and explain the others in `resto`. With `unidades`, the notice
+  appears only on those articles.
 - **SPIJ omits a change that the gazette prints.** Add a correction to
   `catalogo/correcciones/<capture>.json`. Its `leer` repeats the line, then adds
   the missing annotation and the new text after `\n`. Give the gazette as
   `fuente`. `leer` takes the place of the words in `empieza` and keeps the rest
   of the line. Add `"linea_completa": true` to replace the whole line, or to
-  remove it with an empty `leer`.
+  remove it with an empty `leer`. When two laws read parts of one capture, each
+  build applies only the corrections of its own part.
 - **SPIJ splits a table cell into several lines.** Add a correction with
   `hasta`, the last line of the cell. `leer` takes the place of all the lines
   from `linea` to `hasta`.
@@ -446,19 +448,20 @@ Store the publication of the act in `fuentes/elperuano/` or `fuentes/congreso/`,
 add it to `catalogo/actos.json` and write one entry per article in the
 `enmiendas` file, in the order in which the acts take effect:
 
-| Field             | Use                                                                                                   |
-| ----------------- | ----------------------------------------------------------------------------------------------------- |
-| `unidad`, `acto`  | The article of the archive and the act that changes it                                                |
-| `tramos`          | The passages to copy, as line ranges (`lineas`) of the publication                                    |
-| `entero`          | The passages replace the whole article                                                                |
-| `tras`, `nivel`   | The unit is new and goes after `tras`. `nivel` makes it a chapter or other heading                    |
-| `derogar`         | The act repeals the article. `linea` is the line that proves it                                       |
-| `suprimir`        | A ruling removes `expresiones` from `parrafo`, or all of it, and may leave `aviso` on it              |
-| `por_reglamentar` | The change waits for another act. The value says which one, and `linea` is the line that proves it    |
-| `renumerar`       | The number the act cites and the number the archive uses                                              |
-| `nota`            | The line of the annotation that announces the change, when it is not in the article                   |
-| `sin_nota`        | The act is later than the capture, so no annotation exists. Its date comes from `catalogo/actos.json` |
-| `nota_parcial`    | The capture notes the act in the article and leaves out this part of the change                       |
+| Field             | Use                                                                                                        |
+| ----------------- | ---------------------------------------------------------------------------------------------------------- |
+| `unidad`, `acto`  | The article of the archive and the act that changes it                                                     |
+| `tramos`          | The passages to copy, as line ranges (`lineas`) of the publication                                         |
+| `entero`          | The passages replace the whole article                                                                     |
+| `tras`, `nivel`   | The unit is new and goes after `tras`. `nivel` makes it a chapter or other heading                         |
+| `derogar`         | The act repeals the article. `linea` is the line that proves it                                            |
+| `suprimir`        | A ruling removes `expresiones` from `parrafo`, or all of it, and may leave `aviso` on it                   |
+| `restituir`       | A ruling voids the act named in the value. The text that act replaced returns when the ruling takes effect |
+| `por_reglamentar` | The change waits for another act. The value says which one, and `linea` is the line that proves it         |
+| `renumerar`       | The number the act cites and the number the archive uses                                                   |
+| `nota`            | The line of the annotation that announces the change, when it is not in the article                        |
+| `sin_nota`        | The act is later than the capture, so no annotation exists. Its date comes from `catalogo/actos.json`      |
+| `nota_parcial`    | The capture notes the act in the article and leaves out this part of the change                            |
 
 A passage of `tramos` goes to the end of the article unless `desde` and `hasta`
 give the first words of the paragraph it replaces and of the one that follows.

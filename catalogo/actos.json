@@ -1161,6 +1161,32 @@
       "criterio": "Tercera disposición final. El plazo empieza el 14 de noviembre de 1991."
     }
   },
+  "ley-25002": {
+    "titulo": "Ley 25002. Exige el título profesional universitario para inscribirse en el Colegio de Periodistas",
+    "norma": "pe-ley-colegio-periodistas-ley-23221",
+    "publicacion": "1989-01-21",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25002.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "1989-01-22",
+      "no_antes": "1989-01-22",
+      "clausula": "entra en vigencia al día siguiente de su promulgación y publicación en el diario oficial",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25002.pdf"
+    }
+  },
+  "decreto-ley-26092": {
+    "titulo": "Decreto Ley 26092. Determina la autofinanciación de los colegios profesionales",
+    "norma": "pe-ley-colegio-periodistas-ley-23221",
+    "publicacion": "1992-12-28",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26092.pdf",
+    "clase": "derogación",
+    "vigencia": {
+      "desde": "1992-12-29",
+      "no_antes": "1992-12-29",
+      "clausula": "entrará en vigencia al día siguiente de su publicación en el Diario Oficial",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26092.pdf"
+    }
+  },
   "decreto-ley-26102": {
     "titulo": "Decreto Ley 26102. Código de los Niños y Adolescentes",
     "norma": "pe-codigo-civil-dl-295",
@@ -2867,6 +2893,105 @@
       "clausula": "La presente norma entra en vigor a los noventa días calendario contados a partir del día siguiente a la publicación de su reglamento",
       "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32069-TXM.pdf",
       "criterio": "El reglamento, el Decreto Supremo 009-2025-EF, se publicó el 22 de enero de 2025."
+    }
+  },
+  "ley-28923": {
+    "titulo": "Ley 28923. Régimen temporal extraordinario de formalización y titulación de predios urbanos",
+    "norma": "pe-tuo-propiedad-formal-ds-009-99-mtc",
+    "publicacion": "2006-12-08",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28923.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2006-12-09",
+      "no_antes": "2006-12-09",
+      "clausula": "Las derogatorias a que se refiere el párrafo precedente, a excepción del artículo 2 del Decreto Legislativo N° 803 y del artículo 2 del Decreto Supremo N° 009-99-MTC, entrarán en vigencia una vez concluidas las acciones de reorganización de COFOPRI",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28923.pdf",
+      "aparte": [
+        {
+          "unidades": ["5"],
+          "desde": "2007-07-29",
+          "no_antes": "2006-12-09",
+          "clausula": "Las derogatorias entrarán en vigencia una vez concluidas las acciones de reorganización de COFOPRI",
+          "fuente": "https://faolex.fao.org/docs/pdf/per74265.pdf",
+          "criterio": "Ninguna norma declara el día en que concluyó la reorganización. El archivo usa el comienzo del Decreto Supremo 025-2007-VIVIENDA, publicado el 28 de julio de 2007, que aprobó el nuevo Reglamento de Organización y Funciones y derogó el Estatuto anterior."
+        }
+      ]
+    }
+  },
+  "ley-31914": {
+    "titulo": "Ley 31914. Supuestos de clausura de establecimientos",
+    "publicacion": "2023-10-28",
+    "captura": "congreso-ley-31914",
+    "clase": "otra norma",
+    "norma": "pe-tuo-licencia-funcionamiento-ds-163-2020-pcm"
+  },
+  "decreto-legislativo-1657": {
+    "titulo": "Decreto Legislativo 1657. Modificación del requisito d.4 del artículo 7 de la Ley Marco de Licencia de Funcionamiento",
+    "publicacion": "2024-09-20",
+    "captura": "elperuano-decreto-legislativo-1657",
+    "clase": "otra norma",
+    "norma": "pe-tuo-licencia-funcionamiento-ds-163-2020-pcm"
+  },
+  "resolucion-00065-2026-sunarp-sn": {
+    "titulo": "Resolución 00065-2026-SUNARP/SN. Modificación del Reglamento de Inscripciones del Registro de Derechos Mineros",
+    "norma": "pe-reglamento-registro-derechos-mineros-res-052-2004-sunarp",
+    "publicacion": "2026-05-19",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2516149-1",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2026-05-19",
+      "no_antes": "2026-05-20",
+      "clausula": "Las modificaciones al Reglamento de Inscripciones del Registro de Derechos Mineros entran en vigencia a partir del 19 de mayo de 2026, con excepción de las disposiciones sujetas a aplicación progresiva conforme al artículo 3",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2516149-1",
+      "criterio": "La resolución se publicó el mismo día que fija para su comienzo.",
+      "aparte": [
+        {
+          "unidades": ["10", "39", "39-A", "44-B", "46-A"],
+          "desde": "2026-05-19",
+          "no_antes": "2026-05-20",
+          "territorio": "la Oficina Registral de Trujillo",
+          "resto": "Los numerales 10.5, 39.2 y 39-A.2 y los artículos 44-B y 46-A rigen en las demás oficinas registrales desde el 27 de junio de 2026.",
+          "clausula": "Aplicación progresiva conforme al artículo 3",
+          "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2516149-1",
+          "criterio": "El archivo usa la primera fecha en que cada numeral rige en alguna oficina registral."
+        }
+      ]
+    }
+  },
+  "decreto-supremo-034-2011-mtc": {
+    "titulo": "Decreto Supremo 034-2011-MTC. Modificación del Reglamento del Fondo de Compensación del SOAT",
+    "norma": "pe-reglamento-fondo-compensacion-soat-ds-024-2004-mtc",
+    "publicacion": "2011-07-20",
+    "fuente": "https://cdn.www.gob.pe/uploads/document/file/404176/344866-publicacion-del-decreto-supremo-n-034-2011-mtc-en-el-diario-oficial-el-peruano.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2011-07-21",
+      "no_antes": "2011-07-21",
+      "clausula": "El presente Decreto Supremo entrará en vigencia a partir del día siguiente de su publicación en el Diario Oficial El Peruano, con excepción de la Sétima Disposición Final y Transitoria",
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/404176/344866-publicacion-del-decreto-supremo-n-034-2011-mtc-en-el-diario-oficial-el-peruano.pdf",
+      "aparte": [
+        {
+          "unidades": ["finales-y-transitorias-setima"],
+          "desde": "2011-09-18",
+          "no_antes": "2011-07-21",
+          "clausula": "con excepción de la Sétima Disposición Final y Transitoria la cual entrará en vigencia a los sesenta (60) días calendario, contados a partir del día siguiente de su publicación en el Diario Oficial El Peruano",
+          "fuente": "https://cdn.www.gob.pe/uploads/document/file/404176/344866-publicacion-del-decreto-supremo-n-034-2011-mtc-en-el-diario-oficial-el-peruano.pdf"
+        }
+      ]
+    }
+  },
+  "accion-popular-30989-2023-lima": {
+    "titulo": "Sentencia de la Corte Suprema en la Acción Popular 30989-2023 Lima. Nulidad del Decreto Supremo 001-2022-TR",
+    "norma": "pe-reglamento-tercerizacion-ds-006-2008-tr",
+    "publicacion": "2026-05-24",
+    "fuente": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=27",
+    "clase": "sentencia",
+    "vigencia": {
+      "desde": "2026-05-25",
+      "no_antes": "2026-05-25",
+      "clausula": "sentencia de Acción Popular Nº 30989-2023 Lima, publicada el 24 de mayo de 2026",
+      "fuente": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=27",
+      "criterio": "El archivo conserva el texto del decreto anulado hasta el día de la publicación, porque ninguna fuente consultada da efecto retroactivo a la sentencia. La edición oficial cita el decreto como 001-2002-TR."
     }
   },
   "ley-32327": {

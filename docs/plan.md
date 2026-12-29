@@ -30,8 +30,8 @@ python -m leyes check
 | 3. Four laws, procedure       | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure       | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                      | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
-| 5. National inventory         | Laws verified                                            | 113 of 157     | Open   |
-| 5. National inventory         | Laws with dated text                                     | 113 of 157     | Open   |
+| 5. National inventory         | Laws verified                                            | 126 of 157     | Open   |
+| 5. National inventory         | Laws with dated text                                     | 126 of 157     | Open   |
 | 5. First wave, text           | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text           | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure      | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
@@ -47,7 +47,7 @@ python -m leyes check
 | 5. Third wave, Penal          | Inventory rows verified                                  | 5 of 5         | Closed |
 | 5. Third wave, Tributario     | Inventory rows verified                                  | 4 of 5         | Open   |
 | 5. Third wave, Digital        | Inventory rows verified                                  | 5 of 5         | Closed |
-| 5. Third wave, short texts    | Inventory rows verified                                  | 17 of 17       | Closed |
+| 5. Third wave, short texts    | Inventory rows verified                                  | 30 of 30       | Closed |
 
 ## Milestone 1: text of the Constitution
 
@@ -637,6 +637,23 @@ consumers of financial services.
 - **Votes without names.** The record of the Permanent Committee on Law 28710,
   of February 2, 2006, and the record of the first vote on Law 31699 give only
   the total.
+
+Thirteen more rows add 23 texts. They are divorce before a mayor or a notary,
+judicial review of administrative acts, outsourcing, business licenses,
+simplified closed companies, land transport, formal property, telehealth, the
+association of journalists, the national supply system, safety inspections of
+buildings, the compensation fund for traffic accidents, and mining rights.
+
+- **Outsourcing.** The ruling on Popular Action 30989-2023 Lima annulled D. S.
+  001-2022-TR. The earlier text of five articles returns on May 25, 2026, the
+  day after the ruling was published. No source gives it retroactive effect.
+- **National supply system.** Several articles of D. S. 217-2019-EF wait for
+  directives that the regulation does not name. The archive shows them from
+  October 13, 2019, and the text says so.
+- **Old laws without a vote.** Law 25002 has no confirmed bill. Its record lists
+  three that may match.
+- **Dates not confirmed.** No official PDF was found for Laws 32598 and 32616 or
+  for D. Leg. 1707 and 1758. They have the ordinary date.
 
 ### Start clauses
 
