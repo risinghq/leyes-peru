@@ -1969,12 +1969,132 @@
     "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29903.pdf",
     "clase": "reforma",
     "vigencia": {
-      "unidades": ["3", "35"],
+      "unidades": ["3", "16", "35"],
       "desde": "2013-08-01",
       "no_antes": "2012-07-20",
       "clausula": "entrará en vigencia en el plazo de 120 días a partir del día siguiente de la publicación del reglamento en el diario oficial El Peruano",
       "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1076063",
       "criterio": "El Decreto Supremo 068-2013-EF, publicado el 3 de abril de 2013, aprobó el reglamento. Los 120 días se cuentan desde el 4 de abril."
+    }
+  },
+  "decreto-legislativo-1200": {
+    "titulo": "Decreto Legislativo 1200. Modifica las leyes 28976, de licencia de funcionamiento, y 29664, del Sistema Nacional de Gestión del Riesgo de Desastres",
+    "norma": "pe-ley-gestion-riesgo-desastres-ley-29664",
+    "publicacion": "2015-09-23",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01200.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2018-01-24",
+      "no_antes": "2015-09-24",
+      "clausula": "entra en vigencia en la fecha que el Nuevo Reglamento de Inspecciones Técnicas de Seguridad en Edificaciones al que se refiere la Primera Disposición Complementaria Final, entre en vigencia",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1603409-1",
+      "criterio": "El Decreto Supremo 002-2018-PCM aprobó ese reglamento y lo hizo regir al día siguiente de publicarse los instrumentos del Cenepred. La Resolución Jefatural 016-2018-CENEPRED/J, que los aprueba, se publicó el 23 de enero de 2018."
+    }
+  },
+  "decreto-legislativo-1238": {
+    "titulo": "Decreto Legislativo 1238. Modifica la Ley 29230, que impulsa la inversión pública regional y local con participación del sector privado",
+    "norma": "pe-ley-obras-por-impuestos-ley-29230",
+    "publicacion": "2015-09-26",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01238.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "unidades": [
+        "2",
+        "9",
+        "13",
+        "14",
+        "complementarias-y-finales-cuarta",
+        "complementarias-y-finales-quinta",
+        "complementarias-y-finales-decimo-cuarta",
+        "complementarias-y-finales-decimo-quinta",
+        "complementarias-y-finales-decimo-sexta",
+        "complementarias-y-finales-decimo-septima"
+      ],
+      "desde": "2015-12-28",
+      "no_antes": "2015-09-27",
+      "clausula": "entrará en vigencia al día siguiente de la publicación de las modificaciones a los reglamentos a que hace referencia la Primera Disposición Complementaria Final",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1327531-2",
+      "criterio": "El Decreto Supremo 409-2015-EF, publicado el 27 de diciembre de 2015, aprobó el reglamento en cumplimiento de esa disposición.",
+      "aparte": [
+        {
+          "unidades": ["4"],
+          "desde": "2016-01-01",
+          "no_antes": "2015-09-27",
+          "clausula": "la modificación del artículo 4 de la Ley Nº 29230 que entra en vigencia para los convenios de inversión que se suscriban a partir del 1 de enero de 2016",
+          "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01238.pdf",
+          "criterio": "La segunda disposición complementaria final fija el día."
+        }
+      ]
+    }
+  },
+  "decreto-legislativo-1250": {
+    "titulo": "Decreto Legislativo 1250. Modifica la Ley 29230, que impulsa la inversión pública regional y local con participación del sector privado, y la Ley 30264",
+    "norma": "pe-ley-obras-por-impuestos-ley-29230",
+    "publicacion": "2016-11-30",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01250.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2017-03-02",
+      "no_antes": "2016-12-01",
+      "clausula": "entrará en vigencia al día siguiente de la publicación de las modificaciones al reglamento a que hace referencia la Segunda Disposición Complementaria Final",
+      "fuente": "https://mef.gob.pe/es/por-instrumento/decreto-supremo/15637-decreto-supremo-n-036-2017-ef/file",
+      "criterio": "El Decreto Supremo 036-2017-EF, publicado el 1 de marzo de 2017, aprobó el reglamento en cumplimiento de esa disposición."
+    }
+  },
+  "decreto-legislativo-1361": {
+    "titulo": "Decreto Legislativo 1361. Modifica la Ley 29230, que impulsa la inversión pública regional y local con participación del sector privado",
+    "norma": "pe-ley-obras-por-impuestos-ley-29230",
+    "publicacion": "2018-07-23",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1672838-1",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2018-09-23",
+      "no_antes": "2018-07-24",
+      "clausula": "entra en vigencia al día siguiente de la publicación de las adecuaciones al Reglamento a que hace referencia la Primera Disposición Complementaria Final",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1694663-2",
+      "criterio": "El Decreto Supremo 212-2018-EF, que adecúa el reglamento, se publicó el 22 de septiembre de 2018."
+    }
+  },
+  "decreto-legislativo-1375": {
+    "titulo": "Decreto Legislativo 1375. Modifica la Ley 28044, sobre educación técnico-productiva",
+    "norma": "pe-ley-general-educacion-ley-28044",
+    "publicacion": "2018-08-13",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01375.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2019-03-13",
+      "no_antes": "2018-08-14",
+      "clausula": "entra en vigencia a partir de la modificación del Reglamento de la Ley Nº 28044, Ley General de Educación",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1748808-3",
+      "criterio": "El Decreto Supremo 004-2019-MINEDU, publicado el 12 de marzo de 2019, modifica el reglamento. No fija su inicio, así que rige desde el día siguiente."
+    }
+  },
+  "decreto-legislativo-1397": {
+    "titulo": "Decreto Legislativo 1397. Reconoce como propiedad industrial las especialidades tradicionales garantizadas y las indicaciones geográficas",
+    "norma": "pe-disposiciones-propiedad-industrial-dleg-1075",
+    "publicacion": "2018-09-07",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1688907-2",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2021-11-16",
+      "no_antes": "2018-09-08",
+      "clausula": "entrarán en vigencia con la publicación del Decreto Supremo que las reglamente",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2011619-3",
+      "criterio": "El Decreto Supremo 170-2021-PCM, publicado el 16 de noviembre de 2021, las reglamenta. La cláusula fija el día de la publicación, no el siguiente."
+    }
+  },
+  "decreto-legislativo-1542": {
+    "titulo": "Decreto Legislativo 1542. Modifica la Ley 28008, Ley de los Delitos Aduaneros",
+    "norma": "pe-ley-delitos-aduaneros-ley-28008",
+    "publicacion": "2022-03-26",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2052256-6",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2022-12-04",
+      "no_antes": "2022-03-27",
+      "clausula": "entra en vigencia a partir de la fecha de entrada en vigor del Decreto Supremo que adecúa el Reglamento de la Ley de los Delitos Aduaneros, aprobado por el Decreto Supremo Nº 121-2003-EF",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2131768-4",
+      "criterio": "El Decreto Supremo 278-2022-EF, que adecúa el reglamento, se publicó el 3 de diciembre de 2022 y rige desde el día siguiente."
     }
   },
   "decreto-legislativo-1499": {
@@ -3993,6 +4113,78 @@
       "clausula": "El presente Decreto Legislativo entrará en vigencia al día siguiente de la publicación del Decreto Supremo que aprueba su Reglamento.",
       "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Decretos/Legislativos/2017/01318.pdf",
       "criterio": "El reglamento, el Decreto Supremo 022-2017-IN, se publicó el 5 de julio de 2017."
+    }
+  },
+  "ley-27261": {
+    "titulo": "Ley 27261. Ley de Aeronáutica Civil del Perú",
+    "norma": "pe-ley-ositran-ley-26917",
+    "publicacion": "2000-05-10",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27261.pdf",
+    "clase": "modificación"
+  },
+  "ley-31720": {
+    "titulo": "Ley 31720. Ley que crea el canon hídrico",
+    "norma": "pe-ley-canon-ley-27506",
+    "publicacion": "2023-04-01",
+    "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H810022",
+    "clase": "modificación"
+  },
+  "ley-29125": {
+    "titulo": "Ley 29125. Establece la implementación y el funcionamiento del Fondo de Promoción a la Inversión Pública Regional y Local",
+    "norma": "pe-ley-bases-descentralizacion-ley-27783",
+    "publicacion": "2007-10-31",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29125.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2007-12-21",
+      "no_antes": "2007-11-01",
+      "clausula": "entra en vigencia al día siguiente de la publicación de su reglamento",
+      "fuente": "https://www.mef.gob.pe/contenidos/inv_publica/docs/normas/normasv/fonip/DS_Rglto_foniprel_marzo2009.pdf",
+      "criterio": "El reglamento, el Decreto Supremo 204-2007-EF, se publicó el 20 de diciembre de 2007."
+    }
+  },
+  "ley-30057": {
+    "titulo": "Ley 30057. Ley del Servicio Civil",
+    "norma": "pe-ley-codigo-etica-funcion-publica-ley-27815",
+    "publicacion": "2013-07-04",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30057.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "unidades": ["13"],
+      "desde": "2014-06-14",
+      "no_antes": "2013-07-05",
+      "clausula": "entró en vigencia al día siguiente de la publicación de los tres (3) reglamentos descritos en los literales a), b) y c) de la décima disposición complementaria final",
+      "fuente": "https://mef.gob.pe/contenidos/servicios_web/conectamef_quechua/pdf/normas_legales_2012/NL20140613.pdf",
+      "criterio": "Los tres reglamentos, los Decretos Supremos 040-2014-PCM, 041-2014-PCM y 138-2014-EF, se publicaron el 13 de junio de 2014."
+    }
+  },
+  "ley-30224": {
+    "titulo": "Ley 30224. Crea el Sistema Nacional para la Calidad y el Instituto Nacional de Calidad",
+    "norma": "pe-ley-organizacion-indecopi-dleg-1033",
+    "publicacion": "2014-07-11",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30224.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "unidades": ["2", "20", "28", "titulo-vi"],
+      "desde": "2015-06-01",
+      "no_antes": "2014-07-12",
+      "clausula": "Concluido el proceso de transferencia de funciones establecido en la primera disposición complementaria final, quedan derogadas expresamente las siguientes normas",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30224.pdf",
+      "criterio": "El INACAL asumió las funciones transferidas el 1 de junio de 2015, según la Resolución Ministerial 169-2015-PRODUCE. El SPIJ cuenta solo el plazo de 270 días, que la ley permite prorrogar."
+    }
+  },
+  "decreto-legislativo-1387": {
+    "titulo": "Decreto Legislativo 1387. Fortalece las competencias del SENASA y modifica la Ley General de Sanidad Agraria",
+    "norma": "pe-ley-general-sanidad-agraria-dleg-1059",
+    "publicacion": "2018-09-04",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01387.pdf",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2020-01-02",
+      "no_antes": "2018-09-05",
+      "clausula": "a partir del día siguiente de la publicación del Decreto Supremo que lo reglamenta",
+      "fuente": "https://sinia.minam.gob.pe/sites/default/files/sinia/archivos/public/docs/d.s_013-2019-minagri.pdf",
+      "criterio": "El reglamento, el Decreto Supremo 013-2019-MINAGRI, se publicó el 1 de enero de 2020."
     }
   }
 }

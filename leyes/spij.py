@@ -138,7 +138,9 @@ class Lector:
         self.edicion = edicion
         self.actos = actos
         self.secciones = {titulo: g.identificador(titulo) for titulo in secciones}
-        self.resoluciones = {(r["unidad"], r["anotacion"]): r for r in resoluciones}
+        self.resoluciones = {}
+        for resolucion in resoluciones:
+            self.resoluciones.setdefault((resolucion["unidad"], resolucion["anotacion"]), []).append(resolucion)
         self.incorporaciones = incorporaciones or {}
         self.incorporacion = None
         self.repetidos = frozenset(repetidos)
@@ -237,7 +239,7 @@ class Lector:
                 raise ValueError(f"incorporaciones superpuestas: {numero}")
             self.incorporacion = self.incorporaciones[numero]
         anotacion = g.ANOTACION.match(texto)
-        if anotacion:
+        if anotacion and not g.es_inciso_entre_parentesis(anotacion[1], anotacion[2]):
             self.volcar_previa()
             if self.incorporacion and numero == self.incorporacion.fin:
                 self.terminar_incorporacion(numero, anotacion[2])
@@ -442,6 +444,8 @@ class Lector:
     def abrir_nivel(self, numero, texto, nivel):
         self.bloque_incorporado = None
         self.ruta = self.ruta_de_nivel(nivel)
+        if numero in self.repetidos:
+            self.ruta[self.clase_de_nivel(nivel)] += "-repetido"
         self.seccion = None
         clave = "-".join(f"{k}-{v}" for k, v in self.ruta.items())
         self.abrir(clave, "nivel", numero, f"{nivel[1]} {nivel[2]}", cita=g.APERTURA.match(texto))
@@ -470,11 +474,21 @@ class Lector:
             return
 
         reincorporacion = self.reincorporaciones.get(numero) if mismo and not self.vivos() else None
-        acto = reincorporacion[1] if reincorporacion else None
+        acto = reincorporacion[1] if reincorporacion else self.renumerar_unico(clave) if citado else None
         self.abrir(clave, "articulo", numero, f"{g.denominacion(texto)} {articulo}", sumilla, citado, acto)
         if reincorporacion:
             self.reincorporaciones_leidas.add(reincorporacion[0])
         self.agregar_resto(numero, texto, inicio)
+
+    def renumerar_unico(self, clave):
+        """La ley que agrega artículos a una norma de artículo único publica ese texto como artículo 1."""
+        if clave != "1" or self.actual is None or self.actual.id != "unico":
+            return None
+        if self.espera is None or self.espera.ambito != "unidad":
+            return None
+        espera, self.espera = self.espera, None
+        self.cerrar(espera, None)
+        return espera.acto
 
     def reconocer_sumilla(self):
         ultimo = self.actual.parrafos[-1]
@@ -782,7 +796,7 @@ class Lector:
         texto = g.compactar(g.ACLARACION_EN_ANOTACION.sub(" ", texto))
         acto = self.con_comienzo_propio(g.leer_acto(texto, self.vigencias))
         fallo = g.INCONSTITUCIONAL.search(texto)
-        cambio = g.CAMBIO.match(texto)
+        cambio = g.CAMBIO.match(self.con_unidad_al_comienzo(texto))
         delimitado = self.actual is not None and (self.actual.id, texto) in self.resoluciones
 
         if g.BLOQUE_VIGENTE.match(texto) and acto:
@@ -800,6 +814,12 @@ class Lector:
         else:
             self.cambiar(numero, marca, texto, acto, cambio)
 
+    def con_unidad_al_comienzo(self, texto):
+        en_un_articulo = self.actual is not None and self.actual.clase == "articulo"
+        if en_un_articulo and g.DEROGADO_SIN_UNIDAD.match(texto):
+            return f"Artículo {texto}"
+        return g.PARTICIPIO_ANTEPUESTO.sub(r"\2 \1 ", texto)
+
     def abrir_bloque_vigente(self, numero, texto, acto):
         self.cerrar_unidad(numero)
         self.cerrar_bloque(g.NIVEL.match(texto), numero, acto)
@@ -813,11 +833,15 @@ class Lector:
             traslado = g.REUBICACION_EN_DESTINO.search(texto)
             if traslado and traslado[1].upper() == self.actual.id and acto and acto.fechado and acto.id in self.actos:
                 self.fechar_reubicacion(numero, acto)
-            resolucion = self.resoluciones.pop((self.actual.id, texto), None)
+            resolucion = self.tomar_resolucion(texto)
             if resolucion:
                 self.resolver_mencion(resolucion, numero, texto, acto)
                 return
         interpreta = acto and self.actual and self.vivos() and g.INTERPRETACION.search(texto)
+        if acto and acto.fechado and self.actual and g.FALLO_QUE_REDACTA.search(texto):
+            self.cambios.append(Cambio(self.actual.id, numero, INCONSTITUCIONAL, acto, texto))
+            self.espera = Espera(acto, "unidad", marca, texto, numero, True)
+            return
         if g.FALLO_EN_UNA_MENCION.search(texto) and not interpreta:
             self.pendiente(numero, FALLO_SIN_DELIMITAR, texto)
             return
@@ -832,6 +856,17 @@ class Lector:
             self.actual.interpretaciones.append(Interpretacion(self.vivos()[-1], acto.desde, texto))
         elif g.CAMBIO_ANUNCIADO.search(texto) and not g.ANUNCIA_TEXTO.search(texto):
             self.pendiente(numero, "modificación anunciada sin su texto", texto)
+
+    def tomar_resolucion(self, anotacion):
+        """Las anotaciones idénticas de una unidad toman sus decisiones en el orden de la captura."""
+        clave = (self.actual.id, anotacion)
+        siguientes = self.resoluciones.get(clave)
+        if not siguientes:
+            return None
+        resolucion = siguientes.pop(0)
+        if not siguientes:
+            del self.resoluciones[clave]
+        return resolucion
 
     def resolver_mencion(self, resolucion, numero, texto, acto):
         if resolucion["accion"] == "sin-efecto":
@@ -850,7 +885,14 @@ class Lector:
     def con_comienzo_propio(self, acto):
         if acto is None or self.actual is None:
             return acto
-        return self.acto_de_la_unidad(acto, self.actual.id)
+        return self.desde_que_rige_la_ley(self.acto_de_la_unidad(acto, self.actual.id))
+
+    def desde_que_rige_la_ley(self, acto):
+        """Un cambio publicado entre la publicación de la ley y su entrada en vigor rige cuando empieza la ley."""
+        comienzo = self.comienzos.get(self.actual.id, self.base)
+        if self.edicion or not acto.fechado or acto.desde >= comienzo:
+            return acto
+        return replace(acto, desde=comienzo)
 
     def acto_registrado(self, clave):
         return g.acto_registrado(clave, self.actos[clave]["publicacion"], self.vigencias.get(clave))
@@ -883,10 +925,8 @@ class Lector:
                 encabezado.es_sumilla = True
         if ambito == "epigrafe" and g.EPIGRAFE_Y_PARRAFO.match(texto):
             ambito = "epigrafe-y-parrafo"
-        if g.ARTICULO_COMPLETO.search(texto):
-            ambito = "unidad"
-        elif g.NUMERAL_COMPLETO.search(texto):
-            ambito = "etiqueta"
+        reescrito = "unidad" if g.ARTICULO_COMPLETO.search(texto) else "etiqueta" if g.NUMERAL_COMPLETO.search(texto) else None
+        ambito = reescrito or ambito
         anuncia = g.ANUNCIA_TEXTO.search(texto) is not None
         incorpora = verbo.startswith(("incorpor", "agreg", "adicion", "añad", "anad"))
         restituye = verbo.startswith("restitu")
@@ -899,7 +939,8 @@ class Lector:
                 self.pendiente(numero, "vigencia pendiente de la publicación del reglamento", texto, POR_REGLAMENTAR)
             else:
                 self.pendiente(numero, "vigencia pendiente de la publicación del decreto supremo", texto, POR_REGLAMENTAR)
-                self.espera = espera
+                if verbo != "derogad":
+                    self.espera = espera
             return
         if not acto.fechado:
             self.pendiente(numero, "entrada en vigor sin fecha calculable: se cuenta desde el día siguiente a la publicación", texto)
@@ -918,8 +959,8 @@ class Lector:
             self.pendiente(numero, "la norma del cambio fue derogada después: falta el fin de su texto", texto)
         if numero in self.reincorporaciones_leidas:
             return
-        espera = Espera(acto, ambito, marca, texto, numero, not (incorpora or restituye))
-        resolucion = self.resoluciones.pop((self.actual.id, texto), None)
+        espera = Espera(acto, ambito, marca, texto, numero, reescrito is not None or not (incorpora or restituye))
+        resolucion = self.tomar_resolucion(texto)
         if resolucion:
             self.aplicar_resolucion(resolucion, espera)
             return
@@ -950,11 +991,11 @@ class Lector:
             citada = ruta[: clases.index(clase) + 1] if clase in clases else ()
         if not citada or ruta[: len(citada)] != citada:
             return False
-        resolucion = self.resoluciones.get((self.actual.id, texto))
-        if resolucion and resolucion["accion"] == "cerrar":
+        siguientes = self.resoluciones.get((self.actual.id, texto))
+        if siguientes and siguientes[0]["accion"] == "cerrar":
             return False  # La norma deroga solo el encabezado y deja vigentes sus artículos.
+        resolucion = self.tomar_resolucion(texto)
         if resolucion:
-            del self.resoluciones[self.actual.id, texto]
             if resolucion["accion"] not in {"sin-efecto", "por-reglamentar"}:
                 raise ValueError(f"acción inválida para la derogación de un bloque: {resolucion['unidad']}")
             self.registrar_sin_aplicar(resolucion, linea, texto)

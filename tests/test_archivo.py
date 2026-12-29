@@ -1256,6 +1256,53 @@ class CodigosTest(unittest.TestCase):
         self.assertLess(sustituido, conservado)
         self.assertLess(conservado, siguiente)
 
+    def test_el_subliteral_cambia_sin_tocar_a_sus_vecinos(self):
+        norma = ("--norma", "pe-ley-modernizacion-seguridad-social-salud-ley-26790")
+        portuarios = "a.4) Los trabajadores portuarios"
+        antes = consulta("ver", "12", *norma, "--fecha", "2002-11-16")
+        incorporado = consulta("ver", "12", *norma, "--fecha", "2002-11-17")
+        sustituido = consulta("ver", "12", *norma, "--fecha", "2006-11-18")
+
+        self.assertNotIn(portuarios, antes.stdout)
+        self.assertIn(portuarios, incorporado.stdout)
+        self.assertIn("remuneraciones de los últimos 4 meses", incorporado.stdout)
+        self.assertIn("remuneraciones de los últimos 12 meses", sustituido.stdout)
+        self.assertNotIn("remuneraciones de los últimos 4 meses", sustituido.stdout)
+        for vecino in ("a) Subsidios por incapacidad temporal\n", "a.1) Tienen derecho", "a.3) El derecho", portuarios):
+            with self.subTest(vecino=vecino):
+                self.assertIn(vecino, sustituido.stdout)
+
+    def test_dos_anotaciones_identicas_cambian_cada_una_su_parrafo(self):
+        norma = ("--norma", "pe-regimen-pensiones-servicios-civiles-dl-20530")
+        antes = consulta("ver", "32", *norma, "--fecha", "2005-06-12")
+        despues = consulta("ver", "32", *norma, "--fecha", "2005-06-13")
+
+        self.assertEqual(antes.stdout.count("de viudez"), 2, antes.stdout)
+        self.assertEqual(despues.returncode, 0, despues.stderr)
+        self.assertIn("La pensión se otorga de acuerdo a las normas siguientes", despues.stdout)
+        self.assertNotIn("de viudez", despues.stdout)
+
+    def test_el_fallo_que_imprime_el_texto_restante_sustituye_el_articulo(self):
+        norma = ("--norma", "pe-codigo-penal-militar-policial-dleg-1094")
+        antes = consulta("ver", "68", *norma, "--fecha", "2015-08-22")
+        despues = consulta("ver", "68", *norma, "--fecha", "2015-08-23")
+
+        self.assertIn("delitos de rebelión, sedición o motín", antes.stdout)
+        self.assertIn("delitos de sedición o motín", despues.stdout)
+        self.assertNotIn("rebelión", despues.stdout)
+
+    def test_el_articulo_unico_pasa_a_ser_el_articulo_1(self):
+        norma = ("--norma", "pe-ley-atencion-preferente-ley-27408")
+        original = consulta("ver", "unico", *norma, "--fecha", "2006-03-11")
+        prematuro = consulta("ver", "1", *norma, "--fecha", "2006-03-11")
+        renumerado = consulta("ver", "1", *norma, "--fecha", "2006-03-12")
+        cerrado = consulta("ver", "unico", *norma, "--fecha", "2006-03-12")
+
+        self.assertIn("Dispóngase que en los lugares de atención", original.stdout)
+        self.assertNotIn("lugares de atención", prematuro.stdout)
+        self.assertIn("Dispónese que en los lugares de atención", renumerado.stdout)
+        self.assertNotIn("lugares de atención", cerrado.stdout)
+
     def test_el_numeral_que_la_captura_omite_se_recupera_de_la_publicacion(self):
         resultado = consulta("ver", "129-F", "--norma", "pe-codigo-penal-dl-635", "--fecha", "2026-12-25")
 

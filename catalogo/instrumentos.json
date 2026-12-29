@@ -6753,6 +6753,22 @@
         "ocurrencia": 1,
         "fin": "Comuníquese al señor Presidente de la República para su"
       }
+    ],
+    "citados": [
+      "H773320:397",
+      "H773320:401",
+      "H773320:405",
+      "H773320:408",
+      "H773320:426",
+      "H773320:429",
+      "H773320:435",
+      "H773320:446",
+      "H773320:449",
+      "H773320:452",
+      "H773320:472",
+      "H773320:491",
+      "H773320:494",
+      "H773320:499"
     ]
   },
   "pe-ley-nepotismo-ley-26771": {
@@ -7117,7 +7133,8 @@
         "ocurrencia": 1,
         "fin": "Comuníquese al señor Presidente de la República para su"
       }
-    ]
+    ],
+    "cuadros": ["H798953:81"]
   },
   "pe-ley-permiso-lactancia-ley-27403": {
     "titulo": "Ley que precisa los alcances del permiso por lactancia materna",
@@ -7188,7 +7205,10 @@
         "ocurrencia": 1,
         "fin": "Comuníquese al señor Presidente de la República para su"
       }
-    ]
+    ],
+    "incorporaciones": {
+      "H810022:465": {"anotacion": "H810022:487", "acto": "ley-31720"}
+    }
   },
   "pe-ley-plazo-pensiones-jubilacion-ley-27561": {
     "titulo": "Ley que precisa la aplicación del Decreto Ley 19990 para otorgar pensiones de jubilación",
@@ -7501,7 +7521,8 @@
         "ocurrencia": 1,
         "fin": "POR TANTO:"
       }
-    ]
+    ],
+    "citados": ["H867664:218"]
   },
   "pe-ley-pasivos-ambientales-mineria-ley-28271": {
     "titulo": "Ley que regula los Pasivos Ambientales de la Actividad Minera",
@@ -7543,7 +7564,8 @@
         "ocurrencia": 1,
         "fin": "Comuníquese al señor Presidente de la República para su"
       }
-    ]
+    ],
+    "cuadros": ["H870719:327"]
   },
   "pe-ley-simplifica-proceso-alimentos-ley-28439": {
     "titulo": "Ley que simplifica las Reglas del Proceso de Alimentos",
@@ -7796,7 +7818,8 @@
         "ocurrencia": 1,
         "fin": "Comuníquese al señor Presidente de la República para su"
       }
-    ]
+    ],
+    "citados": ["H955923:189"]
   },
   "pe-ley-licencias-establecimientos-hospedaje-ley-29167": {
     "titulo": "Ley del Procedimiento Especial y Transitorio para las Licencias de Establecimientos de Hospedaje",
@@ -7995,7 +8018,8 @@
         "ocurrencia": 1,
         "fin": "Dado en la Casa de Gobierno, en Lima, a los veintiocho días"
       }
-    ]
+    ],
+    "cuadros": ["H1050202:122"]
   },
   "pe-ley-pago-reconexion-servicios-publicos-ley-29875": {
     "titulo": "Ley que facilita el pago y la reconexión de los servicios públicos",
@@ -8220,7 +8244,8 @@
         "ocurrencia": 1,
         "fin": "Comuníquese a la señora Presidenta de la República para su"
       }
-    ]
+    ],
+    "cuadros": ["H1365970:135"]
   },
   "pe-ley-control-tabaco-ley-32159": {
     "titulo": "Ley del Control del Consumo de Productos de Tabaco, Nicotina o Sucedáneos de Ambos",
@@ -8284,7 +8309,8 @@
         "ocurrencia": 1,
         "fin": "POR TANTO:"
       }
-    ]
+    ],
+    "cuadros": ["H852269:88"]
   },
   "pe-ley-general-bienes-estatales-ley-29151": {
     "titulo": "Ley General del Sistema Nacional de Bienes Estatales",
@@ -8340,7 +8366,8 @@
         "ocurrencia": 1,
         "fin": "POR TANTO:"
       }
-    ]
+    ],
+    "numeros_repetidos": ["H967717:1925"]
   },
   "pe-medidas-frontera-derechos-autor-dleg-1092": {
     "titulo": "Decreto Legislativo que aprueba medidas en frontera para proteger los derechos de autor y las marcas",

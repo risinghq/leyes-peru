@@ -109,6 +109,9 @@ in the state `por revisar` needs a decision. These are the outcomes:
   `cerrar` with `parrafo` removes a paragraph that a later act repeals before it
   starts. The queue then marks the act that added it as `sin efecto`.
 
+  When an article carries the same annotation twice, write one resolution for
+  each. They apply in the order of the capture.
+
   An annotation that only mentions a ruling accepts `cerrar`, `suprimir` and
   `sin-efecto`. There, `cerrar` takes a list in `parrafos`. An annotation that
   repeals a whole chapter or title accepts `sin-efecto` and `por-reglamentar`,
@@ -466,9 +469,9 @@ Some captures need one more key in `catalogo/instrumentos.json`:
 - `titulos_con_punto`: the capture prints the title of an article on the line
   above it and ends it with a period. `salvo` lists the lines that look like a
   title and are the end of the previous article.
-- `numeros_repetidos`: two articles or two dispositions of the law carry the
-  same number. The key lists the heading line of the second one, and its unit
-  takes the suffix `-repetido`.
+- `numeros_repetidos`: two articles, two dispositions or two titles of the law
+  carry the same number. The key lists the heading line of the second one, and
+  its unit takes the suffix `-repetido`.
 - `cuadros`: the article prints a table, and the capture gives one line per
   cell, or it lists requirements for several cases and some of them repeat. The
   key lists the heading line of each such unit. The checks for a repeated
@@ -484,7 +487,8 @@ Some captures need one more key in `catalogo/instrumentos.json`:
   more than once, and the number says which one ends the law.
 
 The unit of an "Artículo único" is `unico`. A law whose only article is that one
-has `articulos: 0`.
+has `articulos: 0`. When a later act prints that text as article 1 to add more
+articles, `unico` ends on that day and `1` starts.
 
 ## Amendments announced without their text
 
