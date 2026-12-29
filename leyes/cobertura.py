@@ -14,12 +14,15 @@ from leyes import (
 )
 from leyes.compilacion import CONSTITUCION
 
-SIN_CONGRESO = "1992, sin Congreso"
+GOBIERNO_MILITAR = "1968-1980, sin Congreso"
+CIERRE_DE_1992 = "1992, sin Congreso"
+SIN_CONGRESO = (GOBIERNO_MILITAR, CIERRE_DE_1992)
 PERIODOS = (
+    (GOBIERNO_MILITAR, "1968-10-03"),
     ("1980-1985", "1980-07-28"),
     ("1985-1990", "1985-07-28"),
     ("1990-1992", "1990-07-28"),
-    (SIN_CONGRESO, "1992-04-06"),
+    (CIERRE_DE_1992, "1992-04-06"),
     ("1992-1995", "1992-12-31"),
     ("1995-2000", "1995-07-27"),
     ("2000-2001", "2000-07-27"),
@@ -141,7 +144,7 @@ def registros():
     clases = list(proyectos.catalogo()["disposiciones"])
     yield "periodo", "camara", "proyectos", *clases
     for nombre, _ in PERIODOS:
-        if nombre == SIN_CONGRESO:
+        if nombre in SIN_CONGRESO:
             continue
         if nombre[:4] not in proyectos.periodos():
             yield nombre, "todas", "sin registro", *("" for _ in clases)

@@ -650,6 +650,34 @@
       "criterio": "Cuarta disposición. El plazo empieza el día siguiente de la publicación."
     }
   },
+  "decreto-ley-20604": {
+    "titulo": "Decreto Ley 20604. Sustituye 15 artículos y 9 disposiciones transitorias del Decreto Ley 19990",
+    "publicacion": "1974-05-08",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/20604.pdf",
+    "clase": "modificación",
+    "norma": "pe-ley-sistema-nacional-pensiones-dl-19990",
+    "vigencia": {
+      "desde": "1974-05-09",
+      "no_antes": "1974-05-09",
+      "clausula": "las modificaciones a que se refiere el Art. 1° del mismo, rigen a partir del 1° de mayo de 1973",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/20604.pdf",
+      "criterio": "El artículo 5 da efecto retroactivo a los textos nuevos desde el 1 de mayo de 1973. El corpus los fecha el día siguiente de la publicación, porque hasta entonces regía y se conocía el texto original."
+    }
+  },
+  "ley-28678": {
+    "titulo": "Ley 28678. Ley que promueve la actividad laboral de pensionistas del régimen del Decreto Ley 19990",
+    "publicacion": "2006-03-03",
+    "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28678.pdf",
+    "clase": "modificación",
+    "norma": "pe-ley-sistema-nacional-pensiones-dl-19990",
+    "vigencia": {
+      "desde": "2006-05-02",
+      "no_antes": "2006-03-04",
+      "clausula": "La presente Ley entrará en vigencia a los sesenta (60) días posteriores a su publicación.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28678.pdf",
+      "criterio": "Artículo 3. Son días calendario. El plazo empieza el día siguiente de la publicación."
+    }
+  },
   "ley-28677": {
     "titulo": "Ley 28677. Ley de la Garantía Mobiliaria",
     "publicacion": "2006-03-01",
@@ -3884,6 +3912,20 @@
       "clausula": "El presente Decreto Supremo entra en vigencia a los ciento veinte (120) días hábiles contados desde el día siguiente de su publicación en el diario oficial El Peruano, con excepción de la Segunda, Cuarta y Quinta Disposiciones Complementarias Finales, las cuales entran en vigencia al día siguiente de su publicación.",
       "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1437042",
       "criterio": "Fecha calculada: ciento veinte días hábiles desde el 22 de abril de 2026, sin contar los feriados del 1 de mayo, 29 de junio, 23, 28 y 29 de julio, 6 de agosto y 8 de octubre, ni el lunes 27 de julio, no laborable en el sector público de todo el país por el Decreto Supremo 075-2026-PCM."
+    }
+  },
+  "decreto-supremo-310-2022-ef": {
+    "titulo": "Decreto Supremo 310-2022-EF. Reglamenta la Ley 31550, sobre la jubilación de los trabajadores de construcción civil",
+    "norma": "pe-reglamento-unificado-sistema-nacional-pensiones-ds-354-2020-ef",
+    "publicacion": "2022-12-25",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2137619-1",
+    "clase": "modificación",
+    "vigencia": {
+      "desde": "2023-01-01",
+      "no_antes": "2022-12-26",
+      "clausula": "El presente Decreto Supremo entra en vigencia el 1 de enero de 2023.",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2137619-1",
+      "criterio": "Artículo 7 del decreto."
     }
   }
 }

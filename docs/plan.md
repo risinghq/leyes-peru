@@ -30,8 +30,8 @@ python -m leyes check
 | 3. Four laws, procedure       | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure       | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                      | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
-| 5. National inventory         | Laws verified                                            | 152 of 157     | Open   |
-| 5. National inventory         | Laws with dated text                                     | 152 of 157     | Open   |
+| 5. National inventory         | Laws verified                                            | 154 of 157     | Open   |
+| 5. National inventory         | Laws with dated text                                     | 154 of 157     | Open   |
 | 5. First wave, text           | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text           | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure      | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
@@ -48,7 +48,7 @@ python -m leyes check
 | 5. Third wave, Tributario     | Inventory rows verified                                  | 5 of 5         | Closed |
 | 5. Third wave, Digital        | Inventory rows verified                                  | 5 of 5         | Closed |
 | 5. Third wave, short texts    | Inventory rows verified                                  | 30 of 30       | Closed |
-| 5. Third wave, medium texts   | Inventory rows verified                                  | 25 of 29       | Open   |
+| 5. Third wave, medium texts   | Inventory rows verified                                  | 27 of 29       | Open   |
 
 ## Milestone 1: text of the Constitution
 
@@ -662,7 +662,7 @@ buildings, the compensation fund for traffic accidents, and mining rights.
 
 ### Third wave: medium and long texts
 
-Twenty-five rows are verified, forty-four texts in total: political
+Twenty-seven rows are verified, forty-eight texts in total: political
 organizations, the career of prosecutors, the law and the general regulation of
 the public registries, the regulations of the registries of real property,
 vehicles and companies, companies, insolvency, universities, negotiable
@@ -670,8 +670,9 @@ instruments, military service, police discipline, universal health insurance,
 general health, the identity registry, the career of teachers, casinos,
 copyright, the regularization of buildings, conciliation, access to public
 information, urban development and building permits, fishing, the traffic
-regulation and migration. From military service on, each row has its regulations
-too. Four rows are pending.
+regulation, migration, the national pension system and civil aviation. From
+military service on, each row has its regulations too. Two rows are pending: the
+police and public procurement.
 
 - **Political organizations.** Law 28711 starts on July 28, 2006, the day its
   article 2 names. Two changes of Law 29490 waited for the end of the elections
@@ -704,6 +705,16 @@ too. Four rows are pending.
   October 23, 2023, except item 67.5 of the regulation, which starts on
   April 28. The changes of D. Leg. 1687 wait for the regulation to be amended,
   so the archive shows them as pending.
+- **Pensions.** SPIJ dates D. L. 20604 on May 7, 1974, the day it was signed.
+  The archive uses May 8, the publication date in the official edition. Its
+  article 5 applies the new texts back to May 1, 1973. The archive dates them
+  from May 9, 1974, and the act records that clause. The changes of D. S.
+  310-2022-EF start on January 1, 2023. SPIJ lost the plus sign and the fraction
+  bar of the formula in article 54 of the regulation, so the archive takes that
+  formula from the official edition.
+- **Civil aviation.** SPIJ cut four provisions of Law 28525, and the archive
+  takes them from the gazette. The regulation's technical annexes and the
+  resolution printed with it are not in the archive.
 - **One date for each act.** SPIJ printed a wrong publication date for Law 27616
   and D. Leg. 1451 in four texts. They are fixed, and the check now stops when
   two texts give one act different dates.

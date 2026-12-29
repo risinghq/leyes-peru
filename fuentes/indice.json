@@ -3861,5 +3861,45 @@
     "publicacion": "2019-11-10",
     "captura": "2026-12-29",
     "sha256": "54c1e8ebd1d2f40cfd2b6cc5c066524376e92532304700fff90b5451bf569688"
+  },
+  "H713949": {
+    "archivo": "fuentes/spij/H713949.txt",
+    "titulo": "Ley del Sistema Nacional de Pensiones",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H713949",
+    "oficial": true,
+    "publicacion": "1973-04-30",
+    "captura": "2026-12-29",
+    "sha256": "b8a941e1a28eeafc989b74ce949e82d2345a82e4f4babd12654207c75c297465"
+  },
+  "H1270933": {
+    "archivo": "fuentes/spij/H1270933.txt",
+    "titulo": "Reglamento Unificado de las Normas Legales que Regulan el Sistema Nacional de Pensiones",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1270933",
+    "oficial": true,
+    "publicacion": "2020-11-25",
+    "captura": "2026-12-29",
+    "sha256": "a56e5f851977f7f11a948ab2ab3713b149f16f031be90e10639ac29f83e0b12d"
+  },
+  "H790663": {
+    "archivo": "fuentes/spij/H790663.txt",
+    "titulo": "Ley de Aeronáutica Civil del Perú",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H790663",
+    "oficial": true,
+    "publicacion": "2000-05-10",
+    "captura": "2026-12-29",
+    "sha256": "2f49b1a1bcbda87fd47c2578b2c83e4255a51807b19b650ecd1231d53a0c4455"
+  },
+  "H818624": {
+    "archivo": "fuentes/spij/H818624.txt",
+    "titulo": "Reglamento de la Ley de Aeronáutica Civil",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H818624",
+    "oficial": true,
+    "publicacion": "2001-12-26",
+    "captura": "2026-12-29",
+    "sha256": "3b82b1562931e0309417ca0b4d60e2abce7ba23bddd297f14b560e17fa88ede1"
   }
 }

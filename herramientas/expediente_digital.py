@@ -37,12 +37,23 @@ def enlaces(linea, anterior):
             yield titulo, SIN_CIFRAR.sub("https://", SERVIDOR.sub("https://www2.congreso.gob.pe/", url))
 
 
+def unir_numero(linea):
+    """Junta el número de proyecto que la página parte en varias etiquetas: `05 [enlace] 9 82` es 05982."""
+    primero = ENLACE.search(linea)
+    trozos = re.sub(r"\[\S+\]", " ", linea).split()
+    partido = primero and len(trozos) > 1 and NUMERO.fullmatch("".join(trozos))
+    return f"[{primero[1]}] {''.join(trozos)}" if partido else linea
+
+
 def leer(renglones):
     """Los proyectos, por número, y los demás documentos que lista el expediente."""
     proyectos, documentos = {}, []
     fecha, numero, anterior, en_proyectos = None, None, "", False
 
     for linea in renglones:
+        if en_proyectos:
+            linea = unir_numero(linea)
+
         if re.fullmatch(r"Proyectos? de [Ll]ey", linea):
             en_proyectos = True
         elif re.match(r"Document(ación|os) Anex", linea):

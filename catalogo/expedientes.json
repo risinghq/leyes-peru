@@ -2506,6 +2506,30 @@
       }
     ]
   },
+  "ley-27023": {
+    "proyecto": "03491/1997-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03491",
+    "seguimientos": [
+      {
+        "fecha": "1998-12-10",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 67 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/669c0f44d36a43060525805d007cd3ae/$FILE/AV0349119981210.pdf#page=2",
+        "votos": {
+          "favor": 67,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "1998-12-24",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 27023",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/8110739b3ddb788a0525805d007e359f/$FILE/L27023.pdf"
+      }
+    ]
+  },
   "ley-27024": {
     "proyecto": "03869/1998-PE",
     "acumulados": [],
@@ -6355,6 +6379,30 @@
       }
     ]
   },
+  "ley-28071": {
+    "proyecto": "05982/2002-CR",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/05982",
+    "seguimientos": [
+      {
+        "fecha": "2003-08-28",
+        "estado": "APROBADO EN EL PLENO",
+        "detalle": "El Pleno aprobó el texto por 57 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/ecab81549581c73b052574e9005113f5/$FILE/AV05982280803.pdf#page=2",
+        "votos": {
+          "favor": 57,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2003-09-26",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28071",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/ee3aa02e2592746f052574ad00548749/$FILE/L%2028071.pdf"
+      }
+    ]
+  },
   "ley-28117": {
     "proyecto": "08029/2003-PJ",
     "acumulados": [],
@@ -8057,6 +8105,36 @@
       }
     ]
   },
+  "ley-28525": {
+    "proyecto": "04830/2002-CR",
+    "acumulados": [
+      "05930/2002-CR",
+      "08740/2003-CR",
+      "11804/2004-CR",
+      "12005/2004-CR",
+      "12082/2004-PE"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/04830",
+    "seguimientos": [
+      {
+        "fecha": "2005-05-11",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó el texto por 46 votos a favor, ninguno en contra y 17 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/5cdb340eca02470905257480005d91b8/$FILE/AV04830110505.pdf#page=2",
+        "votos": {
+          "favor": 46,
+          "contra": 0,
+          "abstencion": 17
+        }
+      },
+      {
+        "fecha": "2005-05-25",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28525",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/1bad495035a9076805257480005db390/$FILE/28525.pdf"
+      }
+    ]
+  },
   "ley-28538": {
     "proyecto": "04001/2002-CR",
     "acumulados": [
@@ -8843,6 +8921,33 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 28677",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/f12282c18b761b6705257a36005aa6bd/$FILE/28677.pdf"
+      }
+    ]
+  },
+  "ley-28678": {
+    "proyecto": "11378/2004-CR",
+    "acumulados": [
+      "12492/2004-CR",
+      "12654/2004-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/11378",
+    "seguimientos": [
+      {
+        "fecha": "2006-02-02",
+        "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+        "detalle": "La Comisión Permanente aprobó el texto por 19 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/0adff9775a1bb44b05257482005d33be/$FILE/TSCP07020206.pdf#page=27",
+        "votos": {
+          "favor": 19,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2006-03-03",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28678",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/17bf86e8cc0cc9d005257a36005c0fa7/$FILE/28678.pdf"
       }
     ]
   },
@@ -10179,6 +10284,44 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 28982",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/28982-LEY.pdf"
+      }
+    ]
+  },
+  "ley-28991": {
+    "proyecto": "00026/2006-PE",
+    "acumulados": [
+      "00045/2006-CR",
+      "00076/2006-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00026",
+    "seguimientos": [
+      {
+        "fecha": "2007-03-08",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 52 votos a favor, 33 en contra y ninguna abstención. La Presidencia dejó constancia de otros dos votos: Castro Stagnaro a favor y Anaya Oropeza en contra.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/94a3f01f194bcd38052572e900656309/$FILE/AV00026080307.pdf#page=2",
+        "votos": {
+          "favor": 52,
+          "contra": 33,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2007-03-22",
+        "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en segunda votación por 51 votos a favor, 38 en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/892fde0fc003d669052572e90068e567/$FILE/AVSV00026220307.pdf#page=2",
+        "votos": {
+          "favor": 51,
+          "contra": 38,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2007-03-27",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 28991",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/28991-LEY.pdf"
       }
     ]
   },
@@ -12143,6 +12286,55 @@
       }
     ]
   },
+  "ley-29451": {
+    "proyecto": "02266/2007-CR",
+    "acumulados": [
+      "02352/2007-CR",
+      "02982/2008-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/02266",
+    "seguimientos": [
+      {
+        "fecha": "2009-04-23",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 60 votos a favor, ninguno en contra y 3 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/aa091d615feef68c052575ba00778e35/$FILE/AV02266230409.pdf#page=2",
+        "votos": {
+          "favor": 60,
+          "contra": 0,
+          "abstencion": 3
+        }
+      },
+      {
+        "fecha": "2009-04-23",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 57 votos a favor, 1 en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/ac8ed1d142bf5f1c052575ba0077aad5/$FILE/AVSV02266230409.pdf#page=2",
+        "votos": {
+          "favor": 57,
+          "contra": 1,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2009-10-29",
+        "estado": "APROBADO",
+        "detalle": "El Pleno aprobó la insistencia por 63 votos a favor, ninguno en contra y 6 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/b2a94b01c9ef93fb052576640058b7f5/$FILE/AV02266291009.pdf#page=2",
+        "votos": {
+          "favor": 63,
+          "contra": 0,
+          "abstencion": 6
+        }
+      },
+      {
+        "fecha": "2009-11-20",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29451",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/71ea3a5770a228a80525767900705eab/$FILE/L29461.-.pdf"
+      }
+    ]
+  },
   "ley-29459": {
     "proyecto": "00023/2006-CR",
     "acumulados": [
@@ -13492,6 +13684,58 @@
       }
     ]
   },
+  "ley-29711": {
+    "proyecto": "02075/2007-CR",
+    "acumulados": [
+      "02372/2007-CR",
+      "02640/2008-CR",
+      "02642/2008-CR",
+      "02763/2008-CR",
+      "02909/2008-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/02075",
+    "seguimientos": [
+      {
+        "fecha": "2010-10-13",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 61 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/98a58c8a60b84a29052577c1006cd453/$FILE/AV02075131010.pdf#page=2",
+        "votos": {
+          "favor": 61,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2010-10-13",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 60 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/048c36aaa114910f052577c1006c4609/$FILE/AVE02075131010.pdf#page=2",
+        "votos": {
+          "favor": 60,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2011-06-08",
+        "estado": "APROBADA LA INSISTENCIA",
+        "detalle": "El Pleno aprobó la insistencia por 73 votos a favor, ninguno en contra y 5 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/4d5163c863055cb7052578ee0053b7f0/$FILE/AV0207508062011.pdf#page=2",
+        "votos": {
+          "favor": 73,
+          "contra": 0,
+          "abstencion": 5
+        }
+      },
+      {
+        "fecha": "2011-06-18",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29711",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/dd1300ebcb1d274305257a0600717398/$FILE/29711.pdf"
+      }
+    ]
+  },
   "ley-29712": {
     "proyecto": "03303/2008-CR",
     "acumulados": [
@@ -14540,6 +14784,41 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 29937",
         "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/2cf31beaf4e62d0305257abd007497a5/$FILE/L29937.pdf"
+      }
+    ]
+  },
+  "ley-29941": {
+    "proyecto": "01383/2012-PE",
+    "acumulados": [],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01383",
+    "seguimientos": [
+      {
+        "fecha": "2012-10-18",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 64 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/0e740c99167c326305257abb005e1427/$FILE/AV0138318102012.pdf#page=2",
+        "votos": {
+          "favor": 64,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2012-10-18",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 62 votos a favor, ninguno en contra y 2 abstenciones.",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/75754edbc4bb2bd905257abb005e3cfd/$FILE/ESV0138318102012.pdf#page=2",
+        "votos": {
+          "favor": 62,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2012-11-22",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 29941",
+        "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/a5f801e6a9b9f5ba05257abf0053c061/$FILE/L29941.pdf"
       }
     ]
   },
@@ -20422,6 +20701,43 @@
         "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
         "detalle": "Ley 30903",
         "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30903-ley..pdf"
+      }
+    ]
+  },
+  "ley-30907": {
+    "proyecto": "00488/2016-CR",
+    "acumulados": [
+      "02004/2017-CR"
+    ],
+    "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00488",
+    "seguimientos": [
+      {
+        "fecha": "2018-11-21",
+        "estado": "APROBADO EN PRIMERA VOTACIÓN",
+        "detalle": "El Pleno aprobó el texto en primera votación por 76 votos a favor, ninguno en contra y ninguna abstención.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0048820181121..pdf#page=2",
+        "votos": {
+          "favor": 76,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2018-11-21",
+        "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+        "detalle": "El Pleno exoneró el texto de la segunda votación por 75 votos a favor, ninguno en contra y 2 abstenciones.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0048820181121..pdf#page=2",
+        "votos": {
+          "favor": 75,
+          "contra": 0,
+          "abstencion": 2
+        }
+      },
+      {
+        "fecha": "2019-01-11",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "Ley 30907",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30907-LEY.pdf"
       }
     ]
   },
@@ -34657,6 +34973,81 @@
       }
     ]
   },
+  "ley-32023": {
+    "proyecto": "03963/2022-CR",
+    "acumulados": [
+      "03914/2022-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2024-05-15",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32023 - LEY QUE MODIFICA LA LEY 27261, LEY DE AERONÁUTICA CIVIL DEL PERÚ CON LA FINALIDAD DE AMPLIAR LA AUTORIZACIÓN LEGAL PARA OPERAR TALLERES DE MANTENIMIENTO AERONÁUTICO"
+      },
+      {
+        "fecha": "2024-05-13",
+        "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+        "detalle": "LEY N° 32023"
+      },
+      {
+        "fecha": "2024-04-23",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 172 - LEY QUE MODIFICA LA LEY 27261, LEY DE AERONÁUTICA CIVIL DEL PERÚ, CON LA FINALIDAD DE AMPLIAR LA AUTORIZACIÓN LEGAL PARA OPERAR TALLERES DE MANTENIMIENTO AERONÁUTICO"
+      },
+      {
+        "fecha": "2024-04-18",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 82 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc5MzY4/pdf",
+        "votos": {
+          "favor": 82,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2024-01-18",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 23 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc5Mzcw/pdf",
+        "votos": {
+          "favor": 23,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2024-01-18",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRANSPORTES - LEY QUE MODIFICA LA LEY 27261, LEY DE AERONÁUTICA CIVIL DEL PERÚ, CON LA FINALIDAD DE AMPLIAR LA AUTORIZACIÓN LEGAL PARA OPERAR TALLERES DE MANTENIMIENTO AERONÁUTICO"
+      },
+      {
+        "fecha": "2023-12-11",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE DICIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2023-12-04",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 4 DE DICIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2023-11-07",
+        "estado": "CON DICTAMEN",
+        "detalle": "Transportes y Comunicaciones · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27261, LEY DE AERONÁUTICA CIVIL DEL PERÚ, CON LA FINALIDAD DE AMPLIAR LA AUTORIZACIÓN LEGAL PARA OPERAR TALLERES DE MANTENIMIENTO AERONÁUTICO (EN RELATORÍA 07/11/2023)"
+      },
+      {
+        "fecha": "2023-01-13",
+        "estado": "EN COMISIÓN",
+        "detalle": "Transportes y Comunicaciones"
+      },
+      {
+        "fecha": "2023-01-11",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY 27261, LEY DE AERONÁUTICA CIVIL DEL PERÚ"
+      }
+    ]
+  },
   "ley-32026": {
     "proyecto": "05257/2022-CR",
     "acumulados": [
@@ -41556,6 +41947,157 @@
       }
     ]
   },
+  "ley-32325": {
+    "proyecto": "05562/2022-CR",
+    "acumulados": [],
+    "seguimientos": [
+      {
+        "fecha": "2025-05-09",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32325 - LEY QUE MODIFICA LA LEY 27261, LEY DE AERONÁUTICA CIVIL DEL PERÚ, CON EL FIN DE FORTALECER LOS DERECHOS DE LOS USUARIOS DE TRANSPORTE AÉREO DE PASAJEROS -"
+      },
+      {
+        "fecha": "2025-05-07",
+        "estado": "AUTÓGRAFA",
+        "detalle": "LEY QUE MODIFICA LA LEY 27261, LEY DE AERONÁUTICA CIVIL DEL PERÚ, CON EL FIN DE FORTALECER LOS DERECHOS DE LOS USUARIOS DE TRANSPORTE AÉREO DE PASAJEROS (INSISTENCIA)"
+      },
+      {
+        "fecha": "2025-04-30",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA APROBADA · 92 votos a favor, 0 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIwMzgx/pdf",
+        "votos": {
+          "favor": 92,
+          "contra": 0,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2025-04-28",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 28 DE ABRIL DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2025-04-10",
+        "estado": "CON DICTAMEN",
+        "detalle": "Transportes y Comunicaciones · POR UNANIMIDAD - INSISTENCIA - LEY QUE MODIFICA LA LEY 27261, LEY DE AERONÁUTICA CIVIL DEL PERÚ, CON EL FIN DE FORTALECER LOS DERECHOS DE LOS USUARIOS DE TRANSPORTE AÉREO DE PASAJEROS (EN RELATORÍA 10/4/2025)"
+      },
+      {
+        "fecha": "2024-12-16",
+        "estado": "EN COMISIÓN",
+        "detalle": "Transportes y Comunicaciones"
+      },
+      {
+        "fecha": "2024-12-16",
+        "estado": "AUTÓGRAFA OBSERVADA",
+        "detalle": "AUTOGRAFA OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+      },
+      {
+        "fecha": "2024-11-21",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 84 - LEY QUE MODIFICA LA LEY 27261, LEY DE AERONÁUTICA CIVIL DEL PERÚ, CON EL FIN DE FORTALECER LOS DERECHOS DE LOS USUARIOS DE TRANSPORTE AÉREO DE PASAJEROS"
+      },
+      {
+        "fecha": "2024-11-07",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (APROBADO) · 82 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIwMzky/pdf",
+        "votos": {
+          "favor": 82,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2024-11-07",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - NUEVO TEXTO SUSTITUTORIO (APROBADO) · 82 votos a favor, 0 en contra y 0 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIwMzkz/pdf",
+        "votos": {
+          "favor": 82,
+          "contra": 0,
+          "abstencion": 0
+        }
+      },
+      {
+        "fecha": "2024-11-07",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRANSPORTES (18:45) - LEY QUE MODIFICA LA LEY 27261, LEY DE AERONÁUTICA CIVIL DEL PERÚ, CON EL FIN DE FORTALECER LOS DERECHOS DE LOS USUARIOS DE TRANSPORTE AÉREO DE PASAJEROS"
+      },
+      {
+        "fecha": "2024-11-07",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (APROBADA)"
+      },
+      {
+        "fecha": "2024-11-07",
+        "estado": "EN RECONSIDERACIÓN",
+        "detalle": "RECONSIDERACIÓN A LA EXONERACIÓN DE LA SEGUNDA VOTACIÓN PRESENTADA POR EL CONGRESISTA ALEGRÍA GARCÍA"
+      },
+      {
+        "fecha": "2024-11-07",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 86 votos a favor, 0 en contra y 7 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIwMzk3/pdf",
+        "votos": {
+          "favor": 86,
+          "contra": 0,
+          "abstencion": 7
+        }
+      },
+      {
+        "fecha": "2024-11-07",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 95 votos a favor, 1 en contra y 1 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIwMzk4/pdf",
+        "votos": {
+          "favor": 95,
+          "contra": 1,
+          "abstencion": 1
+        }
+      },
+      {
+        "fecha": "2024-11-07",
+        "estado": "EN DEBATE - PLENO",
+        "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRANSPORTES - LEY QUE MODIFICA LA LEY 27261, LEY DE AERONÁUTICA CIVIL DEL PERU, CON EL FIN DE FORTALECER LOS DERECHOS DE LOS USUARIOS DE TRANSPORTE AÉREO DE PASAJEROS"
+      },
+      {
+        "fecha": "2024-09-16",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 16 DE SETIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2024-02-27",
+        "estado": "ORDEN DEL DÍA",
+        "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 27 DE FEBRERO DE 2024, ACORDÓ QUE LOS DICTÁMENES PASEN AL ORDEN DEL DÍA"
+      },
+      {
+        "fecha": "2024-01-25",
+        "estado": "CON DICTAMEN",
+        "detalle": "Economía, Banca, Finanzas e Inteligencia Financiera · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27261, LEY DE AERONÁUTICA CIVIL DEL PERÚ, A FIN DE INCORPORAR LA DISPOSICIÓN QUE PERMITE LA TRANSFERENCIA DE TITULARIDAD DEL BILLETE DE PASAJE AÉREO (EN RELATORÍA 25/01/2024)"
+      },
+      {
+        "fecha": "2023-12-06",
+        "estado": "CON DICTAMEN",
+        "detalle": "Transportes y Comunicaciones · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27261, LEY DE AERONÁUTICA CIVIL DEL PERÚ, CON EL FIN DE FORTALECER LOS DERECHOS DE LOS USUARIOS DE TRANSPORTE AÉREO DE PASAJEROS"
+      },
+      {
+        "fecha": "2023-10-13",
+        "estado": "EN COMISIÓN",
+        "detalle": "Economía, Banca, Finanzas e Inteligencia Financiera · EL CONSEJO DIRECTIVO, EN SESIÓN DEL 10 DE OCTUBRE DE 2023, ACORDÓ QUE PASE A LA COMISIÓN DE ECONOMÍA COMO SEGUNDA COMISIÓN"
+      },
+      {
+        "fecha": "2023-07-14",
+        "estado": "EN COMISIÓN",
+        "detalle": "Transportes y Comunicaciones"
+      },
+      {
+        "fecha": "2023-07-13",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE MODIFICA LA LEY 27261, LEY DE AERONÁUTICA CIVIL, SOBRE FORTALECIMIENTO DE LOS DERECHOS DE LOS USUARIOS EN EL TRANSPORTE AÉREO DE PASAJEROS EN EL MARCO DEL ARTÍCULO 65 DE LA CONSTITUCIÓN POLÍTICA DEL PERÚ"
+      }
+    ]
+  },
   "ley-32327": {
     "proyecto": "09071/2024-CR",
     "acumulados": [
@@ -43182,6 +43724,72 @@
         "fecha": "2022-06-09",
         "estado": "PRESENTADO",
         "detalle": "LEY QUE MODIFICA LA LEY UNIVERSITARIA LEY Nº 30220 Y LA LEY 28238, LEY GENERAL DEL VOLUNTARIADO"
+      }
+    ]
+  },
+  "ley-32407": {
+    "proyecto": "09705/2024-CR",
+    "acumulados": [
+      "08076/2023-CR",
+      "08128/2023-CR",
+      "08135/2023-CR",
+      "08183/2023-CR",
+      "08515/2024-CR",
+      "09546/2024-CR"
+    ],
+    "seguimientos": [
+      {
+        "fecha": "2025-07-07",
+        "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+        "detalle": "LEY N° 32407 - LEY QUE MODIFICA LA LEY 27261 LEY DE AERONÁUTICA CIVIL DEL PERÚ Y CREA EL PLAN ESTRATÉGICO INSTITUCIONAL DE EMERGENCIA PAARA LA REGULACIÓN, MODERNIZACIÓN, REESTRUCTURACIÓN, SEGURIDAD Y VIGILANCIA DEL SISTEMA AEROPORTUARIO A NIVEL NACIONAL · El texto consolidado del Congreso la da por publicada el 7 de julio de 2025; la ficha del proyecto consigna el 8.",
+        "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32407-TXM.pdf"
+      },
+      {
+        "fecha": "2025-06-16",
+        "estado": "AUTÓGRAFA",
+        "detalle": "SOBRE N° 345 - LEY QUE MODIFICA LA LEY 27261, LEY DE AERONÁUTICA CIVIL DEL PERÚ Y CREA EL PLAN ESTRATÉGICO INSTITUCIONAL DE EMERGENCIA PARA LA REGULACIÓN, MODERNIZACIÓN, REESTRUCTURACIÓN, SEGURIDAD Y VIGILANCIA DEL SISTEMA AEROPORTUARIO A NIVEL NACIONAL"
+      },
+      {
+        "fecha": "2025-06-04",
+        "estado": "APROBADO",
+        "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 84 votos a favor, 0 en contra y 7 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzQ4MjEz/pdf",
+        "votos": {
+          "favor": 84,
+          "contra": 0,
+          "abstencion": 7
+        }
+      },
+      {
+        "fecha": "2025-06-04",
+        "estado": "APROBADO 1ERA. VOTACIÓN",
+        "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 81 votos a favor, 0 en contra y 8 abstenciones",
+        "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjk3MzQ4/pdf",
+        "votos": {
+          "favor": 81,
+          "contra": 0,
+          "abstencion": 8
+        }
+      },
+      {
+        "fecha": "2025-05-22",
+        "estado": "EN AGENDA DEL PLENO",
+        "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 22 DE MAYO DE 2025, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE ECONOMÍA RESPECTO DE LOS PROYECTOS DE LEY 8076, 8128, 8135 Y 9705, Y LA AMPLIACIÓN DE AGENDA"
+      },
+      {
+        "fecha": "2025-04-10",
+        "estado": "CON DICTAMEN",
+        "detalle": "Transportes y Comunicaciones · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27261, LEY DE AERONÁUTICA CIVIL DEL PERÚ Y CREA EL PLAN ESTRATÉGICO INSTITUCIONAL DE EMERGENCIA PARA LA REGULACIÓN, MODERNIZACIÓN, REESTRUCTURACIÓN, SEGURIDAD Y VIGILANCIA DEL SISTEMA AEROPORTUARIO A NIVEL NACIONAL (EN RELATORÍA 22/05/2025)"
+      },
+      {
+        "fecha": "2024-12-10",
+        "estado": "EN COMISIÓN",
+        "detalle": "Economía, Banca, Finanzas e Inteligencia Financiera · Transportes y Comunicaciones"
+      },
+      {
+        "fecha": "2024-12-05",
+        "estado": "PRESENTADO",
+        "detalle": "LEY QUE DECLARA DE INTERÉS NACIONAL Y NECESIDAD PÚBLICA LA MODERNIZACIÓN Y PROMOCIÓN DE SERVICIOS E INFRAESTRUCTURA ÓPTIMA EN MATERIA AEROPORTUARIA, A TRAVÉS DE LA PRIVATIZACIÓN DE LA CORPORACIÓN PERUANA DE AEROPUERTOS Y AVIACIÓN COMERCIAL S.A - CORPAC S.A"
       }
     ]
   },

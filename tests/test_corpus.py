@@ -99,6 +99,15 @@ class CorpusTest(unittest.TestCase):
         self.assertIn("idNorma=60", result.stdout)
         self.assertIn("pe-codigo-civil-dl-295\t", result.stdout)
 
+    def test_lee_un_articulo_con_la_letra_separada_del_numero(self):
+        reglamento = "pe-reglamento-unificado-sistema-nacional-pensiones-ds-354-2020-ef"
+        antes = consulta("ver", "115-A", "--norma", reglamento, "--fecha", "2021-10-16")
+        despues = consulta("ver", "115-A", "--norma", reglamento, "--fecha", "2021-10-17")
+
+        self.assertIn("incorporado desde 2021-10-17", antes.stdout + antes.stderr)
+        self.assertEqual(despues.returncode, 0, despues.stderr)
+        self.assertIn("sesenta y cinco (65) años de edad", despues.stdout)
+
     def test_consulta_un_expediente_del_congreso_anterior(self):
         result = consulta("expediente", "ley-31333")
 
