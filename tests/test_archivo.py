@@ -529,6 +529,7 @@ class ExpedientesTest(ConCopia):
 
         resultado = consulta("cobertura", raiz=self.copia)
 
+        self.assertEqual(resultado.returncode, 0, resultado.stderr)
         self.assertRegex(resultado.stdout, r"pe-codigo-civil-dl-295\t1990-1992\t4\t2\t2/2 [^\t]+\t1/2 ")
 
 

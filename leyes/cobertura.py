@@ -18,6 +18,7 @@ GOBIERNO_MILITAR = "1968-1980, sin Congreso"
 CIERRE_DE_1992 = "1992, sin Congreso"
 SIN_CONGRESO = (GOBIERNO_MILITAR, CIERRE_DE_1992)
 PERIODOS = (
+    ("Antes de octubre de 1968", ""),
     (GOBIERNO_MILITAR, "1968-10-03"),
     ("1980-1985", "1980-07-28"),
     ("1985-1990", "1985-07-28"),
@@ -36,10 +37,7 @@ PERIODOS = (
 
 
 def periodo_de(publicacion):
-    for nombre, inicio in reversed(PERIODOS):
-        if inicio <= publicacion:
-            return nombre
-    raise ValueError(f"fecha anterior al primer período registrado: {publicacion}")
+    return next(nombre for nombre, inicio in reversed(PERIODOS) if inicio <= publicacion)
 
 
 def proporcion(parte, total):
