@@ -6384,5 +6384,2038 @@
       "cabeceras": ["\\A[\\s\\S]*?(?=^TÍTULO I$)"]
     },
     "edicion": true
+  },
+  "pe-codigo-penal-militar-policial-dleg-1094": {
+    "titulo": "Código Penal Militar Policial",
+    "estado": "en revisión",
+    "desde": "2010-09-02",
+    "articulos": 514,
+    "comienzos": [
+      {
+        "desde": "2011-01-01",
+        "unidades": ["143..311", "317..514"],
+        "clausula": "La Parte Procesal contenida en el Libro Tercero del presente Código, con excepción de los artículos 312 al 316 así como el Libro Cuarto sobre Ejecución Penal, entrarán en vigencia el 1 de enero del 2011",
+        "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682700"
+      }
+    ],
+    "capturas": [
+      {
+        "id": "H682700",
+        "inicio": "TÍTULO PRELIMINAR",
+        "ocurrencia": 2,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-regimen-pensiones-servicios-civiles-dl-20530": {
+    "titulo": "Régimen de Pensiones y Compensaciones por Servicios Civiles Prestados al Estado no Comprendidos en el Decreto Ley 19990",
+    "estado": "en revisión",
+    "desde": "1974-02-28",
+    "articulos": 57,
+    "capturas": [
+      {
+        "id": "H714637",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno, en Lima, a los veintiséis días"
+      }
+    ]
+  },
+  "pe-convencion-comercio-especies-amenazadas-dl-21080": {
+    "titulo": "Decreto Ley que aprueba la Convención para el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestre",
+    "estado": "en revisión",
+    "desde": "1975-01-23",
+    "articulos": 0,
+    "capturas": [
+      {
+        "id": "H715341",
+        "inicio": "Artículo Unico.- Apruébase la Convención para el Comercio",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno, en Lima, a los veintiún días"
+      }
+    ]
+  },
+  "pe-ley-empresa-individual-responsabilidad-limitada-dl-21621": {
+    "titulo": "Ley de la Empresa Individual de Responsabilidad Limitada",
+    "estado": "en revisión",
+    "desde": "1976-09-16",
+    "articulos": 97,
+    "capturas": [
+      {
+        "id": "H716120",
+        "inicio": "CAPITULO I",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno, en Lima, a los catorce días"
+      }
+    ]
+  },
+  "pe-pacto-derechos-economicos-sociales-culturales-dl-22129": {
+    "titulo": "Decreto Ley que aprueba el Pacto Internacional de Derechos Económicos, Sociales y Culturales",
+    "estado": "en revisión",
+    "desde": "1978-03-30",
+    "articulos": 0,
+    "capturas": [
+      {
+        "id": "H717127",
+        "inicio": "Artículo Único.- Apruébase el Pacto Internacional de",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno, en Lima, a los veintiocho días"
+      }
+    ]
+  },
+  "pe-ley-comunidades-nativas-dl-22175": {
+    "titulo": "Ley de Comunidades Nativas y de Desarrollo Agrario de la Selva y Ceja de Selva",
+    "estado": "en revisión",
+    "desde": "1978-05-11",
+    "articulos": 102,
+    "capturas": [
+      {
+        "id": "H717355",
+        "inicio": "TITULO I",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno, en Lima, a los nueve días del"
+      }
+    ]
+  },
+  "pe-convenio-conservacion-vicuna-dl-22984": {
+    "titulo": "Decreto Ley que aprueba el Convenio para la Conservación y Manejo de la Vicuña",
+    "estado": "en revisión",
+    "desde": "1980-04-17",
+    "articulos": 0,
+    "capturas": [
+      {
+        "id": "H720949",
+        "inicio": "Artículo Único.- Apruébase el “Convenio para la",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno, en Lima, a los quince días del"
+      }
+    ]
+  },
+  "pe-ley-politica-nacional-poblacion-dleg-346": {
+    "titulo": "Ley de Política Nacional de Población",
+    "estado": "en revisión",
+    "desde": "1985-07-07",
+    "articulos": 53,
+    "capturas": [
+      {
+        "id": "H734818",
+        "inicio": "TITULO PRELIMINAR",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-deslinde-titulacion-comunidades-campesinas-ley-24657": {
+    "titulo": "Ley de Deslinde y Titulación del Territorio de las Comunidades Campesinas",
+    "estado": "en revisión",
+    "desde": "1987-04-15",
+    "articulos": 21,
+    "capturas": [
+      {
+        "id": "H739189",
+        "inicio": "Artículo 1.- Decláranse de necesidad nacional e interés",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-general-comunidades-campesinas-ley-24656": {
+    "titulo": "Ley General de Comunidades Campesinas",
+    "estado": "en revisión",
+    "desde": "1987-04-15",
+    "articulos": 44,
+    "capturas": [
+      {
+        "id": "H739190",
+        "inicio": "TITULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-ensenanza-constitucion-derechos-humanos-ley-25211": {
+    "titulo": "Ley de difusión y enseñanza de la Constitución y de los Derechos Humanos",
+    "estado": "en revisión",
+    "desde": "1990-05-17",
+    "articulos": 2,
+    "capturas": [
+      {
+        "id": "H747516",
+        "inicio": "Artículo 1.- En concordancia con lo dispuesto en el último",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-regimen-estabilidad-juridica-inversion-extranjera-dleg-662": {
+    "titulo": "Régimen de Estabilidad Jurídica a la Inversión Extranjera",
+    "estado": "en revisión",
+    "desde": "1991-10-02",
+    "articulos": 26,
+    "comienzos": [
+      {
+        "desde": "1992-01-01",
+        "unidades": ["9", "10", "11", "12", "13", "14", "15", "16", "17", "18"],
+        "clausula": "El presente Título entrará en vigencia a partir del 01 de enero de 1992",
+        "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H751653"
+      }
+    ],
+    "capturas": [
+      {
+        "id": "H751653",
+        "inicio": "TITULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ingreso-fiscales-zonas-emergencia-dleg-665": {
+    "titulo": "Decreto Legislativo que autoriza el ingreso de los fiscales a los centros de detención en zonas de emergencia",
+    "estado": "en revisión",
+    "desde": "1991-09-04",
+    "articulos": 7,
+    "capturas": [
+      {
+        "id": "H751662",
+        "inicio": "Artículo 1.- Los Fiscales dentro de las zonas declaradas en",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-contratacion-extranjeros-dleg-689": {
+    "titulo": "Ley para la Contratación de Trabajadores Extranjeros",
+    "estado": "en revisión",
+    "desde": "1991-12-05",
+    "articulos": 11,
+    "capturas": [
+      {
+        "id": "H752356",
+        "inicio": "Artículo 1.- Los empleadores, cualquiera fuere su actividad",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno, en Lima, a los cuatro días del"
+      }
+    ]
+  },
+  "pe-ley-promocion-inversiones-mineria-dleg-708": {
+    "titulo": "Ley de Promoción de Inversiones en el Sector Minero",
+    "estado": "en revisión",
+    "desde": "1991-11-30",
+    "articulos": 53,
+    "capturas": [
+      {
+        "id": "H752527",
+        "inicio": "TITULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-concesiones-electricas-dl-25844": {
+    "titulo": "Ley de Concesiones Eléctricas",
+    "estado": "en revisión",
+    "desde": "1992-12-05",
+    "articulos": 123,
+    "comienzos": [
+      {
+        "desde": "1994-07-01",
+        "unidades": ["57"],
+        "clausula": "Las compensaciones por racionamiento de energía previstas en el artículo 57 de la presente Ley, regirán a partir del 1 de julio de 1994",
+        "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H756722"
+      }
+    ],
+    "capturas": [
+      {
+        "id": "H756722",
+        "inicio": "TITULO I",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno, en Lima, a los seis días del"
+      }
+    ]
+  },
+  "pe-protocolo-tratado-antartico-dl-25950": {
+    "titulo": "Decreto Ley que aprueba el Protocolo al Tratado Antártico sobre Protección del Medio Ambiente",
+    "estado": "en revisión",
+    "desde": "1992-12-14",
+    "articulos": 2,
+    "capturas": [
+      {
+        "id": "H757092",
+        "inicio": "Artículo 1.- Apruébase el Protocolo al Tratado Antártico",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno, en Lima, a los siete días del"
+      }
+    ]
+  },
+  "pe-ley-multas-transito-lima-callao-ley-26191": {
+    "titulo": "Ley sobre los procedimientos por multas de tránsito",
+    "estado": "en revisión",
+    "desde": "1993-06-07",
+    "articulos": 4,
+    "capturas": [
+      {
+        "id": "H758918",
+        "inicio": "Artículo 1.- Los procedimientos administrativos derivados",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-consejo-nacional-ambiente-ley-26410": {
+    "titulo": "Ley del Consejo Nacional del Ambiente",
+    "estado": "en revisión",
+    "desde": "1994-12-23",
+    "articulos": 15,
+    "capturas": [
+      {
+        "id": "H765551",
+        "inicio": "CAPITULO I",
+        "ocurrencia": 1,
+        "fin": "Comuniquese al Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-inversion-privada-tierras-ley-26505": {
+    "titulo": "Ley de la inversión privada en el desarrollo de las actividades económicas en las tierras del territorio nacional y de las comunidades campesinas y nativas",
+    "estado": "en revisión",
+    "desde": "1995-07-19",
+    "articulos": 13,
+    "capturas": [
+      {
+        "id": "H767745",
+        "inicio": "Artículo 1.- La presente Ley establece los principios",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-facultades-indecopi-dleg-807": {
+    "titulo": "Ley sobre Facultades, Normas y Organización del Indecopi",
+    "estado": "en revisión",
+    "desde": "1996-04-19",
+    "articulos": 65,
+    "citados": [
+      "H770734:161", "H770734:164", "H770734:173", "H770734:183", "H770734:189", "H770734:192", "H770734:237",
+      "H770734:249", "H770734:260", "H770734:283", "H770734:289", "H770734:298", "H770734:301", "H770734:304",
+      "H770734:312", "H770734:315", "H770734:321", "H770734:328", "H770734:344", "H770734:350", "H770734:353",
+      "H770734:356", "H770734:359", "H770734:362", "H770734:365", "H770734:371", "H770734:395", "H770734:398",
+      "H770734:409", "H770734:427", "H770734:429", "H770734:434", "H770734:670", "H770734:696", "H770734:702",
+      "H770734:719", "H770734:736", "H770734:745", "H770734:754", "H770734:760", "H770734:766", "H770734:772",
+      "H770734:794", "H770734:843", "H770734:853", "H770734:859", "H770734:870", "H770734:893", "H770734:896",
+      "H770734:902", "H770734:919", "H770734:953"
+    ],
+    "capturas": [
+      {
+        "id": "H770734",
+        "inicio": "TITULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-perfeccionamiento-tratados-ley-26647": {
+    "titulo": "Ley que regula el perfeccionamiento nacional de los tratados",
+    "estado": "en revisión",
+    "desde": "1996-06-29",
+    "articulos": 7,
+    "capturas": [
+      {
+        "id": "H771420",
+        "inicio": "Artículo 1.- La presente Ley establece las normas y regula",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-promocion-sector-agrario-dleg-885": {
+    "titulo": "Ley de Promoción del Sector Agrario",
+    "estado": "en revisión",
+    "desde": "1996-11-11",
+    "articulos": 10,
+    "capturas": [
+      {
+        "id": "H772764",
+        "inicio": "TITULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-osinergmin-ley-26734": {
+    "titulo": "Ley del Organismo Supervisor de la Inversión en Energía y Minería",
+    "estado": "en revisión",
+    "desde": "1997-01-01",
+    "articulos": 18,
+    "capturas": [
+      {
+        "id": "H773320",
+        "inicio": "TITULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-nepotismo-ley-26771": {
+    "titulo": "Ley que prohíbe nombrar y contratar parientes en el sector público",
+    "estado": "en revisión",
+    "desde": "1997-04-16",
+    "articulos": 7,
+    "capturas": [
+      {
+        "id": "H774411",
+        "inicio": "Artículo 1.- Los funcionarios de dirección y/o personal de",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República, para su"
+      }
+    ]
+  },
+  "pe-ley-discriminacion-ofertas-empleo-ley-26772": {
+    "titulo": "Ley contra la discriminación en las ofertas de empleo y el acceso a la formación educativa",
+    "estado": "en revisión",
+    "desde": "1997-04-18",
+    "articulos": 4,
+    "capturas": [
+      {
+        "id": "H774440",
+        "inicio": "Artículo 1.- Las ofertas de empleo y acceso a medios de",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-modernizacion-seguridad-social-salud-ley-26790": {
+    "titulo": "Ley de Modernización de la Seguridad Social en Salud",
+    "estado": "en revisión",
+    "desde": "1997-05-18",
+    "articulos": 19,
+    "capturas": [
+      {
+        "id": "H774770",
+        "inicio": "Artículo 1.- PRINCIPIOS",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-fondo-nacional-ambiente-ley-26793": {
+    "titulo": "Ley de Creación del Fondo Nacional del Ambiente",
+    "estado": "en revisión",
+    "desde": "1997-05-23",
+    "articulos": 8,
+    "capturas": [
+      {
+        "id": "H774829",
+        "inicio": "TITULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-organica-recursos-naturales-ley-26821": {
+    "titulo": "Ley Orgánica para el Aprovechamiento Sostenible de los Recursos Naturales",
+    "estado": "en revisión",
+    "desde": "1997-06-27",
+    "articulos": 30,
+    "capturas": [
+      {
+        "id": "H775246",
+        "inicio": "TITULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-areas-naturales-protegidas-ley-26834": {
+    "titulo": "Ley de Áreas Naturales Protegidas",
+    "estado": "en revisión",
+    "desde": "1997-07-05",
+    "articulos": 31,
+    "capturas": [
+      {
+        "id": "H775354",
+        "inicio": "TITULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-diversidad-biologica-ley-26839": {
+    "titulo": "Ley sobre la Conservación y Aprovechamiento Sostenible de la Diversidad Biológica",
+    "estado": "en revisión",
+    "desde": "1997-07-17",
+    "articulos": 32,
+    "capturas": [
+      {
+        "id": "H775462",
+        "inicio": "TITULO I: DISPOSICIONES GENERALES",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-titulacion-comunidades-campesinas-costa-ley-26845": {
+    "titulo": "Ley de Titulación de las Tierras de las Comunidades Campesinas de la Costa",
+    "estado": "en revisión",
+    "desde": "1997-07-27",
+    "articulos": 23,
+    "capturas": [
+      {
+        "id": "H775573",
+        "inicio": "CAPITULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-elecciones-municipales-ley-26864": {
+    "titulo": "Ley de Elecciones Municipales",
+    "estado": "en revisión",
+    "desde": "1997-10-15",
+    "articulos": 36,
+    "capturas": [
+      {
+        "id": "H776442",
+        "inicio": "TITULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República, para su"
+      }
+    ]
+  },
+  "pe-ley-fondo-mivivienda-ley-26912": {
+    "titulo": "Ley de Promoción del Acceso de la Población a la Propiedad Privada de Vivienda y Fomento del Ahorro",
+    "estado": "en revisión",
+    "desde": "1998-01-17",
+    "articulos": 7,
+    "capturas": [
+      {
+        "id": "H777810",
+        "inicio": "Objeto de la Ley.",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-ositran-ley-26917": {
+    "titulo": "Ley de Supervisión de la Inversión Privada en Infraestructura de Transporte de Uso Público",
+    "estado": "en revisión",
+    "desde": "1998-01-24",
+    "articulos": 25,
+    "capturas": [
+      {
+        "id": "H777915",
+        "inicio": "Capítulo I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-posesion-armas-guerra-dleg-898": {
+    "titulo": "Ley contra la Posesión de Armas de Guerra",
+    "estado": "en revisión",
+    "desde": "1998-05-28",
+    "articulos": 9,
+    "capturas": [
+      {
+        "id": "H779454",
+        "inicio": "Artículo 1.- El presente Decreto Legislativo establece las",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-promocion-inversion-amazonia-ley-27037": {
+    "titulo": "Ley de Promoción de la Inversión en la Amazonía",
+    "estado": "en revisión",
+    "desde": "1999-01-01",
+    "articulos": 21,
+    "capturas": [
+      {
+        "id": "H782566",
+        "inicio": "CAPITULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-essalud-ley-27056": {
+    "titulo": "Ley de Creación del Seguro Social de Salud",
+    "estado": "en revisión",
+    "desde": "1999-01-31",
+    "articulos": 16,
+    "capturas": [
+      {
+        "id": "H783066",
+        "inicio": "CAPlTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-seguro-social-pescadores-artesanales-ley-27177": {
+    "titulo": "Ley que incorpora al Seguro Social de Salud a los pescadores y procesadores pesqueros artesanales independientes",
+    "estado": "en revisión",
+    "desde": "1999-09-26",
+    "articulos": 6,
+    "capturas": [
+      {
+        "id": "H786771",
+        "inicio": "Artículo 1.- Objeto de la ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-cargo-ejecutor-coactivo-ley-27204": {
+    "titulo": "Ley que precisa que el cargo de ejecutor y auxiliar coactivo no es cargo de confianza",
+    "estado": "en revisión",
+    "desde": "1999-11-27",
+    "articulos": 2,
+    "capturas": [
+      {
+        "id": "H787666",
+        "inicio": "Artículo 1.- Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-infraestructura-urbana-basica-ley-27224": {
+    "titulo": "Ley que dispone la culminación y ejecución de proyectos de infraestructura urbana básica",
+    "estado": "en revisión",
+    "desde": "1999-12-18",
+    "articulos": 2,
+    "capturas": [
+      {
+        "id": "H788069",
+        "inicio": "Artículo 1.- De la culminación y ejecución de proyectos de",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-plantas-medicinales-ley-27300": {
+    "titulo": "Ley de Aprovechamiento Sostenible de las Plantas Medicinales",
+    "estado": "en revisión",
+    "desde": "2000-07-09",
+    "articulos": 13,
+    "capturas": [
+      {
+        "id": "H792669",
+        "inicio": "CAPÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-adjudicacion-lotes-mercados-ley-27304": {
+    "titulo": "Ley de Adjudicación de Lotes de Propiedad del Estado Ocupados por Mercados",
+    "estado": "en revisión",
+    "desde": "2000-07-13",
+    "articulos": 11,
+    "capturas": [
+      {
+        "id": "H792776",
+        "inicio": "Artículo 1.- Del objeto",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-formalizacion-vivienda-estado-ley-27313": {
+    "titulo": "Ley Complementaria de la Formalización de la Propiedad en Programas de Vivienda del Estado",
+    "estado": "en revisión",
+    "desde": "2000-07-21",
+    "articulos": 11,
+    "capturas": [
+      {
+        "id": "H793060",
+        "inicio": "Artículo 1.- Del objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-prescripcion-acciones-laborales-ley-27321": {
+    "titulo": "Ley que establece el plazo de prescripción de las acciones derivadas de la relación laboral",
+    "estado": "en revisión",
+    "desde": "2000-07-23",
+    "articulos": 0,
+    "capturas": [
+      {
+        "id": "H793136",
+        "inicio": "Artículo Único.- Del objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-supervision-afp-ley-27328": {
+    "titulo": "Ley que incorpora a las AFP bajo el control de la Superintendencia de Banca y Seguros",
+    "estado": "en revisión",
+    "desde": "2000-07-25",
+    "articulos": 7,
+    "capturas": [
+      {
+        "id": "H793213",
+        "inicio": "Artículo 1.- Incorporación de las AFP",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-marco-organismos-reguladores-ley-27332": {
+    "titulo": "Ley Marco de los Organismos Reguladores de la Inversión Privada en los Servicios Públicos",
+    "estado": "en revisión",
+    "desde": "2000-07-30",
+    "articulos": 12,
+    "capturas": [
+      {
+        "id": "H793421",
+        "inicio": "Artículo 1.- Ámbito de aplicación y denominación",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-convenios-estabilidad-juridica-ley-27342": {
+    "titulo": "Ley que regula los Convenios de Estabilidad Jurídica",
+    "estado": "en revisión",
+    "desde": "2000-09-07",
+    "articulos": 5,
+    "capturas": [
+      {
+        "id": "H794724",
+        "inicio": "Artículo 1.- Convenios de Estabilidad Jurídica",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-fraccionamiento-tributario-ley-27344": {
+    "titulo": "Ley del Régimen Especial de Fraccionamiento Tributario",
+    "estado": "en revisión",
+    "desde": "2000-09-08",
+    "articulos": 11,
+    "capturas": [
+      {
+        "id": "H794774",
+        "inicio": "Artículo 1.- Definiciones",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-medidas-limitativas-derechos-ley-27379": {
+    "titulo": "Ley de procedimiento para adoptar medidas excepcionales de limitación de derechos en investigaciones preliminares",
+    "estado": "en revisión",
+    "desde": "2000-12-22",
+    "articulos": 8,
+    "capturas": [
+      {
+        "id": "H798953",
+        "inicio": "Artículo 1.- Ámbito de aplicación",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-permiso-lactancia-ley-27403": {
+    "titulo": "Ley que precisa los alcances del permiso por lactancia materna",
+    "estado": "en revisión",
+    "desde": "2001-01-21",
+    "articulos": 0,
+    "capturas": [
+      {
+        "id": "H800804",
+        "inicio": "Artículo Único.- Objeto de la ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-atencion-preferente-ley-27408": {
+    "titulo": "Ley que establece la atención preferente en los lugares de atención al público",
+    "estado": "en revisión",
+    "desde": "2001-01-25",
+    "articulos": 6,
+    "capturas": [
+      {
+        "id": "H801015",
+        "inicio": "Artículo Único.- Objeto de la ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-licencia-adopcion-ley-27409": {
+    "titulo": "Ley que otorga licencia laboral por adopción",
+    "estado": "en revisión",
+    "desde": "2001-01-26",
+    "articulos": 7,
+    "capturas": [
+      {
+        "id": "H801102",
+        "inicio": "Artículo 1.- Objeto de la ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-exoneracion-medicamentos-oncologicos-ley-27450": {
+    "titulo": "Ley que exonera de impuestos a los medicamentos oncológicos y para el VIH/SIDA",
+    "estado": "en revisión",
+    "desde": "2001-05-20",
+    "articulos": 4,
+    "citados": ["H807434:44", "H807434:60"],
+    "capturas": [
+      {
+        "id": "H807434",
+        "inicio": "Artículo 1.- Modificación del Texto Único Ordenado del",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-canon-ley-27506": {
+    "titulo": "Ley de Canon",
+    "estado": "en revisión",
+    "desde": "2001-07-11",
+    "articulos": 16,
+    "capturas": [
+      {
+        "id": "H810022",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-plazo-pensiones-jubilacion-ley-27561": {
+    "titulo": "Ley que precisa la aplicación del Decreto Ley 19990 para otorgar pensiones de jubilación",
+    "estado": "en revisión",
+    "desde": "2001-11-26",
+    "articulos": 5,
+    "capturas": [
+      {
+        "id": "H817125",
+        "inicio": "Artículo 1.- Plazo para expedición de pensión de jubilación",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-reestructuracion-sistema-nacional-pensiones-ley-27617": {
+    "titulo": "Ley que dispone la reestructuración del Sistema Nacional de Pensiones",
+    "estado": "en revisión",
+    "desde": "2002-01-02",
+    "articulos": 14,
+    "aviso": "Los artículos 7 y 8 se aplican una vez efectuada la reestructuración del Sistema Nacional de Pensiones (artículo 14). El archivo no tiene el acto que la dio por efectuada y los muestra desde el inicio de la ley.",
+    "citados": [
+      "H818886:122", "H818886:127", "H818886:144", "H818886:158", "H818886:166", "H818886:174", "H818886:200"
+    ],
+    "capturas": [
+      {
+        "id": "H818886",
+        "inicio": "SISTEMA NACIONAL DE PENSIONES - DECRETO LEY Nº 19990",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-devolucion-igv-exploracion-minera-ley-27623": {
+    "titulo": "Ley que dispone la devolución del IGV a los titulares de la actividad minera durante la exploración",
+    "estado": "en revisión",
+    "desde": "2002-01-09",
+    "articulos": 4,
+    "capturas": [
+      {
+        "id": "H819155",
+        "inicio": "Artículo 1.- Objeto de la ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-hogares-refugio-menores-ley-27637": {
+    "titulo": "Ley que crea Hogares de Refugio Temporales para Menores Víctimas de Violación Sexual",
+    "estado": "en revisión",
+    "desde": "2002-01-17",
+    "articulos": 4,
+    "capturas": [
+      {
+        "id": "H819681",
+        "inicio": "Artículo 1.- Creación de hogares refugio",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-pequena-mineria-mineria-artesanal-ley-27651": {
+    "titulo": "Ley de Formalización y Promoción de la Pequeña Minería y la Minería Artesanal",
+    "estado": "en revisión",
+    "desde": "2002-01-25",
+    "articulos": 21,
+    "citados": ["H820249:98", "H820249:122", "H820249:198"],
+    "capturas": [
+      {
+        "id": "H820249",
+        "inicio": "Artículo 1.- Objeto de la ley",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-pension-minima-ley-27655": {
+    "titulo": "Ley que precisa el monto de la pensión mínima en el régimen del Decreto Ley 19990",
+    "estado": "en revisión",
+    "desde": "2002-01-30",
+    "articulos": 0,
+    "capturas": [
+      {
+        "id": "H820512",
+        "inicio": "Artículo Único.- Objeto de la ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor residente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-marco-modernizacion-estado-ley-27658": {
+    "titulo": "Ley Marco de Modernización de la Gestión del Estado",
+    "estado": "en revisión",
+    "desde": "2002-01-31",
+    "articulos": 16,
+    "capturas": [
+      {
+        "id": "H820537",
+        "inicio": "CAPÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-seguro-salud-wawa-wasi-ley-27660": {
+    "titulo": "Ley que declara prioritario el seguro integral de salud para las organizaciones de base y Wawa Wasi",
+    "estado": "en revisión",
+    "desde": "2002-02-08",
+    "articulos": 3,
+    "capturas": [
+      {
+        "id": "H820950",
+        "inicio": "Artículo 1.- Prioridad en el Seguro Integral de Seguro",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-sinceramiento-deudas-tributarias-ley-27681": {
+    "titulo": "Ley de Reactivación a través del Sinceramiento de las Deudas Tributarias",
+    "estado": "en revisión",
+    "desde": "2002-03-09",
+    "articulos": 17,
+    "capturas": [
+      {
+        "id": "H822475",
+        "inicio": "Artículo 1.- Definiciones",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-elecciones-regionales-ley-27683": {
+    "titulo": "Ley de Elecciones Regionales",
+    "estado": "en revisión",
+    "desde": "2002-03-16",
+    "articulos": 16,
+    "capturas": [
+      {
+        "id": "H822792",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-bases-descentralizacion-ley-27783": {
+    "titulo": "Ley de Bases de la Descentralización",
+    "estado": "en revisión",
+    "desde": "2002-07-21",
+    "articulos": 53,
+    "capturas": [
+      {
+        "id": "H829246",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-codigo-etica-funcion-publica-ley-27815": {
+    "titulo": "Ley del Código de Ética de la Función Pública",
+    "estado": "en revisión",
+    "desde": "2002-08-14",
+    "articulos": 13,
+    "capturas": [
+      {
+        "id": "H830514",
+        "inicio": "CAPÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-transparencia-tarifas-ley-27838": {
+    "titulo": "Ley de Transparencia y Simplificación de los Procedimientos Regulatorios de Tarifas",
+    "estado": "en revisión",
+    "desde": "2002-10-05",
+    "articulos": 9,
+    "capturas": [
+      {
+        "id": "H833427",
+        "inicio": "Artículo 1.- Ámbito de aplicación",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-asilo-ley-27840": {
+    "titulo": "Ley de Asilo",
+    "estado": "en revisión",
+    "desde": "2002-10-13",
+    "articulos": 28,
+    "capturas": [
+      {
+        "id": "H833768",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-refugiado-ley-27891": {
+    "titulo": "Ley del Refugiado",
+    "estado": "en revisión",
+    "desde": "2002-12-23",
+    "articulos": 36,
+    "capturas": [
+      {
+        "id": "H837826",
+        "inicio": "CAPÍTULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-intervencion-policia-investigacion-preliminar-ley-27934": {
+    "titulo": "Ley que regula la Intervención de la Policía y el Ministerio Público en la Investigación Preliminar del Delito",
+    "estado": "en revisión",
+    "desde": "2003-02-13",
+    "articulos": 4,
+    "capturas": [
+      {
+        "id": "H840652",
+        "inicio": "Artículo 1.- Actuación de la Policía en la investigación",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-general-educacion-ley-28044": {
+    "titulo": "Ley General de Educación",
+    "estado": "en revisión",
+    "desde": "2003-07-30",
+    "articulos": 92,
+    "capturas": [
+      {
+        "id": "H848903",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-biocombustibles-ley-28054": {
+    "titulo": "Ley de Promoción del Mercado de Biocombustibles",
+    "estado": "en revisión",
+    "desde": "2003-08-09",
+    "articulos": 5,
+    "capturas": [
+      {
+        "id": "H849392",
+        "inicio": "Artículo 1.- Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-marco-presupuesto-participativo-ley-28056": {
+    "titulo": "Ley Marco del Presupuesto Participativo",
+    "estado": "en revisión",
+    "desde": "2003-08-09",
+    "articulos": 12,
+    "capturas": [
+      {
+        "id": "H849394",
+        "inicio": "CAPÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-cierre-minas-ley-28090": {
+    "titulo": "Ley que regula el Cierre de Minas",
+    "estado": "en revisión",
+    "desde": "2003-10-15",
+    "articulos": 18,
+    "capturas": [
+      {
+        "id": "H852501",
+        "inicio": "Artículo 1.- Objeto",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-reservas-marginales-hidrocarburos-ley-28109": {
+    "titulo": "Ley para la Promoción de la Inversión en la Explotación de Recursos y Reservas Marginales de Hidrocarburos",
+    "estado": "en revisión",
+    "desde": "2003-11-24",
+    "articulos": 3,
+    "capturas": [
+      {
+        "id": "H854772",
+        "inicio": "Artículo 1.- Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-marco-gestion-ambiental-ley-28245": {
+    "titulo": "Ley Marco del Sistema Nacional de Gestión Ambiental",
+    "estado": "en revisión",
+    "desde": "2004-06-09",
+    "articulos": 37,
+    "capturas": [
+      {
+        "id": "H867664",
+        "inicio": "TÍTULO PRELIMINAR",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-pasivos-ambientales-mineria-ley-28271": {
+    "titulo": "Ley que regula los Pasivos Ambientales de la Actividad Minera",
+    "estado": "en revisión",
+    "desde": "2004-07-07",
+    "articulos": 13,
+    "capturas": [
+      {
+        "id": "H869541",
+        "inicio": "Artículo 1.- Objetivo",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-integracion-conformacion-regiones-ley-28274": {
+    "titulo": "Ley de Incentivos para la Integración y Conformación de Regiones",
+    "estado": "en revisión",
+    "desde": "2004-07-10",
+    "articulos": 29,
+    "capturas": [
+      {
+        "id": "H869784",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-marco-desarrollo-economico-rural-ley-28298": {
+    "titulo": "Ley Marco para el Desarrollo Económico del Sector Rural",
+    "estado": "en revisión",
+    "desde": "2004-07-23",
+    "articulos": 34,
+    "capturas": [
+      {
+        "id": "H870719",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-simplifica-proceso-alimentos-ley-28439": {
+    "titulo": "Ley que simplifica las Reglas del Proceso de Alimentos",
+    "estado": "en revisión",
+    "desde": "2004-12-29",
+    "articulos": 5,
+    "citados": [
+      "H881779:43", "H881779:56", "H881779:70", "H881779:84", "H881779:107", "H881779:121", "H881779:126",
+      "H881779:148", "H881779:167"
+    ],
+    "capturas": [
+      {
+        "id": "H881779",
+        "inicio": "Artículo 1.- Incorpora artículo 566-A al Código Procesal",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-conciliacion-fiscal-familia-ley-28494": {
+    "titulo": "Ley de Conciliación Fiscal en Asuntos de Derecho de Familia",
+    "estado": "en revisión",
+    "desde": "2005-05-14",
+    "articulos": 4,
+    "citados": ["H890165:39", "H890165:62", "H890165:77"],
+    "capturas": [
+      {
+        "id": "H890165",
+        "inicio": "Artículo 1.- Modifica el artículo 96-A de la Ley Orgánica",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-abandono-tierras-comunidades-costa-ley-28685": {
+    "titulo": "Ley que regula la declaración del abandono legal de las tierras de las comunidades campesinas de la costa",
+    "estado": "en revisión",
+    "desde": "2006-03-15",
+    "articulos": 5,
+    "citados": ["H912443:56", "H912443:64", "H912443:75"],
+    "capturas": [
+      {
+        "id": "H912443",
+        "inicio": "Artículo 1.- Modifica la Novena Disposición Complementaria,",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-formalizacion-propiedad-informal-ley-28687": {
+    "titulo": "Ley de Desarrollo y Complementaria de Formalización de la Propiedad Informal, Acceso al Suelo y Dotación de Servicios Básicos",
+    "estado": "en revisión",
+    "desde": "2006-03-18",
+    "articulos": 27,
+    "capturas": [
+      {
+        "id": "H912680",
+        "inicio": "Artículo 1.- Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-reintegro-igv-obras-publicas-ley-28754": {
+    "titulo": "Ley que elimina sobrecostos en la provisión de obras públicas de infraestructura y de servicios públicos",
+    "estado": "en revisión",
+    "desde": "2006-06-07",
+    "articulos": 6,
+    "capturas": [
+      {
+        "id": "H918626",
+        "inicio": "Artículo 1.- Del reintegro tributario del Impuesto General",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-repatriacion-objetos-arqueologicos-ley-28778": {
+    "titulo": "Ley de Repatriación de Objetos Arqueológicos",
+    "estado": "en revisión",
+    "desde": "2006-07-14",
+    "articulos": 3,
+    "capturas": [
+      {
+        "id": "H921099",
+        "inicio": "Artículo 1.- Declaratoria de interés nacional",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-libre-desafiliacion-ley-28991": {
+    "titulo": "Ley de Libre Desafiliación Informada, Pensiones Mínima y Complementarias, y Régimen Especial de Jubilación Anticipada",
+    "estado": "en revisión",
+    "desde": "2007-03-28",
+    "articulos": 20,
+    "capturas": [
+      {
+        "id": "H940137",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-fusion-municipios-ley-29021": {
+    "titulo": "Ley de Promoción para la Fusión de Municipios Distritales",
+    "estado": "en revisión",
+    "desde": "2007-05-21",
+    "articulos": 5,
+    "capturas": [
+      {
+        "id": "H943090",
+        "inicio": "Artículo 1.- Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-mancomunidad-municipal-ley-29029": {
+    "titulo": "Ley de la Mancomunidad Municipal",
+    "estado": "en revisión",
+    "desde": "2007-09-01",
+    "articulos": 11,
+    "capturas": [
+      {
+        "id": "H943547",
+        "inicio": "CAPÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-nueva-partida-reconocimiento-ley-29032": {
+    "titulo": "Ley que ordena expedir una nueva partida de nacimiento tras el reconocimiento de paternidad o maternidad",
+    "estado": "en revisión",
+    "desde": "2007-06-06",
+    "articulos": 6,
+    "citados": ["H943939:60", "H943939:73"],
+    "capturas": [
+      {
+        "id": "H943939",
+        "inicio": "Artículo 1.- Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-bono-buen-pagador-ley-29033": {
+    "titulo": "Ley de Creación del Bono del Buen Pagador",
+    "estado": "en revisión",
+    "desde": "2007-06-08",
+    "articulos": 9,
+    "capturas": [
+      {
+        "id": "H944057",
+        "inicio": "Artículo 1.- Creación",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-bono-formalizacion-inmobiliaria-ley-29071": {
+    "titulo": "Ley de Creación del Bono de Formalización Inmobiliaria",
+    "estado": "en revisión",
+    "desde": "2007-07-23",
+    "articulos": 8,
+    "capturas": [
+      {
+        "id": "H946703",
+        "inicio": "Artículo 1.- Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-cogestion-salud-ley-29124": {
+    "titulo": "Ley que establece la Cogestión y Participación Ciudadana para el Primer Nivel de Atención en Salud",
+    "estado": "en revisión",
+    "desde": "2007-10-31",
+    "articulos": 19,
+    "capturas": [
+      {
+        "id": "H952815",
+        "inicio": "Artículo 1.- Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-facturacion-servicios-uso-comun-ley-29128": {
+    "titulo": "Ley que establece la facturación y forma de pago de los servicios de energía y saneamiento en inmuebles de uso común",
+    "estado": "en revisión",
+    "desde": "2007-11-09",
+    "articulos": 6,
+    "capturas": [
+      {
+        "id": "H953283",
+        "inicio": "Artículo 1.- Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-pasivos-ambientales-hidrocarburos-ley-29134": {
+    "titulo": "Ley que regula los Pasivos Ambientales del Subsector Hidrocarburos",
+    "estado": "en revisión",
+    "desde": "2007-11-18",
+    "articulos": 10,
+    "capturas": [
+      {
+        "id": "H953916",
+        "inicio": "Artículo 1.- Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-recaudacion-essalud-onp-ley-29135": {
+    "titulo": "Ley que establece el porcentaje que EsSalud y la ONP pagan a la SUNAT",
+    "estado": "en revisión",
+    "desde": "2008-01-01",
+    "articulos": 7,
+    "comienzos": [
+      {
+        "desde": "2007-11-19",
+        "unidades": ["finales-segunda", "finales-tercera", "finales-articulo-2"],
+        "clausula": "con excepción de la Segunda y Tercera Disposiciones Finales, que entran en vigencia al día siguiente de la publicación de la norma",
+        "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H953971"
+      }
+    ],
+    "capturas": [
+      {
+        "id": "H953971",
+        "inicio": "Artículo 1.- Facultades de EsSalud",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-industria-petroquimica-ley-29163": {
+    "titulo": "Ley de Promoción para el Desarrollo de la Industria Petroquímica",
+    "estado": "en revisión",
+    "desde": "2007-12-21",
+    "articulos": 12,
+    "capturas": [
+      {
+        "id": "H955923",
+        "inicio": "Artículo 1.- Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-licencias-establecimientos-hospedaje-ley-29167": {
+    "titulo": "Ley del Procedimiento Especial y Transitorio para las Licencias de Establecimientos de Hospedaje",
+    "estado": "en revisión",
+    "desde": "2007-12-21",
+    "articulos": 8,
+    "capturas": [
+      {
+        "id": "H955927",
+        "inicio": "Artículo 1.- Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-ministerio-ambiente-dleg-1013": {
+    "titulo": "Ley de Creación, Organización y Funciones del Ministerio del Ambiente",
+    "estado": "en revisión",
+    "desde": "2008-05-15",
+    "articulos": 19,
+    "capturas": [
+      {
+        "id": "H964945",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-organizacion-indecopi-dleg-1033": {
+    "titulo": "Ley de Organización y Funciones del Indecopi",
+    "estado": "en revisión",
+    "desde": "2008-08-24",
+    "articulos": 54,
+    "comienzos": [
+      {
+        "desde": "2008-06-26",
+        "unidades": ["complementarias-primera", "transitorias-segunda", "transitorias-tercera"],
+        "clausula": "salvo lo dispuesto en su Primera Disposición Complementaria y en su Segunda y Tercera Disposiciones Transitorias que regirán a partir del día siguiente de su publicación",
+        "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H967426"
+      }
+    ],
+    "capturas": [
+      {
+        "id": "H967426",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-notariado-dleg-1049": {
+    "titulo": "Decreto Legislativo del Notariado",
+    "estado": "en revisión",
+    "desde": "2008-06-27",
+    "articulos": 156,
+    "aviso": "El inciso b) del artículo 21 nunca llegó a regir. Debía hacerlo desde el 1 de enero de 2014 (Novena Disposición Complementaria) y el Tribunal Constitucional lo declaró inconstitucional en 2010.",
+    "capturas": [
+      {
+        "id": "H967542",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO"
+      }
+    ]
+  },
+  "pe-depreciacion-energias-renovables-dleg-1058": {
+    "titulo": "Decreto Legislativo que promueve la inversión en la generación eléctrica con recursos hídricos y otros recursos renovables",
+    "estado": "en revisión",
+    "desde": "2008-06-29",
+    "articulos": 2,
+    "capturas": [
+      {
+        "id": "H967700",
+        "inicio": "Artículo 1. Objeto",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno, en Lima, a los veintisiete"
+      }
+    ]
+  },
+  "pe-ley-general-sanidad-agraria-dleg-1059": {
+    "titulo": "Ley General de Sanidad Agraria",
+    "estado": "en revisión",
+    "desde": "2008-06-29",
+    "articulos": 19,
+    "capturas": [
+      {
+        "id": "H967701",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-patrimonio-areas-naturales-protegidas-dleg-1079": {
+    "titulo": "Decreto Legislativo que establece medidas que garantizan el patrimonio de las áreas naturales protegidas",
+    "estado": "en revisión",
+    "desde": "2008-06-29",
+    "articulos": 7,
+    "capturas": [
+      {
+        "id": "H967721",
+        "inicio": "Artículo 1.- Aplicación en el marco de la Ley Nº 26834",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-osinfor-dleg-1085": {
+    "titulo": "Ley que crea el Organismo de Supervisión de los Recursos Forestales y de Fauna Silvestre",
+    "estado": "en revisión",
+    "desde": "2008-06-29",
+    "articulos": 15,
+    "capturas": [
+      {
+        "id": "H967727",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-competencia-cooperativas-ley-29271": {
+    "titulo": "Ley que asigna al Ministerio de la Producción la competencia en materia de cooperativas",
+    "estado": "en revisión",
+    "desde": "2008-10-23",
+    "articulos": 6,
+    "capturas": [
+      {
+        "id": "H974632",
+        "inicio": "Artículo 1.- Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-reposicion-partidas-ley-29312": {
+    "titulo": "Ley que regula el procedimiento de reposición de partidas destruidas o desaparecidas",
+    "estado": "en revisión",
+    "desde": "2009-01-08",
+    "articulos": 11,
+    "capturas": [
+      {
+        "id": "H978788",
+        "inicio": "Capítulo I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-fiscalizacion-ambiental-ley-29325": {
+    "titulo": "Ley del Sistema Nacional de Evaluación y Fiscalización Ambiental",
+    "estado": "en revisión",
+    "desde": "2009-03-06",
+    "articulos": 28,
+    "capturas": [
+      {
+        "id": "H982536",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-defensa-publica-ley-29360": {
+    "titulo": "Ley del Servicio de Defensa Pública",
+    "estado": "en revisión",
+    "desde": "2010-01-01",
+    "articulos": 17,
+    "comienzos": [
+      {
+        "desde": "2009-05-15",
+        "unidades": ["complementarias-primera", "finales-primera"],
+        "clausula": "salvo lo dispuesto por la primera disposición complementaria y la presente disposición final, las cuales entran en vigencia al día siguiente de su publicación",
+        "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H986473"
+      }
+    ],
+    "capturas": [
+      {
+        "id": "H986473",
+        "inicio": "Capítulo I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-fiscalizacion-ambiental-mineria-ilegal-dleg-1101": {
+    "titulo": "Decreto Legislativo que fortalece la fiscalización ambiental contra la minería ilegal",
+    "estado": "en revisión",
+    "desde": "2012-03-01",
+    "articulos": 10,
+    "capturas": [
+      {
+        "id": "H1050202",
+        "inicio": "Artículo 1.- Objeto",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno, en Lima, a los veintiocho días"
+      }
+    ]
+  },
+  "pe-ley-pago-reconexion-servicios-publicos-ley-29875": {
+    "titulo": "Ley que facilita el pago y la reconexión de los servicios públicos",
+    "estado": "en revisión",
+    "desde": "2012-08-02",
+    "articulos": 4,
+    "capturas": [
+      {
+        "id": "H1056583",
+        "inicio": "Artículo 1. Facilidades de pago",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente Constitucional de la"
+      }
+    ]
+  },
+  "pe-sistema-defensa-nacional-dleg-1129": {
+    "titulo": "Decreto Legislativo que regula el Sistema de Defensa Nacional",
+    "estado": "en revisión",
+    "desde": "2012-12-08",
+    "articulos": 17,
+    "capturas": [
+      {
+        "id": "H1068698",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Dado en la Casa de Gobierno, en Lima, a los seis días del"
+      }
+    ]
+  },
+  "pe-ley-ministerio-defensa-dleg-1134": {
+    "titulo": "Ley de Organización y Funciones del Ministerio de Defensa",
+    "estado": "en revisión",
+    "desde": "2012-12-11",
+    "articulos": 24,
+    "capturas": [
+      {
+        "id": "H1068934",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-comando-conjunto-fuerzas-armadas-dleg-1136": {
+    "titulo": "Decreto Legislativo del Comando Conjunto de las Fuerzas Armadas",
+    "estado": "en revisión",
+    "desde": "2012-12-11",
+    "articulos": 14,
+    "capturas": [
+      {
+        "id": "H1068936",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-autoridad-maritima-nacional-dleg-1147": {
+    "titulo": "Decreto Legislativo que regula el fortalecimiento de las Fuerzas Armadas en las competencias de la Autoridad Marítima Nacional",
+    "estado": "en revisión",
+    "desde": "2012-12-12",
+    "articulos": 19,
+    "capturas": [
+      {
+        "id": "H1068980",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-refineria-talara-ley-30130": {
+    "titulo": "Ley que declara de interés nacional la modernización de la Refinería de Talara",
+    "estado": "en revisión",
+    "desde": "2013-12-19",
+    "articulos": 6,
+    "capturas": [
+      {
+        "id": "H1092141",
+        "inicio": "Artículo 1. Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente Constitucional de la"
+      }
+    ]
+  },
+  "pe-ley-declaracion-jurada-ingresos-bienes-ley-30161": {
+    "titulo": "Ley que regula la presentación de la declaración jurada de ingresos, bienes y rentas",
+    "estado": "en revisión",
+    "desde": "2014-01-29",
+    "articulos": 11,
+    "capturas": [
+      {
+        "id": "H1094812",
+        "inicio": "Artículo 1. Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente Constitucional de la"
+      }
+    ]
+  },
+  "pe-cuerpo-bomberos-voluntarios-dleg-1260": {
+    "titulo": "Decreto Legislativo que fortalece el Cuerpo General de Bomberos Voluntarios del Perú",
+    "estado": "en revisión",
+    "desde": "2016-12-09",
+    "articulos": 30,
+    "comienzos": [
+      {
+        "desde": "2017-09-18",
+        "unidades": ["22", "23", "24", "25", "26", "27", "28", "29", "30"],
+        "clausula": "con excepción de lo previsto en el Título III de la presente norma, que entrará en vigencia a la aprobación del Reglamento de Organización y Funciones correspondiente",
+        "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1169392",
+        "criterio": "El Decreto Supremo 025-2017-IN, que aprueba el reglamento, se publicó el 17 de septiembre de 2017 y rige desde el día siguiente."
+      }
+    ],
+    "capturas": [
+      {
+        "id": "H1169392",
+        "inicio": "TITULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-medidas-simplificacion-administrativa-dleg-1310": {
+    "titulo": "Decreto Legislativo que aprueba medidas adicionales de simplificación administrativa",
+    "estado": "en revisión",
+    "desde": "2016-12-31",
+    "articulos": 10,
+    "aviso": "El artículo 9 rige desde el primer día hábil del mes siguiente al decreto supremo que lo reglamenta (Primera Disposición Complementaria Final). El archivo no tiene ese decreto y muestra el artículo desde el inicio de la norma.",
+    "capturas": [
+      {
+        "id": "H1171036",
+        "inicio": "Artículo 1.- Objeto",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-ministerio-energia-minas-ley-30705": {
+    "titulo": "Ley de Organización y Funciones del Ministerio de Energía y Minas",
+    "estado": "en revisión",
+    "desde": "2017-12-22",
+    "articulos": 17,
+    "capturas": [
+      {
+        "id": "H1196425",
+        "inicio": "CAPÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-enfoque-derechos-desastres-ley-30787": {
+    "titulo": "Ley que incorpora el enfoque de derechos en favor de las personas afectadas o damnificadas por desastres",
+    "estado": "en revisión",
+    "desde": "2018-06-10",
+    "articulos": 7,
+    "capturas": [
+      {
+        "id": "H1208972",
+        "inicio": "Artículo 1. Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-ingreso-menores-hospedajes-ley-30802": {
+    "titulo": "Ley que establece condiciones para el ingreso de niñas, niños y adolescentes a establecimientos de hospedaje",
+    "estado": "en revisión",
+    "desde": "2018-06-28",
+    "articulos": 7,
+    "capturas": [
+      {
+        "id": "H1210231",
+        "inicio": "Artículo 1. Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-proteccion-integral-ninos-adolescentes-dleg-1377": {
+    "titulo": "Decreto Legislativo que fortalece la protección integral de niñas, niños y adolescentes",
+    "estado": "en revisión",
+    "desde": "2018-08-25",
+    "articulos": 8,
+    "citados": [
+      "H1214566:65", "H1214566:99", "H1214566:104", "H1214566:109", "H1214566:117", "H1214566:129", "H1214566:144",
+      "H1214566:157", "H1214566:177", "H1214566:182", "H1214566:194", "H1214566:211", "H1214566:259", "H1214566:264",
+      "H1214566:274", "H1214566:297", "H1214566:314", "H1214566:334"
+    ],
+    "capturas": [
+      {
+        "id": "H1214566",
+        "inicio": "Artículo 1.- Objeto",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-saneamiento-predios-rurales-ley-31145": {
+    "titulo": "Ley de Saneamiento Físico-Legal y Formalización de Predios Rurales a cargo de los Gobiernos Regionales",
+    "estado": "en revisión",
+    "desde": "2021-03-28",
+    "articulos": 11,
+    "capturas": [
+      {
+        "id": "H1279394",
+        "inicio": "Artículo 1 . Objeto de la Ley",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-justicia-itinerante-ley-31968": {
+    "titulo": "Ley de la Justicia Itinerante para las Personas en Condición de Vulnerabilidad",
+    "estado": "en revisión",
+    "desde": "2023-12-30",
+    "articulos": 12,
+    "capturas": [
+      {
+        "id": "H1365970",
+        "inicio": "TÍTULO PRELIMINAR",
+        "ocurrencia": 1,
+        "fin": "Comuníquese a la señora Presidenta de la República para su"
+      }
+    ]
+  },
+  "pe-ley-control-tabaco-ley-32159": {
+    "titulo": "Ley del Control del Consumo de Productos de Tabaco, Nicotina o Sucedáneos de Ambos",
+    "estado": "en revisión",
+    "desde": "2024-11-13",
+    "articulos": 17,
+    "capturas": [
+      {
+        "id": "H1388988",
+        "inicio": "TÍTULO PRELIMINAR",
+        "ocurrencia": 1,
+        "fin": "Comuníquese a la señora Presidenta de la República para su"
+      }
+    ]
+  },
+  "pe-ley-bolsa-productos-ley-26361": {
+    "titulo": "Ley sobre Bolsa de Productos",
+    "estado": "en revisión",
+    "desde": "1995-06-24",
+    "articulos": 24,
+    "capturas": [
+      {
+        "id": "H764666",
+        "inicio": "Capítulo I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-delitos-aduaneros-ley-28008": {
+    "titulo": "Ley de los Delitos Aduaneros",
+    "estado": "en revisión",
+    "desde": "2003-08-28",
+    "articulos": 50,
+    "comienzos": [
+      {
+        "desde": "2003-06-20",
+        "unidades": ["finales-primera"],
+        "clausula": "La presente Ley, a excepción de la Primera Disposición Final que ordena la reglamentación, entrará en vigencia a partir del día siguiente de la publicación de su Reglamento",
+        "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H846919"
+      }
+    ],
+    "capturas": [
+      {
+        "id": "H846919",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-embargo-electronico-sunat-dleg-932": {
+    "titulo": "Decreto Legislativo sobre la comunicación electrónica de los embargos en forma de retención de la SUNAT",
+    "estado": "en revisión",
+    "desde": "2004-09-20",
+    "articulos": 6,
+    "capturas": [
+      {
+        "id": "H852269",
+        "inicio": "Artículo 1.- Definiciones",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-general-bienes-estatales-ley-29151": {
+    "titulo": "Ley General del Sistema Nacional de Bienes Estatales",
+    "estado": "en revisión",
+    "desde": "2008-03-15",
+    "articulos": 26,
+    "capturas": [
+      {
+        "id": "H955609",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-obras-por-impuestos-ley-29230": {
+    "titulo": "Ley que impulsa la inversión pública regional y local con participación del sector privado",
+    "estado": "en revisión",
+    "desde": "2008-12-10",
+    "articulos": 19,
+    "capturas": [
+      {
+        "id": "H965206",
+        "inicio": "Artículo 1.- Objetivo",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-adquisiciones-bolsas-productos-dleg-1063": {
+    "titulo": "Ley de Adquisiciones Estatales a través de las Bolsas de Productos",
+    "estado": "en revisión",
+    "desde": "2008-12-12",
+    "articulos": 14,
+    "capturas": [
+      {
+        "id": "H967705",
+        "inicio": "Artículo 1.- Objeto",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-disposiciones-propiedad-industrial-dleg-1075": {
+    "titulo": "Decreto Legislativo que aprueba Disposiciones Complementarias a la Decisión 486 sobre Propiedad Industrial",
+    "estado": "en revisión",
+    "desde": "2009-02-01",
+    "articulos": 140,
+    "capturas": [
+      {
+        "id": "H967717",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-medidas-frontera-derechos-autor-dleg-1092": {
+    "titulo": "Decreto Legislativo que aprueba medidas en frontera para proteger los derechos de autor y las marcas",
+    "estado": "en revisión",
+    "desde": "2009-02-01",
+    "articulos": 10,
+    "comienzos": [
+      {
+        "desde": "2010-02-01",
+        "unidades": ["9", "10"],
+        "clausula": "con excepción del Título III del presente Decreto Legislativo que entrará en vigencia un año después de la entrada en vigor del mencionado Acuerdo",
+        "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H967814"
+      }
+    ],
+    "capturas": [
+      {
+        "id": "H967814",
+        "inicio": "TITULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-ley-gestion-riesgo-desastres-ley-29664": {
+    "titulo": "Ley que crea el Sistema Nacional de Gestión del Riesgo de Desastres",
+    "estado": "en revisión",
+    "desde": "2011-05-27",
+    "articulos": 25,
+    "capturas": [
+      {
+        "id": "H1025766",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "Comuníquese al señor Presidente de la República para su"
+      }
+    ]
+  },
+  "pe-ley-residuos-solidos-dleg-1278": {
+    "titulo": "Ley de Gestión Integral de Residuos Sólidos",
+    "estado": "en revisión",
+    "desde": "2017-12-22",
+    "articulos": 86,
+    "comienzos": [
+      {
+        "desde": "2016-12-24",
+        "unidades": [
+          "complementarias-finales-quinta", "complementarias-finales-sexta", "complementarias-finales-septima",
+          "complementarias-transitorias-cuarta", "complementarias-modificatorias-primera", "complementarias-modificatorias-segunda"
+        ],
+        "clausula": "salvo la Quinta, Sexta y Séptima Disposición Complementaria Final, la Cuarta Disposición Complementaria Transitoria, y la Primera y Segunda Disposición Complementaria Modificatoria",
+        "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1170361",
+        "criterio": "La ley exceptúa estas disposiciones sin darles otro día, así que rigen desde el siguiente al de su publicación (Constitución, artículo 109)."
+      }
+    ],
+    "capturas": [
+      {
+        "id": "H1170361",
+        "inicio": "TÍTULO I",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
+  },
+  "pe-fondo-invierte-desarrollo-territorial-dleg-1435": {
+    "titulo": "Decreto Legislativo del Fondo Invierte para el Desarrollo Territorial",
+    "estado": "en revisión",
+    "desde": "2019-01-05",
+    "articulos": 14,
+    "capturas": [
+      {
+        "id": "H1216403",
+        "inicio": "Artículo 1.- Objeto",
+        "ocurrencia": 1,
+        "fin": "POR TANTO:"
+      }
+    ]
   }
 }

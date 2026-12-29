@@ -530,6 +530,13 @@ class CodigosTest(unittest.TestCase):
                 self.assertEqual(resultado.returncode, 0, resultado.stderr)
                 self.assertIn(entrada, resultado.stdout)
 
+    def test_un_tramo_de_articulos_comienza_en_la_fecha_que_fija_la_ley(self):
+        norma = "pe-codigo-penal-militar-policial-dleg-1094"
+        for articulo, desde in [("142", "2010-09-02"), ("143", "2011-01-01"), ("311", "2011-01-01"), ("312", "2010-09-02")]:
+            with self.subTest(articulo=articulo):
+                resultado = consulta("historial", articulo, "--norma", norma)
+                self.assertIn(f"{desde}\t{norma}", resultado.stdout)
+
     def test_la_constitucion_de_1979_da_dieciseis_dias_a_la_ley_sin_clausula(self):
         for norma, articulo, entrada in [
             ("pe-codigo-penal-dl-635", "1", "1991-04-24\tpe-codigo-penal-dl-635"),
