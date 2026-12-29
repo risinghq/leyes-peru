@@ -30,8 +30,8 @@ python -m leyes check
 | 3. Four laws, procedure       | Amending laws with a tally as numbers                    | 256 of 302     | Open   |
 | 3. Four laws, procedure       | Tallies since 2001 with names, or a reason for the lack  | All            | Closed |
 | 4. Bills                      | Parliamentary periods since 1980 with a register         | 11 of 12       | Open   |
-| 5. National inventory         | Laws verified                                            | 126 of 157     | Open   |
-| 5. National inventory         | Laws with dated text                                     | 126 of 157     | Open   |
+| 5. National inventory         | Laws verified                                            | 127 of 157     | Open   |
+| 5. National inventory         | Laws with dated text                                     | 127 of 157     | Open   |
 | 5. First wave, text           | Codes verified                                           | 7 of 7         | Closed |
 | 5. First wave, text           | Provisions without a known date of commencement          | 12 open        | Open   |
 | 5. First wave, procedure      | Other amending laws with a bill and a dated approval     | 97 of 97       | Closed |
@@ -45,7 +45,7 @@ python -m leyes check
 | 5. Third wave, Medio Ambiente | Inventory rows verified                                  | 11 of 11       | Closed |
 | 5. Third wave, Familia        | Inventory rows verified                                  | 6 of 6         | Closed |
 | 5. Third wave, Penal          | Inventory rows verified                                  | 5 of 5         | Closed |
-| 5. Third wave, Tributario     | Inventory rows verified                                  | 4 of 5         | Open   |
+| 5. Third wave, Tributario     | Inventory rows verified                                  | 5 of 5         | Closed |
 | 5. Third wave, Digital        | Inventory rows verified                                  | 5 of 5         | Closed |
 | 5. Third wave, short texts    | Inventory rows verified                                  | 30 of 30       | Closed |
 
@@ -361,9 +361,8 @@ waves, and finish the open annotations of a wave before the next one:
    Público, Elecciones, Jurado Nacional de Elecciones, Municipalidades,
    Gobiernos Regionales, Defensoría del Pueblo and Contraloría, with the rules
    of the Congress and its two chambers.
-3. **The other subjects**, by number of pending rows: Tributario, Digital and
-   the rest. Laboral, Administrativo, Medio Ambiente, Familia and Penal are
-   closed.
+3. **The other subjects**, by number of pending rows. Laboral, Administrativo,
+   Medio Ambiente, Familia, Penal, Tributario and Digital are closed.
 
 Codes come first because many other laws refer to them.
 
@@ -577,9 +576,14 @@ tax crimes and computer crimes.
 
 ### Third wave: Tributario
 
-Four of the 5 rows are verified: municipal taxes, the early recovery of sales
-tax, the fight against tax evasion and the banking law. Payment receipts are
-pending: about 80 resolutions of SUNAT amend their regulation.
+The 5 rows are verified: municipal taxes, the early recovery of sales tax, the
+fight against tax evasion, the banking law and payment receipts, whose
+regulation 85 later acts amend.
+
+- **Payment receipts.** Resolution 255-2015/SUNAT gives no start date for its
+  changes to the regulation. The archive starts them on October 1, 2015, and
+  `criterio` gives the reason. The original publication of 1999 was not found,
+  so its typing errors are recorded without an official source.
 
 - **Banking law.** The archive leaves out the glossary of Law 26702, and the
   text says so.

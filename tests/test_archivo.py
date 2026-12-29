@@ -852,6 +852,43 @@ class CodigosTest(unittest.TestCase):
                 self.assertNotIn(parrafo, antes)
                 self.assertIn(parrafo, despues)
 
+    def test_un_texto_entre_comillas_dentro_de_otro_no_cierra_el_articulo_citado(self):
+        casos = (
+            ("105", "pe-codigo-penal-dl-635", "2007-07-23", "4. Prohibición a la sociedad, fundación, asociación, cooperativa"),
+            ("6", "pe-ley-cas-dl-1057", "2012-04-07", "d) Un tiempo de refrigerio"),
+        )
+        for articulo, norma, fecha, inciso in casos:
+            with self.subTest(norma=norma):
+                resultado = consulta("ver", articulo, "--norma", norma, "--fecha", fecha)
+
+                self.assertEqual(resultado.returncode, 0, resultado.stderr)
+                self.assertIn(inciso, resultado.stdout)
+
+    def test_la_anotacion_dice_de_varias_formas_cuando_empieza_a_regir(self):
+        casos = (("3", "2006-05-01"), ("4", "2004-07-15"), ("4", "2017-10-01"), ("1", "2013-06-01"))
+        for articulo, fecha in casos:
+            with self.subTest(articulo=articulo, fecha=fecha):
+                resultado = consulta("historial", articulo, "--norma", "pe-reglamento-comprobantes-pago-rs-007-99-sunat")
+
+                self.assertRegex(resultado.stdout, rf"(?m)^{fecha}\t")
+
+    def test_un_titulo_y_su_encabezado_se_reemplazan_juntos(self):
+        articulo = ("ver", "5", "--norma", "pe-reglamento-comprobantes-pago-rs-007-99-sunat", "--fecha")
+        antes, despues = (consulta(*articulo, dia).stdout for dia in ("2008-12-31", "2009-01-01"))
+        anterior, nuevo = "deberán ser entregados en la oportunidad", "deberán ser emitidos y otorgados en la oportunidad"
+
+        self.assertIn(anterior, antes)
+        self.assertNotIn(nuevo, antes)
+        self.assertIn(nuevo, despues)
+        self.assertNotIn(anterior, despues)
+
+    def test_un_acapite_derogado_antes_de_regir_no_cierra_el_numeral_que_lo_contiene(self):
+        articulo = ("ver", "20", "--norma", "pe-reglamento-comprobantes-pago-rs-007-99-sunat", "--fecha", "2015-11-02")
+        texto = consulta(*articulo).stdout
+
+        self.assertIn("\n1.4 El traslado de bienes correspondiente a diferentes destinatarios", texto)
+        self.assertNotIn("(iii) La representación impresa de la factura electrónica", texto)
+
     def test_una_exigencia_que_rige_por_territorio_se_avisa(self):
         resultado = consulta("ver", "491", "--norma", "pe-codigo-procesal-civil-dl-768", "--fecha", "2026-12-01")
 

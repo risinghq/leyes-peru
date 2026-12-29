@@ -3221,5 +3221,75 @@
     "publicacion": "2024-09-20",
     "captura": "2026-12-28",
     "sha256": "8072a4394d5ed873d7d7fcdf0d1a7f9062c4bce24aca9850d6c0285774d6b3b5"
+  },
+  "H782999": {
+    "archivo": "fuentes/spij/H782999.txt",
+    "titulo": "Reglamento de Comprobantes de Pago",
+    "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    "url": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H782999",
+    "oficial": true,
+    "publicacion": "1999-01-24",
+    "captura": "2026-12-28",
+    "sha256": "cb797420620034c932a768d864db775d4c61f34a2d2ae23cc4a90f20cf77ed6a"
+  },
+  "congreso-decreto-ley-25632": {
+    "archivo": "fuentes/congreso/decreto-ley-25632.txt",
+    "titulo": "Decreto Ley 25632. Establecen la obligación de emitir comprobantes de pago",
+    "editor": "Congreso de la República, Archivo Digital de la Legislación del Perú",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25632.pdf",
+    "oficial": true,
+    "publicacion": "1992-07-23",
+    "captura": "2026-12-28",
+    "sha256": "a0bafbb4b754d3b2dfcb94ceffbde8bb110ca8f64dbc498246213a36c73845b5"
+  },
+  "congreso-decreto-legislativo-814": {
+    "archivo": "fuentes/congreso/decreto-legislativo-814.txt",
+    "titulo": "Decreto Legislativo 814. Sustituyen diversos artículos de la Ley Marco de Comprobantes de Pago",
+    "editor": "Congreso de la República, Archivo Digital de la Legislación del Perú",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00814.pdf",
+    "oficial": true,
+    "publicacion": "1996-04-20",
+    "captura": "2026-12-28",
+    "sha256": "e706feef140503a6472b5858379fabac00d57cd3b2ab2bb5306bfde0adc1cac7"
+  },
+  "congreso-ley-29566": {
+    "archivo": "fuentes/congreso/ley-29566.txt",
+    "titulo": "Ley 29566. Ley que modifica diversas disposiciones con el objeto de mejorar el clima de inversión y facilitar el cumplimiento de obligaciones tributarias",
+    "editor": "Congreso de la República, Archivo Digital de la Legislación del Perú",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29566.pdf",
+    "oficial": true,
+    "publicacion": "2010-07-28",
+    "captura": "2026-12-28",
+    "sha256": "5734c255724f6ea7e6fae18e08737bc066fe7a06937d46ced6a0d6a0c077fdba"
+  },
+  "congreso-decreto-legislativo-1110": {
+    "archivo": "fuentes/congreso/decreto-legislativo-1110.txt",
+    "titulo": "Decreto Legislativo 1110. Modifica el Texto Único Ordenado del Decreto Legislativo 940, las Leyes 27605 y 28211, y el Decreto Ley 25632",
+    "editor": "Congreso de la República, Archivo Digital de la Legislación del Perú",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01110.pdf",
+    "oficial": true,
+    "publicacion": "2012-06-20",
+    "captura": "2026-12-29",
+    "sha256": "16b1249132ea591e59ded69b36052acc9009a71ba4a1eec80ab7b7f582900716"
+  },
+  "congreso-ley-30264": {
+    "archivo": "fuentes/congreso/ley-30264.txt",
+    "titulo": "Ley 30264. Ley que establece medidas para promover el crecimiento económico",
+    "editor": "Congreso de la República, Archivo Digital de la Legislación del Perú",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30264.pdf",
+    "oficial": true,
+    "publicacion": "2014-11-16",
+    "captura": "2026-12-28",
+    "sha256": "b9a4d4be0fb3b446bb3c955bdc9d52c76a035e1c8260e80f8d027b8e175f515d"
+  },
+  "congreso-decreto-legislativo-1370": {
+    "archivo": "fuentes/congreso/decreto-legislativo-1370.txt",
+    "titulo": "Decreto Legislativo 1370. Modifica la Ley de Firmas y Certificados Digitales y la Ley Marco de Comprobantes de Pago",
+    "editor": "Congreso de la República, Archivo Digital de la Legislación del Perú",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Decretos/Legislativos/2018/01370.pdf",
+    "oficial": true,
+    "publicacion": "2018-08-02",
+    "captura": "2026-12-28",
+    "sha256": "dc806bd41bd68d05586ba6b081d105c3d30b8ccd44331a26ef9c105873c39696"
   }
 }
