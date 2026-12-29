@@ -102,6 +102,9 @@ in the state `por revisar` needs a decision. These are the outcomes:
   `parrafo` or `parrafos`. It ends every live paragraph from the one that starts
   with those words up to the annotation.
 
+  `cerrar` with `parrafo` removes a paragraph that a later act repeals before it
+  starts. The queue then marks the act that added it as `sin efecto`.
+
   An annotation that only mentions a ruling accepts `cerrar`, `suprimir` and
   `sin-efecto`. There, `cerrar` takes a list in `parrafos`. An annotation that
   repeals a whole chapter or title accepts only `sin-efecto`.

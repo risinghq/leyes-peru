@@ -86,6 +86,8 @@ class Cita:
     numero: int
     acto: g.Acto | None
     ambito: str = "unidad"
+    con_comillas: bool = True
+    """Falso mientras la anotación anuncia el texto y sus comillas no se han abierto: la captura imprime antes el título."""
 
 
 @dataclass(frozen=True)
@@ -645,9 +647,19 @@ class Lector:
             self.pendiente(sueltos[0].linea, "texto repetido sin norma que lo incorpore", sueltos[0].texto)
         self.reabierta = False
 
-    def abrir_cita(self, acto, ambito="unidad"):
+    def abrir_cita(self, acto, ambito="unidad", con_comillas=True):
         self.total_citas += 1
-        self.citas.append(Cita(self.total_citas, acto, ambito))
+        self.citas.append(Cita(self.total_citas, acto, ambito, con_comillas))
+
+    def abrir_comillas(self, texto, cierra):
+        """Unas comillas abren las de la cita que las esperaba, o un texto citado dentro de otro.
+
+        Un párrafo que solo empieza con un término entre comillas no cita nada.
+        """
+        if self.citas and not self.citas[-1].con_comillas:
+            self.citas[-1].con_comillas = True
+        elif not self.citas or cierra or len(g.COMILLAS.findall(texto)) % 2:
+            self.abrir_cita(None)
 
     def pendiente(self, linea, motivo, anotacion, estado=POR_REVISAR):
         unidad = self.actual.id if self.actual else "encabezado"
@@ -685,9 +697,8 @@ class Lector:
             cuerpo = self.empezar_sustitucion(cuerpo, abre)
         elif self.actual.clase == "disposicion" and g.NUMERAL_CON_CITA.match(texto):
             self.abrir_cita(None, "numeral-citado")
-        elif abre and (not self.citas or cierra and self.citas[-1].ambito == "bloque"):
-            # Un párrafo con sus propias comillas dentro de un bloque citado no cierra el bloque.
-            self.abrir_cita(None)
+        elif abre:
+            self.abrir_comillas(texto, cierra)
 
         if cuerpo:
             if self.citas and self.citas[-1].ambito == "vigencia-pendiente":
@@ -696,10 +707,14 @@ class Lector:
                 return
             desde, acto = self.origen()
             cita = self.citas[-1].numero if self.citas else 0
-            es_sumilla = bool(self.citas and self.citas[-1].ambito == "epigrafe")
+            ambito = self.citas[-1].ambito if self.citas else None
+            es_sumilla = ambito in {"epigrafe", "epigrafe-y-parrafo"}
             if es_sumilla:
                 cuerpo = cuerpo.removesuffix("-").rstrip(" .")
+            if ambito == "epigrafe":
                 cierra = True
+            elif ambito == "epigrafe-y-parrafo":
+                self.citas[-1].ambito = "parrafo"
             self.actual.parrafos.append(
                 Parrafo(cuerpo, desde, acto, marcas=marcas, cita=cita, linea=numero,
                         es_sumilla=es_sumilla, dentro_de_numeral=dentro_de_numeral, abre_cita=bool(abre))
@@ -734,9 +749,9 @@ class Lector:
             if espera.ambito == "unidad":
                 self.actual.ultimo_total = espera.acto
         if espera.ambito == "bloque":
-            self.abrir_cita(espera.acto, "bloque")
+            self.abrir_cita(espera.acto, "bloque", con_comillas=abre)
             return cuerpo
-        self.abrir_cita(espera.acto, espera.ambito)
+        self.abrir_cita(espera.acto, espera.ambito, con_comillas=abre)
         nivel = g.NIVEL.match(cuerpo.upper()) if self.actual.clase == "nivel" else None
         return g.compactar(cuerpo[nivel.start(3):]) if nivel else cuerpo
 
@@ -858,6 +873,8 @@ class Lector:
             encabezado = self.actual.parrafos[-1]
             if encabezado.linea == self.actual.linea and marca in encabezado.marcas:
                 encabezado.es_sumilla = True
+        if ambito == "epigrafe" and g.EPIGRAFE_Y_PARRAFO.match(texto):
+            ambito = "epigrafe-y-parrafo"
         if g.ARTICULO_COMPLETO.search(texto):
             ambito = "unidad"
         elif g.NUMERAL_COMPLETO.search(texto):
@@ -976,11 +993,13 @@ class Lector:
         if resolucion["accion"] not in {"cerrar", "sustituir"}:
             raise ValueError(f"acción de revisión desconocida: {resolucion['accion']}")
 
+        if resolucion["accion"] == "cerrar" and "parrafo" in resolucion:
+            self.cerrar_o_retirar([self.parrafo_vigente(resolucion, resolucion["parrafo"])], espera)
+            return
         if "desde" in resolucion:
             ultimo = self.cerrar_tramo(resolucion, espera.acto)
         else:
-            prefijos = resolucion["parrafos"] if resolucion["accion"] == "sustituir" else [resolucion["parrafo"]]
-            ultimo = self.cerrar_parrafos(resolucion, prefijos, espera.acto)
+            ultimo = self.cerrar_parrafos(resolucion, resolucion["parrafos"], espera.acto)
         if resolucion["accion"] == "sustituir":
             self.apartar(ultimo)
             self.espera = replace(espera, sustituye=False)
@@ -1058,6 +1077,8 @@ class Lector:
             return self.parrafo_con_incisos(vivos, nuevo), None
         if espera.ambito == "epigrafe":
             return [p for p in vivos if p.es_sumilla], None
+        if espera.ambito == "epigrafe-y-parrafo":
+            return [p for p in vivos if p.es_sumilla] + vivos[-1:], None
 
         if etiqueta is None and espera.ambito == "extremo":
             return vivos[-1:], "extremo: la captura no delimita la parte sustituida"
@@ -1081,10 +1102,14 @@ class Lector:
         return max((parrafo.hasta for parrafo in self.actual.parrafos if parrafo.hasta), default=None)
 
     def cerrar(self, espera, etiqueta, nuevo=""):
-        dia = espera.acto.desde
         tramo, motivo = self.tramo(espera, etiqueta, nuevo)
         if motivo:
             self.pendiente(espera.linea, motivo, espera.anotacion)
+        self.cerrar_o_retirar(tramo, espera)
+
+    def cerrar_o_retirar(self, tramo, espera):
+        """Cierra el tramo. El texto que aún no regía cuando lo alcanza la norma nueva se retira."""
+        dia = espera.acto.desde
         diferidos = {parrafo.acto for parrafo in tramo if parrafo.desde > dia}
         if diferidos and not self.desplazar(diferidos, tramo, espera):
             self.pendiente(espera.linea, "cambio anterior al texto que sustituye", espera.anotacion)

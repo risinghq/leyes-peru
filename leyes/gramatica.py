@@ -47,7 +47,7 @@ UNIDAD = (
     rf"(?:(?:{ORDINAL}(?:\s+y\s+{ORDINAL})?|(?:Dos|Tres)\s+[úu]ltimos)\s+)?"
     r"(?:Art[íi]culos?|Norma|Incisos?|Numeral(?:es)?|Literal(?:es)?|Acápites?|Apartados?|P[áa]rrafos?|Extremo|Encabezado|Ep[íi]grafe|"
     r"Denominaci[óo]n|Subt[íi]tulo|Sumilla|T[íi]tulo|(?:Sub[\s-]*)?Cap[íi]tulo|Secci[óo]n|Libro|Texto(?:\s+introductorio)?|Disposici[óo]n(?:es)?|"
-    r"Definici[óo]n|Rubro|Nombre(?:\s+del\s+(?:T[íi]tulo|Cap[íi]tulo))?)"
+    r"Definici[óo]n|Rubro|Viñetas?|Nombre(?:\s+del\s+(?:T[íi]tulo|Cap[íi]tulo))?)"
 )
 CAMBIO = re.compile(
     rf"^({UNIDAD})\b(.{{0,120}}?)\s+(modificad|sustitu[íi]d|incorporad|restituid|agregad|adicionad|a[ñn]adid|derogad|dejad|suprimid|"
@@ -89,6 +89,7 @@ CREDITO = re.compile(
 )
 ARTICULO_COMPLETO = re.compile(r"quedando redactado el artículo", re.IGNORECASE)
 NUMERAL_COMPLETO = re.compile(r"quedando redactado el numeral", re.IGNORECASE)
+EPIGRAFE_Y_PARRAFO = re.compile(r"^Ep[íi]grafe y (?:encabezado|primer p[áa]rrafo)\b", re.IGNORECASE)
 NUMERAL_CON_CITA = re.compile(r'^\d+\.\s+["“«]\s*Art[íi]culo\b', re.IGNORECASE)
 
 ACLARACION_EN_NORMA = re.compile(r"\s*\(\*\)\s*NOTA SPIJ")
@@ -127,8 +128,14 @@ ARTICULO = re.compile(
 NIVEL_SUELTO = re.compile(
     r"^\s*[\"“]?\s*(T[íi]tulo|Cap[íi]tulo|Secci[óo]n|Sub[\s-]*[Cc]ap[íi]tulo)\s+([IVXL]+(?:\s*-\s*[A-Z])?|\d{1,2})()$"
 )
+INICIO_DE_VIGENCIA = r"(?:\bentr(?:a|ó|ará|an|aron|arán)\s+en\s+vig(?:encia|or)|\brigen?|\bvigentes?)(?:(?!\bhasta\b)[^,.;(]){0,40}?"
 ENTRADA_EN_VIGENCIA = re.compile(
-    r"entr[óa]\s+en\s+vig(?:encia|or)[^,.;(]{0,40}?\s(\d{1,2})\s*de\s+([a-z]+)\s+del?\s+(\d{4})", re.IGNORECASE
+    INICIO_DE_VIGENCIA + r"(?<!\d)(\d{1,2})\s*(?:de\s+)?([a-z]+)\s+(?:del?\s+)?(\d{4})(?!\d)", re.IGNORECASE
+)
+ENTRADA_EN_VIGENCIA_NUMERICA = re.compile(INICIO_DE_VIGENCIA + r"(?<!\d)(\d{1,2})[-/.](\d{1,2})[-/.](\d{4})(?!\d)", re.IGNORECASE)
+PRIMER_DIA_DEL_MES_SIGUIENTE = re.compile(
+    INICIO_DE_VIGENCIA + r"primer\s+d[íi]a\s+(?:calendario\s+)?del\s+mes\s+siguiente\s+(?:al?|del?)(?:\s+la)?(?:\s+de)?(?:\s+su)?\s+publicaci[óo]n",
+    re.IGNORECASE,
 )
 PLAZO_DE_VIGENCIA = re.compile(
     r"en\s+vig(?:encia|or)\b[^.;(]{0,40}?\s+(?:a\s+(?:partir\s+de\s+)?los|en\s+un\s+plazo\s+de)\s+"
@@ -180,7 +187,7 @@ ETIQUETA = re.compile(
     r"|^\s*[\"“”']?\s*(\d{1,2}(?:-[A-ZÑ](?=\.))?|[a-zñ]{1,2}|[IVX]{1,5})\s*(?:\)|\.\s*-|\.(?!\d|[A-Z]\d)|-)\s*\S"
 )
 # «Literales y párrafo» no cita el literal y.
-ETIQUETA_CITADA = re.compile(r"\b(?!y\s+p[áa]rrafo)(\d{1,3}\.\d{1,2}|\d{1,2}|[a-zñ])\b\s*\)?")
+ETIQUETA_CITADA = re.compile(r"\b(?!y\s+p[áa]rrafo)(\d{1,3}(?:\.\d{1,2})+|\d{1,2}|[a-zñ])\b\s*\)?")
 INCISO_CITADO = re.compile(r"\b(?:incisos?|literal(?:es)?|numeral(?:es)?)\s+(?:\w{1,3}\)(?:,|\s+[yeo]\b)?\s*)+", re.IGNORECASE)
 """El paréntesis de «inciso d)» no cierra ninguno."""
 OMISION = re.compile(r"\.\.\.|…")
@@ -268,6 +275,13 @@ def vigencia_anunciada(texto, publicacion):
     fecha = ENTRADA_EN_VIGENCIA.search(texto)
     if fecha and fecha[2].lower() in MESES:
         return date(int(fecha[3]), MESES[fecha[2].lower()], int(fecha[1])).isoformat()
+
+    fecha = ENTRADA_EN_VIGENCIA_NUMERICA.search(texto)
+    if fecha:
+        return date(int(fecha[3]), int(fecha[2]), int(fecha[1])).isoformat()
+
+    if PRIMER_DIA_DEL_MES_SIGUIENTE.search(texto):
+        return sumar_meses(publicacion.replace(day=1), 1).isoformat()
 
     plazo = PLAZO_DE_VIGENCIA.search(texto)
     if plazo:
