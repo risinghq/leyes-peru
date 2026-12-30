@@ -32,8 +32,8 @@ def actos_que_dan_texto(clave):
 
 def publicacion(acto):
     """La clave de la fuente archivada del acto. Una sentencia se archiva por su número: `exp-00005-2013`."""
-    expediente = re.match(r"expediente-(\d+-\d{4})", acto)
-    archivo = f"exp-{expediente[1]}" if expediente else acto
+    expediente = re.match(r"expediente-(\d+)-(\d{4})", acto)
+    archivo = f"exp-{expediente[1]:0>5}-{expediente[2]}" if expediente else acto
     for editor in OFICIALES:
         if (ROOT / "fuentes" / editor / f"{archivo}.json").exists():
             return f"{editor}-{archivo}"

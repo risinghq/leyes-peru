@@ -1,7 +1,24 @@
 {
   "titulo": "Decreto Legislativo del Notariado",
-  "estado": "en revisión",
+  "estado": "verificado",
   "desde": "2008-06-27",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-decreto-legislativo-1049",
+      "elperuano-decreto-legislativo-1106",
+      "elperuano-decreto-legislativo-1232",
+      "elperuano-decreto-legislativo-1310",
+      "elperuano-decreto-legislativo-1332",
+      "elperuano-decreto-legislativo-1350",
+      "elperuano-decreto-legislativo-1372",
+      "elperuano-decreto-legislativo-1384",
+      "elperuano-expediente-0009",
+      "elperuano-ley-29933",
+      "elperuano-ley-30313",
+      "elperuano-ley-30933",
+      "elperuano-ley-31338"
+    ]
+  },
   "articulos": 156,
   "aviso": "El inciso b) del artículo 21 nunca llegó a regir. Debía hacerlo desde el 1 de enero de 2014 (Novena Disposición Complementaria) y el Tribunal Constitucional lo declaró inconstitucional en 2010.",
   "capturas": [
