@@ -173,11 +173,19 @@ appear.
 reason. The reasons are in `catalogo/contrastes/<law>.json`.
 [Adding and updating sources](ingestion.md) explains how to decide one.
 
-The state `verificado` means that no annotation is pending and that each of
-these differences has a reason. It covers the current text, and every version
-when the comparison is with the publications. The earlier versions of a law
-compared with an edition rest on SPIJ and on the acts it cites. A mistake that
-SPIJ and the reference share does not show either.
+A law takes the state `verificado` when it meets four conditions. The check
+stops when a law with that state fails one of the first two:
+
+- It has no annotation `por revisar`.
+- Each of these differences has a reason, in both directions.
+- Each amending law of Congress has a bill or a recorded gap.
+- Its dates follow the commencement that the sources give.
+
+An annotation `sin fecha` or `por reglamentar` does not block it: the gap is in
+the sources, and queries print it. The state covers the current text, and every
+version when the comparison is with the publications. The earlier versions of a
+law compared with an edition rest on SPIJ and on the acts it cites. A mistake
+that SPIJ and the reference share does not show either.
 
 ## Reforms, votes and bills
 

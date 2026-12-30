@@ -488,8 +488,9 @@ blank, run the tool on another computer and copy the directory of captures.
 4. Run `python -m leyes construir`, then `python -m leyes cobertura`. The count
    of articles must match the official text.
 5. Work through the review entries.
-6. Work through the comparison, as below. The [delivery plan](plan.md) says when
-   a law takes the state `verificado`.
+6. Work through the comparison, as below.
+   [How the archive works](architecture.md) says when a law takes the state
+   `verificado`.
 
 Some captures need one more key in `catalogo/instrumentos.json`:
 
