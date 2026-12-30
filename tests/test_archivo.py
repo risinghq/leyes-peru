@@ -173,6 +173,18 @@ class IngestaTest(ConDirectorio):
         self.assertEqual(resultado.returncode, 0, resultado.stderr)
         self.assertIn("2024-08-31\tdecreto-legislativo-1633\thttps://busquedas.elperuano.pe/dispositivo/NL/2320348-1", resultado.stdout)
 
+    def test_las_tablas_de_sanciones_cambian_fila_por_fila(self):
+        norma = "pe-codigo-tributario-dl-816"
+        cambio = consulta("diferencia", "tabla-2", "2023-06-30", "2023-07-01", "--norma", norma)
+        self.assertEqual(cambio.returncode, 0, cambio.stderr)
+        self.assertIn("\n+No solicitar o no verificar el número de RUC", cambio.stdout)
+        self.assertIn("| Numeral 8 | 50% de la UIT", cambio.stdout)
+        self.assertIn("\n No inscribirse en los registros", cambio.stdout)
+
+        resultado = consulta("historial", "tabla-2", "--norma", norma)
+        self.assertEqual(resultado.returncode, 0, resultado.stderr)
+        self.assertIn("2023-07-01\tdecreto-legislativo-1524\thttps://busquedas.elperuano.pe/dispositivo/NL/2040462-2", resultado.stdout)
+
     def test_la_sentencia_sobre_la_edad_se_avisa_mientras_rige_el_texto_que_afecta(self):
         consultas = {
             dia: consulta("ver", "TP-IV", "--fecha", dia, "--norma", "pe-codigo-ejecucion-penal-dl-654")

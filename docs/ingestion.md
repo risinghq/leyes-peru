@@ -577,6 +577,43 @@ split, and `numerales` adds the numbers that the act does not print.
 The build stops when the date of the annotation and the date of the publication
 disagree, or when a passage matches more than one paragraph.
 
+## Tables that the capture only links
+
+SPIJ replaces some annexed tables with a link to a PDF and lists the acts that
+changed them under it. `tablas.json` of the law rebuilds each table from the
+official printings, row by row.
+
+1. Extract the table of each printing with `herramientas/extraer-tablas.py`. It
+   writes one row per line, with the cells between bars. Compare the result with
+   the page, then register it as a publication named `ACT-tablas`.
+2. In `tablas`, give each table its `unidad`, the `rotulo` the printing uses and
+   the `encabezado` readers see. `enlace` and `fin` are the first and last lines
+   of its block in the capture.
+3. In `cambios`, add one entry per act, in the order in which they take effect.
+   For each table, `filas` names the rows the act prints and `retirar` those it
+   repeals.
+
+| Field      | Use                                                                     |
+| ---------- | ----------------------------------------------------------------------- |
+| `notas`    | The lines of the capture that annotate the change                       |
+| `sin_nota` | Why the capture has no annotation. Give this or `notas`, never both     |
+| `filas`    | Rows to copy. `[destination, origin]` when the act prints another key   |
+| `retirar`  | Rows the act repeals                                                    |
+| `prueba`   | Lines of the publication that repeal them, when the annotation does not |
+| `rige`     | The day these rows start, when the act delays some of its changes       |
+
+A row is named by article and number (`174/8`). The other keys are `nombre`,
+`rubro 2`, `guion 4`, `nota 5` and `nota 21 párrafo 3`.
+
+The build stops when an annotation has no change, when a change names an
+annotation of another act, or when an act prints a row that no change copies.
+After a new capture, update `enlace`, `fin`, `notas` and the lines in
+`correcciones`.
+
+If the reference edition prints the table in columns, give `columna` in
+`contraste`: a regular expression for the cell in the middle. The comparison
+then reads each row as one line.
+
 ## Decide a difference with the reference edition
 
 `revision/<law>-contraste.tsv` lists each difference. A row marked `por decidir`

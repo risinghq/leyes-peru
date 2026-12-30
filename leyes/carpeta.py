@@ -11,6 +11,7 @@ PIEZAS = {
     "correcciones": "líneas que la captura copió mal",
     "resoluciones": "decisiones sobre las anotaciones que el lector no resuelve",
     "enmiendas": "cambios que la captura anuncia sin su texto, o posteriores a ella",
+    "tablas": "tablas anexas que la captura solo enlaza, y sus cambios",
     "contraste": "decisión sobre cada diferencia con la publicación",
     "suspensiones": "periodos en que un artículo no se aplicó",
     "ultractividad": "artículos derogados que se siguen aplicando",

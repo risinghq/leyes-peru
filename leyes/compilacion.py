@@ -1,6 +1,6 @@
 from functools import cache
 
-from leyes import carpeta, enmiendas, fuentes, gramatica, notas_al_pie, spij, titulos
+from leyes import carpeta, enmiendas, fuentes, gramatica, notas_al_pie, spij, tablas, titulos
 from leyes.corpus import exigir_https, registros
 
 CONSTITUCION = "constitucion-1993"
@@ -234,7 +234,16 @@ def componer(clave, registro, textos=None):
     norma = lector.leer(lineas)
     fechar_parrafos(norma, registro)
     enmiendas.aplicar(norma, carpeta.lista(clave, "enmiendas"), actos())
+    if declaradas := carpeta.leer(clave, "tablas"):
+        agregar_tablas(norma, clave, registro, declaradas, textos)
     return norma
+
+
+def agregar_tablas(norma, clave, registro, declaradas, textos):
+    captura = fuentes.lineas(declaradas["captura"], (textos or {}).get(declaradas["captura"]))
+    corregir_lectura(captura, declaradas["correcciones"])
+    base = gramatica.Acto(registro.get("acto_base", clave), None, registro["desde"])
+    tablas.agregar(norma, declaradas, actos(), base, captura)
 
 
 @cache
@@ -291,11 +300,12 @@ def titulo(unidad):
 
 
 def evidencia(norma, unidad, version):
-    cambios = [
-        cambio.linea
-        for cambio in norma.cambios
+    del_acto = [
+        cambio for cambio in norma.cambios
         if cambio.unidad in {unidad.id, "bloque"} and cambio.acto.id in version["actos"]
     ]
+    # Un acto puede cambiar la misma unidad en dos fechas: cada versión cita solo lo suyo.
+    cambios = [cambio.linea for cambio in del_acto if cambio.acto.desde == version["desde"]] or [cambio.linea for cambio in del_acto]
     textos = [
         parrafo.linea
         for parrafo in unidad.parrafos

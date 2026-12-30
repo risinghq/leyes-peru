@@ -50,6 +50,7 @@ with any other name, because the program would not read it.
 | `correcciones.json`  | Lines that a capture copied wrongly                               |
 | `resoluciones.json`  | Decisions on annotations that the reader cannot apply             |
 | `enmiendas.json`     | Changes announced without their text, or later than the capture   |
+| `tablas.json`        | Annexed tables that the capture only links, and their changes     |
 | `contraste.json`     | The reason for each difference with the official publication      |
 | `suspensiones.json`  | Periods in which an article did not apply                         |
 | `ultractividad.json` | Repealed articles that still apply in some districts              |

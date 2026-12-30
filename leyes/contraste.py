@@ -6,6 +6,7 @@ from functools import cache
 
 from leyes import carpeta, compilacion, formulas, fuentes, spij
 from leyes.corpus import ROOT, exigir_https, registros
+from leyes.columnas import en_filas
 from leyes.impreso import Corrido, tramos_sin_cubrir
 
 COMPILACIONES = "ediciones/fundacionales"
@@ -66,7 +67,10 @@ def impresos(clave):
         textos = [texto_compilado(contraste["compilacion"])]
     else:
         textos = map(fuentes.texto, contraste.get("publicaciones") or [contraste["fuente"]])
-    return [sin_cabeceras(texto, contraste.get("cabeceras", ())) for texto in textos]
+    textos = [sin_cabeceras(texto, contraste.get("cabeceras", ())) for texto in textos]
+    if "columna" in contraste:
+        textos = [en_filas(texto, contraste["columna"]) for texto in textos]
+    return textos
 
 
 def versiones_cotejadas(clave, unidad):
