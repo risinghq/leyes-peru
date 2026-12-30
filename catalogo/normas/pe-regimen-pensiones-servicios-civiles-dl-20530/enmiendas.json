@@ -1,0 +1,34 @@
+[
+  {
+    "unidad": "7",
+    "acto": "ley-28047",
+    "nota_parcial": true,
+    "tramos": [
+      {
+        "lineas": [22, 24],
+        "unir": true
+      },
+      {
+        "lineas": [25, 26],
+        "unir": true
+      },
+      {
+        "lineas": [27, 28],
+        "unir": true
+      }
+    ]
+  },
+  {
+    "unidad": "32",
+    "acto": "expediente-050-2004-ai-tc",
+    "nota_parcial": true,
+    "tramos": [
+      {
+        "desde": "c) Se otorgará al varón",
+        "hasta": "d) El cónyuge sobreviviente",
+        "lineas": [76, 78],
+        "unir": true
+      }
+    ]
+  }
+]

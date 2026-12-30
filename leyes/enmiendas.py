@@ -25,7 +25,7 @@ def aplicar(norma, enmiendas, actos):
         elif enmienda.get("sin_nota"):
             acto = acto_posterior(norma, clave, actos[clave])
         elif enmienda.get("nota_parcial"):
-            acto = acto_anotado(norma, unidad, clave, enmienda.get("nota"))
+            acto = acto_anotado(norma, unidad, clave, actos[clave], enmienda.get("nota"))
         else:
             anuncios, acto = acto_anunciado(norma, unidad, enmienda, actos[clave])
             atendidas.update(anuncio.anotacion for anuncio in anuncios)
@@ -132,12 +132,19 @@ def acto_posterior(norma, clave, registro):
     return registrado(clave, registro)
 
 
-def acto_anotado(norma, unidad, clave, nota=None):
+def acto_anotado(norma, unidad, clave, registro, nota=None):
     """El acto que la captura ya anota, en la unidad o en la línea «nota», aunque no recoja todo lo que cambió."""
     for cambio in norma.cambios:
         anotado = cambio.linea == nota if nota else cambio.unidad == unidad.id
         if anotado and cambio.acto.id == clave:
             return cambio.acto
+
+    # Una nota sin verbo de cambio, como «se reajustará de la siguiente manera», no deja un cambio, pero sí el acto y su día.
+    fechas = {clave: registro["vigencia"]["desde"]} if "vigencia" in registro else {}
+    for mencion in unidad.notas:
+        acto = gramatica.leer_acto(mencion.texto, fechas) if mencion.acto == clave else None
+        if acto and acto.publicacion.isoformat() == registro["publicacion"]:
+            return acto
     raise ValueError(f"la captura no anota en la unidad el acto de la enmienda: {clave}, {unidad.id}")
 
 

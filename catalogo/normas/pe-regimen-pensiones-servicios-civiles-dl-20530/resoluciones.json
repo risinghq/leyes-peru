@@ -24,12 +24,8 @@
   {
     "unidad": "32",
     "anotacion": "Conector conjutivo\"y\"declarado inconstitucional por el inciso A) del Resolutivo N° 2 de la Sentencia del Tribunal Constitucional Expediente N° 050-2004-AI-TC, publicada el 12 junio 2005.",
-    "accion": "suprimir",
-    "parrafo": "c) Se otorgará al varón",
-    "expresiones": [
-      " y"
-    ],
-    "motivo": "La sentencia quita el conector «y» del literal c).",
+    "accion": "sin-efecto",
+    "motivo": "La sentencia quita el conector «y» del literal c) y publica el texto que queda, con «o» en su lugar. enmiendas.json toma ese texto de la sentencia.",
     "fuente": "https://www.tc.gob.pe/jurisprudencia/2005/00050-2004-AI%2000051-2004-AI%2000004-2005-AI%2000007-2005-AI%2000009-2005-AI.pdf"
   },
   {
