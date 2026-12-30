@@ -185,6 +185,23 @@ class IngestaTest(ConDirectorio):
         self.assertEqual(resultado.returncode, 0, resultado.stderr)
         self.assertIn("2023-07-01\tdecreto-legislativo-1524\thttps://busquedas.elperuano.pe/dispositivo/NL/2040462-2", resultado.stdout)
 
+    def test_los_cuadros_de_transito_cambian_por_codigo_de_infraccion(self):
+        norma = "pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc"
+        puntos = consulta("diferencia", "anexo-1-conductores", "2021-07-17", "2021-07-18", "--norma", norma)
+        self.assertEqual(puntos.returncode, 0, puntos.stderr)
+        self.assertIn("eventos no autorizados | Muy grave | Multa 24% UIT | 100 |", puntos.stdout)
+
+        peatones = {
+            dia: consulta("ver", "anexo-2-peatones", "--fecha", dia, "--norma", norma).stdout
+            for dia in ("2010-08-16", "2026-04-22")
+        }
+        self.assertIn("G.1 | Cruzar la calzada por lugar prohibido", peatones["2010-08-16"])
+        self.assertIn("A.1 | Cruzar la calzada sin respetar las normas", peatones["2026-04-22"])
+
+        conductores = consulta("ver", "anexo-1-conductores", "--fecha", "2026-04-22", "--norma", norma)
+        self.assertIn("a) Superar el límite máximo establecido hasta en 10 km/h", conductores.stdout)
+        self.assertNotIn("\nL.3 |", conductores.stdout)
+
     def test_la_sentencia_sobre_la_edad_se_avisa_mientras_rige_el_texto_que_afecta(self):
         consultas = {
             dia: consulta("ver", "TP-IV", "--fecha", dia, "--norma", "pe-codigo-ejecucion-penal-dl-654")

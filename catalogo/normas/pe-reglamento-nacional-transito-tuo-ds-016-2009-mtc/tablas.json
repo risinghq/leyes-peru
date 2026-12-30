@@ -1,0 +1,683 @@
+{
+  "filas_por": "codigos",
+  "captura": "H985332",
+  "tablas": [
+    {
+      "unidad": "anexo-1-conductores",
+      "rotulo": "I",
+      "encabezado": "Anexo I. Infracciones de los conductores",
+      "fuente": "elperuano-ds-029-2009-mtc-tablas",
+      "enlace": 6703,
+      "fin": 6843
+    },
+    {
+      "unidad": "anexo-2-peatones",
+      "rotulo": "II",
+      "encabezado": "Anexo II. Infracciones de los peatones",
+      "fuente": "elperuano-ds-016-2009-mtc-tablas",
+      "enlace": 6703,
+      "fin": 6843
+    },
+    {
+      "unidad": "anexo-ciclos",
+      "rotulo": "III",
+      "encabezado": "Anexo I, numeral III. Infracciones de los conductores de bicicletas y otros ciclos",
+      "enlace": 6703,
+      "fin": 6843
+    },
+    {
+      "unidad": "anexo-movilidad-personal",
+      "rotulo": "IV",
+      "encabezado": "Anexo I, numeral IV. Infracciones de los conductores de vehículos de movilidad personal",
+      "enlace": 6703,
+      "fin": 6843
+    }
+  ],
+  "correcciones": [],
+  "avisos": [
+    {
+      "unidades": [
+        "anexo-1-conductores",
+        "anexo-2-peatones"
+      ],
+      "notas": [
+        6706
+      ],
+      "motivo": "La fe de erratas corrige el cuadro que el Decreto Supremo 029-2009-MTC sustituyó antes de que rigiera."
+    },
+    {
+      "unidades": [
+        "anexo-1-conductores"
+      ],
+      "notas": [
+        6712
+      ],
+      "motivo": "Este cuadro nunca rigió: el Decreto Supremo 029-2009-MTC lo sustituyó antes de que empezara."
+    },
+    {
+      "unidades": [
+        "anexo-1-conductores"
+      ],
+      "notas": [
+        6715
+      ],
+      "motivo": "Es el texto original del cuadro: empezó a regir el mismo día que el reglamento."
+    },
+    {
+      "unidades": [
+        "anexo-1-conductores"
+      ],
+      "notas": [
+        6709,
+        6729,
+        6731,
+        6734,
+        6740,
+        6747,
+        6750,
+        6753,
+        6756,
+        6804
+      ],
+      "motivo": "Suspende o precisa la aplicación de una infracción, sin cambiar su fila."
+    },
+    {
+      "unidades": [
+        "anexo-1-conductores"
+      ],
+      "notas": [
+        6769
+      ],
+      "motivo": "Deja sin efecto sanciones ya impuestas."
+    },
+    {
+      "unidades": [
+        "anexo-1-conductores"
+      ],
+      "notas": [
+        6777
+      ],
+      "motivo": "Exceptúa de la infracción M.42 a algunos vehículos, sin cambiar su fila."
+    },
+    {
+      "unidades": [
+        "anexo-1-conductores"
+      ],
+      "notas": [
+        6806
+      ],
+      "motivo": "Fija desde cuándo se imponen las sanciones de G.67, G.68 y G.69."
+    },
+    {
+      "unidades": [
+        "anexo-ciclos"
+      ],
+      "notas": [
+        6810
+      ],
+      "motivo": "Da carácter educativo a las papeletas del primer año."
+    }
+  ],
+  "cambios": [
+    {
+      "acto": "decreto-supremo-009-2010-mtc",
+      "rige": "2010-06-22",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6718
+          ],
+          "filas": [
+            "G.67",
+            "G.68",
+            "G.69"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-026-2010-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6721
+          ],
+          "filas": [
+            "G.67",
+            "G.68",
+            "G.69"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-040-2010-mtc",
+      "rige": "2010-11-14",
+      "unidades": {
+        "anexo-2-peatones": {
+          "notas": [
+            6724
+          ],
+          "filas": [
+            "columnas",
+            "grupo A",
+            "A.1",
+            "A.2",
+            "A.3",
+            "A.4",
+            "A.5",
+            "A.6",
+            "A.7",
+            "A.8",
+            "grupo B",
+            "B.1",
+            "B.2",
+            "B.3",
+            "grupo C",
+            "C.1",
+            "C.2",
+            "C.3"
+          ],
+          "retirar": [
+            "grupo M",
+            "M.1",
+            "M.2",
+            "M.3",
+            "M.4",
+            "M.5",
+            "M.6",
+            "M.7",
+            "grupo G",
+            "G.1",
+            "G.2",
+            "G.3",
+            "G.4",
+            "G.5",
+            "G.6",
+            "grupo L",
+            "L.1"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-025-2011-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6727
+          ],
+          "filas": [
+            "G.31"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-004-2013-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6737
+          ],
+          "filas": [
+            "G.70"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-003-2014-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6742,
+            6744
+          ],
+          "filas": [
+            "M.1",
+            "M.2",
+            "M.3",
+            "M.4",
+            "M.27",
+            "G.13",
+            "M.37",
+            "M.38",
+            "M.39"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-025-2014-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6759
+          ],
+          "filas": [
+            "M.20"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-009-2015-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6762
+          ],
+          "filas": [
+            "M.18"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-006-2016-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6764
+          ],
+          "filas": [
+            "M.41"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-009-2016-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6771,
+            6774
+          ],
+          "filas": [
+            "M.27",
+            "M.42"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-007-2016-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6766
+          ],
+          "filas": [
+            "M.24",
+            "M.26",
+            "M.28",
+            "M.40"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-012-2016-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6780
+          ],
+          "filas": [
+            "G.71"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-015-2016-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6782
+          ],
+          "filas": [
+            "G.18"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-015-2016-mtc",
+      "rige": "2016-10-26",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6785
+          ],
+          "filas": [
+            "G.72"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-026-2016-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6788
+          ],
+          "retirar": [
+            "M.32"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-014-2017-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6794,
+            6797
+          ],
+          "filas": [
+            "L.2"
+          ],
+          "retirar": [
+            "L.3"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-015-2016-mtc",
+      "rige": "2017-07-29",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6782
+          ],
+          "filas": [
+            "G.25"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-012-2017-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6791
+          ],
+          "filas": [
+            "G.25"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-011-2018-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6800
+          ],
+          "filas": [
+            "G.31"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-019-2018-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6802
+          ],
+          "filas": [
+            "M.33"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-034-2019-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6808
+          ],
+          "filas": [
+            "G.40"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-012-2020-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6812,
+            6814
+          ],
+          "filas": [
+            "rotulo",
+            "G.4",
+            "M.43",
+            "M.44",
+            "G.73",
+            "G.74"
+          ]
+        },
+        "anexo-ciclos": {
+          "notas": [
+            6814
+          ],
+          "filas": [
+            "rotulo",
+            "columnas",
+            "grupo K",
+            "K.1",
+            "grupo J",
+            "J.1",
+            "J.2",
+            "J.3"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-026-2020-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6816
+          ],
+          "filas": [
+            "G.58"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-023-2021-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6819
+          ],
+          "filas": [
+            "M.43",
+            "G.4",
+            "G.32",
+            "G.73",
+            "G.74"
+          ]
+        },
+        "anexo-movilidad-personal": {
+          "notas": [
+            6822
+          ],
+          "filas": [
+            "rotulo",
+            "columnas",
+            "grupo D",
+            "D.1",
+            "grupo E",
+            "E.1",
+            "E.2",
+            "E.3"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-025-2021-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6825
+          ],
+          "filas": [
+            "nombre"
+          ],
+          "puntos": [
+            "M.7",
+            "M.16",
+            "M.17",
+            "M.21",
+            "M.24",
+            "M.25",
+            "M.35",
+            "M.37",
+            "M.41",
+            "M.43",
+            "M.44",
+            "G.1",
+            "G.2",
+            "G.4",
+            "G.12",
+            "G.16",
+            "G.18",
+            "G.20",
+            "G.28",
+            "G.29",
+            "G.30",
+            "G.32",
+            "G.41",
+            "G.51",
+            "G.52",
+            "G.59",
+            "G.72",
+            "G.73",
+            "G.74",
+            "L.2",
+            "L.7"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-025-2021-mtc",
+      "rige": "2022-01-14",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6825
+          ],
+          "filas": [
+            "M.20"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-018-2024-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6828
+          ],
+          "filas": [
+            "G.71"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-018-2024-mtc",
+      "rige": "2025-01-27",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6831
+          ],
+          "filas": [
+            "M.45",
+            "M.46"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-018-2025-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6833
+          ],
+          "filas": [
+            "G.59"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-002-2026-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6835
+          ],
+          "filas": [
+            "M.41"
+          ]
+        }
+      }
+    },
+    {
+      "acto": "decreto-supremo-011-2026-mtc",
+      "unidades": {
+        "anexo-1-conductores": {
+          "notas": [
+            6837,
+            6840,
+            6843
+          ],
+          "filas": [
+            "M.18",
+            "M.24",
+            "G.46",
+            "M.47",
+            "M.48",
+            "M.49",
+            "M.50",
+            "G.75",
+            "G.76"
+          ],
+          "retirar": [
+            "M.29",
+            "M.30",
+            "M.31",
+            "G.56",
+            "G.60",
+            "G.62",
+            "G.64"
+          ]
+        }
+      }
+    }
+  ]
+}

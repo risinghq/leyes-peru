@@ -18,6 +18,7 @@ DIARIO = "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma="
 EDITORES = {
     "elperuano": ("elperuano", "Diario Oficial El Peruano"),
     "elperuano-en-congreso": ("elperuano", "Diario Oficial El Peruano, publicado por el Congreso de la República"),
+    "mtc": ("elperuano", "Ministerio de Transportes y Comunicaciones, texto actualizado"),
     "congreso": ("congreso", "Congreso de la República, Archivo Digital de la Legislación del Perú"),
     "tc": ("tc", "Tribunal Constitucional"),
 }

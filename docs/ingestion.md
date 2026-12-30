@@ -461,11 +461,12 @@ blank, run the tool on another computer and copy the directory of captures.
    ```
 
    `--editor` says who printed the text: `elperuano`, `elperuano-en-congreso`
-   for a page of the gazette that Congress keeps, `congreso` for a copy that
-   Congress typed, or `tc` for a ruling of the Constitutional Court. `--metodo`
-   says how a scan was read. Read on the image each passage where the scan and
-   the capture differ, and correct the reading, never the capture, unless the
-   image proves the capture wrong.
+   for a page of the gazette that Congress keeps, `mtc` for the updated text of
+   the transport ministry, `congreso` for a copy that Congress typed, or `tc`
+   for a ruling of the Constitutional Court. `--metodo` says how a scan was
+   read. Read on the image each passage where the scan and the capture differ,
+   and correct the reading, never the capture, unless the image proves the
+   capture wrong.
 
    An amended law without a compilation needs its own publication and that of
    each act that gave it text. Register them all, and list them in `contraste`
@@ -583,12 +584,15 @@ SPIJ replaces some annexed tables with a link to a PDF and lists the acts that
 changed them under it. `tablas.json` of the law rebuilds each table from the
 official printings, row by row.
 
-1. Extract the table of each printing with `herramientas/extraer-tablas.py`. It
-   writes one row per line, with the cells between bars. Compare the result with
-   the page, then register it as a publication named `ACT-tablas`.
+1. Extract the table of each printing. Use `herramientas/extraer-cuadros.py`
+   when the PDF draws the lines of the table, and
+   `herramientas/extraer-tablas.py` when it does not. Both write one row per
+   line, with the cells between bars. Compare the result with the page, because
+   a cell can be lost, then register it as a publication named `ACT-tablas`.
 2. In `tablas`, give each table its `unidad`, the `rotulo` the printing uses and
    the `encabezado` readers see. `enlace` and `fin` are the first and last lines
-   of its block in the capture.
+   of its block in the capture. `fuente` is the first printing of the table.
+   Leave it out when a later act creates the table.
 3. In `cambios`, add one entry per act, in the order in which they take effect.
    For each table, `filas` names the rows the act prints and `retirar` those it
    repeals.
@@ -600,17 +604,26 @@ official printings, row by row.
 | `filas`    | Rows to copy. `[destination, origin]` when the act prints another key   |
 | `retirar`  | Rows the act repeals                                                    |
 | `prueba`   | Lines of the publication that repeal them, when the annotation does not |
+| `puntos`   | Rows whose only change is the cell of points                            |
 | `rige`     | The day these rows start, when the act delays some of its changes       |
 
+`avisos` lists the annotations that change no row, such as a suspension, with
+the reason in `motivo`.
+
 A row is named by article and number (`174/8`). The other keys are `nombre`,
-`rubro 2`, `guion 4`, `nota 5` and `nota 21 párrafo 3`.
+`rubro 2`, `guion 4`, `nota 5` and `nota 21 párrafo 3`. With
+`"filas_por": "codigos"`, as in the traffic regulation, a row is named by its
+code (`M.20`), and the other keys are `nombre`, `rotulo`, `columnas` and
+`grupo M`. A row without a code continues the one before it.
 
 The build stops when an annotation has no change, when a change names an
 annotation of another act, or when an act prints a row that no change copies.
 After a new capture, update `enlace`, `fin`, `notas` and the lines in
 `correcciones`.
 
-If the reference edition prints the table in columns, give `columna` in
+If the reference edition draws the lines of its tables, extract them with
+`extraer-cuadros.py`, register them as a publication and name it in `cuadros` of
+`contraste`. If it prints the table in columns without lines, give `columna` in
 `contraste`: a regular expression for the cell in the middle. The comparison
 then reads each row as one line.
 

@@ -64,7 +64,8 @@ def impresos(clave):
     """
     contraste = compilacion.instrumento(clave)["contraste"]
     if "compilacion" in contraste:
-        textos = [texto_compilado(contraste["compilacion"])]
+        cuadros = [fuentes.texto(contraste["cuadros"])] if "cuadros" in contraste else []
+        textos = ["\n\n".join([texto_compilado(contraste["compilacion"]), *cuadros])]
     else:
         textos = map(fuentes.texto, contraste.get("publicaciones") or [contraste["fuente"]])
     textos = [sin_cabeceras(texto, contraste.get("cabeceras", ())) for texto in textos]

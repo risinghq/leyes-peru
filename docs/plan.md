@@ -33,7 +33,6 @@ a law once its publications are at hand.
 
 ## 2. Correct what the reader gets wrong
 
-- The tables of infractions are missing from the traffic regulation.
 - The last batch found glued words, split formulas and lost full stops in
   verified laws. Search all the texts for the same patterns.
 
