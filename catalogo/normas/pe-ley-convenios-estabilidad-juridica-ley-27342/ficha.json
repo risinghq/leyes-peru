@@ -1,7 +1,14 @@
 {
   "titulo": "Ley que regula los Convenios de Estabilidad Jurídica",
-  "estado": "en revisión",
+  "estado": "verificado",
   "desde": "2000-09-07",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-ley-27342",
+      "elperuano-decreto-legislativo-1516",
+      "elperuano-ley-27514"
+    ]
+  },
   "articulos": 5,
   "capturas": [
     {

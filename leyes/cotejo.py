@@ -7,13 +7,17 @@ from leyes.corpus import exigir_https, leer_json
 PALABRA = re.compile(r"\w+")
 LIGADURAS = str.maketrans({"ﬁ": "fi", "ﬂ": "fl"})
 CORTE_DE_LINEA = re.compile(r"(\w)-\n\s*(?:>\s*)?(\w)")
+NUMERO_ABREVIADO = re.compile(r"\bN[oO]\.?\s*(?=\d)")
+ORDINAL_CON_LETRA = re.compile(r"(?<=\d)[oO]\b")
 ARTICULO_ORIGINAL = re.compile(r"^Artículo (\d+)\.-", re.MULTILINE)
 SIGUIENTE_NIVEL = re.compile(r"^(?:T[IÍ]TULO|CAP[IÍ]TULO|DISPOSICIONES)\b", re.MULTILINE)
 EDICIONES = {"2023-12-31": ("2023-12-31",), "2026-05": ("2026-04-11", "2026-04-12")}
 
 
 def palabras(texto):
+    """Las palabras que compara un cotejo, sin tildes ni la forma de imprimir los números: «No. 5» es «Nº 5», y «28o.», «28º»."""
     unido = CORTE_DE_LINEA.sub(r"\1\2", texto.translate(LIGADURAS))
+    unido = ORDINAL_CON_LETRA.sub("", NUMERO_ABREVIADO.sub("N ", unido))
     return PALABRA.findall(unido.replace("º", "").translate(gramatica.SIN_TILDE).lower())
 
 

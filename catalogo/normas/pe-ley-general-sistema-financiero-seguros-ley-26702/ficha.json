@@ -31,5 +31,8 @@
       "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
     ]
   },
-  "edicion": true
+  "edicion": true,
+  "sin_punto_final": [
+    "H773064:1271"
+  ]
 }

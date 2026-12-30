@@ -13,7 +13,7 @@ DIVISION = re.compile(
     r"(?:(?![\"“]?\s*(?:Art[íi]culo|(?:Primera|PRIMERA|Única|ÚNICA)(?: +Disposición +\w+)?\.))[^\n]+\n){0,4}",
     re.MULTILINE,
 )
-ROTULO = re.compile(r"^[ \"“]*Art[íi]culo\s+(?:\d+[°º]?(?:-[A-ZÑ])?|[IVXL]+)\b\s*(?:\.|-|–|$)[.\-–]*", re.MULTILINE)
+ROTULO = re.compile(r"^[ \"“]*Art[íi]culo\s+(?:\d+[°ºo]?(?:-[A-ZÑ])?|[IVXL]+)\b\s*(?:\.|-|–|$)[.\-–]*", re.MULTILINE)
 
 SIC = re.compile(r"\[\s*sic\s*\]", re.IGNORECASE)
 """La edición señala así una errata de la publicación que conserva."""

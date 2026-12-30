@@ -18,5 +18,8 @@
       "\\A[\\s\\S]*?(?=^TÍTULO I$)"
     ]
   },
-  "edicion": true
+  "edicion": true,
+  "sin_punto_final": [
+    "H818624:2206"
+  ]
 }

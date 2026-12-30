@@ -1,7 +1,14 @@
 {
   "titulo": "Ley de Promoción del Sector Agrario",
-  "estado": "en revisión",
+  "estado": "verificado",
   "desde": "1996-11-11",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-decreto-legislativo-885",
+      "elperuano-ley-26865",
+      "elperuano-ley-26881"
+    ]
+  },
   "articulos": 10,
   "capturas": [
     {

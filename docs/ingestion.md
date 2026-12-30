@@ -606,6 +606,9 @@ its signatures, so they need no entry. A formula with other text in it still
 needs one. So does a piece of a table: a rule loose enough to accept mixed
 columns would also accept a paragraph that lost a word such as "no".
 
+The comparison ignores how a number is printed: `No. 5` is `Nº 5`, and `28o.` is
+`28º`. Older issues use both forms.
+
 The check rejects a decision whose difference no longer exists, or that repeats
 what the rule decides. It also rejects the state `verificado` while a row is
 `por decidir`. After a change to the reader or to the rule, this prints and

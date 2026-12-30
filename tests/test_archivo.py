@@ -1,4 +1,6 @@
+import hashlib
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -1506,6 +1508,20 @@ class ContrasteTest(ConCopia):
         cola = (self.copia / f"revision/{clave}-contraste.tsv").read_text(encoding="utf-8")
         self.assertIn("65\tpor decidir\t\tSi el militar o el policía colabora con cualquier grupo armado", cola)
         self.assertNotIn("62\tpor decidir", cola)
+
+    def test_la_forma_de_imprimir_un_numero_no_es_una_diferencia(self):
+        publicacion = self.copia / "fuentes/elperuano/ley-29325.txt"
+        impresa = publicacion.read_text(encoding="utf-8")
+        a_maquina = re.sub(r"(?<=\d)º", "o", impresa).replace("Nº ", "No. ")
+        publicacion.write_text(a_maquina, encoding="utf-8")
+        ficha = "fuentes/elperuano/ley-29325.json"
+        self.escribir(ficha, self.leer(ficha) | {"sha256": hashlib.sha256(a_maquina.encode()).hexdigest()})
+
+        consulta("construir", raiz=self.copia)
+
+        self.assertNotEqual(a_maquina, impresa)
+        cola = (self.copia / "revision/pe-ley-fiscalizacion-ambiental-ley-29325-contraste.tsv").read_text(encoding="utf-8")
+        self.assertNotIn("por decidir", cola)
 
     def test_una_derogacion_anunciada_en_otra_numeracion_queda_por_revisar(self):
         correcciones = f"catalogo/normas/{self.PODER_JUDICIAL}/correcciones.json"

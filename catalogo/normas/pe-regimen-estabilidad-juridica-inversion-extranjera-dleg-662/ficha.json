@@ -1,7 +1,13 @@
 {
   "titulo": "Régimen de Estabilidad Jurídica a la Inversión Extranjera",
-  "estado": "en revisión",
+  "estado": "verificado",
   "desde": "1991-10-02",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-decreto-legislativo-662",
+      "elperuano-decreto-legislativo-1011"
+    ]
+  },
   "articulos": 26,
   "comienzos": [
     {
@@ -21,6 +27,9 @@
       "clausula": "El presente Título entrará en vigencia a partir del 01 de enero de 1992",
       "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H751653"
     }
+  ],
+  "sin_punto_final": [
+    "H751653:196"
   ],
   "capturas": [
     {
