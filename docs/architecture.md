@@ -149,14 +149,19 @@ repair the grammar of what is left.
 
 [`leyes/contraste.py`](../leyes/contraste.py) compares each law with an official
 consolidated edition, on the date of that edition. A law that no act has amended
-is compared with its own publication instead. A law with neither has no
-comparison, so it cannot take the state `verificado`. When the publication is a
-scan, `metodo` in `fuentes/indice.json` says how it was read. The comparison
-works in both directions:
+is compared with its own publication instead. An amended law without a
+compilation is compared with its publication and those of the acts that gave it
+text, in all its versions. A law with none of these has no comparison, so it
+cannot take the state `verificado`. When a publication is a scan, `metodo` in
+`fuentes/indice.json` says how it was read. The comparison works in both
+directions:
 
-- Each paragraph in force must appear in the edition.
-- Each passage of the edition must appear in a paragraph in force. This finds
-  text that the archive lost or ended too early.
+- Each paragraph compared must appear in the edition or in one of the
+  publications. With several publications, this does not prove which act gave a
+  paragraph, or from which day.
+- Each passage of the edition, or of the law's own publication, must appear in a
+  paragraph compared. This finds text that the archive lost or ended too early.
+  The other acts are left out, because they also amend other laws.
 
 [`leyes/impreso.py`](../leyes/impreso.py) reads the edition. It ignores spaces,
 accents and punctuation, because a PDF joins and splits words. It reports a
@@ -169,9 +174,10 @@ reason. The reasons are in `catalogo/contrastes/<law>.json`.
 [Adding and updating sources](ingestion.md) explains how to decide one.
 
 The state `verificado` means that no annotation is pending and that each of
-these differences has a reason. It covers the current text. Earlier versions
-rest on SPIJ and on the acts it cites: no official edition was compared for each
-past date. A mistake that SPIJ and the edition share does not show either.
+these differences has a reason. It covers the current text, and every version
+when the comparison is with the publications. The earlier versions of a law
+compared with an edition rest on SPIJ and on the acts it cites. A mistake that
+SPIJ and the reference share does not show either.
 
 ## Reforms, votes and bills
 

@@ -272,7 +272,7 @@ class Lector:
     def tomar_sumilla(self):
         if self.previa is None:
             return ""
-        texto = g.RECTIFICACION.sub("", self.previa[1])
+        texto = g.sin_aclaraciones(self.previa[1])
         if self.falta_el_nombre_del_nivel() or self.falta_el_texto_del_articulo() or not g.es_rotulo(texto):
             self.volcar_previa()
             return ""
@@ -509,7 +509,7 @@ class Lector:
 
     def agregar_resto(self, numero, texto, inicio):
         resto = texto[inicio:]
-        sin_marcas, marcas = g.separar_marcas(g.RECTIFICACION.sub("", resto))
+        sin_marcas, marcas = g.separar_marcas(g.sin_aclaraciones(resto))
         if not sin_marcas or marcas or numero in self.sin_punto_final or not self.es_titulo_de_la_unidad(sin_marcas):
             if resto:
                 self.agregar(numero, resto)
@@ -752,7 +752,7 @@ class Lector:
         hallazgo = g.RECTIFICACION.search(texto)
         if hallazgo:
             self.actual.notas.append(Nota(numero, hallazgo[1], None))
-        return g.ACLARACION_EN_NORMA.sub("", g.RECTIFICACION.sub("", texto)).strip()
+        return g.sin_aclaraciones(texto)
 
     def empezar_sustitucion(self, cuerpo, abre):
         espera, self.espera = self.espera, None

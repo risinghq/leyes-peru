@@ -105,8 +105,9 @@ NUMERAL_COMPLETO = re.compile(r"quedando redactado el numeral", re.IGNORECASE)
 EPIGRAFE_Y_PARRAFO = re.compile(r"^Ep[íi]grafe y (?:encabezado|primer p[áa]rrafo)\b", re.IGNORECASE)
 NUMERAL_CON_CITA = re.compile(r'^\d+\.\s+["“«]\s*Art[íi]culo\b', re.IGNORECASE)
 
-ACLARACION_EN_NORMA = re.compile(r"\s*\(\*\)\s*NOTA SPIJ")
-"""La coma que sigue a la marca es de la norma. En una anotación es de la marca."""
+ACLARACION_EN_NORMA = re.compile(r"\s*\(\*\)\s*NOTA (?:SPIJ|DE EDITOR)")
+"""SPIJ pega a veces la palabra que sigue («NOTA SPIJpor»). La coma que sigue a la marca es de la norma. En una
+anotación es de la marca."""
 ACLARACION_EN_ANOTACION = re.compile(rf"{ACLARACION_EN_NORMA.pattern},?")
 FIN_DE_NOTA_PEGADA = re.compile(r"(?<=NOTA SPIJ)(?=\w)|(?<=FE DE ERRATAS)(?=[a-záéíóúñ])")
 MARCADOR_DE_ENLACE = re.compile(r"\$\{MP_\d+_\d+\}\$")
@@ -245,6 +246,12 @@ def continua_una_cita(texto):
     return etiqueta(texto) is None and not ARTICULO.match(texto) and (
         texto[0].islower() or sin_remisiones.count(")") > sin_remisiones.count("(")
     )
+
+
+def sin_aclaraciones(texto):
+    """El texto de la norma, sin los avisos que SPIJ intercala en él."""
+    texto = FIN_DE_NOTA_PEGADA.sub(" ", MARCADOR_DE_ENLACE.sub("", texto))
+    return ACLARACION_EN_NORMA.sub("", RECTIFICACION.sub("", texto)).strip()
 
 
 def separar_marcas(texto):

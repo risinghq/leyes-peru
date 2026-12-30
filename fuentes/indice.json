@@ -5904,5 +5904,37 @@
     "captura": "2026-12-29",
     "sha256": "79473c23ca5d17fa683af4e846f30f75d49947f35bbda9170c6abd30f7c19bd4",
     "metodo": "Lectura óptica de la imagen del PDF; los pasajes dudosos se leyeron en la imagen."
+  },
+  "elperuano-decreto-legislativo-1094": {
+    "archivo": "fuentes/elperuano/decreto-legislativo-1094.txt",
+    "titulo": "Decreto Legislativo 1094",
+    "editor": "Diario Oficial El Peruano, publicado por el Congreso de la República",
+    "url": "https://leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01094.pdf",
+    "oficial": true,
+    "publicacion": "2010-09-01",
+    "captura": "2026-12-30",
+    "sha256": "9b798ad1c817e069e61ddac7ecbf3d6fde63ce7474ff87a58b3fe63f6481f6f8",
+    "metodo": "Lectura óptica de la imagen del PDF; los pasajes dudosos se leyeron en la imagen."
+  },
+  "elperuano-ley-32735": {
+    "archivo": "fuentes/elperuano/ley-32735.txt",
+    "titulo": "Ley 32735",
+    "editor": "Diario Oficial El Peruano",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2536798-1",
+    "oficial": true,
+    "publicacion": "2026-07-21",
+    "captura": "2026-12-30",
+    "sha256": "7708f260fe770e0d318d3ecfccb55f8cd4c181e4fb6c79e289243f574e719e42"
+  },
+  "tc-exp-00022-2011": {
+    "archivo": "fuentes/tc/exp-00022-2011.txt",
+    "titulo": "Sentencia 00022-2011-PI/TC",
+    "editor": "Tribunal Constitucional",
+    "url": "https://tc.gob.pe/jurisprudencia/2015/00022-2011-AI.pdf",
+    "oficial": true,
+    "publicacion": "2015-08-22",
+    "captura": "2026-12-30",
+    "sha256": "cea6aaa63992706acc8cbe2385d140d1c8026a6979db344f2460ff6fd70cc7e2",
+    "metodo": "Capa de texto del PDF; las partes del fallo sobre los artículos 62 y 68 se leyeron en la imagen."
   }
 }

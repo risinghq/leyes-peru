@@ -20,6 +20,7 @@ EDITORES = {
     "elperuano": ("elperuano", "Diario Oficial El Peruano"),
     "elperuano-en-congreso": ("elperuano", "Diario Oficial El Peruano, publicado por el Congreso de la República"),
     "congreso": ("congreso", "Congreso de la República, Archivo Digital de la Legislación del Perú"),
+    "tc": ("tc", "Tribunal Constitucional"),
 }
 """Carpeta y nombre de quien imprimió el texto."""
 PUBLICACION = re.compile(r"\AFecha de Publicación: (\d{1,2}) de (\w+) de (\d{4})\n")

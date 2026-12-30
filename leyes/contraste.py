@@ -4,7 +4,7 @@ import re
 from datetime import date
 from functools import cache
 
-from leyes import compilacion, cotejo, fuentes, spij
+from leyes import compilacion, fuentes, spij
 from leyes.corpus import ROOT, exigir_https, leer_json, leer_lista
 from leyes.impreso import Corrido, tramos_sin_cubrir
 
@@ -61,20 +61,43 @@ def tiene_referencia(clave):
     return "contraste" in compilacion.instrumento(clave)
 
 
-def referencia(clave):
+def impresos(clave):
+    """Los textos de referencia, con el de la propia ley primero.
+
+    Son una sola edición, o la publicación de la ley y las de los actos que le dieron texto.
+    """
     contraste = compilacion.instrumento(clave)["contraste"]
-    impreso = texto_compilado(contraste["compilacion"]) if "compilacion" in contraste else fuentes.texto(contraste["fuente"])
-    return sin_cabeceras(impreso, contraste.get("cabeceras", ()))
+    if "compilacion" in contraste:
+        textos = [texto_compilado(contraste["compilacion"])]
+    else:
+        textos = map(fuentes.texto, contraste.get("publicaciones") or [contraste["fuente"]])
+    return [sin_cabeceras(texto, contraste.get("cabeceras", ())) for texto in textos]
+
+
+def versiones_cotejadas(clave, unidad):
+    """La versión del día de la edición. Las publicaciones no tienen un día: responden por todas las versiones."""
+    contraste = compilacion.instrumento(clave)["contraste"]
+    versiones = spij.versiones(unidad)
+    if "publicaciones" in contraste:
+        return versiones
+    version = compilacion.version_en(versiones, contraste["fecha"])
+    return [version] if version else []
+
+
+def parrafos_cotejados(clave, unidad):
+    versiones = [version["texto"].split("\n\n") for version in versiones_cotejadas(clave, unidad) if version["texto"]]
+    if len(versiones) == 1:
+        return versiones[0]
+    return list(dict.fromkeys(parrafo for parrafos in versiones for parrafo in parrafos))
 
 
 @cache
 def acuerdo(clave):
-    fecha = compilacion.instrumento(clave)["contraste"]["fecha"]
-    impreso = Corrido(referencia(clave))
+    impreso = Corrido("\n\n".join(impresos(clave)))
 
     iguales, distintos = 0, []
     for unidad in compilacion.lectura(clave).unidades:
-        for parrafo in cotejo.parrafos_vigentes(unidad, fecha):
+        for parrafo in parrafos_cotejados(clave, unidad):
             if impreso.contiene(parrafo):
                 iguales += 1
             else:
@@ -82,22 +105,24 @@ def acuerdo(clave):
     return iguales, distintos
 
 
-def piezas_vigentes(clave):
-    """Cada párrafo y sumilla en vigor, y ambos unidos: la referencia puede imprimirlos en una sola línea."""
-    fecha = compilacion.instrumento(clave)["contraste"]["fecha"]
+def piezas_cotejadas(clave):
+    """Cada párrafo y sumilla, y ambos unidos: la referencia puede imprimirlos en una sola línea."""
     for unidad in compilacion.lectura(clave).unidades:
-        version = compilacion.version_en(spij.versiones(unidad), fecha)
-        if version is None:
-            continue
-        sumilla, parrafos = version["sumilla"] or "", version["texto"].split("\n\n")
-        yield from (sumilla, *parrafos, f"{sumilla} {parrafos[0]}")
+        for version in versiones_cotejadas(clave, unidad):
+            sumilla, parrafos = version["sumilla"] or "", version["texto"].split("\n\n")
+            yield from (sumilla, *parrafos, f"{sumilla} {parrafos[0]}")
 
 
 @cache
 def ausentes(clave):
-    """Lo que la referencia imprime y ningún párrafo en vigor contiene."""
+    """Lo que imprime la edición, o la publicación de la ley, y ningún párrafo cotejado contiene.
+
+    La publicación de otro acto no se revisa en este sentido, porque también cambia otras leyes.
+    """
     parecidos = [parrafo for _, parrafo in acuerdo(clave)[1]]
-    return [(SOLO_EN_LA_REFERENCIA, tramo) for tramo in tramos_sin_cubrir(referencia(clave), piezas_vigentes(clave), parecidos)]
+    return [
+        (SOLO_EN_LA_REFERENCIA, tramo) for tramo in tramos_sin_cubrir(impresos(clave)[0], piezas_cotejadas(clave), parecidos)
+    ]
 
 
 def diferencias(clave):

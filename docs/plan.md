@@ -769,8 +769,10 @@ The state of each depends on a text outside SPIJ:
   `verificado`. Those publications are scans. A program read them, and every
   passage that differed from the archive was then read on the image. A mistake
   that the program and SPIJ share would not show.
-- **Amended, 85 laws.** They stay `en revisión`. El Peruano has no compilation
-  of them, and their publication proves only the first text.
+- **Amended, 85 laws.** El Peruano has no compilation of them. Each needs its
+  publication and that of every act that gave it text. The Código Penal Militar
+  Policial has them, matches them in all its versions and is `verificado`. The
+  other 84 stay `en revisión`.
 
 The seven left out:
 
@@ -813,6 +815,11 @@ The index has a second wrong number: H921099 is Ley 28778, not Ley 28779.
   have the ordinary date. Their scans were read only in part.
 - **Laws without a repeal.** Some of these laws approve a treaty or ruled for a
   limited time. No act repeals them, so the archive keeps them.
+- **Titles read as text, open.** When SPIJ prints a full stop after the title of
+  an article, the archive stores the title as the first paragraph. No text is
+  lost. It happens in about 1,100 articles, most of them in Ley 26702 (359), the
+  traffic regulation (320), the Código Penal Militar Policial (95) and D. Leg.
+  1071 (77).
 
 ### Start clauses
 

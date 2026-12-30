@@ -6387,7 +6387,7 @@
   },
   "pe-codigo-penal-militar-policial-dleg-1094": {
     "titulo": "Código Penal Militar Policial",
-    "estado": "en revisión",
+    "estado": "verificado",
     "desde": "2010-09-02",
     "articulos": 514,
     "comienzos": [
@@ -6405,7 +6405,10 @@
         "ocurrencia": 2,
         "fin": "POR TANTO:"
       }
-    ]
+    ],
+    "contraste": {
+      "publicaciones": ["elperuano-decreto-legislativo-1094", "tc-exp-00022-2011", "elperuano-ley-32735"]
+    }
   },
   "pe-regimen-pensiones-servicios-civiles-dl-20530": {
     "titulo": "Régimen de Pensiones y Compensaciones por Servicios Civiles Prestados al Estado no Comprendidos en el Decreto Ley 19990",

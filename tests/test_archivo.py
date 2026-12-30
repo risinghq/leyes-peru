@@ -184,6 +184,20 @@ class IngestaTest(ConDirectorio):
         self.assertIn("4.1 La ejecución penal se rige", consultas["2026-12-20"].stdout)
         self.assertNotIn("Tribunal Constitucional", consultas["2026-12-20"].stderr)
 
+    def test_el_titulo_no_conserva_los_avisos_que_intercala_spij(self):
+        articulo = consulta("ver", "231", "--norma", "pe-codigo-penal-militar-policial-dleg-1094")
+
+        self.assertIn("*Apoyo de de las Fuerzas Armadas y la Policía Nacional*", articulo.stdout)
+
+    def test_la_modificacion_se_lee_aunque_spij_le_pegue_un_aviso(self):
+        articulo = ("ver", "77", "--norma", "pe-codigo-ninos-adolescentes-ley-27337", "--fecha")
+
+        antes = consulta(*articulo, "2015-05-07")
+        despues = consulta(*articulo, "2015-05-08")
+
+        self.assertNotIn("183-B", antes.stdout)
+        self.assertIn("183-B", despues.stdout)
+
     def test_los_articulos_incorporados_siguen_la_numeracion_del_texto_ordenado(self):
         norma = "pe-codigo-ejecucion-penal-dl-654"
         incorporado = consulta("ver", "71-A", "--fecha", "2025-05-11", "--norma", norma)
@@ -1439,6 +1453,18 @@ class ContrasteTest(ConCopia):
 
         cola = (self.copia / "revision/pe-codigo-penal-dl-635-contraste.tsv").read_text(encoding="utf-8")
         self.assertIn("referencia\tpor decidir\t\t5 la victima tenga discapacidad sea adulta mayor", cola)
+
+    def test_el_texto_que_dio_una_reforma_se_coteja_con_su_publicacion(self):
+        clave, catalogo = "pe-codigo-penal-militar-policial-dleg-1094", "catalogo/instrumentos.json"
+        registro = self.leer(catalogo)
+        registro[clave]["contraste"]["publicaciones"].remove("elperuano-ley-32735")
+        self.escribir(catalogo, registro)
+
+        consulta("construir", raiz=self.copia)
+
+        cola = (self.copia / f"revision/{clave}-contraste.tsv").read_text(encoding="utf-8")
+        self.assertIn("65\tpor decidir\t\tSi el militar o el policía colabora con cualquier grupo armado", cola)
+        self.assertNotIn("62\tpor decidir", cola)
 
     def test_una_derogacion_anunciada_en_otra_numeracion_queda_por_revisar(self):
         correcciones = "catalogo/correcciones/H759647.json"
