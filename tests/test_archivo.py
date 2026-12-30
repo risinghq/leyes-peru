@@ -1498,6 +1498,15 @@ class AnexosTest(unittest.TestCase):
             glosario.stdout,
         )
 
+    def test_una_tabla_de_siglas_se_lee_fila_por_fila(self):
+        siglas = consulta("ver", "3", "--norma", "pe-reglamento-ley-reforma-magisterial-ds-004-2013-ed")
+
+        self.assertEqual(siglas.returncode, 0, siglas.stderr)
+        self.assertIn("\n\nb) COPALE: Consejo Participativo Local de Educación\n\nc) COPARE:", siglas.stdout)
+        self.assertIn(
+            "\n\nm) SINEACE: Sistema Nacional de Evaluación, Acreditación y Certificación de la Calidad Educativa\n", siglas.stdout,
+        )
+
 
 class OpcionesTest(unittest.TestCase):
     def test_rechaza_las_opciones_que_no_tendrian_efecto(self):
@@ -1593,6 +1602,18 @@ class ContrasteTest(ConCopia):
 
         self.assertNotEqual(resultado.returncode, 0)
         self.assertIn(f"correcciones de {self.PODER_JUDICIAL} sobre una captura que no es suya: ['H75964']", resultado.stderr)
+
+    def test_una_errata_que_la_linea_ya_no_dice_se_rechaza(self):
+        correcciones = "catalogo/normas/pe-ley-general-sociedades-ley-26887/correcciones.json"
+        registradas = self.leer(correcciones)
+        errata = next(correccion for correccion in registradas if correccion.get("dice") == "constituyenla")
+        errata["dice"] = "constituyenlas"
+        self.escribir(correcciones, registradas)
+
+        resultado = consulta("check", raiz=self.copia)
+
+        self.assertNotEqual(resultado.returncode, 0)
+        self.assertIn("la línea H777285:181 debe decir una sola vez «constituyenlas» y lo dice 0", resultado.stderr)
 
     def test_una_decision_sin_su_diferencia_se_rechaza(self):
         decisiones = self.leer(self.DECISIONES)

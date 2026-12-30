@@ -12,5 +12,14 @@
     "leer": "\"Artículo 16-A. ",
     "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1243538",
     "ubicacion": "Artículo incorporado después del 16. La captura une el número y la letra."
+  },
+  {
+    "linea": "H1243538:1327",
+    "hasta": "H1243538:1352",
+    "empieza": "SDp =",
+    "leer": "SDp = (∑ SDi, desde i=1 hasta N) / N",
+    "linea_completa": true,
+    "fuente": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90010",
+    "ubicacion": "Disposición complementaria final quinta. La captura parte la fórmula en varias líneas."
   }
 ]

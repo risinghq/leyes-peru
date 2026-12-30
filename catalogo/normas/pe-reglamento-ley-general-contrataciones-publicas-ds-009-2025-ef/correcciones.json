@@ -78,5 +78,73 @@
     "linea_completa": true,
     "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/Boletin_de_Normas_Legales/2026/NL20260108.pdf",
     "ubicacion": "Artículo 3, numeral 373.3."
+  },
+  {
+    "linea": "H1394934:5979",
+    "dice": "materia",
+    "leer": "materia.",
+    "fuente": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=25",
+    "ubicacion": "Artículo 344. Errata de la captura."
+  },
+  {
+    "linea": "H1394934:6263",
+    "dice": "93.1del",
+    "leer": "93.1 del",
+    "fuente": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=25",
+    "ubicacion": "Artículo 363. Errata de la captura."
+  },
+  {
+    "linea": "H1394934:1442",
+    "hasta": "H1394934:1454",
+    "empieza": "Po=",
+    "leer": "Po = (Mb x Pmax) / Mo",
+    "linea_completa": true,
+    "fuente": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=25",
+    "ubicacion": "Artículo 74. La captura parte la fórmula en varias líneas."
+  },
+  {
+    "linea": "H1394934:1458",
+    "hasta": "H1394934:1462",
+    "empieza": "Po",
+    "leer": "Po = Puntaje de la oferta económica a evaluar",
+    "linea_completa": true,
+    "fuente": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=25",
+    "ubicacion": "Artículo 74. La captura parte la fórmula en varias líneas."
+  },
+  {
+    "linea": "H1394934:1467",
+    "hasta": "H1394934:1471",
+    "empieza": "Mo",
+    "leer": "Mo = Monto de la oferta económica",
+    "linea_completa": true,
+    "fuente": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=25",
+    "ubicacion": "Artículo 74. La captura parte la fórmula en varias líneas."
+  },
+  {
+    "linea": "H1394934:1476",
+    "hasta": "H1394934:1480",
+    "empieza": "Mb",
+    "leer": "Mb = Monto de la oferta económica más baja",
+    "linea_completa": true,
+    "fuente": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=25",
+    "ubicacion": "Artículo 74. La captura parte la fórmula en varias líneas."
+  },
+  {
+    "linea": "H1394934:1485",
+    "hasta": "H1394934:1489",
+    "empieza": "Pmax",
+    "leer": "Pmax = Puntaje máximo",
+    "linea_completa": true,
+    "fuente": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=25",
+    "ubicacion": "Artículo 74. La captura parte la fórmula en varias líneas."
+  },
+  {
+    "linea": "H1394934:2250",
+    "hasta": "H1394934:2262",
+    "empieza": "Penalidad diaria =",
+    "leer": "Penalidad diaria = (0.10 x monto) / (F x plazo)",
+    "linea_completa": true,
+    "fuente": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=25",
+    "ubicacion": "Artículo 120. La captura parte la fórmula en varias líneas."
   }
 ]

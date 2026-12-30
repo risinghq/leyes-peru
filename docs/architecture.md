@@ -71,6 +71,10 @@ with that part.
 A repealed article keeps its earlier versions. From the repeal on, queries show
 the repeal and searches skip the text.
 
+SPIJ writes each cell of a table of terms on its own line: the term, a lone `:`
+or `=`, and the definition. The reader joins each row into one paragraph. It
+knows the cells by the blank lines between them.
+
 SPIJ adds a heading to most articles of the Constitution. The published text has
 none, so the archive leaves those headings out.
 

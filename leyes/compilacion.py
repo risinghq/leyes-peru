@@ -1,4 +1,5 @@
 from functools import cache
+from itertools import pairwise
 
 from leyes import carpeta, enmiendas, fuentes, gramatica, notas_al_pie, spij, tablas, titulos
 from leyes.corpus import exigir_https, registros
@@ -11,6 +12,9 @@ ROTULOS = {
     "seccion": "Sección",
     "libro": "Libro",
 }
+SEPARADORES = {":": ": ", "=": " = "}
+ENTRE_CELDAS, ENTRE_RENGLONES = 4, 5
+"""Líneas que avanza la captura del SPIJ de una celda a otra, y dentro de una celda de un renglón al siguiente."""
 
 
 def instrumentos():
@@ -57,9 +61,23 @@ def ubicar(renglones, texto, ocurrencia):
     return exactas[ocurrencia - 1]
 
 
+def corregir_fragmento(renglones, correccion):
+    """Cambia unas palabras de una línea, que debe tenerlas una sola vez."""
+    linea, erratas = correccion["linea"], correccion["dice"]
+    posiciones = [i for i, (numero, renglon) in enumerate(renglones) if numero == linea and erratas in gramatica.compactar(renglon)]
+    veces = sum(gramatica.compactar(renglones[posicion][1]).count(erratas) for posicion in posiciones)
+    if veces != 1:
+        raise ValueError(f"la línea {linea} debe decir una sola vez «{erratas}» y lo dice {veces}")
+    posicion = posiciones[0]
+    renglones[posicion] = (linea, gramatica.compactar(renglones[posicion][1]).replace(erratas, correccion["leer"]))
+
+
 def corregir_lectura(renglones, correcciones):
     for correccion in correcciones:
         exigir_https(correccion["fuente"])
+        if "dice" in correccion:
+            corregir_fragmento(renglones, correccion)
+            continue
         esperado = correccion["empieza"]
         posiciones = [
             i for i, (linea, renglon) in enumerate(renglones)
@@ -100,7 +118,7 @@ def renglones(clave, registro, textos=None):
         for anexo, (desde, hasta) in zip(impresos, tramos_de_anexos(propios, fin, impresos)):
             acotados += unir_sangrados(propios[desde:hasta], anexo["sangria"]) if "sangria" in anexo else propios[desde:hasta]
         corregir_lectura(acotados, [c for c in correcciones if carpeta.captura_de(c) == parte["id"]])
-        leidos += reemplazar_referencias(acotados, parte.get("sustituciones", ()))
+        leidos += reemplazar_referencias(unir_definiciones(acotados), parte.get("sustituciones", ()))
     for inserto in registro.get("insertos", ()):
         posicion = ubicar(leidos, inserto["antes_de"], 1)
         ajenos = fuentes.lineas(inserto["id"])
@@ -130,6 +148,38 @@ def unir_sangrados(lineas, sangria):
             unidas[-1] = anterior, f"{previo.rstrip()} {texto.lstrip()}"
         else:
             unidas.append((numero, texto))
+    return unidas
+
+
+def unir_definiciones(lineas):
+    """Une en un párrafo cada fila de un glosario que el SPIJ imprime celda por celda: «ANP», «:» y la definición.
+
+    La captura avanza ENTRE_CELDAS líneas de una celda a la siguiente. La fila empieza en su primera celda, que puede
+    ser un numeral, y la definición sigue a ENTRE_RENGLONES, salvo que empiece ahí otra fila.
+    """
+    escritas = [(posicion, texto.strip()) for posicion, (_, texto) in enumerate(lineas) if texto.strip()]
+    lugares = [int(lineas[posicion][0].rsplit(":", 1)[1]) for posicion, _ in escritas]
+    avances = [siguiente - anterior for anterior, siguiente in pairwise(lugares)] + [0]
+
+    unidas = list(lineas)
+    siguiente_fila = 0
+    for i in range(1, len(escritas) - 1):
+        separador = SEPARADORES.get(escritas[i][1])
+        if separador is None or avances[i - 1:i + 1] != [ENTRE_CELDAS, ENTRE_CELDAS]:
+            continue
+
+        inicio, fin = i - 1, i + 1
+        while inicio > siguiente_fila and avances[inicio - 1] == ENTRE_CELDAS:
+            inicio -= 1
+        while avances[fin] == ENTRE_RENGLONES and avances[fin + 1] != ENTRE_CELDAS:
+            fin += 1
+        siguiente_fila = fin + 1
+
+        termino, definicion = (" ".join(texto for _, texto in celdas) for celdas in (escritas[inicio:i], escritas[i + 1:fin + 1]))
+        for posicion, _ in escritas[inicio:fin + 1]:
+            unidas[posicion] = lineas[posicion][0], ""
+        primera = escritas[inicio][0]
+        unidas[primera] = lineas[primera][0], f"{termino}{separador}{definicion}"
     return unidas
 
 

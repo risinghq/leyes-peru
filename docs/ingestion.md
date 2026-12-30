@@ -132,6 +132,19 @@ in the state `por revisar` needs a decision. These are the outcomes:
   after `\n`. Give the gazette as `fuente`. `leer` takes the place of the words
   in `empieza` and keeps the rest of the line. Add `"linea_completa": true` to
   replace the whole line, or to remove it with an empty `leer`.
+- **SPIJ glues two words, splits one or loses a final mark.** Add a correction
+  with `dice`, the wrong words, in place of `empieza`. The line must hold them
+  exactly once, and `leer` replaces only them. The comparison with the official
+  publication ignores spaces and marks, so it does not show these faults. Search
+  for them after each new capture:
+
+  ```sh
+  python herramientas/revisar-espaciado.py pe-codigo-penal-dl-635 --guardar capturas/erratas.json
+  ```
+
+  It proposes only what the publication prints otherwise. Read each proposal: a
+  publication also splits words, and a title can match the words of a sentence.
+
 - **SPIJ splits a table cell into several lines.** Add a correction with
   `hasta`, the last line of the cell. `leer` takes the place of all the lines
   from `linea` to `hasta`.

@@ -31,12 +31,7 @@ a law once its publications are at hand.
 | Ley 26790, on health insurance    | D. U. 008-2000                                                      |
 | Ley 26912, on the Mivivienda fund | D. U. 091-2000, 020-2001, 072-2001 and 008-2002                     |
 
-## 2. Correct what the reader gets wrong
-
-- The last batch found glued words, split formulas and lost full stops in
-  verified laws. Search all the texts for the same patterns.
-
-## 3. Grow the archive
+## 2. Grow the archive
 
 The index of SPIJ has 1,890 laws, decree laws and legislative decrees that the
 archive lacks. Of these, 858 only create or change a district or a province. The
