@@ -1,0 +1,21 @@
+{
+  "titulo": "Reglamento de la Ley de Procedimiento de Ejecución Coactiva",
+  "estado": "verificado",
+  "inventario": "19",
+  "desde": "2003-05-28",
+  "articulos": 16,
+  "capturas": [
+    {
+      "id": "H845710",
+      "inicio": "REGLAMENTO DE LA LEY DE PROCEDIMIENTO DE EJECUCIÓN COACTIVA",
+      "ocurrencia": 1
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-ejecucion-coactiva-ds-069-2003-ef",
+    "fecha": "2026-06-25",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto y Alcance$)"
+    ]
+  }
+}

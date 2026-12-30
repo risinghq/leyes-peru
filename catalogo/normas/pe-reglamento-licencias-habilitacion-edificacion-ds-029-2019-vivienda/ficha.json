@@ -1,0 +1,25 @@
+{
+  "titulo": "Reglamento de Licencias de Habilitación Urbana y Licencias de Edificación",
+  "estado": "verificado",
+  "inventario": "32",
+  "desde": "2019-11-07",
+  "articulos": 89,
+  "capturas": [
+    {
+      "id": "H1247462",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 1
+    }
+  ],
+  "cuadros": [
+    "H1247462:2356"
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-licencias-habilitacion-edificacion-ds-029-2019-vivienda",
+    "fecha": "2024-09-29",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "edicion": true
+}

@@ -17,17 +17,7 @@ python -m leyes check
 On December 30, 2026 the archive has 425 texts: 355 `verificado` and 70
 `en revisión`. Every law in the list of El Peruano is archived and verified.
 
-## 1. Give each law one folder
-
-What is decided about one law is spread over `instrumentos`, `contrastes`,
-`revision`, `suspensiones`, `ultractividad`, `correcciones` and the
-`enmiendas-*` files, under three kinds of key. Put it all in
-`catalogo/normas/<law>/`.
-
-The step closes when the program loads the same records as before and no derived
-file in `revision/` or `normas/` changes.
-
-## 2. Build only what changed
+## 1. Build only what changed
 
 `construir` and `check` read every law each time, on one core. That takes about
 a minute with 425 laws, and grows with each one.
@@ -37,7 +27,7 @@ a minute with 425 laws, and grows with each one.
 3. Skip a law whose sources, decisions and program have not changed. CI keeps
    building all of them.
 
-## 3. Finish the 70 laws in review
+## 2. Finish the 70 laws in review
 
 El Peruano has no compilation of these laws. Each needs its publication and that
 of every act that gave it text. [Adding and updating sources](ingestion.md) has
@@ -59,7 +49,7 @@ Before the next batch, add two things that this work showed are missing:
 
 Record here each law whose publications cannot be found.
 
-## 4. Correct what the reader gets wrong
+## 3. Correct what the reader gets wrong
 
 - About 1,100 articles store their title as the first paragraph, because SPIJ
   prints a full stop after it. No text is lost.
@@ -70,11 +60,11 @@ Record here each law whose publications cannot be found.
 - The last batch found glued words, split formulas and lost full stops in
   verified laws. Search all the texts for the same patterns.
 
-## 5. Grow the archive
+## 4. Grow the archive
 
 The index of SPIJ has 1,890 laws, decree laws and legislative decrees that the
 archive lacks. Of these, 858 only create or change a district or a province. The
-other 1,032 are the backlog. Do steps 1 and 2 first.
+other 1,032 are the backlog. Do step 1 first.
 
 `python -m leyes indice --estado ausente` prints them. The index does not say
 which are repealed, so confirm that before you archive one.

@@ -1,0 +1,24 @@
+{
+  "titulo": "Ley de Conciliación",
+  "estado": "verificado",
+  "inventario": "13",
+  "desde": "1998-01-12",
+  "articulos": 38,
+  "capturas": [
+    {
+      "id": "H776930",
+      "inicio": "CAPITULO I",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-conciliacion-ley-26872",
+    "fecha": "2021-11-18",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true
+}

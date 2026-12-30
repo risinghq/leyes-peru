@@ -1443,7 +1443,8 @@ class OpcionesTest(unittest.TestCase):
 
 
 class ContrasteTest(ConCopia):
-    DECISIONES = "catalogo/contrastes/pe-codigo-penal-dl-635.json"
+    DECISIONES = "catalogo/normas/pe-codigo-penal-dl-635/contraste.json"
+    PODER_JUDICIAL = "pe-ley-organica-poder-judicial-tuo-ds-017-93-jus"
 
     def test_un_codigo_verificado_no_admite_diferencias_por_decidir(self):
         decisiones = self.leer(self.DECISIONES)
@@ -1458,7 +1459,7 @@ class ContrasteTest(ConCopia):
                 self.assertIn("conserva diferencias por decidir", resultado.stderr)
 
     def test_lo_que_falta_en_el_corpus_aparece_desde_la_referencia(self):
-        correcciones = "catalogo/correcciones/H682692.json"
+        correcciones = "catalogo/normas/pe-codigo-penal-dl-635/correcciones.json"
         self.escribir(correcciones, [
             correccion for correccion in self.leer(correcciones) if "5. La víctima tenga discapacidad" not in correccion["leer"]
         ])
@@ -1469,10 +1470,11 @@ class ContrasteTest(ConCopia):
         self.assertIn("referencia\tpor decidir\t\t5 la victima tenga discapacidad sea adulta mayor", cola)
 
     def test_el_texto_que_dio_una_reforma_se_coteja_con_su_publicacion(self):
-        clave, catalogo = "pe-codigo-penal-militar-policial-dleg-1094", "catalogo/instrumentos.json"
-        registro = self.leer(catalogo)
-        registro[clave]["contraste"]["publicaciones"].remove("elperuano-ley-32735")
-        self.escribir(catalogo, registro)
+        clave = "pe-codigo-penal-militar-policial-dleg-1094"
+        archivo = f"catalogo/normas/{clave}/ficha.json"
+        ficha = self.leer(archivo)
+        ficha["contraste"]["publicaciones"].remove("elperuano-ley-32735")
+        self.escribir(archivo, ficha)
 
         consulta("construir", raiz=self.copia)
 
@@ -1481,21 +1483,33 @@ class ContrasteTest(ConCopia):
         self.assertNotIn("62\tpor decidir", cola)
 
     def test_una_derogacion_anunciada_en_otra_numeracion_queda_por_revisar(self):
-        correcciones = "catalogo/correcciones/H759647.json"
+        correcciones = f"catalogo/normas/{self.PODER_JUDICIAL}/correcciones.json"
         self.escribir(correcciones, [c for c in self.leer(correcciones) if c["linea"] != "H759647:3692"])
 
         consulta("construir", raiz=self.copia)
 
-        cola = (self.copia / "revision/pe-ley-organica-poder-judicial-tuo-ds-017-93-jus.tsv").read_text(encoding="utf-8")
+        cola = (self.copia / f"revision/{self.PODER_JUDICIAL}.tsv").read_text(encoding="utf-8")
         self.assertIn("223\tpor revisar\tH759647:3692\tmodificación anunciada sin su texto", cola)
 
-    def test_las_correcciones_de_una_captura_desconocida_se_rechazan(self):
-        (self.copia / "catalogo/correcciones/H759647.json").rename(self.copia / "catalogo/correcciones/H75964.json")
+    def test_un_archivo_que_el_programa_no_leeria_se_rechaza(self):
+        propia = self.copia / "catalogo/normas" / self.PODER_JUDICIAL
+        (propia / "correcciones.json").rename(propia / "correccion.json")
 
         resultado = consulta("check", raiz=self.copia)
 
         self.assertNotEqual(resultado.returncode, 0)
-        self.assertIn("decisiones sin su norma o su captura en catalogo/correcciones: ['H75964']", resultado.stderr)
+        self.assertIn(f"nombre desconocido en catalogo/normas: ['{self.PODER_JUDICIAL}/correccion.json']", resultado.stderr)
+
+    def test_las_correcciones_de_una_captura_ajena_se_rechazan(self):
+        correcciones = f"catalogo/normas/{self.PODER_JUDICIAL}/correcciones.json"
+        registradas = self.leer(correcciones)
+        registradas[0]["linea"] = "H75964:1"
+        self.escribir(correcciones, registradas)
+
+        resultado = consulta("check", raiz=self.copia)
+
+        self.assertNotEqual(resultado.returncode, 0)
+        self.assertIn(f"correcciones de {self.PODER_JUDICIAL} sobre una captura que no es suya: ['H75964']", resultado.stderr)
 
     def test_una_decision_sin_su_diferencia_se_rechaza(self):
         decisiones = self.leer(self.DECISIONES)

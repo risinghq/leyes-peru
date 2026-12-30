@@ -1,0 +1,28 @@
+{
+  "titulo": "Reglamento para la Gestión Forestal",
+  "estado": "verificado",
+  "inventario": "100010",
+  "desde": "2015-10-01",
+  "articulos": 217,
+  "capturas": [
+    {
+      "id": "H1137348",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 2,
+      "fin": "ANEXO Nº 1",
+      "ocurrencia_fin": 2
+    }
+  ],
+  "cuadros": [
+    "H1137348:3404"
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-gestion-forestal-ds-018-2015-minagri",
+    "fecha": "2026-06-13",
+    "cabeceras": [
+      "\\A[\\s\\S]*(?=^TÍTULO I$)",
+      "^ANEXO N[º°o.]* ?1$[\\s\\S]*\\Z"
+    ]
+  },
+  "aviso": "Faltan los anexos."
+}

@@ -1,0 +1,24 @@
+{
+  "titulo": "Reglamento de la Ley Marco de Aseguramiento Universal en Salud",
+  "estado": "verificado",
+  "inventario": "120043",
+  "desde": "2010-04-04",
+  "articulos": 154,
+  "capturas": [
+    {
+      "id": "H1006222",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 1,
+      "fin": "ANEXO"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-aseguramiento-universal-salud-ds-008-2010-sa",
+    "fecha": "2024-05-10",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^ANEXO \\(\\*\\)$[\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true
+}

@@ -5,16 +5,15 @@ artículo no la muestran. Aquí consta qué ley la dispuso, desde cuándo y hast
 cuándo.
 """
 
-from leyes import gramatica
-from leyes.corpus import exigir_https, leer_json
+from leyes import carpeta, gramatica
+from leyes.corpus import exigir_https
 
-CATALOGO = "catalogo/suspensiones.json"
 SIN_CESE = "9999-12-31"
 """Un texto temporal que ninguna norma prorrogó, o una suspensión a la que la ley no puso término."""
 
 
 def periodos(clave):
-    return leer_json(CATALOGO).get(clave, [])
+    return carpeta.lista(clave, "suspensiones")
 
 
 def avisos(clave, unidad, dia):
@@ -55,4 +54,4 @@ def revisar(clave, unidades):
     for unidad in con_texto.values():
         for nota in unidad.notas:
             if gramatica.SUSPENSION.search(nota.texto) and (unidad.id, nota.acto) not in registradas:
-                raise ValueError(f"suspensión sin registro en {CATALOGO}: {clave}, {unidad.id}, {nota.linea}")
+                raise ValueError(f"suspensión sin registro en {carpeta.ruta(clave, 'suspensiones')}: {unidad.id}, {nota.linea}")

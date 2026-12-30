@@ -1,0 +1,28 @@
+{
+  "titulo": "Reglamento para la Gestión de Fauna Silvestre",
+  "estado": "verificado",
+  "inventario": "100010",
+  "desde": "2015-10-01",
+  "articulos": 201,
+  "capturas": [
+    {
+      "id": "H1137349",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 2,
+      "fin": "ANEXO Nº 1",
+      "ocurrencia_fin": 2
+    }
+  ],
+  "cuadros": [
+    "H1137349:3115"
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-gestion-fauna-silvestre-ds-019-2015-minagri",
+    "fecha": "2026-06-13",
+    "cabeceras": [
+      "\\A[\\s\\S]*(?=^TÍTULO I$)",
+      "^ANEXO N[º°o.]* ?1$[\\s\\S]*\\Z"
+    ]
+  },
+  "aviso": "Faltan los anexos."
+}

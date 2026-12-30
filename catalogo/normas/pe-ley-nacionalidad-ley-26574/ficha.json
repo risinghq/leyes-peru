@@ -1,0 +1,25 @@
+{
+  "titulo": "Ley de Nacionalidad",
+  "estado": "verificado",
+  "inventario": "62",
+  "desde": "1996-01-12",
+  "articulos": 11,
+  "capturas": [
+    {
+      "id": "H769742",
+      "inicio": "Artículo 1.- La presente Ley",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-nacionalidad-ley-26574",
+    "fecha": "2024-05-27",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- La presente Ley)",
+      "^Comun[íi]qu[\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true,
+  "aviso": "La Ley 32421, publicada el 15 de agosto de 2025, derogará esta ley el día siguiente de la publicación de su reglamento, que aún no se publica."
+}

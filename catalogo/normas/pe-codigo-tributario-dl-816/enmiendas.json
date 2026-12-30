@@ -1,0 +1,190 @@
+[
+  {
+    "unidad": "165",
+    "acto": "ley-32335",
+    "entero": true,
+    "tramos": [
+      {
+        "lineas": [
+          30,
+          31
+        ],
+        "sumilla": true,
+        "unir": true
+      },
+      {
+        "lineas": [
+          32,
+          39
+        ],
+        "unir": true
+      },
+      {
+        "lineas": [
+          40,
+          44
+        ],
+        "unir": true
+      }
+    ]
+  },
+  {
+    "unidad": "180",
+    "acto": "ley-32335",
+    "entero": true,
+    "tramos": [
+      {
+        "lineas": [
+          45,
+          45
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          46,
+          51
+        ],
+        "unir": true
+      },
+      {
+        "lineas": [
+          52,
+          59
+        ],
+        "unir": true
+      },
+      {
+        "lineas": [
+          60,
+          62
+        ],
+        "unir": true
+      },
+      {
+        "lineas": [
+          63,
+          67
+        ],
+        "unir": true
+      },
+      {
+        "lineas": [
+          68,
+          70
+        ],
+        "unir": true
+      },
+      {
+        "lineas": [
+          71,
+          71
+        ]
+      },
+      {
+        "lineas": [
+          72,
+          74
+        ],
+        "unir": true
+      },
+      {
+        "lineas": [
+          75,
+          77
+        ],
+        "unir": true
+      },
+      {
+        "lineas": [
+          78,
+          84
+        ],
+        "unir": true
+      },
+      {
+        "lineas": [
+          85,
+          89
+        ],
+        "unir": true
+      },
+      {
+        "lineas": [
+          90,
+          95
+        ],
+        "unir": true
+      },
+      {
+        "lineas": [
+          96,
+          98
+        ],
+        "unir": true
+      },
+      {
+        "lineas": [
+          99,
+          112
+        ],
+        "unir": true
+      },
+      {
+        "lineas": [
+          113,
+          121
+        ],
+        "unir": true
+      },
+      {
+        "lineas": [
+          122,
+          130
+        ],
+        "unir": true
+      },
+      {
+        "lineas": [
+          131,
+          135
+        ],
+        "unir": true
+      },
+      {
+        "lineas": [
+          136,
+          138
+        ],
+        "unir": true
+      },
+      {
+        "lineas": [
+          139,
+          142
+        ],
+        "unir": true
+      },
+      {
+        "lineas": [
+          143,
+          146
+        ],
+        "unir": true
+      },
+      {
+        "lineas": [
+          147,
+          148
+        ],
+        "unir": true
+      },
+      {
+        "lineas": [
+          149,
+          149
+        ]
+      }
+    ]
+  }
+]

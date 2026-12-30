@@ -1,0 +1,21 @@
+{
+  "titulo": "Reglamento de la Ley 30403, Ley que prohíbe el uso del castigo físico y humillante contra los niños, niñas y adolescentes",
+  "estado": "verificado",
+  "inventario": "91",
+  "desde": "2018-06-10",
+  "articulos": 18,
+  "capturas": [
+    {
+      "id": "H1209013",
+      "inicio": "CAPÍTULO I",
+      "ocurrencia": 1
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-castigo-fisico-ds-003-2018-mimp",
+    "fecha": "2018-06-10",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+    ]
+  }
+}

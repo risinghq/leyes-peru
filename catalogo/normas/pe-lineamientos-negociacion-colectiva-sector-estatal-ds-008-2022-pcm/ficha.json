@@ -1,0 +1,21 @@
+{
+  "titulo": "Lineamientos para la implementación de la Ley 31188, Ley de Negociación Colectiva en el Sector Estatal",
+  "estado": "verificado",
+  "inventario": "65",
+  "desde": "2022-01-21",
+  "articulos": 43,
+  "capturas": [
+    {
+      "id": "H1302344",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 1
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-lineamientos-negociacion-colectiva-sector-estatal-ds-008-2022-pcm",
+    "fecha": "2025-05-28",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  }
+}

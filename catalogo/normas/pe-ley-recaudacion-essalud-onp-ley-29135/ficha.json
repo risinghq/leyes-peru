@@ -1,0 +1,32 @@
+{
+  "titulo": "Ley que establece el porcentaje que EsSalud y la ONP pagan a la SUNAT",
+  "estado": "verificado",
+  "desde": "2008-01-01",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-ley-29135",
+      "elperuano-decreto-legislativo-1172"
+    ]
+  },
+  "articulos": 7,
+  "comienzos": [
+    {
+      "desde": "2007-11-19",
+      "unidades": [
+        "finales-segunda",
+        "finales-tercera",
+        "finales-articulo-2"
+      ],
+      "clausula": "con excepción de la Segunda y Tercera Disposiciones Finales, que entran en vigencia al día siguiente de la publicación de la norma",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H953971"
+    }
+  ],
+  "capturas": [
+    {
+      "id": "H953971",
+      "inicio": "Artículo 1.- Facultades de EsSalud",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor Presidente de la República para su"
+    }
+  ]
+}

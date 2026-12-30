@@ -1,0 +1,42 @@
+{
+  "titulo": "Nueva Ley Procesal del Trabajo",
+  "estado": "verificado",
+  "inventario": "48",
+  "desde": "2010-07-15",
+  "articulos": 68,
+  "capturas": [
+    {
+      "id": "H1001319",
+      "inicio": "TÍTULO PRELIMINAR",
+      "ocurrencia": 1,
+      "fin": "Comunícase al señor"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-nueva-ley-procesal-trabajo-ley-29497",
+    "fecha": "2026-01-25",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "(?<=”) Numeral\\s+modificado por el artículo 1\\s+de la Ley N° 32155,\\s+publicada el 7 de noviembre de 2024\\.",
+      "^Comun[íi][qc][\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true,
+  "comienzos": [
+    {
+      "desde": "2010-01-16",
+      "unidades": [
+        "transitorias-primera",
+        "transitorias-segunda",
+        "transitorias-tercera",
+        "transitorias-cuarta",
+        "transitorias-quinta",
+        "transitorias-sexta",
+        "transitorias-setima",
+        "transitorias-octava"
+      ],
+      "clausula": "a excepción de lo dispuesto en las Disposiciones Transitorias, que entran en vigencia al día siguiente de su publicación",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29497.pdf"
+    }
+  ]
+}

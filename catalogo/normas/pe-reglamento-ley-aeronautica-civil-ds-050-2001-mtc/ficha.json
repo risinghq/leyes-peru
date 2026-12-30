@@ -1,0 +1,22 @@
+{
+  "titulo": "Reglamento de la Ley de Aeronáutica Civil",
+  "estado": "verificado",
+  "inventario": "70007",
+  "desde": "2001-12-27",
+  "articulos": 330,
+  "capturas": [
+    {
+      "id": "H818624",
+      "inicio": "TITULO I",
+      "ocurrencia": 1
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-ley-aeronautica-civil-ds-050-2001-mtc",
+    "fecha": "2026-03-06",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "edicion": true
+}

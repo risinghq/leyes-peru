@@ -1,0 +1,38 @@
+{
+  "titulo": "Ley General de Contrataciones Públicas",
+  "estado": "verificado",
+  "inventario": "25",
+  "desde": "2025-04-22",
+  "articulos": 100,
+  "capturas": [
+    {
+      "id": "H1379381",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 1,
+      "fin": "Comuníquese a la señora"
+    }
+  ],
+  "comienzos": [
+    {
+      "desde": "2024-06-25",
+      "unidades": [
+        "complementarias-finales-decima-tercera",
+        "complementarias-finales-decima-sexta",
+        "complementarias-finales-decima-novena",
+        "complementarias-finales-vigesima-octava",
+        "complementaria-modificatoria-unica"
+      ],
+      "clausula": "La presente norma entra en vigor a los noventa días calendario contados a partir del día siguiente a la publicación de su reglamento, excepto la décima tercera, décima sexta, décima novena y vigésima octava disposiciones complementarias finales, así como la única disposición complementaria modificatoria, que entran en vigor a partir del día siguiente de la publicación de la presente ley en el diario oficial El Peruano.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32069-TXM.pdf"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-general-contrataciones-publicas-ley-32069",
+    "fecha": "2026-10-22",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^Comuníquese a la señora[\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true
+}

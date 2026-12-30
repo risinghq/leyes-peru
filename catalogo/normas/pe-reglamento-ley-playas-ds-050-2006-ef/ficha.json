@@ -1,0 +1,24 @@
+{
+  "titulo": "Reglamento de la Ley 26856, que declara que las playas son bienes de uso público, inalienables e imprescriptibles",
+  "estado": "verificado",
+  "inventario": "57",
+  "desde": "2006-04-27",
+  "articulos": 37,
+  "capturas": [
+    {
+      "id": "H915311",
+      "inicio": "CAPÍTULO I",
+      "ocurrencia": 1,
+      "fin": "ANEXO DEL REGLAMENTO DE LA LEY Nº 26856, LEY DE PLAYAS"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-ley-playas-ds-050-2006-ef",
+    "fecha": "2006-04-27",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+      "^ANEXO DEL REGLAMENTO DE LA LEY[\\s\\S]*\\Z"
+    ]
+  },
+  "aviso": "Falta el anexo, con el formato de denuncia."
+}

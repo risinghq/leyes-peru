@@ -1,0 +1,23 @@
+{
+  "titulo": "Reglamento de la Ley 28051, de prestaciones alimentarias en beneficio de los trabajadores sujetos al régimen laboral de la actividad privada",
+  "estado": "verificado",
+  "inventario": "75",
+  "desde": "2003-10-29",
+  "articulos": 29,
+  "capturas": [
+    {
+      "id": "H853224",
+      "inicio": "CAPÍTULO I",
+      "ocurrencia": 1,
+      "fin": "Dado en la Casa de Gobierno"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-prestaciones-alimentarias-ds-013-2003-tr",
+    "fecha": "2006-10-30",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+      "^Dado en la Casa de Gobierno[\\s\\S]*\\Z"
+    ]
+  }
+}

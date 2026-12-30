@@ -1,0 +1,22 @@
+{
+  "titulo": "Reglamento del Decreto Legislativo 1095, Reglas de Empleo y Uso de la Fuerza por parte de las Fuerzas Armadas",
+  "estado": "verificado",
+  "inventario": "100007",
+  "desde": "2020-03-16",
+  "articulos": 47,
+  "capturas": [
+    {
+      "id": "H1257070",
+      "inicio": "Título Preliminar",
+      "ocurrencia": 1
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-uso-fuerza-ffaa-ds-003-2020-de",
+    "fecha": "2026-04-03",
+    "cabeceras": [
+      "\\A[\\s\\S]*^(?=TÍTULO PRELIMINAR$)"
+    ]
+  },
+  "edicion": true
+}

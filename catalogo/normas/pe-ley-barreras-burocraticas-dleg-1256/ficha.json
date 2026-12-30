@@ -1,0 +1,24 @@
+{
+  "titulo": "Ley de Prevención y Eliminación de Barreras Burocráticas",
+  "estado": "verificado",
+  "inventario": "90013",
+  "desde": "2016-12-09",
+  "articulos": 52,
+  "capturas": [
+    {
+      "id": "H1169388",
+      "inicio": "TITULO I",
+      "ocurrencia": 1,
+      "fin": "POR TANTO:"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-barreras-burocraticas-dleg-1256",
+    "fecha": "2026-05-09",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true
+}

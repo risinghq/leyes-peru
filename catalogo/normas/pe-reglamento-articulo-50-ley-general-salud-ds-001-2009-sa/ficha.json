@@ -1,0 +1,22 @@
+{
+  "titulo": "Reglamento del artículo 50 de la Ley General de Salud",
+  "estado": "verificado",
+  "inventario": "30001",
+  "desde": "2009-02-01",
+  "articulos": 7,
+  "capturas": [
+    {
+      "id": "H979619",
+      "inicio": "REGLAMENTO DEL ARTÍCULO 50 DE LA LEY Nº 26842, LEY GENERAL DE SALUD",
+      "ocurrencia": 1
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-articulo-50-ley-general-salud-ds-001-2009-sa",
+    "fecha": "2026-05-17",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^LEY N° 26842, LEY GENERAL DE SALUD$)"
+    ]
+  },
+  "edicion": true
+}

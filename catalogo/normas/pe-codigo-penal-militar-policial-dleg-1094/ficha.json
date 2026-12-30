@@ -1,0 +1,32 @@
+{
+  "titulo": "Código Penal Militar Policial",
+  "estado": "verificado",
+  "desde": "2010-09-02",
+  "articulos": 514,
+  "comienzos": [
+    {
+      "desde": "2011-01-01",
+      "unidades": [
+        "143..311",
+        "317..514"
+      ],
+      "clausula": "La Parte Procesal contenida en el Libro Tercero del presente Código, con excepción de los artículos 312 al 316 así como el Libro Cuarto sobre Ejecución Penal, entrarán en vigencia el 1 de enero del 2011",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682700"
+    }
+  ],
+  "capturas": [
+    {
+      "id": "H682700",
+      "inicio": "TÍTULO PRELIMINAR",
+      "ocurrencia": 2,
+      "fin": "POR TANTO:"
+    }
+  ],
+  "contraste": {
+    "publicaciones": [
+      "elperuano-decreto-legislativo-1094",
+      "tc-exp-00022-2011",
+      "elperuano-ley-32735"
+    ]
+  }
+}

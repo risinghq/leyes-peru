@@ -1,0 +1,22 @@
+{
+  "titulo": "Reglamento de la Sociedad por Acciones Cerrada Simplificada",
+  "estado": "verificado",
+  "inventario": "31",
+  "desde": "2019-10-02",
+  "articulos": 25,
+  "capturas": [
+    {
+      "id": "H1244854",
+      "inicio": "CAPÍTULO I",
+      "ocurrencia": 1
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-sociedad-acciones-cerrada-simplificada-ds-312-2019-ef",
+    "fecha": "2019-10-02",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+    ]
+  },
+  "edicion": true
+}

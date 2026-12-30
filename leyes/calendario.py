@@ -4,17 +4,18 @@ Las versiones de un artículo dicen cuál era su texto. El calendario dice dónd
 aplicaba ese texto en una fecha.
 """
 
-from leyes.corpus import ROOT, exigir_https, leer_json
+from leyes import carpeta
+from leyes.corpus import exigir_https
 
 
-def ruta(clave):
-    return ROOT / "catalogo/calendarios" / f"{clave}.json"
+def tiene_calendario(clave):
+    return carpeta.leer(clave, "calendario") is not None
 
 
 def calendario(clave):
-    if not ruta(clave).is_file():
+    if not tiene_calendario(clave):
         raise ValueError(f"la norma no tiene un calendario por distrito judicial: {clave}")
-    return leer_json(ruta(clave).relative_to(ROOT))
+    return carpeta.leer(clave, "calendario")
 
 
 def buscar_distrito(clave, nombre):
@@ -43,7 +44,7 @@ def materias_en(clave, distrito, dia):
 
 
 def avisos(clave, unidad, dia, nombre=None):
-    if nombre is None and not ruta(clave).is_file():
+    if nombre is None and not tiene_calendario(clave):
         return
     distrito = nombre and buscar_distrito(clave, nombre)
     distritos = calendario(clave)["distritos"]
@@ -82,7 +83,7 @@ def lista(clave):
 
 def revisar(clave, unidades):
     """Comprueba el calendario de la norma. Devuelve el número de distritos."""
-    if not ruta(clave).is_file():
+    if not tiene_calendario(clave):
         return 0
     registro = calendario(clave)
     nombres = [distrito["nombre"] for distrito in registro["distritos"]]

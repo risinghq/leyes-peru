@@ -1,7 +1,7 @@
 from functools import cache
 
-from leyes import enmiendas, fuentes, gramatica, notas_al_pie, spij
-from leyes.corpus import exigir_https, leer_json, leer_lista, registros
+from leyes import carpeta, enmiendas, fuentes, gramatica, notas_al_pie, spij
+from leyes.corpus import exigir_https, registros
 
 CONSTITUCION = "constitucion-1993"
 ROTULOS = {
@@ -14,7 +14,7 @@ ROTULOS = {
 
 
 def instrumentos():
-    return leer_json("catalogo/instrumentos.json")
+    return carpeta.fichas()
 
 
 def instrumento(clave):
@@ -88,17 +88,15 @@ def reemplazar_referencias(renglones, sustituciones):
     return renglones
 
 
-def renglones(registro, textos=None):
+def renglones(clave, registro, textos=None):
+    correcciones = carpeta.lista(clave, "correcciones")
     leidos = []
     for parte in registro["capturas"]:
         propios = fuentes.lineas(parte["id"], (textos or {}).get(parte["id"]))
         fin = ubicar(propios, parte["fin"], parte.get("ocurrencia_fin", 1)) if "fin" in parte else len(propios)
         inicio = ubicar(propios, parte["inicio"], parte["ocurrencia"])
         acotados = propios[inicio:fin]
-        # Otra norma puede leer de la misma captura un tramo distinto, con sus propias correcciones.
-        ajenas = {linea for linea, _ in propios[:inicio] + propios[fin:]}
-        correcciones = leer_lista(f"catalogo/correcciones/{parte['id']}.json")
-        corregir_lectura(acotados, [c for c in correcciones if c.get("linea") not in ajenas])
+        corregir_lectura(acotados, [c for c in correcciones if carpeta.captura_de(c) == parte["id"]])
         leidos += reemplazar_referencias(acotados, parte.get("sustituciones", ()))
     for inserto in registro.get("insertos", ()):
         posicion = ubicar(leidos, inserto["antes_de"], 1)
@@ -118,24 +116,6 @@ def quitar_punto_a_titulos(lineas, excepciones):
         encabeza = gramatica.ARTICULO.match(siguiente) or gramatica.DISPOSICION.match(siguiente)
         es_titulo = encabeza and numero not in excepciones and gramatica.es_rotulo(titulo)
         yield numero, titulo if es_titulo else texto
-
-
-def resoluciones(clave):
-    return leer_lista(f"revision/{clave}.json")
-
-
-def revisar_decisiones():
-    """Un archivo con el nombre equivocado no se leería, y sus decisiones faltarían sin aviso."""
-    capturas = {parte["id"] for registro in instrumentos().values() for parte in registro["capturas"]}
-    duenos = {"catalogo/correcciones": capturas, "catalogo/contrastes": instrumentos().keys(), "revision": instrumentos().keys()}
-
-    archivos = 0
-    for directorio, claves in duenos.items():
-        decididas = registros(directorio).keys()
-        if ajenas := decididas - claves:
-            raise ValueError(f"decisiones sin su norma o su captura en {directorio}: {sorted(ajenas)}")
-        archivos += len(decididas)
-    return archivos
 
 
 def incorporaciones(registro, lineas):
@@ -212,22 +192,21 @@ def leer(clave, textos=None):
 
 
 def componer(clave, registro, textos=None):
-    lineas = renglones(registro, textos)
+    lineas = renglones(clave, registro, textos)
     if registro.get("notas_al_pie"):
         lineas = list(notas_al_pie.separar(lineas, registro["desde"], vigencias()))
     if "titulos_con_punto" in registro:
         lineas = list(quitar_punto_a_titulos(lineas, registro["titulos_con_punto"]["salvo"]))
     lector = spij.Lector(
         registro["desde"], registro.get("acto_base", clave), vigencias(),
-        registro.get("secciones", ()), resoluciones(clave), edicion=registro.get("edicion", False), actos=actos(),
+        registro.get("secciones", ()), carpeta.lista(clave, "resoluciones"), edicion=registro.get("edicion", False), actos=actos(),
         incorporaciones=dict(incorporaciones(registro, lineas)), comienzos=comienzos(registro),
         repetidos=registro.get("numeros_repetidos", ()), cuadros=registro.get("cuadros", ()), citados=registro.get("citados", ()),
         sin_punto_final=registro.get("sin_punto_final", ()),
     )
     norma = lector.leer(lineas)
     fechar_parrafos(norma, registro)
-    if "enmiendas" in registro:
-        enmiendas.aplicar(norma, leer_json(registro["enmiendas"]), actos())
+    enmiendas.aplicar(norma, carpeta.lista(clave, "enmiendas"), actos())
     return norma
 
 

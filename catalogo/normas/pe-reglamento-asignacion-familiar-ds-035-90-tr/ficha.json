@@ -1,0 +1,22 @@
+{
+  "titulo": "Reglamento de la Ley de Asignación Familiar",
+  "estado": "verificado",
+  "inventario": "120018",
+  "desde": "1990-06-08",
+  "articulos": 12,
+  "capturas": [
+    {
+      "id": "H747716",
+      "inicio": "Artículo 1.-",
+      "ocurrencia": 1,
+      "fin": "Dado en la Casa de Gobierno"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-asignacion-familiar-ds-035-90-tr",
+    "fecha": "2023-03-02",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.-)"
+    ]
+  }
+}

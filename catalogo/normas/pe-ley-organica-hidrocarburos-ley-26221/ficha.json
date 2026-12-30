@@ -1,0 +1,23 @@
+{
+  "titulo": "Ley Orgánica de Hidrocarburos",
+  "estado": "verificado",
+  "inventario": "81",
+  "desde": "1993-11-18",
+  "articulos": 90,
+  "capturas": [
+    {
+      "id": "H759990",
+      "inicio": "TITULO I",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al Presidente de la República para su promulgación."
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-organica-hidrocarburos-ley-26221",
+    "fecha": "2005-10-15",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "aviso": "El Texto Único Ordenado del Decreto Supremo 042-2005-EM reúne esta ley y sus cambios sin alterar la numeración."
+}

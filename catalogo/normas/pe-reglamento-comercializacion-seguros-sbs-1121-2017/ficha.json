@@ -1,0 +1,23 @@
+{
+  "titulo": "Reglamento de Comercialización de Productos de Seguros",
+  "estado": "verificado",
+  "inventario": "90010",
+  "desde": "2017-04-30",
+  "articulos": 26,
+  "capturas": [
+    {
+      "id": "H1176615",
+      "inicio": "CAPITULO I",
+      "ocurrencia": 1,
+      "fin": "Artículo Segundo.- Eliminar en el Texto Único"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-comercializacion-seguros-sbs-1121-2017",
+    "fecha": "2024-07-04",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+      "^Artículo Segundo\\.- Eliminar en el Texto[\\s\\S]*\\Z"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "titulo": "Reglamento de la Ley para Garantizar la Idoneidad en el Acceso y Ejercicio de la Función Pública",
+  "estado": "verificado",
+  "inventario": "120020",
+  "desde": "2022-05-19",
+  "articulos": 35,
+  "aviso": "Los anexos 1 y 2 no se publicaron en el diario oficial: están en la página de SERVIR.",
+  "capturas": [
+    {
+      "id": "elperuano-ds-053-2022-pcm",
+      "inicio": "CAPÍTULO I",
+      "ocurrencia": 1,
+      "fin": "2068185-1"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-idoneidad-funcion-publica-ds-053-2022-pcm",
+    "fecha": "2025-12-25",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+    ]
+  }
+}

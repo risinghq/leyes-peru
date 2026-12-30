@@ -1,0 +1,34 @@
+{
+  "titulo": "Ley Marco de Comprobantes de Pago",
+  "estado": "verificado",
+  "inventario": "100008",
+  "desde": "1992-09-01",
+  "articulos": 7,
+  "capturas": [
+    {
+      "id": "congreso-decreto-ley-25632",
+      "inicio": "Artículo 1°.-",
+      "ocurrencia": 1,
+      "fin": "Dado en la Casa de Gobierno, en Lima, a los veintiún días del mes de julio de mil novecientos noventidós."
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-comprobantes-pago-dl-25632",
+    "fecha": "2026-06-01",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^DECRETO LEY N[º°] 25632$)"
+    ]
+  },
+  "edicion": true,
+  "comienzos": [
+    {
+      "desde": "1992-07-24",
+      "unidades": [
+        "transitorias-primera",
+        "transitorias-segunda"
+      ],
+      "clausula": "El presente Decreto Ley entrará en vigencia el 1° de setiembre de 1992, con excepción de las disposiciones transitorias que entrarán en vigencia al día siguiente de su publicación en el Diario Oficial “El Peruano”.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25632.pdf"
+    }
+  ]
+}

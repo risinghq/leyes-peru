@@ -1,0 +1,30 @@
+{
+  "titulo": "Ley que regula la explotación de los juegos de casino y máquinas tragamonedas",
+  "estado": "verificado",
+  "inventario": "120028",
+  "desde": "1999-07-10",
+  "articulos": 51,
+  "capturas": [
+    {
+      "id": "H785638",
+      "inicio": "TITULO I",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-casinos-tragamonedas-ley-27153",
+    "fecha": "2020-05-04",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true,
+  "incorporaciones": {
+    "H785638:1733": {
+      "anotacion": "H785638:1817",
+      "acto": "ley-27796"
+    }
+  }
+}

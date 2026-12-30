@@ -1,0 +1,703 @@
+[
+  {
+    "unidad": "299",
+    "acto": "decreto-supremo-034-2019-mtc",
+    "nota_parcial": true,
+    "nota": "H985332:4309",
+    "tramos": [
+      {
+        "lineas": [
+          16,
+          16
+        ],
+        "desde": "El tiempo que medie",
+        "hasta": "2) Retención del Vehículo"
+      },
+      {
+        "lineas": [
+          18,
+          21
+        ],
+        "desde": "3) Remoción del vehículo",
+        "hasta": "4) Internamiento"
+      }
+    ]
+  },
+  {
+    "unidad": "2",
+    "acto": "decreto-supremo-023-2021-mtc",
+    "nota_parcial": true,
+    "tramos": [
+      {
+        "lineas": [
+          156,
+          156
+        ],
+        "hasta": "Estacionar:"
+      },
+      {
+        "lineas": [
+          158,
+          158
+        ],
+        "hasta": "Estacionar:"
+      },
+      {
+        "lineas": [
+          160,
+          160
+        ],
+        "hasta": "Semáforo:"
+      },
+      {
+        "lineas": [
+          162,
+          162
+        ],
+        "hasta": "Sistema de frenos:"
+      },
+      {
+        "lineas": [
+          164,
+          164
+        ],
+        "hasta": "Sobrepasar:"
+      },
+      {
+        "lineas": [
+          166,
+          166
+        ],
+        "hasta": "Vía: Carretera"
+      },
+      {
+        "lineas": [
+          167,
+          167
+        ],
+        "hasta": "Vía: Carretera"
+      }
+    ]
+  },
+  {
+    "unidad": "2-A",
+    "acto": "decreto-supremo-023-2021-mtc",
+    "nota_parcial": true,
+    "nota": "H985332:342",
+    "tras": "2",
+    "tramos": [
+      {
+        "lineas": [
+          168,
+          168
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          169,
+          174
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "titulo-iv-capitulo-ii-seccion-i-b",
+    "acto": "decreto-supremo-023-2021-mtc",
+    "nota_parcial": true,
+    "nota": "H985332:342",
+    "tras": "106-I",
+    "nivel": [
+      "seccion",
+      "i-b"
+    ],
+    "tramos": [
+      {
+        "lineas": [
+          183,
+          183
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "106-J",
+    "acto": "decreto-supremo-023-2021-mtc",
+    "nota_parcial": true,
+    "nota": "H985332:342",
+    "tras": "titulo-iv-capitulo-ii-seccion-i-b",
+    "tramos": [
+      {
+        "lineas": [
+          184,
+          184
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          185,
+          187
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "106-K",
+    "acto": "decreto-supremo-023-2021-mtc",
+    "nota_parcial": true,
+    "nota": "H985332:342",
+    "tras": "106-J",
+    "tramos": [
+      {
+        "lineas": [
+          188,
+          188
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          189,
+          192
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "106-L",
+    "acto": "decreto-supremo-023-2021-mtc",
+    "nota_parcial": true,
+    "nota": "H985332:342",
+    "tras": "106-K",
+    "tramos": [
+      {
+        "lineas": [
+          193,
+          193
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          194,
+          195
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "106-M",
+    "acto": "decreto-supremo-023-2021-mtc",
+    "nota_parcial": true,
+    "nota": "H985332:342",
+    "tras": "106-L",
+    "tramos": [
+      {
+        "lineas": [
+          196,
+          196
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          197,
+          198
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "106-N",
+    "acto": "decreto-supremo-023-2021-mtc",
+    "nota_parcial": true,
+    "nota": "H985332:342",
+    "tras": "106-M",
+    "tramos": [
+      {
+        "lineas": [
+          199,
+          199
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          200,
+          200
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "106-O",
+    "acto": "decreto-supremo-023-2021-mtc",
+    "nota_parcial": true,
+    "nota": "H985332:342",
+    "tras": "106-N",
+    "tramos": [
+      {
+        "lineas": [
+          201,
+          201
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          202,
+          202
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "106-P",
+    "acto": "decreto-supremo-023-2021-mtc",
+    "nota_parcial": true,
+    "nota": "H985332:342",
+    "tras": "106-O",
+    "tramos": [
+      {
+        "lineas": [
+          203,
+          203
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          204,
+          212
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "106-Q",
+    "acto": "decreto-supremo-023-2021-mtc",
+    "nota_parcial": true,
+    "nota": "H985332:342",
+    "tras": "106-P",
+    "tramos": [
+      {
+        "lineas": [
+          213,
+          213
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          214,
+          227
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "106-R",
+    "acto": "decreto-supremo-023-2021-mtc",
+    "nota_parcial": true,
+    "nota": "H985332:342",
+    "tras": "106-Q",
+    "tramos": [
+      {
+        "lineas": [
+          228,
+          228
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          229,
+          233
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "164-A",
+    "acto": "decreto-supremo-023-2021-mtc",
+    "nota_parcial": true,
+    "nota": "H985332:342",
+    "tras": "164",
+    "tramos": [
+      {
+        "lineas": [
+          234,
+          234
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          235,
+          236
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "269",
+    "acto": "decreto-supremo-023-2021-mtc",
+    "nota_parcial": true,
+    "nota": "H985332:342",
+    "tramos": [
+      {
+        "lineas": [
+          240,
+          243
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "2",
+    "acto": "decreto-supremo-018-2024-mtc",
+    "tramos": [
+      {
+        "lineas": [
+          44,
+          44
+        ],
+        "desde": "Peaje: Tarifa",
+        "hasta": "Peatón: Persona"
+      }
+    ]
+  },
+  {
+    "unidad": "2",
+    "acto": "decreto-supremo-018-2024-mtc",
+    "tramos": [
+      {
+        "lineas": [
+          96,
+          96
+        ],
+        "hasta": "Tránsito: Conjunto"
+      }
+    ]
+  },
+  {
+    "unidad": "19",
+    "acto": "decreto-supremo-018-2024-mtc",
+    "entero": true,
+    "tramos": [
+      {
+        "lineas": [
+          46,
+          46
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          48,
+          58
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "19-A",
+    "acto": "decreto-supremo-018-2024-mtc",
+    "tras": "19",
+    "nota": "H985332:1047",
+    "tramos": [
+      {
+        "lineas": [
+          98,
+          98
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          100,
+          106
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "20",
+    "acto": "decreto-supremo-018-2024-mtc",
+    "entero": true,
+    "tramos": [
+      {
+        "lineas": [
+          60,
+          60
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          62,
+          68
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "327",
+    "acto": "decreto-supremo-018-2024-mtc",
+    "tramos": [
+      {
+        "lineas": [
+          74,
+          82
+        ],
+        "desde": "3.- Detección de infracciones por denuncia"
+      }
+    ]
+  },
+  {
+    "unidad": "105",
+    "acto": "decreto-supremo-006-2025-mtc",
+    "sin_nota": true,
+    "entero": true,
+    "tramos": [
+      {
+        "lineas": [
+          5,
+          5
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "336",
+    "acto": "decreto-supremo-012-2025-mtc",
+    "tramos": [
+      {
+        "lineas": [
+          176,
+          176
+        ],
+        "desde": "1.2. El pago es el reconocimiento",
+        "hasta": "3. Cuando el presunto"
+      }
+    ]
+  },
+  {
+    "unidad": "105",
+    "acto": "decreto-supremo-018-2025-mtc",
+    "tramos": [
+      {
+        "lineas": [
+          33,
+          33
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          34,
+          35
+        ],
+        "desde": "105.1 El conductor",
+        "hasta": "105.3 Se exceptúa"
+      }
+    ]
+  },
+  {
+    "unidad": "313",
+    "acto": "decreto-supremo-001-2026-mtc",
+    "tramos": [
+      {
+        "lineas": [
+          41,
+          41
+        ],
+        "desde": "4. Reducción de puntos"
+      }
+    ]
+  },
+  {
+    "unidad": "140-B",
+    "acto": "decreto-supremo-002-2026-mtc",
+    "tras": "140-A",
+    "nota": "H985332:2520",
+    "tramos": [
+      {
+        "lineas": [
+          59,
+          59
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          60,
+          60
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "336",
+    "acto": "decreto-supremo-002-2026-mtc",
+    "tramos": [
+      {
+        "lineas": [
+          20,
+          24
+        ],
+        "desde": "1. Si existe reconocimiento",
+        "hasta": "3. Cuando el presunto"
+      }
+    ]
+  },
+  {
+    "unidad": "57",
+    "acto": "decreto-supremo-011-2026-mtc",
+    "entero": true,
+    "tramos": [
+      {
+        "lineas": [
+          38,
+          38
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          40,
+          46
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "60",
+    "acto": "decreto-supremo-011-2026-mtc",
+    "entero": true,
+    "tramos": [
+      {
+        "lineas": [
+          48,
+          48
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          50,
+          50
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "60-A",
+    "acto": "decreto-supremo-011-2026-mtc",
+    "tras": "60",
+    "nota": "H985332:1547",
+    "tramos": [
+      {
+        "lineas": [
+          142,
+          142
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          144,
+          148
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "90",
+    "acto": "decreto-supremo-011-2026-mtc",
+    "entero": true,
+    "tramos": [
+      {
+        "lineas": [
+          52,
+          52
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          54,
+          66
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "168-A",
+    "acto": "decreto-supremo-011-2026-mtc",
+    "entero": true,
+    "tramos": [
+      {
+        "lineas": [
+          68,
+          68
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          70,
+          72
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "215",
+    "acto": "decreto-supremo-011-2026-mtc",
+    "entero": true,
+    "tramos": [
+      {
+        "lineas": [
+          74,
+          74
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          76,
+          118
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "336",
+    "acto": "decreto-supremo-011-2026-mtc",
+    "entero": true,
+    "tramos": [
+      {
+        "lineas": [
+          120,
+          120
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          122,
+          134
+        ]
+      }
+    ]
+  }
+]

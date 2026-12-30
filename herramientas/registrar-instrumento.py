@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Añade a catalogo/instrumentos.json una ley cuya captura ya está en el archivo."""
+"""Crea en catalogo/normas la ficha de una ley cuya captura ya está en el archivo."""
 
 import argparse
 import re
@@ -9,10 +9,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from leyes import compilacion, fuentes, gramatica
-from leyes.corpus import ROOT, a_json
+from leyes import carpeta, compilacion, fuentes, gramatica
 
-CATALOGO = "catalogo/instrumentos.json"
 CLASES = {"ley": "ley", "dl": "decreto-ley", "dleg": "decreto-legislativo"}
 NUMERO = re.compile(r"-(ley|dl|dleg)-(\d+)\Z")
 MAXIMO_DE_LINEA = 60
@@ -61,14 +59,6 @@ def borrador(opciones):
     return registro
 
 
-def anadir(clave, registro):
-    """Escribe al final: no reordena ni cambia el formato de las entradas que ya están."""
-    ruta = ROOT / CATALOGO
-    anteriores = ruta.read_text(encoding="utf-8").removesuffix("\n}\n")
-    nueva = a_json({clave: registro}).removeprefix("{\n")
-    ruta.write_text(f"{anteriores},\n{nueva}", encoding="utf-8")
-
-
 def leer_opciones():
     lector = argparse.ArgumentParser(description=__doc__)
     lector.add_argument("clave", help="termina en ley-N, dl-N o dleg-N")
@@ -86,7 +76,7 @@ def main():
         raise SystemExit(f"ya está en el catálogo: {opciones.clave}")
 
     registro = borrador(opciones)
-    anadir(opciones.clave, registro)
+    carpeta.guardar_ficha(opciones.clave, registro)
     print(f"{opciones.clave}\t{registro['desde']}\t{registro['articulos']} artículos")
 
 

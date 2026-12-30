@@ -1,0 +1,22 @@
+{
+  "titulo": "Reglamento de la Ley de Nacionalidad",
+  "estado": "verificado",
+  "inventario": "62",
+  "desde": "1997-05-29",
+  "articulos": 36,
+  "capturas": [
+    {
+      "id": "H774897",
+      "inicio": "TITULO I",
+      "ocurrencia": 2
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-nacionalidad-ds-004-97-in",
+    "fecha": "2024-05-27",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^GENERALIDADES\\s+Artículo 1\\.- El presente Reglamento)"
+    ]
+  },
+  "edicion": true
+}

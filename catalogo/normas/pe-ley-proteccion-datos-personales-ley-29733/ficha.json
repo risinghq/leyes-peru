@@ -1,0 +1,47 @@
+{
+  "titulo": "Ley de Protección de Datos Personales",
+  "estado": "verificado",
+  "inventario": "23",
+  "desde": "2013-05-08",
+  "articulos": 40,
+  "comienzos": [
+    {
+      "desde": "2011-07-04",
+      "unidades": [
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "complementarias-finales-primera",
+        "complementarias-finales-segunda",
+        "complementarias-finales-tercera",
+        "complementarias-finales-cuarta",
+        "complementarias-finales-novena",
+        "complementarias-finales-decima",
+        "complementarias-finales-duodecima"
+      ],
+      "clausula": "Las disposiciones previstas en el Título II, en el primer párrafo del artículo 32 y en las primera, segunda, tercera, cuarta, novena y décima disposiciones complementarias finales rigen a partir del día siguiente de la publicación de esta Ley",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1034642",
+      "criterio": "La ley se publicó el 3 de julio de 2011. La disposición duodécima fija la vigencia y rige desde el mismo día. Las demás rigen a los treinta días hábiles de la publicación del reglamento, el 22 de marzo de 2013. El primer párrafo del artículo 32 también regía desde 2011; el archivo fecha artículos enteros y muestra el artículo desde 2013."
+    }
+  ],
+  "capturas": [
+    {
+      "id": "H1034642",
+      "inicio": "TÍTULO PRELIMINAR",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-proteccion-datos-personales-ley-29733",
+    "fecha": "2024-12-01",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^Comuníquese al señor[\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true,
+  "aviso": "El primer párrafo del artículo 32 rige desde el 4 de julio de 2011; el archivo muestra el artículo desde el 8 de mayo de 2013, cuando empezó a regir entero."
+}

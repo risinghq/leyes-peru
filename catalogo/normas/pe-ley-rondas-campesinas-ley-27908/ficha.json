@@ -1,0 +1,24 @@
+{
+  "titulo": "Ley de Rondas Campesinas",
+  "estado": "verificado",
+  "inventario": "60001",
+  "desde": "2003-01-08",
+  "articulos": 9,
+  "capturas": [
+    {
+      "id": "H838562",
+      "inicio": "Artículo 1.- Personalidad jurídica",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-rondas-campesinas-ley-27908",
+    "fecha": "2008-08-11",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- Personalidad)",
+      "^Comun[íi]qu[\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true
+}

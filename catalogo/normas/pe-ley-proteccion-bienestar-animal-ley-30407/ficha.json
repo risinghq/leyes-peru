@@ -1,0 +1,24 @@
+{
+  "titulo": "Ley de Protección y Bienestar Animal",
+  "estado": "verificado",
+  "inventario": "58",
+  "desde": "2016-01-09",
+  "articulos": 34,
+  "capturas": [
+    {
+      "id": "H1144263",
+      "inicio": "TÍTULO PRELIMINAR",
+      "ocurrencia": 1,
+      "fin": "ANEXO"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-proteccion-bienestar-animal-ley-30407",
+    "fecha": "2023-06-29",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^ANEXO$[\\s\\S]*\\Z"
+    ]
+  },
+  "aviso": "Falta el anexo, con las definiciones."
+}

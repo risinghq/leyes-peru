@@ -1,0 +1,23 @@
+{
+  "titulo": "Ley para Garantizar la Idoneidad en el Acceso y Ejercicio de la Función Pública",
+  "estado": "verificado",
+  "inventario": "120020",
+  "desde": "2022-02-16",
+  "articulos": 7,
+  "capturas": [
+    {
+      "id": "elperuano-ley-31419",
+      "inicio": "CAPÍTULO I",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor Presidente"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-idoneidad-funcion-publica-ley-31419",
+    "fecha": "2025-12-25",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+      "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+    ]
+  }
+}

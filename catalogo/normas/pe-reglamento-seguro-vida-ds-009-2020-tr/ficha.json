@@ -1,0 +1,23 @@
+{
+  "titulo": "Normas reglamentarias del Decreto de Urgencia 044-2019, relativas al seguro de vida",
+  "estado": "verificado",
+  "inventario": "90008",
+  "desde": "2020-02-11",
+  "articulos": 9,
+  "capturas": [
+    {
+      "id": "H1254783",
+      "inicio": "Artículo 1.- Objeto",
+      "ocurrencia": 1,
+      "fin": "Dado en la Casa de Gobierno"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-seguro-vida-ds-009-2020-tr",
+    "fecha": "2020-02-11",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto)",
+      "^Dado en la Casa de Gobierno[\\s\\S]*\\Z"
+    ]
+  }
+}

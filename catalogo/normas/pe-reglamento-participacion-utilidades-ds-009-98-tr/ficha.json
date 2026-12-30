@@ -1,0 +1,22 @@
+{
+  "titulo": "Reglamento para la aplicación del derecho de los trabajadores a participar en las utilidades",
+  "estado": "verificado",
+  "inventario": "39",
+  "desde": "1998-08-07",
+  "articulos": 18,
+  "capturas": [
+    {
+      "id": "H780531",
+      "inicio": "Artículo 1.-",
+      "ocurrencia": 1,
+      "fin": "Dado en la Casa de Gobierno"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-participacion-utilidades-ds-009-98-tr",
+    "fecha": "2018-08-20",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- Cuando)"
+    ]
+  }
+}

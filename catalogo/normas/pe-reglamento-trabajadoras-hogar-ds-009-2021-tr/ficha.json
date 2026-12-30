@@ -1,0 +1,21 @@
+{
+  "titulo": "Reglamento de la Ley de las trabajadoras y trabajadores del hogar",
+  "estado": "verificado",
+  "inventario": "43",
+  "desde": "2021-04-18",
+  "articulos": 63,
+  "capturas": [
+    {
+      "id": "H1280674",
+      "inicio": "CAPÍTULO I",
+      "ocurrencia": 1
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-trabajadoras-hogar-ds-009-2021-tr",
+    "fecha": "2021-12-08",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+    ]
+  }
+}

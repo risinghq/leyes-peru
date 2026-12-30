@@ -1,0 +1,23 @@
+{
+  "titulo": "Disposiciones para la aplicación de las Leyes 27626 y 27696, que regulan la actividad de las empresas especiales de servicios y de las cooperativas de trabajadores",
+  "estado": "verificado",
+  "inventario": "120035",
+  "desde": "2002-04-29",
+  "articulos": 26,
+  "capturas": [
+    {
+      "id": "H824930",
+      "inicio": "Artículo 1.-",
+      "ocurrencia": 1,
+      "fin": "Dado en la Casa de Gobierno"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-intermediacion-laboral-ds-003-2002-tr",
+    "fecha": "2019-05-06",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.-)",
+      "^Dado en la Casa de Gobierno[\\s\\S]*\\Z"
+    ]
+  }
+}

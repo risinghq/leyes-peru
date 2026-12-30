@@ -1,0 +1,25 @@
+{
+  "titulo": "Estatutos del Colegio de Periodistas del Perú",
+  "estado": "verificado",
+  "inventario": "77",
+  "desde": "1982-09-26",
+  "articulos": 110,
+  "capturas": [
+    {
+      "id": "H726235",
+      "inicio": "TITULO I",
+      "ocurrencia": 2,
+      "fin": "CODIGO DE ETICA PROFESIONAL",
+      "ocurrencia_fin": 2
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-estatuto-colegio-periodistas-ds-006-82-coms",
+    "fecha": "1992-12-29",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I\\s+DEL COLEGIO, CONSTITUCIÓN Y FINES\\s+CAPÍTULO I\\s+CONSTITUCIÓN Y FINES\\s+Artículo 1)",
+      "^CÓDIGO DE ÉTICA PROFESIONAL$[\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true
+}

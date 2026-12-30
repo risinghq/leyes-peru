@@ -1,0 +1,26 @@
+{
+  "titulo": "Constitución Política del Perú de 1993",
+  "estado": "verificado",
+  "inventario": "1",
+  "desde": "1993-12-31",
+  "articulos": 206,
+  "capturas": [
+    {
+      "id": "H682678",
+      "inicio": "PREAMBULO",
+      "ocurrencia": 2
+    }
+  ],
+  "insertos": [
+    {
+      "id": "pdba-per93",
+      "inicio": "CAPITULO XIV",
+      "fin": "TITULO V",
+      "antes_de": "(2) CAPÍTULO XIV VIGENTE"
+    }
+  ],
+  "secciones": [
+    "PREAMBULO",
+    "DECLARACION"
+  ]
+}

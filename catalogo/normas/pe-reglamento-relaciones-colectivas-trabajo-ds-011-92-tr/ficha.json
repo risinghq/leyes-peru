@@ -1,0 +1,22 @@
+{
+  "titulo": "Reglamento de la Ley de Relaciones Colectivas de Trabajo",
+  "estado": "verificado",
+  "inventario": "46",
+  "desde": "1992-10-16",
+  "articulos": 73,
+  "capturas": [
+    {
+      "id": "H756295",
+      "inicio": "TITULO I",
+      "ocurrencia": 1,
+      "fin": "Dado en la Casa de Gobierno"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-relaciones-colectivas-trabajo-ds-011-92-tr",
+    "fecha": "2024-04-20",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  }
+}

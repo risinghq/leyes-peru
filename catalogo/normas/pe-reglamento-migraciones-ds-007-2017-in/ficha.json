@@ -1,0 +1,25 @@
+{
+  "titulo": "Reglamento del Decreto Legislativo de Migraciones",
+  "estado": "verificado",
+  "inventario": "73",
+  "desde": "2017-03-30",
+  "articulos": 230,
+  "capturas": [
+    {
+      "id": "H1177282",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 1
+    }
+  ],
+  "cuadros": [
+    "H1177282:2133"
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-migraciones-ds-007-2017-in",
+    "fecha": "2025-10-01",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "edicion": true
+}

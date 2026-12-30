@@ -1,0 +1,24 @@
+{
+  "titulo": "Reglamento del Decreto Legislativo 973, que establece el Régimen Especial de Recuperación Anticipada del Impuesto General a las Ventas",
+  "estado": "verificado",
+  "inventario": "90006",
+  "desde": "2007-07-01",
+  "articulos": 17,
+  "capturas": [
+    {
+      "id": "H945375",
+      "inicio": "Artículo 1.- Definiciones",
+      "ocurrencia": 1,
+      "fin": "ANEXO 1"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-recuperacion-anticipada-igv-ds-084-2007-ef",
+    "fecha": "2022-03-20",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- Definiciones)",
+      "^“?ANEXO 1$[\\s\\S]*\\Z"
+    ]
+  },
+  "aviso": "Faltan los anexos: la clasificación de bienes por uso, el modelo de contrato de inversión y la lista de actividades."
+}

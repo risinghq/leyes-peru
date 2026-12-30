@@ -1,0 +1,23 @@
+{
+  "titulo": "Ley de Recursos Hídricos",
+  "estado": "verificado",
+  "inventario": "80",
+  "desde": "2009-04-01",
+  "articulos": 125,
+  "capturas": [
+    {
+      "id": "H984116",
+      "inicio": "TÍTULO PRELIMINAR",
+      "ocurrencia": 1,
+      "fin": "Comunícase al señor Presidente de la República para su promulgación."
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-recursos-hidricos-ley-29338",
+    "fecha": "2024-06-27",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^Comun[ií][qc]\\w+ al señor Presidente[\\s\\S]*\\Z"
+    ]
+  }
+}

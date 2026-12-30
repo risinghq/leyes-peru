@@ -1,0 +1,24 @@
+{
+  "titulo": "Ley para la formalización, desarrollo y competitividad de la micro y pequeña empresa - Mype",
+  "estado": "verificado",
+  "inventario": "76",
+  "desde": "2025-05-27",
+  "articulos": 83,
+  "capturas": [
+    {
+      "id": "H1405702",
+      "inicio": "CAPÍTULO I",
+      "ocurrencia": 1,
+      "fin": "POR TANTO"
+    }
+  ],
+  "aviso": "Esta ley se publicó el 27 de mayo de 2025, pero rige desde el día siguiente a la publicación de su reglamento. Hasta el 28 de diciembre de 2026 no consta ese reglamento. Las fechas indican la publicación.",
+  "contraste": {
+    "compilacion": "pe-ley-mype-ley-32353",
+    "fecha": "2025-05-27",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+      "^POR TANTO[\\s\\S]*\\Z"
+    ]
+  }
+}

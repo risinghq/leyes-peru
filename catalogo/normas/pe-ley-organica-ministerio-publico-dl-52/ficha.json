@@ -1,0 +1,28 @@
+{
+  "titulo": "Ley Orgánica del Ministerio Público",
+  "estado": "verificado",
+  "inventario": "72",
+  "desde": "1981-04-03",
+  "articulos": 107,
+  "titulos_con_punto": {
+    "salvo": [
+      "H722615:1188",
+      "H722615:1499"
+    ]
+  },
+  "capturas": [
+    {
+      "id": "H722615",
+      "inicio": "TITULO I",
+      "ocurrencia": 1,
+      "fin": "Por tanto:"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-organica-ministerio-publico-dl-52",
+    "fecha": "2023-03-25",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  }
+}

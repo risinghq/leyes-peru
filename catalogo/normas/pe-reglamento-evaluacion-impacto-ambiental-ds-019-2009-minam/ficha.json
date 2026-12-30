@@ -1,0 +1,22 @@
+{
+  "titulo": "Reglamento de la Ley 27446, Ley del Sistema Nacional de Evaluación de Impacto Ambiental",
+  "estado": "verificado",
+  "inventario": "89",
+  "desde": "2009-09-26",
+  "articulos": 81,
+  "capturas": [
+    {
+      "id": "H994582",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 1
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-evaluacion-impacto-ambiental-ds-019-2009-minam",
+    "fecha": "2024-05-04",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "aviso": "Según SPIJ, El Peruano publicó el decreto que aprueba el reglamento, pero no el reglamento. El texto es el que el Ministerio del Ambiente envió a SPIJ. Faltan los anexos."
+}

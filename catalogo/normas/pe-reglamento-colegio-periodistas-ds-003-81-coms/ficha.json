@@ -1,0 +1,24 @@
+{
+  "titulo": "Normas Reglamentarias de la Ley del Colegio de Periodistas del Perú",
+  "estado": "verificado",
+  "inventario": "77",
+  "desde": "1981-10-02",
+  "articulos": 19,
+  "capturas": [
+    {
+      "id": "H723859",
+      "inicio": "Artículo 1.- El Colegio",
+      "ocurrencia": 1,
+      "fin": "Dado en la Casa"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-colegio-periodistas-ds-003-81-coms",
+    "fecha": "1992-12-29",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^Artículo 1°?\\.- El Colegio)",
+      "^Dado en la Casa[\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true
+}

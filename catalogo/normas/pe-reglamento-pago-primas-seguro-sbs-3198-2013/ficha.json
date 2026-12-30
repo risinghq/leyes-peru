@@ -1,0 +1,23 @@
+{
+  "titulo": "Reglamento del Pago de Primas de Pólizas de Seguro",
+  "estado": "verificado",
+  "inventario": "90010",
+  "desde": "2013-05-27",
+  "articulos": 20,
+  "capturas": [
+    {
+      "id": "H1079455",
+      "inicio": "Artículo 1.- Alcance",
+      "ocurrencia": 1,
+      "fin": "Artículo Segundo.- Modificar el tercer párrafo"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-pago-primas-seguro-sbs-3198-2013",
+    "fecha": "2024-07-05",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- Alcance)",
+      "^Artículo Segundo\\.- Modificar el tercer[\\s\\S]*\\Z"
+    ]
+  }
+}

@@ -3,7 +3,7 @@ from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
 
-from leyes import compilacion, constitucion, contraste, corpus, fuentes, normas, spij
+from leyes import carpeta, compilacion, constitucion, contraste, corpus, fuentes, normas, spij
 from leyes.compilacion import CONSTITUCION
 
 RUTINARIOS = ("versión nueva", "unidad nueva")
@@ -153,7 +153,7 @@ def exigir_sin_pendientes(clave, norma):
     if registro["estado"] == "verificado" and norma.por_revisar:
         raise ValueError(
             f"{registro['titulo']} figura como texto verificado y no admite anotaciones sin resolver: "
-            f"registre la resolución de {norma.por_revisar[0].unidad} en revision/{clave}.json"
+            f"registre la resolución de {norma.por_revisar[0].unidad} en {carpeta.ruta(clave, 'resoluciones')}"
         )
 
 

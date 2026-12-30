@@ -1,0 +1,22 @@
+{
+  "titulo": "Texto Único Ordenado del Decreto Legislativo N.° 728, Ley de Productividad y Competitividad Laboral",
+  "estado": "verificado",
+  "inventario": "35",
+  "desde": "1997-03-28",
+  "articulos": 112,
+  "capturas": [
+    {
+      "id": "H774215",
+      "inicio": "TITULO PRELIMINAR",
+      "ocurrencia": 2
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-productividad-competitividad-laboral-tuo-ds-003-97-tr",
+    "fecha": "2025-09-05",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$(?=\\s*^CAPÍTULO I$\\s*^Principios Fundamentales$\\s*^Artículo 1))"
+    ]
+  },
+  "edicion": true
+}

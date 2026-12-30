@@ -1,0 +1,25 @@
+{
+  "titulo": "Reglamento de Establecimientos de Salud y Servicios Médicos de Apoyo",
+  "estado": "verificado",
+  "inventario": "30001",
+  "desde": "2006-07-25",
+  "articulos": 134,
+  "capturas": [
+    {
+      "id": "H920066",
+      "inicio": "TÍTULO PRIMERO",
+      "ocurrencia": 1,
+      "fin": "ANEXO"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-establecimientos-salud-ds-013-2006-sa",
+    "fecha": "2026-05-17",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRIMERO$)",
+      "^ANEXO$[\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true,
+  "aviso": "El anexo queda fuera de este archivo. El primer párrafo del artículo 8 rige en forma gradual, según se aprueban las normas técnicas sobre categorización (décimo cuarta disposición complementaria)."
+}

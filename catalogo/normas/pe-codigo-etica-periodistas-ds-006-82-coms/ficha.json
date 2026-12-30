@@ -1,0 +1,22 @@
+{
+  "titulo": "Código de Ética Profesional del Colegio de Periodistas del Perú",
+  "estado": "verificado",
+  "inventario": "77",
+  "desde": "1982-09-26",
+  "articulos": 9,
+  "capturas": [
+    {
+      "id": "H726235",
+      "inicio": "CODIGO DE ETICA PROFESIONAL",
+      "ocurrencia": 2
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-codigo-etica-periodistas-ds-006-82-coms",
+    "fecha": "1992-12-29",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+    ]
+  },
+  "edicion": true
+}

@@ -1,0 +1,24 @@
+{
+  "titulo": "Decreto Legislativo que regula el Uso de la Fuerza por parte de la Policía Nacional del Perú",
+  "estado": "verificado",
+  "inventario": "10002",
+  "desde": "2015-08-17",
+  "articulos": 11,
+  "capturas": [
+    {
+      "id": "H1134390",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 1,
+      "fin": "POR TANTO:"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-uso-fuerza-pnp-dleg-1186",
+    "fecha": "2026-01-01",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true
+}

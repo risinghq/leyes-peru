@@ -1,0 +1,24 @@
+{
+  "titulo": "Ley del Derecho a la Consulta Previa a los Pueblos Indígenas u Originarios",
+  "estado": "verificado",
+  "inventario": "120036",
+  "desde": "2011-12-06",
+  "articulos": 20,
+  "capturas": [
+    {
+      "id": "H1039114",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-consulta-previa-ley-29785",
+    "fecha": "2022-01-15",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^Comun[íi]qu[\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true
+}

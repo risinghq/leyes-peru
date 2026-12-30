@@ -1,0 +1,25 @@
+{
+  "titulo": "Texto Único Ordenado del Reglamento de la Ley de Conciliación",
+  "estado": "verificado",
+  "inventario": "13",
+  "desde": "2021-11-18",
+  "articulos": 173,
+  "aviso": "El inventario nombra el Decreto Supremo 014-2008-JUS. Este texto es su texto único ordenado, que renumera los artículos. El glosario del anexo queda fuera de este archivo.",
+  "capturas": [
+    {
+      "id": "elperuano-ds-017-2021-jus",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 1,
+      "fin": "ANEXO"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-ley-conciliacion-tuo-ds-017-2021-jus",
+    "fecha": "2021-11-18",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^ANEXO$[\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true
+}

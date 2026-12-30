@@ -1,0 +1,30 @@
+[
+  {
+    "unidad": "3",
+    "acto": "ley-32016",
+    "entero": true,
+    "tramos": [
+      {
+        "lineas": [
+          22,
+          22
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          23,
+          31
+        ],
+        "unir": true
+      },
+      {
+        "lineas": [
+          33,
+          35
+        ],
+        "unir": true
+      }
+    ]
+  }
+]

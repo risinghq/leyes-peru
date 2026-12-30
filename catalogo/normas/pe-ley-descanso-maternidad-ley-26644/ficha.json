@@ -1,0 +1,23 @@
+{
+  "titulo": "Ley que precisa el goce del derecho de descanso prenatal y postnatal de la trabajadora gestante",
+  "estado": "verificado",
+  "inventario": "92",
+  "desde": "1996-06-28",
+  "articulos": 6,
+  "capturas": [
+    {
+      "id": "H771411",
+      "inicio": "Artículo 1.-",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor Presidente"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-descanso-maternidad-ley-26644",
+    "fecha": "2018-06-16",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^“Artículo 1\\.-)",
+      "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "titulo": "Texto Único Ordenado del Reglamento Nacional de Tránsito, Código de Tránsito",
+  "estado": "verificado",
+  "inventario": "53",
+  "desde": "2009-07-21",
+  "articulos": 342,
+  "aviso": "Los anexos I y II, con los cuadros de infracciones, sanciones y medidas preventivas de conductores y peatones, quedan fuera de este archivo. El Decreto Supremo 040-2008-MTC derogó el artículo 108 antes de la publicación del Texto Único Ordenado, que lo imprime como vigente.",
+  "capturas": [
+    {
+      "id": "H985332",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 1,
+      "fin": "Enlace Web: Anexos I y II (PDF).(*)"
+    }
+  ],
+  "incorporaciones": {
+    "H985332:2031": {
+      "anotacion": "H985332:2237",
+      "acto": "decreto-supremo-012-2020-mtc"
+    }
+  },
+  "contraste": {
+    "compilacion": "pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc",
+    "fecha": "2026-04-22",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "edicion": true
+}

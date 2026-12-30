@@ -1,0 +1,26 @@
+{
+  "titulo": "Reglamento de la Ley de la Policía Nacional del Perú",
+  "estado": "verificado",
+  "inventario": "49",
+  "desde": "2025-11-06",
+  "articulos": 312,
+  "capturas": [
+    {
+      "id": "elperuano-ds-012-2025-in",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 1
+    }
+  ],
+  "cuadros": [
+    "elperuano-ds-012-2025-in:79",
+    "elperuano-ds-012-2025-in:5192"
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-ley-policia-nacional-ds-012-2025-in",
+    "fecha": "2026-07-06",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "edicion": true
+}

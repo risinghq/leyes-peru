@@ -1,0 +1,24 @@
+{
+  "titulo": "Ley Marco de Telesalud",
+  "estado": "verificado",
+  "inventario": "69",
+  "desde": "2016-04-03",
+  "articulos": 13,
+  "capturas": [
+    {
+      "id": "H1150256",
+      "inicio": "TÍTULO PRELIMINAR",
+      "ocurrencia": 1,
+      "fin": "POR TANTO:"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-telesalud-ley-30421",
+    "fecha": "2021-01-24",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true
+}

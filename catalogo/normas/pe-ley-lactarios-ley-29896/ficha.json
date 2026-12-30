@@ -1,0 +1,23 @@
+{
+  "titulo": "Ley que establece la implementación de lactarios en las instituciones del sector público y del sector privado promoviendo la lactancia materna",
+  "estado": "verificado",
+  "inventario": "92",
+  "desde": "2012-07-08",
+  "articulos": 4,
+  "capturas": [
+    {
+      "id": "H1058935",
+      "inicio": "Artículo 1. Objeto de la Ley",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor Presidente"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-lactarios-ley-29896",
+    "fecha": "2012-07-08",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\. Objeto de la Ley)",
+      "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+    ]
+  }
+}

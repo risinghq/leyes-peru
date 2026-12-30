@@ -1,0 +1,23 @@
+{
+  "titulo": "Ley General del Ambiente",
+  "estado": "verificado",
+  "inventario": "74",
+  "desde": "2005-10-16",
+  "articulos": 154,
+  "capturas": [
+    {
+      "id": "H901891",
+      "inicio": "TÍTULO PRELIMINAR",
+      "ocurrencia": 1,
+      "fin": "POR TANTO:"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-general-ambiente-ley-28611",
+    "fecha": "2013-04-27",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^POR TANTO:?$[\\s\\S]*\\Z"
+    ]
+  }
+}

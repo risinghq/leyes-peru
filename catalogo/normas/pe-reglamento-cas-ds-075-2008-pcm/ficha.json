@@ -1,0 +1,21 @@
+{
+  "titulo": "Reglamento del régimen especial de contratación administrativa de servicios",
+  "estado": "verificado",
+  "inventario": "64",
+  "desde": "2008-11-26",
+  "articulos": 16,
+  "capturas": [
+    {
+      "id": "H976489",
+      "inicio": "CAPITULO I",
+      "ocurrencia": 1
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-cas-ds-075-2008-pcm",
+    "fecha": "2013-12-15",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+    ]
+  }
+}

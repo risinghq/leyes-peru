@@ -1,0 +1,22 @@
+{
+  "titulo": "Reglamento de Inscripciones del Registro de Derechos Mineros",
+  "estado": "verificado",
+  "inventario": "120010",
+  "desde": "2004-04-01",
+  "articulos": 47,
+  "capturas": [
+    {
+      "id": "H859402",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 2
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-registro-derechos-mineros-res-052-2004-sunarp",
+    "fecha": "2026-05-20",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "edicion": true
+}

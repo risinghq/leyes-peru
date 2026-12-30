@@ -1,6 +1,0 @@
-[
-  {"unidad": "6-A", "acto": "ley-31783", "tras": "6", "nota": "H1250134:244", "tramos": [{"lineas": [15, 15], "sumilla": true}, {"lineas": [16, 18]}]},
-  {"unidad": "6-B", "acto": "ley-31783", "tras": "6-A", "nota": "H1250134:244", "tramos": [{"lineas": [19, 19], "sumilla": true}, {"lineas": [20, 22]}]},
-  {"unidad": "22", "acto": "ley-31783", "entero": true, "renumerar": ["19", "22"], "tramos": [{"lineas": [10, 10], "sumilla": true}, {"lineas": [11, 12]}]},
-  {"unidad": "16", "acto": "decreto-legislativo-1688", "tramos": [{"lineas": [349, 349], "hasta": "2. Por razones de seguridad nacional"}]}
-]

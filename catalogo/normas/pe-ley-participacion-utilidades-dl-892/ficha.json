@@ -1,0 +1,23 @@
+{
+  "titulo": "Ley de participación de los trabajadores en las utilidades de las empresas",
+  "estado": "verificado",
+  "inventario": "39",
+  "desde": "1997-01-01",
+  "articulos": 11,
+  "capturas": [
+    {
+      "id": "H772779",
+      "inicio": "Artículo 1.-",
+      "ocurrencia": 1,
+      "fin": "POR TANTO"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-participacion-utilidades-dl-892",
+    "fecha": "2018-08-20",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.-)",
+      "^REGLAMENTO PARA LAAPLICACIÓN DEL$[\\s\\S]*\\Z"
+    ]
+  }
+}

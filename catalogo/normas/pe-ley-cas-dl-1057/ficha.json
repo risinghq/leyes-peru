@@ -1,0 +1,23 @@
+{
+  "titulo": "Ley del régimen especial de contratación administrativa de servicios",
+  "estado": "verificado",
+  "inventario": "64",
+  "desde": "2008-06-29",
+  "articulos": 7,
+  "capturas": [
+    {
+      "id": "H967699",
+      "inicio": "Artículo 1.-",
+      "ocurrencia": 1,
+      "fin": "POR TANTO"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-cas-dl-1057",
+    "fecha": "2026-07-20",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- Finalidad)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  }
+}

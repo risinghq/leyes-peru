@@ -1,0 +1,21 @@
+{
+  "titulo": "Reglamento de la Ley 29338, Ley de Recursos Hídricos",
+  "estado": "verificado",
+  "inventario": "80",
+  "desde": "2010-03-25",
+  "articulos": 287,
+  "capturas": [
+    {
+      "id": "H1005557",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 1
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-recursos-hidricos-ds-001-2010-ag",
+    "fecha": "2024-06-27",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  }
+}

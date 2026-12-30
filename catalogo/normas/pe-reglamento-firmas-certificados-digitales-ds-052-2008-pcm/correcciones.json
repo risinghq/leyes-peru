@@ -1,0 +1,49 @@
+[
+  {
+    "linea": "H969081:567",
+    "linea_completa": true,
+    "empieza": "* Identificador de la política de certificación bajo la cual fue emitido el certificado.\"",
+    "leer": "* Identificador de la política de certificación bajo la cual fue emitido el certificado\n\nLa Entidad de Certificación podrá incluir indistintamente, a pedido del solicitante del certificado, la dirección oficial de correo electrónico del suscriptor, la dirección oficial de correo electrónico de la persona jurídica o el domicilio electrónico del solicitante. Asimismo, podrá incluir información adicional siempre y cuando la Entidad de Registro o Verificación compruebe de manera fehaciente la veracidad de ésta.\n\nEl período de vigencia de los certificados digitales comienza y finaliza en las fechas indicadas en él, salvo en los supuestos de cancelación conforme a lo establecido en el artículo 17 del presente Reglamento.\"",
+    "fuente": "https://diariooficial.elperuano.pe/normas/obtenerDocumento?idNorma=21",
+    "ubicacion": "Artículo 16: el Decreto Supremo 029-2021-PCM cierra el artículo con puntos suspensivos, así que los dos párrafos finales siguen vigentes"
+  },
+  {
+    "linea": "H969081:794",
+    "linea_completa": true,
+    "empieza": "\" o) Cumplir lo dispuesto en las normas que regulan la protección de datos personales.",
+    "leer": "\" o) Cumplir lo dispuesto en las normas que regulan la protección de datos personales.”(*)",
+    "fuente": "https://diariooficial.elperuano.pe/normas/obtenerDocumento?idNorma=21",
+    "ubicacion": "Artículo 26, inciso o)"
+  },
+  {
+    "linea": "H969081:796",
+    "linea_completa": true,
+    "empieza": "Estas obligaciones podrán",
+    "leer": "",
+    "fuente": "https://diariooficial.elperuano.pe/normas/obtenerDocumento?idNorma=21",
+    "ubicacion": "Artículo 26: el párrafo final repite el que sigue a la anotación, que no cambia"
+  },
+  {
+    "linea": "H969081:1652",
+    "empieza": "-Artículo 58.-",
+    "leer": "Artículo 58.-",
+    "fuente": "https://diariooficial.elperuano.pe/normas/obtenerDocumento?idNorma=21",
+    "ubicacion": "Artículo 58. La captura antepone un guion."
+  },
+  {
+    "linea": "H969081:2230",
+    "empieza": "(*) Término modificado",
+    "leer": "(*) Párrafo modificado",
+    "fuente": "https://diariooficial.elperuano.pe/normas/obtenerDocumento?idNorma=21",
+    "ubicacion": "Décima cuarta disposición: cada término es un párrafo del glosario"
+  },
+  {
+    "linea": "H969081:2258",
+    "hasta": "H969081:2267",
+    "linea_completa": true,
+    "empieza": "Código de verificación o resumen (hash).- Es la secuencia de bits de longitud fija obtenida como resultado de procesar un documento electrónico con un algoritmo, de tal manera que:",
+    "leer": "Código de verificación o resumen (hash).- Es la secuencia de bits de longitud fija obtenida como resultado de procesar un documento electrónico con un algoritmo, de tal manera que: (1) El documento electrónico produzca siempre el mismo código de verificación (resumen) cada vez que se le aplique dicho algoritmo. (2) Sea improbable a través de medios técnicos, que el documento electrónico pueda ser derivado o reconstruido a partir del código de verificación (resumen) producido por el algoritmo. (3) Sea improbable por medios técnicos, se pueda encontrar dos documentos electrónicos que produzcan el mismo código de verificación (resumen) al usar el mismo algoritmo.",
+    "fuente": "https://diariooficial.elperuano.pe/normas/obtenerDocumento?idNorma=21",
+    "ubicacion": "Décima cuarta disposición: los números entre paréntesis son parte de la definición, no llamadas a notas"
+  }
+]

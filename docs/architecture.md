@@ -7,7 +7,7 @@ Dated text is never edited by hand.
 fuentes/ ──► reader ──► units with dated paragraphs ──► normas/, versiones/
                  ▲                    │
    catalogo/actos/                    ├──► revision/  (what needs a person)
-   revision/<law>.json                └──► Git history (python -m leyes historia)
+   catalogo/normas/<law>/             └──► Git history (python -m leyes historia)
 
 votaciones/ + catalogo/tramites.json + proyectos/ ──► reforms, votes and bills
 ```
@@ -37,6 +37,23 @@ Differences between sources are recorded in
 [`catalogo/discrepancias.json`](../catalogo/discrepancias.json) with the
 decision taken. The check fails when a new difference appears and when a
 recorded one no longer exists.
+
+## The folder of a law
+
+Each law has a folder in [`catalogo/normas/`](../catalogo/normas) with all that
+people decided about it. Only `ficha.json` is required. The check rejects a file
+with any other name, because the program would not read it.
+
+| File                 | Content                                                           |
+| -------------------- | ----------------------------------------------------------------- |
+| `ficha.json`         | Title, state, first day in force and the captures it is read from |
+| `correcciones.json`  | Lines that a capture copied wrongly                               |
+| `resoluciones.json`  | Decisions on annotations that the reader cannot apply             |
+| `enmiendas.json`     | Changes announced without their text, or later than the capture   |
+| `contraste.json`     | The reason for each difference with the official publication      |
+| `suspensiones.json`  | Periods in which an article did not apply                         |
+| `ultractividad.json` | Repealed articles that still apply in some districts              |
+| `calendario.json`    | The day the law started in each judicial district                 |
 
 ## Units and intervals
 
@@ -81,10 +98,9 @@ In `aparte`, `parrafo` limits the date to the one paragraph that starts with
 those words, and `derogado` gives the day on which one paragraph lost its force.
 
 A law can also suspend an article for a time. The text does not change, so the
-versions do not show it.
-[`catalogo/suspensiones.json`](../catalogo/suspensiones.json) records the law
-that suspended it, the act that ended the suspension and both dates. A query for
-a day in that period shows the suspended text and prints a notice.
+versions do not show it. `suspensiones.json`, in the folder of the law, records
+the law that suspended it, the act that ended the suspension and both dates. A
+query for a day in that period shows the suspended text and prints a notice.
 
 The same file records a temporary article that expired before a later law
 extended it. `"vencimiento": true` marks that period, and the notice says that
@@ -118,12 +134,12 @@ earlier wording and marks its annotation `sin efecto`. If the order of the acts
 is not clear, the annotation stays `por revisar`.
 
 Two sources announce amendments without printing their text: the 2019 TUO of Law
-27444 and the TUO of the Código de Ejecución Penal. For each, a file
-`catalogo/enmiendas-*.json` points to the published paragraphs and identifies
-the text they replace. [`leyes/enmiendas.py`](../leyes/enmiendas.py) checks the
-publication date against the annotation, then applies the text under the TUO's
-article numbers. The same file carries acts published after the capture
-(`sin_nota`), which take their date from `catalogo/actos/`. The fields are in
+27444 and the TUO of the Código de Ejecución Penal. For each, `enmiendas.json`
+points to the published paragraphs and identifies the text they replace.
+[`leyes/enmiendas.py`](../leyes/enmiendas.py) checks the publication date
+against the annotation, then applies the text under the TUO's article numbers.
+The same file carries acts published after the capture (`sin_nota`), which take
+their date from `catalogo/actos/`. The fields are in
 [Adding and updating sources](ingestion.md#amendments-announced-without-their-text).
 
 A ruling can order how a text must be read without changing it. The archive
@@ -168,7 +184,7 @@ headings and loose numbers, so a lost phrase of seven words or less would not
 appear.
 
 `revision/<law>-contraste.tsv` lists the differences with their class and
-reason. The reasons are in `catalogo/contrastes/<law>.json`.
+reason. The reasons are in `contraste.json`, in the folder of the law.
 [Adding and updating sources](ingestion.md) explains how to decide one.
 
 A law takes the state `verificado` when it meets four conditions. The check

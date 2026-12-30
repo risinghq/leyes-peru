@@ -1,0 +1,22 @@
+{
+  "titulo": "Código Civil",
+  "estado": "verificado",
+  "inventario": "60",
+  "desde": "1984-11-14",
+  "articulos": 2122,
+  "capturas": [
+    {
+      "id": "H682684",
+      "inicio": "TITULO PRELIMINAR",
+      "ocurrencia": 1,
+      "fin": "CUADRO DE MODIFICACIONES"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-codigo-civil-dl-295",
+    "fecha": "2025-01-23",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+    ]
+  }
+}

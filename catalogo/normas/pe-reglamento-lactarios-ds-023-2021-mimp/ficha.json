@@ -1,0 +1,21 @@
+{
+  "titulo": "Reglamento de la Ley 29896, que establece la implementación de lactarios en las instituciones del sector público y del sector privado promoviendo la lactancia materna",
+  "estado": "verificado",
+  "inventario": "92",
+  "desde": "2021-07-27",
+  "articulos": 27,
+  "capturas": [
+    {
+      "id": "H1288774",
+      "inicio": "CAPÍTULO I",
+      "ocurrencia": 1
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-lactarios-ds-023-2021-mimp",
+    "fecha": "2021-07-27",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+    ]
+  }
+}

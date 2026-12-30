@@ -1,0 +1,21 @@
+{
+  "titulo": "Reglamento de la Ley que Establece la Publicación de Diversos Dispositivos Legales en Portales Institucionales",
+  "estado": "verificado",
+  "inventario": "100012",
+  "desde": "2008-01-19",
+  "articulos": 9,
+  "capturas": [
+    {
+      "id": "H957718",
+      "inicio": "CAPÍTULO I",
+      "ocurrencia": 1
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-publicacion-portales-ds-004-2008-pcm",
+    "fecha": "2026-11-26",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "titulo": "Ley que reconoce y fomenta el derecho a la lectura y promueve el libro",
+  "estado": "verificado",
+  "inventario": "120042",
+  "desde": "2020-10-16",
+  "articulos": 31,
+  "capturas": [
+    {
+      "id": "H1268412",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-lectura-libro-ley-31053",
+    "fecha": "2026-02-15",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^DISPOSICIONES GENERALES\\s+Artículo 1\\. Finalidad)",
+      "^Comun[íi]qu[\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true,
+  "aviso": "Falta el anexo, un glosario de términos. Los beneficios tributarios de los artículos 29 y 30 duraban tres años y vencieron en octubre de 2023; la Ley 31893, que no está archivada, fija los posteriores."
+}

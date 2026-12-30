@@ -1,0 +1,28 @@
+{
+  "titulo": "Código de los Niños y Adolescentes",
+  "estado": "verificado",
+  "inventario": "8",
+  "desde": "2000-08-08",
+  "articulos": 252,
+  "capturas": [
+    {
+      "id": "H682689",
+      "inicio": "TÍTULO PRELIMINAR",
+      "ocurrencia": 2,
+      "fin": "Comuníquese al señor Presidente de la República para su promulgación."
+    }
+  ],
+  "incorporaciones": {
+    "H682689:4700": {
+      "anotacion": "H682689:4837",
+      "acto": "decreto-legislativo-1204"
+    }
+  },
+  "contraste": {
+    "compilacion": "pe-codigo-ninos-adolescentes-ley-27337",
+    "fecha": "2026-05-30",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+    ]
+  }
+}

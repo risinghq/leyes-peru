@@ -1,0 +1,25 @@
+{
+  "titulo": "Reglamento para la explotación de juegos de casino y máquinas tragamonedas",
+  "estado": "verificado",
+  "inventario": "120028",
+  "desde": "2002-11-14",
+  "articulos": 79,
+  "capturas": [
+    {
+      "id": "H835452",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 2,
+      "fin": "ANEXO “A”"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-casinos-tragamonedas-ds-009-2002-mincetur",
+    "fecha": "2020-05-04",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^ANEXO .A.[\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true,
+  "aviso": "Los anexos quedan fuera de este archivo."
+}

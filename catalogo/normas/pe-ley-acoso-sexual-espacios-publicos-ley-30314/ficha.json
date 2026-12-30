@@ -1,0 +1,23 @@
+{
+  "titulo": "Ley para prevenir y sancionar el acoso sexual en espacios públicos",
+  "estado": "verificado",
+  "inventario": "120032",
+  "desde": "2015-03-27",
+  "articulos": 12,
+  "capturas": [
+    {
+      "id": "H1124328",
+      "inicio": "SECCIÓN I",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor Presidente"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-acoso-sexual-espacios-publicos-ley-30314",
+    "fecha": "2015-03-27",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^SECCIÓN I$)",
+      "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+    ]
+  }
+}

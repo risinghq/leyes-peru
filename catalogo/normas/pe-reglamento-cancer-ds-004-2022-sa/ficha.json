@@ -1,0 +1,21 @@
+{
+  "titulo": "Reglamento de la Ley Nacional del Cáncer",
+  "estado": "verificado",
+  "inventario": "120029",
+  "desde": "2022-03-31",
+  "articulos": 41,
+  "capturas": [
+    {
+      "id": "H1308519",
+      "inicio": "CAPÍTULO I",
+      "ocurrencia": 1
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-cancer-ds-004-2022-sa",
+    "fecha": "2024-10-18",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+    ]
+  }
+}

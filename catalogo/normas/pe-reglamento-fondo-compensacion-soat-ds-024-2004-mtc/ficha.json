@@ -1,0 +1,22 @@
+{
+  "titulo": "Reglamento del Fondo de Compensación del Seguro Obligatorio de Accidentes de Tránsito y del Certificado contra Accidentes de Tránsito",
+  "estado": "verificado",
+  "inventario": "90019",
+  "desde": "2004-06-13",
+  "articulos": 24,
+  "capturas": [
+    {
+      "id": "H867995",
+      "inicio": "TÍTULO I:",
+      "ocurrencia": 1
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-fondo-compensacion-soat-ds-024-2004-mtc",
+    "fecha": "2022-11-20",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I:?$)"
+    ]
+  },
+  "edicion": true
+}

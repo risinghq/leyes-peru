@@ -1,0 +1,21 @@
+{
+  "titulo": "Reglamento de la Ley 27942, Ley de Prevención y Sanción del Hostigamiento Sexual",
+  "estado": "verificado",
+  "inventario": "79",
+  "desde": "2019-07-23",
+  "articulos": 75,
+  "capturas": [
+    {
+      "id": "H1240178",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 1
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-ley-hostigamiento-sexual-ds-014-2019-mimp",
+    "fecha": "2021-07-27",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  }
+}

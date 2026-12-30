@@ -1,0 +1,23 @@
+{
+  "titulo": "Ley de Bases de la Carrera Administrativa y de Remuneraciones del Sector Público",
+  "estado": "verificado",
+  "inventario": "120047",
+  "desde": "1984-03-25",
+  "articulos": 56,
+  "capturas": [
+    {
+      "id": "H730389",
+      "inicio": "TITULO PRELIMINAR",
+      "ocurrencia": 1,
+      "fin": "POR TANTO"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-carrera-administrativa-dl-276",
+    "fecha": "2025-01-01",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  }
+}

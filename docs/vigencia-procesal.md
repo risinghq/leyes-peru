@@ -15,7 +15,8 @@ La primera orden lista los distritos con su fecha y su norma. La segunda muestra
 el texto y avisa que el código todavía no regía en el Callao.
 
 Los datos están en
-[`catalogo/calendarios/`](../catalogo/calendarios/pe-codigo-procesal-penal-dl-957.json):
+[`calendario.json`](../catalogo/normas/pe-codigo-procesal-penal-dl-957/calendario.json),
+en la carpeta de la norma:
 
 - `distritos`: la fecha de cada distrito. Hasta 2019 proceden del cuadro 16 del
   anuario del MINJUSDH. El dato del Callao y los posteriores proceden de El
@@ -74,7 +75,7 @@ hasta cuándo se aplica en el distrito que se indique:
 python -m leyes ver 200 --norma pe-codigo-ninos-adolescentes-ley-27337 --distrito Tumbes
 ```
 
-[`catalogo/ultractividad.json`](../catalogo/ultractividad.json) guarda la regla:
-los artículos, la cláusula que los mantiene y la norma cuyo calendario los
-reemplaza. Los artículos 193 a 199 no figuran, porque el Decreto Legislativo
-1204 los derogó en 2015.
+[`ultractividad.json`](../catalogo/normas/pe-codigo-ninos-adolescentes-ley-27337/ultractividad.json),
+en la carpeta del código, guarda la regla: los artículos, la cláusula que los
+mantiene y la norma cuyo calendario los reemplaza. Los artículos 193 a 199 no
+figuran, porque el Decreto Legislativo 1204 los derogó en 2015.

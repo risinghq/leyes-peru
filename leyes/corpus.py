@@ -12,11 +12,6 @@ def leer_json(ruta):
     return json.loads((ROOT / ruta).read_text(encoding="utf-8"))
 
 
-def leer_lista(ruta):
-    """Las decisiones de una norma o de una captura; las que no necesitan ninguna no tienen archivo."""
-    return leer_json(ruta) if (ROOT / ruta).is_file() else []
-
-
 @cache
 def registros(directorio):
     return {ruta.stem: leer_json(ruta.relative_to(ROOT)) for ruta in sorted((ROOT / directorio).glob("*.json"))}

@@ -1,0 +1,24 @@
+{
+  "titulo": "Ley General de Sociedades",
+  "estado": "verificado",
+  "inventario": "15",
+  "desde": "1998-01-01",
+  "articulos": 448,
+  "capturas": [
+    {
+      "id": "H777285",
+      "inicio": "LIBRO PRIMERO",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-general-sociedades-ley-26887",
+    "fecha": "2021-05-15",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^LIBRO PRIMERO$)",
+      "^Comun[íi][qc][\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true
+}

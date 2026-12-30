@@ -1,0 +1,23 @@
+{
+  "titulo": "Ley que concede el derecho de licencia a trabajadores con familiares directos que se encuentran con enfermedad en estado grave o terminal o sufran accidente grave",
+  "estado": "verificado",
+  "inventario": "40",
+  "desde": "2013-04-27",
+  "articulos": 4,
+  "capturas": [
+    {
+      "id": "H1077480",
+      "inicio": "Artículo 1. Objeto de la Ley",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor Presidente Constitucional"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-licencia-familiares-graves-ley-30012",
+    "fecha": "2020-09-03",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.)",
+      "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+    ]
+  }
+}

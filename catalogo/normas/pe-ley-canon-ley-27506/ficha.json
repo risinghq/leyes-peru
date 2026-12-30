@@ -1,0 +1,20 @@
+{
+  "titulo": "Ley de Canon",
+  "estado": "en revisión",
+  "desde": "2001-07-11",
+  "articulos": 16,
+  "capturas": [
+    {
+      "id": "H810022",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor Presidente de la República para su"
+    }
+  ],
+  "incorporaciones": {
+    "H810022:465": {
+      "anotacion": "H810022:487",
+      "acto": "ley-31720"
+    }
+  }
+}

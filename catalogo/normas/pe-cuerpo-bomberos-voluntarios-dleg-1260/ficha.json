@@ -1,0 +1,41 @@
+{
+  "titulo": "Decreto Legislativo que fortalece el Cuerpo General de Bomberos Voluntarios del Perú",
+  "estado": "verificado",
+  "desde": "2016-12-09",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-decreto-legislativo-1260",
+      "elperuano-decreto-legislativo-1593",
+      "elperuano-ley-31329",
+      "elperuano-ley-31417"
+    ]
+  },
+  "articulos": 30,
+  "comienzos": [
+    {
+      "desde": "2017-09-18",
+      "unidades": [
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30"
+      ],
+      "clausula": "con excepción de lo previsto en el Título III de la presente norma, que entrará en vigencia a la aprobación del Reglamento de Organización y Funciones correspondiente",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1169392",
+      "criterio": "El Decreto Supremo 025-2017-IN, que aprueba el reglamento, se publicó el 17 de septiembre de 2017 y rige desde el día siguiente."
+    }
+  ],
+  "capturas": [
+    {
+      "id": "H1169392",
+      "inicio": "TITULO I",
+      "ocurrencia": 1,
+      "fin": "POR TANTO:"
+    }
+  ]
+}

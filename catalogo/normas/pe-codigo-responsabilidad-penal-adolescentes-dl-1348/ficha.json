@@ -1,0 +1,22 @@
+{
+  "titulo": "Código de Responsabilidad Penal de Adolescentes",
+  "estado": "verificado",
+  "inventario": "83",
+  "desde": "2018-03-25",
+  "articulos": 183,
+  "capturas": [
+    {
+      "id": "H682687",
+      "inicio": "TÍTULO PRELIMINAR",
+      "ocurrencia": 1,
+      "fin": "CUADRO DE MODIFICACIONES DEL CODIGO DE DE RESPONSABILIDAD PENAL DE ADOLESCENTES"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-codigo-responsabilidad-penal-adolescentes-dl-1348",
+    "fecha": "2026-02-05",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+    ]
+  }
+}

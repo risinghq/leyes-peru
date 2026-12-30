@@ -20,9 +20,9 @@ The capture tools read the public pages. They do not sign in.
 
 ## Update a law
 
-Take the capture identifier from
-[`catalogo/instrumentos.json`](../catalogo/instrumentos.json). The Penal Code
-has two. The TUO of Ley 27444 comes from a PDF and has no capture tool.
+Take the capture identifier from `ficha.json` in
+[the folder of the law](architecture.md#the-folder-of-a-law). The Penal Code has
+two. The TUO of Ley 27444 comes from a PDF and has no capture tool.
 
 ```sh
 mkdir -p capturas
@@ -85,9 +85,9 @@ and correct the annotation that is wrong.
 Read the entry in `revision/<law>.tsv` and find the amending law. Only an entry
 in the state `por revisar` needs a decision. These are the outcomes:
 
-- **The annotation needs a decision.** Add a resolution to
-  `revision/<law>.json`, as in
-  [`revision/pe-codigo-penal-dl-635.json`](../revision/pe-codigo-penal-dl-635.json).
+- **The annotation needs a decision.** Add a resolution to `resoluciones.json`
+  in the folder of the law, as in
+  [that of the Penal Code](../catalogo/normas/pe-codigo-penal-dl-635/resoluciones.json).
   It copies the annotation, gives the reason, links the source and names one
   `accion`:
 
@@ -126,12 +126,12 @@ in the state `por revisar` needs a decision. These are the outcomes:
   `territorio` and explain the others in `resto`. With `unidades`, the notice
   appears only on those articles.
 - **SPIJ omits a change that the gazette prints.** Add a correction to
-  `catalogo/correcciones/<capture>.json`. Its `leer` repeats the line, then adds
-  the missing annotation and the new text after `\n`. Give the gazette as
-  `fuente`. `leer` takes the place of the words in `empieza` and keeps the rest
-  of the line. Add `"linea_completa": true` to replace the whole line, or to
-  remove it with an empty `leer`. When two laws read parts of one capture, each
-  build applies only the corrections of its own part.
+  `correcciones.json`. `linea` names the line. Without it, give `captura`, and
+  the correction applies to the line of that capture that starts with `empieza`.
+  Its `leer` repeats the line, then adds the missing annotation and the new text
+  after `\n`. Give the gazette as `fuente`. `leer` takes the place of the words
+  in `empieza` and keeps the rest of the line. Add `"linea_completa": true` to
+  replace the whole line, or to remove it with an empty `leer`.
 - **SPIJ splits a table cell into several lines.** Add a correction with
   `hasta`, the last line of the cell. `leer` takes the place of all the lines
   from `linea` to `hasta`.
@@ -141,14 +141,13 @@ in the state `por revisar` needs a decision. These are the outcomes:
   act and date. If several paragraphs share the annotation, give each its own
   pair.
 - **A repealed article still applies in some judicial districts.** Add it to
-  [`catalogo/ultractividad.json`](../catalogo/ultractividad.json) with the
-  clause that keeps it and the law whose calendar replaces it.
-- **A law suspended the article.** Add the period to
-  [`catalogo/suspensiones.json`](../catalogo/suspensiones.json) with the clause
-  that suspends it and the one that ends it. Read both laws, because SPIJ's
-  annotations leave out some articles and overstate others. If the law suspends
-  only part of an article, name the part in `partes`. If no law ends the
-  suspension, leave out `hasta` and set `"indefinida": true`.
+  `ultractividad.json` with the clause that keeps it and the law whose calendar
+  replaces it.
+- **A law suspended the article.** Add the period to `suspensiones.json` with
+  the clause that suspends it and the one that ends it. Read both laws, because
+  SPIJ's annotations leave out some articles and overstate others. If the law
+  suspends only part of an article, name the part in `partes`. If no law ends
+  the suspension, leave out `hasta` and set `"indefinida": true`.
 - **The reader does not know the form of the annotation.** Extend the grammar in
   `leyes/gramatica.py` or the reader in `leyes/spij.py`, and check every version
   that the change moves.
@@ -423,9 +422,8 @@ blank, run the tool on another computer and copy the directory of captures.
      --url https://busquedas.elperuano.pe/dispositivo/NL/2039240-2 --fecha 2022-02-15
    ```
 
-2. Add it to `catalogo/instrumentos.json` with the tool below. The two numbers
-   are the first line of the text in the capture and the line that follows its
-   last one:
+2. Write its `ficha.json` with the tool below. The two numbers are the first
+   line of the text in the capture and the line that follows its last one:
 
    ```sh
    python herramientas/registrar-instrumento.py pe-ley-control-tabaco-ley-32159 H1388988 22 258 \
@@ -492,7 +490,7 @@ blank, run the tool on another computer and copy the directory of captures.
    [How the archive works](architecture.md) says when a law takes the state
    `verificado`.
 
-Some captures need one more key in `catalogo/instrumentos.json`:
+Some captures need one more key in `ficha.json`:
 
 - `edicion: true`: the law enters the archive as a consolidated edition, so its
   first text already holds articles that an earlier act added. The check then
@@ -502,7 +500,6 @@ Some captures need one more key in `catalogo/instrumentos.json`:
 - `incorporaciones`: the capture prints an added heading and leaves its
   annotation somewhere else. The key gives the line of the heading, the line of
   the annotation and the act.
-- `enmiendas`: the capture announces amendments without their text.
 - `titulos_con_punto`: the capture prints the title of an article on the line
   above it and ends it with a period. `salvo` lists the lines that look like a
   title and are the end of the previous article.
@@ -531,7 +528,7 @@ articles, `unico` ends on that day and `1` starts.
 
 Store the publication of the act in `fuentes/elperuano/` or `fuentes/congreso/`,
 add its file to `catalogo/actos/` and write one entry per article in the
-`enmiendas` file, in the order in which the acts take effect:
+`enmiendas.json` of the law, in the order in which the acts take effect:
 
 | Field             | Use                                                                                                        |
 | ----------------- | ---------------------------------------------------------------------------------------------------------- |
@@ -563,13 +560,12 @@ has no reason yet. Find the publication of the act that last changed the text,
 and read it:
 
 - **The archive is wrong and the publication proves it.** Correct it. A fault in
-  the SPIJ capture goes in `catalogo/correcciones/<capture>.json`. A change that
-  the reader applied wrongly gets a resolution or a fix in the reader. The row
-  then disappears.
+  the SPIJ capture goes in `correcciones.json`. A change that the reader applied
+  wrongly gets a resolution or a fix in the reader. The row then disappears.
 - **The archive is right, or no publication settles it.** Add a decision to
-  `catalogo/contrastes/<law>.json` with `unidad`, `empieza`, `clase` and
-  `detalle`. `empieza` holds the first words of the paragraph. One decision
-  covers a paragraph that the article repeats word for word.
+  `contraste.json` with `unidad`, `empieza`, `clase` and `detalle`. `empieza`
+  holds the first words of the paragraph. One decision covers a paragraph that
+  the article repeats word for word.
 
 For a row whose unit is `referencia`, the edition prints a passage that no
 current paragraph contains. It can be text that the archive lost, so look for it

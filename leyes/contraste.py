@@ -4,8 +4,8 @@ import re
 from datetime import date
 from functools import cache
 
-from leyes import compilacion, fuentes, spij
-from leyes.corpus import ROOT, exigir_https, leer_lista, registros
+from leyes import carpeta, compilacion, fuentes, spij
+from leyes.corpus import ROOT, exigir_https, registros
 from leyes.impreso import Corrido, tramos_sin_cubrir
 
 COMPILACIONES = "ediciones/fundacionales"
@@ -26,7 +26,7 @@ CLASES = {
 """Clases de diferencia. El valor dice si la decisión exige una fuente.
 
 Una errata de la captura que la publicación desmiente no se decide aquí: se
-corrige en `catalogo/correcciones` y la diferencia desaparece.
+corrige en `correcciones.json` y la diferencia desaparece.
 """
 
 
@@ -123,10 +123,6 @@ def diferencias(clave):
     return acuerdo(clave)[1] + ausentes(clave)
 
 
-def registro(clave):
-    return leer_lista(f"catalogo/contrastes/{clave}.json")
-
-
 def revisar_decision(clave, decision):
     lugar = f"{clave}, {decision['unidad']}"
     if decision["clase"] not in CLASES:
@@ -165,7 +161,7 @@ def decidir(clave, distintos, decisiones):
 
 
 def decisiones(clave):
-    return decidir(clave, diferencias(clave), registro(clave))
+    return decidir(clave, diferencias(clave), carpeta.lista(clave, "contraste"))
 
 
 def por_decidir(clave):

@@ -1,0 +1,21 @@
+{
+  "titulo": "Reglamento del Decreto Legislativo 1405, sobre el descanso vacacional remunerado, para el sector público",
+  "estado": "verificado",
+  "inventario": "42",
+  "desde": "2019-02-06",
+  "articulos": 11,
+  "capturas": [
+    {
+      "id": "H1227879",
+      "inicio": "TITULO I",
+      "ocurrencia": 1
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-descanso-vacacional-sector-publico-ds-013-2019-pcm",
+    "fecha": "2019-02-06",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  }
+}

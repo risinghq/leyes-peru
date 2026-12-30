@@ -1,0 +1,24 @@
+{
+  "titulo": "Decreto Legislativo del Sistema Nacional de Abastecimiento",
+  "estado": "verificado",
+  "inventario": "87",
+  "desde": "2019-10-12",
+  "articulos": 27,
+  "capturas": [
+    {
+      "id": "H1216407",
+      "inicio": "CAPÍTULO I",
+      "ocurrencia": 1,
+      "fin": "POR TANTO:"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-sistema-nacional-abastecimiento-dleg-1439",
+    "fecha": "2024-12-31",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true
+}

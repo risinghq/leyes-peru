@@ -1,0 +1,155 @@
+[
+  {
+    "unidad": "2",
+    "acto": "decreto-legislativo-814",
+    "sin_nota": true,
+    "entero": true,
+    "tramos": [
+      {
+        "lineas": [
+          11,
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "3",
+    "acto": "decreto-legislativo-814",
+    "sin_nota": true,
+    "entero": true,
+    "tramos": [
+      {
+        "lineas": [
+          17,
+          33
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "4",
+    "acto": "decreto-legislativo-814",
+    "sin_nota": true,
+    "entero": true,
+    "tramos": [
+      {
+        "lineas": [
+          39,
+          43
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "5",
+    "acto": "decreto-legislativo-814",
+    "sin_nota": true,
+    "entero": true,
+    "tramos": [
+      {
+        "lineas": [
+          49,
+          51
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "3",
+    "acto": "ley-29566",
+    "sin_nota": true,
+    "tramos": [
+      {
+        "lineas": [
+          13,
+          13
+        ],
+        "desde": "f) Los mecanismos de control para la emisión y/o utilización de comprobantes de pago;",
+        "hasta": "Sin perjuicio de lo establecido anteriormente"
+      }
+    ]
+  },
+  {
+    "unidad": "2",
+    "acto": "decreto-legislativo-1110",
+    "sin_nota": true,
+    "tramos": [
+      {
+        "lineas": [
+          13,
+          13
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "3",
+    "acto": "decreto-legislativo-1110",
+    "sin_nota": true,
+    "tramos": [
+      {
+        "lineas": [
+          19,
+          19
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "3",
+    "acto": "ley-30264",
+    "sin_nota": true,
+    "tramos": [
+      {
+        "lineas": [
+          13,
+          13
+        ],
+        "desde": "Cuando las notas de crédito y de débito se emitan"
+      }
+    ]
+  },
+  {
+    "unidad": "4-A",
+    "acto": "ley-30264",
+    "tras": "4",
+    "sin_nota": true,
+    "tramos": [
+      {
+        "lineas": [
+          19,
+          23
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "2",
+    "acto": "decreto-legislativo-1370-comprobantes-pago",
+    "sin_nota": true,
+    "tramos": [
+      {
+        "lineas": [
+          13,
+          13
+        ],
+        "desde": "Cuando el comprobante de pago se emita de manera electrónica"
+      }
+    ]
+  },
+  {
+    "unidad": "3",
+    "acto": "decreto-legislativo-1370-comprobantes-pago",
+    "sin_nota": true,
+    "tramos": [
+      {
+        "lineas": [
+          19,
+          19
+        ],
+        "desde": "Cuando los documentos que estén relacionados"
+      }
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "titulo": "Reglamento Nacional para el Fomento del Chatarreo",
+  "estado": "verificado",
+  "inventario": "59",
+  "desde": "2021-04-06",
+  "articulos": 50,
+  "capturas": [
+    {
+      "id": "H1276347",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 1,
+      "fin": "Enlace Web: Anexos I y II (PDF)."
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-chatarreo-ds-005-2021-mtc",
+    "fecha": "2024-06-23",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^ANEXO I$[\\s\\S]*\\Z"
+    ]
+  },
+  "aviso": "Faltan los anexos I y II."
+}

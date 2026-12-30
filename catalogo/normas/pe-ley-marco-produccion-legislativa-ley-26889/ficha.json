@@ -1,0 +1,23 @@
+{
+  "titulo": "Ley Marco para la Producción y Sistematización Legislativa",
+  "estado": "verificado",
+  "inventario": "100012",
+  "desde": "1997-12-11",
+  "articulos": 8,
+  "capturas": [
+    {
+      "id": "H777294",
+      "inicio": "Artículo 1.-",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor Presidente de la República para su promulgación."
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-marco-produccion-legislativa-ley-26889",
+    "fecha": "2026-11-26",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.-)",
+      "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+    ]
+  }
+}

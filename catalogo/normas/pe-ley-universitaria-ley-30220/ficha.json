@@ -1,0 +1,24 @@
+{
+  "titulo": "Ley Universitaria",
+  "estado": "verificado",
+  "inventario": "50",
+  "desde": "2014-07-10",
+  "articulos": 133,
+  "capturas": [
+    {
+      "id": "H1105565",
+      "inicio": "CAPÍTULO I",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-universitaria-ley-30220",
+    "fecha": "2026-07-03",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+      "^Comun[íi][qc][\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true
+}

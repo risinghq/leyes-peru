@@ -1,0 +1,22 @@
+{
+  "titulo": "Ley de las trabajadoras y trabajadores del hogar",
+  "estado": "verificado",
+  "inventario": "43",
+  "desde": "2020-10-02",
+  "articulos": 25,
+  "capturas": [
+    {
+      "id": "H1267429",
+      "inicio": "CAPÍTULO I",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor Presidente de la República para su promulgación."
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-trabajadoras-hogar-ley-31047",
+    "fecha": "2020-10-02",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+    ]
+  }
+}

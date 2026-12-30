@@ -1,0 +1,25 @@
+{
+  "titulo": "Reglamento de Estupefacientes, Psicotrópicos y Otras Sustancias Sujetas a Fiscalización Sanitaria",
+  "estado": "verificado",
+  "inventario": "30001",
+  "desde": "2001-07-23",
+  "articulos": 67,
+  "capturas": [
+    {
+      "id": "H810725",
+      "inicio": "TITULO PRIMERO",
+      "ocurrencia": 1,
+      "fin": "ANEXO Nº 1"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-estupefacientes-psicotropicos-ds-023-2001-sa",
+    "fecha": "2026-05-17",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRIMERO$)",
+      "^ANEXO N° 1[\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true,
+  "aviso": "Los anexos, con las definiciones y las listas de sustancias, quedan fuera de este archivo."
+}

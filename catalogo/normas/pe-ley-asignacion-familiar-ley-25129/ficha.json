@@ -1,0 +1,22 @@
+{
+  "titulo": "Ley de Asignación Familiar",
+  "estado": "verificado",
+  "inventario": "120018",
+  "desde": "1989-12-22",
+  "articulos": 3,
+  "capturas": [
+    {
+      "id": "H746148",
+      "inicio": "Artículo 1.-",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al Presidente de la República para su promulgación."
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-asignacion-familiar-ley-25129",
+    "fecha": "2023-03-02",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.-)"
+    ]
+  }
+}

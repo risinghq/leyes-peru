@@ -1,0 +1,23 @@
+{
+  "titulo": "Ley de Seguridad y Salud en el Trabajo",
+  "estado": "verificado",
+  "inventario": "38",
+  "desde": "2011-08-21",
+  "articulos": 103,
+  "capturas": [
+    {
+      "id": "H1038071",
+      "inicio": "TÍTULO PRELIMINAR",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor Presidente"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-seguridad-salud-trabajo-ley-29783",
+    "fecha": "2021-06-26",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "titulo": "Texto Único Ordenado de la Ley de Transparencia y Acceso a la Información Pública",
+  "estado": "verificado",
+  "inventario": "20",
+  "desde": "2019-12-12",
+  "articulos": 40,
+  "capturas": [
+    {
+      "id": "H1250134",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 1
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-transparencia-tuo-ds-021-2019-jus",
+    "fecha": "2024-10-03",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "edicion": true
+}

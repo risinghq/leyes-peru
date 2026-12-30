@@ -1,0 +1,24 @@
+{
+  "titulo": "Ley de Firmas y Certificados Digitales",
+  "estado": "verificado",
+  "inventario": "21",
+  "desde": "2000-05-29",
+  "articulos": 16,
+  "capturas": [
+    {
+      "id": "H791142",
+      "inicio": "Artículo 1.- Objeto de la ley",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-firmas-certificados-digitales-ley-27269",
+    "fecha": "2024-08-07",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto)",
+      "^Comuníquese al señor[\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true
+}

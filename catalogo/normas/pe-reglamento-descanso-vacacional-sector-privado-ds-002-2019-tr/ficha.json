@@ -1,0 +1,21 @@
+{
+  "titulo": "Reglamento del Decreto Legislativo 1405, sobre el descanso vacacional remunerado, para el sector privado",
+  "estado": "verificado",
+  "inventario": "42",
+  "desde": "2019-02-06",
+  "articulos": 10,
+  "capturas": [
+    {
+      "id": "H1227896",
+      "inicio": "CAPÍTULO I",
+      "ocurrencia": 1
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-descanso-vacacional-sector-privado-ds-002-2019-tr",
+    "fecha": "2019-02-06",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+    ]
+  }
+}

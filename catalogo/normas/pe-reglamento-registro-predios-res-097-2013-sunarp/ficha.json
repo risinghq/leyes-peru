@@ -1,0 +1,22 @@
+{
+  "titulo": "Reglamento de Inscripciones del Registro de Predios",
+  "estado": "verificado",
+  "inventario": "120015",
+  "desde": "2013-06-14",
+  "articulos": 149,
+  "capturas": [
+    {
+      "id": "H1078050",
+      "inicio": "SECCIÓN I",
+      "ocurrencia": 1
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-registro-predios-res-097-2013-sunarp",
+    "fecha": "2026-05-08",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^SECCIÓN I$)"
+    ]
+  },
+  "edicion": true
+}

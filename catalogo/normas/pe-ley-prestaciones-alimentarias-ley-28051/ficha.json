@@ -1,0 +1,23 @@
+{
+  "titulo": "Ley de prestaciones alimentarias en beneficio de los trabajadores sujetos al régimen laboral de la actividad privada",
+  "estado": "verificado",
+  "inventario": "75",
+  "desde": "2003-08-03",
+  "articulos": 13,
+  "capturas": [
+    {
+      "id": "H849075",
+      "inicio": "Artículo 1.-",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor Presidente"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-ley-prestaciones-alimentarias-ley-28051",
+    "fecha": "2003-08-03",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto de la Ley)",
+      "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+    ]
+  }
+}

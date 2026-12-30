@@ -1,0 +1,25 @@
+{
+  "titulo": "Reglamento de Inscripciones del Registro de Propiedad Vehicular",
+  "estado": "verificado",
+  "inventario": "120016",
+  "desde": "2013-08-15",
+  "articulos": 157,
+  "capturas": [
+    {
+      "id": "H1073588",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 1,
+      "fin": "ANEXO I"
+    }
+  ],
+  "contraste": {
+    "compilacion": "pe-reglamento-registro-propiedad-vehicular-res-039-2013-sunarp",
+    "fecha": "2025-03-03",
+    "cabeceras": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^ANEXO I$[\\s\\S]*\\Z"
+    ]
+  },
+  "edicion": true,
+  "aviso": "Rige desde el 15 de agosto de 2013 en la Zona Registral N.° IX - Sede Lima y desde el 2 de setiembre de 2013 en las demás zonas registrales. Faltan los anexos, que son formatos de certificación."
+}

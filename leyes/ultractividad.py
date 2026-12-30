@@ -4,14 +4,12 @@ Las versiones del artículo registran su derogación. Aquí consta hasta cuándo
 aplica su último texto, según el calendario de la norma que lo reemplaza.
 """
 
-from leyes import calendario
-from leyes.corpus import exigir_https, leer_json
-
-CATALOGO = "catalogo/ultractividad.json"
+from leyes import calendario, carpeta
+from leyes.corpus import exigir_https
 
 
 def regla(clave, unidad):
-    registro = leer_json(CATALOGO).get(clave)
+    registro = carpeta.leer(clave, "ultractividad")
     return registro if registro and unidad in registro["unidades"] else None
 
 
@@ -49,7 +47,7 @@ def avisos(clave, unidad, dia, nombre=None):
 
 def revisar(clave, versiones):
     """Comprueba que cada artículo de la regla exista y esté derogado desde la fecha que la regla indica."""
-    registro = leer_json(CATALOGO).get(clave)
+    registro = carpeta.leer(clave, "ultractividad")
     if registro is None:
         return
     exigir_https(registro["fuente"])
