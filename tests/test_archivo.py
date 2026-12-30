@@ -1661,15 +1661,21 @@ class VotosTest(ConCopia):
         self.assertEqual(resultado.returncode, 1)
         self.assertIn("no completa la lista nominal y sus constancias: 31988-2023-06-08", resultado.stderr)
 
-    def test_una_ronda_sin_numero_legal_registrado_se_nombra(self):
+    def revisar_ronda_de_2026(self, **camara):
         nueva = RONDA.replace("2023-06-08", "2026-08-01")
-        self.escribir(f"{nueva}.json", self.leer(f"{RONDA}.json") | {"fecha": "2026-08-01"})
+        self.escribir(f"{nueva}.json", self.leer(f"{RONDA}.json") | {"fecha": "2026-08-01"} | camara)
         shutil.copy(self.copia / f"{RONDA}.csv", self.copia / f"{nueva}.csv")
 
         resultado = consulta("check", raiz=self.copia)
 
         self.assertEqual(resultado.returncode, 1)
-        self.assertIn("Error: número legal de miembros sin registrar para la votación 31988-2026-08-01", resultado.stderr)
+        return resultado.stderr
+
+    def test_una_ronda_del_congreso_de_dos_camaras_nombra_la_suya(self):
+        self.assertIn("cámara ausente o impropia de la fecha en la votación 31988-2026-08-01", self.revisar_ronda_de_2026())
+
+    def test_una_ronda_del_senado_exige_los_votos_de_su_camara(self):
+        self.assertRegex(self.revisar_ronda_de_2026(camara="S"), "31988-2026-08-01, [0-9]+ de 41 exigidos")
 
 
 class ProcedimientoTest(unittest.TestCase):

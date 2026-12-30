@@ -33,8 +33,6 @@ a law once its publications are at hand.
 
 ## 2. Correct what the reader gets wrong
 
-- The vote files of a constitutional reform do not name a chamber. The first
-  reform that passes through both needs that field.
 - The tables of infractions and sanctions I, II and III are missing from the
   Código Tributario, and those of infractions from the traffic regulation.
 - The last batch found glued words, split formulas and lost full stops in

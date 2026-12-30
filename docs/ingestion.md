@@ -187,9 +187,9 @@ the columns `name,vote`. The vote is `favor`, `contra` or `abstencion`.
   prints.
 
 The check compares each round with the legal number of members on its date. From
-26 July 2026 that number depends on the chamber, and the file of a round does
-not name one. A round from that date fails the check until the file has that
-field.
+26 July 2026 write the chamber in `camara`: `D` or `S`. When both chambers vote
+on one day, end the name of each file with its letter, as in
+`<law>-<date>-S.json`.
 
 Then add the identifier to the reform in `catalogo/tramites.json` or to the file
 of the failed bill in `proyectos/`.

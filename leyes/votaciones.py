@@ -7,7 +7,7 @@ from leyes.corpus import ROOT, exigir_https, plano, registros
 
 CAMPOS = {
     "fecha", "organo", "sesion", "etapa", "texto", "resultado", "fuente",
-    "recuentos", "nominal", "constancias", "brecha",
+    "recuentos", "nominal", "constancias", "brecha", "camara",
 }
 METODOS = {"texto del Diario", "llamado oral transcrito en el Diario", "OCR", "lectura visual"}
 RESULTADOS = {"aprobado", "rechazado", "no alcanzó la votación requerida"}
@@ -17,6 +17,7 @@ SENTIDOS = ("favor", "contra", "abstencion")
 ROTULOS = {"favor": "a favor", "contra": "en contra", "abstencion": "de abstención"}
 # Hasta 1992 el tope es el de la cámara mayor, la de Diputados.
 NUMERO_LEGAL = (("1992-12-30", 180), ("1995-07-26", 80), ("2011-07-26", 120), ("2026-07-26", 130))
+BICAMERAL = NUMERO_LEGAL[-1][0]
 MIEMBROS_DE_CAMARA = {"D": 130, "S": 60}
 
 
@@ -95,6 +96,11 @@ def favorables(clave):
     return max((recuento["favor"] for recuento in registro.get("recuentos", ())), default=None)
 
 
+def camaras_en(fecha):
+    """Las cámaras que deben aprobar una reforma votada en FECHA. El Congreso de una sola cámara no se nombra."""
+    return tuple(MIEMBROS_DE_CAMARA) if fecha >= BICAMERAL else (None,)
+
+
 def numero_legal(clave, fecha, camara=None):
     if camara:
         return MIEMBROS_DE_CAMARA[camara]
@@ -107,7 +113,7 @@ def numero_legal(clave, fecha, camara=None):
 def votos_exigidos(clave, registro):
     if registro["etapa"] not in RONDAS:
         return None
-    miembros = numero_legal(clave, registro["fecha"])
+    miembros = numero_legal(clave, registro["fecha"], registro.get("camara"))
     if registro["etapa"] == "votación previa al referéndum":
         return miembros // 2 + 1
     return miembros * 2 // 3 + 1
@@ -119,6 +125,8 @@ def revisar_forma(clave, registro):
     date.fromisoformat(registro["fecha"])
     if registro["fecha"] not in clave:
         raise ValueError(f"la fecha no coincide con el identificador: {clave}")
+    if registro.get("camara") not in camaras_en(registro["fecha"]):
+        raise ValueError(f"cámara ausente o impropia de la fecha en la votación {clave}: {registro.get('camara')}")
     if registro["etapa"] not in ETAPAS or registro["resultado"] not in RESULTADOS:
         raise ValueError(f"etapa o resultado desconocido: {clave}")
     if "nominal" not in registro and not registro.get("brecha"):

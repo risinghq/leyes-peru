@@ -1,3 +1,4 @@
+from collections import Counter
 from datetime import date
 
 from leyes import compilacion, constitucion, proyectos, votaciones
@@ -73,12 +74,21 @@ def revisar_tramite(clave, entrada):
     if fechas != sorted(fechas) or fechas[-1] >= entrada["publicacion"]:
         raise ValueError(f"votaciones fuera de orden o posteriores a la publicación: {clave}")
 
-    aprobadas = {registro["etapa"] for registro in registros if registro["resultado"] == "aprobado"}
-    rondas = aprobadas & votaciones.RONDAS
-    if len(rondas) < 2 and "referendo" not in datos and not datos.get("brechas"):
+    if faltan_rondas(registros) and "referendo" not in datos and not datos.get("brechas"):
         raise ValueError(f"reforma sin sus dos votaciones y sin brecha declarada: {clave}")
     if "referendo" in datos:
         revisar_referendo(clave, datos["referendo"])
+
+
+def faltan_rondas(registros):
+    """Sin referéndum, cada cámara aprueba la reforma en dos rondas."""
+    aprobadas = {
+        (registro.get("camara"), registro["etapa"])
+        for registro in registros
+        if registro["resultado"] == "aprobado" and registro["etapa"] in votaciones.RONDAS
+    }
+    rondas = Counter(camara for camara, _ in aprobadas)
+    return any(rondas[camara] < 2 for camara in votaciones.camaras_en(registros[-1]["fecha"]))
 
 
 def revisar_referendo(clave, referendo):

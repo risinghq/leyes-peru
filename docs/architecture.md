@@ -246,6 +246,8 @@ reform: more than two thirds of the legal number of members in each of two
 rounds, or more than half before a referendum (article 206). The legal number
 was 80 until July 1995, 120 until July 2011 and 130 until July 2026. Before
 December 1992 it is the 180 of the Chamber of Deputies, the larger chamber.
+Since July 2026 each vote names its chamber in `camara`, and both chambers must
+meet the threshold: 130 deputies (`D`) and 60 senators (`S`).
 
 A commit never carries a member of Congress as its author. The history uses the
 identity of the project, and the message links to the list of votes.
