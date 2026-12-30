@@ -14,23 +14,22 @@ python -m leyes check
 
 ## State
 
-On December 30, 2026 the archive has 425 texts: 355 `verificado` and 70
+On December 30, 2026 the archive has 425 texts: 421 `verificado` and 4
 `en revisión`. Every law in the list of El Peruano is archived and verified.
 
-## 1. Finish the 70 laws in review
+## 1. Finish the four laws in review
 
-El Peruano has no compilation of these laws. Each needs its publication and that
-of every act that gave it text. [Adding and updating sources](ingestion.md) has
-the steps.
+Each waits for an official printing that was not found open to read. The
+emergency decrees were searched in El Peruano, the archive of Congress, gob.pe
+and the web. [Adding and updating sources](ingestion.md) has the steps to verify
+a law once its publications are at hand.
 
-- **Digital publication, an act missing:** Leyes 29230, 29325 and 31145, and D.
-  Leg. 1013, 1033, 1049, 1059, 1075 and 1129.
-- **Scanned publication:** the others, most of them from before 2007. Each scan
-  must be read by a program and then checked on the image.
-- **Código de Comercio:** needs the official printing of 1902 and 17 amending
-  acts. Five are missing: D. L. 18948 and Leyes 6190, 6500, 13253 and 23327.
-
-Record here each law whose publications cannot be found.
+| Law                               | Waits for                                                           |
+| --------------------------------- | ------------------------------------------------------------------- |
+| Código de Comercio                | The official printing of 1902. [The notes](laws.md) say where it is |
+| Ley 27506, on the canon           | D. U. 001-2002. Only a copy taken from SPIJ was found               |
+| Ley 26790, on health insurance    | D. U. 008-2000                                                      |
+| Ley 26912, on the Mivivienda fund | D. U. 091-2000, 020-2001, 072-2001 and 008-2002                     |
 
 ## 2. Correct what the reader gets wrong
 

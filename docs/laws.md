@@ -711,6 +711,11 @@ The index has a second wrong number: H921099 is Ley 28778, not Ley 28779.
 - **Código de Comercio.** SPIJ omits the text of repealed sections, so articles
   64 to 115, 119, 434 to 556 and 883 to 952 are missing. Why article 119 is
   missing was not checked. The corrections of Ley 1175 apply from the start.
+- **The printing of 1902.** HathiTrust has the
+  [official edition](https://catalog.hathitrust.org/Record/100353907), but opens
+  it only inside the United States. The code in the library of Congress, number
+  018520, is the one of 1853. The copies of the OAS and of esford.pe are
+  transcriptions without an official source.
 - **Companies book.** Ley 16123 only authorised it, and no source gives the day
   it started. The archive uses August 2, 1967, the first date that proves it was
   in force. Earlier dates show a notice.
