@@ -1,0 +1,34 @@
+{
+  "titulo": "Ley del Trabajo del Cirujano Dentista",
+  "estado": "verificado",
+  "desde": "2002-12-15",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-ley-27878",
+      "elperuano-ley-32210",
+      "elperuano-ley-32656"
+    ]
+  },
+  "comienzos": [
+    {
+      "desde": "2004-01-01",
+      "unidades": [
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "clausula": "Lo establecido en los títulos V y VI de la presente ley entrará en vigencia a partir del 1 de enero de 2004",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H837222"
+    }
+  ],
+  "articulos": 17,
+  "capturas": [
+    {
+      "id": "H837222",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor Presidente de la República para su"
+    }
+  ]
+}

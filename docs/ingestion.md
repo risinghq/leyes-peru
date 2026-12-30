@@ -483,7 +483,22 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
    for a ruling of the Constitutional Court. `--metodo` says how a scan was
    read. Read on the image each passage where the scan and the capture differ,
    and correct the reading, never the capture, unless the image proves the
-   capture wrong.
+   capture wrong. If a program restored misread words by comparing them with
+   SPIJ, say so in `--metodo`.
+
+   These places have the text of a publication, the best first:
+
+   - The page of the notice in El Peruano,
+     `busquedas.elperuano.pe/dispositivo/NL/` and its number, links a PDF with
+     real text. For a supplement, `SE` replaces `NL`. Do not use
+     `api/visor_html` for notices of 2007 to 2016: it loses the accents.
+   - The bulletin that Congress keeps for each day, under
+     `www.leyes.congreso.gob.pe/Documentos/2021_2026/Boletin_de_Normas_Legales/`.
+     Some extraordinary editions are missing.
+   - The daily text of SPIJ, `spij.minjus.gob.pe/Normas/textos/DDMMYYT.pdf`. It
+     answers for some years, such as 2006, 2008, 2016, 2017 and 2020.
+   - The scan at Congress, `leyes.congreso.gob.pe/Documentos/Leyes/27304.pdf`.
+     It needs OCR.
 
    An amended law without a compilation needs its own publication and that of
    each act that gave it text. Register them all, and list them in `contraste`

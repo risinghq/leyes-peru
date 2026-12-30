@@ -1,0 +1,36 @@
+{
+  "titulo": "Decreto Legislativo que establece medidas para el saneamiento financiero sobre las deudas de las Empresas Prestadoras de Servicios de Saneamiento",
+  "estado": "verificado",
+  "desde": "2018-07-23",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-decreto-legislativo-1359",
+      "elperuano-ley-31640"
+    ]
+  },
+  "comienzos": [
+    {
+      "desde": "2018-12-10",
+      "unidades": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "clausula": "salvo el Título III, que entra en vigencia a partir del día siguiente de publicado el Decreto Supremo que aprueba el Reglamento del Título III del presente Decreto Legislativo.",
+      "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1212176",
+      "criterio": "El Decreto Supremo 017-2018-VIVIENDA, que aprueba el reglamento, se publicó el 9 de diciembre de 2018."
+    }
+  ],
+  "articulos": 12,
+  "capturas": [
+    {
+      "id": "H1212176",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 1,
+      "fin": "POR TANTO:"
+    }
+  ]
+}

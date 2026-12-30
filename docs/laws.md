@@ -298,14 +298,14 @@ compared with the subject index of SPIJ, which
 | Laws, decree laws and legislative decrees in the index | Entries |
 | ------------------------------------------------------ | ------- |
 | Total                                                  | 2,181   |
-| With text in the archive                               | 297     |
+| With text in the archive                               | 341     |
 | Only as an act that amends an archived text            | 32      |
 | Repealed, so not archived                              | 48      |
 | Linked by SPIJ to another document                     | 5       |
-| Absent                                                 | 1,799   |
+| Absent                                                 | 1,755   |
 
 Of the absent entries, 858 appear only under territorial demarcation, and most
-of them create a district or a province. The other 941 are the backlog that the
+of them create a district or a province. The other 897 are the backlog that the
 list of El Peruano does not show. The index does not say which ones were
 repealed, so the page of each was read, except 16 that did not load:
 [`catalogo/indice-descartes.csv`](../catalogo/indice-descartes.csv) keeps those
@@ -737,6 +737,35 @@ The index has a second wrong number: H921099 is Ley 28778, not Ley 28779.
   have the ordinary date. Their scans were read only in part.
 - **Laws without a repeal.** Some of these laws approve a treaty or ruled for a
   limited time. No act repeals them, so the archive keeps them.
+
+## Laws of the backlog with their own start date
+
+Some laws archived from the index of SPIJ wait for a regulation or for a date.
+Each `ficha.json` has the day, and `comienzos` has the parts that start apart.
+
+- **They wait for a decree.** The archive counts from the decree that each law
+  names: D. Leg. 1326 starts on November 24, 2019, with D. S. 018-2019-JUS; D.
+  Leg. 1284 on April 27, 2017, with D. S. 009-2017-VIVIENDA; D. Leg. 1304 on
+  October 10, 2017, with D. S. 015-2017-PRODUCE; and D. Leg. 943 on September
+  18, 2004, with Resolution 210-2004/SUNAT. Articles 7 to 12 of D. Leg. 1359
+  start on December 10, 2018, with D. S. 017-2018-VIVIENDA.
+- **Ley 29239.** It starts on October 13, 2011, 120 days after D. S.
+  008-2011-PRODUCE. The day of that decree, June 15, 2011, comes from a
+  resolution of the ministry. The gazette was not seen.
+- **D. Leg. 1024.** It starts on October 29, 2008, 90 working days after its
+  publication. The count leaves out weekends, July 28 and 29, and October 8.
+- **Ley 28301.** It starts with the first Código Procesal Constitucional, on
+  December 1, 2004. The copy of Ley 28237 at Congress cannot be read as text, so
+  the clause was read in the copy of the Constitutional Court.
+- **Ley 29816, article 5.** D. U. 017-2019 changes it from June 25, 2020, 150
+  days after D. S. 005-2020-EF was published. The second transitory provision
+  delays only part of a paragraph, on the balance of 2012, and the archive does
+  not date that part.
+- **Ley 26487, articles 8 and 12.** Leyes 27370 and 27369 suspended them for the
+  appointment of a chief in 2000. Neither law says when that ends. For article 8
+  the archive uses December 7, 2000, the day the new chief took office, which
+  comes from a transcript of Congress.
+- **Ley 27669.** Its fe de erratas was not found.
 
 ## Start clauses
 
