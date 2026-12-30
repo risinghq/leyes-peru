@@ -1,0 +1,29 @@
+{
+  "proyecto": "02901/1997-CR",
+  "acumulados": [
+    "02926/1997-CR",
+    "02971/1997-CR",
+    "02974/1997-CR",
+    "03003/1997-PE"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/02901",
+  "seguimientos": [
+    {
+      "fecha": "1997-09-17",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 72 votos a favor, 6 en contra y 10 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/e8c6b4765af9e886052580b30072fbc4/$FILE/AV290119970917.pdf#page=1",
+      "votos": {
+        "favor": 72,
+        "contra": 6,
+        "abstencion": 10
+      }
+    },
+    {
+      "fecha": "1997-10-15",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 26865",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/a0ad4d4c8dc31e5d052580b1008024ef/$FILE/L26865.pdf"
+    }
+  ]
+}

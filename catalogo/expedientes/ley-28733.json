@@ -1,0 +1,33 @@
+{
+  "proyecto": "12094/2004-CR",
+  "acumulados": [
+    "12179/2004-CR",
+    "13762/2005-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/12094",
+  "seguimientos": [
+    {
+      "fecha": "2006-04-19",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto por 71 votos a favor, ninguno en contra y 3 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/17b22eee24cc0d3e0525744300685416/$FILE/AV12094190406.pdf#page=2",
+      "votos": {
+        "favor": 71,
+        "contra": 0,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2006-04-20",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "La ficha de seguimiento del Proyecto 12094/2004-CR imprime «Dispensado 2da Votación - Ac. JUNTA PORTAVOCES».",
+      "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/9813E2412B6E7F8905256F5F007A1D39"
+    },
+    {
+      "fecha": "2006-05-13",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28733",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/8ff82213b3a9fbe805257a390060e083/$FILE/28733.pdf"
+    }
+  ]
+}

@@ -9,11 +9,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import texto_html
 
-from leyes.corpus import ROOT, a_json, leer_json
+from leyes import contraste, fuentes
+from leyes.corpus import ROOT
 from leyes.fuentes import resumen
 
-INDICE = "fuentes/indice.json"
-EDICIONES = "catalogo/fundacionales.json"
 PORTAL = "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/"
 DIARIO = "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma="
 EDITORES = {
@@ -39,30 +38,23 @@ def fecha_de_publicacion(texto):
     return date(int(anio), MESES.index(mes) + 1, int(dia)).isoformat()
 
 
-def guardar(ubicacion, contenido):
-    destino = ROOT / ubicacion
-    if destino.exists():
+def archivar(ubicacion, contenido, ficha):
+    if (ROOT / ubicacion).exists():
         raise ValueError(f"ya existe {ubicacion}; una captura nueva entra con «python -m leyes ingerir»")
-    destino.write_bytes(contenido)
+    fuentes.guardar(ubicacion, contenido, ficha)
 
 
 def registrar_captura(opciones):
     clave = opciones.archivo.stem
     contenido = opciones.archivo.read_bytes()
-    ubicacion = f"fuentes/spij/{clave}.txt"
-    registro = {
-        "archivo": ubicacion,
+    archivar(f"fuentes/spij/{clave}.txt", contenido, {
         "titulo": opciones.titulo,
         "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
         "url": PORTAL + clave,
         "oficial": True,
         "publicacion": fecha_de_publicacion(contenido.decode("utf-8")),
         "captura": opciones.captura.isoformat(),
-        "sha256": resumen(contenido),
-    }
-
-    guardar(ubicacion, contenido)
-    (ROOT / INDICE).write_text(a_json(leer_json(INDICE) | {clave: registro}), encoding="utf-8")
+    })
 
 
 def registrar_publicacion(opciones):
@@ -70,36 +62,26 @@ def registrar_publicacion(opciones):
     texto = opciones.archivo.read_text(encoding="utf-8")
     if opciones.archivo.suffix == ".html":
         texto = texto_html.extraer(texto)
-    contenido = texto.encode()
     carpeta, editor = EDITORES[opciones.editor]
-    ubicacion = f"fuentes/{carpeta}/{nombre}.txt"
-    registro = {
-        "archivo": ubicacion,
+    ficha = {
         "titulo": opciones.titulo,
         "editor": editor,
         "url": opciones.url,
         "oficial": True,
         "publicacion": opciones.fecha.isoformat(),
         "captura": opciones.captura.isoformat(),
-        "sha256": resumen(contenido),
     }
     if opciones.metodo:
-        registro["metodo"] = opciones.metodo
-
-    guardar(ubicacion, contenido)
-    (ROOT / INDICE).write_text(a_json(leer_json(INDICE) | {f"{carpeta}-{nombre}": registro}), encoding="utf-8")
+        ficha["metodo"] = opciones.metodo
+    archivar(f"fuentes/{carpeta}/{nombre}.txt", texto.encode(), ficha)
 
 
 def registrar_edicion(opciones):
     clave = opciones.archivo.stem
-    contenido = opciones.archivo.read_bytes()
-    ubicacion = f"ediciones/fundacionales/{clave}.txt"
     paginas = " ".join(map(str, opciones.paginas)) + (" --sin-pie" if opciones.sin_pie else "")
-    registro = {
-        "id": clave,
+    archivar(f"{contraste.COMPILACIONES}/{clave}.txt", opciones.archivo.read_bytes(), {
         "title": opciones.titulo,
         "instrument": opciones.norma,
-        "location": ubicacion,
         "source": {
             "publisher": "Diario Oficial El Peruano / Editora Perú",
             "url": DIARIO + opciones.inventario,
@@ -108,17 +90,11 @@ def registrar_edicion(opciones):
             "text_cutoff_date": opciones.fecha.isoformat(),
             "pdf_sha256": resumen(opciones.pdf.read_bytes()),
         },
-        "sha256": resumen(contenido),
         "text_method": (
             "Poppler column crops in page order using herramientas/extraer-codigos.py "
             f"--paginas {paginas}. Retains amendment notes."
         ),
-    }
-
-    guardar(ubicacion, contenido)
-    catalogo = leer_json(EDICIONES)
-    catalogo = catalogo | {"records": [*catalogo["records"], registro]}
-    (ROOT / EDICIONES).write_text(a_json(catalogo), encoding="utf-8")
+    })
 
 
 def main():

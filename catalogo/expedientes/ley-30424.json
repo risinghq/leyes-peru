@@ -1,0 +1,34 @@
+{
+  "proyecto": "04054/2014-PE",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/visbusqptramdoc/04054",
+  "seguimientos": [
+    {
+      "fecha": "2016-03-17",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 66 votos a favor, 2 en contra y 5 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/229df384e9a58193052580740045a7fe/$FILE/AV0405420160317.PDF#page=2",
+      "votos": {
+        "favor": 66,
+        "contra": 2,
+        "abstencion": 5
+      }
+    },
+    {
+      "fecha": "2016-03-17",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 64 votos a favor, 3 en contra y 6 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/c8c04de384f2a8000525807400463bfe/$FILE/ESV0405420160317.PDF#page=2",
+      "votos": {
+        "favor": 64,
+        "contra": 3,
+        "abstencion": 6
+      }
+    },
+    {
+      "fecha": "2016-04-21",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "El expediente registra la publicación de la Ley 30424."
+    }
+  ]
+}

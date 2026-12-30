@@ -1,0 +1,49 @@
+{
+  "proyecto": "02266/2007-CR",
+  "acumulados": [
+    "02352/2007-CR",
+    "02982/2008-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/02266",
+  "seguimientos": [
+    {
+      "fecha": "2009-04-23",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 60 votos a favor, ninguno en contra y 3 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/aa091d615feef68c052575ba00778e35/$FILE/AV02266230409.pdf#page=2",
+      "votos": {
+        "favor": 60,
+        "contra": 0,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2009-04-23",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 57 votos a favor, 1 en contra y 2 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/ac8ed1d142bf5f1c052575ba0077aad5/$FILE/AVSV02266230409.pdf#page=2",
+      "votos": {
+        "favor": 57,
+        "contra": 1,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2009-10-29",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó la insistencia por 63 votos a favor, ninguno en contra y 6 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/b2a94b01c9ef93fb052576640058b7f5/$FILE/AV02266291009.pdf#page=2",
+      "votos": {
+        "favor": 63,
+        "contra": 0,
+        "abstencion": 6
+      }
+    },
+    {
+      "fecha": "2009-11-20",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29451",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/71ea3a5770a228a80525767900705eab/$FILE/L29461.-.pdf"
+    }
+  ]
+}

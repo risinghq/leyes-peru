@@ -1,0 +1,24 @@
+{
+  "proyecto": "03481/1997-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03481",
+  "seguimientos": [
+    {
+      "fecha": "1999-03-11",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 67 votos a favor, 2 en contra y 5 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/8df165c4c1270c4405257dc8007546db/$FILE/AV03481110399.pdf#page=2",
+      "votos": {
+        "favor": 67,
+        "contra": 2,
+        "abstencion": 5
+      }
+    },
+    {
+      "fecha": "1999-03-26",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27075",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/ea23b068535a098705257dc800743de1/$FILE/L27075.pdf"
+    }
+  ]
+}

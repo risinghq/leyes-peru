@@ -1,6 +1,6 @@
 import re
 
-from leyes import compilacion, ediciones, fuentes, gramatica, spij
+from leyes import compilacion, ediciones, expedientes, fuentes,gramatica, spij
 from leyes.compilacion import CONSTITUCION
 from leyes.corpus import exigir_https, leer_json
 
@@ -87,7 +87,7 @@ def metadatos():
 
 def revisar_metadatos():
     unidades = {unidad.id for unidad in compilacion.lectura(CONSTITUCION).unidades}
-    conocidos = unidades | compilacion.actos().keys() | leer_json("catalogo/expedientes.json").keys()
+    conocidos = unidades | compilacion.actos().keys() | expedientes.catalogo().keys()
     for entrada in metadatos():
         if entrada["unidad"] not in conocidos or not entrada["fuentes"]:
             raise ValueError(f"discrepancia sin norma o sin fuente: {entrada['unidad']}")

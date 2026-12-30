@@ -1,0 +1,47 @@
+{
+  "proyecto": "05559/2020-CR",
+  "acumulados": [
+    "04626/2018-CR",
+    "04962/2020-CR",
+    "04988/2020-CR",
+    "05034/2020-CR",
+    "05036/2020-CR",
+    "05054/2020-CR",
+    "05124/2020-CR",
+    "05275/2020-CR",
+    "05298/2020-CR",
+    "05338/2020-CR",
+    "05377/2020-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/04626",
+  "seguimientos": [
+    {
+      "fecha": "2020-06-25",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 111 votos a favor, 15 en contra y una abstención.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VN04626-20200625.pdf#page=1",
+      "votos": {
+        "favor": 111,
+        "contra": 15,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2020-06-25",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 110 votos a favor, 15 en contra y una abstención.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNESV04626-20200625.pdf#page=1",
+      "votos": {
+        "favor": 110,
+        "contra": 15,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2020-07-23",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 31030",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31030-LEY.pdf"
+    }
+  ]
+}

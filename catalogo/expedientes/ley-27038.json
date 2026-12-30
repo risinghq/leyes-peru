@@ -1,0 +1,37 @@
+{
+  "proyecto": "04360/1998-CR",
+  "acumulados": [
+    "02025/1996-CR",
+    "02142/1996-CR",
+    "02727/1996-CR",
+    "03878/1998-CR",
+    "03958/1998-CR",
+    "03989/1998-CR",
+    "03997/1998-CR",
+    "04068/1998-CR",
+    "04069/1998-CR",
+    "04135/1998-CR",
+    "04182/1998-CR",
+    "04307/1998-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/04360",
+  "seguimientos": [
+    {
+      "fecha": "1998-12-22",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó por 74 votos a favor, ninguno en contra y ninguna abstención el texto sustitutorio que modifica el Código Tributario.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052566E300546D59/$FILE/PLO-1998-22.pdf#page=182",
+      "votos": {
+        "favor": 74,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "1998-12-31",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27038",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/af0a2841b16e361c0525805d0064ed66/$FILE/27038-LEY.PDF"
+    }
+  ]
+}

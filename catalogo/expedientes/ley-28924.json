@@ -1,0 +1,35 @@
+{
+  "proyecto": "00366/2006-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/C49A76EC0ACBB5A50525722E007639DF?OpenDocument",
+  "seguimientos": [
+    {
+      "fecha": "2006-11-30",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el proyecto en primera votación por 80 votos a favor, ninguno en contra y ninguna abstención; la hoja deja constancia manuscrita de otros votos a favor.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/f672b93a2bc8ddce052572370056c97d/$FILE/AV00366301106.pdf#page=2",
+      "votos": {
+        "favor": 80,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2006-12-05",
+      "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno aprobó el proyecto en segunda votación por 79 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/93e5f4b78185ee1305257242006acbf6/$FILE/AVSV00366051206.pdf#page=2",
+      "votos": {
+        "favor": 79,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2006-12-08",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28924",
+      "fuente": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/28924-LEY.pdf"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "proyecto": "01033/2021-CR",
+  "acumulados": [
+    "00822/2021-CR",
+    "00864/2021-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2022-06-02",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 31488 - LEY QUE MODIFICA DIVERSOS ARTÍCULOS DE LA LEY 29248, LEY DEL SERVICIO MILITAR"
+    },
+    {
+      "fecha": "2022-06-02",
+      "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detalle": "LEY N° 31488"
+    },
+    {
+      "fecha": "2022-05-12",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 153 - LEY QUE MODIFICA DIVERSOS ARTÍCULOS DE LA LEY 29248, LEY DEL SERVICIO MILITAR"
+    },
+    {
+      "fecha": "2022-05-05",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 111 votos a favor, 0 en contra y 0 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE2MDg=/pdf",
+      "votos": {
+        "favor": 111,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2022-05-05",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 109 votos a favor, 0 en contra y 2 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE2MTU=/pdf",
+      "votos": {
+        "favor": 109,
+        "contra": 0,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2022-05-05",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "DURANTE LA SESIÓN DEL PLENO SE DESACUMULÓ EL PROYECTO 490 DEL DICTAMEN DE LA COMISIÓN DE DEFENSA NACIONAL"
+    },
+    {
+      "fecha": "2022-04-11",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 11 DE ABRIL DE 2022, ACORDÓ INCLUIRLO EN LA AGENDA DEL PLENO"
+    },
+    {
+      "fecha": "2022-03-09",
+      "estado": "ORDEN DEL DÍA",
+      "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 9 DE MARZO DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "fecha": "2022-02-25",
+      "estado": "CON DICTAMEN",
+      "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA DIVERSOS ARTÍCULOS DE LA LEY 29248, LEY DEL SERVICIO MILITAR (EN RELATORÍA 25/02/22)"
+    },
+    {
+      "fecha": "2021-12-22",
+      "estado": "EN COMISIÓN",
+      "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "fecha": "2021-12-17",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE MODIFICA EL ARTÍCULO 71, DE LA LEY 29248, LEY DEL SERVICIO MILITAR"
+    }
+  ]
+}

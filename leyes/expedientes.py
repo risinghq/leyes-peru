@@ -4,16 +4,16 @@ from urllib.parse import urlsplit
 
 from leyes import compilacion, normas, proyectos, vinculos
 from leyes import votaciones as recuentos
-from leyes.corpus import exigir_https, leer_json
+from leyes.corpus import exigir_https, registros
 
-ARCHIVO = "catalogo/expedientes.json"
+DIRECTORIO = "catalogo/expedientes"
 INICIO_DEL_PERIODO = "2021-07-27"
 PUBLICADA = "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO"
 APROBACION = re.compile(r"\bAPROBAD[OA]\b|^EXONERADO DE SEGUNDA VOTACIÓN")
 
 
 def catalogo():
-    return leer_json(ARCHIVO)
+    return registros(DIRECTORIO)
 
 
 def expediente(ley):

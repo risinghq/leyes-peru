@@ -1,0 +1,35 @@
+{
+  "proyecto": "00941/2011-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00941",
+  "seguimientos": [
+    {
+      "fecha": "2012-10-04",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 82 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/d73334b356a7cffd05257a9b004f2ad1/$FILE/AV0094104102012.pdf#page=2",
+      "votos": {
+        "favor": 82,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2012-10-04",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 82 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/9ee1e3e0772e36bb05257a9b004f7b2d/$FILE/ESV0094104102012.pdf#page=2",
+      "votos": {
+        "favor": 82,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2012-11-09",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29930",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/c9a7bb46aa1df3a205257ab500574eb2/$FILE/L29930.pdf"
+    }
+  ]
+}

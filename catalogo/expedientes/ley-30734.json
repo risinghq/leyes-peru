@@ -1,0 +1,30 @@
+{
+  "proyecto": "02346/2017-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/02346",
+  "seguimientos": [
+    {
+      "fecha": "2018-02-21",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "La Comisión Permanente aprobó el texto en primera votación por 28 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVCP0234620180221..pdf#page=2",
+      "votos": {
+        "favor": 28,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2018-02-21",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Acuerdos/Junta_Portavoces/AJP0234620180221..pdf"
+    },
+    {
+      "fecha": "2018-02-28",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30734",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30734-LEY.pdf"
+    }
+  ]
+}

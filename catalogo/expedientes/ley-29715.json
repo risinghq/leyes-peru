@@ -1,0 +1,48 @@
+{
+  "proyecto": "02969/2008-CR",
+  "acumulados": [
+    "03407/2009-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/02969",
+  "seguimientos": [
+    {
+      "fecha": "2010-03-17",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 45 votos a favor, 11 en contra y 15 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/9aa78d1f22d1d9fa052576f30068b7fb/$FILE/AV0296917032010.pdf#page=2",
+      "votos": {
+        "favor": 45,
+        "contra": 11,
+        "abstencion": 15
+      }
+    },
+    {
+      "fecha": "2010-03-17",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 36 votos a favor, 24 en contra y 11 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/454c42a01a03f7a6052576f30068e7e2/$FILE/AV0296917032010..pdf#page=2",
+      "votos": {
+        "favor": 36,
+        "contra": 24,
+        "abstencion": 11
+      }
+    },
+    {
+      "fecha": "2011-06-08",
+      "estado": "APROBADA LA INSISTENCIA",
+      "detalle": "El Pleno aprobó la insistencia por 74 votos a favor, 3 en contra y 1 abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/b32230d9a9ff4ad4052578ee0059908e/$FILE/AV0296908062011.pdf#page=2",
+      "votos": {
+        "favor": 74,
+        "contra": 3,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2011-06-22",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29715",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/ab0831c6478f6e3d05257a060071c1ed/$FILE/29715.pdf"
+    }
+  ]
+}

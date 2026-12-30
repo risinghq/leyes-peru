@@ -1,0 +1,24 @@
+{
+  "proyecto": "05414/1999-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/05414",
+  "seguimientos": [
+    {
+      "fecha": "1999-12-09",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el proyecto por 81 votos a favor, 9 en contra y 5 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/492c0fbaf108a4b505257e5e006fac9f/$FILE/AV0541419991209.PDF#page=2",
+      "votos": {
+        "favor": 81,
+        "contra": 9,
+        "abstencion": 5
+      }
+    },
+    {
+      "fecha": "1999-12-17",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27229",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/0bc8b72ae10b62f005257e5e00704861/$FILE/L27229.pdf"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "proyecto": "04774/2022-CR",
+  "acumulados": [
+    "02514/2021-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2023-07-27",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 31848 - LEY QUE MODIFICA LA LEY 31145, LEY DE SANEAMIENTO FÍSICO-LEGAL Y FORMALIZACIÓN DE PREDIOS RURALES A CARGO DE LOS GOBIERNOS REGIONALES"
+    },
+    {
+      "fecha": "2023-07-26",
+      "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detalle": "LEY N° 31848"
+    },
+    {
+      "fecha": "2023-07-11",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 325 - LEY QUE MODIFICA LA LEY 31145, LEY DE SANEAMIENTO FÍSICO-LEGAL Y FORMALIZACIÓN DE PREDIOS RURALES A CARGO DE LOS GOBIERNOS REGIONALES"
+    },
+    {
+      "fecha": "2023-06-22",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 97 votos a favor, 0 en contra y 2 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI1NjY5/pdf",
+      "votos": {
+        "favor": 97,
+        "contra": 0,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2023-06-22",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 93 votos a favor, 0 en contra y 2 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI1Njcy/pdf",
+      "votos": {
+        "favor": 93,
+        "contra": 0,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2023-06-22",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN AGRARIA - LEY QUE MODIFICA LA LEY 31145, LEY DE SANEAMIENTO FÍSICO-LEGAL Y FORMALIZACIÓN DE PREDIOS RURALES A CARGO DE LOS GOBIERNOS · REGIONALES"
+    },
+    {
+      "fecha": "2023-06-15",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 15 DE JUNIO DE 2023, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE PRESUPUESTO RESPECTO DEL PROYECTO DE LEY 4774, LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN RESPECTO DEL PROYECTO DE LEY 2514, LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN AGRARIA, Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2023-06-09",
+      "estado": "CON DICTAMEN",
+      "detalle": "Agraria · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 31145, LEY DE SANEAMIENTO FÍSICO-LEGAL Y FORMALIZACIÓN DE PREDIOS RURALES A CARGO DE LOS GOBIERNOS REGIONALES"
+    },
+    {
+      "fecha": "2023-04-24",
+      "estado": "EN COMISIÓN",
+      "detalle": "Agraria · Presupuesto y Cuenta General de la República"
+    },
+    {
+      "fecha": "2023-04-21",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE MODIFICA EL ARTICULO 6 DE LA LEY N° 31145, LEY DE SANEAMIENTO - FÍSICO LEGAL Y FORMALIZACIÓN DE PREDIOS RURALES A CARGO DE LOS GOBIERNOS REGIONALES Y DISPONE EXONERACIÓN DE PAGO DE TASAS REGISTRALES Y DERECHOS DE TRAMITACIÓN A FAVOR DE LOS GOBIERNOS REGIONALES"
+    }
+  ]
+}

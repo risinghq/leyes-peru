@@ -1,0 +1,14 @@
+{
+  "title": "Decreto Legislativo del Sistema Nacional de Abastecimiento",
+  "instrument": "Decreto Legislativo N.° 1439",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=87",
+    "format": "application/pdf",
+    "cover_date": "2025-03-22",
+    "text_cutoff_date": "2025-03-22",
+    "pdf_sha256": "afa4c159857f71234e657fa2d995a50b7cf3942ec14a1b73d34b6cbc83312209"
+  },
+  "sha256": "a327175066d4d9477b27d8bf8ebcf118142cd8ffd791a0a8e1dc6a310e617bb9",
+  "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 7 --sin-pie. Retains amendment notes."
+}

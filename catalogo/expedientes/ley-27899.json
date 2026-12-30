@@ -1,0 +1,26 @@
+{
+  "proyecto": "04693/2002-CR",
+  "acumulados": [
+    "05095/2002-PE"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/04693",
+  "seguimientos": [
+    {
+      "fecha": "2002-12-27",
+      "estado": "APROBADO EN EL PLENO",
+      "detalle": "El Pleno aprobó el texto por 73 votos a favor, uno en contra y una abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/4ec4555b600fd567052575150058ca7a/$FILE/AV04693271202.pdf#page=2",
+      "votos": {
+        "favor": 73,
+        "contra": 1,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2002-12-31",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27899",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/72083a850bd9a6eb052574ac00637778/$FILE/L%2027899.pdf"
+    }
+  ]
+}

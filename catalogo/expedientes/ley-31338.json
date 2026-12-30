@@ -1,0 +1,47 @@
+{
+  "proyecto": "00937/2016-CR",
+  "acumulados": [
+    "07653/2020-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/CLProLey2016.nsf/641842f7e5d631bd052578e20058a231/0f03fe50e15a868e052580c000526bbb",
+  "seguimientos": [
+    {
+      "fecha": "2018-12-05",
+      "estado": "CON DICTAMEN",
+      "detalle": "Comisión de Justicia y Derechos Humanos"
+    },
+    {
+      "fecha": "2021-07-16",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 95 votos a favor, 0 en contra y 4 abstenciones.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0093720210716.pdf#page=2",
+      "votos": {
+        "favor": 95,
+        "contra": 0,
+        "abstencion": 4
+      }
+    },
+    {
+      "fecha": "2021-07-16",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 91 votos a favor, 0 en contra y 4 abstenciones.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0093720210716.pdf#page=2",
+      "votos": {
+        "favor": 91,
+        "contra": 0,
+        "abstencion": 4
+      }
+    },
+    {
+      "fecha": "2021-07-19",
+      "estado": "AUTÓGRAFA",
+      "detalle": "Sobre 430 remitido al Poder Ejecutivo"
+    },
+    {
+      "fecha": "2021-08-11",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 31338",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Ficha_Tecnica_Espanol/31338-FTE.pdf"
+    }
+  ]
+}

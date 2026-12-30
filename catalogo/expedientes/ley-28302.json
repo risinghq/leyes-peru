@@ -1,0 +1,32 @@
+{
+  "proyecto": "10126/2003-CR",
+  "acumulados": [
+    "10401/2003-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/10126",
+  "seguimientos": [
+    {
+      "fecha": "2004-06-23",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 63 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/223b6edcb2923cf5052574c2005a9d31/$FILE/AV10126230604.pdf#page=2",
+      "votos": {
+        "favor": 63,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2004-07-21",
+      "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detalle": "La Comisión Permanente aprobó por unanimidad el allanamiento a las observaciones del Poder Ejecutivo. El decreto de votación no imprime cifras.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/6ac023ea912455ab052574c20060c1b2/$FILE/DV10126210704.pdf#page=1"
+    },
+    {
+      "fecha": "2004-07-27",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28302",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/1ebfe8278e4a6228052574a200605521/$FILE/L28302.pdf"
+    }
+  ]
+}

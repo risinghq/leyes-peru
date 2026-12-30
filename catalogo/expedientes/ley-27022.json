@@ -1,0 +1,26 @@
+{
+  "proyecto": "03666/1997-CR",
+  "acumulados": [
+    "03877/1998-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03666",
+  "seguimientos": [
+    {
+      "fecha": "1998-12-10",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 58 votos a favor, 1 en contra y 2 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/2677b573c8bd6d6c0525805a007a0896/$FILE/AV0366619981210.pdf#page=2",
+      "votos": {
+        "favor": 58,
+        "contra": 1,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "1998-12-23",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27022",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/2334b7a6323663650525805a007b037e/$FILE/L27022.pdf"
+    }
+  ]
+}

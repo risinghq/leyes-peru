@@ -1,0 +1,42 @@
+{
+  "proyecto": "06907/2020-CR",
+  "acumulados": [
+    "06948/2020-CR",
+    "06974/2020-CR",
+    "06988/2020-CR",
+    "07034/2020-CR",
+    "07158/2020-CR",
+    "07338/2020-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/06907",
+  "seguimientos": [
+    {
+      "fecha": "2021-06-01",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 93 votos a favor, 14 en contra y ninguna abstención.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0690720210601.pdf#page=2",
+      "votos": {
+        "favor": 93,
+        "contra": 14,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2021-06-01",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 90 votos a favor, 15 en contra y 1 abstención.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0690720210601.pdf#page=2",
+      "votos": {
+        "favor": 90,
+        "contra": 15,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2021-07-15",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 31272",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31272-LEY.pdf"
+    }
+  ]
+}

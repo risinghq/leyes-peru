@@ -1,0 +1,41 @@
+{
+  "proyecto": "00673/2016-CR",
+  "acumulados": [
+    "03131/2017-CR",
+    "03903/2018-CR",
+    "03935/2018-CR",
+    "03939/2018-CR",
+    "05276/2020-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00673",
+  "seguimientos": [
+    {
+      "fecha": "2021-03-08",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 76 votos a favor, uno en contra y 8 abstenciones.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0067320210308.pdf#page=2",
+      "votos": {
+        "favor": 76,
+        "contra": 1,
+        "abstencion": 8
+      }
+    },
+    {
+      "fecha": "2021-03-08",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 76 votos a favor, uno en contra y 11 abstenciones.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0067320210308--.pdf#page=2",
+      "votos": {
+        "favor": 76,
+        "contra": 1,
+        "abstencion": 11
+      }
+    },
+    {
+      "fecha": "2021-04-07",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 31155",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31155-LEY.pdf"
+    }
+  ]
+}

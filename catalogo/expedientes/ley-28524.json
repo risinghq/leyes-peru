@@ -1,0 +1,24 @@
+{
+  "proyecto": "06731/2002-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/06731",
+  "seguimientos": [
+    {
+      "fecha": "2005-05-05",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el proyecto por 58 votos a favor, 3 en contra y 5 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/f4e23a548dec3e750525747b00813ec0/$FILE/AV06731050505.pdf#page=2",
+      "votos": {
+        "favor": 58,
+        "contra": 3,
+        "abstencion": 5
+      }
+    },
+    {
+      "fecha": "2005-05-25",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28524",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/91c00e30611c51a90525747b0081628a/$FILE/28524.pdf"
+    }
+  ]
+}

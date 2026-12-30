@@ -1,0 +1,35 @@
+{
+  "proyecto": "04988/2002-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/04988",
+  "seguimientos": [
+    {
+      "fecha": "2004-11-11",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 60 votos a favor, 27 en contra y 13 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/384d569420bad29d0525748f00532cda/$FILE/AV04988111104.pdf#page=2",
+      "votos": {
+        "favor": 60,
+        "contra": 27,
+        "abstencion": 13
+      }
+    },
+    {
+      "fecha": "2004-11-24",
+      "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en segunda votación por 73 votos a favor, ninguno en contra y 19 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/59dc7d01077a79fb0525748f0053555d/$FILE/AV04988241104.pdf#page=2",
+      "votos": {
+        "favor": 73,
+        "contra": 0,
+        "abstencion": 19
+      }
+    },
+    {
+      "fecha": "2004-12-17",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28422",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/55681c835346afc305257489006279e2/$FILE/L%2028422.pdf"
+    }
+  ]
+}

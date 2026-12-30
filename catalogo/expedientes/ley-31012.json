@@ -1,0 +1,35 @@
+{
+  "proyecto": "03846/2018-CR",
+  "acumulados": [
+    "03860/2018-CR",
+    "03912/2018-CR",
+    "04027/2018-CR",
+    "04121/2018-CR",
+    "04351/2018-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/03846",
+  "seguimientos": [
+    {
+      "fecha": "2019-07-24",
+      "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detalle": "La Comisión Permanente aprobó el texto por 17 votos a favor, 3 en contra y 1 abstención.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVCP0384620190724.-.pdf#page=2",
+      "votos": {
+        "favor": 17,
+        "contra": 3,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2019-07-24",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN POR LA JUNTA DE PORTAVOCES",
+      "detalle": "La Junta de Portavoces exoneró el texto de la segunda votación.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Acuerdos/Junta_Portavoces/AJP0384620190724.pdf"
+    },
+    {
+      "fecha": "2020-03-28",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 31012"
+    }
+  ]
+}

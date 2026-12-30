@@ -1,0 +1,24 @@
+{
+  "proyecto": "12133/2004-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/12133",
+  "seguimientos": [
+    {
+      "fecha": "2004-12-16",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 40 votos a favor, 12 en contra y 19 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c37b15ee653d700a0525748f00715afb/$FILE/AV12133161204.pdf#page=2",
+      "votos": {
+        "favor": 40,
+        "contra": 12,
+        "abstencion": 19
+      }
+    },
+    {
+      "fecha": "2004-12-30",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28447",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/221f2aabecc290a605257489006182b0/$FILE/28447.pdf"
+    }
+  ]
+}

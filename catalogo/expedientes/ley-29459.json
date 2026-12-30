@@ -1,0 +1,42 @@
+{
+  "proyecto": "00023/2006-CR",
+  "acumulados": [
+    "00491/2006-CR",
+    "00625/2006-CR",
+    "00670/2006-CR",
+    "00959/2006-PE",
+    "01170/2006-CR",
+    "02216/2007-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00023",
+  "seguimientos": [
+    {
+      "fecha": "2009-10-29",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 62 votos a favor, ninguno en contra y 2 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/302d5a2f6d889e2f052576640053917b/$FILE/AV00023291009.pdf#page=2",
+      "votos": {
+        "favor": 62,
+        "contra": 0,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2009-10-29",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 47 votos a favor, 16 en contra y 1 abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/43d19bd0416a13540525766400552f7d/$FILE/AVSV00023291009.pdf#page=2",
+      "votos": {
+        "favor": 47,
+        "contra": 16,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2009-11-26",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29459",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29459-LEY.pdf"
+    }
+  ]
+}

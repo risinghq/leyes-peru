@@ -1,0 +1,46 @@
+{
+  "proyecto": "01069/2011-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01069",
+  "seguimientos": [
+    {
+      "fecha": "2012-10-11",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 84 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/b5b049ed3888958405257aa0005d8e20/$FILE/AV0106911102012.pdf#page=2",
+      "votos": {
+        "favor": 84,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2012-10-11",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 58 votos a favor, 22 en contra y 2 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/bf57510c3edf4d5105257aa0005dc3ed/$FILE/ESV0106911102012.pdf#page=2",
+      "votos": {
+        "favor": 58,
+        "contra": 22,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2013-05-09",
+      "estado": "APROBADA LA INSISTENCIA",
+      "detalle": "El Pleno aprobó la insistencia por 75 votos a favor, uno en contra y una abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/6e77f4b59c35d29905257b8a00546f59/$FILE/AV0106909052013.pdf#page=2",
+      "votos": {
+        "favor": 75,
+        "contra": 1,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2013-06-07",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30039",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/39ca8a30b032f68f05257b8300495584/$FILE/30039.pdf"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "proyecto": "00397/2016-CR",
+  "acumulados": [
+    "00611/2016-CR",
+    "00714/2016-CR",
+    "00801/2016-CR",
+    "01395/2016-CR"
+  ],
+  "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/00397PL20180906.pdf#page=1",
+  "seguimientos": [
+    {
+      "fecha": "2017-06-15",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 70 votos a favor, 9 en contra y 8 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0039720170615.pdf#page=2",
+      "votos": {
+        "favor": 70,
+        "contra": 9,
+        "abstencion": 8
+      }
+    },
+    {
+      "fecha": "2017-06-15",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 70 votos a favor, 15 en contra y 2 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0039720170615.pdf#page=2",
+      "votos": {
+        "favor": 70,
+        "contra": 15,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2017-07-19",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "El seguimiento de los proyectos agrupados 00397, 00611, 00714, 00801 y 01395 registra la publicación de la Ley 30610."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "proyecto": "02161/1996-CR",
+  "acumulados": [
+    "02618/1996-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/02618",
+  "seguimientos": [
+    {
+      "fecha": "1997-12-03",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el proyecto por 85 votos a favor y ninguno en contra. El decreto no imprime las abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/bab2c29598376f29052580ad006f1275/$FILE/AV0216119971203.pdf#page=1",
+      "votos": {
+        "favor": 85,
+        "contra": 0
+      }
+    },
+    {
+      "fecha": "1997-12-16",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 26900",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/36e9574b32d5246105257ad20079cd51/$FILE/26900.pdf"
+    }
+  ]
+}

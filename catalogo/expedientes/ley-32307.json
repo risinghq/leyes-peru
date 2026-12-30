@@ -1,0 +1,73 @@
+{
+  "proyecto": "03895/2022-CR",
+  "acumulados": [],
+  "seguimientos": [
+    {
+      "fecha": "2025-04-24",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 32307 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1095, DECRETO LEGISLATIVO QUE ESTABLECE REGLAS DE EMPLEO Y USO DE LA FUERZA POR PARTE DE LAS FUERZAS ARMADAS EN TERRITORIO NACIONAL"
+    },
+    {
+      "fecha": "2025-04-01",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 227 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1095, DECRETO LEGISLATIVO QUE ESTABLECE REGLAS DE EMPLEO Y USO DE LA FUERZA POR PARTE DE LAS FUERZAS ARMADAS EN TERRITORIO NACIONAL"
+    },
+    {
+      "fecha": "2025-03-20",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 72 votos a favor, 16 en contra y 1 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzA4NTE2/pdf",
+      "votos": {
+        "favor": 72,
+        "contra": 16,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2025-03-06",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 71 votos a favor, 13 en contra y 3 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzA4NTIw/pdf",
+      "votos": {
+        "favor": 71,
+        "contra": 13,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2025-03-06",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A COMISIÓN (RECHAZADA)"
+    },
+    {
+      "fecha": "2025-03-06",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DEFENSA NACIONAL - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1095, DECRETO LEGISLATIVO QUE ESTABLECE REGLAS DEL EMPLEO Y USO DE LA FUERZA POR PARTE DE LAS FUERZAS ARMADAS EN TERRITORIO NACIONAL"
+    },
+    {
+      "fecha": "2024-12-13",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DEFENSA NACIONAL - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1095 - DECRETO LEGISLATIVO QUE ESTABLECE REGLAS DEL EMPLEO Y USO DE LA FUERZA POR PARTE DE LAS FUERZAS ARMADAS EN EL TERRITORIO NACIONAL - A FIN DE INCORPORAR EN SU ÁMBITO DE ACTUACIÓN A LA MINERAÍA ILEGAL"
+    },
+    {
+      "fecha": "2024-12-13",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 13 DE DICIEMBRE DE 2024, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE DEFENSA NACIONAL Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2024-12-12",
+      "estado": "CON DICTAMEN",
+      "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MOD1FICA EL DECRETO LEGISLATIVO 1095, DECRETO LEGISLATIVO QUE ESTABLECE REGLAS DEL EMPLEO Y USO DE LA FUERZA POR PARTE DE LAS FUERZAS ARMADAS EN TERRITORIO NACIONAL (EN RELATORÍA 12/12/2024)"
+    },
+    {
+      "fecha": "2023-01-09",
+      "estado": "EN COMISIÓN",
+      "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "fecha": "2023-01-04",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO N° 1095 QUE ESTABLECE REGLAS DE EMPLEO Y USO DE LA FUERZA POR PARTE DE LAS FUERZAS ARMADAS EN EL TERRITORIO NACIONAL"
+    }
+  ]
+}

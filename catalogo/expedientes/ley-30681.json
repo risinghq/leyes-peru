@@ -1,0 +1,43 @@
+{
+  "proyecto": "00982/2016-PE",
+  "acumulados": [
+    "01159/2016-CR",
+    "01393/2016-CR",
+    "01905/2017-CR",
+    "01917/2017-CR",
+    "02014/2017-CR",
+    "02016/2017-CR",
+    "02017/2017-CR",
+    "02018/2017-CR"
+  ],
+  "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/00982PL20190503.pdf#page=1",
+  "seguimientos": [
+    {
+      "fecha": "2017-10-19",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 66 votos a favor, 4 en contra y 3 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV00982_20171019.pdf#page=2",
+      "votos": {
+        "favor": 66,
+        "contra": 4,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2017-10-19",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 64 votos a favor, 4 en contra y 3 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV00982_20171019.pdf#page=2",
+      "votos": {
+        "favor": 64,
+        "contra": 4,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2017-11-17",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "El seguimiento de los proyectos agrupados 00982, 01159, 01393, 01905, 01917, 02014, 02016, 02017 y 02018 registra la publicación de la Ley 30681."
+    }
+  ]
+}

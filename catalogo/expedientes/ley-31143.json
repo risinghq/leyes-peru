@@ -1,0 +1,43 @@
+{
+  "proyecto": "05250/2020-CR",
+  "acumulados": [
+    "05343/2020-CR",
+    "05598/2020-CR",
+    "05904/2020-CR",
+    "05960/2020-CR",
+    "06303/2020-CR",
+    "06714/2020-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05250",
+  "seguimientos": [
+    {
+      "fecha": "2020-12-30",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "La ficha de seguimiento del Proyecto 05250/2020-CR imprime «Aprobado 1ra. votación».",
+      "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/A9E8A737DAABEB1D0525856C0081A6B1"
+    },
+    {
+      "fecha": "2020-12-30",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "La ficha de seguimiento del Proyecto 05250/2020-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno virtual».",
+      "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/A9E8A737DAABEB1D0525856C0081A6B1"
+    },
+    {
+      "fecha": "2021-03-11",
+      "estado": "APROBADA LA INSISTENCIA",
+      "detalle": "El Pleno aprobó la insistencia por 75 votos a favor, 7 en contra y 11 abstenciones.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0525020210311.pdf#page=2",
+      "votos": {
+        "favor": 75,
+        "contra": 7,
+        "abstencion": 11
+      }
+    },
+    {
+      "fecha": "2021-03-18",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 31143",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31143-LEY.pdf"
+    }
+  ]
+}

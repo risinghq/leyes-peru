@@ -1,0 +1,38 @@
+{
+  "proyecto": "00902/2006-CR",
+  "acumulados": [
+    "01471/2006-CR",
+    "02041/2007-PE"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00902",
+  "seguimientos": [
+    {
+      "fecha": "2008-11-13",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 59 votos a favor, 8 en contra y 2 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/6b451aa61c75312d05257555006cf504/$FILE/AV00902131108..pdf#page=2",
+      "votos": {
+        "favor": 59,
+        "contra": 8,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2008-12-18",
+      "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en segunda votación por 71 votos a favor, ninguno en contra y 1 abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/cb5bad3e29b494930525755b006ef9b0/$FILE/AVSV00902181208.pdf#page=2",
+      "votos": {
+        "favor": 71,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2009-01-07",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29313",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/38be18578b9d8b9605257554006dedb7/$FILE/L29313.-.pdf"
+    }
+  ]
+}

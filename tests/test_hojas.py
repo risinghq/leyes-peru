@@ -46,11 +46,12 @@ class HojasTest(ConCopia):
         self.assertIn("la lista no suma el recuento de ley-31347, 2021-07-14", self.rechazo())
 
     def test_un_recuento_con_lista_no_puede_declararse_sin_ella(self):
-        registros = self.leer("catalogo/expedientes.json")
-        for paso in registros["ley-31347"]["seguimientos"]:
+        archivo = "catalogo/expedientes/ley-31347.json"
+        registro = self.leer(archivo)
+        for paso in registro["seguimientos"]:
             if paso == self.paso:
                 paso["sin_lista"] = "La hoja solo imprime el total."
-        self.escribir("catalogo/expedientes.json", registros)
+        self.escribir(archivo, registro)
 
         self.assertIn("lista de un recuento que se declara sin lista en ley-31347, 2021-07-14", self.rechazo())
 

@@ -1,0 +1,38 @@
+{
+  "proyecto": "00443/2001-CR",
+  "acumulados": [
+    "00490/2001-CR",
+    "01365/2001-CR",
+    "01458/2001-CR",
+    "01469/2001-CR",
+    "01979/2001-CR",
+    "02513/2001-CR",
+    "02997/2001-PE",
+    "03667/2002-CR",
+    "03895/2002-CR",
+    "03971/2002-CR",
+    "04423/2002-CR",
+    "10594/2003-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00443",
+  "seguimientos": [
+    {
+      "fecha": "2004-07-22",
+      "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detalle": "La Comisión Permanente aprobó el texto por 9 votos a favor, 5 en contra y 2 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/fc9773965dac3393052574ab00770c27/$FILE/DV00443220704.pdf#page=1",
+      "votos": {
+        "favor": 9,
+        "contra": 5,
+        "abstencion": 2
+      },
+      "sin_lista": "El decreto de votación de la Comisión Permanente solo da el total."
+    },
+    {
+      "fecha": "2004-08-16",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28337",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/0ce38aa69e0c82b5052574a200632a56/$FILE/L%2028337.pdf"
+    }
+  ]
+}

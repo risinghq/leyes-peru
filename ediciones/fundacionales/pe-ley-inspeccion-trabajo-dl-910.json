@@ -1,0 +1,14 @@
+{
+  "title": "Ley General de Inspección del Trabajo y Defensa del Trabajador",
+  "instrument": "Decreto Legislativo N.° 910",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120011",
+    "format": "application/pdf",
+    "cover_date": "2023-12-02",
+    "text_cutoff_date": "2023-12-02",
+    "pdf_sha256": "7b1674cc2602084e081b7adaf06d6853e9c43ffc1d488dd10a7ca28b26169340"
+  },
+  "sha256": "f038564c57ff327297c56d26dcdc0c89977ee5eae9fd12fd99571ac1cf503a8d",
+  "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 5. Retains amendment notes."
+}

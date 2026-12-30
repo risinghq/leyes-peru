@@ -1,0 +1,30 @@
+{
+  "proyecto": "00101/2001-CR",
+  "acumulados": [
+    "04824/2002-CR",
+    "05645/2002-CR",
+    "08992/2003-CR",
+    "10100/2003-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00101",
+  "seguimientos": [
+    {
+      "fecha": "2004-07-08",
+      "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detalle": "La Comisión Permanente aprobó el texto por 15 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/088d8c7f1f26d30e052574c0005f8976/$FILE/DV00101080704.pdf#page=1",
+      "sin_lista": "El decreto de votación de la Comisión Permanente solo da el total.",
+      "votos": {
+        "favor": 15,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2004-07-21",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28292",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/416620577f936cf8052574a2005e5ff0/$FILE/L28292.pdf"
+    }
+  ]
+}

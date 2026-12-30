@@ -1,0 +1,34 @@
+{
+  "proyecto": "06835/2002-PE",
+  "acumulados": [
+    "06851/2002-CR",
+    "06859/2002-CR",
+    "06915/2002-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/06835",
+  "seguimientos": [
+    {
+      "fecha": "2003-06-13",
+      "estado": "APROBADO EN EL PLENO",
+      "detalle": "El Pleno aprobó el texto en primera votación por 64 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/d73bb0a24a9fe6c9052574f2005aeeb6/$FILE/AV06835130603.pdf#page=2",
+      "votos": {
+        "favor": 64,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2003-06-25",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración.",
+      "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/E9F01083B13FD76B05256D2C0052EAF9"
+    },
+    {
+      "fecha": "2003-06-27",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28013",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/940c51f8dfd7606b052574ad004f2907/$FILE/l%2028013.pdf"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Ley Orgánica de Elecciones",
+  "instrument": "Ley N.° 26859",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=5",
+    "format": "application/pdf",
+    "cover_date": "2026-05-15",
+    "text_cutoff_date": "2026-05-15",
+    "pdf_sha256": "8c50c0b48347da9d1288951493960cac289abd6c12ac3938c811c1ae25c07606"
+  },
+  "sha256": "f0eee5f1ceb0440a4f085205b1b1dd2f53599b2e49544c9df9c41bdd75dea1d9",
+  "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 53. Retains amendment notes."
+}

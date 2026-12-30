@@ -1,0 +1,26 @@
+{
+  "proyecto": "03320/1997-CR",
+  "acumulados": [
+    "03978/1998-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03320",
+  "seguimientos": [
+    {
+      "fecha": "1998-10-22",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 66 votos a favor, ninguno en contra y 1 abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/9fac743493274de70525800b004d2214/$FILE/AV0332019981022.pdf#page=2",
+      "votos": {
+        "favor": 66,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "1998-10-29",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 26985",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/3c1d63cc04e9dec30525800b004c8cd2/$FILE/L26985.pdf"
+    }
+  ]
+}

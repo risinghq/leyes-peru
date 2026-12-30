@@ -1,0 +1,51 @@
+{
+  "proyecto": "02408/2012-CR",
+  "acumulados": [
+    "03012/2013-CR",
+    "04724/2015-CNM",
+    "04873/2015-CR",
+    "04918/2015-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/02408",
+  "seguimientos": [
+    {
+      "fecha": "2015-10-22",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 70 votos a favor, ninguno en contra y 10 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/ba75101a33765c2c05257e5400552213/82b67fd360a937bc0525811e0048c691/$FILE/AV02408221015.pdf#page=2",
+      "votos": {
+        "favor": 70,
+        "contra": 0,
+        "abstencion": 10
+      }
+    },
+    {
+      "fecha": "2015-10-22",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 70 votos a favor, 10 en contra y una abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/ba75101a33765c2c05257e5400552213/1b735f2adc015add0525811e004909af/$FILE/AVESV02408221015.pdf#page=2",
+      "votos": {
+        "favor": 70,
+        "contra": 10,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2016-05-05",
+      "estado": "APROBADA LA INSISTENCIA",
+      "detalle": "El Pleno aprobó la insistencia por 65 votos a favor, ninguno en contra y 11 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/ba75101a33765c2c05257e5400552213/21abf5f59397fba30525811e00483ce5/$FILE/AV0240820160505.pdf#page=2",
+      "votos": {
+        "favor": 65,
+        "contra": 0,
+        "abstencion": 11
+      }
+    },
+    {
+      "fecha": "2016-07-06",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30483",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30483-LEY.pdf"
+    }
+  ]
+}

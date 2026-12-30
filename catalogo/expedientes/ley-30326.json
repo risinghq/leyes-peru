@@ -1,0 +1,40 @@
+{
+  "proyecto": "00428/2011-CR",
+  "acumulados": [
+    "00481/2011-CR",
+    "01546/2012-CR",
+    "03060/2013-JNE",
+    "03727/2014-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00428",
+  "seguimientos": [
+    {
+      "fecha": "2015-04-23",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 66 votos a favor, 5 en contra y 22 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/91b693bddad36f9705257ede0058f72b/$FILE/AV0042820150423.PDF#page=2",
+      "votos": {
+        "favor": 66,
+        "contra": 5,
+        "abstencion": 22
+      }
+    },
+    {
+      "fecha": "2015-04-23",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 45 votos a favor, 43 en contra y 4 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/89b740a2ce0adb6505257ede0059454d/$FILE/ESV0042820150423.PDF#page=2",
+      "votos": {
+        "favor": 45,
+        "contra": 43,
+        "abstencion": 4
+      }
+    },
+    {
+      "fecha": "2015-05-19",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30326",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30326.pdf"
+    }
+  ]
+}

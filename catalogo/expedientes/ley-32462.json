@@ -1,0 +1,68 @@
+{
+  "proyecto": "10708/2024-CR",
+  "acumulados": [],
+  "seguimientos": [
+    {
+      "fecha": "2025-10-03",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 32462 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, ESTABLECIENDO MEDIDAS PARA LA SIMPLIFICACIÓN DEL DESARROLLO DE LAS ELECCIONES REGIONALES Y MUNICIPALES 2026"
+    },
+    {
+      "fecha": "2025-09-25",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 44 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, ESTABLECIENDO MEDIDAS PARA LA SIMPLIFICACIÓN DEL DESARROLLO DE LAS ELECCIONES REGIONALES Y MUNICIPALES 2026"
+    },
+    {
+      "fecha": "2025-09-10",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 79 votos a favor, 9 en contra y 11 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzUwODQ4/pdf",
+      "votos": {
+        "favor": 79,
+        "contra": 9,
+        "abstencion": 11
+      }
+    },
+    {
+      "fecha": "2025-09-10",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 86 votos a favor, 8 en contra y 10 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzI0NTMy/pdf",
+      "votos": {
+        "favor": 86,
+        "contra": 8,
+        "abstencion": 10
+      }
+    },
+    {
+      "fecha": "2025-09-10",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, ESTABLECIENDO MEDIDAS PARA LA SIMPLIFICACIÓN DEL DESARROLLO DE LAS ELECCIONES REGIONALES Y MUNICIPALES 2026"
+    },
+    {
+      "fecha": "2025-09-08",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 8 DE SETIEMBRE DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2025-08-19",
+      "estado": "ORDEN DEL DÍA",
+      "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 19 DE AGOSTO DE 2025, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "fecha": "2025-06-09",
+      "estado": "CON DICTAMEN",
+      "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, ESTABLECIENDO MEDIDAS PARA LA SIMPLIFICACIÓN DEL DESARROLLO DE LAS ELECCIONES REGIONALES Y MUNICIPALES 2026 (EN RELATORÍA 09/06/2025)"
+    },
+    {
+      "fecha": "2025-04-03",
+      "estado": "EN COMISIÓN",
+      "detalle": "Constitución y Reglamento"
+    },
+    {
+      "fecha": "2025-04-03",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES Y LEY N° 28094, LEY DE ORGANIZACIONES POLITICAS, A FIN DE ESTABLECER MEDIDAS PARA LA SIMPLIFICACION DEL DESARROLLO DE LAS ELECCIONES REGIONALES Y MUNICIPALES 2026, EVITAR EL USO ARBITRARIO DE LA DECLARATORIA DE ILEGALIDAD POR CONDUCTA ANTIDEMOCRATICAS Y OTRAS DISPOSICIONES PARA OPTIMIZAR EL SISTEMA DEMOCRATICO"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "proyecto": "05848/2023-CR",
+  "acumulados": [
+    "03950/2022-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2026-06-25",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 32677 - LEY QUE MODIFICA LA LEY 31577, LEY QUE REGULA LA NUMERACIÓN Y PUBLICACIÓN DE LAS LEYES, RESOLUCIONES LEGISLATIVAS Y RESOLUCIONES LEGISLATIVAS DEL CONGRESO, PARA DISPONER LA PUBLICACIÓN DE AVISOS DE CURSO LEGAL DEL CONGRESO DE LA REPÚBLICA EN EL DIARIO OFICIAL EL PERUANO ELECTRÓNICO"
+    },
+    {
+      "fecha": "2026-06-17",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 248 - LEY QUE MODIFICA LA LEY 31577, LEY QUE REGULA LA NUMERACIÓN Y PUBLICACIÓN DE LAS LEYES, RESOLUCIONES LEGISLATIVAS Y RESOLUCIONES LEGISLATIVAS DEL CONGRESO, PARA DISPONER LA PUBLICACIÓN DE AVISOS DE CURSO LEGAL DEL CONGRESO DE LA REPÚBLICA EN EL DIARIO OFICIAL EL PERUANO ELECTRÓNICO"
+    },
+    {
+      "fecha": "2026-06-11",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 86 votos a favor, 0 en contra y 0 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDA2NzU0/pdf",
+      "votos": {
+        "favor": 86,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2026-06-11",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 81 votos a favor, 0 en contra y 1 abstención",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDA2NzUx/pdf",
+      "votos": {
+        "favor": 81,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2026-06-11",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "TEXTO SUSTITUTORIO - LEY QUE MODIFICA LA LEY 31577, LEY QUE REGULA LA NUMERACIÓN Y PUBLICACIÓN DE LAS LEYES, RESOLUCIONES LEGISLATIVAS Y RESOLUCIONES LEGISLATIVAS DEL CONGRESO, PARA DISPONER LA PUBLICACIÓN DE AVISOS DECURSO LEGAL DEL CONGRESO DE LA REPÚBLICA EN EL DIARIO OFICIAL EL PERUANO ELECTRÓNICO"
+    },
+    {
+      "fecha": "2026-05-07",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 7 DE MAYO DE 2026, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2026-04-27",
+      "estado": "ORDEN DEL DÍA",
+      "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 27 DE ABRIL DE 2026, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "fecha": "2026-03-19",
+      "estado": "CON DICTAMEN",
+      "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 31577, LEY QUE REGULA LA NUMERACIÓN Y PUBLICACIÓN DE LAS LEYES, RESOLUCIONES LEGISLATIVAS Y RESOLUCIONES LEGISLATIVAS DEL CONGRESO, · PARA DISPONER LA PUBLICACIÓN DE AVISOS DE CURSO LEGAL DEL CONGRESO DE LA REPÚBLICA EN EL DIARIO OFICIAL EL PERUANO ELECTRÓNICO (DERIVADO A RELATORÍA 19/03/2026)"
+    },
+    {
+      "fecha": "2023-09-08",
+      "estado": "EN COMISIÓN",
+      "detalle": "Constitución y Reglamento"
+    },
+    {
+      "fecha": "2023-09-06",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE DISPONE LA PUBLICACIÓN VIRTUAL DE AVISOS DE CURSO LEGAL EMITIDOS POR EL CONGRESO DE LA REPÚBLICA"
+    }
+  ]
+}

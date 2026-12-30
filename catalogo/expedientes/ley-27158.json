@@ -1,0 +1,26 @@
+{
+  "proyecto": "04660/1998-CR",
+  "acumulados": [
+    "04929/1998-PE"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/04660",
+  "seguimientos": [
+    {
+      "fecha": "1999-07-15",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 62 votos a favor, ninguno en contra y 17 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/d60b16bd48beca3005257e930079cad8/$FILE/SLO-1998-18C.pdf#page=27",
+      "votos": {
+        "favor": 62,
+        "contra": 0,
+        "abstencion": 17
+      }
+    },
+    {
+      "fecha": "1999-07-27",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27158",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/88739e8368f094a505257e9d006c4049/$FILE/L27158.pdf"
+    }
+  ]
+}

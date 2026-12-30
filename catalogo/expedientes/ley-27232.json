@@ -1,0 +1,26 @@
+{
+  "proyecto": "05383/1999-CR",
+  "acumulados": [
+    "05399/1999-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/05383",
+  "seguimientos": [
+    {
+      "fecha": "1999-12-03",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 52 votos a favor, 4 en contra y 6 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/94da8918f55c955e05257e5f006cc97e/$FILE/AV0538319991203.PDF#page=2",
+      "votos": {
+        "favor": 52,
+        "contra": 4,
+        "abstencion": 6
+      }
+    },
+    {
+      "fecha": "1999-12-18",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27232",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/8aa160ee8d2f0b7305257e5f006d0db2/$FILE/L2723219991218.PDF"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "proyecto": "00044/2006-JNE",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00044",
+  "seguimientos": [
+    {
+      "fecha": "2007-01-11",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 66 votos a favor, 10 en contra y 5 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/d01bce47cdb80b150525729200556840/$FILE/AV00044110107.pdf#page=2",
+      "votos": {
+        "favor": 66,
+        "contra": 10,
+        "abstencion": 5
+      }
+    },
+    {
+      "fecha": "2007-01-19",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 83 votos a favor, 4 en contra y 3 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/d77119613ec0201a0525729600502721/$FILE/AVDSV00044190107.pdf#page=2",
+      "votos": {
+        "favor": 83,
+        "contra": 4,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2007-01-24",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28961",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/28961-LEY.pdf"
+    }
+  ]
+}

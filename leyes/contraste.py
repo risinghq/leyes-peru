@@ -5,9 +5,10 @@ from datetime import date
 from functools import cache
 
 from leyes import compilacion, fuentes, spij
-from leyes.corpus import ROOT, exigir_https, leer_json, leer_lista
+from leyes.corpus import ROOT, exigir_https, leer_lista, registros
 from leyes.impreso import Corrido, tramos_sin_cubrir
 
+COMPILACIONES = "ediciones/fundacionales"
 IDENTIFICADOR = re.compile(r"[a-z0-9-]+")
 CAMPOS = ("unidad", "clase", "detalle", "parrafo")
 POR_DECIDIR = "por decidir"
@@ -30,11 +31,7 @@ corrige en `catalogo/correcciones` y la diferencia desaparece.
 
 
 def compilaciones():
-    registros = leer_json("catalogo/fundacionales.json")["records"]
-    indice = {registro["id"]: registro for registro in registros}
-    if not indice or len(indice) != len(registros):
-        raise ValueError("catálogo de normas vacío o con identificadores duplicados")
-    return indice
+    return registros(COMPILACIONES)
 
 
 def compilada(clave):
@@ -44,11 +41,8 @@ def compilada(clave):
 
 
 def texto_compilado(clave):
-    registro = compilada(clave)
-    ubicacion = f"ediciones/fundacionales/{clave}.txt"
-    if registro["location"] != ubicacion:
-        raise ValueError(f"ubicación inválida: {clave}")
-    return (ROOT / ubicacion).read_text(encoding="utf-8")
+    compilada(clave)
+    return (ROOT / COMPILACIONES / f"{clave}.txt").read_text(encoding="utf-8")
 
 
 def sin_cabeceras(impreso, patrones):
@@ -187,6 +181,9 @@ def tabla(clave):
 
 
 def revisar_compilaciones():
+    archivadas = {ruta.stem for ruta in (ROOT / COMPILACIONES).glob("*.txt")}
+    if archivadas != compilaciones().keys():
+        raise ValueError(f"compilaciones sin su texto o sin sus datos: {sorted(archivadas ^ compilaciones().keys())}")
     for clave, compilado in compilaciones().items():
         if not IDENTIFICADOR.fullmatch(clave):
             raise ValueError(f"identificador de norma inválido: {clave}")

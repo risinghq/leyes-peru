@@ -1,0 +1,35 @@
+{
+  "proyecto": "00697/2016-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00697",
+  "seguimientos": [
+    {
+      "fecha": "2017-06-08",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 70 votos a favor, 10 en contra y 4 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0069720170608.PDF#page=2",
+      "votos": {
+        "favor": 70,
+        "contra": 10,
+        "abstencion": 4
+      }
+    },
+    {
+      "fecha": "2017-06-08",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 67 votos a favor, 8 en contra y 10 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0069720170608.PDF#page=2",
+      "votos": {
+        "favor": 67,
+        "contra": 8,
+        "abstencion": 10
+      }
+    },
+    {
+      "fecha": "2017-07-13",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30608",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30608-LEY.pdf"
+    }
+  ]
+}

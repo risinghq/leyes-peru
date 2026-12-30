@@ -1,0 +1,35 @@
+{
+  "proyecto": "00160/2011-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00160",
+  "seguimientos": [
+    {
+      "fecha": "2011-10-13",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 95 votos a favor, ninguno en contra y una abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/29ca5458da2445cd0525792d00786a73/$FILE/AV0016013102011.pdf#page=2",
+      "votos": {
+        "favor": 95,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2011-10-13",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 89 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/b8dfe2cc0fbf732c0525792d0078940d/$FILE/SV0016013102011.pdf#page=2",
+      "votos": {
+        "favor": 89,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2011-11-06",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29803",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos//ExpVirPal/Normas_Legales/29803-LEY.pdf"
+    }
+  ]
+}

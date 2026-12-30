@@ -1,0 +1,37 @@
+{
+  "proyecto": "00032/2006-CR",
+  "acumulados": [
+    "00516/2006-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00032",
+  "seguimientos": [
+    {
+      "fecha": "2007-02-15",
+      "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detalle": "La Comisión Permanente aprobó el texto en primera votación por 18 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/9162bd28f31e5f25052572f3004e3b4e/$FILE/AV00032150207.pdf#page=1",
+      "votos": {
+        "favor": 18,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2007-02-27",
+      "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detalle": "La Comisión Permanente aprobó el texto en segunda votación por 20 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/2b9aba3d072e05df052572f3004ea2d6/$FILE/AV00032270207.pdf#page=1",
+      "votos": {
+        "favor": 20,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2007-03-03",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28982",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/28982-LEY.pdf"
+    }
+  ]
+}

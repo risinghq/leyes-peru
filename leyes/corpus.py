@@ -17,8 +17,24 @@ def leer_lista(ruta):
     return leer_json(ruta) if (ROOT / ruta).is_file() else []
 
 
+@cache
 def registros(directorio):
     return {ruta.stem: leer_json(ruta.relative_to(ROOT)) for ruta in sorted((ROOT / directorio).glob("*.json"))}
+
+
+def guardar_registros(directorio, nuevos):
+    """Escribe los registros que cambian, cada uno en su archivo, y devuelve cuántos son."""
+    anteriores = registros(directorio)
+    cambiados = {clave: registro for clave, registro in nuevos.items() if anteriores.get(clave) != registro}
+    for clave, registro in cambiados.items():
+        (ROOT / directorio / f"{clave}.json").write_text(a_json(registro), encoding="utf-8")
+    olvidar()
+    return len(cambiados)
+
+
+def olvidar():
+    leer_json.cache_clear()
+    registros.cache_clear()
 
 
 def exigir_https(url):

@@ -1,0 +1,38 @@
+{
+  "proyecto": "13155/2004-CR",
+  "acumulados": [
+    "00784/2001-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/13155",
+  "seguimientos": [
+    {
+      "fecha": "2006-02-02",
+      "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detalle": "La Comisión Permanente aprobó el texto por 13 votos a favor, 1 en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/f3b7334a1f78451b052574c70059e86e/$FILE/DV13155020206.pdf",
+      "sin_lista": "El decreto de votación de la Comisión Permanente solo da el total.",
+      "votos": {
+        "favor": 13,
+        "contra": 1,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2006-04-12",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 44 votos a favor, 2 en contra y 13 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/ac80ffd9068e155d05257455005adac8/$FILE/AV13155120406.pdf#page=2",
+      "votos": {
+        "favor": 44,
+        "contra": 2,
+        "abstencion": 13
+      }
+    },
+    {
+      "fecha": "2006-04-13",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28710",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/735592cf2bc00d5505257a360075ed9a/$FILE/28710.pdf"
+    }
+  ]
+}

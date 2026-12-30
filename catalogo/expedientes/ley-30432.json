@@ -1,0 +1,35 @@
+{
+  "proyecto": "01552/2012-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01552",
+  "seguimientos": [
+    {
+      "fecha": "2016-04-14",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 71 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/7e3333ab29178914052580450057e2a3/$FILE/AV0155220160414.PDF#page=2",
+      "votos": {
+        "favor": 71,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2016-04-14",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 69 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/c23e3006277ca3030525804500580116/$FILE/ESV0155220160414.PDF#page=2",
+      "votos": {
+        "favor": 69,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2016-05-14",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30432",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30432-LEY.pdf"
+    }
+  ]
+}

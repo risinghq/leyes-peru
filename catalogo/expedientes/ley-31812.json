@@ -1,0 +1,143 @@
+{
+  "proyecto": "02466/2021-CR",
+  "acumulados": [
+    "01450/2021-GR",
+    "01636/2021-GR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2023-07-05",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 31812 - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, Y LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA ASEGURAR EL FINANCIAMIENTO DEL EJERCICIO DE LA FUNCIÓN FISCALIZADORA DE LOS CONSEJOS REGIONALES Y CONSEJOS MUNICIPALES"
+    },
+    {
+      "fecha": "2023-07-04",
+      "estado": "AUTÓGRAFA",
+      "detalle": "LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, Y LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA ASEGURAR EL FINANCIAMIENTO DEL EJERCICIO DE LA FUNCIÓN FISCALIZADORA DE LOS CONSEJOS REGIONALES Y CONCEJOS MUNICIPALES (INSISTENCIA)"
+    },
+    {
+      "fecha": "2023-07-03",
+      "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detalle": "LEY N° 31812"
+    },
+    {
+      "fecha": "2023-06-22",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 92 votos a favor, 1 en contra y 12 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM1ODAw/pdf",
+      "votos": {
+        "favor": 92,
+        "contra": 1,
+        "abstencion": 12
+      }
+    },
+    {
+      "fecha": "2023-06-22",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - RATIFICACIÓN DEL ACUERDO DE JUNTA DE PORTAVOCES (APROBADO)"
+    },
+    {
+      "fecha": "2023-06-22",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 22 DE JUNIO DE 2023, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE PRESUPUESTO Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2023-06-20",
+      "estado": "CON DICTAMEN",
+      "detalle": "Presupuesto y Cuenta General de la República · EN MAYORÍA - INSISTENCIA - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, Y LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA ASEGURAR EL FINANCIAMIENTO DEL EJERCICIO DE LA FUNCIÓN FISCALIZADORA DE LOS CONSEJOS REGIONALES Y CONCEJOS MUNICIPALES (EN RELATORÍA 20/06/2023)"
+    },
+    {
+      "fecha": "2023-06-08",
+      "estado": "CON DICTAMEN",
+      "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - INSISTENCIA - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, Y LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA ASEGURAR EL FINANCIAMIENTO DEL EJERCICIO DE LA FUNCIÓN FISCALIZADORA DE LOS CONSEJOS REGIONALES Y CONCEJOS MUNICIPALES"
+    },
+    {
+      "fecha": "2023-05-18",
+      "estado": "EN COMISIÓN",
+      "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · Presupuesto y Cuenta General de la República"
+    },
+    {
+      "fecha": "2023-05-18",
+      "estado": "AUTÓGRAFA OBSERVADA",
+      "detalle": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTE DE LA REPÚBLICA"
+    },
+    {
+      "fecha": "2023-04-25",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 194 - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, Y LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA ASEGURAR EL FINANCIAMIENTO DEL EJERCICIO DE LA FUNCIÓN FISCALIZADORA DE LOS CONSEJOS REGIONALES Y CONCEJOS MUNICIPALES"
+    },
+    {
+      "fecha": "2023-04-13",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN DEL TEXTO SUSTITUTORIO APROBADO · 88 votos a favor, 0 en contra y 2 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM1ODA3/pdf",
+      "votos": {
+        "favor": 88,
+        "contra": 0,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2023-04-12",
+      "estado": "ACLARACIÓN",
+      "detalle": "ACLARACIÓN AL TEXTO APROBADO, PRESENTADA POR LA PRESIDENTA DE LA COMISIÓN DE DESCENTRALIZACIÓN, CONGRESISTA DELGADO GONZALES (EN RELATORÍA 12/04/2023)"
+    },
+    {
+      "fecha": "2023-03-29",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 82 votos a favor, 0 en contra y 8 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA3MTQ5/pdf",
+      "votos": {
+        "favor": 82,
+        "contra": 0,
+        "abstencion": 8
+      }
+    },
+    {
+      "fecha": "2023-03-29",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 81 votos a favor, 1 en contra y 8 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA3MTUy/pdf",
+      "votos": {
+        "favor": 81,
+        "contra": 1,
+        "abstencion": 8
+      }
+    },
+    {
+      "fecha": "2023-03-29",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DESCENTRALIZACIÓN - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, Y LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA ASEGURAR EL FINANCIAMIENTO DEL EJERCICIO DE LA FUNCIÓN FISCALIZADORA DE LOS CONSEJOS REGIONALES Y CONCEJOS MUNICIPALES"
+    },
+    {
+      "fecha": "2023-03-29",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 29 DE MARZO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2023-03-28",
+      "estado": "ORDEN DEL DÍA",
+      "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 24 DE MARZO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "fecha": "2023-03-14",
+      "estado": "CON DICTAMEN",
+      "detalle": "Presupuesto y Cuenta General de la República · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY ORGÁNICA DE GOBIERNOS REGIONALES"
+    },
+    {
+      "fecha": "2022-10-20",
+      "estado": "CON DICTAMEN",
+      "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE ASEGURA FINANCIAMIENTO PARA EL EJERCICIO DE LA FUNCIÓN DE FISCALIZACIÓN DE LOS CONSEJOS REGIONALES Y CONCEJOS MUNICIPALES (EN RELATORÍA 14/03/2023)"
+    },
+    {
+      "fecha": "2022-07-04",
+      "estado": "EN COMISIÓN",
+      "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · Presupuesto y Cuenta General de la República"
+    },
+    {
+      "fecha": "2022-06-30",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE MODIFICA LA LEY ORGÁNICA DE GOBIERNOS REGIONALES"
+    }
+  ]
+}

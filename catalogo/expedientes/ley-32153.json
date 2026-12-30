@@ -1,0 +1,113 @@
+{
+  "proyecto": "05172/2022-CR",
+  "acumulados": [
+    "04145/2022-CR",
+    "04203/2022-MP",
+    "04475/2022-CR",
+    "04672/2022-CR",
+    "06290/2023-CR",
+    "06315/2023-CR",
+    "06321/2023-CR",
+    "06324/2023-CR",
+    "06328/2023-CR",
+    "06349/2023-CR",
+    "06392/2023-CR",
+    "08465/2023-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2024-11-05",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 32153 - LEY QUE MODIFICA LA LEY 31307, NUEVO CÓDIGO PROCESAL CONSTITUCIONAL, CON LA FINALIDAD DE FORTALECER LOS FINES DE LOS PROCESOS CONSTITUCIONALES"
+    },
+    {
+      "fecha": "2024-11-04",
+      "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detalle": "LEY N° 32153"
+    },
+    {
+      "fecha": "2024-10-18",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 35 - LEY QUE MODIFICA LA LEY 31307, NUEVO CÓDIGO PROCESAL CONSTITUCIONAL, CON LA FINALIDAD DE FORTALECER LOS FINES DE LOS PROCESOS CONSTITUCIONALES"
+    },
+    {
+      "fecha": "2024-10-17",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA) · 68 votos a favor, 20 en contra y 8 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc5OTk4/pdf",
+      "votos": {
+        "favor": 68,
+        "contra": 20,
+        "abstencion": 8
+      }
+    },
+    {
+      "fecha": "2024-10-17",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 17 DE OCTUBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2024-10-09",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjgyOTM0/pdf"
+    },
+    {
+      "fecha": "2024-10-09",
+      "estado": "EN RECONSIDERACIÓN",
+      "detalle": "LOS CONGRESISTAS LUQUE IBARRA Y QUITO SARMIENTO, RESPECTIVAMENTE, PRESENTARON RECONSIDERACIONES A LA PRIMERA VOTACIÓN"
+    },
+    {
+      "fecha": "2024-10-09",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 63 votos a favor, 35 en contra y 4 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjgyOTUx/pdf",
+      "votos": {
+        "favor": 63,
+        "contra": 35,
+        "abstencion": 4
+      }
+    },
+    {
+      "fecha": "2024-10-09",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (APROBADA)"
+    },
+    {
+      "fecha": "2024-10-09",
+      "estado": "EN RECONSIDERACIÓN",
+      "detalle": "LOS CONGRESISTAS ALEGRÍA GARCÍA Y VALER PINTO, RESPECTIVAMENTE, PRESENTARON RECONSIDERACIONES A LA VOTACIÓN"
+    },
+    {
+      "fecha": "2024-10-09",
+      "estado": "NO APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO (RECHAZADO)",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjI0MTM1/pdf"
+    },
+    {
+      "fecha": "2024-10-09",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 31307, NUEVO CÓDIGO PROCESAL CONSTITUCIONAL, CON LA FINALIDAD DE FORTALECER LOS FINES DE LOS PROCESOS CONSTITUCIONALES"
+    },
+    {
+      "fecha": "2024-10-03",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 3 DE OCTUBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2024-09-23",
+      "estado": "CON DICTAMEN",
+      "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 31307, NUEVO CÓDIGO PROCESAL CONSTITUCIONAL, CON LA FINALIDAD DE FORTALECER LOS FINES DE LOS PROCESOS CONSTITUCIONALES (EN RELATORÍA 23/09/2024)"
+    },
+    {
+      "fecha": "2023-05-26",
+      "estado": "EN COMISIÓN",
+      "detalle": "Constitución y Reglamento"
+    },
+    {
+      "fecha": "2023-05-25",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE MODIFICA EL ARTÍCULO 24 DE LA LEY 31307, NUEVO CÓDIGO PROCESAL CONSTITUCIONAL, PARA RESTABLECER LA PROCEDIBILIDAD DEL RECURSO DE AGRAVIO CONSTITUCIONAL SOBRE RESOLUCIONES ESTIMATORIAS EN SEGUNDO GRADO, RELATIVAS A DELITOS DE TRÁFICO ILÍCITO DE DROGAS, LAVADO DE ACTIVOS Y TERRORISMO."
+    }
+  ]
+}

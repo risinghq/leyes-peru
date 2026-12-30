@@ -1,0 +1,40 @@
+{
+  "proyecto": "00809/2000-CR",
+  "acumulados": [
+    "00906/2000-CR",
+    "00982/2000-CR",
+    "00986/2000-CR",
+    "00993/2000-CR",
+    "01013/2000-CR",
+    "01033/2000-CR",
+    "01037/2000-CR",
+    "01059/2000-CR",
+    "01074/2000-CR",
+    "01078/2000-CR",
+    "01082/2000-CR",
+    "01096/2000-CR",
+    "01100/2000-CR",
+    "01115/2000-CR",
+    "01129/2000-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/052564B400212FE1052569C2007B7353/$FILE/SLO-2000-13.pdf#page=2",
+  "seguimientos": [
+    {
+      "fecha": "2000-12-29",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27387",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27387.pdf"
+    },
+    {
+      "fecha": "2000-12-27",
+      "estado": "APROBADO EN EL PLENO",
+      "detalle": "El Pleno aprobó el texto sustitutorio del dictamen en mayoría de la Comisión de Constitución, que modifica la Ley 26859, Ley Orgánica de Elecciones, con 69 votos a favor, 9 en contra y 20 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/052564B400212FE1052569C30017666E/$FILE/SLO-2000-13A.pdf#page=53",
+      "votos": {
+        "favor": 69,
+        "contra": 9,
+        "abstencion": 20
+      }
+    }
+  ]
+}

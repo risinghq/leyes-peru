@@ -1,0 +1,35 @@
+{
+  "proyecto": "01049/2011-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01049",
+  "seguimientos": [
+    {
+      "fecha": "2013-04-18",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 72 votos a favor, 1 en contra y 8 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/8bf1ab2981b7a77205257b5800595b7a/$FILE/AV0104918042013.pdf#page=2",
+      "votos": {
+        "favor": 72,
+        "contra": 1,
+        "abstencion": 8
+      }
+    },
+    {
+      "fecha": "2013-05-09",
+      "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en segunda votación por 78 votos a favor, 0 en contra y 0 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/34e5958336cee12005257b8e00538dad/$FILE/ESV0104909052013.pdf#page=2",
+      "votos": {
+        "favor": 78,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2013-06-04",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30030.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/30030-FTE.pdf#page=1"
+    }
+  ]
+}

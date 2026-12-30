@@ -1,0 +1,50 @@
+{
+  "proyecto": "00616/2016-CR",
+  "acumulados": [
+    "00641/2016-CR",
+    "01225/2016-CR",
+    "02076/2017-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00616",
+  "seguimientos": [
+    {
+      "fecha": "2017-11-02",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 75 votos a favor, 3 en contra y 4 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0061620171102.pdf#page=2",
+      "votos": {
+        "favor": 75,
+        "contra": 3,
+        "abstencion": 4
+      }
+    },
+    {
+      "fecha": "2017-11-02",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 76 votos a favor, 3 en contra y 3 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0061620171102.pdf#page=2",
+      "votos": {
+        "favor": 76,
+        "contra": 3,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2018-01-09",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el allanamiento a las observaciones por 90 votos a favor, 9 en contra y una abstención.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0061620180109.pdf#page=2",
+      "votos": {
+        "favor": 90,
+        "contra": 9,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2018-01-09",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30717",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30717-LEY.pdf"
+    }
+  ]
+}

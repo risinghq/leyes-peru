@@ -1,0 +1,29 @@
+{
+  "proyecto": "03666/2013-PE",
+  "acumulados": [
+    "03577/2013-CR",
+    "03330/2013-CR",
+    "02895/2013-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/idexpvir/D0C746F6DE155DAA05257CAE0054B12C",
+  "seguimientos": [
+    {
+      "fecha": "2014-07-03",
+      "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detalle": "La Comisión Permanente aprobó el texto por 21 votos a favor, 1 en contra y 0 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/d11447664496372605257d48005043e9/$FILE/AVCP0366603072017.-.pdf#page=3",
+      "sin_lista": "La hoja marca el voto a favor de 20 congresistas e imprime un total de 21.",
+      "votos": {
+        "favor": 21,
+        "contra": 1,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2014-07-11",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30222",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/idexpvir/D0C746F6DE155DAA05257CAE0054B12C"
+    }
+  ]
+}

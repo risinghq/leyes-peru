@@ -1,0 +1,41 @@
+{
+  "proyecto": "03132/2008-PE",
+  "acumulados": [
+    "00765/2006-CR",
+    "03167/2008-CR",
+    "03207/2008-CR",
+    "03239/2008-CR",
+    "03468/2009-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/5C26E09BB2A7CFDA052574AC005DA5B7/03239",
+  "seguimientos": [
+    {
+      "fecha": "2009-10-29",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó en primera votación el texto sustitutorio de los Proyectos 3132, 3167, 3207, 3239 y 3468/2009-CR por 51 votos a favor, 6 en contra y 11 abstenciones según el registro electrónico. Con los votos dichos de palabra, el Presidente anunció 55 a favor, 7 en contra y 11 abstenciones. La hoja de votación y el expediente también registran el Proyecto 765/2006-CR; el Diario del debate menciona ocho iniciativas acumuladas, pero su sumilla solo enumera cinco. La relación completa queda sin conciliar.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/4d46e07493ec31a905257664005a9a80/$FILE/AV00765291009.pdf#page=2",
+      "votos": {
+        "favor": 51,
+        "contra": 6,
+        "abstencion": 11
+      }
+    },
+    {
+      "fecha": "2009-10-29",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno aprobó la exoneración de segunda votación por 32 votos a favor, 31 en contra y 6 abstenciones según el registro electrónico. Con los votos dichos de palabra, el Presidente anunció 36 a favor, 33 en contra y 7 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/9a942c09edfc8c3b05257664005add28/$FILE/AVSV00765291009.pdf#page=2",
+      "votos": {
+        "favor": 32,
+        "contra": 31,
+        "abstencion": 6
+      }
+    },
+    {
+      "fecha": "2009-11-19",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29439, que modifica el artículo 36, inciso 7, y otros artículos del Código Penal, e incorpora disposiciones relacionadas con conducción en estado de ebriedad o drogadicción.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2006_2011/ADLP/Normas_Legales/29439-LEY.pdf#page=1"
+    }
+  ]
+}

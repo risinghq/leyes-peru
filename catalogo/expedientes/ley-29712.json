@@ -1,0 +1,59 @@
+{
+  "proyecto": "03303/2008-CR",
+  "acumulados": [
+    "03946/2009-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/03303",
+  "seguimientos": [
+    {
+      "fecha": "2011-03-03",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 62 votos a favor, 4 en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/5a0c72606152f3a50525784d00508af4/$FILE/AV0330303032011.pdf#page=2",
+      "votos": {
+        "favor": 62,
+        "contra": 4,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2011-03-03",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 62 votos a favor, 2 en contra y 2 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/09fb343a0aad26a40525784d005172bf/$FILE/AV0330303032011-.pdf#page=2",
+      "votos": {
+        "favor": 62,
+        "contra": 2,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2011-06-08",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó la reconsideración de la votación por 83 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/50c848222347eeb5052578ee0058105c/$FILE/AVR0330308062011.pdf#page=2",
+      "votos": {
+        "favor": 83,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2011-06-08",
+      "estado": "APROBADA LA INSISTENCIA",
+      "detalle": "El Pleno aprobó la insistencia por 80 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/44963ddf53c89006052578ee0058400d/$FILE/AV0330308062011.pdf#page=2",
+      "votos": {
+        "favor": 80,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2011-06-18",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29712",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/ed2342fcef923a0805257a0600718729/$FILE/29712.pdf"
+    }
+  ]
+}

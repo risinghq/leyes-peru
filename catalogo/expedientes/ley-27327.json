@@ -1,0 +1,24 @@
+{
+  "proyecto": "05403/1999-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/05403",
+  "seguimientos": [
+    {
+      "fecha": "2000-07-11",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó la fórmula de la Comisión de Justicia por 75 votos a favor, ninguno en contra y una abstención. Antes rechazó el texto de la Comisión de Trabajo, que obtuvo 58 votos a favor, 19 en contra y 2 abstenciones, menos de los que exige una ley orgánica.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/448c64245549318205257eaf004cb24d/$FILE/AV05403000711.PDF#page=2",
+      "votos": {
+        "favor": 75,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2000-07-25",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27327",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/01ddb727c178e5f205257eaf004d3a10/$FILE/27327LEY.PDF"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "proyecto": "09135/2003-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/09135",
+  "seguimientos": [
+    {
+      "fecha": "2004-05-12",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 73 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/60dc14392a2b0016052574ce00716c96/$FILE/AV09135120504.pdf#page=2",
+      "votos": {
+        "favor": 73,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2004-05-28",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28234",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/bc0cc588f481910c052574a2005971c8/$FILE/L%2028234.pdf"
+    }
+  ]
+}

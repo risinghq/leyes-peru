@@ -1,0 +1,40 @@
+{
+  "proyecto": "04878/2010-CR",
+  "acumulados": [
+    "04881/2010-CR",
+    "04885/2010-CR",
+    "04886/2010-CR",
+    "04892/2010-PE"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/EAE68C8783425F54052578AE007123E4?OpenDocument",
+  "seguimientos": [
+    {
+      "fecha": "2011-07-06",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto sustitutorio por 40 votos a favor, 17 en contra y 8 abstenciones; la hoja deja constancia de 2 votos orales en contra.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/07193a1acc5627af052578ee004ebc77/$FILE/AV0487806072011.pdf#page=2",
+      "votos": {
+        "favor": 40,
+        "contra": 17,
+        "abstencion": 8
+      }
+    },
+    {
+      "fecha": "2011-07-06",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto sustitutorio de segunda votación por 39 votos a favor, 21 en contra y 3 abstenciones; la hoja deja constancia de un voto oral a favor y 2 en contra.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/99ae2b8470033074052578ee004ee4d6/$FILE/AV0487806072011.-.pdf#page=2",
+      "votos": {
+        "favor": 39,
+        "contra": 21,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2011-07-21",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29758",
+      "fuente": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29758-LEY.pdf"
+    }
+  ]
+}

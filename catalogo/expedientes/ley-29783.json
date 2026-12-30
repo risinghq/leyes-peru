@@ -1,0 +1,36 @@
+{
+  "proyecto": "04208/2010-CR",
+  "acumulados": [
+    "04324/2010-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/1a2c115721957e3a05256cdf006c92c0/98427ce8c3405de8052577820054eebe?Click=&OpenDocument=",
+  "seguimientos": [
+    {
+      "fecha": "2011-05-12",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 54 votos a favor, 0 en contra y 14 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/487cfb237553129c0525789b006d727a/$FILE/AV0420812052011.pdf#page=2",
+      "votos": {
+        "favor": 54,
+        "contra": 0,
+        "abstencion": 14
+      }
+    },
+    {
+      "fecha": "2011-05-12",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 54 votos a favor, 0 en contra y 11 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/05f060bb6dfa26af0525789b006ddf3f/$FILE/AV0420812052011.-.pdf#page=2",
+      "votos": {
+        "favor": 54,
+        "contra": 0,
+        "abstencion": 11
+      }
+    },
+    {
+      "fecha": "2011-08-20",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29783"
+    }
+  ]
+}

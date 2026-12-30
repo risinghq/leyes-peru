@@ -1,0 +1,38 @@
+{
+  "proyecto": "00119/2006-CR",
+  "acumulados": [
+    "02465/2007-CR",
+    "03302/2008-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00119",
+  "seguimientos": [
+    {
+      "fecha": "2011-06-07",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 57 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/6d2007c084d2edf4052578ee006ee8d5/$FILE/AV0011907062011.pdf#page=2",
+      "votos": {
+        "favor": 57,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2011-06-07",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 53 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/764f8ebfdde576f1052578ee006f0d37/$FILE/AV0011907062011.-.pdf#page=2",
+      "votos": {
+        "favor": 53,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2011-07-06",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29737",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29737-LEY.pdf"
+    }
+  ]
+}

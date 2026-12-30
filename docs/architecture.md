@@ -6,7 +6,7 @@ Dated text is never edited by hand.
 ```text
 fuentes/ ──► reader ──► units with dated paragraphs ──► normas/, versiones/
                  ▲                    │
-   catalogo/actos.json                ├──► revision/  (what needs a person)
+   catalogo/actos/                    ├──► revision/  (what needs a person)
    revision/<law>.json                └──► Git history (python -m leyes historia)
 
 votaciones/ + catalogo/tramites.json + proyectos/ ──► reforms, votes and bills
@@ -18,10 +18,10 @@ fails the check.
 
 ## Sources
 
-[`fuentes/indice.json`](../fuentes/indice.json) lists every archived source with
-its publisher, URL, capture date and SHA-256 hash. The field `oficial` says
-whether a State body publishes the copy. A line of evidence is written
-`H682678:2466`, which is the source and the line number in its file.
+Every archived text in [`fuentes/`](../fuentes) has a `.json` file of the same
+name beside it, with its publisher, URL, capture date and SHA-256 hash. The
+field `oficial` says whether a State body publishes the copy. A line of evidence
+is written `H682678:2466`, which is the source and the line number in its file.
 
 The dated text comes from SPIJ, the legal database of the Ministry of Justice.
 SPIJ prints the original wording of an article and then each change, with the
@@ -68,10 +68,10 @@ April 24. Decrees and resolutions take effect the next day. A ruling of the
 Constitutional Court that strikes down a law takes effect the day after
 publication (article 204).
 
-An act with another date has a `vigencia` entry in
-[`catalogo/actos.json`](../catalogo/actos.json). It holds the date, the clause
-that defers it, the source of the date and the rule used to reach it. A query
-for a day between publication and commencement shows the text still in force and
+An act with another date has a `vigencia` entry in its file in
+[`catalogo/actos/`](../catalogo/actos). It holds the date, the clause that
+defers it, the source of the date and the rule used to reach it. A query for a
+day between publication and commencement shows the text still in force and
 prints a notice.
 
 One act can have several dates. `unidades` limits a date to the articles that
@@ -123,8 +123,7 @@ Two sources announce amendments without printing their text: the 2019 TUO of Law
 the text they replace. [`leyes/enmiendas.py`](../leyes/enmiendas.py) checks the
 publication date against the annotation, then applies the text under the TUO's
 article numbers. The same file carries acts published after the capture
-(`sin_nota`), which take their date from `catalogo/actos.json`. The fields are
-in
+(`sin_nota`), which take their date from `catalogo/actos/`. The fields are in
 [Adding and updating sources](ingestion.md#amendments-announced-without-their-text).
 
 A ruling can order how a text must be read without changing it. The archive
@@ -153,8 +152,7 @@ is compared with its own publication instead. An amended law without a
 compilation is compared with its publication and those of the acts that gave it
 text, in all its versions. A law with none of these has no comparison, so it
 cannot take the state `verificado`. When a publication is a scan, `metodo` in
-`fuentes/indice.json` says how it was read. The comparison works in both
-directions:
+its `.json` file says how it was read. The comparison works in both directions:
 
 - Each paragraph compared must appear in the edition or in one of the
   publications. With several publications, this does not prove which act gave a
@@ -198,8 +196,8 @@ that SPIJ and the reference share does not show either.
   same name holds the vote of each member.
 - `proyectos/<number>.json` holds the file of a constitutional reform that did
   not become law.
-- [`catalogo/expedientes.json`](../catalogo/expedientes.json) links laws that
-  changed a code to the bill and the dated steps in the Congress portal.
+- [`catalogo/expedientes/`](../catalogo/expedientes) links each law that changed
+  a code to the bill and the dated steps in the Congress portal.
 
 A vote without a list of names says so in `brecha`. A list that does not add up
 to the announced count explains it in `diferencia`. A member who states a vote
@@ -232,8 +230,8 @@ belongs to the period that numbered it: the last one that starts on or before
 the year of the bill.
 
 The registers decide the bill numbers of
-[`catalogo/expedientes.json`](../catalogo/expedientes.json). The check looks up
-every bill of every law. It fails when the register has no such bill, or prints
+[`catalogo/expedientes/`](../catalogo/expedientes). The check looks up every
+bill of every law. It fails when the register has no such bill, or prints
 another year or another proposer. The archive prints many old numbers without a
 suffix. For those, the check compares the year with the date of presentation.
 Twelve bills of 2006 contradict their register or are absent from it. `leidos`
@@ -246,13 +244,12 @@ of a docket can have another number than its bill, so the file keeps both.
 
 ## Bills and votes of the amending laws
 
-[`catalogo/expedientes.json`](../catalogo/expedientes.json) links each law that
-amends a code to its bill. A law without a known bill has a `brecha` in its
-place. It can still have steps, each with its own source. Bills of the
-Democratic Constituent Congress of 1993-1995 end in `-CCD` and have no register,
-so the check cannot look them up. The `estado` of a step decides whether it is
-an approval. The words of `detalle` do not, because committee reports also say
-"por unanimidad".
+[`catalogo/expedientes/`](../catalogo/expedientes) links each law that amends a
+code to its bill. A law without a known bill has a `brecha` in its place. It can
+still have steps, each with its own source. Bills of the Democratic Constituent
+Congress of 1993-1995 end in `-CCD` and have no register, so the check cannot
+look them up. The `estado` of a step decides whether it is an approval. The
+words of `detalle` do not, because committee reports also say "por unanimidad".
 
 A law of the two chambers that started in July 2026 has two dockets. `proyecto`
 is the bill of the chamber that approved it first, and `revision` is its number
@@ -320,7 +317,7 @@ carries the evidence:
 
 | Trailer            | Content                             |
 | ------------------ | ----------------------------------- |
-| `Norma`            | The act in `catalogo/actos.json`    |
+| `Norma`            | The act in `catalogo/actos/`        |
 | `Publicacion`      | Its publication date                |
 | `Fuente`           | The official publication            |
 | `Vigencia`         | The day the text took effect        |
@@ -342,9 +339,9 @@ that Congress published. `--edicion` reads one of them and `--fecha` reads the
 dated text. The May 2026 edition also prints earlier wordings in its notes, so a
 comparison between editions shows changes in the notes too.
 
-The [compilations](../catalogo/fundacionales.json) are plain text copies of
-editions of El Peruano, with their cut-off date. On pages with several columns
-the extraction can change the reading order.
+The [compilations](../ediciones/fundacionales) are plain text copies of editions
+of El Peruano, with their cut-off date. On pages with several columns the
+extraction can change the reading order.
 
 ```sh
 python -m leyes norma pe-codigo-civil-dl-295 --buscar propiedad

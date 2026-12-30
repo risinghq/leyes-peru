@@ -1,0 +1,40 @@
+{
+  "proyecto": "00672/2006-CR",
+  "acumulados": [
+    "00749/2006-PE",
+    "01725/2007-CR",
+    "01726/2007-CR",
+    "02881/2008-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00672",
+  "seguimientos": [
+    {
+      "fecha": "2009-04-23",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 60 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/958cbd2ae3137247052575ba0075e5ed/$FILE/AV00672230409.pdf#page=2",
+      "votos": {
+        "favor": 60,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2009-04-23",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 50 votos a favor, 4 en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/0370fb00336b3aff052575ba00760401/$FILE/AVSV00672230409.pdf#page=2",
+      "votos": {
+        "favor": 50,
+        "contra": 4,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2009-05-28",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29364",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29364-LEY.pdf"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "proyecto": "12674/2004-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/12674",
+  "seguimientos": [
+    {
+      "fecha": "2005-06-21",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 61 votos a favor, ninguno en contra y 6 abstenciones. La Comisión Permanente ratificó la aprobación el 20 de julio de 2005, por 13 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/13e5c2518a9f8b8305257467004e0d19/$FILE/AV12674210605.pdf#page=2",
+      "votos": {
+        "favor": 61,
+        "contra": 0,
+        "abstencion": 6
+      }
+    },
+    {
+      "fecha": "2005-12-15",
+      "estado": "APROBADA LA INSISTENCIA",
+      "detalle": "El Pleno aprobó la insistencia por 60 votos a favor, 7 en contra y 12 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/4986a6166f83475c05257467004cd8ab/$FILE/AV12674151205.pdf#page=2",
+      "votos": {
+        "favor": 60,
+        "contra": 7,
+        "abstencion": 12
+      }
+    },
+    {
+      "fecha": "2005-12-19",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28651",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/2c408d2acecb312305257467004af636/$FILE/28651.pdf"
+    }
+  ]
+}

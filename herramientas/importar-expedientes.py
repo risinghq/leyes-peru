@@ -9,7 +9,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from leyes import expedientes
-from leyes.corpus import ROOT, a_json
+from leyes.corpus import guardar_registros
 
 DOCUMENTO = "https://api.congreso.gob.pe/spley-portal-service/archivo/{}/pdf"
 LEY = re.compile(r"^(?:LEY\s+N[^\d]{0,6})?(\d{5})\b(?!.*ERRATAS)")
@@ -110,16 +110,14 @@ def main():
     analizador.add_argument("directorio", type=Path, help="Carpeta con los datos de cada expediente.")
     directorio = analizador.parse_args().directorio
 
-    anteriores = expedientes.catalogo() if (ROOT / expedientes.ARCHIVO).is_file() else {}
+    anteriores = expedientes.catalogo()
     try:
         hallados = reunir(directorio, expedientes.leyes_modificatorias(), recuentos_leidos(anteriores))
     except ValueError as error:
         sys.exit(f"Error: {error}")
     nuevos = {ley: unir(anteriores.get(ley), candidatos) for ley, candidatos in hallados.items()}
-    unidos = dict(sorted((anteriores | nuevos).items()))
-    (ROOT / expedientes.ARCHIVO).write_text(a_json(unidos), encoding="utf-8")
-    cambiados = sum(anteriores.get(ley) != registro for ley, registro in unidos.items())
-    print(f"Leyes vinculadas: {len(unidos)}. Cambios: {cambiados}.", file=sys.stderr)
+    cambiados = guardar_registros(expedientes.DIRECTORIO, nuevos)
+    print(f"Leyes vinculadas: {len(anteriores | nuevos)}.Cambios: {cambiados}.", file=sys.stderr)
 
 
 if __name__ == "__main__":

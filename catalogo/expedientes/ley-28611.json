@@ -1,0 +1,54 @@
+{
+  "proyecto": "11212/2004-CR",
+  "acumulados": [
+    "03817/2002-CR",
+    "04187/2002-CR",
+    "07133/2002-CR",
+    "07284/2002-CR",
+    "08098/2003-CR",
+    "08273/2003-CR",
+    "08337/2003-CR",
+    "08493/2003-CR",
+    "08610/2003-CR",
+    "09001/2003-CR",
+    "09622/2003-CR",
+    "09666/2003-CR",
+    "10370/2003-CR",
+    "10501/2003-CR",
+    "10815/2003-CR",
+    "10948/2003-CR",
+    "11195/2004-CR",
+    "11344/2004-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/11212",
+  "seguimientos": [
+    {
+      "fecha": "2005-06-23",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 77 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/baa335b4d52282d1052574660064fa94/$FILE/AV11212230605.pdf#page=2",
+      "votos": {
+        "favor": 77,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2005-10-13",
+      "estado": "APROBADA LA INSISTENCIA",
+      "detalle": "El Pleno aprobó la insistencia por 72 votos a favor, ninguno en contra y 5 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/2f5dbe99866acaa205257467005614e3/$FILE/AV11212131005.pdf#page=2",
+      "votos": {
+        "favor": 72,
+        "contra": 0,
+        "abstencion": 5
+      }
+    },
+    {
+      "fecha": "2005-10-15",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28611",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/ad501d4718d1776e052574650070e4b9/$FILE/28611.pdf"
+    }
+  ]
+}

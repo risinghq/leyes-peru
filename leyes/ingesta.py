@@ -3,9 +3,8 @@ from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
 
-from leyes import compilacion, constitucion, corpus, fuentes, normas, spij
+from leyes import compilacion, constitucion, contraste, corpus, fuentes, normas, spij
 from leyes.compilacion import CONSTITUCION
-from leyes.corpus import ROOT, a_json
 
 RUTINARIOS = ("versión nueva", "unidad nueva")
 CAMBIOS_DE_VERSION = {
@@ -161,7 +160,7 @@ def exigir_sin_pendientes(clave, norma):
 def exigir_actos_registrados(norma):
     desconocidos = {p.acto for unidad in norma.unidades for p in unidad.parrafos} - compilacion.actos().keys()
     if desconocidos:
-        raise ValueError(f"registre primero en catalogo/actos.json: {', '.join(sorted(desconocidos))}")
+        raise ValueError(f"registre primero en catalogo/actos:{', '.join(sorted(desconocidos))}")
 
 
 def ingerir(captura, archivo, aplicar=False, revisado=False):
@@ -179,19 +178,17 @@ def ingerir(captura, archivo, aplicar=False, revisado=False):
 
 
 def guardar(captura, contenido):
-    indice = {clave: dict(registro) for clave, registro in fuentes.indice().items()}
-    huella = fuentes.resumen(contenido.encode("utf-8"))
-    if indice[captura]["sha256"] == huella:
+    ficha = dict(fuentes.fuente(captura))
+    archivo = ficha.pop("archivo")
+    if fuentes.resumen(contenido.encode("utf-8")) == ficha["sha256"]:
         return 0
 
-    (ROOT / indice[captura]["archivo"]).write_text(contenido, encoding="utf-8")
-    indice[captura] |= {"captura": date.today().isoformat(), "sha256": huella}
-    (ROOT / "fuentes/indice.json").write_text(a_json(indice), encoding="utf-8")
+    fuentes.guardar(archivo, contenido.encode("utf-8"), ficha | {"captura": date.today().isoformat()})
     olvidar_lecturas()
     return constitucion.construir()[1] + normas.construir()[1]
 
 
 def olvidar_lecturas():
-    corpus.leer_json.cache_clear()
-    compilacion.lectura.cache_clear()
-    normas.acuerdo.cache_clear()
+    corpus.olvidar()
+    for leida in (fuentes.indice, compilacion.lectura, contraste.acuerdo, contraste.ausentes):
+        leida.cache_clear()

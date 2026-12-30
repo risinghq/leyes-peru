@@ -1,0 +1,26 @@
+{
+  "proyecto": "00040/2001-CR",
+  "acumulados": [
+    "00796/2001-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00040",
+  "seguimientos": [
+    {
+      "fecha": "2001-11-21",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto sustitutorio por 81 votos a favor, ninguno en contra y ninguna abstención. La Presidencia dejó constancia de un voto adicional a favor de Núñez Dávila.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/2f7cc3b05cb4cd3e052575c10071b051/$FILE/AV00040211101.pdf#page=2",
+      "votos": {
+        "favor": 81,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2001-12-13",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27591",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/d62e827dffa3cf33052574ab005a7b08/$FILE/L27591.pdf"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "proyecto": "01950/1996-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/01950",
+  "seguimientos": [
+    {
+      "fecha": "1997-03-13",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el proyecto por 68 votos a favor, uno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/5E2051653C41144205257816005973A7/$FILE/SLO-1996-3A.pdf#page=8",
+      "votos": {
+        "favor": 68,
+        "contra": 1,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "1997-04-08",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 26765",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/443a55b22115fa560525777e006fa1e1/$FILE/26765.pdf"
+    }
+  ]
+}

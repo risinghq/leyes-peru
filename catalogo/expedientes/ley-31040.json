@@ -1,0 +1,69 @@
+{
+  "proyecto": "00731/2016-CR",
+  "acumulados": [
+    "01105/2016-DP",
+    "01133/2016-CR",
+    "01139/2016-CR",
+    "01165/2016-CR",
+    "01173/2016-CR",
+    "04861/2020-CR",
+    "04920/2020-CR",
+    "05222/2020-CR",
+    "05223/2020-CR",
+    "05231/2020-CR",
+    "05237/2020-CR",
+    "05239/2020-CR",
+    "05256/2020-CR",
+    "05260/2020-CR",
+    "05281/2020-CR",
+    "05282/2020-CR",
+    "05288/2020-MP",
+    "05303/2020-CR",
+    "05308/2020-CR",
+    "05318/2020-CR",
+    "05336/2020-DP",
+    "05346/2020-CR",
+    "05362/2020-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00731",
+  "seguimientos": [
+    {
+      "fecha": "2020-06-04",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 94 votos a favor, 0 en contra y 33 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VN00731-20200604.pdf#page=1",
+      "votos": {
+        "favor": 94,
+        "contra": 0,
+        "abstencion": 33
+      }
+    },
+    {
+      "fecha": "2020-06-04",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 103 votos a favor, 20 en contra y 4 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNESV00731-20200604.pdf#page=1",
+      "votos": {
+        "favor": 103,
+        "contra": 20,
+        "abstencion": 4
+      }
+    },
+    {
+      "fecha": "2020-08-21",
+      "estado": "INSISTENCIA APROBADA EN EL PLENO",
+      "detalle": "El Congreso registra una votación nominal de insistencia en el texto sustitutorio observado. Votación: 107 votos a favor, 0 en contra y 18 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNITS00731-20200821.pdf#page=1",
+      "votos": {
+        "favor": 107,
+        "contra": 0,
+        "abstencion": 18
+      }
+    },
+    {
+      "fecha": "2020-08-29",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 31040"
+    }
+  ]
+}

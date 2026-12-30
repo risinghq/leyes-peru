@@ -1,0 +1,70 @@
+{
+  "proyecto": "04551/2022-CR",
+  "acumulados": [
+    "01932/2021-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2023-10-25",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 31906 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1297, DECRETO LEGISLATIVO PARA LA PROTECCIÓN DE NIÑAS, NIÑOS Y ADOLESCENTES SIN CUIDADOS PARENTALES O EN RIESGO DE PERDERLOS, PARA FORTALECER LAS UNIDADES DE PROTECCIÓN ESPECIAL (UPE)"
+    },
+    {
+      "fecha": "2023-10-24",
+      "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detalle": "LEY N° 31906"
+    },
+    {
+      "fecha": "2023-10-05",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 35 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1297, DECRETO LEGISLATIVO PARA LA PROTECCIÓN DE NIÑAS, NIÑOS Y ADOLESCENTES SIN CUIDADOS PARENTALES O EN RIESGO DE PERDERLOS, PARA FORTALECER LAS UNIDADES DE PROTECCIÓN ESPECIAL (UPE)"
+    },
+    {
+      "fecha": "2023-09-21",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 108 votos a favor, 0 en contra y 0 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQzMjkx/pdf",
+      "votos": {
+        "favor": 108,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2023-09-21",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 106 votos a favor, 0 en contra y 0 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQzMjkz/pdf",
+      "votos": {
+        "favor": 106,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2023-09-19",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 19 DE SETIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2023-09-04",
+      "estado": "ORDEN DEL DÍA",
+      "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 4 DE SETIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "fecha": "2023-07-06",
+      "estado": "CON DICTAMEN",
+      "detalle": "Mujer y Familia · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1297, DECRETO LEGISLATIVO PARA LA PROTECCIÓN DE NIÑAS, NIÑOS Y ADOLESCENTES SIN CUIDADOS PARENTALES O EN RIESGO DE PERDERLOS, PARA FORTALECER LAS UNIDADES DE PROTECCIÓN ESPECIAL (UPE) (EN RELATORÍA 06/07/2023)"
+    },
+    {
+      "fecha": "2023-03-24",
+      "estado": "EN COMISIÓN",
+      "detalle": "Mujer y Familia"
+    },
+    {
+      "fecha": "2023-03-23",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE PROMUEVE LA ADOPCIÓN EN EL PERÚ"
+    }
+  ]
+}

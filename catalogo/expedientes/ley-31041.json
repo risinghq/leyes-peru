@@ -1,0 +1,42 @@
+{
+  "proyecto": "05000/2020-CR",
+  "acumulados": [
+    "05069/2020-CR",
+    "05071/2020-CR",
+    "05182/2020-CR",
+    "05775/2020-CR",
+    "05815/2020-CR",
+    "05852/2020-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05000",
+  "seguimientos": [
+    {
+      "fecha": "2020-07-31",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 121 votos a favor, 0 en contra y 2 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNTS05000-20200731.pdf#page=1",
+      "votos": {
+        "favor": 121,
+        "contra": 0,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2020-07-31",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 121 votos a favor, 0 en contra y 2 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNESVTS05000-20200731.pdf#page=1",
+      "votos": {
+        "favor": 121,
+        "contra": 0,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2020-09-02",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 31041",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31041-LEY.pdf"
+    }
+  ]
+}

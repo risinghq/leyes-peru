@@ -1,0 +1,29 @@
+{
+  "proyecto": "14005/2005-PE",
+  "acumulados": [
+    "00946/2001-CR",
+    "13746/2005-CR",
+    "14019/2005-CR",
+    "14280/2005-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/6DF79C4C852D493205257434004EB286?OpenDocument",
+  "seguimientos": [
+    {
+      "fecha": "2006-07-06",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto sustitutorio por 65 votos a favor, 2 en contra y 9 abstenciones; la votación nominal impresa registra esos totales.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c285cadd65e39877052574340004600a/$FILE/AV14005060706.pdf#page=2",
+      "votos": {
+        "favor": 65,
+        "contra": 2,
+        "abstencion": 9
+      }
+    },
+    {
+      "fecha": "2006-07-26",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28842",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/cda03610f927c2b605257a3a006ba24e/$FILE/28842.pdf"
+    }
+  ]
+}

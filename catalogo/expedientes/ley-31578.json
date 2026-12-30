@@ -1,0 +1,68 @@
+{
+  "proyecto": "02483/2021-CR",
+  "acumulados": [],
+  "seguimientos": [
+    {
+      "fecha": "2022-09-28",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 31578 - LEY QUE PROMUEVE LA REACTIVACIÓN ECONÓMICA A TRAVÉS DE COMPRAS PÚBLICAS DE LAS MYPE MANUFACTURERAS NACIONALES"
+    },
+    {
+      "fecha": "2022-09-27",
+      "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detalle": "LEY N° 31578"
+    },
+    {
+      "fecha": "2022-09-08",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 8 - LEY QUE PROMUEVE LA REACTIVACIÓN ECONÓMICA A TRAVÉS DE COMPRAS PÚBLICAS DE LAS MYPE MANUFACTURERAS NACIONALES"
+    },
+    {
+      "fecha": "2022-09-01",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 104 votos a favor, 0 en contra y 3 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDc2ODA=/pdf",
+      "votos": {
+        "favor": 104,
+        "contra": 0,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2022-09-01",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 107 votos a favor, 0 en contra y 3 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDYwNTk=/pdf",
+      "votos": {
+        "favor": 107,
+        "contra": 0,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2022-09-01",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE PRODUCCIÓN, MICRO Y PEQUEÑA EMPRESA Y COOPERATIVAS"
+    },
+    {
+      "fecha": "2022-09-01",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE PRODUCCIÓN (RECHAZADA)"
+    },
+    {
+      "fecha": "2022-07-13",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE PRODUCCIÓN Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2022-07-06",
+      "estado": "EN COMISIÓN",
+      "detalle": "Producción, Micro y Pequeña Empresa y Cooperativas"
+    },
+    {
+      "fecha": "2022-07-01",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE PROMUEVE LA DINAMIZACIÓN DE LA ECONOMÍA A TRAVÉS DE COMPRAS PÚBLICAS DE LAS MYPES MANUFACTURERAS NACIONALES"
+    }
+  ]
+}

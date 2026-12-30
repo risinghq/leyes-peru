@@ -1,0 +1,36 @@
+{
+  "proyecto": "04226/2014-CR",
+  "acumulados": [
+    "03313/2013-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/CLProLey2011.nsf/b82580d36391e10405257e1f006236ca/bd511cd2896a7462052583850063b0c3",
+  "seguimientos": [
+    {
+      "fecha": "2015-04-09",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 77 votos a favor, 0 en contra y 1 abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/ba75101a33765c2c05257e5400552213/dc4b22b26e6052db05257edc00753eac/$FILE/AV0331320150409.pdf#page=2",
+      "votos": {
+        "favor": 77,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2015-04-09",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 69 votos a favor, 9 en contra y 1 abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/ba75101a33765c2c05257e5400552213/85cd10b6d60f86a405257edc0075c84b/$FILE/AVESV0331320150409.pdf#page=2",
+      "votos": {
+        "favor": 69,
+        "contra": 9,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2015-05-07",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30323"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "proyecto": "04441/2010-PE",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/735308206F277D88052577D3000515C3?OpenDocument",
+  "seguimientos": [
+    {
+      "fecha": "2010-12-28",
+      "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detalle": "La Comisión Permanente aprobó el texto por 10 votos a favor, 7 en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/1a3cd7ca35bffbbd0525782b005a0a39/$FILE/VCP04441281210.pdf#page=1",
+      "votos": {
+        "favor": 10,
+        "contra": 7,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2011-01-01",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29648",
+      "fuente": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29648-LEY.pdf"
+    }
+  ]
+}

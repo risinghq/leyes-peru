@@ -1,0 +1,195 @@
+{
+  "proyecto": "02811/2022-PE",
+  "acumulados": [
+    "00621/2021-CR",
+    "01554/2021-CR",
+    "02782/2022-CR",
+    "04264/2022-CR",
+    "04376/2022-CR",
+    "04600/2022-CR",
+    "04810/2022-CR",
+    "04919/2022-CR",
+    "04959/2022-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2025-06-07",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 32372 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL CÓDIGO DE EJECUCIÓN PENAL, DECRETO LEGISLATIVO 654, PARA FACILITAR LA EXPULSIÓN DE EXTRANJEROS Y FORTALECER LA SEGURIDAD CIUDADANA"
+    },
+    {
+      "fecha": "2025-05-19",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 301 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL CÓDIGO DE EJECUCIÓN PENAL, DECRETO LEGISLATIVO 654, PARA FACILITAR LA EXPULSIÓN DE EXTRANJEROS Y FORTALECER LA SEGURIDAD CIUDADANA (NUEVO TEXTO)"
+    },
+    {
+      "fecha": "2025-05-14",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 92 votos a favor, 4 en contra y 2 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIwNTQz/pdf",
+      "votos": {
+        "favor": 92,
+        "contra": 4,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2025-05-14",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - NUEVO TEXTO SUSTITUTORIO · 92 votos a favor, 2 en contra y 5 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjkxMDU5/pdf",
+      "votos": {
+        "favor": 92,
+        "contra": 2,
+        "abstencion": 5
+      }
+    },
+    {
+      "fecha": "2025-04-10",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL CÓDIGO DE EJECUCIÓN PENAL, DECRETO LEGISLATIVO 654, PARA FACILITAR LA EXPULSIÓN DE EXTRANJEROS Y FORTALECER LA SEGURIDAD CIUDADANA"
+    },
+    {
+      "fecha": "2025-04-07",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE ABRIL DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2024-02-27",
+      "estado": "ORDEN DEL DÍA",
+      "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 27 DE FEBRERO DE 2024, ACORDÓ QUE EL DICTAMEN PASE AL ORDEN DEL DÍA"
+    },
+    {
+      "fecha": "2023-10-12",
+      "estado": "CON DICTAMEN",
+      "detalle": "Justicia y Derechos Humanos · EN MAYORÍA - NUEVO TEXTO - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635; EL CÓDIGO DE EJECUCIÓN PENAL, DECRETO LEGISLATIVO 654; Y EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, PARA FACILITAR LA EXPULSIÓN DE EXTRANJEROS Y FORTALECER LA SEGURIDAD CIUDADANA"
+    },
+    {
+      "fecha": "2023-07-31",
+      "estado": "EN COMISIÓN",
+      "detalle": "Justicia y Derechos Humanos"
+    },
+    {
+      "fecha": "2023-07-31",
+      "estado": "AUTÓGRAFA OBSERVADA",
+      "detalle": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTE DE LA REPÚBLICA"
+    },
+    {
+      "fecha": "2023-07-06",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 313 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635; EL CÓDIGO DE EJECUCIÓN PENAL, DECRETO LEGISLATIVO 654; Y EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, PARA FACILITAR LA EXPULSIÓN DE EXTRANJEROS Y FORTALECER LA SEGURIDAD CIUDADANA"
+    },
+    {
+      "fecha": "2023-06-22",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 91 votos a favor, 15 en contra y 2 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI3NTI0/pdf",
+      "votos": {
+        "favor": 91,
+        "contra": 15,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2023-06-22",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 22 DE JUNIO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2023-06-14",
+      "estado": "PENDIENTE 2DA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (NO ALCANZÓ LA VOTACIÓN REQUERIDA)"
+    },
+    {
+      "fecha": "2023-06-14",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 80 votos a favor, 14 en contra y 18 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI3NTQy/pdf",
+      "votos": {
+        "favor": 80,
+        "contra": 14,
+        "abstencion": 18
+      }
+    },
+    {
+      "fecha": "2023-06-14",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA Y DERECHOS HUMANOS - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635; EL CÓDIGO DE EJECUCIÓN PENAL, DECRETO LEGISLATIVO 654; Y EL DECRETO LEGISLATIVO 1350, DE MIGRACIONES; PARA FACILITAR LA EXPULSIÓN DE EXTRANJEROS Y FORTALECER LA SEGURIDAD CIUDADANA"
+    },
+    {
+      "fecha": "2023-06-14",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "SE ACUMULARON LOS PROYECTOS DE LEY 2782, 4919 Y 4600 AL DICTAMEN DE LA COMISIÓN DE JUSTICIA RECAÍDO EN EL PROYECTO DE LEY 621 Y OTROS (COMISIÓN DE DEFENSA NACIONAL QUEDA EXIMIDA DE DICTAMINAR SOBRE EL PROYECTO DE LEY 4919)"
+    },
+    {
+      "fecha": "2023-05-18",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635; EL CÓDIGO DE EJECUCIÓN PENAL, DECRETO LEGISLATIVO 654; Y EL DECRETO LEGISLATIVO 1350, DE MIGRACIONES; PARA FACILITAR LA EXPULSIÓN DE EXTRANJEROS Y FORTALECER LA SEGURIDAD CIUDADANA"
+    },
+    {
+      "fecha": "2023-05-11",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 11 DE MAYO DE 2023, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE JUSTICIA Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2023-05-11",
+      "estado": "CON DICTAMEN",
+      "detalle": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635; EL CÓDIGO DE EJECUCIÓN PENAL, DECRETO LEGISLATIVO 654; Y EL DECRETO LEGISLATIVO 1350, DE MIGRACIONES; PARA FACILITAR LA EXPULSIÓN DE EXTRANJEROS Y FORTALECER LA SEGURIDAD CIUDADANA (EN RELATORÍA 11/05/2023)"
+    },
+    {
+      "fecha": "2023-05-04",
+      "estado": "EN COMISIÓN",
+      "detalle": "Justicia y Derechos Humanos · ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN RESPECTO DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSITICIA (RECHAZADA)"
+    },
+    {
+      "fecha": "2023-05-04",
+      "estado": "EN RECONSIDERACIÓN",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635; EL CÓDIGO DE EJECUCIÓN PENAL, DECRETO LEGISLATIVO 654; Y EL DECRETO LEGISLATIVO 1350, DE MIGRACIONES, PARA FACILITAR LA EXPULSIÓN DE EXTRANJEROS Y FORTALECER LA SEGURIDAD CIUDADANA"
+    },
+    {
+      "fecha": "2023-04-28",
+      "estado": "EN RECONSIDERACIÓN",
+      "detalle": "RECONSIDERACIÓN A LA VOTACIÓN DE LA CUESTIÓN PREVIA, PRESENTADA POR LA CONGRESISTA MEDINA HERMOSILLA"
+    },
+    {
+      "fecha": "2023-04-28",
+      "estado": "EN COMISIÓN",
+      "detalle": "Justicia y Derechos Humanos · DURANTE LA SESIÓN DEL PLENO SE APROBÓ LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA"
+    },
+    {
+      "fecha": "2023-04-28",
+      "estado": "RETORNA A COMISIÓN",
+      "detalle": "Justicia y Derechos Humanos · ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA (APROBADA)"
+    },
+    {
+      "fecha": "2023-04-28",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "DURANTE LA SESIÓN DEL PLENO, FUE DESACUMULADO EL PROYECTO DE LEY 4776 DEL DICTAMEN DE LA COMISIÓN DE JUSTICIA, A SOLICITUD DE SU PRESIDENTE, EN RAZÓN A QUE DICHA PROPOSICIÓN NO HABÍA SIDO DECRETADA AL REFERIDO ÓRGANO PARLAMENTARIO"
+    },
+    {
+      "fecha": "2023-04-27",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 27 DE ABRIL DE 2023, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DEFENSA NACIONAL RESPECTO DE LOS PROYECTOS DE LEY 4376 Y 4776, LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE JUSTICIA, Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2023-04-27",
+      "estado": "CON DICTAMEN",
+      "detalle": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635; EL CÓDIGO DE EJECUCIÓN PENAL, DECRETO LEGISLATIVO 654; Y EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, PARA ESTABLECER MEDIDAS CORRECTIVAS EN TORNO A LA EXPULSIÓN INMEDIATA DE EXTRANJEROS Y AL FORTALECIMIENTO DE LA SEGURIDAD CIUDADANA (EN RELATORÍA 27/04/2023)"
+    },
+    {
+      "fecha": "2023-02-15",
+      "estado": "CON DICTAMEN",
+      "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · POR UNANIMIDAD - INHIBICIÓN - INHIBICIÓN"
+    },
+    {
+      "fecha": "2022-08-23",
+      "estado": "EN COMISIÓN",
+      "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · Justicia y Derechos Humanos"
+    },
+    {
+      "fecha": "2022-08-15",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO N° 1350, DECRETO LEGISLATIVO DE MIGRACIONES, RESPECTO A LA EXPULSIÓN DE EXTRANJEROS, Y EL CÓDIGO PENAL"
+    }
+  ]
+}

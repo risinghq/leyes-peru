@@ -1,0 +1,138 @@
+{
+  "proyecto": "02430/2021-CR",
+  "acumulados": [
+    "02379/2021-CR",
+    "03118/2022-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2023-09-12",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 31870 - LEY QUE MODIFICA LA LEY 31336, LEY NACIONAL DEL CÁNCER"
+    },
+    {
+      "fecha": "2023-09-11",
+      "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detalle": "LEY N° 31870"
+    },
+    {
+      "fecha": "2023-09-11",
+      "estado": "AUTÓGRAFA",
+      "detalle": "LEY QUE MODIFICA LA LEY 31336, LEY NACIONAL DEL CÁNCER (INSISTENCIA)"
+    },
+    {
+      "fecha": "2023-08-31",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN DE INSISTENCIA EN LA AUTÓGRAFA OBSERVADA (RECHAZADA)",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI2NzQw/pdf"
+    },
+    {
+      "fecha": "2023-08-31",
+      "estado": "EN RECONSIDERACIÓN",
+      "detalle": "RECONSIDERACIÓN A LA VOTACIÓN, PRESENTADA POR LA CONGRESISTA PORTALATINO ÁVALOS"
+    },
+    {
+      "fecha": "2023-08-31",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 98 votos a favor, 1 en contra y 9 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQwMzk0/pdf",
+      "votos": {
+        "favor": 98,
+        "contra": 1,
+        "abstencion": 9
+      }
+    },
+    {
+      "fecha": "2023-08-31",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNEN A LA COMISIÓN DE SALUD (RECHAZADA)"
+    },
+    {
+      "fecha": "2023-08-29",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 29 DE AGOSTO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2023-06-22",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 22 DE JUNIO DE 2023, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE SALUD Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2023-06-21",
+      "estado": "CON DICTAMEN",
+      "detalle": "Salud y Población · EN MAYORÍA - INSISTENCIA - LEY QUE MODIFICA LA LEY 31336, LEY NACIONAL DEL CÁNCER (EN RELATORÍA 21/06/2023)"
+    },
+    {
+      "fecha": "2023-05-25",
+      "estado": "EN COMISIÓN",
+      "detalle": "Salud y Población"
+    },
+    {
+      "fecha": "2023-05-25",
+      "estado": "AUTÓGRAFA OBSERVADA",
+      "detalle": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTE DE LA REPÚBLICA"
+    },
+    {
+      "fecha": "2023-05-04",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 201 - LEY QUE MODIFICA LA LEY 31336, LEY NACIONAL DEL CÁNCER"
+    },
+    {
+      "fecha": "2023-04-12",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 108 votos a favor, 0 en contra y 0 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA1NjU2/pdf",
+      "votos": {
+        "favor": 108,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2023-04-12",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 109 votos a favor, 0 en contra y 0 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA1NjU5/pdf",
+      "votos": {
+        "favor": 109,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2023-04-12",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "TEXTO SUSTITUTORIO PRESENTADO POR LA COMISIÓN DE SALUD - LEY QUE MODIFICA LA LEY 31336, LEY NACIONAL DEL CÁNCER · 1"
+    },
+    {
+      "fecha": "2023-04-12",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 3118 AL TEXTO SUSTITUTORIO DE LA COMISIÓN DE SALUD RECAÍDO EN LOS PROYECTOS 2379 Y 2430"
+    },
+    {
+      "fecha": "2023-04-12",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE ABRIL DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2023-03-28",
+      "estado": "ORDEN DEL DÍA",
+      "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 24 DE MARZO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "fecha": "2023-01-11",
+      "estado": "CON DICTAMEN",
+      "detalle": "Salud y Población · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 31336, LEY NACIONAL DEL CÁNCER (EN RELATORÍA 11/01/2023)"
+    },
+    {
+      "fecha": "2022-06-30",
+      "estado": "EN COMISIÓN",
+      "detalle": "Salud y Población"
+    },
+    {
+      "fecha": "2022-06-28",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE FORTALECE LA PREVENCIÓN EN LA LUCHA CONTRA EL CÁNCER EN LAS INSTITUCIONES EDUCATIVAS, MODIFICANDO EL ARTÍCULO 9° DE LA LEY 31336, LEY NACIONAL DEL CÁNCER"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "proyecto": "00538/2011-PE",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00538",
+  "seguimientos": [
+    {
+      "fecha": "2012-12-06",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 80 votos a favor, 8 en contra y una abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/b6245e098f51e31b05257afe005b0a0b/$FILE/AV0053806122012.pdf#page=2",
+      "votos": {
+        "favor": 80,
+        "contra": 8,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2012-12-06",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 78 votos a favor, 6 en contra y 2 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/3b0b24dcd000111805257afe005b2b12/$FILE/ESV0053806122012.pdf#page=2",
+      "votos": {
+        "favor": 78,
+        "contra": 6,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2013-01-15",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29981",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/1b880254a0b2e25005257af400517279/$FILE/L29981.pdf"
+    }
+  ]
+}

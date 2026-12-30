@@ -1,0 +1,39 @@
+{
+  "proyecto": "00291/2006-CR",
+  "acumulados": [
+    "00520/2006-CR",
+    "00553/2006-CR",
+    "00651/2006-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/82E9984B41015C4A05257276004F608B?OpenDocument",
+  "seguimientos": [
+    {
+      "fecha": "2007-05-30",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó por 85 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/390164097d571a99052572fb007504c6/$FILE/AV00291300507.pdf#page=2",
+      "votos": {
+        "favor": 85,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2007-05-30",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "Se exoneró de segunda votación por 79 votos a favor, uno en contra y ninguna abstención; se dejó constancia manuscrita de votos favorables.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/cf14924740e4c849052572fb0075502a/$FILE/AVSV00291300507.pdf#page=2",
+      "votos": {
+        "favor": 79,
+        "contra": 1,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2007-06-05",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29032",
+      "fuente": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29032-LEY.pdf"
+    }
+  ]
+}

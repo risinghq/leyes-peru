@@ -1,0 +1,35 @@
+{
+  "proyecto": "01674/2016-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01674",
+  "seguimientos": [
+    {
+      "fecha": "2018-05-10",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 85 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/AVES01674_20180510.pdf#page=2",
+      "votos": {
+        "favor": 85,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2018-05-10",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 81 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV01674_20180510.pdf#page=2",
+      "votos": {
+        "favor": 81,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2018-06-21",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30797",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30797-LEY.pdf"
+    }
+  ]
+}

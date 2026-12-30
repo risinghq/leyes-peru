@@ -1,0 +1,26 @@
+{
+  "proyecto": "00363/2000-CR",
+  "acumulados": [
+    "01313/2000-PE"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2000.nsf/ProyectosExpDigital/00363",
+  "seguimientos": [
+    {
+      "fecha": "2001-05-17",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 78 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/c6d2e387c82b2937052576cb00614dd6/$FILE/AV00363170501.pdf#page=2",
+      "votos": {
+        "favor": 78,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2001-05-26",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27460",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/54db79c8fe5ce1ee05257a99006fbc1f/$FILE/27460.pdf"
+    }
+  ]
+}

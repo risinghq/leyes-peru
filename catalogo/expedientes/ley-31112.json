@@ -1,0 +1,60 @@
+{
+  "proyecto": "05913/2020-CR",
+  "acumulados": [
+    "00353/2016-CR",
+    "00367/2016-CR",
+    "02398/2017-CR",
+    "02431/2017-CR",
+    "02558/2017-CR",
+    "02567/2017-CR",
+    "02569/2017-CR",
+    "02604/2017-CR",
+    "02634/2017-CR",
+    "02654/2017-CR",
+    "02660/2017-CR",
+    "03279/2018-CR",
+    "04110/2018-PE"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00353",
+  "seguimientos": [
+    {
+      "fecha": "2020-10-23",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 86 votos a favor, 26 en contra y ninguna abstención.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNTS05913-20201023.pdf#page=1",
+      "votos": {
+        "favor": 86,
+        "contra": 26,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2020-10-23",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 83 votos a favor, 29 en contra y ninguna abstención.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNESVTS05913-20201023.pdf#page=1",
+      "votos": {
+        "favor": 83,
+        "contra": 29,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2020-12-30",
+      "estado": "APROBADA LA INSISTENCIA",
+      "detalle": "El Pleno aprobó la insistencia en la autógrafa observada por 91 votos a favor, 11 en contra y 3 abstenciones.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV00353301220.pdf#page=1",
+      "votos": {
+        "favor": 91,
+        "contra": 11,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2021-01-07",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 31112",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31112-LEY.pdf"
+    }
+  ]
+}

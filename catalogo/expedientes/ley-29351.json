@@ -1,0 +1,71 @@
+{
+  "proyecto": "00831/2006-CR",
+  "acumulados": [
+    "02434/2007-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00831",
+  "seguimientos": [
+    {
+      "fecha": "2008-12-18",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 62 votos a favor, 0 en contra y 0 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/09e9e267f7e1320f0525755c0053ef2b/$FILE/AV00831181208.pdf#page=2",
+      "votos": {
+        "favor": 62,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2008-12-18",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 60 votos a favor, 0 en contra y 0 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/d5b79c318fa84f770525755c00540d81/$FILE/AVSV00831181208.pdf#page=2",
+      "votos": {
+        "favor": 60,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2009-04-29",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto, salvo el artículo 4, por 91 votos a favor, 0 en contra y 0 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/2e20ba5da0f54150052575b40063a83d/$FILE/AV00831290409.pdf#page=2",
+      "votos": {
+        "favor": 91,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2009-04-29",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 82 votos a favor, 1 en contra y 0 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/f284daebf85aa1ea052575b4006332ee/$FILE/AVSV00831290409.pdf#page=2",
+      "votos": {
+        "favor": 82,
+        "contra": 1,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2009-04-29",
+      "estado": "RECHAZADO",
+      "detalle": "El Pleno rechazó el artículo 4 con 31 votos a favor, 59 en contra y 1 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/b9aa8e465b48951c052575b40063d6e0/$FILE/AV400831290409.pdf#page=2"
+    },
+    {
+      "fecha": "2009-04-29",
+      "estado": "RECONSIDERACIÓN RECHAZADA EN EL PLENO",
+      "detalle": "El Pleno rechazó la reconsideración de la votación con 5 votos a favor, 73 en contra y 3 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/f7e1bc8120652aff052575b4006e0b31/$FILE/RC00831290409.pdf#page=2"
+    },
+    {
+      "fecha": "2009-05-01",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29351",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29351-LEY.pdf"
+    }
+  ]
+}

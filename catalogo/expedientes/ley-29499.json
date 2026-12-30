@@ -1,0 +1,24 @@
+{
+  "proyecto": "03683/2009-PE",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/09795AE6594F9593052576740069B425?OpenDocument",
+  "seguimientos": [
+    {
+      "fecha": "2010-01-14",
+      "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detalle": "La Comisión Permanente aprobó el proyecto por 17 votos a favor, 9 en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/cd4ce666ede27a7a0525787f006a5565/$FILE/AVP0368314012010.pdf#page=1",
+      "votos": {
+        "favor": 17,
+        "contra": 9,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2010-01-19",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29499",
+      "fuente": "https://www2.congreso.gob.pe/Documentos/2006_2011/ADLP/Normas_Legales/29499-LEY.pdf"
+    }
+  ]
+}

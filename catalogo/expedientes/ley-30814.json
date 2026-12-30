@@ -1,0 +1,59 @@
+{
+  "proyecto": "01722/2017-PE",
+  "acumulados": [
+    "01897/2017-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01722",
+  "seguimientos": [
+    {
+      "fecha": "2018-04-05",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 105 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV01722_20180405.pdf#page=2",
+      "votos": {
+        "favor": 105,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2018-04-05",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 97 votos a favor, ninguno en contra y 6 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV01722_20180405.pdf#page=2",
+      "votos": {
+        "favor": 97,
+        "contra": 0,
+        "abstencion": 6
+      }
+    },
+    {
+      "fecha": "2018-05-03",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó la aclaración del texto por 63 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/01722_20180503.pdf#page=2",
+      "votos": {
+        "favor": 63,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2018-06-19",
+      "estado": "APROBADA LA INSISTENCIA",
+      "detalle": "El Pleno aprobó la insistencia en la autógrafa observada por 99 votos a favor, ninguno en contra y una abstención.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV01722_20180619.pdf#page=2",
+      "votos": {
+        "favor": 99,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2018-07-09",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30814",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30814-LEY.pdf"
+    }
+  ]
+}

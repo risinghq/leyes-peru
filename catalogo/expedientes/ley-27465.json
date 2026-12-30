@@ -1,0 +1,24 @@
+{
+  "proyecto": "01429/2000-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2000.nsf/ProyectosExpDigital/01429",
+  "seguimientos": [
+    {
+      "fecha": "2001-05-17",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el proyecto por 80 votos a favor, 2 en contra y 3 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/73c8241355261312052576c6005ea015/$FILE/AV01429170501.pdf#page=2",
+      "votos": {
+        "favor": 80,
+        "contra": 2,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2001-05-30",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27465",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/fd7dfcf346389dae05257a9900708763/$FILE/27465.pdf"
+    }
+  ]
+}

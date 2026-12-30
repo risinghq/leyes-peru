@@ -1,0 +1,87 @@
+{
+  "proyecto": "02891/2022-CR",
+  "acumulados": [
+    "00807/2021-CR",
+    "03310/2022-CR",
+    "06165/2023-CR",
+    "06199/2023-CR",
+    "06293/2023-CR",
+    "07026/2023-CR",
+    "07027/2023-CR",
+    "07055/2023-CR",
+    "07711/2023-CR",
+    "09719/2024-CR",
+    "10167/2024-CR",
+    "10475/2024-CR",
+    "10992/2024-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2025-07-08",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 32409 - LEY QUE MODIFICA LA LEY 28131, LEY DEL ARTISTA INTÉRPRETE Y EJECUTANTE, A FIN DE FORTALECER SUS DERECHOS"
+    },
+    {
+      "fecha": "2025-06-17",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 351 - LEY QUE MODIFICA LA LEY 28131, LEY DEL ARTISTA INTÉRPRETE Y EJECUTANTE, A FIN DE FORTALECER SUS DERECHOS"
+    },
+    {
+      "fecha": "2025-06-11",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 95 votos a favor, 0 en contra y 0 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE0OTA3/pdf",
+      "votos": {
+        "favor": 95,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2025-06-11",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRABAJO · 101 votos a favor, 0 en contra y 0 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzAyNjMw/pdf",
+      "votos": {
+        "favor": 101,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2025-06-11",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRABAJO - LEY QUE MODIFICA LA LEY 28131, LEY DEL ARTISTA INTÉRPRETE Y EJECUTANTE, A FIN DE FORTALECER SUS DERECHOS"
+    },
+    {
+      "fecha": "2025-06-10",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 10 DE JUNIO DE 2025, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DEFENSA DEL CONSUMIDOR RESPECTO DEL PROYECTO DE LEY 7055, LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE ECONOMÍA RESPECTO DEL PROYECTO DE LEY 7711, Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2025-05-21",
+      "estado": "CON DICTAMEN",
+      "detalle": "Cultura y Patrimonio Cultural · EN MAYORÍA - FÓRMULA SUSTITUTORIA - NUEVA LEY DEL ARTISTA (EN RELATORÍA 10/06/2025)"
+    },
+    {
+      "fecha": "2025-05-08",
+      "estado": "CON DICTAMEN",
+      "detalle": "Trabajo y Seguridad Social · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28131, LEY DEL ARTISTA INTÉRPRETE Y EJECUTANTE, A FIN DE FORTALECER SUS DERECHOS"
+    },
+    {
+      "fecha": "2025-03-10",
+      "estado": "EN COMISIÓN",
+      "detalle": "Cultura y Patrimonio Cultural · EL CONSEJO DIRECTIVO, EN SESIÓN DEL 10 DE MARZO DE 2025, ACORDÓ QUE EL PROYECTO DE LEY 2891 PASE A LA COMISIÓN DE CULTURA, COMO SEGUNDA COMISIÓN"
+    },
+    {
+      "fecha": "2022-08-26",
+      "estado": "EN COMISIÓN",
+      "detalle": "Trabajo y Seguridad Social"
+    },
+    {
+      "fecha": "2022-08-25",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE MODIFICA LA LEY 28131, LEY DEL ARTISTA INTÉRPRETE Y EJECUTANTE"
+    }
+  ]
+}

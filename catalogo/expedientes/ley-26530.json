@@ -1,0 +1,24 @@
+{
+  "proyecto": "00155/1995-PE",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/00155",
+  "seguimientos": [
+    {
+      "fecha": "1995-09-07",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 70 votos a favor, 23 en contra y 2 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/03da280eb3748f290525775a0071fe15/$FILE/AV0015519950907.pdf#page=1",
+      "votos": {
+        "favor": 70,
+        "contra": 23,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "1995-09-10",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 26530",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/d0202bbab92cd0e8052577460052890b/$FILE/26530.pdf"
+    }
+  ]
+}

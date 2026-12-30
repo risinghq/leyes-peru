@@ -1,0 +1,66 @@
+{
+  "proyecto": "10670/2024-CR",
+  "acumulados": [
+    "10009/2024-CR",
+    "10716/2024-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2025-08-06",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 32418 - LEY QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA, PARA ESTABLECER EL ORDEN DE SUCESIÓN EN EL CARGO DE RECTOR DE LAS UNIVERSIDADES"
+    },
+    {
+      "fecha": "2025-07-14",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 364 - LEY QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA, PARA ESTABLECER EL ORDEN DE SUCESIÓN EN EL CARGO DE RECTOR DE LAS UNIVERSIDADES"
+    },
+    {
+      "fecha": "2025-07-09",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (COMISIÓN PERMANENTE) · 18 votos a favor, 6 en contra y 2 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE4ODI4/pdf",
+      "votos": {
+        "favor": 18,
+        "contra": 6,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2025-06-05",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 48 votos a favor, 19 en contra y 10 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE4ODMy/pdf",
+      "votos": {
+        "favor": 48,
+        "contra": 19,
+        "abstencion": 10
+      }
+    },
+    {
+      "fecha": "2025-06-05",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE EDUCACIÓN (RECHAZADA)"
+    },
+    {
+      "fecha": "2025-05-15",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 15 DE MAYO DE 2025, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE EDUCACIÓN Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2025-05-15",
+      "estado": "CON DICTAMEN",
+      "detalle": "Educación, Juventud y Deporte · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA, PARA ESTABLECER EL ORDEN DE SUCESIÓN EN EL CARGO DE RECTOR DE LAS UNIVERSIDADES (EN RELATORÍA 15/5/2025)"
+    },
+    {
+      "fecha": "2025-04-01",
+      "estado": "EN COMISIÓN",
+      "detalle": "Educación, Juventud y Deporte"
+    },
+    {
+      "fecha": "2025-04-01",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE MODIFICA LA LEY Nº 30220 – LEY UNIVERSITARIA Y ESTABLECE EL MARCO DE SUCESION EN EL CARGO DE RECTOR DE LAS UNIVERSIDADES"
+    }
+  ]
+}

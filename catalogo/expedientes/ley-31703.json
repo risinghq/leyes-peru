@@ -1,0 +1,134 @@
+{
+  "proyecto": "02875/2022-CR",
+  "acumulados": [
+    "02307/2021-CR",
+    "02509/2021-CR",
+    "02536/2021-CR",
+    "02684/2021-CR",
+    "02720/2021-CR",
+    "02749/2022-CR",
+    "02756/2022-CR",
+    "03352/2022-CR",
+    "03771/2022-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2023-03-10",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 31703 - LEY QUE INCORPORA AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728, LEY DE PRODUCTIVIDAD Y COMPETITIVIDAD LABORAL, A LOS TRABAJADORES DEL SEGURO SOCIAL DE SALUD (ESSALUD) QUE SE ENCUENTRAN BAJO EL RÉGIMEN DEL CONTRATO ADMINISTRATIVO DE SERVICIOS (CAS) CON CONTRATO A PLAZO INDETERMINADO"
+    },
+    {
+      "fecha": "2023-03-09",
+      "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detalle": "LEY N° 31703"
+    },
+    {
+      "fecha": "2023-03-09",
+      "estado": "AUTÓGRAFA",
+      "detalle": "LEY QUE INCORPORA AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728, LEY DE PRODUCTIVIDAD Y COMPETITIVIDAD LABORAL, A LOS TRABAJADORES DEL SEGURO SOCIAL DE SALUD (ESSALUD) QUE SE ENCUENTRAN BAJO EL RÉGIMEN DEL CONTRATO ADMINISTRATIVO DE SERVICIOS (CAS) CON CONTRATO A PLAZO INDETERMINADO (INSISTENCIA)"
+    },
+    {
+      "fecha": "2023-03-03",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 111 votos a favor, 0 en contra y 1 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTAyMDY=/pdf",
+      "votos": {
+        "favor": 111,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2023-03-03",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "CON ACUERDO DE LA JUNTA DE PORTAVOCES SE INCLUYÓ EN LA AGENDA DEL PLENO"
+    },
+    {
+      "fecha": "2023-02-17",
+      "estado": "CON DICTAMEN",
+      "detalle": "Salud y Población · POR UNANIMIDAD - INSISTENCIA - INSISTENCIA (EN RELATORÍA 17/02/2023)"
+    },
+    {
+      "fecha": "2023-02-16",
+      "estado": "CON DICTAMEN",
+      "detalle": "Trabajo y Seguridad Social · POR UNANIMIDAD - INSISTENCIA - INSISTENCIA"
+    },
+    {
+      "fecha": "2023-02-03",
+      "estado": "CON DICTAMEN",
+      "detalle": "Presupuesto y Cuenta General de la República · POR UNANIMIDAD - INSISTENCIA - INSISTENCIA"
+    },
+    {
+      "fecha": "2023-01-19",
+      "estado": "EN COMISIÓN",
+      "detalle": "Presupuesto y Cuenta General de la República · Trabajo y Seguridad Social · Salud y Población"
+    },
+    {
+      "fecha": "2023-01-18",
+      "estado": "AUTÓGRAFA OBSERVADA",
+      "detalle": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTE DE LA REPÚBLICA"
+    },
+    {
+      "fecha": "2023-01-18",
+      "estado": "AUTÓGRAFA OBSERVADA",
+      "detalle": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTE DE LA REPÚBLICA"
+    },
+    {
+      "fecha": "2022-12-28",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 105 - LEY QUE INCORPORA AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728, LEY DE PRODUCTIVIDAD Y COMPETITIVIDAD LABORAL, A LOS TRABAJADORES DEL SEGURO SOCIAL DE SALUD (ESSALUD) QUE SE ENCUENTRAN BAJO EL RÉGIMEN DEL CONTRATO ADMINISTRATIVO DE SERVICIOS (CAS) CON CONTRATO A PLAZO INDETERMINADO"
+    },
+    {
+      "fecha": "2022-12-21",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 109 votos a favor, 0 en contra y 3 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzIzNjQ=/pdf",
+      "votos": {
+        "favor": 109,
+        "contra": 0,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2022-12-21",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 106 votos a favor, 0 en contra y 1 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzIzNDI=/pdf",
+      "votos": {
+        "favor": 106,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2022-12-21",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "SE ACUMULA EL PROYECTO DE LEY 3771 AL DICTAMEN DE LA COMISIÓN DE PRESUPUESTO RECAÍDO EN EL PROYECTO DE LEY 2307 Y OTROS"
+    },
+    {
+      "fecha": "2022-12-14",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 13 DE DICIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2022-11-16",
+      "estado": "CON DICTAMEN",
+      "detalle": "Presupuesto y Cuenta General de la República · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE INCORPORA AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728 \"LEY DE PRODUCTIVIDAD Y COMPETITIVIDAD LABORAL\" A LOS TRABAJADORES DE SEGURO SOCIAL DE SALUD (ESSALUD) QUE SE ENCUENTRAN BAJO EL RÉGIMEN DEL CONTRATO ADMINISTRATIVO DE SERVICIOS (CAS) CON CONTRATO A PLAZO INDETERMINADO"
+    },
+    {
+      "fecha": "2022-11-15",
+      "estado": "CON DICTAMEN",
+      "detalle": "Trabajo y Seguridad Social · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE PRECISA LOS REQUISITOS PARA INCORPORAR A LOS TRABAJADORES PROFESIONALES, NO PROFESIONALES, ASISTENCIALES Y ADMINISTRATIVOS DE ESSALUD, QUE SE ENCUENTRAN BAJO EL RÉGIMEN DE CONTRATACIÓN ADMINISTRATIVA DE SERVICIOS, AL RÉGIMEN DEL DECRETO LEGISLATIVO 728"
+    },
+    {
+      "fecha": "2022-08-24",
+      "estado": "EN COMISIÓN",
+      "detalle": "Presupuesto y Cuenta General de la República · Trabajo y Seguridad Social"
+    },
+    {
+      "fecha": "2022-08-23",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE PRORROGA LA VIGENCIA DE LA INCORPORACIÓN AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728 A LOS TRABAJADORES PROFESIONALES, NO PROFESIONALES, ASISTENCIALES Y ADMINISTRATIVOS DE ESSALUD QUE SE ENCUENTRAN BAJO EL RÉGIMEN DE CONTRATACIÓN ADMINISTRATIVA DE SERVICIOS"
+    }
+  ]
+}

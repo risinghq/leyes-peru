@@ -1,0 +1,51 @@
+{
+  "proyecto": "01311/2011-PE",
+  "acumulados": [
+    "02285/2012-CR",
+    "02365/2012-CR",
+    "02571/2013-CR",
+    "03689/2013-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01311",
+  "seguimientos": [
+    {
+      "fecha": "2013-10-31",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 50 votos a favor, ninguno en contra y 26 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/f365afe37f75414d05257c23005270cf/$FILE/AV0131131102013.pdf#page=2",
+      "votos": {
+        "favor": 50,
+        "contra": 0,
+        "abstencion": 26
+      }
+    },
+    {
+      "fecha": "2015-10-01",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el nuevo texto en primera votación por 76 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/d99575da99ebfbe305256f2e006d1cf0/3145833bba105142052581090061e43d/$FILE/AV0131120151001.pdf#page=2",
+      "votos": {
+        "favor": 76,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2015-10-01",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 75 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/d99575da99ebfbe305256f2e006d1cf0/3a64810f3a26bfa60525810900622f69/$FILE/ESV0131120151001.pdf#page=2",
+      "votos": {
+        "favor": 75,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2015-10-29",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30353",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/FeErratas/FE3035320151111.PDF"
+    }
+  ]
+}

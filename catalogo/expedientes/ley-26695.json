@@ -1,0 +1,23 @@
+{
+  "proyecto": "02259/1996-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/02259",
+  "seguimientos": [
+    {
+      "fecha": "1996-11-28",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el proyecto por 63 votos a favor y 28 en contra, según la rectificación del resultado. El Diario de los Debates no imprime las abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/F300A92D2744F98B052578160059BD2F/$FILE/PLO-1996-21A.pdf#page=32",
+      "votos": {
+        "favor": 63,
+        "contra": 28
+      }
+    },
+    {
+      "fecha": "1996-12-03",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 26695",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/6d12e0dd57d1137d052577850076a6f5/$FILE/L26695.pdf"
+    }
+  ]
+}

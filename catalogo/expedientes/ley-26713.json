@@ -1,0 +1,23 @@
+{
+  "proyecto": "02024/1996-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/BD62E01051FAE513052577750052CE38?OpenDocument",
+  "seguimientos": [
+    {
+      "fecha": "1996-12-12",
+      "estado": "APROBADO EN EL PLENO",
+      "detalle": "El Pleno aprobó el texto sustitutorio que modifica los artículos 384 y 425 del Código Penal; rectificada la votación, ratificó el resultado por 64 votos a favor y 11 en contra.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/40377076880157ca052580fe00563872/$FILE/PLO-1996-23A.pdf#page=12",
+      "votos": {
+        "favor": 64,
+        "contra": 11
+      }
+    },
+    {
+      "fecha": "1996-12-27",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 26713",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/66bb79e1593b3975052577750053f30c/$FILE/L26713.pdf"
+    }
+  ]
+}

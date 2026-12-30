@@ -1,0 +1,28 @@
+{
+  "proyecto": "01691/2001-CR",
+  "acumulados": [
+    "01801/2001-CR",
+    "01865/2001-CR",
+    "02010/2001-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/01691",
+  "seguimientos": [
+    {
+      "fecha": "2002-03-26",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el proyecto por 65 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/0d0a9dbf5e1950f9052575a1006fae10/$FILE/AV01691260302.pdf#page=2",
+      "votos": {
+        "favor": 65,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2002-04-20",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27703",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/036badb13041262c052574ab006bf2af/$FILE/L%2027703.pdf"
+    }
+  ]
+}

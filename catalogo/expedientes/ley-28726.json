@@ -1,0 +1,66 @@
+{
+  "proyecto": "04757/2002-MP",
+  "acumulados": [
+    "05650/2002-CR",
+    "05892/2002-CR",
+    "07817/2003-CR",
+    "08135/2003-CR",
+    "08176/2003-CR",
+    "08488/2003-CR",
+    "08544/2003-CR",
+    "10737/2003-PE",
+    "11094/2004-CR",
+    "11217/2004-CR",
+    "11626/2004-CR",
+    "11957/2004-CR",
+    "12028/2004-GL",
+    "12036/2004-CR",
+    "12076/2004-CR",
+    "12100/2004-CR",
+    "12141/2004-CR",
+    "12298/2004-CR",
+    "12450/2004-CR",
+    "12594/2004-CR",
+    "13078/2004-CR",
+    "13395/2004-CR",
+    "13455/2005-CR",
+    "13478/2005-CR",
+    "13514/2005-CR",
+    "13535/2005-CR",
+    "13541/2005-CR",
+    "13542/2005-CR",
+    "13545/2005-CR",
+    "13625/2005-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/53157B8AC6DCCF3705257448005F0E44?OpenDocument",
+  "seguimientos": [
+    {
+      "fecha": "2005-10-06",
+      "estado": "APROBADO EN EL PLENO",
+      "detalle": "El Pleno aprobó el proyecto por 78 votos a favor, uno en contra y 10 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/e9d0e71a0a40232205257448005d872f/$FILE/AV04757061005.pdf#page=2",
+      "votos": {
+        "favor": 78,
+        "contra": 1,
+        "abstencion": 10
+      }
+    },
+    {
+      "fecha": "2006-05-04",
+      "estado": "APROBADA LA INSISTENCIA",
+      "detalle": "El Pleno aprobó la insistencia por 68 votos a favor, 2 en contra y 9 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/12e6232f67d115df05257448005dcf06/$FILE/AV04757040506.pdf#page=2",
+      "votos": {
+        "favor": 68,
+        "contra": 2,
+        "abstencion": 9
+      }
+    },
+    {
+      "fecha": "2006-05-09",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28726",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/2267d5d970a0e3f605257a38005a87b0/$FILE/28726.pdf"
+    }
+  ]
+}

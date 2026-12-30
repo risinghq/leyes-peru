@@ -6,7 +6,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from leyes import expedientes
-from leyes.corpus import ROOT, a_json
+from leyes.corpus import guardar_registros
 
 
 def main():
@@ -15,15 +15,13 @@ def main():
     directorio = analizador.parse_args().directorio
 
     leidos = {ruta.stem: json.loads(ruta.read_text(encoding="utf-8")) for ruta in sorted(directorio.glob("ley-*.json"))}
-    anteriores = expedientes.catalogo()
-    unidos = dict(sorted((anteriores | leidos).items()))
+    unidos = expedientes.catalogo() | leidos
     try:
         expedientes.revisar(unidos)
     except (KeyError, ValueError) as error:
         sys.exit(f"Error: {error}")
 
-    (ROOT / expedientes.ARCHIVO).write_text(a_json(unidos), encoding="utf-8")
-    cambiados = sum(anteriores.get(ley) != registro for ley, registro in leidos.items())
+    cambiados = guardar_registros(expedientes.DIRECTORIO, leidos)
     print(f"Leyes vinculadas: {len(unidos)}. Cambios: {cambiados}.", file=sys.stderr)
 
 

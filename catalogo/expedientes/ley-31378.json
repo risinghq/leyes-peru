@@ -1,0 +1,68 @@
+{
+  "proyecto": "00495/2021-CR",
+  "acumulados": [],
+  "seguimientos": [
+    {
+      "fecha": "2021-12-23",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 31378 - LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, PARA INCORPORAR EN SUS ALCANCES A LOS PROFESORES DE LAS INSTITUCIONES EDUCATIVAS PÚBLICAS DE EDUCACIÓN BÁSICA Y TÉCNICO-PRODUCTIVA ADMINISTRADAS POR EL MINISTERIO DE DEFENSA Y EL MINISTERIO DEL INTERIOR"
+    },
+    {
+      "fecha": "2021-12-22",
+      "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detalle": "LEY N° 31378"
+    },
+    {
+      "fecha": "2021-12-21",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 41 - LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, PARA INCORPORAR EN SUS ALCANCES A LOS PROFESORES DE LAS INSTITUCIONES EDUCATIVAS PÚBLICAS DE EDUCACIÓN BÁSICA Y TÉCNICO-PRODUCTIVA ADMINISTRADAS POR EL MINISTERIO DE DEFENSA Y EL MINISTERIO DEL INTERIOR"
+    },
+    {
+      "fecha": "2021-12-17",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 100 votos a favor, 3 en contra y 2 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTYyOQ==/pdf",
+      "votos": {
+        "favor": 100,
+        "contra": 3,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2021-12-17",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 104 votos a favor, 5 en contra y 2 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTYyOA==/pdf",
+      "votos": {
+        "favor": 104,
+        "contra": 5,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2021-12-09",
+      "estado": "CON DICTAMEN",
+      "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · EN MAYORÍA - INHIBICIÓN - INHIBICIÓN DE DICTAMEN DE LA COMISIÓN DE DEFENSA NACIONAL, ORDEN INTERNO, DESARROLLO ALTERNATIVO Y LUCHA CONTRA LAS DROGAS"
+    },
+    {
+      "fecha": "2021-11-25",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES - LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DE DEFENSA NACIONAL"
+    },
+    {
+      "fecha": "2021-11-23",
+      "estado": "CON DICTAMEN",
+      "detalle": "Educación, Juventud y Deporte · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, PARA INCORPORAR EN SUS ALCANCES A LOS PROFESORES DE LAS INSTITUCIONES EDUCATIVAS PÚBLICAS DE EDUCACIÓN BÁSICA Y TÉCNICO-PRODUCTIVA ADMINISTRADAS POR EL MINISTERIO DE DEFENSA Y EL MINISTERIO DEL INTERIOR"
+    },
+    {
+      "fecha": "2021-10-21",
+      "estado": "EN COMISIÓN",
+      "detalle": "Educación, Juventud y Deporte · Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "fecha": "2021-10-19",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE INCORPORA A LOS PROFESORES DE LAS INSTITUCIONES DE EDUCACIÓN BÁSICA REGULAR ADMINISTRADOS POR EL SECTOR DEFENSA E INTERIOR A LOS ALCANCES DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL"
+    }
+  ]
+}

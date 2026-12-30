@@ -1,0 +1,14 @@
+{
+  "title": "Texto Único Ordenado de la Ley Marco de Licencia de Funcionamiento",
+  "instrument": "Decreto Supremo N.° 163-2020-PCM",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=30",
+    "format": "application/pdf",
+    "cover_date": "2024-09-20",
+    "text_cutoff_date": "2024-09-20",
+    "pdf_sha256": "54c9053873c4aef2c361d032c50e40a0ca5ad835de6f613e364be9775eaaac2f"
+  },
+  "sha256": "b30d260bab101c5b4fe79088f7310dfd8cedde3d99ab225cdb21d6ff245ab8a3",
+  "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 9. Retains amendment notes."
+}

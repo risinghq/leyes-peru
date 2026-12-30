@@ -1,0 +1,69 @@
+{
+  "proyecto": "08189/2023-JNE",
+  "acumulados": [],
+  "seguimientos": [
+    {
+      "fecha": "2025-05-27",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 32354 - LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, PARA PRECISAR DISPOSICIONES SOBRE LA VERIFICACIÓN DE FIRMAS A CARGO DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL (RENIEC)"
+    },
+    {
+      "fecha": "2025-05-07",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 279 - LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, PARA PRECISAR DISPOSICIONES SOBRE LA VERIFICACIÓN DE FIRMAS A CARGO DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL (RENIEC)"
+    },
+    {
+      "fecha": "2025-04-30",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 89 votos a favor, 3 en contra y 4 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIyNjM3/pdf",
+      "votos": {
+        "favor": 89,
+        "contra": 3,
+        "abstencion": 4
+      }
+    },
+    {
+      "fecha": "2025-03-13",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (NO ALCANZÓ EL NÚMERO DE VOTOS)",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIyNjQw/pdf"
+    },
+    {
+      "fecha": "2025-03-13",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 73 votos a favor, 9 en contra y 0 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjcwMDEz/pdf",
+      "votos": {
+        "favor": 73,
+        "contra": 9,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2025-03-04",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 4 DE MARZO DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2024-10-29",
+      "estado": "ORDEN DEL DÍA",
+      "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 29 DE OCTUBRE DE 2024, TOMÓ CONOCIMIENTO DEL DICTAMEN Y ACORDÓ QUE PASE AL ORDEN DEL DÍA"
+    },
+    {
+      "fecha": "2024-10-17",
+      "estado": "CON DICTAMEN",
+      "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, PARA PRECISAR DISPOSICIONES SOBRE LA VERIFICACIÓN DE FIRMAS A CARGO DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL (RENIEC) (EN RELATORÍA 17/10/2024)"
+    },
+    {
+      "fecha": "2024-06-17",
+      "estado": "EN COMISIÓN",
+      "detalle": "Constitución y Reglamento"
+    },
+    {
+      "fecha": "2024-06-14",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE MODIFICA LOS ARTÍCULOS 7 Y 8 E INCORPORA EL ARTÍCULO 8-A DE LA LEY N.° 28094, LEY DE ORGANIZACIONES POLÍTICAS"
+    }
+  ]
+}

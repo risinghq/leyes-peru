@@ -1,0 +1,51 @@
+{
+  "proyecto": "02817/2001-PE",
+  "acumulados": [
+    "01849/2001-CR",
+    "01986/2001-CR",
+    "11248/2004-CR",
+    "11507/2004-CR",
+    "12538/2004-CR",
+    "12795/2004-CR",
+    "12920/2004-CR",
+    "13492/2005-CR",
+    "13575/2005-CR",
+    "13815/2005-CR",
+    "13841/2005-CR",
+    "13932/2005-CR",
+    "13961/2005-CR",
+    "13971/2005-CR",
+    "14771/2005-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/02817",
+  "seguimientos": [
+    {
+      "fecha": "2005-11-10",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el título II (artículos 2 y 39) del texto, tras rectificar la votación, por 67 votos a favor, 3 en contra y 14 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/28c30a1fdc203e73052584ee006a5855/$FILE/AVR0281720051110.pdf#page=2",
+      "votos": {
+        "favor": 67,
+        "contra": 3,
+        "abstencion": 14
+      }
+    },
+    {
+      "fecha": "2006-07-06",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 53 votos a favor, 3 en contra y 14 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/8366144d82a0356e0525742e00665a73/$FILE/AV02817060706.pdf#page=2",
+      "votos": {
+        "favor": 53,
+        "contra": 3,
+        "abstencion": 14
+      }
+    },
+    {
+      "fecha": "2006-08-03",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28859",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/3d1b68a4a6d9068105257a3a006ecd4b/$FILE/28859.pdf"
+    }
+  ]
+}

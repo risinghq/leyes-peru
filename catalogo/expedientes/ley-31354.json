@@ -1,0 +1,91 @@
+{
+  "proyecto": "00136/2021-CR",
+  "acumulados": [
+    "00113/2021-CR",
+    "00128/2021-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2021-10-01",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 31354 - LEY QUE INCORPORA DISPOSICIÓN TRANSITORIA A LA LEY ORGÁNICA DE ELECCIONES"
+    },
+    {
+      "fecha": "2021-10-01",
+      "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detalle": "LEY N° 31354"
+    },
+    {
+      "fecha": "2021-09-30",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 6 - LEY QUE INCORPORA DISPOSICIÓN TRANSITORIA A LA LEY ORGÁNICA DE ELECCIONES"
+    },
+    {
+      "fecha": "2021-09-29",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 93 votos a favor, 15 en contra y 5 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTQ1MDY=/pdf",
+      "votos": {
+        "favor": 93,
+        "contra": 15,
+        "abstencion": 5
+      }
+    },
+    {
+      "fecha": "2021-09-16",
+      "estado": "RECHAZADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN"
+    },
+    {
+      "fecha": "2021-09-16",
+      "estado": "EN RECONSIDERACIÓN",
+      "detalle": "CONGRESISTA GUERRA GARCÍA"
+    },
+    {
+      "fecha": "2021-09-16",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - PRIMERA VOTACIÓN (DICTAMEN EN MINORÍA) · 68 votos a favor, 33 en contra y 14 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTQ1NTk=/pdf",
+      "votos": {
+        "favor": 68,
+        "contra": 33,
+        "abstencion": 14
+      }
+    },
+    {
+      "fecha": "2021-09-16",
+      "estado": "RECHAZADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - PRIMERA VOTACIÓN (DICTAMEN EN MAYORÍA)"
+    },
+    {
+      "fecha": "2021-09-16",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN"
+    },
+    {
+      "fecha": "2021-09-16",
+      "estado": "RECHAZADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA"
+    },
+    {
+      "fecha": "2021-09-16",
+      "estado": "CON DICTAMEN",
+      "detalle": "Constitución y Reglamento · EN MINORÍA - FÓRMULA SUSTITUTORIA - (EN RELATORÍA 16/09/21)"
+    },
+    {
+      "fecha": "2021-09-16",
+      "estado": "CON DICTAMEN",
+      "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE ESTABLECE REGLAS ELECTORALES APLICABLES EN LAS ELECCIONES REGIONALES Y MUNICIPALES DEL AÑO 2022 (EN RELATORÍA 16/09/21)"
+    },
+    {
+      "fecha": "2021-09-08",
+      "estado": "EN COMISIÓN",
+      "detalle": "Constitución y Reglamento"
+    },
+    {
+      "fecha": "2021-09-06",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE INCORPORA LA UNDÉCIMA DISPOSICIÓN TRANSITORIA DE LA LEY 26859, LEY ORGÁNICA DE ELECCIONES"
+    }
+  ]
+}

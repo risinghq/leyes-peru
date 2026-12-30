@@ -1,0 +1,81 @@
+{
+  "proyecto": "02100/2001-CR",
+  "acumulados": [
+    "02942/2001-CR",
+    "03239/2001-CR",
+    "03299/2001-CR",
+    "03382/2001-CR",
+    "03404/2001-CR",
+    "03569/2002-CR",
+    "03759/2002-CR",
+    "03835/2002-CR",
+    "03960/2002-CR",
+    "04882/2002-CR",
+    "05045/2002-CR",
+    "05221/2002-CR",
+    "05380/2002-CR",
+    "05381/2002-CR",
+    "05472/2002-CR",
+    "07481/2002-CR",
+    "07919/2003-CR",
+    "08062/2003-CR",
+    "08776/2003-CR",
+    "10015/2003-CR",
+    "12587/2004-CR",
+    "13088/2004-CR",
+    "13304/2004-CR",
+    "13332/2004-CR",
+    "13334/2004-CR",
+    "13344/2004-CR",
+    "13345/2004-CR",
+    "13349/2004-CR",
+    "13382/2004-CR",
+    "13407/2004-CR",
+    "13426/2005-CR",
+    "13457/2005-CR",
+    "13459/2005-CR",
+    "13469/2005-CR",
+    "13659/2005-CR",
+    "13674/2005-GR",
+    "13683/2005-CR",
+    "13702/2005-CR",
+    "13706/2005-CR",
+    "13718/2005-CR",
+    "13784/2005-CR",
+    "13813/2005-CR",
+    "14451/2005-CR",
+    "14466/2005-CR",
+    "14611/2005-GL"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/ED5C178334BB0967052574360078EC28?OpenDocument",
+  "seguimientos": [
+    {
+      "fecha": "2006-06-15",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto sustitutorio por 58 votos a favor, 7 en contra y 10 abstenciones; la hoja deja constancia manuscrita de 5 votos orales a favor.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/3173029efdac7a3405257439006d972b/$FILE/AV03299150606.pdf#page=2",
+      "votos": {
+        "favor": 58,
+        "contra": 7,
+        "abstencion": 10
+      }
+    },
+    {
+      "fecha": "2006-07-13",
+      "estado": "APROBADA LA INSISTENCIA",
+      "detalle": "El Pleno aprobó la insistencia por 63 votos a favor, 6 en contra y 10 abstenciones; la hoja deja constancia manuscrita de 8 votos orales a favor.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/1d71b912899af5be052574390073288b/$FILE/AV03299130706.pdf#page=2",
+      "votos": {
+        "favor": 63,
+        "contra": 6,
+        "abstencion": 10
+      }
+    },
+    {
+      "fecha": "2006-07-24",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28839",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/27054a81cfebe9fc05257a3a006b1898/$FILE/28839.pdf"
+    }
+  ]
+}

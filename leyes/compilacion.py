@@ -24,7 +24,7 @@ def instrumento(clave):
 
 
 def actos():
-    return leer_json("catalogo/actos.json")
+    return registros("catalogo/actos")
 
 
 def procedencia(clave, norma, evidencia):

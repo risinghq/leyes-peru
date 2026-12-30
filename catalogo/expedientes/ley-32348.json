@@ -1,0 +1,157 @@
+{
+  "proyecto": "07011/2023-CR",
+  "acumulados": [
+    "06093/2023-GL",
+    "06257/2023-CR",
+    "06305/2023-CR",
+    "06549/2023-CR",
+    "07873/2023-PE",
+    "08553/2024-CR",
+    "08828/2024-CR",
+    "08961/2024-CR",
+    "09425/2024-CR",
+    "10109/2024-CR",
+    "10305/2024-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2025-05-23",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 32348 - LEY QUE CREA EL SISTEMA NACIONAL DE JUSTICIA ESPECIALIZADO EN FLAGRANCIA DELICTIVA E IMPLEMENTA LAS UNIDADES DE FLAGRANCIA DELICTIVA A NIVEL NACIONAL"
+    },
+    {
+      "fecha": "2025-04-30",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 271 - LEY QUE CREA EL SISTEMA NACIONAL DE JUSTICIA ESPECIALIZADO EN FLAGRANCIA DELICTIVA E IMPLEMENTA LAS UNIDADES DE FLAGRANCIA DELICTIVA A NIVEL NACIONAL"
+    },
+    {
+      "fecha": "2025-04-16",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 77 votos a favor, 0 en contra y 7 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE1MTI2/pdf",
+      "votos": {
+        "favor": 77,
+        "contra": 0,
+        "abstencion": 7
+      }
+    },
+    {
+      "fecha": "2025-04-16",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 83 votos a favor, 0 en contra y 7 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg1ODMx/pdf",
+      "votos": {
+        "favor": 83,
+        "contra": 0,
+        "abstencion": 7
+      }
+    },
+    {
+      "fecha": "2025-04-15",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE CREA EL SISTEMA NACIONAL DE JUSTICIA ESPECIALIZADO EN FLAGRANCIA DELICTIVA E IMPLEMENTA LAS UNIDADES DE FLAGRANCIA DELICTIVA A NIVEL NACIONAL"
+    },
+    {
+      "fecha": "2025-04-10",
+      "estado": "EN CUARTO INTERMEDIO",
+      "detalle": "SE INICIÓ EL DEBATE Y PASÓ A UN CUARTO INTERMEDIO"
+    },
+    {
+      "fecha": "2025-04-09",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE CREA EL SISTEMA NACIONAL DE JUSTICIA ESPECIALIZADO EN FLAGRANCIA DELICTIVA E IMPLEMENTA LAS UNIDADES DE FLAGRANCIA DELICTIVA A NIVEL NACIONAL"
+    },
+    {
+      "fecha": "2025-04-07",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE ABRIL DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2025-04-07",
+      "estado": "ORDEN DEL DÍA",
+      "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 7 DE ABRIL DE 2025, TOMO CONOCIMIENTO DE LOS DICTÁMENES Y LOS INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "fecha": "2025-03-18",
+      "estado": "CON DICTAMEN",
+      "detalle": "Justicia y Derechos Humanos · EN MAYORÍA - NUEVO TEXTO - LEY QUE CREA EL SISTEMA NACIONAL DE JUSTICIA ESPECIALIZADO EN FLAGRANCIA DELICTIVA E IMPLEMENTA LAS UNIDADES DE FLAGRANCIA DELICTIVA A NIVEL NACIONAL (EN RELATORÍA 18/3/2025)"
+    },
+    {
+      "fecha": "2024-05-28",
+      "estado": "EN COMISIÓN",
+      "detalle": "Justicia y Derechos Humanos"
+    },
+    {
+      "fecha": "2024-05-28",
+      "estado": "AUTÓGRAFA OBSERVADA",
+      "detalle": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+    },
+    {
+      "fecha": "2024-05-07",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 182 - LEY QUE FORTALECE EL SISTEMA DE JUSTICIA EN CASOS DE FLAGRANCIA DELICTIVA"
+    },
+    {
+      "fecha": "2024-05-02",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 82 votos a favor, 1 en contra y 1 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM5NDQ5/pdf",
+      "votos": {
+        "favor": 82,
+        "contra": 1,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2024-05-02",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 83 votos a favor, 0 en contra y 2 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM5NDQ3/pdf",
+      "votos": {
+        "favor": 83,
+        "contra": 0,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2024-05-02",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE FORTALECE EL SISTEMA DE JUSTICIA EN CASOS DE FLAGRANCIA DELICTIVA (16:11 HORAS)"
+    },
+    {
+      "fecha": "2024-05-02",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 6549 AL TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA RECAÍDO EN EL PROYECTO DE LEY 7011"
+    },
+    {
+      "fecha": "2024-05-02",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE FORTALECE EL SISTEMA DE JUSTICIA EN CASOS DE FLAGRANCIA DELICTIVA"
+    },
+    {
+      "fecha": "2024-04-18",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA"
+    },
+    {
+      "fecha": "2024-03-07",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 7 DE MARZO DE 2024, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE JUSTICIA Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2024-02-09",
+      "estado": "EN COMISIÓN",
+      "detalle": "Justicia y Derechos Humanos"
+    },
+    {
+      "fecha": "2024-02-08",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE FORTALECE EL SISTEMA DE JUSTICIA EN CASOS DE FLAGRANCIA DELICTIVA"
+    },
+    {
+      "fecha": "2023-12-06",
+      "estado": "EN COMISIÓN",
+      "detalle": "Justicia y Derechos Humanos · ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA (APROBADA)"
+    }
+  ]
+}

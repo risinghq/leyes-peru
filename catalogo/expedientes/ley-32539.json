@@ -1,0 +1,107 @@
+{
+  "proyecto": "13209/2025-PE",
+  "acumulados": [
+    "08629/2024-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2025-12-31",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 32539 - LEY QUE MODIFICA LA LEY 30309, LEY QUE PROMUEVE LA INVESTIGACIÓN CIENTÍFICA, DESARROLLO TECNOLÓGICO E INNOVACIÓN TECNOLÓGICA"
+    },
+    {
+      "fecha": "2025-12-29",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 129 - LEY QUE MODIFICA LA LEY 30309, LEY QUE PROMUEVE LA INVESTIGACIÓN CIENTÍFICA, DESARROLLO TECNOLÓGICO E INNOVACIÓN TECNOLÓGICA"
+    },
+    {
+      "fecha": "2025-12-29",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzYyNTMz/pdf"
+    },
+    {
+      "fecha": "2025-12-29",
+      "estado": "EN RECONSIDERACIÓN",
+      "detalle": "LOS CONGRESISTAS VERGARA MENDOZA Y SÁNCHEZ PALOMINO PRESENTAN RECONSIDERACIÓN A LA VOTACIÓN DE LA DISPOSICIÓN COMPLEMENTARIA DEROGATORIA"
+    },
+    {
+      "fecha": "2025-12-29",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN TEXTO SUSTITUTORIO - DISPOSICIÓN COMPLEMENTARIA DEROGATORIA (APROBADA) · 10 votos a favor, 8 en contra y 4 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzYyNTI5/pdf",
+      "votos": {
+        "favor": 10,
+        "contra": 8,
+        "abstencion": 4
+      }
+    },
+    {
+      "fecha": "2025-12-29",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN TEXTO SUSTITUTORIO CON EXCPECIÓN DE LA DISPOSICIÓN COMPLEMENTARIA DEROGATORIA (APROBADO) · 22 votos a favor, 0 en contra y 0 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzYyNTI2/pdf",
+      "votos": {
+        "favor": 22,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2025-12-29",
+      "estado": "EN DEBATE DE LA COMISIÓN PERMANENTE",
+      "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE SE VOTE POR SEPARADO LA DISPOSICIÓN COMPLEMENTARIA DEROGATORIA (APROBADA)"
+    },
+    {
+      "fecha": "2025-12-17",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 17 votos a favor, 0 en contra y 1 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzYxMjI1/pdf",
+      "votos": {
+        "favor": 17,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2025-12-17",
+      "estado": "EN AGENDA DE LA COMISIÓN PERMANENTE",
+      "detalle": "NUEVO TEXTO SUSTITUTORIO 3 DE LA COMISIÓN DE ECONOMÍA"
+    },
+    {
+      "fecha": "2025-12-17",
+      "estado": "EN DEBATE - COMISIÓN PERMANENTE",
+      "detalle": "NUEVO TEXTO SUSTITUTORIO DE LA COMISIÓN DE ECONOMÍA"
+    },
+    {
+      "fecha": "2025-12-17",
+      "estado": "EN AGENDA DE LA COMISIÓN PERMANENTE",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE ECONOMÍA"
+    },
+    {
+      "fecha": "2025-12-17",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 17 DE DICIEMBRE DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2025-11-28",
+      "estado": "CON DICTAMEN",
+      "detalle": "Ciencia, Innovación y Tecnología · POR UNANIMIDAD - INHIBICIÓN - PROYECTO DE LEY QUE MODIFICA LA LEY 30309, LEY QUE PROMUEVE LA INVESTIGACIÓN CIENTÍFICA, DESARROLLO TECNOLÓGICO E INNOVACIÓN TECNOLÓGICA (DERIVADO A RELATORÍA 28/11/2025)"
+    },
+    {
+      "fecha": "2025-11-28",
+      "estado": "CON DICTAMEN",
+      "detalle": "Economía, Banca, Finanzas e Inteligencia Financiera · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 30309, LEY QUE PROMUEVE LA INVESTIGACIÓN CIENTÍFICA, DESARROLLO TECNOLÓGICO E INNOVACIÓN TECNOLÓGICA"
+    },
+    {
+      "fecha": "2025-11-18",
+      "estado": "EN COMISIÓN",
+      "detalle": "Economía, Banca, Finanzas e Inteligencia Financiera · Ciencia, Innovación y Tecnología · PROYECTO DE LEY QUE MODIFICA LA LEY 30309, LEY QUE PROMUEVE LA INVESTIGACIÓN CIENTÍFICA, DESARROLLO TECNOLÓGICO E INNOVACIÓN TECNOLÓGICA"
+    },
+    {
+      "fecha": "2025-11-17",
+      "estado": "PRESENTADO",
+      "detalle": "PROYECTO DE LEY QUE MODIFICA LA LEY 30309, LEY QUE PROMUEVE LA INVESTIGACIÓN CIENTÍFICA, DESARROLLO TECNOLÓGICO E INNOVACIÓN TECNOLÓGICA"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "proyecto": "03069/1997-CR",
+  "acumulados": [
+    "04367/1998-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03069",
+  "seguimientos": [
+    {
+      "fecha": "1999-04-08",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el proyecto por 64 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/d670c989715e9c8505257de30003c6ee/$FILE/AV03039080499.pdf#page=2",
+      "votos": {
+        "favor": 64,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "1999-06-05",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27101",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/03ec3d291c08130005257de300041efc/$FILE/L27101.pdf"
+    }
+  ]
+}

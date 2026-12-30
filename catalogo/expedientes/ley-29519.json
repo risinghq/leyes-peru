@@ -1,0 +1,35 @@
+{
+  "proyecto": "02060/2007-JNE",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/FFB8E61197C8102C052573D2005955D2?OpenDocument",
+  "seguimientos": [
+    {
+      "fecha": "2010-04-08",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó por 44 votos a favor, 14 en contra y ninguna abstención; la hoja contiene una nota manuscrita de constancias de votos.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/1a277540ec50b10e052577060051a83a/$FILE/AV0206008042010.pdf#page=2",
+      "votos": {
+        "favor": 44,
+        "contra": 14,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2010-04-08",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "Se exoneró de segunda votación por 43 votos a favor, 14 en contra y ninguna abstención; la hoja contiene una nota manuscrita de constancias de votos.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/42976b181ad402e2052577060051ccbf/$FILE/AV0206008042010..pdf#page=2",
+      "votos": {
+        "favor": 43,
+        "contra": 14,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2010-04-16",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29519",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/40cb8d9f7b1667830525770c0072f2d5/$FILE/29519.pdf"
+    }
+  ]
+}

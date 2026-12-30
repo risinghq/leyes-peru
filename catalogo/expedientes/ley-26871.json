@@ -1,0 +1,24 @@
+{
+  "proyecto": "02850/1997-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/02850",
+  "seguimientos": [
+    {
+      "fecha": "1997-10-23",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el proyecto que modifica el artículo 640 del Código Procesal Civil. La votación rectificada fue de 57 votos a favor, 3 en contra y 7 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE90525653F004D8727/$FILE/PLO-1997-21A.pdf#page=18",
+      "votos": {
+        "favor": 57,
+        "contra": 3,
+        "abstencion": 7
+      }
+    },
+    {
+      "fecha": "1997-11-12",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 26871",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/8b9f7e7b1f7f33c705257ad20075c20c/$FILE/26871.pdf"
+    }
+  ]
+}

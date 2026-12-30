@@ -1,0 +1,37 @@
+{
+  "proyecto": "01332/2006-CR",
+  "acumulados": [
+    "02225/2007-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/BA0F2C4F68AF13B0052572E6005A4132?OpenDocument",
+  "seguimientos": [
+    {
+      "fecha": "2008-12-04",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el proyecto en primera votación por 76 votos a favor, ninguno en contra y una abstención; la hoja deja constancia manuscrita de otros votos a favor.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/5924e364e860d41f0525755b00635b9a/$FILE/AV01332041208.pdf#page=2",
+      "votos": {
+        "favor": 76,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2008-12-04",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno aprobó la exoneración de segunda votación por 68 votos a favor, ninguno en contra y una abstención; la hoja deja constancia manuscrita de otros votos a favor.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/7b1f1cf39320e7550525755b0063815b/$FILE/AVSV01332041208.pdf#page=2",
+      "votos": {
+        "favor": 68,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2008-12-31",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29307",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/be4c0795957142dd05257a16007372f9/$FILE/29307.pdf"
+    }
+  ]
+}

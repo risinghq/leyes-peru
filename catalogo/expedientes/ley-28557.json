@@ -1,0 +1,38 @@
+{
+  "proyecto": "04480/2002-CR",
+  "acumulados": [
+    "07067/2002-CR",
+    "11023/2003-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/04480",
+  "seguimientos": [
+    {
+      "fecha": "2005-05-25",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 67 votos a favor, ninguno en contra y 7 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/660955f4caa977580525746e005ac0ff/$FILE/AV04480250505.pdf#page=2",
+      "votos": {
+        "favor": 67,
+        "contra": 0,
+        "abstencion": 7
+      }
+    },
+    {
+      "fecha": "2005-06-02",
+      "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en segunda votación por 67 votos a favor, ninguno en contra y una abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/f48aa4abc8b44a430525746e005ada15/$FILE/AV04480020605.pdf#page=2",
+      "votos": {
+        "favor": 67,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2005-06-28",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28557",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/354bf55581a25cd00525746e005b1848/$FILE/28557.pdf"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "proyecto": "12770/2004-CR",
+  "acumulados": [
+    "00920/2001-CR",
+    "09658/2003-CR",
+    "09815/2003-CR",
+    "12771/2004-CR",
+    "12772/2004-CR",
+    "12773/2004-CR",
+    "13033/2004-CR",
+    "13043/2004-CR",
+    "13064/2004-CR",
+    "13134/2004-CR",
+    "13137/2004-CR",
+    "13167/2004-CR",
+    "13246/2004-CR",
+    "13248/2004-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/12770",
+  "seguimientos": [
+    {
+      "fecha": "2005-06-22",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 68 votos a favor, uno en contra y 15 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/2ebca126e4853605052574780059fd0f/$FILE/AV12770220605.pdf#page=2",
+      "votos": {
+        "favor": 68,
+        "contra": 1,
+        "abstencion": 15
+      }
+    },
+    {
+      "fecha": "2005-06-23",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración.",
+      "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/0B9EE7F7B8EF409C05256FE4007905AB"
+    },
+    {
+      "fecha": "2005-07-20",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28581",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/3f1ef4805458c28505257478005a1f23/$FILE/28581.pdf"
+    }
+  ]
+}

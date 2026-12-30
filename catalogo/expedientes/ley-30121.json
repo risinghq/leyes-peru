@@ -1,0 +1,35 @@
+{
+  "proyecto": "02421/2012-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/02421",
+  "seguimientos": [
+    {
+      "fecha": "2013-10-31",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 91 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/7e6645d068b535aa05257c210053af52/$FILE/AV0242131102013.pdf#page=2",
+      "votos": {
+        "favor": 91,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2013-10-31",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 59 votos a favor, 30 en contra y 2 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/fd4129e43803a85e05257c210053e214/$FILE/ESV0242131102013.pdf#page=2",
+      "votos": {
+        "favor": 59,
+        "contra": 30,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2013-12-05",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30121",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/d99575da99ebfbe305256f2e006d1cf0/0bfbb5e4815ea4b005257c3800496b34/$FILE/30121.pdf"
+    }
+  ]
+}

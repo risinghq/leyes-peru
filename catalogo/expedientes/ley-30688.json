@@ -1,0 +1,35 @@
+{
+  "proyecto": "01329/2016-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01329",
+  "seguimientos": [
+    {
+      "fecha": "2017-11-02",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 75 votos a favor, 15 en contra y 9 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0132920171102.pdf#page=2",
+      "votos": {
+        "favor": 75,
+        "contra": 15,
+        "abstencion": 9
+      }
+    },
+    {
+      "fecha": "2017-11-02",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 71 votos a favor, 20 en contra y 5 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0132920171102.pdf#page=2",
+      "votos": {
+        "favor": 71,
+        "contra": 20,
+        "abstencion": 5
+      }
+    },
+    {
+      "fecha": "2017-11-29",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30688",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30688-LEY.pdf"
+    }
+  ]
+}

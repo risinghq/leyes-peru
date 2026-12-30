@@ -1,0 +1,14 @@
+{
+  "title": "Régimen de Gratuidad de las Publicaciones en el Diario Oficial El Peruano",
+  "instrument": "Decreto Supremo N.° 018-97-PCM",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100012",
+    "format": "application/pdf",
+    "cover_date": "2026-11-25",
+    "text_cutoff_date": "2026-11-25",
+    "pdf_sha256": "e0368ce3bf4bb829e75789c1bcbc815eb49ba4dd386d904993c54f53d1537854"
+  },
+  "sha256": "dfbc80b11fb733aefcd3864156e6b37a945437f3b5759fbb6e5f964d216321db",
+  "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 4. Retains amendment notes."
+}

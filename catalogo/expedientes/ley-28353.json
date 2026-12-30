@@ -1,0 +1,24 @@
+{
+  "proyecto": "08574/2003-PE",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/39FF305479C904BF052574AC005763DD?OpenDocument",
+  "seguimientos": [
+    {
+      "fecha": "2004-09-15",
+      "estado": "APROBADO EN EL PLENO",
+      "detalle": "El Pleno aprobó el proyecto por 87 votos a favor, ninguno en contra y 7 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/ce51671ea6443884052574ac0056becf/$FILE/AV08574150904.pdf#page=2",
+      "votos": {
+        "favor": 87,
+        "contra": 0,
+        "abstencion": 7
+      }
+    },
+    {
+      "fecha": "2004-10-06",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28353",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/485570d08eb30669052574a200649be0/$FILE/28353.pdf"
+    }
+  ]
+}

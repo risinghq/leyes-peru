@@ -1,0 +1,29 @@
+{
+  "proyecto": "01385/1994-CCD",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/DD08BDB7776984F905257816005AC922/$FILE/SLO-1993-4A.pdf#page=45",
+  "seguimientos": [
+    {
+      "fecha": "1994-06-02",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 26320",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26320.pdf"
+    },
+    {
+      "fecha": "1994-05-18",
+      "estado": "RECONSIDERACIÓN RECHAZADA EN EL PLENO",
+      "detalle": "El Pleno rechazó la reconsideración que pidió Róger Cáceres Velásquez.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/F88E206420078F7705257816005AC923/$FILE/SLO-1993-5.pdf#page=4"
+    },
+    {
+      "fecha": "1994-05-11",
+      "estado": "APROBADO EN EL PLENO",
+      "detalle": "El Pleno aprobó con modificaciones el Proyecto de Ley 1385/94, del Poder Ejecutivo, sobre el tráfico ilícito de drogas. La votación rectificada, de pie, fue de 39 votos a favor y 6 en contra. Se pidió una votación nominal y la Presidencia no la concedió.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/DD08BDB7776984F905257816005AC922/$FILE/SLO-1993-4A.pdf#page=66",
+      "votos": {
+        "favor": 39,
+        "contra": 6
+      }
+    }
+  ]
+}

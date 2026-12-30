@@ -1,0 +1,24 @@
+{
+  "proyecto": "00228/2000-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2000.nsf/ProyectosExpDigital/00228",
+  "seguimientos": [
+    {
+      "fecha": "2000-10-19",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 57 votos a favor, 1 en contra y 6 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/afd0c73709e4212b052576be006de0f6/$FILE/AV00228191000.pdf#page=2",
+      "votos": {
+        "favor": 57,
+        "contra": 1,
+        "abstencion": 6
+      }
+    },
+    {
+      "fecha": "2000-11-01",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27363",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/24c0f8721a8e1294052576be006d69ad/$FILE/L27363.pdf"
+    }
+  ]
+}

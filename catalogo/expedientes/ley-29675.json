@@ -1,0 +1,41 @@
+{
+  "proyecto": "01509/2007-PE",
+  "acumulados": [
+    "01753/2007-CR",
+    "01916/2007-CR",
+    "01940/2007-CR",
+    "02231/2007-CR",
+    "02390/2007-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/EE6C8981AD1ECCEF0525733F0076B872?OpenDocument",
+  "seguimientos": [
+    {
+      "fecha": "2011-03-24",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto sustitutorio por 78 votos a favor, 2 en contra y una abstención; la Presidencia dejó constancia del voto oral a favor de la congresista Vilca Achata.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/02b57ddc1b2de77e0525786100601c4d/$FILE/AV0150924032011.pdf#page=2",
+      "votos": {
+        "favor": 78,
+        "contra": 2,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2011-03-24",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno aprobó la exoneración de segunda votación por 73 votos a favor, 2 en contra y 4 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/0a54da29a171fc500525786100605500/$FILE/AV0150924032011.-.pdf#page=2",
+      "votos": {
+        "favor": 73,
+        "contra": 2,
+        "abstencion": 4
+      }
+    },
+    {
+      "fecha": "2011-04-12",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29675",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/5b3dd4e930a1c96e05257a070058ef16/$FILE/29675.pdf"
+    }
+  ]
+}

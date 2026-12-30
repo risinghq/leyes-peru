@@ -1,0 +1,43 @@
+{
+  "proyecto": "04683/2002-CR",
+  "acumulados": [
+    "04938/2002-CR",
+    "07958/2003-CR",
+    "08480/2003-CR",
+    "08657/2003-CR",
+    "08811/2003-CR",
+    "09247/2003-CR",
+    "09825/2003-CR",
+    "09986/2003-CR",
+    "10926/2003-CR",
+    "10974/2003-CR",
+    "11048/2004-CR",
+    "11301/2004-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/FE57C9B62D4E128C0525748A005535A9?OpenDocument",
+  "seguimientos": [
+    {
+      "fecha": "2004-12-02",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el proyecto en primera votación por 63 votos a favor, uno en contra y una abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/392c94888e2030a70525748a00546c5d/$FILE/AV11048021204.pdf#page=2",
+      "votos": {
+        "favor": 63,
+        "contra": 1,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2004-12-06",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN POR LA JUNTA DE PORTAVOCES",
+      "detalle": "La Junta de Portavoces exoneró el texto de la segunda votación.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/2fab40c32d899be10525748a0054d5de/$FILE/JP11048061204.pdf"
+    },
+    {
+      "fecha": "2004-12-28",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28439",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/f2a5ff8fd37b6e080525748a0054ed46/$FILE/28439.pdf"
+    }
+  ]
+}

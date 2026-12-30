@@ -1,0 +1,60 @@
+{
+  "proyecto": "00321/2006-CR",
+  "acumulados": [
+    "00370/2006-PE",
+    "00733/2006-CR",
+    "00900/2006-CR",
+    "01663/2007-CR",
+    "01948/2007-CR",
+    "02213/2007-CR",
+    "03386/2009-PE"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00321",
+  "seguimientos": [
+    {
+      "fecha": "2009-09-17",
+      "estado": "RECHAZADO",
+      "detalle": "El Pleno votó el texto y no lo aprobó: 45 votos a favor, 19 en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/c62215632c269b7805257639005bbfda/$FILE/AV00321170909.pdf#page=2"
+    },
+    {
+      "fecha": "2009-12-03",
+      "estado": "RECONSIDERACIÓN APROBADA EN EL PLENO",
+      "detalle": "El Pleno aprobó la reconsideración de la votación por 72 votos a favor, 17 en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/201e4673526649e80525768f0063ded3/$FILE/RC00321031209.pdf#page=2",
+      "votos": {
+        "favor": 72,
+        "contra": 17,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2009-12-03",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 63 votos a favor, 26 en contra y una abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/9518e4eb9b0dba4b0525768f00633892/$FILE/AV00321031209.pdf#page=2",
+      "votos": {
+        "favor": 63,
+        "contra": 26,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2009-12-03",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 60 votos a favor, 26 en contra y 3 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/0e8e47f96c9abd9d0525768f006355c7/$FILE/AVSV00321031209.pdf#page=2",
+      "votos": {
+        "favor": 60,
+        "contra": 26,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2009-12-14",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29470",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29470-LEY.pdf"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "proyecto": "03354/2022-CR",
+  "acumulados": [],
+  "seguimientos": [
+    {
+      "fecha": "2023-09-30",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 31884 - LEY QUE MODIFICA LA LEY 26298, LEY DE CEMENTERIOS Y SERVICIOS FUNERARIOS, RESPECTO DE LA PUBLICACIÓN DE LOS PRECIOS Y DERECHOS DE LAS SEPULTURAS Y SERVICIOS FUNERARIOS QUE PRESTEN LOS CEMENTERIOS"
+    },
+    {
+      "fecha": "2023-09-29",
+      "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detalle": "LEY N° 31884"
+    },
+    {
+      "fecha": "2023-09-19",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 16 - LEY QUE MODIFICA LA LEY 26298, LEY DE CEMENTERIOS Y SERVICIOS FUNERARIOS, RESPECTO DE LA PUBLICACIÓN DE LOS PRECIOS Y DERECHOS DE LAS SEPULTURAS Y SERVICIOS FUNERARIOS QUE PRESTEN LOS CEMENTERIOS"
+    },
+    {
+      "fecha": "2023-09-07",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 116 votos a favor, 0 en contra y 0 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM1NDY4/pdf",
+      "votos": {
+        "favor": 116,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2023-09-07",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 116 votos a favor, 0 en contra y 1 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM1NDY5/pdf",
+      "votos": {
+        "favor": 116,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2023-08-29",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 29 DE AGOSTO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2023-06-06",
+      "estado": "ORDEN DEL DÍA",
+      "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 6 DE JUNIO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "fecha": "2023-05-10",
+      "estado": "CON DICTAMEN",
+      "detalle": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 26298, LEY DE CEMENTERIOS Y SERVICIOS FUNERARIOS, RESPECTO DE LA PUBLICACIÓN DE LOS PRECIOS Y DERECHOS DE LAS SEPULTURAS Y SERVICIOS · FUNERARIOS QUE PRESTEN LOS CEMENTERIOS (EN RELATORÍA 10/05/2023)"
+    },
+    {
+      "fecha": "2022-10-21",
+      "estado": "EN COMISIÓN",
+      "detalle": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
+    },
+    {
+      "fecha": "2022-10-19",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE PROTEGE A LOS USUARIOS DE SERVICIOS FUNERARIOS Y COMBATE EL COBRO ABUSIVO POR URGENCIA O NECESIDAD EN LAS SEPULTURAS Y NICHOS"
+    }
+  ]
+}

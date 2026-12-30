@@ -1,0 +1,146 @@
+{
+  "proyecto": "00051/2021-DP",
+  "acumulados": [
+    "00005/2021-CR",
+    "00037/2021-CR",
+    "00048/2021-CR",
+    "00055/2021-CR",
+    "00491/2021-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2022-04-22",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 31457 - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, CON LA FINALIDAD DE ESTABLECER PROCEDIMIENTOS PARA EL NOMBRAMIENTO DE MINISTROS Y VICEMINISTROS, Y ATRIBUCIONES DEL CONSEJO DE MINISTROS"
+    },
+    {
+      "fecha": "2022-04-13",
+      "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detalle": "LEY N° 31457"
+    },
+    {
+      "fecha": "2022-04-13",
+      "estado": "AUTÓGRAFA",
+      "detalle": "LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, CON LA FINALIDAD DE ESTABLECER PROCEDIMIENTOS PARA EL NOMBRAMIENTO DE MINISTROS Y VICEMINISTROS, Y ATRIBUCIONES DEL CONSEJO DE MINISTROS (INSISTENCIA)"
+    },
+    {
+      "fecha": "2022-04-07",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO CONTENIDO EN EL DICTAMEN DE INSISTENCIA (COMISIÓN DE CONSTITUCIÓN) · 70 votos a favor, 31 en contra y 3 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjAzODY=/pdf",
+      "votos": {
+        "favor": 70,
+        "contra": 31,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2022-04-07",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA (RECHAZADA)"
+    },
+    {
+      "fecha": "2022-04-07",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE ABRIL DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2022-03-24",
+      "estado": "CON DICTAMEN",
+      "detalle": "Constitución y Reglamento · EN MAYORÍA - INSISTENCIA - INSISTENCIA PARCIAL Y ALLANAMIENTO PARCIAL (EN RELATORÍA 24/03/2022)"
+    },
+    {
+      "fecha": "2022-03-18",
+      "estado": "CON DICTAMEN",
+      "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · EN MAYORÍA - INSISTENCIA - INSISTENCIA EN LA AUTÓGRAFA DE LEY (EN RELATORÍA 18/03/22)"
+    },
+    {
+      "fecha": "2022-03-02",
+      "estado": "EN COMISIÓN",
+      "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · Constitución y Reglamento"
+    },
+    {
+      "fecha": "2022-03-01",
+      "estado": "AUTÓGRAFA OBSERVADA",
+      "detalle": "AUTÓGRAFA OBSERVADA POR EL SEÑOR PRESIDENTE DE LA REPÚBLICA"
+    },
+    {
+      "fecha": "2022-02-08",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 94 - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, CON LA FINALIDAD DE ESTABLECER PROCEDIMIENTOS PARA EL NOMBRAMIENTO DE MINISTROS Y VICEMINISTROS, Y ATRIBUCIONES DEL CONSEJO DE MINISTROS"
+    },
+    {
+      "fecha": "2022-02-02",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN – RECONSIDERACIÓN RECHAZADA",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTYwMzA=/pdf"
+    },
+    {
+      "fecha": "2022-01-13",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "RECONSIDERACIÓN A LA VOTACIÓN - CONGRESISTA WALDEMAR CERRÓN ROJAS"
+    },
+    {
+      "fecha": "2022-01-13",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - 2DA. VOTACIÓN · 75 votos a favor, 43 en contra y 0 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM4MDQ=/pdf",
+      "votos": {
+        "favor": 75,
+        "contra": 43,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2021-12-17",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO CONSENSUADO · 73 votos a favor, 28 en contra y 3 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTY2OA==/pdf",
+      "votos": {
+        "favor": 73,
+        "contra": 28,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2021-12-17",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA VOTAR POR SEPARADO EL ART. 16 DEL T.S. (RECHAZADA)"
+    },
+    {
+      "fecha": "2021-12-17",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE DESCENTRALIZACIÓN Y DE CONSTITUCIÓN"
+    },
+    {
+      "fecha": "2021-12-07",
+      "estado": "ACUERDO DE COMISIÓN",
+      "detalle": "Constitución y Reglamento · DESACUMULACIÒN DEL PROYECTO DE LEY 184/2021-CR DEL DICTAMEN RECAÍDO EN LOS PROYECTOS DE LEY 048/2021-CR, 051/2021-CR, 055/2021-CR Y 184/2021-CR."
+    },
+    {
+      "fecha": "2021-10-27",
+      "estado": "CON DICTAMEN",
+      "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, PARA FORTALECER LAS CAPACIDADES DE GESTIÓN DE LOS MINISTROS DE ESTADO (EL PL Nº 51 AGRUPA ADEMAS A LOS PROYECTOS 5 Y 37) (EN RELATORÍA 27/10/21)"
+    },
+    {
+      "fecha": "2021-10-21",
+      "estado": "CON DICTAMEN",
+      "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE INCORPORA LOS ARTÍCULOS 15-A Y 26-A EN LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, ACERCA DEL NOMBRAMIENTO DE MINISTROS DE ESTADO Y VICEMINISTROS"
+    },
+    {
+      "fecha": "2021-10-13",
+      "estado": "CON DICTAMEN",
+      "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, PARA FORTALECER LAS CAPACIDADES DE GESTIÓN DE LOS MINISTROS DE ESTADO (RETIRADO)"
+    },
+    {
+      "fecha": "2021-08-27",
+      "estado": "EN COMISIÓN",
+      "detalle": "Constitución y Reglamento · Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+    },
+    {
+      "fecha": "2021-08-24",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE REGULA LOS DEBERES DE IDONEIDAD Y GARANTÍA DE LOS DERECHOS HUMANOS DE LOS MINISTROS Y MINISTRAS DE ESTADO"
+    }
+  ]
+}

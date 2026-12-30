@@ -1,0 +1,35 @@
+{
+  "proyecto": "01750/2007-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/01750",
+  "seguimientos": [
+    {
+      "fecha": "2009-12-16",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 71 votos a favor, uno en contra y 3 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/88079811b107951f0525769c0061d9f5/$FILE/AV01750161209.pdf#page=2",
+      "votos": {
+        "favor": 71,
+        "contra": 1,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2009-12-16",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 70 votos a favor, 2 en contra y una abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/5a4e03a6a17426180525769c00620609/$FILE/AVSV01750161209.pdf#page=2",
+      "votos": {
+        "favor": 70,
+        "contra": 2,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2009-12-23",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29486",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/a83f34a5321c58f30525769b004f4bd5/$FILE/29486.pdf"
+    }
+  ]
+}

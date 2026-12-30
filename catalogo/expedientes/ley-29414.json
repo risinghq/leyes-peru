@@ -1,0 +1,48 @@
+{
+  "proyecto": "00205/2006-CR",
+  "acumulados": [
+    "00077/2006-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00205",
+  "seguimientos": [
+    {
+      "fecha": "2008-12-04",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 81 votos a favor, ninguno en contra y 6 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/f4c52ec645b8f0ff0525755b006ca1df/$FILE/AV00205041208.pdf#page=2",
+      "votos": {
+        "favor": 81,
+        "contra": 0,
+        "abstencion": 6
+      }
+    },
+    {
+      "fecha": "2008-12-04",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 63 votos a favor, 9 en contra y 9 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/349acc160e72fd210525755b006cc730/$FILE/AVSV00205041208.pdf#page=2",
+      "votos": {
+        "favor": 63,
+        "contra": 9,
+        "abstencion": 9
+      }
+    },
+    {
+      "fecha": "2009-09-17",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el allanamiento a las observaciones del Poder Ejecutivo por 71 votos a favor, ninguno en contra y 4 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/f84ce9702a932b2f05257639005a9cca/$FILE/AV00205170909.pdf#page=2",
+      "votos": {
+        "favor": 71,
+        "contra": 0,
+        "abstencion": 4
+      }
+    },
+    {
+      "fecha": "2009-10-02",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29414",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29414-LEY.pdf"
+    }
+  ]
+}

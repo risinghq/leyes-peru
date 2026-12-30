@@ -1,0 +1,46 @@
+{
+  "proyecto": "02211/2017-CR",
+  "acumulados": [
+    "02946/2017-CR",
+    "03138/2017-CR",
+    "03140/2017-CR",
+    "03309/2018-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/02211",
+  "seguimientos": [
+    {
+      "fecha": "2018-11-22",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 70 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0221120181122..pdf#page=2",
+      "votos": {
+        "favor": 70,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2018-12-18",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "La ficha de seguimiento del Proyecto 02211/2017-CR imprime «Dispensado 2da Votación - por Acuerdo de la Junta de Portavoces/ 19.12.18 Of. 739-2018-2019-ADP-D/CR O.M. comunica a Pdte. Com. de Transportes J.Portavoces exoneró exoneró de segunda votación».",
+      "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/9C07AD3A28A1879C052581ED007BF65C"
+    },
+    {
+      "fecha": "2019-04-11",
+      "estado": "APROBADA LA INSISTENCIA",
+      "detalle": "El Pleno aprobó la insistencia por 68 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0221120190411..pdf#page=2",
+      "votos": {
+        "favor": 68,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2019-04-24",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30936",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30936-LEY.pdf"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "proyecto": "08653/2024-CR",
+  "acumulados": [
+    "08530/2024-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2024-12-15",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 32192 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, Y EL DECRETO LEGISLATIVO 1582 -DECRETO LEGISLATIVO QUE MODIFICA EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES-, PARA DISPONER LA OBLIGATORIEDAD DE IDENTIFICACIÓN DE LAS PERSONAS EXTRANJERAS"
+    },
+    {
+      "fecha": "2024-12-13",
+      "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detalle": "LEY N° 32192"
+    },
+    {
+      "fecha": "2024-11-21",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 79 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, Y EL DECRETO LEGISLATIVO 1582 —DECRETO LEGISLATIVO QUE MODIFICA EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES—, PARA DISPONER LA OBLIGATORIEDAD DE IDENTIFICACIÓN DE LAS PERSONAS EXTRANJERAS"
+    },
+    {
+      "fecha": "2024-11-06",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 87 votos a favor, 2 en contra y 9 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjUwODI0/pdf",
+      "votos": {
+        "favor": 87,
+        "contra": 2,
+        "abstencion": 9
+      }
+    },
+    {
+      "fecha": "2024-11-06",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 88 votos a favor, 2 en contra y 10 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjUwODI3/pdf",
+      "votos": {
+        "favor": 88,
+        "contra": 2,
+        "abstencion": 10
+      }
+    },
+    {
+      "fecha": "2024-11-05",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 5 DE NOVIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2024-10-28",
+      "estado": "CON DICTAMEN",
+      "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, Y EL DECRETO LEGISLATIVO 1582, DECRETO LEGISLATIVO QUE MODIFICA EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, PARA DISPONER LA OBLIGATORIEDAD DE IDENTIFICACIÓN DE LAS PERSONAS EXTRANJERAS (EN RELATORIA 28/10/2024)"
+    },
+    {
+      "fecha": "2024-08-19",
+      "estado": "EN COMISIÓN",
+      "detalle": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "fecha": "2024-08-19",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE MODIFICA EL ARTÍCULO 55° DEL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES"
+    }
+  ]
+}

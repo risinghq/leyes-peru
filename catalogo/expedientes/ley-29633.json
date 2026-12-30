@@ -1,0 +1,35 @@
+{
+  "proyecto": "02361/2007-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/2C25E8A0AC56CDB105257439005D4CAC?OpenDocument",
+  "seguimientos": [
+    {
+      "fecha": "2010-12-02",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el proyecto en primera votación por 56 votos a favor, ninguno en contra y ninguna abstención; la hoja deja constancia manuscrita de otros votos a favor.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/d9dc8838f4e0a91c052577ff005c436d/$FILE/AV02361021210.pdf#page=2",
+      "votos": {
+        "favor": 56,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2010-12-02",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno aprobó la exoneración de segunda votación por 53 votos a favor, ninguno en contra y ninguna abstención; el Presidente dejó constancia de otros votos a favor.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/6d258225dae0c975052577ff005c1265/$FILE/AVE02361021210.pdf#page=2",
+      "votos": {
+        "favor": 53,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2010-12-17",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29633",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/d894b3a280fc9c44052577ff004d6537/$FILE/29633.pdf"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "proyecto": "00258/2016-CR",
+  "acumulados": [
+    "00793/2016-CR",
+    "02072/2017-CR",
+    "02338/2017-CR",
+    "02420/2017-CR",
+    "02451/2017-CR",
+    "02596/2017-CR",
+    "02796/2017-CR"
+  ],
+  "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/00258PL20190703.pdf#page=14",
+  "seguimientos": [
+    {
+      "fecha": "2018-05-22",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 83 votos a favor, 0 en contra y 0 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0025820180522..pdf#page=2",
+      "votos": {
+        "favor": 83,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2018-05-22",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 82 votos a favor, 0 en contra y 0 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0025820180522..pdf#page=2",
+      "votos": {
+        "favor": 82,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2018-11-22",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 74 votos a favor, 0 en contra y 0 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0025820181122..pdf#page=2",
+      "votos": {
+        "favor": 74,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2018-11-22",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 74 votos a favor, 0 en contra y 0 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0025820181122..pdf#page=2",
+      "votos": {
+        "favor": 74,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2018-12-29",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30901"
+    }
+  ]
+}

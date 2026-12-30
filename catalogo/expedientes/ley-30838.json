@@ -1,0 +1,55 @@
+{
+  "proyecto": "00460/2016-CR",
+  "acumulados": [
+    "01037/2016-CR",
+    "01069/2016-CR",
+    "01164/2016-CR",
+    "01396/2016-CR",
+    "01602/2016-CR",
+    "01989/2017-CR",
+    "02013/2017-CR",
+    "02070/2017-CR",
+    "02119/2017-CR",
+    "02165/2017-CR",
+    "02174/2017-CR",
+    "02258/2017-CR",
+    "02305/2017-CR",
+    "02316/2017-CR",
+    "02402/2017-CR",
+    "02415/2017-CR",
+    "02416/2017-CR",
+    "02460/2017-CR",
+    "02485/2017-CR",
+    "02536/2017-CR"
+  ],
+  "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/00460PL20190603.pdf#page=35",
+  "seguimientos": [
+    {
+      "fecha": "2018-05-17",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación, salvo el segundo párrafo del artículo 173, que se votó aparte por 96 votos a favor, 0 en contra y 0 abstenciones. El segundo párrafo obtuvo 64 votos a favor, 7 en contra y 23 abstenciones. La exoneración de la segunda votación se rechazó: 27 votos a favor, 44 en contra y 22 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0241520180517.1.pdf#page=2",
+      "votos": {
+        "favor": 96,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2018-06-26",
+      "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detalle": "La Comisión Permanente aprobó el texto por 27 votos a favor, 0 en contra y 0 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVCP0046020180626.pdf#page=2",
+      "votos": {
+        "favor": 27,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2018-08-04",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30838"
+    }
+  ]
+}

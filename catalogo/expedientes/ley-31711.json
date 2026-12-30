@@ -1,0 +1,107 @@
+{
+  "proyecto": "01353/2021-CR",
+  "acumulados": [
+    "00078/2021-CR",
+    "01014/2021-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2023-03-16",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 31711 - LEY DE FORTALECIMIENTO DE LAS CAJAS MUNICIPALES DE AHORRO Y CRÉDITO PARA PROMOVER LA COMPETENCIA EN BENEFICIO DE LOS CONSUMIDORES"
+    },
+    {
+      "fecha": "2023-03-15",
+      "estado": "AUTÓGRAFA",
+      "detalle": "LEY DE FORTALECIMIENTO DE LAS CAJAS MUNICIPALES DE AHORRO Y CRÉDITO PARA PROMOVER LA COMPETENCIA EN BENEFICIO DE LOS CONSUMIDORES (INSISTENCIA)"
+    },
+    {
+      "fecha": "2023-03-14",
+      "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detalle": "LEY N° 31711"
+    },
+    {
+      "fecha": "2023-03-03",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 105 votos a favor, 0 en contra y 0 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTAxNTg=/pdf",
+      "votos": {
+        "favor": 105,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2023-02-14",
+      "estado": "CON DICTAMEN",
+      "detalle": "Economía, Banca, Finanzas e Inteligencia Financiera · POR UNANIMIDAD - INSISTENCIA - LEY DE FORTALECIMIENTO DE LAS CAJAS MUNICIPALES DE AHORRO Y CRÉDITO PARA PROMOVER LA COMPETENCIA EN BENEFICIO DE LOS CONSUMIDORES (EN RELATORÍA 15/02/2023)"
+    },
+    {
+      "fecha": "2022-11-23",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 23 DE NOVIEMBRE DE 2022, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LAS COMISIONES DE ECONOMÍA Y DE DEFENSA DEL CONSUMIDOR, Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2022-11-11",
+      "estado": "EN COMISIÓN",
+      "detalle": "Economía, Banca, Finanzas e Inteligencia Financiera · Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
+    },
+    {
+      "fecha": "2022-11-11",
+      "estado": "AUTÓGRAFA OBSERVADA",
+      "detalle": "AUTÓGRAFA DE LEY OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "fecha": "2022-10-19",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 37 - LEY DE FORTALECIMIENTO DE LAS CAJAS MUNICIPALES DE AHORRO Y CRÉDITO PARA PROMOVER LA COMPETENCIA EN BENEFICIO DE LOS CONSUMIDORES"
+    },
+    {
+      "fecha": "2022-10-06",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 95 votos a favor, 0 en contra y 6 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTcyOTY=/pdf",
+      "votos": {
+        "favor": 95,
+        "contra": 0,
+        "abstencion": 6
+      }
+    },
+    {
+      "fecha": "2022-09-01",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 105 votos a favor, 2 en contra y 3 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTAxNzM=/pdf",
+      "votos": {
+        "favor": 105,
+        "contra": 2,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2022-09-01",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE ECONOMÍA"
+    },
+    {
+      "fecha": "2022-07-13",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2022-06-28",
+      "estado": "CON DICTAMEN",
+      "detalle": "Economía, Banca, Finanzas e Inteligencia Financiera · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY DE FORTALECIMIENTO DE LAS CAJAS MUNICIPALES DE AHORRO Y CRÉDITO PARA PROMOVER LA COMPETENCIA EN BENEFICIO DE LOS CONSUMIDORES (EN RELATORÍA 28/06/22)"
+    },
+    {
+      "fecha": "2022-02-24",
+      "estado": "EN COMISIÓN",
+      "detalle": "Economía, Banca, Finanzas e Inteligencia Financiera"
+    },
+    {
+      "fecha": "2022-02-21",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE POSIBILITA EL INGRESO DE LOS ORGANISMOS MULTILATERALES A LAS CAJAS MUNICIPALES DE AHORRO Y CRÉDITO (CMAC)"
+    }
+  ]
+}

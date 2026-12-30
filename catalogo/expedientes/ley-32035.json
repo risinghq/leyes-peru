@@ -1,0 +1,78 @@
+{
+  "proyecto": "01173/2021-CR",
+  "acumulados": [],
+  "seguimientos": [
+    {
+      "fecha": "2024-05-25",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 32035 - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, Y LA LEY 26979, LEY DE PROCEDIMIENTO DE EJECUCIÓN COACTIVA, PARA AGILIZAR LOS PROCESOS DE DEMOLICIÓN"
+    },
+    {
+      "fecha": "2024-05-24",
+      "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detalle": "LEY N° 32035"
+    },
+    {
+      "fecha": "2024-05-08",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 184 - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, Y LA LEY 26979, LEY DE PROCEDIMIENTO DE EJECUCIÓN COACTIVA, PARA AGILIZAR LOS PROCESOS DE DEMOLICIÓN"
+    },
+    {
+      "fecha": "2024-05-02",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 82 votos a favor, 3 en contra y 1 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU1Njcw/pdf",
+      "votos": {
+        "favor": 82,
+        "contra": 3,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2024-05-02",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 84 votos a favor, 0 en contra y 1 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTgyODI5/pdf",
+      "votos": {
+        "favor": 84,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2024-05-02",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DESCENTRALIZACIÓN - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, Y LA LEY 26979, LEY DE PROCEDIMIENTO DE EJECUCIÓN COACTIVA, PARA AGILIZAR LOS PROCESOS DE DEMOLICIÓN"
+    },
+    {
+      "fecha": "2024-04-30",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 30 DE ABRIL DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA."
+    },
+    {
+      "fecha": "2024-04-16",
+      "estado": "ORDEN DEL DÍA",
+      "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 16 DE ABRIL DE 2024, TOMÓ CONOCIMIENTO DE LOS DICTÁMENES Y LOS INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "fecha": "2024-04-03",
+      "estado": "CON DICTAMEN",
+      "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, Y LA LEY 26979, LEY DE PROCEDIMIENTO DE EJECUCIÓN COACTIVA, PARA AGILIZAR LOS PROCESOS DE DEMOLICIÓN (EN RELATORÍA 04/04/2024)"
+    },
+    {
+      "fecha": "2023-04-11",
+      "estado": "CON DICTAMEN",
+      "detalle": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, Y LA LEY 26979, LEY DE PROCEDIMIENTO DE EJECUCIÓN COACTIVA, RESPECTO A LOS PROCEDIMIENTOS PARA EJECUTAR EL DESCERRAJE Y DEMOLICIÓN DE INMUEBLES O EDIFICACIONES"
+    },
+    {
+      "fecha": "2022-01-21",
+      "estado": "EN COMISIÓN",
+      "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · Justicia y Derechos Humanos"
+    },
+    {
+      "fecha": "2022-01-19",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, RESPECTO A LA CLAUSURA, RETIRO O DEMOLICIÓN Y MODIFICA LA LEY DE PROCEDIMIENTO DE EJECUCIÓN COACTIVA"
+    }
+  ]
+}

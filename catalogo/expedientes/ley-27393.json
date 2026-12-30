@@ -1,0 +1,29 @@
+{
+  "proyecto": "01136/2000-PE",
+  "acumulados": [
+    "00964/2000-CR",
+    "00966/2000-CR",
+    "01020/2000-CR",
+    "01080/2000-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso/B8FDE65E6B40266F05256CE1006D5884",
+  "seguimientos": [
+    {
+      "fecha": "2000-12-28",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto, con modificaciones, por 67 votos a favor, ninguno en contra y 3 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/052564B400212FE1052569C40081084A/$FILE/SLO-2000-13C.pdf#page=90",
+      "votos": {
+        "favor": 67,
+        "contra": 0,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2000-12-30",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27393",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27393.pdf"
+    }
+  ]
+}

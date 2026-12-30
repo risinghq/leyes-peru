@@ -1,0 +1,14 @@
+{
+  "title": "Código Penal",
+  "instrument": "Decreto Legislativo N.° 635",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=2",
+    "format": "application/pdf",
+    "cover_date": "2026-11-08",
+    "text_cutoff_date": "2026-11-08",
+    "pdf_sha256": "0a7431a54555861cca448f51a9a457b7bd318209c57fa8a1ad83d701205836a3"
+  },
+  "sha256": "136097fa072cc61f92065daf14c3c9a46041827138c4687cea8cfbedf5382ef3",
+  "text_method": "Poppler column crops in spread order using herramientas/extraer-codigos.py --edicion penal. Starts at the Preliminary Title and retains amendment notes."
+}

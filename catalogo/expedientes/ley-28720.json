@@ -1,0 +1,29 @@
+{
+  "proyecto": "02412/2001-CR",
+  "acumulados": [
+    "03421/2002-CR",
+    "03471/2002-CR",
+    "06683/2002-CR",
+    "07478/2002-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/EF3CF1D5A27C14A30525745000745DF0?OpenDocument",
+  "seguimientos": [
+    {
+      "fecha": "2006-03-30",
+      "estado": "APROBADO EN EL PLENO",
+      "detalle": "El Pleno aprobó con modificaciones por 29 votos a favor, 10 en contra y 11 abstenciones; la hoja registra 4 votos favorables adicionales. La transcripción anuncia 30 a favor, 19 en contra y 3 abstenciones, que difiere de la hoja.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/0ea5cef088747b8d052574500073ed92/$FILE/AV-02412300306.pdf#page=2",
+      "votos": {
+        "favor": 29,
+        "contra": 10,
+        "abstencion": 11
+      }
+    },
+    {
+      "fecha": "2006-04-25",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28720",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/c65f18c88eba0dfe05257a3800524c84/$FILE/28720.pdf"
+    }
+  ]
+}

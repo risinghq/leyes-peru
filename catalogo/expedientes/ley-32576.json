@@ -1,0 +1,70 @@
+{
+  "proyecto": "06604/2023-CR",
+  "acumulados": [
+    "10658/2024-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2026-04-08",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 32576 - LEY QUE MODIFICA LA LEY 27037, LEY DE PROMOCIÓN DE LA INVERSIÓN EN LA AMAZONÍA, A FIN DE INCLUIR NUEVOS DISTRITOS DE LOS DEPARTAMENTOS DE AYACUCHO Y HUANCAVELICA EN SUS ALCANCES"
+    },
+    {
+      "fecha": "2026-03-30",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 155 - LEY QUE MODIFICA LA LEY 27037, LEY DE PROMOCIÓN DE LA INVERSIÓN EN LA AMAZONÍA, A FIN DE INCLUIR NUEVOS DISTRITOS DE LOS DEPARTAMENTOS DE AYACUCHO Y HUANCAVELICA EN SUS ALCANCES"
+    },
+    {
+      "fecha": "2026-03-19",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (APROBADA) · 75 votos a favor, 0 en contra y 3 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzgxNzUw/pdf",
+      "votos": {
+        "favor": 75,
+        "contra": 0,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2026-03-19",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO (APROBADO) · 80 votos a favor, 0 en contra y 4 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzgxNzQ4/pdf",
+      "votos": {
+        "favor": 80,
+        "contra": 0,
+        "abstencion": 4
+      }
+    },
+    {
+      "fecha": "2026-03-19",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "TEXTO SUSTITUTORIO - LEY QUE MODIFICA LA LEY 27037, LEY DE PROMOCIÓN DE LA INVERSIÓN EN LA AMAZONÍA, A FIN DE INCLUIR NUEVOS DISTRITOS DE LOS DEPARTAMENTOS DE AYACUCHO Y HUANCAVELICA EN SUS ALCANCES"
+    },
+    {
+      "fecha": "2026-03-10",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 10 DE MARZO DE 2026, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2025-11-07",
+      "estado": "ORDEN DEL DÍA",
+      "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 7 DE NOVIEMBRE DE 2025, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "fecha": "2025-10-17",
+      "estado": "CON DICTAMEN",
+      "detalle": "Economía, Banca, Finanzas e Inteligencia Financiera · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27037, LEY DE PROMOCIÓN DE LA INVERSIÓN EN LA AMAZONÍA, A FIN DE INCLUIR NUEVOS DISTRITOS DE LOS DEPARTAMENTOS DE AYACUCHO Y HUANCAVELICA EN SUS ALCANCES (DERIVADO A RELATORÍA 17/10/2025)"
+    },
+    {
+      "fecha": "2023-12-14",
+      "estado": "EN COMISIÓN",
+      "detalle": "Economía, Banca, Finanzas e Inteligencia Financiera"
+    },
+    {
+      "fecha": "2023-12-06",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE INCORPORA AL DISTRITO DE UNIÓN PROGRESO Y ANCHIHUAY A LA LEY N°27037, LEY DE PROMOCIÓN DE LA INVERSIÓN EN LA AMAZON ÍA"
+    }
+  ]
+}

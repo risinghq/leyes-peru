@@ -1,0 +1,35 @@
+{
+  "proyecto": "02238/2007-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/02238",
+  "seguimientos": [
+    {
+      "fecha": "2008-03-27",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 86 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/5f33aea796b874eb05257425005505a9/$FILE/AV02238270308.pdf#page=2",
+      "votos": {
+        "favor": 86,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2008-03-27",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 75 votos a favor, uno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/510af382b86ed8f50525742500552a45/$FILE/AVSV02238270308.pdf#page=2",
+      "votos": {
+        "favor": 75,
+        "contra": 1,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2008-04-08",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29209",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/ea2c01e8a44a7fca05257435005c72ad/$FILE/29209.pdf"
+    }
+  ]
+}

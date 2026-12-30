@@ -1,0 +1,14 @@
+{
+  "title": "Ley Marco de Comprobantes de Pago",
+  "instrument": "Decreto Ley N.° 25632",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100008",
+    "format": "application/pdf",
+    "cover_date": "2026-05-31",
+    "text_cutoff_date": "2026-05-31",
+    "pdf_sha256": "7314968a71741fe1db9432ad687267bfbca4baac26b5750d600ac14d2983d06a"
+  },
+  "sha256": "85b7a0c4cd74963b24ce624a4da54de10898271205f9ee3124b5fe0c278e410a",
+  "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 3. Retains amendment notes."
+}

@@ -1,0 +1,41 @@
+{
+  "proyecto": "01321/2011-CR",
+  "acumulados": [
+    "01620/2012-CR",
+    "01740/2012-CR",
+    "02416/2012-CR",
+    "03230/2013-CR",
+    "03830/2014-CGR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01321",
+  "seguimientos": [
+    {
+      "fecha": "2014-10-30",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 84 votos a favor, ninguno en contra y una abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/d99575da99ebfbe305256f2e006d1cf0/747c2a1cba10bbe905257da5005a356d/$FILE/AV0132130102014.-.pdf#page=2",
+      "votos": {
+        "favor": 84,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2014-12-04",
+      "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en segunda votación por 71 votos a favor, ninguno en contra y una abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/7f2eab74939f809805257e88006b7023/$FILE/AV0132104122014.pdf#page=2",
+      "votos": {
+        "favor": 71,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2014-12-28",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30294",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos//ExpVirPal/Normas_Legales/30294.pdf"
+    }
+  ]
+}

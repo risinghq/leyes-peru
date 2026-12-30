@@ -1,0 +1,26 @@
+{
+  "proyecto": "14787/2005-CR",
+  "acumulados": [
+    "14724/2005-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/14787",
+  "seguimientos": [
+    {
+      "fecha": "2006-07-11",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 47 votos a favor, ninguno en contra y 6 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/3d8225a960f0cf0b05257434007ea2cc/$FILE/AV14787110706.pdf#page=2",
+      "votos": {
+        "favor": 47,
+        "contra": 0,
+        "abstencion": 6
+      }
+    },
+    {
+      "fecha": "2006-07-26",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28845",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/4384e2ed0aff689905257a3a006c0a89/$FILE/28845.pdf"
+    }
+  ]
+}

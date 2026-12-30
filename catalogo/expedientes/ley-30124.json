@@ -1,0 +1,37 @@
+{
+  "proyecto": "01978/2012-PE",
+  "acumulados": [
+    "01361/2011-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01361",
+  "seguimientos": [
+    {
+      "fecha": "2013-11-07",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 76 votos a favor, 2 en contra y 2 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/eb40e1bd4fb22a1b05257c2300558a6e/$FILE/AV0197807112013.pdf#page=2",
+      "votos": {
+        "favor": 76,
+        "contra": 2,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2013-11-07",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 49 votos a favor, 25 en contra y 3 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/94391341101ba36405257c230055a5c6/$FILE/ESV0197807112013.pdf#page=2",
+      "votos": {
+        "favor": 49,
+        "contra": 25,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2013-12-13",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30124",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/30124-FTE.pdf#page=1"
+    }
+  ]
+}

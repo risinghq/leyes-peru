@@ -1,0 +1,44 @@
+{
+  "proyecto": "03906/2002-CR",
+  "acumulados": [
+    "03990/2002-CR",
+    "04410/2002-CR",
+    "08453/2003-CR",
+    "08457/2003-CR",
+    "08513/2003-CR",
+    "08543/2003-CR",
+    "08579/2003-CR",
+    "08660/2003-CR",
+    "08721/2003-CR",
+    "08885/2003-CR",
+    "09169/2003-CR",
+    "10336/2003-CR",
+    "12386/2004-CR",
+    "13195/2004-CR",
+    "13504/2005-CR",
+    "14427/2005-CR",
+    "14553/2005-CR",
+    "14561/2005-CR",
+    "14585/2005-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/64E4463C3D6692D40525744400620994?OpenDocument",
+  "seguimientos": [
+    {
+      "fecha": "2006-05-18",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto sustitutorio por 66 votos a favor, ninguno en contra y 2 abstenciones; la hoja deja constancia de votos orales favorables.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/515801e3d90784900525744400718398/$FILE/AV03906180506.pdf#page=2",
+      "votos": {
+        "favor": 66,
+        "contra": 0,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2006-06-14",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28760",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/0e8b640ef2b36fc405257a39006fbac6/$FILE/28760.pdf"
+    }
+  ]
+}

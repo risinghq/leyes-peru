@@ -1,0 +1,54 @@
+{
+  "proyecto": "03580/2009-CR",
+  "acumulados": [
+    "03954/2009-PE"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/03580",
+  "seguimientos": [
+    {
+      "fecha": "2010-07-15",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "La Comisión Permanente aprobó el texto en primera votación por 14 votos a favor, ninguno en contra y 1 abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/b50557a9e488fd730525777c0079a47c/$FILE/AV0358015072010.pdf",
+      "votos": {
+        "favor": 14,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2010-07-15",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "La ficha de seguimiento del Proyecto 03580/2009-CR imprime «Dispensado 2da Votación - Ac. Junta Portavoces».",
+      "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/30B298A5AA76139E0525765700556FC6"
+    },
+    {
+      "fecha": "2010-08-12",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 78 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/b2e5d7a396af6e9205257791006f2d18/$FILE/AV035801208210.pdf#page=2",
+      "votos": {
+        "favor": 78,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2010-08-12",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 71 votos a favor, 1 en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/ca9677d863ce175b05257791006f5d00/$FILE/AV035801208210-.pdf#page=2",
+      "votos": {
+        "favor": 71,
+        "contra": 1,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2010-09-02",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29571",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2006_2011/ADLP/Normas_Legales/29571-LEY.pdf"
+    }
+  ]
+}

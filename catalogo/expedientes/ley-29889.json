@@ -1,0 +1,35 @@
+{
+  "proyecto": "00418/2011-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00418",
+  "seguimientos": [
+    {
+      "fecha": "2012-05-24",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 91 votos a favor, ninguno en contra y 2 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/9ec5c99986507c5105257a14006fc777/$FILE/AV0041824052012.pdf#page=2",
+      "votos": {
+        "favor": 91,
+        "contra": 0,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2012-05-24",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 92 votos a favor, 1 en contra y 2 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/328fed8f69f6bb4205257a140070021c/$FILE/ESV0041824052012.pdf#page=2",
+      "votos": {
+        "favor": 92,
+        "contra": 1,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2012-06-24",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29889",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos//ExpVirPal/Normas_Legales/29889-LEY.pdf"
+    }
+  ]
+}

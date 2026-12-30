@@ -303,7 +303,7 @@ class IngestaTest(ConDirectorio):
         self.assertIn("Cambios de rutina: 1. Por revisar: 0.", propuesta.stdout)
         self.assertIn("rutina\t4\t2030-01-11\tversión nueva", propuesta.stdout)
         self.assertEqual(aplicada.returncode, 1)
-        self.assertIn("registre primero en catalogo/actos.json: ley-99999", aplicada.stderr)
+        self.assertIn("registre primero en catalogo/actos:ley-99999", aplicada.stderr)
 
     def test_la_anotacion_de_otro_articulo_sin_version_nueva_necesita_revision(self):
         reforma = (PARRAFO, ANOTACION.format(parrafo=PARRAFO))
@@ -359,7 +359,22 @@ class IngestaTest(ConDirectorio):
                 self.assertIn("necesitan revisión", aplicada.stderr)
 
 
+class CapturaNuevaTest(ConCopia):
+    def test_aplicar_una_captura_guarda_el_texto_con_su_huella_nueva(self):
+        captura = self.directorio / "captura.txt"
+        captura.write_text((ROOT / "fuentes/spij/H1388988.txt").read_text(encoding="utf-8") + "\n", encoding="utf-8")
+
+        aplicada = consulta("ingerir", "H1388988", str(captura), "--aplicar", raiz=self.copia)
+
+        self.assertEqual(aplicada.returncode, 0, aplicada.stderr)
+        self.assertEqual((self.copia / "fuentes/spij/H1388988.txt").read_bytes(), captura.read_bytes())
+        self.assertEqual(consulta("check", raiz=self.copia).returncode, 0)
+
+
 class ExpedientesTest(ConCopia):
+    def leer_expedientes(self):
+        return {ruta.stem: self.leer(ruta) for ruta in (self.copia / "catalogo/expedientes").glob("*.json")}
+
     def capturar(self, proyecto, pasos, camara="C", revisa=None):
         """Guarda un expediente del portal. Cada paso es (fecha, estado, detalle, archivos)."""
         campos = ("fecha", "desEstado", "detalle", "archivos")
@@ -383,7 +398,7 @@ class ExpedientesTest(ConCopia):
         resultado = ejecutar(self.copia, "herramientas/importar-expedientes.py", str(capturas))
 
         self.assertEqual(resultado.returncode, 0, resultado.stderr)
-        return self.leer("catalogo/expedientes.json")
+        return self.leer_expedientes()
 
     def test_importar_reune_los_expedientes_de_las_dos_camaras(self):
         publicada = ("2026-12-24T09:00:00.000-05:00", "Publicada en el Diario Oficial El Peruano", "LEY N° 32758", None)
@@ -394,7 +409,7 @@ class ExpedientesTest(ConCopia):
         sin_origen = ejecutar(self.copia, importador, str(capturas))
         self.capturar("00535-2026-2031-CD", [aprobada], camara="D")
         completa = ejecutar(self.copia, importador, str(capturas))
-        registro = self.leer("catalogo/expedientes.json")["ley-32758"]
+        registro = self.leer("catalogo/expedientes/ley-32758.json")
 
         self.assertEqual(sin_origen.returncode, 1)
         self.assertIn("falta capturar 00535-2026-2031-CD", sin_origen.stderr)
@@ -406,14 +421,14 @@ class ExpedientesTest(ConCopia):
         )
 
     def test_importar_un_acumulado_conserva_el_expediente_registrado(self):
-        anteriores = self.leer("catalogo/expedientes.json")
+        anteriores = self.leer_expedientes()
 
         publicada = ("2025-05-12T09:00:00.000-05:00", "Publicada en el Diario Oficial El Peruano", "LEY N° 32331", None)
 
         self.assertEqual(self.importar("06505/2023-CR", publicada), anteriores)
 
     def test_importar_fecha_en_lima_y_conserva_el_recuento_leido(self):
-        anterior = self.leer("catalogo/expedientes.json")["ley-31751"]["seguimientos"]
+        anterior = self.leer("catalogo/expedientes/ley-31751.json")["seguimientos"]
         leida, sin_leer = ({"proyectoArchivoId": numero, "publico": True} for numero in (95251, 1))
 
         registros = self.importar(
@@ -435,20 +450,20 @@ class ExpedientesTest(ConCopia):
         return ejecutar(self.copia, "herramientas/incorporar-expedientes.py", str(self.directorio))
 
     def test_incorporar_agrega_un_registro_valido_y_rechaza_uno_sin_conciliar(self):
-        anteriores = self.leer("catalogo/expedientes.json")
+        anteriores = self.leer_expedientes()
         paso = {"fecha": "1990-12-24", "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO", "detalle": "Ley 25291"}
         fuente = "https://www2.congreso.gob.pe/ley/25291"
         registro = {"proyecto": "00263/1990-CR", "acumulados": [], "fuente": fuente, "seguimientos": [paso]}
 
         rechazado = self.incorporar(registro | {"seguimientos": [paso | {"fecha": "1990-12-25"}]})
-        sin_cambios = self.leer("catalogo/expedientes.json")
+        sin_cambios = self.leer_expedientes()
         aceptado = self.incorporar(registro)
 
         self.assertEqual(rechazado.returncode, 1)
         self.assertIn("sin conciliar entre SPIJ y el Congreso: ley-25291", rechazado.stderr)
         self.assertEqual(sin_cambios, anteriores)
         self.assertEqual(aceptado.returncode, 0, aceptado.stderr)
-        self.assertEqual(self.leer("catalogo/expedientes.json"), anteriores | {"ley-25291": registro})
+        self.assertEqual(self.leer_expedientes(), anteriores | {"ley-25291": registro})
 
     def test_un_acto_tiene_la_misma_fecha_de_publicacion_en_todos_los_textos(self):
         predial = ("tributacion", {"ley-27616": "2001-12-29", "ley-27305": "2000-07-14"})
@@ -532,14 +547,13 @@ class ExpedientesTest(ConCopia):
         self.assertIn("votos finales que no deciden la aprobación", sobrante.stderr)
 
     def test_la_cobertura_cuenta_las_aprobaciones_y_no_los_dictamenes(self):
-        registros = self.leer("catalogo/expedientes.json")
         for ley, estado, detalle in [
             ("ley-25291", "APROBADO EN EL PLENO", "El Pleno aprobó el texto por unanimidad."),
             ("ley-25372", "CON DICTAMEN", "Justicia · Por unanimidad, después de la votación."),
         ]:
             paso = {"fecha": "1990-11-29", "estado": estado, "detalle": detalle}
-            registros[ley] = {"proyecto": "00263/1990-CR", "acumulados": [], "seguimientos": [paso]}
-        self.escribir("catalogo/expedientes.json", registros)
+            registro = {"proyecto": "00263/1990-CR", "acumulados": [], "seguimientos": [paso]}
+            self.escribir(f"catalogo/expedientes/{ley}.json", registro)
 
         resultado = consulta("cobertura", raiz=self.copia)
 

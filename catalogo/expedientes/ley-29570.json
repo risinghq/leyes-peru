@@ -1,0 +1,46 @@
+{
+  "proyecto": "00173/2006-CR",
+  "acumulados": [
+    "00207/2006-CR",
+    "00735/2006-PE",
+    "00865/2006-CR",
+    "01055/2006-CR",
+    "04198/2010-CR",
+    "04215/2010-CR",
+    "04223/2010-CR",
+    "04227/2010-CR",
+    "04228/2010-CR",
+    "04237/2010-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/601B9141372F1AD70525724A000F6F93?OpenDocument",
+  "seguimientos": [
+    {
+      "fecha": "2010-08-19",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el proyecto en primera votación por 81 votos a favor, ninguno en contra y ninguna abstención; la hoja deja constancia manuscrita de otros votos a favor.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/a7eb8dac00670c200525779600560e93/$FILE/AV0017319082010.pdf#page=2",
+      "votos": {
+        "favor": 81,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2010-08-19",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno aprobó la exoneración de segunda votación por 68 votos a favor, ninguno en contra y ninguna abstención; la hoja deja constancia manuscrita de otros votos a favor.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/b225a8e6a834ccd70525779600563a23/$FILE/AV0017319082010-.pdf#page=2",
+      "votos": {
+        "favor": 68,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2010-08-25",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29570",
+      "fuente": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29570-LEY.pdf"
+    }
+  ]
+}

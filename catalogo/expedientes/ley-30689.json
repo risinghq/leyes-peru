@@ -1,0 +1,52 @@
+{
+  "proyecto": "00320/2016-CR",
+  "acumulados": [
+    "00835/2016-JNE",
+    "01089/2016-CR",
+    "01214/2016-CR",
+    "01315/2016-PE",
+    "01323/2016-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00320",
+  "seguimientos": [
+    {
+      "fecha": "2017-10-04",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 72 votos a favor, 20 en contra y 2 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0032020171004.pdf#page=2",
+      "votos": {
+        "favor": 72,
+        "contra": 20,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2017-11-09",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó un nuevo texto sustitutorio en primera votación por 65 votos a favor, 17 en contra y 12 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV00320_20171109.pdf#page=2",
+      "votos": {
+        "favor": 65,
+        "contra": 17,
+        "abstencion": 12
+      }
+    },
+    {
+      "fecha": "2017-11-09",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 58 votos a favor, 32 en contra y 5 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV00320_20171109.pdf#page=2",
+      "votos": {
+        "favor": 58,
+        "contra": 32,
+        "abstencion": 5
+      }
+    },
+    {
+      "fecha": "2017-11-30",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30689",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30689-LEY.pdf"
+    }
+  ]
+}

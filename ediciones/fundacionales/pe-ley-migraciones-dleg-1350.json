@@ -1,0 +1,14 @@
+{
+  "title": "Decreto Legislativo de Migraciones",
+  "instrument": "Decreto Legislativo N.° 1350",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=73",
+    "format": "application/pdf",
+    "cover_date": "2025-09-30",
+    "text_cutoff_date": "2025-09-30",
+    "pdf_sha256": "7c2d67d9f52d6834ab7a1ed65419210838023b6aa2155719a77dab92a177e129"
+  },
+  "sha256": "071ffcbec1cb22d8078f995366f24e9be164285f14459cdd2e55613c74f88eea",
+  "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 27. Retains amendment notes."
+}

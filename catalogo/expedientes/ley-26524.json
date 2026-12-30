@@ -1,0 +1,23 @@
+{
+  "proyecto": "00121/1995-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/00121",
+  "seguimientos": [
+    {
+      "fecha": "1995-08-17",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el proyecto por 110 votos a favor y ninguno en contra. El Diario de los Debates no imprime las abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/E5FDA3F87327E09F05257816005A1BDE/$FILE/PLO-1995-3A.pdf#page=6",
+      "votos": {
+        "favor": 110,
+        "contra": 0
+      }
+    },
+    {
+      "fecha": "1995-08-27",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 26524",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_1990.nsf/0/9d2bc8217c7c17ab052581bd00003c70/$FILE/26524-LEY.pdf"
+    }
+  ]
+}

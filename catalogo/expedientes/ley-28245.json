@@ -1,0 +1,49 @@
+{
+  "proyecto": "01935/2001-CR",
+  "acumulados": [
+    "02850/2001-CR",
+    "02956/2001-CR",
+    "03021/2001-CR",
+    "03240/2001-CR",
+    "04371/2002-CR",
+    "04653/2002-CR",
+    "05022/2002-CR",
+    "05090/2002-CR",
+    "05140/2002-CR",
+    "05440/2002-CR",
+    "05669/2002-CR",
+    "05670/2002-CR",
+    "06083/2002-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/01935",
+  "seguimientos": [
+    {
+      "fecha": "2003-06-05",
+      "estado": "APROBADO EN EL PLENO",
+      "detalle": "El Pleno aprobó el texto por 60 votos a favor, 6 en contra y 9 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/27a8e6745aca9679052574bb0055992c/$FILE/AV01935050603.pdf#page=2",
+      "votos": {
+        "favor": 60,
+        "contra": 6,
+        "abstencion": 9
+      }
+    },
+    {
+      "fecha": "2004-06-03",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el allanamiento a las observaciones del Poder Ejecutivo por 75 votos a favor, ninguno en contra y una abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/59e9481e4a19fad0052574bb00566715/$FILE/AV01935030604.pdf#page=2",
+      "votos": {
+        "favor": 75,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2004-06-08",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28245",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c052fbf6c6c4b2c0052574a2005aad0d/$FILE/L%2028245.pdf"
+    }
+  ]
+}

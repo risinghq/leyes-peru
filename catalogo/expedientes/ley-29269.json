@@ -1,0 +1,35 @@
+{
+  "proyecto": "00199/2006-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00199",
+  "seguimientos": [
+    {
+      "fecha": "2008-09-25",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 65 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/8d836634f1e2fc46052574d5004f0f67/$FILE/AV00199250908.pdf#page=2",
+      "votos": {
+        "favor": 65,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2008-09-25",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 68 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/8b369ea093aedb59052574d5004eee43/$FILE/AVSV00199250908.pdf#page=2",
+      "votos": {
+        "favor": 68,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2008-10-17",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29269",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29269-LEY.pdf"
+    }
+  ]
+}

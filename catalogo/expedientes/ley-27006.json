@@ -1,0 +1,24 @@
+{
+  "proyecto": "03983/1998-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03983",
+  "seguimientos": [
+    {
+      "fecha": "1998-11-19",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 59 votos a favor, 2 en contra y 1 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/4026eba882b2b4490525800600780f0f/$FILE/AV0398319981119.pdf#page=2",
+      "votos": {
+        "favor": 59,
+        "contra": 2,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "1998-12-03",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27006",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/dab352136443b8440525800600798c70/$FILE/L27006.pdf"
+    }
+  ]
+}

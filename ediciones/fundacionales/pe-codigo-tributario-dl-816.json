@@ -1,0 +1,14 @@
+{
+  "title": "Código Tributario",
+  "instrument": "Decreto Legislativo N.° 816; TUO aprobado por Decreto Supremo N.° 133-2013-EF",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90009",
+    "format": "application/pdf",
+    "cover_date": "2026-06-25",
+    "text_cutoff_date": "2026-06-25",
+    "pdf_sha256": "63b982b8e89f23ff095d735f306e897954932e287c3046a352b90da38b9abd79"
+  },
+  "sha256": "376d132af43f4526f4980beb09550aea52c9c68c7f668ece54c1d19d5dbf5225",
+  "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 5 137. Retains amendment notes. The tables of infractions, from page 101, use the full width of the page."
+}

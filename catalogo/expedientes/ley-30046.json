@@ -1,0 +1,35 @@
+{
+  "proyecto": "01524/2012-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01524",
+  "seguimientos": [
+    {
+      "fecha": "2013-05-16",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 70 votos a favor, 4 en contra y 6 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/2bf70b014f59f86505257b89005335b8/$FILE/AV0152416052013.pdf#page=2",
+      "votos": {
+        "favor": 70,
+        "contra": 4,
+        "abstencion": 6
+      }
+    },
+    {
+      "fecha": "2013-05-16",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 52 votos a favor, 28 en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/9b6773583a83ccc805257b8900535e0f/$FILE/ESV0152416052013.pdf#page=2",
+      "votos": {
+        "favor": 52,
+        "contra": 28,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2013-06-20",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30046",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/8ab42fdebbfb436e05257b90004a404f/$FILE/30046.pdf"
+    }
+  ]
+}

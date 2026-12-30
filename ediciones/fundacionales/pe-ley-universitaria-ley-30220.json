@@ -1,0 +1,14 @@
+{
+  "title": "Ley Universitaria",
+  "instrument": "Ley N.° 30220",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=50",
+    "format": "application/pdf",
+    "cover_date": "2026-07-02",
+    "text_cutoff_date": "2026-07-02",
+    "pdf_sha256": "f1f8ea03fc47c00acff86f70a22df2ecb60af64750b4ceb6cf3f389f11ba39b3"
+  },
+  "sha256": "f85d915c0b3f1939fb2f6b2ee1c9253fef2cd1cc6cfb24e73d01134836ffc77c",
+  "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 4 35. Retains amendment notes."
+}

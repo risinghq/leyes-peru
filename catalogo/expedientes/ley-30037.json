@@ -1,0 +1,76 @@
+{
+  "proyecto": "00273/2011-CR",
+  "acumulados": [
+    "00304/2011-CR",
+    "00317/2011-CR",
+    "00323/2011-CR",
+    "00337/2011-CR",
+    "00450/2011-CR",
+    "00451/2011-CR",
+    "00452/2011-CR",
+    "00453/2011-CR",
+    "00463/2011-CR",
+    "00470/2011-CR",
+    "00618/2011-CR",
+    "01197/2011-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00273",
+  "seguimientos": [
+    {
+      "fecha": "2012-11-15",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "Debate del texto en el Diario de los Debates.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/30037_DD_2.pdf#page=55"
+    },
+    {
+      "fecha": "2012-11-15",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 83 votos a favor, 0 en contra y 2 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/1b082505c9f81f1605257afb0059d5f4/$FILE/AV0027315112012.pdf#page=2",
+      "votos": {
+        "favor": 83,
+        "contra": 0,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2013-03-07",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 76 votos a favor, 0 en contra y 0 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/84a98bc6053f3f9405257b3900690faf/$FILE/AV0027307032013.pdf#page=2",
+      "votos": {
+        "favor": 76,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2013-03-07",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 65 votos a favor, 6 en contra y 5 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/a7c9ba99ef08143005257ce0006bde9b/$FILE/ESV0027307032013.pdf#page=2",
+      "votos": {
+        "favor": 65,
+        "contra": 6,
+        "abstencion": 5
+      }
+    },
+    {
+      "fecha": "2013-05-09",
+      "estado": "ACLARACIÓN APROBADA EN EL PLENO",
+      "detalle": "El Pleno aprobó la aclaración del texto por 88 votos a favor, 0 en contra y 0 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/d2a780c0035a0b2a05257b8a004e201b/$FILE/AV0027309052013.pdf#page=2",
+      "votos": {
+        "favor": 88,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2013-06-07",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30037.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/30037-FTE.pdf#page=1"
+    }
+  ]
+}

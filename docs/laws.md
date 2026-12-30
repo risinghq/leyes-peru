@@ -227,10 +227,10 @@ the Ley 30171 wording in 2016, which agrees with that rule.
 
 Of the 306 laws that amend these four, 298 have a bill and a dated approval, and
 260 a tally. The 97 laws that amend only the seven codes below are counted
-there. [`catalogo/expedientes.json`](../catalogo/expedientes.json) holds the
-facts, the sources and the doubts of each law.
-`python -m leyes expediente ley-<number>` prints one law. The coverage counts
-links per instrument, so a law that amends two instruments counts twice there.
+there. [`catalogo/expedientes/`](../catalogo/expedientes) holds the facts, the
+sources and the doubts of each law. `python -m leyes expediente ley-<number>`
+prints one law. The coverage counts links per instrument, so a law that amends
+two instruments counts twice there.
 
 What is missing:
 

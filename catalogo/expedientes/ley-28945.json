@@ -1,0 +1,41 @@
+{
+  "proyecto": "00030/2006-CR",
+  "acumulados": [
+    "00096/2006-CR",
+    "00163/2006-CR",
+    "00339/2006-CR",
+    "00357/2006-CR",
+    "00377/2006-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00030",
+  "seguimientos": [
+    {
+      "fecha": "2006-12-20",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 53 votos a favor, 19 en contra y 6 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/a5328ae72980840d05257250005f5244/$FILE/AV00030201206.pdf#page=2",
+      "votos": {
+        "favor": 53,
+        "contra": 19,
+        "abstencion": 6
+      }
+    },
+    {
+      "fecha": "2006-12-20",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 54 votos a favor, 27 en contra y 4 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/2c4586014ca2104e052572db00552fcc/$FILE/AVSV00030201206.pdf#page=2",
+      "votos": {
+        "favor": 54,
+        "contra": 27,
+        "abstencion": 4
+      }
+    },
+    {
+      "fecha": "2006-12-24",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28945",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/28945-LEY.pdf"
+    }
+  ]
+}

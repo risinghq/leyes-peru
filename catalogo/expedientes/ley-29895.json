@@ -1,0 +1,38 @@
+{
+  "proyecto": "00003/2011-CR",
+  "acumulados": [
+    "00119/2011-CR",
+    "00583/2011-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00003",
+  "seguimientos": [
+    {
+      "fecha": "2012-06-07",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 77 votos a favor, ninguno en contra y 5 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/bf57cda410ee63a005257a1e0058a802/$FILE/AV0000307062012.pdf#page=2",
+      "votos": {
+        "favor": 77,
+        "contra": 0,
+        "abstencion": 5
+      }
+    },
+    {
+      "fecha": "2012-06-07",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 69 votos a favor, ninguno en contra y 7 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/6d535d6702be907205257a1e0058c58c/$FILE/ESV0000307062012.pdf#page=2",
+      "votos": {
+        "favor": 69,
+        "contra": 0,
+        "abstencion": 7
+      }
+    },
+    {
+      "fecha": "2012-07-06",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29895",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos//ExpVirPal/Normas_Legales/29895-LEY.pdf"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "proyecto": "04254/2010-PE",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/04254",
+  "seguimientos": [
+    {
+      "fecha": "2010-09-23",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 70 votos a favor, 0 en contra y 0 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/28414ff82a57cb5b052577f5005d7ff9/$FILE/AV04254230910.pdf#page=2",
+      "votos": {
+        "favor": 70,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2010-09-23",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 66 votos a favor, 0 en contra y 0 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/0d57be77b505186b052589cd0065cdf8/$FILE/AVSV0425420100923.pdf#page=2",
+      "votos": {
+        "favor": 66,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2010-10-22",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29604",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29604-LEY.pdf"
+    }
+  ]
+}

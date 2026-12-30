@@ -1,0 +1,34 @@
+{
+  "proyecto": "06532/2020-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/06532",
+  "seguimientos": [
+    {
+      "fecha": "2021-07-15",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 100 votos a favor, 0 en contra y 4 abstenciones.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0653220210715.pdf#page=2",
+      "votos": {
+        "favor": 100,
+        "contra": 0,
+        "abstencion": 4
+      }
+    },
+    {
+      "fecha": "2021-07-15",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 98 votos a favor, 1 en contra y 4 abstenciones.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0653220210715.pdf#page=2",
+      "votos": {
+        "favor": 98,
+        "contra": 1,
+        "abstencion": 4
+      }
+    },
+    {
+      "fecha": "2021-07-25",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 31312"
+    }
+  ]
+}

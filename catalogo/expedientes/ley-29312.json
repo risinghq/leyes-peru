@@ -1,0 +1,37 @@
+{
+  "proyecto": "01890/2007-RENIEC",
+  "acumulados": [
+    "02240/2007-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/01890",
+  "seguimientos": [
+    {
+      "fecha": "2008-12-10",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 73 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/3b1e36e28d40a3c00525755900507dec/$FILE/AV01890101208.pdf#page=2",
+      "votos": {
+        "favor": 73,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2008-12-10",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 72 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/323f3ec372888eb6052575590050a3be/$FILE/AVSV01890101208.pdf#page=2",
+      "votos": {
+        "favor": 72,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2009-01-07",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29312",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/6530ce6832442a3605257554006df985/$FILE/29312.pdf"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "proyecto": "03221/2022-CR",
+  "acumulados": [
+    "01768/2021-CR",
+    "02486/2021-CR",
+    "02614/2021-CR",
+    "02746/2022-CR",
+    "03323/2022-CR",
+    "03528/2022-CR",
+    "03639/2022-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2023-06-24",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 31801 - LEY QUE REGULA LAS ORGANIZACIONES DE USUARIOS DE AGUA PARA EL FORTALECIMIENTO DE SU PARTICIPACIÓN EN LA GESTIÓN MULTISECTORIAL DE LOS RECURSOS HÍDRICOS"
+    },
+    {
+      "fecha": "2023-06-23",
+      "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detalle": "LEY N° 31801"
+    },
+    {
+      "fecha": "2023-06-13",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 283 - LEY QUE REGULA LAS ORGANIZACIONES DE USUARIOS DE AGUA PARA EL FORTALECIMIENTO DE SU PARTICIPACIÓN EN LA GESTIÓN MULTISECTORIAL DE LOS RECURSOS HÍDRICOS (NUEVO TEXTO)"
+    },
+    {
+      "fecha": "2023-05-25",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL NUEXO TEXTO DE LA AUTÓGRAFA OBSERVADA · 72 votos a favor, 21 en contra y 10 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIxNDg4/pdf",
+      "votos": {
+        "favor": 72,
+        "contra": 21,
+        "abstencion": 10
+      }
+    },
+    {
+      "fecha": "2023-05-25",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - NUEVO TEXTO DE LA AUTÓGRAFA OBSERVADA · 71 votos a favor, 28 en contra y 6 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIxNDk2/pdf",
+      "votos": {
+        "favor": 71,
+        "contra": 28,
+        "abstencion": 6
+      }
+    },
+    {
+      "fecha": "2023-05-25",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "NUEVO TEXTO SUSTITUTORIO DE LA COMISIÓN AGRARIA - LEY QUE REGULA LAS ORGANIZACIONES DE USUARIOS DE AGUA PARA EL FORTALECIMIENTO DE SU PARTICIPACIÓN EN LA GESTIÓN MULTISECTORIAL DE LOS RECURSOS HÍDRICOS"
+    },
+    {
+      "fecha": "2023-05-24",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN AGRARIA - LEY QUE REGULA LAS ORGANIZACIONES DE USUARIOS DE AGUA PARA EL FORTALECIMIENTO DE SU PARTICIPACIÓN EN LA GESTIÓN MULTISECTORIAL DE LOS RECURSOS HÍDRICOS (EN RELATORÍA 24/05/2023)"
+    },
+    {
+      "fecha": "2023-05-24",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 23 DE MAYO DE 2023, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN AGRARIA Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2023-05-17",
+      "estado": "CON DICTAMEN",
+      "detalle": "Agraria · EN MAYORÍA - NUEVO TEXTO - LEY QUE REGULA LAS ORGANIZACIONES DE USUARIOS DE AGUA PARA EL FORTALECIMIENTO DE SU PARTICIPACIÓN EN LA GESTIÓN MULTISECTORIAL DE LOS RECURSOS HÍDRICOS (EN RELATORÍA 17/05/2023)"
+    },
+    {
+      "fecha": "2023-05-04",
+      "estado": "EN COMISIÓN",
+      "detalle": "Agraria · RETIRO DE LA RECONSIDERACIÓN A LA VOTACIÓN DE LA CUESTIÓN PREVIA, PRESENTADA POR LA CONGRESISTA JUÁREZ GALLEGOS"
+    },
+    {
+      "fecha": "2023-05-04",
+      "estado": "EN RECONSIDERACIÓN",
+      "detalle": "RECONSIDERACIÓN A LA VOTACIÓN DE LA CUESTIÓN PREVIA, PRESENTADA POR LA CONGRESISTA JUÁREZ GALLEGOS"
+    },
+    {
+      "fecha": "2023-05-04",
+      "estado": "RETORNA A COMISIÓN",
+      "detalle": "Agraria · DURANTE LA SESIÓN DEL PLENO SE ACORDÓ LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN AGRARIA"
+    },
+    {
+      "fecha": "2023-05-04",
+      "estado": "RETORNA A COMISIÓN",
+      "detalle": "Agraria · ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN AGRARIA (APROBADA)"
+    },
+    {
+      "fecha": "2023-05-04",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 4 DE MAYO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2023-05-03",
+      "estado": "ORDEN DEL DÍA",
+      "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 2 DE MAYO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "fecha": "2023-03-30",
+      "estado": "CON DICTAMEN",
+      "detalle": "Agraria · POR UNANIMIDAD - NUEVO TEXTO - LEY QUE REGULA LAS ORGANIZACIONES DE USUARIOS DE AGUA PARA EL FORTALECIMIENTO DE SU PARTICIPACIÓN EN LA GESTIÓN MULTISECTORIAL DE LOS RECURSOS HÍDRICOS (EN RELATORÍA 30/03/2023)"
+    },
+    {
+      "fecha": "2023-02-13",
+      "estado": "EN COMISIÓN",
+      "detalle": "Agraria"
+    },
+    {
+      "fecha": "2023-02-10",
+      "estado": "AUTÓGRAFA OBSERVADA",
+      "detalle": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTE DE LA REPÚBLICA"
+    },
+    {
+      "fecha": "2023-01-23",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 132 - LEY QUE REGULA LAS ORGANIZACIONES DE USUARIOS DE AGUA PARA EL FORTALECIMIENTO DE SU PARTICIPACIÓN EN LA GESTIÓN MULTISECTORIAL DE LOS RECURSOS HÍDRICOS"
+    },
+    {
+      "fecha": "2022-12-28",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 101 votos a favor, 9 en contra y 2 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzY3MzU=/pdf",
+      "votos": {
+        "favor": 101,
+        "contra": 9,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2022-12-28",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 103 votos a favor, 7 en contra y 3 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzY3MjA=/pdf",
+      "votos": {
+        "favor": 103,
+        "contra": 7,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2022-12-28",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "TEXTO SUSTITUTORIO CON MODIFICACIONES"
+    },
+    {
+      "fecha": "2022-12-28",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 28 DE DICIEMBRE DE 2022, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN AGRARIA Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2022-12-27",
+      "estado": "CON DICTAMEN",
+      "detalle": "Agraria · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE REGULA LAS ORGANIZACIONES DE USUARIOS DE AGUA PARA EL FORTALECIMIENTO DE SU PARTICIPACIÓN EN LA GESTIÓN MULTISECTORIAL DE LOS RECURSOS HÍDRICOS (EN RELATORÍA 27/12/2022)"
+    },
+    {
+      "fecha": "2022-10-10",
+      "estado": "EN COMISIÓN",
+      "detalle": "Agraria"
+    },
+    {
+      "fecha": "2022-10-06",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE MODIFICA LA LEY 30157, LEY DE LAS ORGANIZACIONES DE USUARIOS DE AGUA, PARA ESTABLECER UNA CUOTA DEL 30% DE PARTICIPACIÓN DE MUJERES EN LA CONFORMACIÓN DE LOS CONSEJOS DIRECTIVOS DE LAS JUNTAS DE USUARIOS DE AGUA"
+    }
+  ]
+}

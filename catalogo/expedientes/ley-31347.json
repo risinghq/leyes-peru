@@ -1,0 +1,49 @@
+{
+  "proyecto": "06668/2020-CR",
+  "acumulados": [
+    "07858/2020-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/D_v07?Count=1000&Expand=2&OpenForm=&Seq=1&Start=1",
+  "seguimientos": [
+    {
+      "fecha": "2021-08-18",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 31347",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31347-LEY.pdf#page=1"
+    },
+    {
+      "fecha": "2021-07-14",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "Exoneración de segunda votación: 90 a favor, 0 en contra, 13 abstenciones",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0666820210714.pdf#page=2",
+      "votos": {
+        "favor": 90,
+        "contra": 0,
+        "abstencion": 13
+      }
+    },
+    {
+      "fecha": "2021-07-14",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "Primera votación: 92 a favor, 0 en contra, 11 abstenciones",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0666820210714.pdf#page=2",
+      "votos": {
+        "favor": 92,
+        "contra": 0,
+        "abstencion": 11
+      }
+    },
+    {
+      "fecha": "2021-07-14",
+      "estado": "TEXTO SUSTITUTORIO",
+      "detalle": "Comisión de Energía y Minas, proyectos 06668 y 07858",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Texto_Sustitutorio/Proyectos_de_Ley/TS06668-20210714.pdf#page=1"
+    },
+    {
+      "fecha": "2020-11-23",
+      "estado": "PRESENTADO",
+      "detalle": "Proyecto 06668/2020-CR",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/CLProLey2016.nsf/2020energia"
+    }
+  ]
+}

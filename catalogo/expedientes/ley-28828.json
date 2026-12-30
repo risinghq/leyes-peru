@@ -1,0 +1,30 @@
+{
+  "proyecto": "14763/2005-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/14763",
+  "seguimientos": [
+    {
+      "fecha": "2006-07-05",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 44 votos a favor, 5 en contra y 14 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/33715097041fb60f0525742f006bd6f3/$FILE/AV14763050706.pdf#page=2",
+      "votos": {
+        "favor": 44,
+        "contra": 5,
+        "abstencion": 14
+      }
+    },
+    {
+      "fecha": "2006-07-11",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "La ficha de seguimiento del Proyecto 14763/2005-CR imprime «Dispensado 2da Votación - Ac. JUNTA PORTAVOCES».",
+      "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/1C0A9044837A8E8D05257186007772DE"
+    },
+    {
+      "fecha": "2006-07-23",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28828",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/b7fe1fedecd4852005257a3a005d9f0b/$FILE/28828.pdf"
+    }
+  ]
+}

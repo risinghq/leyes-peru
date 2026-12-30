@@ -1,0 +1,35 @@
+{
+  "proyecto": "06322/2020-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/06322",
+  "seguimientos": [
+    {
+      "fecha": "2021-07-01",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 84 votos a favor, ninguno en contra y 25 abstenciones.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0632220210701.pdf#page=2",
+      "votos": {
+        "favor": 84,
+        "contra": 0,
+        "abstencion": 25
+      }
+    },
+    {
+      "fecha": "2021-07-01",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 83 votos a favor, uno en contra y 23 abstenciones.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0632220210701.pdf#page=2",
+      "votos": {
+        "favor": 83,
+        "contra": 1,
+        "abstencion": 23
+      }
+    },
+    {
+      "fecha": "2021-07-21",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 31299",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31299-LEY.pdf"
+    }
+  ]
+}

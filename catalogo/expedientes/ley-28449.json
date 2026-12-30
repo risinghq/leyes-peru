@@ -1,0 +1,43 @@
+{
+  "proyecto": "05122/2002-CR",
+  "acumulados": [
+    "05613/2002-CR",
+    "05690/2002-CR",
+    "07330/2002-CR",
+    "11220/2004-PE",
+    "11319/2004-CR",
+    "11476/2004-CR",
+    "11477/2004-CR",
+    "11479/2004-CR",
+    "11540/2004-CR",
+    "11561/2004-CR",
+    "11607/2004-CR",
+    "11663/2004-CR",
+    "11680/2004-CR",
+    "11681/2004-CR",
+    "11734/2004-CR",
+    "11923/2004-CR",
+    "11924/2004-CR",
+    "11925/2004-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/05122",
+  "seguimientos": [
+    {
+      "fecha": "2004-12-09",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 49 votos a favor, 11 en contra y 10 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/dbd7f8bc4e13ade005257491007ff17b/$FILE/AV05122091204.pdf#page=2",
+      "votos": {
+        "favor": 49,
+        "contra": 11,
+        "abstencion": 10
+      }
+    },
+    {
+      "fecha": "2004-12-30",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28449",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/e84309f20c6343a70525748900619aff/$FILE/28449.pdf"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "proyecto": "03986/2002-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/03986",
+  "seguimientos": [
+    {
+      "fecha": "2002-10-23",
+      "estado": "APROBADO EN EL PLENO",
+      "detalle": "El Pleno aprobó el texto en primera votación por 70 votos a favor, ninguno en contra y 2 abstenciones, según la hoja de rectificación. La primera hoja imprime 65 a favor, uno en contra y 2 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/717324ab0bc7dace05257527005362f1/$FILE/AV03986231002...pdf#page=2",
+      "votos": {
+        "favor": 70,
+        "contra": 0,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2002-10-23",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración.",
+      "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/CE79796BBD2604FA05256D24007A9F8B"
+    },
+    {
+      "fecha": "2002-11-15",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27865",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/de692441a31b6d59052574ac005e62a3/$FILE/27865.pdf"
+    }
+  ]
+}

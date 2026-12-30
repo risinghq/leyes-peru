@@ -1,0 +1,104 @@
+{
+  "proyecto": "01963/2021-CR",
+  "acumulados": [],
+  "seguimientos": [
+    {
+      "fecha": "2023-06-24",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 31802 - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, A FIN DE ESTABLECER LA PUBLICACIÓN DE LAS AGENDAS Y LAS ACTAS DE LAS SESIONES DEL CONSEJO DE MINISTROS"
+    },
+    {
+      "fecha": "2023-06-23",
+      "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detalle": "LEY N° 31802"
+    },
+    {
+      "fecha": "2023-06-23",
+      "estado": "AUTÓGRAFA",
+      "detalle": "LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, A FIN DE ESTABLECER LA PUBLICACIÓN DE LAS AGENDAS Y LAS ACTAS DE LAS SESIONES DEL CONSEJO DE MINISTROS (INSISTENCIA)"
+    },
+    {
+      "fecha": "2023-06-20",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 94 votos a favor, 0 en contra y 1 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM0ODc4/pdf",
+      "votos": {
+        "favor": 94,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2023-06-14",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 14 DE JUNIO DE 2023, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2023-06-08",
+      "estado": "CON DICTAMEN",
+      "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - INSISTENCIA - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, A FIN DE ESTABLECER LA PUBLICACIÓN DE LAS AGENDAS Y LAS ACTAS DE LAS SESIONES DEL CONSEJO DE MINISTROS (EN RELATORÍA 08/06/2023)"
+    },
+    {
+      "fecha": "2023-05-18",
+      "estado": "EN COMISIÓN",
+      "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+    },
+    {
+      "fecha": "2023-05-18",
+      "estado": "AUTÓGRAFA OBSERVADA",
+      "detalle": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTE DE LA REPÚBLICA"
+    },
+    {
+      "fecha": "2023-04-25",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 195 - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, A FIN DE ESTABLECER LA PUBLICACIÓN DE LAS AGENDAS Y LAS ACTAS DE LAS SESIONES DEL CONSEJO DE MINISTROS"
+    },
+    {
+      "fecha": "2023-04-12",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 93 votos a favor, 0 en contra y 0 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM0ODg3/pdf",
+      "votos": {
+        "favor": 93,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2023-04-12",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 95 votos a favor, 0 en contra y 0 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM0ODg2/pdf",
+      "votos": {
+        "favor": 95,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2023-04-12",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE ABRIL DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2023-03-28",
+      "estado": "ORDEN DEL DÍA",
+      "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 24 DE MARZO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "fecha": "2023-03-16",
+      "estado": "CON DICTAMEN",
+      "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, A FIN DE ESTABLECER LA PUBLICACIÓN DE LAS AGENDAS Y LAS ACTAS DE LAS SESIONES DEL CONSEJO DE MINISTROS (EN RELATORÍA 16/03/2023)"
+    },
+    {
+      "fecha": "2022-05-10",
+      "estado": "EN COMISIÓN",
+      "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+    },
+    {
+      "fecha": "2022-05-05",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE DISPONE LA PUBLICIDAD DE LAS SESIONES DEL CONSEJO DE MINISTROS"
+    }
+  ]
+}

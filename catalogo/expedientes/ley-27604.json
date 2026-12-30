@@ -1,0 +1,35 @@
+{
+  "proyecto": "00039/2001-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00039",
+  "seguimientos": [
+    {
+      "fecha": "2001-10-04",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 66 votos a favor, ninguno en contra y 1 abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/33947fef01e0d34c052575c10061e911/$FILE/AV00039041001.pdf#page=2",
+      "votos": {
+        "favor": 66,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2001-12-18",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó la insistencia por 62 votos a favor, ninguno en contra y 1 abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/49fc6afaeecba454052575c100624624/$FILE/AV00039181201.pdf#page=2",
+      "votos": {
+        "favor": 62,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2001-12-22",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27604",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/1313ae8f3560590c052574ab005bf85d/$FILE/L27604.pdf"
+    }
+  ]
+}

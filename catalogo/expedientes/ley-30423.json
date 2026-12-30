@@ -1,0 +1,37 @@
+{
+  "proyecto": "05151/2015-PE",
+  "acumulados": [
+    "05170/2015-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/05151",
+  "seguimientos": [
+    {
+      "fecha": "2016-03-17",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 67 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/dff31fef3f6852be05257e22000b22a3/1681c6072836cb1b05258036006565e4/$FILE/AV0515120160317.pdf#page=2",
+      "votos": {
+        "favor": 67,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2016-03-17",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 63 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/dff31fef3f6852be05257e22000b22a3/b2bf2fd77ffc6c4e052580360065d4f0/$FILE/AV0515120160317.pdf#page=2",
+      "votos": {
+        "favor": 63,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2016-04-20",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30423",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30423-LEY.pdf"
+    }
+  ]
+}

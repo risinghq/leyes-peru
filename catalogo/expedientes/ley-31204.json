@@ -1,0 +1,48 @@
+{
+  "proyecto": "01240/2016-CR",
+  "acumulados": [
+    "05994/2020-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01240",
+  "seguimientos": [
+    {
+      "fecha": "2021-03-04",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 92 votos a favor, 2 en contra y 7 abstenciones.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0124020210304.pdf#page=2",
+      "votos": {
+        "favor": 92,
+        "contra": 2,
+        "abstencion": 7
+      }
+    },
+    {
+      "fecha": "2021-03-04",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 91 votos a favor, 4 en contra y 6 abstenciones.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0124020210304.pdf#page=2",
+      "votos": {
+        "favor": 91,
+        "contra": 4,
+        "abstencion": 6
+      }
+    },
+    {
+      "fecha": "2021-05-14",
+      "estado": "INSISTENCIA APROBADA EN EL PLENO",
+      "detalle": "La ficha técnica del Congreso registra la aprobación del texto por insistencia. Votación: 103 votos a favor, 0 en contra y 0 abstenciones.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/IAV0124020210514.pdf#page=2",
+      "votos": {
+        "favor": 103,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2021-05-29",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 31204. El expediente registra 05994/2020-CR, ‘Ley General del Patrimonio Paleontológico de la Nación y de los Yacimientos Paleontológicos’, junto con 01240/2016-CR, ‘Ley de protección y preservación del patrimonio paleontológico de la nación’.",
+      "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01240"
+    }
+  ]
+}

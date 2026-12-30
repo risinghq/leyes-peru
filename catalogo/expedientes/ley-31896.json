@@ -1,0 +1,80 @@
+{
+  "proyecto": "01270/2021-CR",
+  "acumulados": [
+    "01606/2021-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2023-10-11",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 31896 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1278, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE GESTIÓN INTEGRAL DE RESIDUOS SÓLIDOS, E INTRODUCE LA INDUSTRIALIZACIÓN DEL RECICLAJE EN SU DESARROLLO"
+    },
+    {
+      "fecha": "2023-10-10",
+      "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detalle": "LEY N° 31896"
+    },
+    {
+      "fecha": "2023-09-22",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 21 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1278, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE GESTIÓN INTEGRAL DE RESIDUOS SÓLIDOS, E INTRODUCE LA INDUSTRIALIZACIÓN DEL RECICLAJE EN SU DESARROLLO"
+    },
+    {
+      "fecha": "2023-09-14",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 97 votos a favor, 1 en contra y 1 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTUzNzQ5/pdf",
+      "votos": {
+        "favor": 97,
+        "contra": 1,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2023-09-14",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 101 votos a favor, 0 en contra y 1 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTUzNzUx/pdf",
+      "votos": {
+        "favor": 101,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2023-09-14",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE PUEBLOS ANDINOS - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1278, QUE APRUEBA LA LEY DE GESTIÓN INTEGRAL DE RESIDUO SÓLIDO E INTRODUCE LA INDUSTRIALIZACIÓN DEL RECICLAJE EN SU DESARROLLO"
+    },
+    {
+      "fecha": "2023-09-14",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 1606 AL DICTAMEN DE LA COMISIÓN DE PUEBLOS ANDINOS RECAÍDO EN EL PROYECTO DE LEY 1270"
+    },
+    {
+      "fecha": "2023-09-13",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 13 DE SETIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2023-09-04",
+      "estado": "ORDEN DEL DÍA",
+      "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 4 DE SETIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "fecha": "2023-07-11",
+      "estado": "CON DICTAMEN",
+      "detalle": "Pueblos Andinos, Amazónicos y Afroperuanos, Ambiente y Ecología · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1278, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE GESTIÓN INTEGRAL DE RESIDUOS SÓLIDOS, PARA PROMOVER LA INDUSTRIALIZACIÓN DEL RECICLAJE (EN RELATORÍA 11/07/2023)"
+    },
+    {
+      "fecha": "2022-02-10",
+      "estado": "EN COMISIÓN",
+      "detalle": "Pueblos Andinos, Amazónicos y Afroperuanos, Ambiente y Ecología"
+    },
+    {
+      "fecha": "2022-02-09",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1278 QUE APRUEBA LA LEY DE GESTIÓN INTEGRAL DE RESIDUOS SÓLIDOS E INTRODUCE LA INDUSTRIALIZACIÓN DEL RECICLAJE EN SU DESARROLLO"
+    }
+  ]
+}

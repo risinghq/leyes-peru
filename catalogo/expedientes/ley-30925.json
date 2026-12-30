@@ -1,0 +1,35 @@
+{
+  "proyecto": "01931/2017-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01931",
+  "seguimientos": [
+    {
+      "fecha": "2019-03-07",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 87 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0193120190307..pdf#page=2",
+      "votos": {
+        "favor": 87,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2019-03-07",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 88 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0193120190307..pdf#page=2",
+      "votos": {
+        "favor": 88,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2019-04-05",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30925",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30925-LEY.pdf"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "proyecto": "00648/2021-CR",
+  "acumulados": [
+    "01125/2021-CR",
+    "01264/2021-CR",
+    "02266/2021-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2023-06-16",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 31789 - LEY QUE FORTALECE EL SISTEMA NACIONAL PARA LA INTEGRACIÓN DE LA PERSONA CON DISCAPACIDAD (SINAPEDIS) CREADO POR LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD"
+    },
+    {
+      "fecha": "2023-06-15",
+      "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detalle": "LEY N° 31789"
+    },
+    {
+      "fecha": "2023-06-15",
+      "estado": "AUTÓGRAFA",
+      "detalle": "LEY QUE FORTALECE EL SISTEMA NACIONAL PARA LA INTEGRACIÓN DE LA PERSONA CON DISCAPACIDAD (SINAPEDIS) CREADO POR LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD (INSISTENCIA)"
+    },
+    {
+      "fecha": "2023-06-08",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 101 votos a favor, 0 en contra y 0 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM2NDAz/pdf",
+      "votos": {
+        "favor": 101,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2023-06-08",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 8 DE JUNIO DE 2023, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2023-06-08",
+      "estado": "CON DICTAMEN",
+      "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - INSISTENCIA - LEY QUE FORTALECE EL SISTEMA NACIONAL PARA LA INTEGRACIÓN DE LA PERSONA CON DISCAPACIDAD (SINAPEDIS), CREADO POR LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD (EN RELATORÍA 08/06/2023)"
+    },
+    {
+      "fecha": "2023-05-09",
+      "estado": "CON DICTAMEN",
+      "detalle": "Inclusión Social y Personas con Discapacidad · POR UNANIMIDAD - INSISTENCIA - LEY QUE FORTALECE EL SISTEMA NACIONAL PARA LA INTEGRACIÓN DE LA PERSONA CON DISCAPACIDAD (SINAPEDIS), CREADO POR LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD"
+    },
+    {
+      "fecha": "2023-01-19",
+      "estado": "EN COMISIÓN",
+      "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · Inclusión Social y Personas con Discapacidad"
+    },
+    {
+      "fecha": "2023-01-19",
+      "estado": "AUTÓGRAFA OBSERVADA",
+      "detalle": "AUTÓGRAFA DE LEY OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "fecha": "2022-12-28",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 108 - LEY QUE FORTALECE EL SISTEMA NACIONAL PARA LA INTEGRACIÓN DE LA PERSONA CON DISCAPACIDAD (SINAPEDIS), CREADO POR LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD"
+    },
+    {
+      "fecha": "2022-12-21",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 95 votos a favor, 0 en contra y 0 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjU1MDc=/pdf",
+      "votos": {
+        "favor": 95,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2022-12-21",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE DESCENTRALIZACIÓN Y DE INCLUSIÓN SOCIAL · 102 votos a favor, 0 en contra y 0 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjU1MDM=/pdf",
+      "votos": {
+        "favor": 102,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2022-12-21",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE DESCENTRALIZACIÓN Y DE INCLUSIÓN SOCIAL (EN RELATORÍA 21/12/2022)"
+    },
+    {
+      "fecha": "2022-12-21",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 21 DE DICIEMBRE DE 2022, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2022-12-15",
+      "estado": "CON DICTAMEN",
+      "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE FORTALECE EL SISTEMA NACIONAL PARA LA INTEGRACIÓN DE LA PERSONA CON DISCAPACIDAD (SINAPEDIS) CREADO POR LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD."
+    },
+    {
+      "fecha": "2022-07-19",
+      "estado": "CON DICTAMEN",
+      "detalle": "Inclusión Social y Personas con Discapacidad · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE FORTALECE EL SISTEMA NACIONAL PARA LA INTEGRACIÓN DE LA PERSONA CON DISCAPACIDAD (SINAPEDIS), CREADO POR LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD (EN RELATORÍA 15/12/2022)"
+    },
+    {
+      "fecha": "2022-01-19",
+      "estado": "EN COMISIÓN",
+      "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · Inclusión Social y Personas con Discapacidad · ADHESIÓN AL PROYECTO DE LEY - CONGRESISTA MILAGROS JAUREGUI DE AGUAYO"
+    },
+    {
+      "fecha": "2021-11-09",
+      "estado": "EN COMISIÓN",
+      "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · Inclusión Social y Personas con Discapacidad"
+    },
+    {
+      "fecha": "2021-11-05",
+      "estado": "PRESENTADO",
+      "detalle": "LEY DE CREACIÓN DEL SISTEMA NACIONAL PARA LA ASISTENCIA PERSONAL A FAVOR DE LAS PERSONAS CON DISCAPACIDAD"
+    }
+  ]
+}

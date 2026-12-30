@@ -1,0 +1,128 @@
+{
+  "proyecto": "01714/2021-CR",
+  "acumulados": [
+    "00074/2021-CR",
+    "00773/2021-CR",
+    "01280/2021-CR",
+    "01309/2021-CR",
+    "01354/2021-CR",
+    "01432/2021-CR",
+    "01476/2021-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2023-02-15",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 31689 - LEY QUE MODIFICA LOS ARTÍCULOS 10, 45, 61 Y 63 DEL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, EN EL MARCO DE LA SEGURIDAD"
+    },
+    {
+      "fecha": "2023-02-14",
+      "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detalle": "LEY N° 31689"
+    },
+    {
+      "fecha": "2023-02-14",
+      "estado": "AUTÓGRAFA",
+      "detalle": "LEY QUE MODIFICA LOS ARTÍCULOS 10, 45, 61 Y 63 DEL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, EN EL MARCO DE LA SEGURIDAD CIUDADANA (INSISTENCIA)"
+    },
+    {
+      "fecha": "2023-01-26",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - APROBADA LA ACLARACIÓN · 103 votos a favor, 10 en contra y 2 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/ODk4OTI=/pdf",
+      "votos": {
+        "favor": 103,
+        "contra": 10,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2023-01-26",
+      "estado": "ACLARACIÓN",
+      "detalle": "ACLARACION AL TEXTO APROBADO, PRESENTADA POR LA CONGRESISTA ALVA PRIETO, PRESIDENTA DE LA COMISIÓN DE RELACIONES EXTERIORES"
+    },
+    {
+      "fecha": "2023-01-12",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR EL PRESIDENTE DE LA REPÚBLICA · 79 votos a favor, 15 en contra y 9 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/ODkyNDM=/pdf",
+      "votos": {
+        "favor": 79,
+        "contra": 15,
+        "abstencion": 9
+      }
+    },
+    {
+      "fecha": "2023-01-11",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE ENERO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2022-11-18",
+      "estado": "CON DICTAMEN",
+      "detalle": "Relaciones Exteriores · POR UNANIMIDAD - INSISTENCIA - INSISTENCIA (EN RELATORÍA 18/11/2022)"
+    },
+    {
+      "fecha": "2022-08-09",
+      "estado": "EN COMISIÓN",
+      "detalle": "Relaciones Exteriores"
+    },
+    {
+      "fecha": "2022-08-09",
+      "estado": "AUTÓGRAFA OBSERVADA",
+      "detalle": "AUTÓGRAFA DE LAY OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "fecha": "2022-07-15",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 217 - LEY QUE MODIFICA LOS ARTÍCULOS 10, 45, 61 Y 63 DEL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, EN EL MARCO DE LA SEGURIDAD CIUDADANA"
+    },
+    {
+      "fecha": "2022-07-07",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 100 votos a favor, 3 en contra y 7 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEzMjQ=/pdf",
+      "votos": {
+        "favor": 100,
+        "contra": 3,
+        "abstencion": 7
+      }
+    },
+    {
+      "fecha": "2022-07-07",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 105 votos a favor, 2 en contra y 7 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEzMzI=/pdf",
+      "votos": {
+        "favor": 105,
+        "contra": 2,
+        "abstencion": 7
+      }
+    },
+    {
+      "fecha": "2022-07-07",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE RELACIONES EXTERIORES"
+    },
+    {
+      "fecha": "2022-06-16",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE JUSTICIA RESPECTO DE LOS PROYECTOS 773 Y 1476, LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DEFENSA NACIONAL RESPECTO DEL PROYECTO 1309, Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2022-06-06",
+      "estado": "CON DICTAMEN",
+      "detalle": "Relaciones Exteriores · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LOS ARTÍCULOS 10, 45, 61 Y 63 DEL DECRETO LEGISLATIVO N° 1350, DECRETO LEGISLATIVO DE MIGRACIONES, EN EL MARCO DE LA SEGURIDAD CIUDADANA (EN RELATORÍA 16/06/22)"
+    },
+    {
+      "fecha": "2022-04-13",
+      "estado": "EN COMISIÓN",
+      "detalle": "Relaciones Exteriores"
+    },
+    {
+      "fecha": "2022-04-11",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE FORTALECE LOS CONTROLES MIGRATORIOS PARA COMBATIR LA DELINCUENCIA Y GARANTIZAR LA SEGURIDAD CIUDADANA"
+    }
+  ]
+}

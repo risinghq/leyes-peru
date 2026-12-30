@@ -1,0 +1,46 @@
+{
+  "proyecto": "00017/2016-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00017",
+  "seguimientos": [
+    {
+      "fecha": "2016-10-27",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 93 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0001720161027.pdf#page=2",
+      "votos": {
+        "favor": 93,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2016-11-10",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el nuevo texto en primera votación por 105 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0001720161110.pdf#page=2",
+      "votos": {
+        "favor": 105,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2016-11-10",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 105 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/EAV0001720161110.pdf#page=2",
+      "votos": {
+        "favor": 105,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2016-12-13",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30524",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30524-LEY.pdf"
+    }
+  ]
+}

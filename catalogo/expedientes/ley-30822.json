@@ -1,0 +1,36 @@
+{
+  "proyecto": "00350/2016-CR",
+  "acumulados": [
+    "01161/2016-SBS"
+  ],
+  "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/00350PL20181203.pdf#page=8",
+  "seguimientos": [
+    {
+      "fecha": "2018-06-13",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 84 votos a favor, 0 en contra y 0 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0035020180613.pdf#page=2",
+      "votos": {
+        "favor": 84,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2018-06-13",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 89 votos a favor, 0 en contra y 0 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV00350_20180613.pdf#page=2",
+      "votos": {
+        "favor": 89,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2018-07-19",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30822"
+    }
+  ]
+}

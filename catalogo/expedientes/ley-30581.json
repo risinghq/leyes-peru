@@ -1,0 +1,35 @@
+{
+  "proyecto": "00251/2016-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00251",
+  "seguimientos": [
+    {
+      "fecha": "2017-05-11",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 92 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0025120170511.PDF#page=2",
+      "votos": {
+        "favor": 92,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2017-05-11",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 93 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0025120170511.PDF#page=2",
+      "votos": {
+        "favor": 93,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2017-06-10",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30581",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30581-LEY.pdf"
+    }
+  ]
+}

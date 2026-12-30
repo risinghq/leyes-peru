@@ -1,0 +1,105 @@
+{
+  "proyecto": "09488/2024-CR",
+  "acumulados": [
+    "01662/2021-CR",
+    "04042/2022-CR",
+    "08014/2023-CR",
+    "08024/2023-CR",
+    "08145/2023-CR",
+    "08267/2023-CR",
+    "08336/2023-JNE",
+    "08761/2024-CR",
+    "08850/2024-CR",
+    "09009/2024-CR",
+    "09078/2024-CR",
+    "09182/2024-CR",
+    "09213/2024-CR",
+    "09412/2024-CR",
+    "09420/2024-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2025-01-15",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 32245 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES; LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS; Y LEY 28360, LEY DE ELECCIONES DE REPRESENTANTES ANTE EL PARLAMENTO ANDINO, PARA ADECUAR LA NORMATIVA ELECTORAL AL PROCESO DE ELECCIONES DEL CONGRESO BICAMERAL"
+    },
+    {
+      "fecha": "2025-01-15",
+      "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detalle": "LEY N° 32245"
+    },
+    {
+      "fecha": "2024-12-17",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 136 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES; LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS; Y LEY 28360, LEY DE ELECCIONES DE REPRESENTANTES ANTE EL PARLAMENTO ANDINO, PARA ADECUAR LA NORMATIVA ELECTORAL AL PROCESO DE ELECCIONES DEL CONGRESO BICAMERAL"
+    },
+    {
+      "fecha": "2024-12-11",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 73 votos a favor, 30 en contra y 8 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU3Njcy/pdf",
+      "votos": {
+        "favor": 73,
+        "contra": 30,
+        "abstencion": 8
+      }
+    },
+    {
+      "fecha": "2024-12-11",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - RATIFICACIÓN DEL ACUERDO DE JUNTA DE PORTAVOCES (APROBADO)"
+    },
+    {
+      "fecha": "2024-12-11",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 11 DE DICIEMBRE DE 2024, ACORDÓ LA EXONERACIÓN DE PLAZO PARA REALIZAR LA SEGUNDA VOTACIÓN",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU3NzE0/pdf"
+    },
+    {
+      "fecha": "2024-12-04",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 61 votos a favor, 25 en contra y 10 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU3NzM5/pdf",
+      "votos": {
+        "favor": 61,
+        "contra": 25,
+        "abstencion": 10
+      }
+    },
+    {
+      "fecha": "2024-12-04",
+      "estado": "EN CUARTO INTERMEDIO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN (12:54 HORAS) - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES; LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS; Y LEY 28360, LEY DE ELECCIONES DE REPRESENTANTES ANTE EL PARLAMENTO ANDINO, PARA ADECUAR LA NORMATIVA ELECTORAL AL PROCESO DE ELECCIONES DEL CONGRESO BICAMERAL"
+    },
+    {
+      "fecha": "2024-12-04",
+      "estado": "EN CUARTO INTERMEDIO",
+      "detalle": "PASÓ A UN CUARTO INTERMEDIO"
+    },
+    {
+      "fecha": "2024-12-04",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES; LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS; Y LEY 28360, LEY DE · ELECCIONES DE REPRESENTANTES ANTE EL PARLAMENTO ANDINO, PARA ADECUAR LA NORMATIVA ELECTORAL AL PROCESO DE ELECCIONES DEL CONGRESO BICAMERAL"
+    },
+    {
+      "fecha": "2024-12-02",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 2 DE DICIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA. DE CONFORMIDAD CON EL ARTÍCULO 78 DEL REGLAMENTO DEL CONGRESO, EL DICTAMEN SE PUEDE DEBATIR Y VOTAR A PARTIR DEL 4 DE DICIEMBRE DE 2024"
+    },
+    {
+      "fecha": "2024-11-26",
+      "estado": "CON DICTAMEN",
+      "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES; LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS; Y LEY 28360, LEY DE ELECCIONES DE REPRESENTANTES ANTE EL PARLAMENTO ANDINO, PARA ADECUAR LA NORMATIVA ELECTORAL AL PROCESO DE ELECCIONES DEL CONGRESO BICAMERAL (EN RELATORÍA 26/11/2024)"
+    },
+    {
+      "fecha": "2024-11-13",
+      "estado": "EN COMISIÓN",
+      "detalle": "Constitución y Reglamento"
+    },
+    {
+      "fecha": "2024-11-12",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE ESTABLECE EL PLAZO MÁXIMO DE AFILIACIÓN PARA PARTICIPAR EN LAS ELECCIONES GENERALES, REGIONALES Y MUNICIPALES, CON AJUSTES EXCEPCIONALES EN LOS PLAZOS DE AFILIACIÓN"
+    }
+  ]
+}

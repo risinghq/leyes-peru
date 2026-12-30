@@ -1,0 +1,37 @@
+{
+  "proyecto": "00594/2016-CR",
+  "acumulados": [
+    "00644/2016-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00594",
+  "seguimientos": [
+    {
+      "fecha": "2017-05-17",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 111 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0059420170517.pdf#page=2",
+      "votos": {
+        "favor": 111,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2017-05-25",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto en segunda votación por 86 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0059420170525.pdf#page=2",
+      "votos": {
+        "favor": 86,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2017-07-05",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30603",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30603-LEY.pdf"
+    }
+  ]
+}

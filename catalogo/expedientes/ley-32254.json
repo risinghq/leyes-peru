@@ -1,0 +1,124 @@
+{
+  "proyecto": "09432/2024-CR",
+  "acumulados": [
+    "03153/2022-CR",
+    "04424/2022-CR",
+    "04597/2022-CR",
+    "04783/2022-CR",
+    "06975/2023-CR",
+    "07023/2023-CR",
+    "07192/2023-CR",
+    "08331/2023-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2025-01-31",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 32254 - LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, A FIN DE RESTITUIR EL FINANCIAMIENTO PRIVADO DE PERSONAS JURÍDICAS Y DICTAR DISPOSICIONES PARA EL EMPLEO DEL FINANCIAMIENTO PÚBLICO"
+    },
+    {
+      "fecha": "2025-01-10",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 182 - LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, A FIN DE RESTITUIR EL FINANCIAMIENTO PRIVADO DE PERSONAS JURÍDICAS Y DICTAR DISPOSICIONES PARA EL EMPLEO DEL FINANCIAMIENTO PÚBLICO"
+    },
+    {
+      "fecha": "2025-01-07",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIxMjQw/pdf"
+    },
+    {
+      "fecha": "2025-01-07",
+      "estado": "EN RECONSIDERACIÓN",
+      "detalle": "RECONSIDERACIÓN PRESENTADA POR LA CONGRESISTA LUQUE IBARRA A LA SEGUNDA VOTACIÓN"
+    },
+    {
+      "fecha": "2025-01-07",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 14 votos a favor, 8 en contra y 2 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIxMjQ5/pdf",
+      "votos": {
+        "favor": 14,
+        "contra": 8,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2024-12-27",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIxMjU4/pdf"
+    },
+    {
+      "fecha": "2024-12-27",
+      "estado": "EN RECONSIDERACIÓN",
+      "detalle": "LA CONGRESISTA LUQUE IBARRA PRESENTÓ RECONSIDERACIÓN A LA VOTACIÓN DE LA PRIMERA VOTACIÓN"
+    },
+    {
+      "fecha": "2024-12-27",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 22 votos a favor, 6 en contra y 0 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIxMjY3/pdf",
+      "votos": {
+        "favor": 22,
+        "contra": 6,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2024-12-27",
+      "estado": "EN DEBATE DE LA COMISIÓN PERMANENTE",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, A FIN DE RESTITUIR EL FINANCIAMIENTO PRIVADO DE PERSONAS JURÍDICAS Y DICTAR DISPOSICIONES PARA EL EMPLEO DEL FINANCIAMIENTO PÚBLICO"
+    },
+    {
+      "fecha": "2024-12-27",
+      "estado": "EN DEBATE DE LA COMISIÓN PERMANENTE",
+      "detalle": "DURANTE LA SESIÓN DE LA COMISIÓN PERMANENTE SE PROCEDIÓ A DESACUMULAR EL PROYECTO DE LEY 1607 DEL DICTAMEN DE LA COMISIÓN DE CONSTITUCIÓN."
+    },
+    {
+      "fecha": "2024-12-11",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "ASISTENCIA Y VOTACIÓN -RECONSIDERACIÓN (APROBADA)"
+    },
+    {
+      "fecha": "2024-11-29",
+      "estado": "EN RECONSIDERACIÓN",
+      "detalle": "EL CONGRESISTA ALEGRÍA GARCÍA PRESENTÓ RECONSIDERACIÓN A LA VOTACIÓN DE LA CUESTIÓN PREVIA"
+    },
+    {
+      "fecha": "2024-11-29",
+      "estado": "EN COMISIÓN",
+      "detalle": "Constitución y Reglamento · ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A COMISIÓN (APROBADA)"
+    },
+    {
+      "fecha": "2024-11-29",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA VOTAR POR SEPARADO LA MODIFICACIÓN DEL ARTÍCULO 29 INCISO A) QUE HACE EL ARTÍCULO 1 DEL DICTAMEN (RECHAZADA"
+    },
+    {
+      "fecha": "2024-11-29",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 29 DE NOVIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2024-11-26",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 26 DE NOVIEMBRE DE 2024, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN, RESPECTO A LOS PROYECTOS DE LEY 1607, 3153, 4424, 4597, 4783, 6975, 7023, 7192, 8331 Y 9432, Y LA AMPLIACIÓN DE AGENDA."
+    },
+    {
+      "fecha": "2024-11-25",
+      "estado": "CON DICTAMEN",
+      "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, RESTITUYENDO EL FINANCIAMIENTO PRIVADO DE PERSONAS JURÍDICAS Y DICTA DISPOSICIONES PARA EL EMPLEO DEL FINANCIAMIENTO PÚBLJCO (EN RELATORÍA 25/11/2024)"
+    },
+    {
+      "fecha": "2024-11-06",
+      "estado": "EN COMISIÓN",
+      "detalle": "Constitución y Reglamento"
+    },
+    {
+      "fecha": "2024-11-06",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, PARA PROMOVER EL FINANCIAMIENTO PRIVADO EN LAS ORGANIZACIONES POLÍTICAS"
+    }
+  ]
+}

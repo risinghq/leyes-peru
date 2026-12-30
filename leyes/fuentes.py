@@ -1,8 +1,9 @@
 import hashlib
 import re
 from datetime import date
+from functools import cache
 
-from leyes.corpus import ROOT, exigir_https, leer_json
+from leyes.corpus import ROOT, a_json, exigir_https, leer_json
 
 CABECERA_DE_PAGINA = re.compile(r"^(Actualizado al \d|Fecha de Publicación:)")
 INICIO_DE_PARRAFO = re.compile(
@@ -14,13 +15,33 @@ GUION_OPCIONAL = "\u00ad"
 """En algunas capturas el SPIJ escribe con este carácter invisible el guion de «Artículo 4.-»."""
 
 
+def clave_de(ruta):
+    """El SPIJ numera sus normas; en las demás carpetas el nombre solo es único junto al de la carpeta."""
+    carpeta = ruta.parent.name
+    return ruta.stem if carpeta == "spij" else f"{carpeta}-{ruta.stem}"
+
+
+@cache
 def indice():
-    return leer_json("fuentes/indice.json")
+    """Los datos de cada texto archivado, que están a su lado en un archivo del mismo nombre."""
+    fichas = sorted((ROOT / "fuentes").glob("*/*.json"))
+    return {clave_de(ruta): {"archivo": str(texto_de(ruta)), **leer_json(ruta.relative_to(ROOT))} for ruta in fichas}
+
+
+def texto_de(ficha):
+    return ficha.relative_to(ROOT).with_suffix(".txt")
+
+
+def guardar(ubicacion, contenido, ficha):
+    """Archiva un texto y sus datos, con la huella del texto."""
+    texto = ROOT / ubicacion
+    texto.write_bytes(contenido)
+    texto.with_suffix(".json").write_text(a_json(ficha | {"sha256": resumen(contenido)}), encoding="utf-8")
 
 
 def fuente(clave):
     if clave not in indice():
-        raise ValueError(f"captura fuera del índice de fuentes: {clave}")
+        raise ValueError(f"captura sin archivar en fuentes: {clave}")
     return indice()[clave]
 
 
@@ -74,10 +95,10 @@ def revisar():
         ruta = ROOT / registro["archivo"]
         if resumen(ruta.read_bytes()) != registro["sha256"]:
             raise ValueError(f"la captura no coincide con su huella: {clave}")
-        registradas.add(ruta)
+        registradas |= {ruta, ruta.with_suffix(".json")}
 
-    archivadas = {ruta for ruta in (ROOT / "fuentes").rglob("*") if ruta.is_file()} - {ROOT / "fuentes/indice.json"}
+    archivadas = {ruta for ruta in (ROOT / "fuentes").rglob("*") if ruta.is_file()}
     if archivadas != registradas:
         sueltas = sorted(str(ruta.relative_to(ROOT)) for ruta in archivadas ^ registradas)
-        raise ValueError(f"capturas sin registrar en el índice: {sueltas}")
-    return len(registradas)
+        raise ValueError(f"textos sin sus datos en fuentes: {sueltas}")
+    return len(indice())

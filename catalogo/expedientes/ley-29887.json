@@ -1,0 +1,35 @@
+{
+  "proyecto": "01176/2011-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01176",
+  "seguimientos": [
+    {
+      "fecha": "2012-05-24",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 84 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/2a96cdb63f5e54d105257a14007bb7c5/$FILE/AV0117624052012.pdf#page=2",
+      "votos": {
+        "favor": 84,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2012-05-24",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 81 votos a favor, uno en contra y 2 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/6eb2fd7e57b39b4f05257a14007be381/$FILE/ESV0117624052012.pdf#page=2",
+      "votos": {
+        "favor": 81,
+        "contra": 1,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2012-06-20",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29887",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/be04b5dba09d3c5405257a23004e1843/$FILE/29887.pdf"
+    }
+  ]
+}

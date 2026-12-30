@@ -1,0 +1,35 @@
+{
+  "proyecto": "03493/2009-PE",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/03493",
+  "seguimientos": [
+    {
+      "fecha": "2010-03-17",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 59 votos a favor, 10 en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/3a103ad777642893052576f300611857/$FILE/AV0349317032010..pdf#page=2",
+      "votos": {
+        "favor": 59,
+        "contra": 10,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2010-03-17",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 58 votos a favor, 9 en contra y una abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/e8aeb1d87a88624d052576f300615061/$FILE/AV0349317032010.pdf#page=2",
+      "votos": {
+        "favor": 58,
+        "contra": 9,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2010-03-26",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29514",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/f4ecef826c37e54f052576f3007998fd/$FILE/29514.pdf"
+    }
+  ]
+}

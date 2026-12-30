@@ -1,0 +1,51 @@
+{
+  "proyecto": "05820/2020-CR",
+  "acumulados": [
+    "02903/2017-CR",
+    "03880/2018-CR",
+    "04057/2018-CR",
+    "04473/2018-CR",
+    "05027/2020-CR",
+    "05031/2020-CR",
+    "05078/2020-CR",
+    "05079/2020-CR",
+    "05080/2020-CR",
+    "05212/2020-CR",
+    "05285/2020-CR",
+    "05305/2020-CR",
+    "05367/2020-CR",
+    "05516/2020-CR",
+    "05765/2020-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/02903",
+  "seguimientos": [
+    {
+      "fecha": "2020-08-07",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 76 votos a favor, 10 en contra y 35 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNTS02903-20200807.pdf#page=1",
+      "votos": {
+        "favor": 76,
+        "contra": 10,
+        "abstencion": 35
+      }
+    },
+    {
+      "fecha": "2020-08-07",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 66 votos a favor, 10 en contra y 47 abstenciones. Después rechazó reconsiderar la exoneración, por 31 votos a favor, 73 en contra y 15 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNESV02903-20200807.pdf#page=1",
+      "votos": {
+        "favor": 66,
+        "contra": 10,
+        "abstencion": 47
+      }
+    },
+    {
+      "fecha": "2020-08-22",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 31038",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31038-LEY.pdf"
+    }
+  ]
+}

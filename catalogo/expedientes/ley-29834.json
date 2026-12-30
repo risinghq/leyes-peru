@@ -1,0 +1,35 @@
+{
+  "proyecto": "00175/2011-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00175",
+  "seguimientos": [
+    {
+      "fecha": "2012-01-11",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 101 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/f142c7f03c6ae77605257987006e046f/$FILE/AV0017511012012.pdf#page=2",
+      "votos": {
+        "favor": 101,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2012-01-11",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 99 votos a favor, ninguno en contra y una abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/b507867f4c283e1c05257987006e4002/$FILE/ESV0017511012012.pdf#page=2",
+      "votos": {
+        "favor": 99,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2012-02-02",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 29834",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos//ExpVirPal/Normas_Legales/29834-LEY.pdf"
+    }
+  ]
+}

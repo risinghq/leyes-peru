@@ -1,0 +1,60 @@
+{
+  "proyecto": "00638/2001-CR",
+  "acumulados": [
+    "00747/2001-CR",
+    "00904/2001-CR",
+    "01383/2001-PE",
+    "01498/2001-CR",
+    "01744/2001-CR",
+    "01814/2001-CR",
+    "01831/2001-CR",
+    "02012/2001-CR",
+    "02597/2001-CR",
+    "02781/2001-CR",
+    "02835/2001-CR",
+    "03803/2002-CR",
+    "04241/2002-CR",
+    "04854/2002-CR",
+    "05051/2002-CR",
+    "05175/2002-CR",
+    "05195/2002-CR",
+    "05515/2002-CR",
+    "05826/2002-CR",
+    "07458/2002-CR",
+    "07649/2002-GL",
+    "07918/2003-CR",
+    "07921/2003-CR",
+    "07988/2003-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00638",
+  "seguimientos": [
+    {
+      "fecha": "2003-08-28",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 53 votos a favor, 2 en contra y 9 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/9ed031cf076d5614052574e50075b118/$FILE/AV00638280803.pdf#page=2",
+      "votos": {
+        "favor": 53,
+        "contra": 2,
+        "abstencion": 9
+      }
+    },
+    {
+      "fecha": "2003-09-04",
+      "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en segunda votación por 55 votos a favor, ninguno en contra y 4 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/7558b6f9eac6d4d3052574e500757438/$FILE/AV00638040903.pdf#page=2",
+      "votos": {
+        "favor": 55,
+        "contra": 0,
+        "abstencion": 4
+      }
+    },
+    {
+      "fecha": "2003-09-26",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28077",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/393ede3c8e236929052574ad0054cf40/$FILE/L%2028077.pdf"
+    }
+  ]
+}

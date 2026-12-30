@@ -1,0 +1,68 @@
+{
+  "proyecto": "01793/2021-PJ",
+  "acumulados": [],
+  "seguimientos": [
+    {
+      "fecha": "2022-10-26",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 31592 - LEY QUE MODIFICA EL CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, EN LO RELACIONADO CON LA CONDENA DEL ABSUELTO, PARA GARANTIZAR EL DERECHO A LA PLURALIDAD DE INSTANCIA DEL CONDENADO"
+    },
+    {
+      "fecha": "2022-10-26",
+      "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detalle": "LEY N° 31592"
+    },
+    {
+      "fecha": "2022-10-04",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 27 - LEY QUE MODIFICA EL CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, EN LO RELACIONADO CON LA CONDENA DEL ABSUELTO, PARA GARANTIZAR EL DERECHO A LA PLURALIDAD DE INSTANCIA DEL CONDENADO."
+    },
+    {
+      "fecha": "2022-09-22",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 99 votos a favor, 0 en contra y 1 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTUxMDQ=/pdf",
+      "votos": {
+        "favor": 99,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2022-09-22",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 102 votos a favor, 0 en contra y 1 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTUxMDU=/pdf",
+      "votos": {
+        "favor": 102,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2022-09-22",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA Y DERECHOS HUMANNOS"
+    },
+    {
+      "fecha": "2022-09-14",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE SETIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2022-07-13",
+      "estado": "CON DICTAMEN",
+      "detalle": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PROCESAL PENAL, EN LO RELACIONADO CON LA CONDENA DEL ABSUELTO, PARA GARANTIZAR EL DERECHO A LA PLURALIDAD DE INSTANCIA DEL CONDENADO (EN RELATORÍA 13/07/22)"
+    },
+    {
+      "fecha": "2022-04-26",
+      "estado": "EN COMISIÓN",
+      "detalle": "Justicia y Derechos Humanos"
+    },
+    {
+      "fecha": "2022-04-21",
+      "estado": "PRESENTADO",
+      "detalle": "REFORMA DE LOS ARTÍCULOS 419.2, 425.3 DEL NUEVO CÓDIGO PROCESAL PENAL"
+    }
+  ]
+}

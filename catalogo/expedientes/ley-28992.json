@@ -1,0 +1,35 @@
+{
+  "proyecto": "00319/2006-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00319",
+  "seguimientos": [
+    {
+      "fecha": "2007-03-22",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 81 votos a favor, uno en contra y una abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/1f8a3efa6007d5f6052572e9005fb322/$FILE/AV00319220307.pdf#page=2",
+      "votos": {
+        "favor": 81,
+        "contra": 1,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2007-03-22",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 82 votos a favor, ninguno en contra y una abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/cb68ad29a8b29476052572e90068d276/$FILE/AVSV00319220307.pdf#page=2",
+      "votos": {
+        "favor": 82,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2007-03-27",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28992",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/28992-LEY.pdf"
+    }
+  ]
+}

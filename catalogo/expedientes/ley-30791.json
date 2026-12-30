@@ -1,0 +1,34 @@
+{
+  "proyecto": "00582/2016-CR",
+  "acumulados": [
+    "00608/2016-CR",
+    "00672/2016-CR",
+    "02655/2017-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00582",
+  "seguimientos": [
+    {
+      "fecha": "2018-04-05",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 94 votos a favor, ninguno en contra y 2 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0058220180405.pdf#page=2",
+      "votos": {
+        "favor": 94,
+        "contra": 0,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2018-05-10",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "La ficha de seguimiento del Proyecto 00582/2016-CR imprime «Dispensado 2da Votación - por Acuerdo de la Junta de Portavoces/1118 y 1119-2017-2018-ADP-D/CR O.M. comunica a Pdtes. Coms. Trabajo y de Economía que J.Portavoces dispensó segunda votación».",
+      "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/DC07743BDA455F6C05258065007DD39B"
+    },
+    {
+      "fecha": "2018-06-13",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30791",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30791-LEY.pdf"
+    }
+  ]
+}

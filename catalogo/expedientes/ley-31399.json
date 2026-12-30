@@ -1,0 +1,109 @@
+{
+  "proyecto": "00644/2021-CR",
+  "acumulados": [],
+  "seguimientos": [
+    {
+      "fecha": "2022-01-30",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 31399 - LEY QUE FORTALECE EL PROCESO DE APROBACIÓN DE LEYES DE REFORMA CONSTITUCIONAL REGULADO EN LOS ARTÍCULOS 40 Y 44 DE LA LEY 26300, LEY DE LOS DERECHOS DE PARTICIPACIÓN Y CONTROL CIUDADANOS"
+    },
+    {
+      "fecha": "2022-01-25",
+      "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detalle": "LEY N° 31399"
+    },
+    {
+      "fecha": "2022-01-25",
+      "estado": "AUTÓGRAFA",
+      "detalle": "LEY QUE FORTALECE EL PROCESO DE APROBACIÓN DE LEYES DE REFORMA CONSTITUCIONAL REGULADO EN LOS ARTÍCULOS 40 Y 44 DE LA LEY 26300, LEY DE LOS DERECHOS DE PARTICIPACIÓN Y CONTROL CIUDADANOS (INSISTENCIA)"
+    },
+    {
+      "fecha": "2022-01-21",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA · 71 votos a favor, 44 en contra y 0 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIyNzc=/pdf",
+      "votos": {
+        "favor": 71,
+        "contra": 44,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2022-01-21",
+      "estado": "CON DICTAMEN",
+      "detalle": "Constitución y Reglamento · EN MINORÍA - ALLANAMIENTO - ALLANAMIENTO - LEY QUE FORTALECE EL PROCESO DE APROBACIÓN DE LEYES DE REFORMA CONSTITUCIONAL REGULADO EN LOS ARTÍCULOS 40 Y 44 DE LA LEY 26300, LEY DE LOS DERECHOS DE PARTICIPACIÓN Y CONTROL CIUDADANOS - CONGRESISTAS BELLIDO UGARTE; BALCAZAR ZELADA; QUITO SARMIENTO; CERRÓN ROJAS"
+    },
+    {
+      "fecha": "2022-01-21",
+      "estado": "CON DICTAMEN",
+      "detalle": "Constitución y Reglamento · EN MINORÍA - ALLANAMIENTO - ALLANAMIENTO - LEY QUE FORTALECE EL PROCESO DE APROBACIÓN DE LEYES DE REFORMA CONSTITUCIONAL REGULADO EN LOS ARTÍCULOS 40 Y 44 DE LA LEY 26300, LEY DE LOS DERECHOS DE PARTICIPACIÓN Y CONTROL CIUDADANOS - CONGRESISTA REYMUNDO MERCADO"
+    },
+    {
+      "fecha": "2022-01-20",
+      "estado": "ORDEN DEL DÍA",
+      "detalle": "EXONERACIÓN DE PLAZO DE PUBLICACIÓN Y AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2022-01-19",
+      "estado": "CON DICTAMEN",
+      "detalle": "Constitución y Reglamento · EN MAYORÍA - INSISTENCIA - INSISTENCIA - LEY QUE FORTALECE EL PROCESO DE APROBACIÓN DE LEYES DE REFORMA CONSTITUCIONAL REGULADO EN LOS ARTÍCULOS 40 Y 44 DE LA LEY 26300, LEY DE LOS DERECHOS DE PARTICIPACIÓN Y CONTROL CIUDADANOS"
+    },
+    {
+      "fecha": "2022-01-13",
+      "estado": "EN COMISIÓN",
+      "detalle": "Constitución y Reglamento · AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "fecha": "2021-12-17",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 38 - LEY QUE FORTALECE EL PROCESO DE APROBACIÓN DE LEYES DE REFORMA CONSTITUCIONAL REGULADO EN LOS ARTÍCULOS 40 Y 44 DE LA LEY 26300, LEY DE LOS DERECHOS DE PARTICIPACIÓN Y CONTROL CIUDADANOS"
+    },
+    {
+      "fecha": "2021-12-16",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 78 votos a favor, 41 en contra y 3 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTYxOQ==/pdf",
+      "votos": {
+        "favor": 78,
+        "contra": 41,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2021-12-16",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 76 votos a favor, 43 en contra y 3 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTYxOA==/pdf",
+      "votos": {
+        "favor": 76,
+        "contra": 43,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2021-12-16",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE CONSTITUCIÓN (RECHAZADA)"
+    },
+    {
+      "fecha": "2021-12-09",
+      "estado": "ORDEN DEL DÍA",
+      "detalle": "AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2021-11-30",
+      "estado": "CON DICTAMEN",
+      "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE FORTALECE EL PROCESO DE APROBACIÓN DE LEYES DE REFORMA CONSTITUCIONAL REGULADO EN LOS ARTÍCULOS 40 Y 44 DE LA LEY 26300, LEY DE LOS DERECHOS DE PARTICIPACIÓN Y CONTROL CIUDADANO"
+    },
+    {
+      "fecha": "2021-11-08",
+      "estado": "EN COMISIÓN",
+      "detalle": "Constitución y Reglamento"
+    },
+    {
+      "fecha": "2021-11-04",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE MODIFICA LOS ARTÍCULOS 19, 40 Y 44 DE LA LEY 26300, LEY DE LOS DERECHOS DE PARTICIPACIÓN Y CONTROL CIUDADANOS"
+    }
+  ]
+}

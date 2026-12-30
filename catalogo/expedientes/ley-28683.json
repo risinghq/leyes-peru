@@ -1,0 +1,30 @@
+{
+  "proyecto": "11326/2004-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/11326",
+  "seguimientos": [
+    {
+      "fecha": "2005-05-18",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 58 votos a favor, 2 en contra y 16 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/d75cdbf83f27ae880525745200700828/$FILE/AV11326180505.pdf#page=2",
+      "votos": {
+        "favor": 58,
+        "contra": 2,
+        "abstencion": 16
+      }
+    },
+    {
+      "fecha": "2006-02-16",
+      "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detalle": "La Comisión Permanente aprobó el texto. El Diario de los Debates no imprime cifras. La transcripción nombra a once congresistas que votaron a favor.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/201c5ea29586e13b05257482005d23a2/$FILE/TSCP09160206.pdf#page=84"
+    },
+    {
+      "fecha": "2006-03-11",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28683",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/1e5b48699d5fe56605257a36005e03af/$FILE/28683.pdf"
+    }
+  ]
+}

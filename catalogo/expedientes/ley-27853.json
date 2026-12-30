@@ -1,0 +1,40 @@
+{
+  "proyecto": "02553/2001-CR",
+  "acumulados": [
+    "02404/2001-CR",
+    "02729/2001-CR",
+    "03119/2001-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/02553",
+  "seguimientos": [
+    {
+      "fecha": "2002-07-18",
+      "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detalle": "La Comisión Permanente aprobó el texto por 16 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/be5dd6669243627b0525751b006c20f1/$FILE/DV02553180702.pdf",
+      "votos": {
+        "favor": 16,
+        "contra": 0,
+        "abstencion": 0
+      },
+      "sin_lista": "La hoja de la Comisión Permanente solo da el total."
+    },
+    {
+      "fecha": "2002-09-26",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 50 votos a favor, 1 en contra y 10 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/95347c58fb45650b0525751c00543799/$FILE/AV02553260902...pdf#page=2",
+      "votos": {
+        "favor": 50,
+        "contra": 1,
+        "abstencion": 10
+      }
+    },
+    {
+      "fecha": "2002-10-23",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27853",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/f02dfe6596c14c6d052574ac005d559a/$FILE/L%2027853.pdf"
+    }
+  ]
+}

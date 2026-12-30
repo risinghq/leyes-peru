@@ -1,0 +1,39 @@
+{
+  "proyecto": "02938/2017-JNE",
+  "acumulados": [
+    "06171/2020-JNE",
+    "06191/2020-CR",
+    "06228/2020-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/02938",
+  "seguimientos": [
+    {
+      "fecha": "2021-04-22",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 97 votos a favor, 8 en contra y 4 abstenciones.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0293820210422.pdf#page=2",
+      "votos": {
+        "favor": 97,
+        "contra": 8,
+        "abstencion": 4
+      }
+    },
+    {
+      "fecha": "2021-04-22",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 96 votos a favor, 8 en contra y 5 abstenciones.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0293820210422.pdf#page=2",
+      "votos": {
+        "favor": 96,
+        "contra": 8,
+        "abstencion": 5
+      }
+    },
+    {
+      "fecha": "2021-05-15",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 31196",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31196-LEY.pdf"
+    }
+  ]
+}

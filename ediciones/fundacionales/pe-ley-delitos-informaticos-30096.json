@@ -1,0 +1,14 @@
+{
+  "title": "Ley de Delitos Informáticos",
+  "instrument": "Ley N.° 30096",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120030",
+    "format": "application/pdf",
+    "cover_date": "2026-11-08",
+    "text_cutoff_date": "2026-11-08",
+    "pdf_sha256": "948c2698352dfc12d283228ec281e26229bab507ca796c00aa027486db6bb22c"
+  },
+  "sha256": "32dd8e209dbbad9ca6e3a31c6f81154d5cbbc1b3602deabb56676c9a7001b341",
+  "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 2 4. Retains amendment notes."
+}

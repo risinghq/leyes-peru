@@ -1,0 +1,133 @@
+{
+  "proyecto": "01269/2021-CR",
+  "acumulados": [
+    "01147/2021-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2023-03-22",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 31716 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1297, DECRETO LEGISLATIVO PARA LA PROTECCIÓN DE NIÑAS, NIÑOS Y ADOLESCENTES SIN CUIDADOS PARENTALES O EN RIESGO DE PERDERLOS"
+    },
+    {
+      "fecha": "2023-03-21",
+      "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detalle": "LEY N° 31716"
+    },
+    {
+      "fecha": "2023-03-21",
+      "estado": "AUTÓGRAFA",
+      "detalle": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1297, DECRETO LEGISLATIVO PARA LA PROTECCIÓN DE NIÑAS, NIÑOS Y ADOLESCENTES SIN CUIDADOS PARENTALES O EN RIESGO DE PERDERLOS (INSISTENCIA)"
+    },
+    {
+      "fecha": "2023-03-09",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 89 votos a favor, 5 en contra y 1 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTA2MjA=/pdf",
+      "votos": {
+        "favor": 89,
+        "contra": 5,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2023-03-07",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE MARZO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA."
+    },
+    {
+      "fecha": "2023-02-23",
+      "estado": "CON DICTAMEN",
+      "detalle": "Mujer y Familia · EN MAYORÍA - INSISTENCIA - INSISTENCIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1297, DECRETO LEGISLATIVO PARA LA PROTECCIÓN DE NIÑAS, NIÑOS Y ADOLESCENTES SIN CUIDADOS PARENTALES O EN RIESGO DE PERDERLOS (EN RELATORÍA 23/02/2023)"
+    },
+    {
+      "fecha": "2022-07-20",
+      "estado": "EN COMISIÓN",
+      "detalle": "Mujer y Familia"
+    },
+    {
+      "fecha": "2022-07-19",
+      "estado": "AUTÓGRAFA OBSERVADA",
+      "detalle": "AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "fecha": "2022-06-28",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 198 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1297, DECRETO LEGISLATIVO PARA LA PROTECCIÓN DE NIÑAS, NIÑOS Y ADOLESCENTES SIN CUIDADOS PARENTALES O EN RIESGO DE PERDERLOS"
+    },
+    {
+      "fecha": "2022-06-02",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 98 votos a favor, 0 en contra y 6 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTA2Mjc=/pdf",
+      "votos": {
+        "favor": 98,
+        "contra": 0,
+        "abstencion": 6
+      }
+    },
+    {
+      "fecha": "2022-06-02",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 103 votos a favor, 0 en contra y 4 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTA2Mzg=/pdf",
+      "votos": {
+        "favor": 103,
+        "contra": 0,
+        "abstencion": 4
+      }
+    },
+    {
+      "fecha": "2022-06-02",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN (APROBADA)"
+    },
+    {
+      "fecha": "2022-05-19",
+      "estado": "EN RECONSIDERACIÓN",
+      "detalle": "RECONSIDERACIÓN DE LA VOTACIÓN DEL TEXTO SUSTITUTORIO - CONGRESISTA MEDINA HERMOSILLA"
+    },
+    {
+      "fecha": "2022-03-31",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 96 votos a favor, 0 en contra y 0 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTA2NTY=/pdf",
+      "votos": {
+        "favor": 96,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2022-03-31",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 101 votos a favor, 0 en contra y 0 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTA2NjA=/pdf",
+      "votos": {
+        "favor": 101,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2022-03-08",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "EXONERACIÓN DE PLAZO DE PUBLICACIÓN DEL DICTAMEN DE LA COMISIÓN DE MUJER Y EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE JUSTICIA, Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2022-03-07",
+      "estado": "CON DICTAMEN",
+      "detalle": "Mujer y Familia · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1297, DECRETO LEGISLATIVO PARA LA PROTECCIÓN DE NIÑAS, NIÑOS Y ADOLESCENTES SIN CUIDADOS PARENTALES O EN RIESGO DE PERDERLOS"
+    },
+    {
+      "fecha": "2022-02-10",
+      "estado": "EN COMISIÓN",
+      "detalle": "Mujer y Familia"
+    },
+    {
+      "fecha": "2022-02-08",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE INCORPORA EL ARTÍCULO 5.1 EN EL ARTÍCULO 5 DEL DECRETO LEGISLATIVO 1297 - DECRETO LEGISLATIVO PARA LA PROTECCIÓN DE NIÑAS, NIÑOS Y ADOLESCENTES SIN CUIDADOS PARENTALES O EN RIESGO DE PERDERLOS"
+    }
+  ]
+}

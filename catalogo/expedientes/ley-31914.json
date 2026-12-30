@@ -1,0 +1,78 @@
+{
+  "proyecto": "04952/2022-CR",
+  "acumulados": [],
+  "seguimientos": [
+    {
+      "fecha": "2023-10-28",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 31914 - LEY QUE MODIFICA LA LEY 28976, LEY MARCO DE LICENCIA DE FUNCIONAMIENTO, PARA REGULAR LOS SUPUESTOS DE CLAUSURA DE ESTABLECIMIENTOS"
+    },
+    {
+      "fecha": "2023-10-27",
+      "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detalle": "LEY N° 31914"
+    },
+    {
+      "fecha": "2023-10-13",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 46 - LEY QUE MODIFICA LA LEY 28976, LEY MARCO DE LICENCIA DE FUNCIONAMIENTO, PARA REGULAR LOS SUPUESTOS DE CLAUSURA DE ESTABLECIMIENTOS"
+    },
+    {
+      "fecha": "2023-10-05",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 85 votos a favor, 19 en contra y 11 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM0MDU4/pdf",
+      "votos": {
+        "favor": 85,
+        "contra": 19,
+        "abstencion": 11
+      }
+    },
+    {
+      "fecha": "2023-10-05",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE CONSTITUCIÓN Y REGLAMENTO · 86 votos a favor, 22 en contra y 9 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM0MDU3/pdf",
+      "votos": {
+        "favor": 86,
+        "contra": 22,
+        "abstencion": 9
+      }
+    },
+    {
+      "fecha": "2023-10-05",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE CONSTITUCIÓN (RECHAZADA)"
+    },
+    {
+      "fecha": "2023-10-05",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LAS COMISIONES DE CONSTITUCIÓN Y DE DESCENTRALIZACIÓN - LEY QUE MODIFICA LA LEY 28976, LEY MARCO DE LICENCIA DE FUNCIONAMIENTO, PARA REGULAR LOS SUPUESTOS DE CLAUSURA DE ESTABLECIMIENTOS"
+    },
+    {
+      "fecha": "2023-10-04",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 4 DE OCTUBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2023-09-21",
+      "estado": "CON DICTAMEN",
+      "detalle": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28976, LEY MARCO DE LICENCIA DE FUNCIONAMIENTO, PARA REGULAR LOS SUPUESTOS DE CLAUSURA DE ESTABLECIMIENTOS"
+    },
+    {
+      "fecha": "2023-06-22",
+      "estado": "CON DICTAMEN",
+      "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE FORTALECE LAS LIBERTADES DE EMPRESA Y COMERCIO RECONOCIDAS EN EL ARTÍCULO 59 DE LA CONSTITUCIÓN POLÍTICA DEL PERÚ AL PRECISAR LAS CAUSALES DE CLAUSURA MUNICIPAL DE ESTABLECIMIENTOS"
+    },
+    {
+      "fecha": "2023-05-15",
+      "estado": "EN COMISIÓN",
+      "detalle": "Constitución y Reglamento · Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+    },
+    {
+      "fecha": "2023-05-10",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE FORTALECE EL ARTÍCULO 59° DE LA CONSTITUCIÓN POLÍTICA DEL PERÚ Y LAS LIBERTADES DE EMPRESA Y COMERCIO."
+    }
+  ]
+}

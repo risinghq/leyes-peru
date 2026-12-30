@@ -1,0 +1,27 @@
+{
+  "proyecto": "00492/2001-CR",
+  "acumulados": [
+    "00610/2001-CR",
+    "00947/2001-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/52F9BC0D1D2B13DF052575A2004E4047?OpenDocument",
+  "seguimientos": [
+    {
+      "fecha": "2002-04-18",
+      "estado": "APROBADO EN EL PLENO",
+      "detalle": "El Pleno aprobó el proyecto por 71 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/3ba1fd22f2243885052575a100822893/$FILE/AV00492180402.pdf#page=2",
+      "votos": {
+        "favor": 71,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2002-05-14",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27723",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/ebeed8f529a208ea052574ab006de3ee/$FILE/L27723.pdf"
+    }
+  ]
+}

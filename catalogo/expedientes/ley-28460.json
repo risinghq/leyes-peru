@@ -1,0 +1,24 @@
+{
+  "proyecto": "11767/2004-PE",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/B8D6966AB7B82F6605257498006E7512?OpenDocument",
+  "seguimientos": [
+    {
+      "fecha": "2004-12-14",
+      "estado": "APROBADO EN EL PLENO",
+      "detalle": "El Pleno aprobó el nuevo texto del proyecto por 85 votos a favor, 4 en contra y 5 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/650fa35bfaa8eb0e052574980072b53c/$FILE/AV11767141204.pdf#page=2",
+      "votos": {
+        "favor": 85,
+        "contra": 4,
+        "abstencion": 5
+      }
+    },
+    {
+      "fecha": "2005-01-11",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28460",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/e1a3366a1b7948ba0525749800728296/$FILE/28460.pdf"
+    }
+  ]
+}

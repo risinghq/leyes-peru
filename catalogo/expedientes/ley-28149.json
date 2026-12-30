@@ -1,0 +1,38 @@
+{
+  "proyecto": "07711/2003-PE",
+  "acumulados": [
+    "07923/2003-CR",
+    "07929/2003-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/07711",
+  "seguimientos": [
+    {
+      "fecha": "2003-12-04",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 77 votos a favor, ninguno en contra y una abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/4879aa402ee2d09c052574d7006f9b7f/$FILE/AV07711041203.pdf#page=2",
+      "votos": {
+        "favor": 77,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2003-12-10",
+      "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en segunda votación por 66 votos a favor, 10 en contra y 4 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/813f383b82a368af052574d7006f7c9d/$FILE/AV07711101203.pdf#page=2",
+      "votos": {
+        "favor": 66,
+        "contra": 10,
+        "abstencion": 4
+      }
+    },
+    {
+      "fecha": "2004-01-06",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28149",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/9b48d61ed098944a052574a20050de9f/$FILE/L%2028149.pdf"
+    }
+  ]
+}

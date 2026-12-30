@@ -1,0 +1,37 @@
+{
+  "proyecto": "07133/2020-CR",
+  "acumulados": [
+    "07607/2020-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/07133",
+  "seguimientos": [
+    {
+      "fecha": "2021-06-17",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 96 votos a favor, 1 en contra y 7 abstenciones.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV07133-20210617.pdf#page=2",
+      "votos": {
+        "favor": 96,
+        "contra": 1,
+        "abstencion": 7
+      }
+    },
+    {
+      "fecha": "2021-06-17",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 94 votos a favor, 1 en contra y 7 abstenciones.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/AVESV07133-20210617.pdf#page=2",
+      "votos": {
+        "favor": 94,
+        "contra": 1,
+        "abstencion": 7
+      }
+    },
+    {
+      "fecha": "2021-07-24",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 31308. El expediente identifica 07133/2021-CR, ‘Ley que modifica los artículos 452 y 453 del Nuevo Código Procesal Penal para adecuarlo a la Ley 31118, Ley de Reforma Constitucional que elimina la Inmunidad Parlamentaria’, y 07607/2021-CR, ‘Ley que garantiza la imparcialidad de las salas penales especiales en los procesos penales especiales por razón de la función’. La ley publicada modifica los artículos 450, 452, 453 y 454 del Código Procesal Penal.",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Ficha_Tecnica_Espanol/31308-FTE.pdf#page=1"
+    }
+  ]
+}

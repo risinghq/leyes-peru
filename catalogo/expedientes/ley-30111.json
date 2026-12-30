@@ -1,0 +1,35 @@
+{
+  "proyecto": "02470/2012-PE",
+  "acumulados": [],
+  "fuente": "https://www3.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/produccion/produccionlegislativa_2013-2014.pdf#page=23",
+  "seguimientos": [
+    {
+      "fecha": "2013-10-17",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 84 votos a favor, 0 en contra y 1 abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/377484d26546275005257c1d00506436/$FILE/AV0247017102013.pdf#page=2",
+      "votos": {
+        "favor": 84,
+        "contra": 0,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2013-10-17",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 52 votos a favor, 29 en contra y 1 abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/5f23711df371f21405257c1d0050806f/$FILE/ESV0247017102013.pdf#page=2",
+      "votos": {
+        "favor": 52,
+        "contra": 29,
+        "abstencion": 1
+      }
+    },
+    {
+      "fecha": "2013-11-26",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30111",
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/produccion/produccionlegislativa_2013-2014.pdf#page=23"
+    }
+  ]
+}

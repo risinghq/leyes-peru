@@ -1000,7 +1000,7 @@ class Lector:
                 raise ValueError(f"acción inválida para la derogación de un bloque: {resolucion['unidad']}")
             self.registrar_sin_aplicar(resolucion, linea, texto)
         elif not acto.fechado or acto.id not in self.actos:
-            self.pendiente(linea, "derogación de un bloque por una norma sin registrar en catalogo/actos.json", texto)
+            self.pendiente(linea, "derogación de un bloque por una norma sin registrar en catalogo/actos", texto)
         else:
             self.bloques_derogados.append((citada, linea, acto, "derogad"))
         return True

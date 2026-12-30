@@ -1,0 +1,24 @@
+{
+  "proyecto": "12901/2004-PE",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/12901",
+  "seguimientos": [
+    {
+      "fecha": "2005-06-22",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 65 votos a favor, ninguno en contra y 6 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/1d2e7a6ce27f75ed0525747500009ad2/$FILE/AV12901220605.pdf#page=2",
+      "votos": {
+        "favor": 65,
+        "contra": 0,
+        "abstencion": 6
+      }
+    },
+    {
+      "fecha": "2005-07-09",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28579",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/669dd5da10b8abd8052574750000b384/$FILE/28579.pdf"
+    }
+  ]
+}

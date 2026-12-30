@@ -1,0 +1,29 @@
+{
+  "proyecto": "00144/2001-CR",
+  "acumulados": [
+    "00158/2001-CR",
+    "00258/2001-CR",
+    "00330/2001-CR",
+    "00627/2001-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00144",
+  "seguimientos": [
+    {
+      "fecha": "2001-09-20",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el proyecto por 83 votos a favor, ninguno en contra y ninguna abstención.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/d0dd7846d873d4e4052575d2006d3efe/$FILE/AV00144200901.pdf#page=2",
+      "votos": {
+        "favor": 83,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2001-10-06",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27524",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/1098602b2146d374052574ab00517224/$FILE/L27524.pdf"
+    }
+  ]
+}

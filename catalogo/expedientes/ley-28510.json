@@ -1,0 +1,24 @@
+{
+  "proyecto": "12195/2004-PE",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/12195",
+  "seguimientos": [
+    {
+      "fecha": "2005-05-11",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 54 votos a favor, ninguno en contra y 13 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/2f4721ee4e06d4130525747b0079f32a/$FILE/AV12195110505.pdf#page=2",
+      "votos": {
+        "favor": 54,
+        "contra": 0,
+        "abstencion": 13
+      }
+    },
+    {
+      "fecha": "2005-05-17",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28510",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/998f9a18a283068f0525747b0079630a/$FILE/28510.pdf"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "proyecto": "10525/2024-CR",
+  "acumulados": [
+    "06573/2023-CR",
+    "07072/2023-CR",
+    "08746/2024-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2025-04-29",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 32314 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y LA LEY 30096, LEY DE DELITOS INFORMÁTICOS, PARA INCLUIR EL USO DE LA INTELIGENCIA ARTIFICIAL EN LA COMISIÓN DE DELITOS"
+    },
+    {
+      "fecha": "2025-04-22",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 263 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y LA LEY 30096, LEY DE DELITOS INFORMÁTICOS, PARA INCLUIR EL USO DE LA INTELIGENCIA ARTIFICIAL EN LA COMISIÓN DE DELITOS"
+    },
+    {
+      "fecha": "2025-04-16",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 80 votos a favor, 3 en contra y 4 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE1MTky/pdf",
+      "votos": {
+        "favor": 80,
+        "contra": 3,
+        "abstencion": 4
+      }
+    },
+    {
+      "fecha": "2025-04-16",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 90 votos a favor, 3 en contra y 3 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg1ODgw/pdf",
+      "votos": {
+        "favor": 90,
+        "contra": 3,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2025-04-16",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y LA LEY 30096, LEY DE DELITOS INFORMÁTICOS, PARA INCLUIR EL USO DE LA INTELIGENCIA ARTIFICIAL EN LA COMISIÓN DE DELITOS"
+    },
+    {
+      "fecha": "2025-04-15",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y LA LEY 30096, LEY DE DELITOS INFORMÁTICOS, PARA INCLUIR EL USO DE LA INTELIGENCIA ARTIFICIAL EN LA COMISIÓN DE DELITOS"
+    },
+    {
+      "fecha": "2025-04-14",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "DICTAMEN DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y LA LEY 30096, LEY DE DELITOS INFORMÁTICOS, PARA INCLUIR EL USO DE LA INTELIGENCIA ARTIFICIAL EN LA COMISIÓN DE DELITOS (EN RELATORÍA 14/4/2025)"
+    },
+    {
+      "fecha": "2025-04-14",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE ABRIL DE 2025, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN QUE PRESENTE LA COMISIÓN DE JUSTICIA Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2025-03-17",
+      "estado": "EN COMISIÓN",
+      "detalle": "Justicia y Derechos Humanos"
+    },
+    {
+      "fecha": "2025-03-14",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE MODIFICA LOS ARTÍCULOS 217, 218, 219, 220, 220-A, 220-B Y 220- C DEL DECRETO LEGISLATIVO N° 635, CÓDIGO PENAL, A FIN DE OPTIMIZAR LA PROTECCIÓN DE LOS DERECHOS DE PROPIEDAD INTELECTUAL ANTE LOS RIESGOS DE LA INTELIGENCIA ARTIFICIAL, Y EL ARTICULO 402 DEL A FIN DE OPTIMIZAR LA PREVENCIÓN DE LA VIOLENCIA CONTRA LA MUJER Y LOS INTEGRANTES DEL GRUPO FAMILIAR Y LOS DELITOS DE CORRUPCIÓN DE FUNCIONARIOS"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Reglamento de la Ley 30490, Ley de la Persona Adulta Mayor",
+  "instrument": "Decreto Supremo N.° 024-2021-MIMP",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=11",
+    "format": "application/pdf",
+    "cover_date": "2021-07-27",
+    "text_cutoff_date": "2021-07-27",
+    "pdf_sha256": "c12f854a7e2326eaac8c5cd0007f988c963ac27c96937e575453113c1922444c"
+  },
+  "sha256": "4cdce49fd01adb32148eb49f9686d55fb35bd04d0601f5220b6c89a29f0435c6",
+  "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 9 45 --sin-pie. Page 46: its two columns, then its table cell by cell, one row per line. Retains amendment notes."
+}

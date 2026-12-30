@@ -1,0 +1,23 @@
+{
+  "proyecto": "01205/1995-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/CAD7A1DD05429BF1052577490053D54F?OpenDocument",
+  "seguimientos": [
+    {
+      "fecha": "1996-04-03",
+      "estado": "APROBADO EN EL PLENO",
+      "detalle": "El Pleno aprobó por 69 votos a favor y 5 en contra el proyecto que sustituye el artículo 1236 del Código Civil.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/EB190B4C9DB9EE40052578160059FBC0/$FILE/SLO-1995-4C.pdf#page=2",
+      "votos": {
+        "favor": 69,
+        "contra": 5
+      }
+    },
+    {
+      "fecha": "1996-04-24",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 26598",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/956bf100b50b35390525774900539978/$FILE/L26598.pdf"
+    }
+  ]
+}

@@ -17,21 +17,15 @@ python -m leyes check
 On December 30, 2026 the archive has 425 texts: 355 `verificado` and 70
 `en revisión`. Every law in the list of El Peruano is archived and verified.
 
-## 1. Split the catalog
+## 1. Give each law one folder
 
-`catalogo/expedientes.json` holds the record of 1,116 acts in one file of 2.5
-MB. Each new law makes it longer, and two people who add a law edit the same
-file. Each record has its own key, so nothing needs them in one file.
+What is decided about one law is spread over `instrumentos`, `contrastes`,
+`revision`, `suspensiones`, `ultractividad`, `correcciones` and the
+`enmiendas-*` files, under three kinds of key. Put it all in
+`catalogo/normas/<law>/`.
 
-1. Give each act its own file, `catalogo/expedientes/<act>.json`.
-2. Do the same with `instrumentos.json`, `actos.json`, `fundacionales.json` and
-   `fuentes/indice.json`.
-3. Put all that is decided about one law in one folder. Today it is spread over
-   `instrumentos`, `contrastes`, `revision`, `suspensiones`, `ultractividad`,
-   `correcciones` and the `enmiendas-*` files, under three kinds of key.
-
-Each step closes when the program loads the same records as before and no file
-in `revision/` or `normas/` changes.
+The step closes when the program loads the same records as before and no derived
+file in `revision/` or `normas/` changes.
 
 ## 2. Build only what changed
 

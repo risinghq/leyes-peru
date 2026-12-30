@@ -1,0 +1,35 @@
+{
+  "proyecto": "02088/2012-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/02088",
+  "seguimientos": [
+    {
+      "fecha": "2013-12-05",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 69 votos a favor, 0 en contra y 0 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/d99575da99ebfbe305256f2e006d1cf0/ae9d7e7f86c6248505257c580067af43/$FILE/AV0208805122013.pdf#page=2",
+      "votos": {
+        "favor": 69,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2014-01-06",
+      "estado": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en segunda votación por 92 votos a favor, 0 en contra y 0 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/7c5118c502c5278205257c71006e2eb0/$FILE/ESV0208806012014.pdf#page=2",
+      "votos": {
+        "favor": 92,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2014-01-29",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30162",
+      "fuente": "https://www3.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/publicaciones-25/leyes-01-25.pdf#page=155"
+    }
+  ]
+}

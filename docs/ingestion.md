@@ -59,15 +59,14 @@ the state `verificado` accepts no annotation without a resolution. Then remove
 
 ## Record an act of the Constitution
 
-The Constitution accepts only acts listed in
-[`catalogo/actos.json`](../catalogo/actos.json). Before you apply a capture with
-a new reform:
+The Constitution accepts only acts with a file in
+[`catalogo/actos/`](../catalogo/actos). Before you apply a capture with a new
+reform:
 
-1. Capture the reform law from SPIJ into `fuentes/spij/` and add it to
-   [`fuentes/indice.json`](../fuentes/indice.json) with its URL, date and
-   SHA-256 hash.
-2. Add the act to `catalogo/actos.json` with its title, publication date,
-   capture and class.
+1. Capture the reform law from SPIJ into `fuentes/spij/`. The `.json` file
+   beside the text holds its URL, date and SHA-256 hash.
+2. Write `catalogo/actos/<act>.json` with the title, publication date, capture
+   and class of the act.
 3. If the law defers its commencement, add `vigencia` with the date, the clause,
    the source of the date and the rule used. If no source gives the date, do not
    apply the capture yet.
@@ -280,8 +279,8 @@ of the bill gives the draft its year, its suffix, the bills joined to it and one
 step for each dated approval. If the server fails, repeat the command: it
 downloads only what is missing.
 
-Complete the draft by eye. It has the format of
-[`catalogo/expedientes.json`](../catalogo/expedientes.json):
+Complete the draft by eye. Each of its laws has the format of a file in
+[`catalogo/expedientes/`](../catalogo/expedientes):
 
 - A bill number that ends in `??` has no proposer in the register or in the
   follow-up sheet. Read it on the first page of the bill, not in the minutes or
@@ -447,10 +446,11 @@ blank, run the tool on another computer and copy the directory of captures.
 3. If El Peruano has a compilation, extract the pages of the law from the PDF
    with `herramientas/extraer-codigos.py`, into a file with the key of the law
    as its name. Use `--sin-pie` when its pages have no footer. Then run
-   `python herramientas/registrar-fuente.py edicion`, which adds it to
-   [`catalogo/fundacionales.json`](../catalogo/fundacionales.json), and name it
-   in `contraste`. Add to `cabeceras` a regular expression for each thing the
-   edition prints around the law, such as page headers and the approving decree.
+   `python herramientas/registrar-fuente.py edicion`, which writes its data
+   beside it in [`ediciones/fundacionales/`](../ediciones/fundacionales), and
+   name it in `contraste`. Add to `cabeceras` a regular expression for each
+   thing the edition prints around the law, such as page headers and the
+   approving decree.
 
    Without a compilation, a law that no act has amended is compared with its own
    publication, on the first day in force. Register the text of the publication
@@ -530,7 +530,7 @@ articles, `unico` ends on that day and `1` starts.
 ## Amendments announced without their text
 
 Store the publication of the act in `fuentes/elperuano/` or `fuentes/congreso/`,
-add it to `catalogo/actos.json` and write one entry per article in the
+add its file to `catalogo/actos/` and write one entry per article in the
 `enmiendas` file, in the order in which the acts take effect:
 
 | Field             | Use                                                                                                        |
@@ -545,7 +545,7 @@ add it to `catalogo/actos.json` and write one entry per article in the
 | `por_reglamentar` | The change waits for another act. The value says which one, and `linea` is the line that proves it         |
 | `renumerar`       | The number the act cites and the number the archive uses                                                   |
 | `nota`            | The line of the annotation that announces the change, when it is not in the article                        |
-| `sin_nota`        | The act is later than the capture, so no annotation exists. Its date comes from `catalogo/actos.json`      |
+| `sin_nota`        | The act is later than the capture, so no annotation exists. Its date comes from `catalogo/actos/`          |
 | `nota_parcial`    | The capture notes the act in the article, or in the line of `nota`, and leaves out this part of the change |
 
 A passage of `tramos` goes to the end of the article unless `desde` and `hasta`

@@ -1,0 +1,118 @@
+{
+  "proyecto": "01698/2021-CR",
+  "acumulados": [
+    "00809/2021-CR",
+    "01043/2021-CR",
+    "01414/2021-PE"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2022-10-05",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 31583 - LEY QUE MODIFICA DIVERSOS ARTÍCULOS DEL NUEVO CÓDIGO PROCESAL CONSTITUCIONAL, LEY 31307, CON LA FINALIDAD DE ASEGURAR EL CORRECTO EJERCICIO DE LOS PROCESOS CONSTITUCIONALES"
+    },
+    {
+      "fecha": "2022-10-04",
+      "estado": "AUTÓGRAFA",
+      "detalle": "LEY QUE MODIFICA DIVERSOS ARTÍCULOS DEL NUEVO CÓDIGO PROCESAL CONSTITUCIONAL, LEY 31307, CON LA FINALIDAD DE ASEGURAR EL CORRECTO EJERCICIO DE LOS PROCESOS CONSTITUCIONALES (PROMULGACIÓN)"
+    },
+    {
+      "fecha": "2022-10-03",
+      "estado": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detalle": "LEY N° 31583"
+    },
+    {
+      "fecha": "2022-09-23",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 91 votos a favor, 0 en contra y 11 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTUyNjk=/pdf",
+      "votos": {
+        "favor": 91,
+        "contra": 0,
+        "abstencion": 11
+      }
+    },
+    {
+      "fecha": "2022-09-23",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, CON FECHA 23 DE SETIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2022-09-15",
+      "estado": "CON DICTAMEN",
+      "detalle": "Constitución y Reglamento · EN MAYORÍA - INSISTENCIA - INSISTENCIA EN LA AUTÓGRAFA DE LEY OBSERVADA POR EL PRESIDENTE DE LA REPÚBLICA (EN RELATORÍA 15/09/2022)"
+    },
+    {
+      "fecha": "2022-08-15",
+      "estado": "EN COMISIÓN",
+      "detalle": "Constitución y Reglamento"
+    },
+    {
+      "fecha": "2022-08-15",
+      "estado": "PRESENTADO",
+      "detalle": "AUTÓGRAFA DE LEY ODSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "fecha": "2022-07-21",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 243 - LEY QUE MODIFICA DIVERSOS ARTÍCULOS DEL NUEVO CÓDIGO PROCESAL CONSTITUCIONAL, LEY 31307, CON LA FINALIDAD DE ASEGURAR EL CORRECTO EJERCICIO DE LOS · PROCESOS CONSTITUCIONALES"
+    },
+    {
+      "fecha": "2022-07-14",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 87 votos a favor, 28 en contra y 0 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDIxNDI=/pdf",
+      "votos": {
+        "favor": 87,
+        "contra": 28,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2022-07-14",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2022-07-06",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 74 votos a favor, 37 en contra y 4 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTc4Nzk=/pdf",
+      "votos": {
+        "favor": 74,
+        "contra": 37,
+        "abstencion": 4
+      }
+    },
+    {
+      "fecha": "2022-07-06",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN"
+    },
+    {
+      "fecha": "2022-07-06",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE CONSTITUCIÓN (RECHAZADA)"
+    },
+    {
+      "fecha": "2022-06-30",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "fecha": "2022-06-14",
+      "estado": "CON DICTAMEN",
+      "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA DIVERSOS ARTÍCULOS DEL NUEVO CÓDIGO PROCESAL CONSTITUCIONAL, LEY 31307, CON LA FINALIDAD DE ASEGURAR EL CORRECTO EJERCICIO DE LOS PROCESOS CONSTITUCIONALES (EN RELATORÍA 15/06/22)"
+    },
+    {
+      "fecha": "2022-04-13",
+      "estado": "EN COMISIÓN",
+      "detalle": "Constitución y Reglamento"
+    },
+    {
+      "fecha": "2022-04-08",
+      "estado": "PRESENTADO",
+      "detalle": "LEY QUE MODIFICA EL ARTÍCULO 24 DEL NUEVO CÓDIGO PROCESAL CONSTITUCIONAL – LEY 31307"
+    }
+  ]
+}

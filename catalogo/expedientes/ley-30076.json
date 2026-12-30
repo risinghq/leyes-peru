@@ -1,0 +1,85 @@
+{
+  "proyecto": "00083/2011-CR",
+  "acumulados": [
+    "00166/2011-CR",
+    "00177/2011-CR",
+    "00179/2011-MP",
+    "00227/2011-CR",
+    "00241/2011-CR",
+    "00303/2011-CR",
+    "00306/2011-CR",
+    "00609/2011-CR",
+    "01024/2011-CR",
+    "01095/2011-CR",
+    "01113/2011-CR",
+    "01274/2011-CR",
+    "01275/2011-CR",
+    "01497/2012-PE",
+    "01580/2012-CR",
+    "01590/2012-CR",
+    "01627/2012-PJ",
+    "01652/2012-CR",
+    "01686/2012-CR",
+    "01860/2012-CR",
+    "01867/2012-PJ",
+    "01870/2012-CR",
+    "01872/2012-CR",
+    "01878/2012-CR",
+    "01886/2012-CR",
+    "01887/2012-CR",
+    "01912/2012-CR",
+    "01915/2012-CR",
+    "01916/2012-CR",
+    "01928/2012-CR",
+    "01951/2012-CR",
+    "01980/2012-PE",
+    "02043/2012-CR",
+    "02045/2012-CR",
+    "02049/2012-CR",
+    "02051/2012-CR",
+    "02052/2012-CR",
+    "02055/2012-CR",
+    "02056/2012-CR",
+    "02057/2012-CR",
+    "02100/2012-PE",
+    "02101/2011-PE",
+    "02129/2012-CR",
+    "02153/2012-CR",
+    "02154/2012-CR",
+    "02155/2012-CR",
+    "02156/2012-CR",
+    "02157/2012-CR",
+    "02168/2012-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00083",
+  "seguimientos": [
+    {
+      "fecha": "2013-07-16",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 73 votos a favor, 14 en contra y 3 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/f65ac91fedc09d2905257bb20060148c/$FILE/AV0008316072013.pdf#page=2",
+      "votos": {
+        "favor": 73,
+        "contra": 14,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2013-07-16",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 63 votos a favor, 16 en contra y 7 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/229ec5d65e078df605257bb2006030a4/$FILE/ESV0008316072013.pdf#page=2",
+      "votos": {
+        "favor": 63,
+        "contra": 16,
+        "abstencion": 7
+      }
+    },
+    {
+      "fecha": "2013-08-19",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30076",
+      "fuente": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/30076-FTE.pdf#page=1"
+    }
+  ]
+}

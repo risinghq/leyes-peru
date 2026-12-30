@@ -1,0 +1,50 @@
+{
+  "proyecto": "00176/2016-CR",
+  "acumulados": [
+    "00178/2016-CR",
+    "00877/2016-CR",
+    "01026/2016-CR",
+    "00347/2016-CR"
+  ],
+  "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/00176PL20190530.pdf#page=4",
+  "seguimientos": [
+    {
+      "fecha": "2018-05-10",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación por 91 votos a favor, 0 en contra y 0 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0017620180510.pdf#page=2",
+      "votos": {
+        "favor": 91,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2018-05-10",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 91 votos a favor, 0 en contra y 0 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0017620180510.pdf#page=2",
+      "votos": {
+        "favor": 91,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2018-06-07",
+      "estado": "ACLARACIÓN APROBADA EN EL PLENO",
+      "detalle": "El Pleno aprobó la aclaración del texto por 71 votos a favor, 0 en contra y 0 abstenciones.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVAC0017620180607.pdf#page=2",
+      "votos": {
+        "favor": 71,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2018-07-13",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "El seguimiento de 00176 agrupa 00178, 00877, 01026 y 00347. La ley modifica artículos del Código Penal y del Código de los Niños y Adolescentes para ampliar la protección frente a violencia contra mujeres e integrantes del grupo familiar."
+    }
+  ]
+}

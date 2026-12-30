@@ -1,0 +1,24 @@
+{
+  "proyecto": "04597/1998-PE",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/04597",
+  "seguimientos": [
+    {
+      "fecha": "1999-04-08",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el texto por 62 votos a favor, ninguno en contra y ninguna abstención. Reemplazó a una votación anterior del mismo día, que quedó sin efecto al corregirse el texto.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/2379709454d7cff505257dcd007a7f92/$FILE/AV04597080499.pdf#page=2",
+      "votos": {
+        "favor": 62,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "1999-04-20",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27089",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/f7e0496c3db80fe305257dcd0079a972/$FILE/L27089.pdf"
+    }
+  ]
+}

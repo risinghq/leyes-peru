@@ -1,0 +1,24 @@
+{
+  "proyecto": "00907/2000-CR",
+  "acumulados": [],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2000.nsf/ProyectosExpDigital/00907",
+  "seguimientos": [
+    {
+      "fecha": "2000-12-01",
+      "estado": "APROBADO",
+      "detalle": "El Pleno aprobó el proyecto por 77 votos a favor, 10 en contra y 4 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/028ea9d47a800a56052576c1005efbdf/$FILE/AV0090701122000.pdf#page=2",
+      "votos": {
+        "favor": 77,
+        "contra": 10,
+        "abstencion": 4
+      }
+    },
+    {
+      "fecha": "2000-12-07",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 27376",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/7464473655f300d9052576c1005f83fe/$FILE/L27376.pdf"
+    }
+  ]
+}

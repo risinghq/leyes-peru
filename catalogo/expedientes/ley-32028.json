@@ -1,0 +1,81 @@
+{
+  "proyecto": "06202/2023-DP",
+  "acumulados": [
+    "02358/2021-CR",
+    "03190/2022-CR"
+  ],
+  "seguimientos": [
+    {
+      "fecha": "2024-05-17",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "LEY N° 32028 - LEY QUE MODIFICA LA LEY 26520, LEY ORGÁNICA DE LA DEFENSORÍA DEL PUEBLO, PARA PROMOVER SU FORTALECIMIENTO INSTITUCIONAL"
+    },
+    {
+      "fecha": "2024-05-16",
+      "estado": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detalle": "LEY N° 32028"
+    },
+    {
+      "fecha": "2024-04-30",
+      "estado": "AUTÓGRAFA",
+      "detalle": "SOBRE N° 175 - LEY QUE MODIFICA LA LEY 26520, LEY ORGÁNICA DE LA DEFENSORÍA DEL PUEBLO, PARA PROMOVER SU FORTALECIMIENTO INSTITUCIONAL"
+    },
+    {
+      "fecha": "2024-04-17",
+      "estado": "APROBADO",
+      "detalle": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 84 votos a favor, 14 en contra y 3 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM5NzU1/pdf",
+      "votos": {
+        "favor": 84,
+        "contra": 14,
+        "abstencion": 3
+      }
+    },
+    {
+      "fecha": "2024-04-04",
+      "estado": "APROBADO 1ERA. VOTACIÓN",
+      "detalle": "ASISTENCIA Y VOTACIÓN – TEXTO SUSTITUTORIO · 72 votos a favor, 23 en contra y 2 abstenciones",
+      "fuente": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM5NzQ4/pdf",
+      "votos": {
+        "favor": 72,
+        "contra": 23,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2024-04-04",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 26520, LEY ORGÁNICA DE LA DEFENSORÍA DEL PUEBLO, PARA PROMOVER SU FORTALECIMIENTO INSTITUCIONAL"
+    },
+    {
+      "fecha": "2024-04-04",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "DURANTE LA SESIÓN DEL PLENO SE DESACUMULÓ EL PROYECTO DE LEY 3461 DEL DICTAMEN DE LA COMISIÓN DE CONSTITUCIÓN RECAÍDO EN EL PROYECTO DE LEY 2358 Y OTROS"
+    },
+    {
+      "fecha": "2024-04-02",
+      "estado": "EN AGENDA DEL PLENO",
+      "detalle": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 2 DE ABRIL DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA."
+    },
+    {
+      "fecha": "2023-12-04",
+      "estado": "ORDEN DEL DÍA",
+      "detalle": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 4 DE DICIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "fecha": "2023-11-23",
+      "estado": "CON DICTAMEN",
+      "detalle": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 26520, LEY ORGÁNICA DE LA DEFENSORÍA DEL PUEBLO PARA PROMOVER SU FORTALECIMIENTO INSTITUCIONAL (EN RELATORÍA 23/11/2023)"
+    },
+    {
+      "fecha": "2023-10-23",
+      "estado": "EN COMISIÓN",
+      "detalle": "Constitución y Reglamento"
+    },
+    {
+      "fecha": "2023-10-20",
+      "estado": "PRESENTADO",
+      "detalle": "LEY DE FORTALECIMIENTO INSTITUCIONAL DE LA DEFENSORÍA DEL PUEBLO"
+    }
+  ]
+}

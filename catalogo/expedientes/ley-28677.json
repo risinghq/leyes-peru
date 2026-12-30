@@ -1,0 +1,27 @@
+{
+  "proyecto": "06911/2002-CR",
+  "acumulados": [
+    "09388/2003-PE"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/54200A74D7060B8805257458006B7C2B?OpenDocument",
+  "seguimientos": [
+    {
+      "fecha": "2006-02-09",
+      "estado": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detalle": "La Comisión Permanente aprobó en nueva votación el texto sustitutorio por 13 votos a favor, ninguno en contra y 2 abstenciones. La transcripción explica que la votación anterior del 2 de febrero quedó nula por falta de quórum; no se cuenta como aprobación.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/4143ddd5c82e26e4052574cf0058057d/$FILE/DV06911090206.pdf#page=1",
+      "sin_lista": "La hoja de la Comisión Permanente solo imprime el total.",
+      "votos": {
+        "favor": 13,
+        "contra": 0,
+        "abstencion": 2
+      }
+    },
+    {
+      "fecha": "2006-03-01",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 28677",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/f12282c18b761b6705257a36005aa6bd/$FILE/28677.pdf"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "proyecto": "04219/2014-CR",
+  "acumulados": [
+    "01212/2011-CR",
+    "01896/2012-PE",
+    "02226/2012-CR",
+    "02434/2012-CR",
+    "02683/2013-CR",
+    "02859/2013-CR",
+    "03227/2013-CR",
+    "04033/2014-CR",
+    "04139/2014-CR"
+  ],
+  "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/04219?opendocument=",
+  "seguimientos": [
+    {
+      "fecha": "2015-10-22",
+      "estado": "EN DEBATE - PLENO",
+      "detalle": "Debate del texto en el Diario de los Debates.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905257EE6000D5367/$FILE/PLO-2015-21.pdf#page=25"
+    },
+    {
+      "fecha": "2015-10-22",
+      "estado": "APROBADO EN PRIMERA VOTACIÓN",
+      "detalle": "El Pleno aprobó el texto en primera votación, nuevo tras las observaciones del Poder Ejecutivo, por 78 votos a favor, 0 en contra y 0 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905257EE6000D5367/$FILE/PLO-2015-21.pdf#page=30",
+      "sin_lista": "El Diario de los Debates solo da el total y el expediente del Congreso no incluye la hoja de votación.",
+      "votos": {
+        "favor": 78,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2015-10-22",
+      "estado": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detalle": "El Pleno exoneró el texto de la segunda votación por 77 votos a favor, 0 en contra y 0 abstenciones.",
+      "fuente": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905257EE6000D5367/$FILE/PLO-2015-21.pdf#page=30",
+      "sin_lista": "El Diario de los Debates solo da el total y el expediente del Congreso no incluye la hoja de votación.",
+      "votos": {
+        "favor": 77,
+        "contra": 0,
+        "abstencion": 0
+      }
+    },
+    {
+      "fecha": "2015-11-23",
+      "estado": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detalle": "Ley 30364",
+      "fuente": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/04219?opendocument="
+    }
+  ]
+}
