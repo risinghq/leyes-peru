@@ -1,6 +1,6 @@
 from functools import cache
 
-from leyes import carpeta, enmiendas, fuentes, gramatica, notas_al_pie, spij
+from leyes import carpeta, enmiendas, fuentes, gramatica, notas_al_pie, spij, titulos
 from leyes.corpus import exigir_https, registros
 
 CONSTITUCION = "constitucion-1993"
@@ -146,19 +146,6 @@ def anexos(registro, textos=None):
     return identificados
 
 
-def quitar_punto_a_titulos(lineas, excepciones):
-    """Unas capturas cierran con punto el título impreso sobre su artículo, y así parece el final del artículo anterior."""
-    lineas = [(numero, texto) for numero, texto in lineas if gramatica.compactar(texto)]
-    if ajenas := set(excepciones) - {numero for numero, _ in lineas}:
-        raise ValueError(f"excepciones de títulos que la captura no contiene: {sorted(ajenas)}")
-
-    for (numero, texto), (_, siguiente) in zip(lineas, [*lineas[1:], ("", "")]):
-        titulo = gramatica.compactar(texto).removesuffix(".").rstrip()
-        encabeza = gramatica.ARTICULO.match(siguiente) or gramatica.DISPOSICION.match(siguiente)
-        es_titulo = encabeza and numero not in excepciones and gramatica.es_rotulo(titulo)
-        yield numero, titulo if es_titulo else texto
-
-
 def incorporaciones(registro, lineas):
     bloques = registro.get("incorporaciones", {})
     if not bloques:
@@ -236,8 +223,7 @@ def componer(clave, registro, textos=None):
     lineas = renglones(clave, registro, textos)
     if registro.get("notas_al_pie"):
         lineas = list(notas_al_pie.separar(lineas, registro["desde"], vigencias()))
-    if "titulos_con_punto" in registro:
-        lineas = list(quitar_punto_a_titulos(lineas, registro["titulos_con_punto"]["salvo"]))
+    lineas = titulos.quitar_puntos(lineas, registro)
     lector = spij.Lector(
         registro["desde"], registro.get("acto_base", clave), vigencias(),
         registro.get("secciones", ()), carpeta.lista(clave, "resoluciones"), edicion=registro.get("edicion", False), actos=actos(),

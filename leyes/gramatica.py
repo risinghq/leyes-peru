@@ -401,7 +401,7 @@ def verbo(cambio):
 
 def es_rotulo(texto, maximo=220):
     """MAXIMO sube cuando el texto sigue al número del artículo: ahí un título largo no se confunde con un párrafo."""
-    return len(texto) < maximo and not texto.endswith((".", ";", ":", ",", "”", '"', ")")) and etiqueta(texto) is None
+    return len(texto) < maximo and not texto.endswith((".", ";", ":", ",", "”", "»", '"', ")")) and etiqueta(texto) is None
 
 
 def ambito(unidad):

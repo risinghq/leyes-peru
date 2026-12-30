@@ -656,6 +656,19 @@ class CodigosTest(unittest.TestCase):
         self.assertNotIn(titulo, consulta("ver", "3", *norma).stdout)
         self.assertIn(titulo, consulta("ver", "4", *norma).stdout)
 
+    def test_un_titulo_con_punto_en_la_linea_de_su_articulo_es_su_titulo(self):
+        for norma, unidad, titulo in (
+            ("pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc", "108", "Discapacidad posterior"),
+            ("pe-codigo-penal-militar-policial-dleg-1094", "411", "Correlación entre sentencia y acusación"),
+        ):
+            with self.subTest(norma=norma):
+                self.assertIn(f"*{titulo}*", consulta("ver", unidad, "--norma", norma).stdout)
+
+    def test_una_oracion_corta_en_la_linea_del_articulo_es_su_texto(self):
+        articulo = consulta("ver", "TP-IV", "--norma", "pe-codigo-penal-dl-635").stdout
+
+        self.assertIn("\nLa pena, necesariamente, precisa de la lesión", articulo)
+
     def test_el_texto_sin_punto_final_no_es_el_titulo_del_articulo_que_sigue(self):
         norma = ("--norma", "pe-reglamento-patrimonio-cultural-ds-011-2006-ed")
         texto = "Cualquier modalidad de proyecto de investigación relativa a patrimonio cultural subacuático"

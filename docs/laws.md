@@ -733,11 +733,6 @@ The index has a second wrong number: H921099 is Ley 28778, not Ley 28779.
   have the ordinary date. Their scans were read only in part.
 - **Laws without a repeal.** Some of these laws approve a treaty or ruled for a
   limited time. No act repeals them, so the archive keeps them.
-- **Titles read as text, open.** When SPIJ prints a full stop after the title of
-  an article, the archive stores the title as the first paragraph. No text is
-  lost. It happens in about 1,100 articles, most of them in Ley 26702 (359), the
-  traffic regulation (320), the Código Penal Militar Policial (95) and D. Leg.
-  1071 (77).
 
 ## Start clauses
 

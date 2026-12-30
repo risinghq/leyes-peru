@@ -33,8 +33,6 @@ a law once its publications are at hand.
 
 ## 2. Correct what the reader gets wrong
 
-- About 1,100 articles store their title as the first paragraph, because SPIJ
-  prints a full stop after it. No text is lost.
 - The vote files of a constitutional reform do not name a chamber. The first
   reform that passes through both needs that field.
 - The tables of infractions and sanctions I, II and III are missing from the

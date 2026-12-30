@@ -512,6 +512,12 @@ Some captures need one more key in `ficha.json`:
 - `titulos_con_punto`: the capture prints the title of an article on the line
   above it and ends it with a period. `salvo` lists the lines that look like a
   title and are the end of the previous article.
+- `titulos_en_su_linea`: the capture prints the title of an article on the line
+  of its number and ends it with a period. The reader finds these titles without
+  help when three of every four articles of the law have one. Then a short line
+  that ends in a period and has text after it is a title too. The key corrects
+  that rule. With `salvo`, every such line is a title except the ones listed.
+  With `solo`, only the ones listed are, and an empty list means none.
 - `numeros_repetidos`: two articles, two dispositions or two titles of the law
   carry the same number. The key lists the heading line of the second one, and
   its unit takes the suffix `-repetido`.
