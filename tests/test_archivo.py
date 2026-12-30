@@ -1507,6 +1507,27 @@ class AnexosTest(unittest.TestCase):
             "\n\nm) SINEACE: Sistema Nacional de Evaluación, Acreditación y Certificación de la Calidad Educativa\n", siglas.stdout,
         )
 
+    def test_una_escala_de_tasas_se_lee_del_impreso_fila_por_fila(self):
+        escala = consulta("ver", "anexo", "--norma", "pe-ley-impuesto-especial-mineria-ley-29789")
+
+        self.assertEqual(escala.returncode, 0, escala.stderr)
+        self.assertIn("\n\n1 | [ 0 | 10% [ | 2.00%\n\n2 | [ 10% | 15% [ | 2.40%\n", escala.stdout)
+
+
+class RotulosTest(unittest.TestCase):
+    def test_un_titulo_preliminar_nombra_sus_normas_sin_dos_puntos(self):
+        norma = consulta("ver", "TP-I", "--norma", "pe-ley-organica-recursos-geotermicos-ley-26848")
+
+        self.assertEqual(norma.returncode, 0, norma.stderr)
+        self.assertIn("La presente Ley Orgánica norma lo relativo al aprovechamiento de los recursos geotérmicos", norma.stdout)
+
+    def test_el_nombre_del_subcapitulo_no_es_la_sumilla_del_articulo_que_sigue(self):
+        articulo = consulta("ver", "14", "--norma", "pe-ley-estibadores-transportistas-manuales-ley-29088")
+
+        self.assertEqual(articulo.returncode, 0, articulo.stderr)
+        self.assertIn("\n*De las ayudas mecánicas y condiciones similares*\n", articulo.stdout)
+        self.assertNotIn("Subcapítulo", articulo.stdout)
+
 
 class OpcionesTest(unittest.TestCase):
     def test_rechaza_las_opciones_que_no_tendrian_efecto(self):

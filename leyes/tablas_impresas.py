@@ -21,6 +21,8 @@ PARTE_DEL_CUADRO = re.compile(r"([IVX]+)\. (?:CONDUCTOR|PEATON)")
 GRUPO = re.compile(r"([A-Z])[A-Z]?\.? (?:MUY GRAVES|GRAVES|LEVES)")
 CODIGO = re.compile(r"([A-Z])\.? ?0*(\d+) \|")
 
+ANEXO = re.compile(r"ANEXO(?: [IVX]+)?")
+
 
 def por_numerales(renglones):
     """Tablas cuyas filas se nombran por artículo y numeral, seguidas de sus notas."""
@@ -76,7 +78,21 @@ def por_codigos(renglones):
     return tablas
 
 
-LECTORES = {"numerales": por_numerales, "codigos": por_codigos}
+def por_renglones(renglones):
+    """Tablas que ningún acto cambia: cada línea bajo el rótulo del anexo es una fila."""
+    tablas, filas = {}, None
+    for linea, impreso in renglones:
+        texto = gramatica.compactar(impreso)
+        if ANEXO.fullmatch(texto):
+            filas = tablas.setdefault(texto, [])
+        elif texto and filas is None:
+            raise ValueError(f"fila sin tabla: {linea}")
+        elif texto:
+            filas.append((f"renglón {len(filas) + 1}", linea, texto))
+    return tablas
+
+
+LECTORES = {"numerales": por_numerales, "codigos": por_codigos, "renglones": por_renglones}
 
 
 def limpiar(impreso):

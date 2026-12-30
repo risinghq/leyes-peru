@@ -136,16 +136,17 @@ ACTO = re.compile(
 RESOLUCION_SBS = re.compile(r"^resolucion-sbs-0*(\d+-\d{4})(?:-sbs)?$")
 """El SPIJ escribe la misma resolución con ceros a la izquierda o sin ellos, y a veces repite la sigla al final."""
 
-# El Título Preliminar del Código Tributario llama «Norma I: …» a sus artículos.
-NORMA = re.compile(r"^\s*[\"“”«']?\s*Norma\s+[IVXL]+\s*:", re.IGNORECASE)
+# Un título preliminar puede llamar «Norma I» a sus artículos, con dos puntos o sola en su línea.
+NORMA = re.compile(r"^\s*[\"“”«']?\s*Norma\s+[IVXL]+\s*(?::|$)", re.IGNORECASE)
 ARTICULO_EN_LETRAS = ("primero", "segundo", "tercero", "cuarto", "quinto", "sexto", "s[ée]p?timo", "octavo", "noveno", "d[ée]cimo")
 ARTICULO = re.compile(
-    r"^\s*[\"“”«']?\s*(?:Art[íi]culo(?:\s+|(?=\d))|Norma\s+(?=[IVXL]+\s*:))(\d+(?:\s*-\s*[A-ZÑ]{1,2}(?![A-Za-záéíóúñ])(?:-\d{1,2}(?=\s*\.\s*-))?|\s*\.\s*-\s*[A-Z](?=\s*\.\s*-)|\s+[A-Z](?=\s*\.\s*-)|\s+(?-i:[A-Z])(?=\.\s+(?-i:[A-ZÁÉÍÓÚ]))|(?-i:[A-NP-Z])(?=\s*\.|\s+(?-i:[A-ZÁÉÍÓÚ])))?|[IVXL]+|[úu]nico(?=\s*\.)|" + "|".join(ARTICULO_EN_LETRAS) + r")(?:\s*[°º]|o\b)?"
-    r"(?:\s*\(art[^)]{1,40}\))?\s*(?:\.\s*-|[.:]|-|–|(?=\s(?-i:[A-ZÁÉÍÓÚ])[^\s.;:]{1,}))\s*",
+    r"^\s*[\"“”«']?\s*(?:Art[íi]culo(?:\s+|(?=\d))|Norma\s+(?=[IVXL]+\s*(?::|$)))(\d+(?:\s*-\s*[A-ZÑ]{1,2}(?![A-Za-záéíóúñ])(?:-\d{1,2}(?=\s*\.\s*-))?|\s*\.\s*-\s*[A-Z](?=\s*\.\s*-)|\s+[A-Z](?=\s*\.\s*-)|\s+(?-i:[A-Z])(?=\.\s+(?-i:[A-ZÁÉÍÓÚ]))|(?-i:[A-NP-Z])(?=\s*\.|\s+(?-i:[A-ZÁÉÍÓÚ])))?|[IVXL]+|[úu]nico(?=\s*\.)|" + "|".join(ARTICULO_EN_LETRAS) + r")(?:\s*[°º]|o\b)?"
+    r"(?:\s*\(art[^)]{1,40}\))?\s*(?:\.\s*-|[.:]|-|–|(?=\s(?-i:[A-ZÁÉÍÓÚ])[^\s.;:]{1,})|(?<=[IVXL])$)\s*",
     re.IGNORECASE,
 )
 NIVEL_SUELTO = re.compile(
-    r"^\s*[\"“]?\s*(T[íi]tulo|Cap[íi]tulo|Secci[óo]n|Sub[\s-]*[Cc]ap[íi]tulo)\s+([IVXL]+(?:\s*-\s*[A-Z])?|\d{1,2})()$"
+    r"^\s*[\"“]?\s*(T[íi]tulo|Cap[íi]tulo|Secci[óo]n|Sub[\s-]*[Cc]ap[íi]tulo)\s+([IVXL]+(?:\s*-\s*[A-Z])?|\d{1,2}|(?<=T[íi]tulo\s)Preliminar)"
+    r"(?:(?=\s*$)|\s*\.\s*-\s*(?=\S))(.*)$"
 )
 INICIO_DE_VIGENCIA = r"(?:\bentr(?:a|ó|ará|an|aron|arán)\s+en\s+vig(?:encia|or)|\brigen?|\bvigentes?)(?:(?!\bhasta\b)[^,.;(]){0,40}?"
 ENTRADA_EN_VIGENCIA = re.compile(

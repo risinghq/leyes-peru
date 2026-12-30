@@ -298,19 +298,23 @@ compared with the subject index of SPIJ, which
 | Laws, decree laws and legislative decrees in the index | Entries |
 | ------------------------------------------------------ | ------- |
 | Total                                                  | 2,181   |
-| With text in the archive                               | 261     |
-| Only as an act that amends an archived text            | 30      |
-| Absent                                                 | 1,890   |
+| With text in the archive                               | 297     |
+| Only as an act that amends an archived text            | 32      |
+| Repealed, so not archived                              | 48      |
+| Linked by SPIJ to another document                     | 5       |
+| Absent                                                 | 1,799   |
 
 Of the absent entries, 858 appear only under territorial demarcation, and most
-of them create a district or a province. The other 1,032 are the backlog that
-the list of El Peruano does not show. SPIJ does not say in the index which ones
-were repealed, so confirm that before you archive one. The Código de Comercio is
-in the index without a number, so these counts leave it out.
+of them create a district or a province. The other 941 are the backlog that the
+list of El Peruano does not show. The index does not say which ones were
+repealed, so the page of each was read, except 16 that did not load:
+[`catalogo/indice-descartes.csv`](../catalogo/indice-descartes.csv) keeps those
+that are, with the act that repealed them. A law repealed with exceptions is
+there too, with a note. The Código de Comercio is in the index without a number,
+so these counts leave it out.
 
-`python -m leyes indice --estado ausente` prints them with their subjects. Those
-that remain appear under one or two subjects, except five that were left out
-because they are repealed.
+`python -m leyes indice --estado ausente` prints the absent laws with their
+subjects.
 
 ## Seven more codes
 

@@ -9,8 +9,10 @@ from leyes import cotejo
 
 NOTA_DE_EDICION = re.compile(r"\(\*+\)(?=\s*[A-ZÁÉÍÓÚ])[^\n]*?(?:\n[^\n]*?)*?\.\s*?(?:\n|\Z)")
 DIVISION = re.compile(
-    r"^ *(?:LIBRO|SECCIÓN|TÍTULO|CAPÍTULO|SUB-?CAPÍTULO|DISPOSICION(?:ES)?)\b[^\n]*\n(?:\s*\n)?"
-    r"(?:(?![\"“]?\s*(?:Art[íi]culo|(?:Primera|PRIMERA|Única|ÚNICA)(?: +Disposición +\w+)?[.:]))[^\n]+\n){0,4}",
+    r"^ *(?:(?:LIBRO|SECCIÓN|TÍTULO|CAPÍTULO|SUB-?CAPÍTULO)\b[^\n]*\n(?:\s*\n)?"
+    r"(?:(?![\"“]?\s*(?:Art[íi]culo|(?:Primera|PRIMERA|Única|ÚNICA)(?: +Disposición +\w+)?[.:]))[^\n]+\n){0,4}"
+    # Bajo «DISPOSICION FINAL» el texto puede empezar sin numeral: solo sigue el rótulo lo que va en mayúsculas.
+    r"|DISPOSICION(?:ES)?\b[^\n]*\n(?:\s*\n)?(?:[^\na-záéíóúñ]+\n){0,4})",
     re.MULTILINE,
 )
 ROTULO = re.compile(r"^[ \"“]*Art[íi]culo\s+(?:\d+[°ºo]?(?:-[A-ZÑ])?|[IVXL]+)\b\s*(?:\.|-|–|$)[.\-–]*", re.MULTILINE)

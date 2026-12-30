@@ -417,6 +417,10 @@ again a subject whose file exists, so run it again if it stops, and use an empty
 directory for a new copy. SPIJ does not answer every network: if the pages stay
 blank, run the tool on another computer and copy the directory of captures.
 
+When the page of an absent law says that it was repealed, or opens another
+document, add a row to `catalogo/indice-descartes.csv` with its identifier,
+`derogada` or `enlace errado`, and a note that names the act or the document.
+
 1. Capture it from SPIJ and store it in the archive. The name of the file is its
    SPIJ identifier:
 
@@ -628,6 +632,11 @@ A row is named by article and number (`174/8`). The other keys are `nombre`,
 `"filas_por": "codigos"`, as in the traffic regulation, a row is named by its
 code (`M.20`), and the other keys are `nombre`, `rotulo`, `columnas` and
 `grupo M`. A row without a code continues the one before it.
+
+Use the same file when SPIJ prints a table with its cells out of order and no
+act has changed it. With `"filas_por": "renglones"`, each line under the heading
+of the annex is a row, `enlace` and `fin` are both the last line of the annex in
+the capture, and `cambios` is empty.
 
 The build stops when an annotation has no change, when a change names an
 annotation of another act, or when an act prints a row that no change copies.

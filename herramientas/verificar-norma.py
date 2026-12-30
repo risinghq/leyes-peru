@@ -48,7 +48,8 @@ def verificar(clave):
         raise ValueError(f"{clave}: falta archivar {', '.join(faltan)}")
 
     ficha = compilacion.instrumento(clave)
-    ficha["contraste"] = {"publicaciones": list(publicaciones.values())}
+    fe_de_erratas = publicacion(f"fe-de-erratas-{acto_propio(clave)}")
+    ficha["contraste"] = {"publicaciones": [*publicaciones.values(), *filter(None, [fe_de_erratas])]}
     decididas = contraste.decisiones(clave)
     pendientes = [diferencia for diferencia, decision in zip(contraste.diferencias(clave), decididas) if not decision]
 
