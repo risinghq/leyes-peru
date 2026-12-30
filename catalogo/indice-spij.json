@@ -2,6 +2,7 @@
   "titulo": "Legislación por materia, Sistema Peruano de Información Jurídica",
   "fuente": "https://spij.minjus.gob.pe/spij-ext-web/#/sidenav/legislacion",
   "archivo": "catalogo/indice-spij.csv",
+  "descartes": "catalogo/indice-descartes.csv",
   "captura": "2026-12-29",
   "registros": 10681,
   "materias": {

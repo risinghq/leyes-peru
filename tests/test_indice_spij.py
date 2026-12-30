@@ -21,7 +21,7 @@ class IndiceDelSpijTest(unittest.TestCase):
 
         self.assertEqual(estados["LEY Nº 27444"], "con texto")
         self.assertEqual(estados["DECRETO LEGISLATIVO Nº 654"], "con texto")
-        self.assertEqual(estados["LEY N° 9024"], "ausente")
+        self.assertEqual(estados["LEY N° 9024"], "derogada")
 
     def test_una_norma_en_dos_materias_da_una_fila_con_su_numero_y_su_titulo(self):
         enlaces = [["H9", "Ley que modifica la Ley N° 100"], ["H9", "DECRETO LEY N° 19990, art. 3"], ["H1", "Volver"]]

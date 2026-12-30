@@ -345,6 +345,11 @@ decrees with the archive. A law has a text when an archived norm, or its row in
 the inventory, names it, so a consolidated text covers the law it orders. Laws
 and decree laws share one numbering. Legislative decrees have their own.
 
+[`catalogo/indice-descartes.csv`](../catalogo/indice-descartes.csv) names the
+entries that were read and are not archived, each with its reason. An entry is
+`derogada`, or `enlace errado` when SPIJ links it to another document. The rest
+of the laws without a text are `ausente`: they are the backlog.
+
 ## Git history
 
 `python -m leyes historia DIRECTORY` writes the Constitution as a new Git

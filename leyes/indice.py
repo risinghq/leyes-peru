@@ -10,7 +10,9 @@ from leyes import compilacion, inventario
 from leyes.corpus import ROOT, exigir_https, leer_json, plano
 
 CAMPOS = ("identificador", "norma", "titulo", "materias")
-ESTADOS = ("con texto", "solo como acto", "ausente")
+CAMPOS_DE_DESCARTE = ("identificador", "estado", "nota")
+DESCARTES = ("derogada", "enlace errado")
+ESTADOS = ("con texto", "solo como acto", "ausente", *DESCARTES)
 
 LEY = re.compile(
     r"\b(decreto legislativo|d\. ?leg(?:islativo)?\.?|decreto ley|d\. ?ley|d\. ?l\.?|ley),? ?"
@@ -27,12 +29,21 @@ def catalogo():
     return leer_json("catalogo/indice-spij.json")
 
 
-def filas():
-    with (ROOT / catalogo()["archivo"]).open(encoding="utf-8", newline="") as flujo:
+def leer_tabla(archivo, campos):
+    with (ROOT / archivo).open(encoding="utf-8", newline="") as flujo:
         lector = csv.DictReader(flujo)
-        if tuple(lector.fieldnames or ()) != CAMPOS:
-            raise ValueError("encabezado del índice del SPIJ inválido")
+        if tuple(lector.fieldnames or ()) != campos:
+            raise ValueError(f"encabezado inválido en {archivo}")
         return list(lector)
+
+
+def filas():
+    return leer_tabla(catalogo()["archivo"], CAMPOS)
+
+
+def descartes():
+    """Las leyes que ya se leyeron y no se archivan: las derogadas y las que el índice enlaza mal."""
+    return leer_tabla(catalogo()["descartes"], CAMPOS_DE_DESCARTE)
 
 
 def es_numero_de_norma(texto):
@@ -101,12 +112,16 @@ def leyes_como_acto():
 def estados():
     capturas = {captura["id"] for registro in compilacion.instrumentos().values() for captura in registro["capturas"]}
     con_texto, como_acto = leyes_con_texto(), leyes_como_acto()
+    descartadas = {descarte["identificador"]: descarte["estado"] for descarte in descartes()}
+
     for fila in filas():
         clave = ley(fila)
         if not clave:
             continue
         if fila["identificador"] in capturas or clave in con_texto:
             yield fila, "con texto"
+        elif fila["identificador"] in descartadas:
+            yield fila, descartadas[fila["identificador"]]
         else:
             yield fila, "solo como acto" if clave in como_acto else "ausente"
 
@@ -119,6 +134,17 @@ def fuera_de_las_listas(identificadores):
     ]
 
 
+def revisar_descartes(identificadores):
+    vistos = set()
+    for descarte in descartes():
+        identificador = descarte["identificador"]
+        if identificador not in identificadores or identificador in vistos:
+            raise ValueError(f"descarte repetido o ajeno al índice del SPIJ: {identificador}")
+        if descarte["estado"] not in DESCARTES or not descarte["nota"]:
+            raise ValueError(f"descarte sin estado o sin nota: {identificador}")
+        vistos.add(identificador)
+
+
 def revisar():
     exigir_https(catalogo()["fuente"])
     date.fromisoformat(catalogo()["captura"])
@@ -129,6 +155,9 @@ def revisar():
         raise ValueError("el índice del SPIJ no tiene las filas que declara")
     if ajenas := {materia for fila in registradas for materia in fila["materias"].split()} - catalogo()["materias"].keys():
         raise ValueError(f"materias sin nombre en el índice del SPIJ: {sorted(ajenas)}")
-    if sueltos := fuera_de_las_listas({fila["identificador"] for fila in registradas}):
+
+    identificadores = {fila["identificador"] for fila in registradas}
+    revisar_descartes(identificadores)
+    if sueltos := fuera_de_las_listas(identificadores):
         raise ValueError(f"instrumentos sin fila en el inventario ni en el índice del SPIJ: {sueltos}")
     return len(registradas)
