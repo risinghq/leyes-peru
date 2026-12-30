@@ -58,6 +58,8 @@ CAMBIO = re.compile(
 )
 DEROGADO_SIN_UNIDAD = re.compile(r"^Derogado por el Art[íi]culo\b")
 """Tras el texto de un artículo, la anotación calla qué deroga: es el artículo entero."""
+CAMBIO_TRAS_LA_VIGENCIA = re.compile(r"^De conformidad con .{1,400}\bsiendo (modificad[oa]) (?:el|la) presente (P[áa]rrafo|Disposici[óo]n) (?=por\b)", re.IGNORECASE)
+"""La anotación dice primero desde cuándo rige la reforma y luego qué cambia."""
 PARTICIPIO_ANTEPUESTO = re.compile(r"^(Sustituido) ((?:primer|[úu]ltimo) p[áa]rrafo(?: e inciso \w\))?) (?=por\b)", re.IGNORECASE)
 ANEXO_COMPLETO = re.compile(r"^(El presente )?(?:Anexo|Glosario|Lista)\b", re.IGNORECASE)
 DEFINICION = re.compile(r"^Definici[óo]n\b", re.IGNORECASE)

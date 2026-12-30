@@ -843,6 +843,16 @@ class CodigosTest(unittest.TestCase):
 
                 self.assertIn(f"{inicio}\t{acto}\t", historial.stdout)
 
+    def test_cada_clausula_de_un_acto_fecha_los_articulos_de_la_ley_que_nombra(self):
+        for norma, articulo, inicio in (
+            ("pe-ley-responsabilidad-personas-juridicas-ley-30424", "2", "2023-05-14"),
+            ("pe-ley-penal-tributaria-dleg-813", "17", "2023-11-13"),
+        ):
+            with self.subTest(norma=norma):
+                historial = consulta("historial", articulo, "--norma", norma)
+
+                self.assertIn(f"{inicio}\tley-31740\t", historial.stdout)
+
     def test_un_parrafo_diferido_espera_su_fecha_y_el_resto_del_articulo_ya_rige(self):
         igualdad = ("--norma", "pe-ley-igualdad-oportunidades-ley-32535")
         antes = consulta("ver", "11", *igualdad, "--fecha", "2026-07-05").stdout
@@ -1386,6 +1396,35 @@ class CodigosTest(unittest.TestCase):
         self.assertIn("delitos de rebelión, sedición o motín", antes.stdout)
         self.assertIn("delitos de sedición o motín", despues.stdout)
         self.assertNotIn("rebelión", despues.stdout)
+
+    def test_el_fallo_que_sustituye_un_parrafo_deja_el_texto_que_su_anotacion_imprime(self):
+        tercera = ("complementarias-finales-tercera", "--norma", "pe-ley-pensiones-personal-militar-policial-dleg-1133")
+        antes = consulta("ver", *tercera, "--fecha", "2019-05-17").stdout
+        despues = consulta("ver", *tercera, "--fecha", "2019-05-18").stdout
+
+        self.assertIn("Mayor | Capitán de Corbeta | Mayor | Mayor | 30%", antes)
+        self.assertNotIn("Capitán de Corbeta", despues)
+        self.assertIn("además del ingreso por el trabajo desempeñado, su pensión.", despues)
+
+    def test_el_parrafo_que_un_fallo_anulo_se_reescribe_cuando_rige_la_ley_posterior(self):
+        cuarto = ("4", "--norma", "pe-ley-fuero-militar-policial-ley-29182")
+        conflictos = "Los conflictos de competencia entre el Fuero Militar Policial y el Poder Judicial"
+        contiendas = "Las contiendas de competencia entre el Fuero Militar Policial y el Poder Judicial"
+
+        for fecha, conflicto, contienda in (("2009-12-25", True, False), ("2009-12-26", False, False), ("2011-01-01", False, True)):
+            with self.subTest(fecha=fecha):
+                texto = consulta("ver", *cuarto, "--fecha", fecha).stdout
+
+                self.assertEqual((conflictos in texto, contiendas in texto), (conflicto, contienda))
+
+    def test_la_anotacion_pegada_al_texto_se_separa_y_deroga_la_disposicion(self):
+        segunda = ("transitorias-segunda", "--norma", "pe-ley-servicio-diplomatico-ley-28091")
+        antes = consulta("ver", *segunda, "--fecha", "2009-01-20").stdout
+        historial = consulta("historial", *segunda).stdout
+
+        self.assertIn("a partir del quinto proceso anual de ascensos", antes)
+        self.assertNotIn("(*)", antes)
+        self.assertRegex(historial, r"2009-01-21\tley-29318\t.*derogado")
 
     def test_el_articulo_unico_pasa_a_ser_el_articulo_1(self):
         norma = ("--norma", "pe-ley-atencion-preferente-ley-27408")

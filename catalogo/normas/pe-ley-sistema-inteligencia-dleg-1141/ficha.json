@@ -1,0 +1,34 @@
+{
+  "titulo": "Decreto Legislativo de Fortalecimiento y Modernización del Sistema de Inteligencia Nacional - SINA y de la Dirección Nacional de Inteligencia - DINI",
+  "estado": "verificado",
+  "desde": "2012-12-12",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-decreto-legislativo-1141",
+      "elperuano-ley-30535",
+      "elperuano-ley-30618",
+      "elperuano-ley-31734",
+      "elperuano-ley-32081",
+      "elperuano-fe-de-erratas-decreto-legislativo-1141"
+    ]
+  },
+  "articulos": 43,
+  "capturas": [
+    {
+      "id": "H1068974",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 1,
+      "fin": "POR TANTO:"
+    }
+  ],
+  "comienzos": [
+    {
+      "desde": "2013-01-02",
+      "unidades": [
+        "complementarias-finales-quinta"
+      ],
+      "clausula": "La presente disposición rige a partir del 2 de enero de 2013",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/876803-2"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "titulo": "Decreto Legislativo 1096. Reforma de la ley del Fuero Militar Policial",
+  "norma": "pe-ley-fuero-militar-policial-ley-29182",
+  "publicacion": "2010-09-01",
+  "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/537483-2",
+  "clase": "reforma",
+  "vigencia": {
+    "desde": "2011-01-01",
+    "no_antes": "2010-09-02",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/537483-2",
+    "clausula": "La organización del Tribunal Supremo Militar Policial y de la Fiscalía Suprema Militar Policial entrará en vigencia el 1º de enero de 2011",
+    "criterio": "SPIJ aplica esta fecha a todas las disposiciones que el decreto modifica.",
+    "aparte": [
+      {
+        "unidades": [
+          "29"
+        ],
+        "parrafo": "1. Límite de edad",
+        "desde": "2015-01-01",
+        "no_antes": "2010-09-02",
+        "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/537483-2",
+        "clausula": "La causal de cese por límite de edad de los magistrados del Fuero Militar Policial en situación de retiro [...] entrará en vigencia el 1º de enero de 2015",
+        "criterio": "El artículo 2 del decreto fija la fecha de esta causal."
+      }
+    ]
+  }
+}

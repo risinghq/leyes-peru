@@ -31,6 +31,17 @@ def actos():
     return registros("catalogo/actos")
 
 
+def actos_para(norma):
+    """Los actos, sin las cláusulas de vigencia que nombran unidades de otra norma."""
+    propios = dict(actos())
+    for clave, acto in propios.items():
+        vigencia = acto.get("vigencia", {})
+        if any("norma" in clausula for clausula in vigencia.get("aparte", ())):
+            aparte = [clausula for clausula in vigencia["aparte"] if clausula.get("norma", norma) == norma]
+            propios[clave] = acto | {"vigencia": vigencia | {"aparte": aparte}}
+    return propios
+
+
 def procedencia(clave, norma, evidencia):
     captura = fuentes.fuente(evidencia[0].partition(":")[0])
     if not captura["oficial"]:
@@ -69,7 +80,8 @@ def corregir_fragmento(renglones, correccion):
     if veces != 1:
         raise ValueError(f"la línea {linea} debe decir una sola vez «{erratas}» y lo dice {veces}")
     posicion = posiciones[0]
-    renglones[posicion] = (linea, gramatica.compactar(renglones[posicion][1]).replace(erratas, correccion["leer"]))
+    lectura = gramatica.compactar(renglones[posicion][1]).replace(erratas, correccion["leer"])
+    renglones[posicion:posicion + 1] = [(linea, parte) for parte in lectura.split("\n")]
 
 
 def corregir_lectura(renglones, correcciones):
@@ -276,7 +288,7 @@ def componer(clave, registro, textos=None):
     lineas = titulos.quitar_puntos(lineas, registro)
     lector = spij.Lector(
         registro["desde"], registro.get("acto_base", clave), vigencias(),
-        registro.get("secciones", ()), carpeta.lista(clave, "resoluciones"), edicion=registro.get("edicion", False), actos=actos(),
+        registro.get("secciones", ()), carpeta.lista(clave, "resoluciones"), edicion=registro.get("edicion", False), actos=actos_para(clave),
         incorporaciones=dict(incorporaciones(registro, lineas)), comienzos=comienzos(registro),
         repetidos=registro.get("numeros_repetidos", ()), cuadros=registro.get("cuadros", ()), citados=registro.get("citados", ()),
         sin_punto_final=registro.get("sin_punto_final", ()), anexos=anexos(registro, textos),

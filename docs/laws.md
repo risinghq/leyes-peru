@@ -298,14 +298,14 @@ compared with the subject index of SPIJ, which
 | Laws, decree laws and legislative decrees in the index | Entries |
 | ------------------------------------------------------ | ------- |
 | Total                                                  | 2,181   |
-| With text in the archive                               | 341     |
+| With text in the archive                               | 384     |
 | Only as an act that amends an archived text            | 32      |
 | Repealed, so not archived                              | 48      |
 | Linked by SPIJ to another document                     | 5       |
-| Absent                                                 | 1,755   |
+| Absent                                                 | 1,712   |
 
 Of the absent entries, 858 appear only under territorial demarcation, and most
-of them create a district or a province. The other 897 are the backlog that the
+of them create a district or a province. The other 854 are the backlog that the
 list of El Peruano does not show. The index does not say which ones were
 repealed, so the page of each was read, except 16 that did not load:
 [`catalogo/indice-descartes.csv`](../catalogo/indice-descartes.csv) keeps those
@@ -766,6 +766,30 @@ Each `ficha.json` has the day, and `comienzos` has the parts that start apart.
   the archive uses December 7, 2000, the day the new chief took office, which
   comes from a transcript of Congress.
 - **Ley 27669.** Its fe de erratas was not found.
+- **They wait for their regulation.** Ley 28024 starts on January 19, 2004, with
+  D. S. 099-2003-PCM; Ley 30003 on February 16, 2014, with D. S. 007-2014-EF; D.
+  Leg. 1266 on February 25, 2017, with D. S. 004-2017-IN; D. Leg. 1693 on March
+  29, 2025, with D. S. 292-2024-EF; and Ley 32123 on September 6, 2025, with D.
+  S. 189-2025-EF. Articles 4 to 17, 19 and 23 of D. Leg. 1504 start on June 12,
+  2023, with D. S. 016-2023-SA.
+- **D. Leg. 1213.** Most of it waited for a regulation until Ley 31615 put it in
+  force on January 14, 2023, 60 days after that law was published.
+- **They start some days after their publication.** Ley 30037 on September 5,
+  2013; Ley 30078 on November 19, 2013; D. Leg. 1220 on October 24, 2015; and D.
+  Leg. 1617 on March 20, 2024.
+- **Ley 30424.** It starts on January 1, 2018. The law said July 1, 2017, and D.
+  Leg. 1352 changed that day before it came.
+- **Ley 32434.** Its tax provisions start on January 1, 2026. The law does not
+  list them. The archive counts articles 11 to 16 and the twelfth final
+  provision, which deal with the income tax and the sales tax.
+- **Parts without a date.** Articles 8 to 21 of D. Leg. 1747 and article 13 of
+  Ley 32123 wait for a decree that was not found. `suspensiones.json` keeps them
+  out of force.
+- **D. Leg. 1084.** D. U. 019-2011 changed it for a limited time. The first text
+  of articles 15, 16 and 17 returns on May 1, 2012.
+- **D. Leg. 1130.** D. Leg. 1236 was to repeal it 90 working days after its own
+  regulation was published. That regulation was not found, and D. Leg. 1350
+  repealed D. Leg. 1236, so the archive leaves that repeal out.
 
 ## Start clauses
 

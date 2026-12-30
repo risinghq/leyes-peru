@@ -1,0 +1,35 @@
+{
+  "titulo": "Ley que regula el Régimen Especial de Seguridad Social para los Trabajadores y Pensionistas Pesqueros",
+  "estado": "verificado",
+  "desde": "2014-02-16",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-ley-30003",
+      "elperuano-ley-30115",
+      "elperuano-ley-32123"
+    ]
+  },
+  "articulos": 33,
+  "capturas": [
+    {
+      "id": "H1075432",
+      "inicio": "CAPÍTULO I",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor Presidente Constitucional de la"
+    }
+  ],
+  "comienzos": [
+    {
+      "desde": "2013-03-23",
+      "unidades": [
+        "complementarias-finales-octava",
+        "complementarias-finales-decima",
+        "complementarias-transitorias-primera",
+        "complementarias-transitorias-segunda"
+      ],
+      "clausula": "La presente Ley entra en vigencia al mes siguiente de la publicación de su reglamento en el diario oficial El Peruano, salvo lo establecido en la octava disposición complementaria final, y en la primera y segunda disposiciones complementarias transitorias.",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30003.pdf",
+      "criterio": "El reglamento, el Decreto Supremo 007-2014-EF, se publicó el 16 de enero de 2014. El mes se cuenta de fecha a fecha, como manda el artículo 183 del Código Civil. La disposición décima fija la vigencia y rige desde el mismo día que las exceptuadas."
+    }
+  ]
+}

@@ -14,7 +14,7 @@ python -m leyes check
 
 ## State
 
-On December 30, 2026 the archive has 503 texts: 499 `verificado` and 4
+On December 30, 2026 the archive has 545 texts: 541 `verificado` and 4
 `en revisión`. Every law in the list of El Peruano is archived and verified.
 
 ## 1. Finish the four laws in review
@@ -33,9 +33,9 @@ a law once its publications are at hand.
 
 ## 2. Grow the archive
 
-The index of SPIJ has 1,755 laws, decree laws and legislative decrees that the
+The index of SPIJ has 1,712 laws, decree laws and legislative decrees that the
 archive lacks. Of these, 858 only create or change a district or a province. The
-other 897 are the backlog. `python -m leyes indice --estado ausente` prints
+other 854 are the backlog. `python -m leyes indice --estado ausente` prints
 them.
 
 1. Archive the laws whose capture reads without a mistake, the longest first.
@@ -62,6 +62,8 @@ Look for these each month. The archive shows the earlier text until they appear.
 | Regulations of D. Leg. 1568 and 1595                | Urban development and the regularization of buildings |
 | Amended regulation of D. Leg. 1687                  | Migration                                             |
 | Regulation of Ley 32732                             | Public procurement                                    |
+| Regulation of organization of the INPE              | D. Leg. 1747, articles 8 to 21                        |
+| Decree that approves the transfer to the ONP        | Ley 32123, article 13                                 |
 | Computer systems of Resolution 00272-2026-SUNARP/SN | Company registry, articles 35, 35-A and 122           |
 
 ## Gaps without a known source

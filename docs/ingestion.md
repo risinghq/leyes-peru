@@ -111,20 +111,23 @@ in the state `por revisar` needs a decision. These are the outcomes:
   When an article carries the same annotation twice, write one resolution for
   each. They apply in the order of the capture.
 
-  An annotation that only mentions a ruling accepts `cerrar`, `suprimir` and
-  `sin-efecto`. There, `cerrar` takes a list in `parrafos`. An annotation that
-  repeals a whole chapter or title accepts `sin-efecto` and `por-reglamentar`,
-  and `cerrar` when the act repeals the heading and keeps the articles.
+  An annotation that only mentions a ruling accepts `cerrar`, `suprimir`,
+  `sustituir` and `sin-efecto`. There, `cerrar` takes a list in `parrafos`, and
+  `sustituir` puts the text after the annotation in place of the article. An
+  annotation that repeals a whole chapter or title accepts `sin-efecto` and
+  `por-reglamentar`, and `cerrar` when the act repeals the heading and keeps the
+  articles.
 
 - **The date is known but SPIJ does not print it.** Add `vigencia` to the act.
   If only some articles start on that day, list them in `vigencia.unidades`. The
   others keep the ordinary date of the act. If the act gives a second date to
   other articles, add that clause to `vigencia.aparte` with its own `unidades`.
-  If it defers a single paragraph, add its first words as `parrafo`. If it
-  repeals a single paragraph on another day, add the first words of the repealed
-  text as `derogado`. If the date applies only in some districts, name them in
-  `territorio` and explain the others in `resto`. With `unidades`, the notice
-  appears only on those articles.
+  Add `norma` to a clause that names articles of only one of the laws the act
+  changes. If it defers a single paragraph, add its first words as `parrafo`. If
+  it repeals a single paragraph on another day, add the first words of the
+  repealed text as `derogado`. If the date applies only in some districts, name
+  them in `territorio` and explain the others in `resto`. With `unidades`, the
+  notice appears only on those articles.
 - **SPIJ omits a change that the gazette prints.** Add a correction to
   `correcciones.json`. `linea` names the line. Without it, give `captura`, and
   the correction applies to the line of that capture that starts with `empieza`.
@@ -134,9 +137,10 @@ in the state `por revisar` needs a decision. These are the outcomes:
   replace the whole line, or to remove it with an empty `leer`.
 - **SPIJ glues two words, splits one or loses a final mark.** Add a correction
   with `dice`, the wrong words, in place of `empieza`. The line must hold them
-  exactly once, and `leer` replaces only them. The comparison with the official
-  publication ignores spaces and marks, so it does not show these faults. Search
-  for them after each new capture:
+  exactly once, and `leer` replaces only them. A `\n` in `leer` splits the line,
+  as when an annotation is glued to the text it closes. The comparison with the
+  official publication ignores spaces and marks, so it does not show these
+  faults. Search for them after each new capture:
 
   ```sh
   python herramientas/revisar-espaciado.py pe-codigo-penal-dl-635 --guardar capturas/erratas.json
@@ -160,7 +164,9 @@ in the state `por revisar` needs a decision. These are the outcomes:
   the clause that suspends it and the one that ends it. Read both laws, because
   SPIJ's annotations leave out some articles and overstate others. If the law
   suspends only part of an article, name the part in `partes`. If no law ends
-  the suspension, leave out `hasta` and set `"indefinida": true`.
+  the suspension, leave out `hasta` and set `"indefinida": true`. Do the same
+  for an article that waits for an act that was not found, from the day the law
+  starts.
 - **The reader does not know the form of the annotation.** Extend the grammar in
   `leyes/gramatica.py` or the reader in `leyes/spij.py`, and check every version
   that the change moves.
@@ -479,19 +485,20 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
 
    `--editor` says who printed the text: `elperuano`, `elperuano-en-congreso`
    for a page of the gazette that Congress keeps, `mtc` for the updated text of
-   the transport ministry, `congreso` for a copy that Congress typed, or `tc`
-   for a ruling of the Constitutional Court. `--metodo` says how a scan was
-   read. Read on the image each passage where the scan and the capture differ,
-   and correct the reading, never the capture, unless the image proves the
-   capture wrong. If a program restored misread words by comparing them with
-   SPIJ, say so in `--metodo`.
+   the transport ministry, `produce` for a page of the production ministry,
+   `congreso` for a copy that Congress typed, or `tc` for a ruling of the
+   Constitutional Court. `--metodo` says how a scan was read. Read on the image
+   each passage where the scan and the capture differ, and correct the reading,
+   never the capture, unless the image proves the capture wrong. If a program
+   restored misread words by comparing them with SPIJ, say so in `--metodo`.
 
    These places have the text of a publication, the best first:
 
    - The page of the notice in El Peruano,
      `busquedas.elperuano.pe/dispositivo/NL/` and its number, links a PDF with
-     real text. For a supplement, `SE` replaces `NL`. Do not use
-     `api/visor_html` for notices of 2007 to 2016: it loses the accents.
+     real text. For a supplement, `SE` replaces `NL`, and for an extraordinary
+     edition, `EX`. Do not use `api/visor_html` for notices of 2007 to 2016: it
+     loses the accents.
    - The bulletin that Congress keeps for each day, under
      `www.leyes.congreso.gob.pe/Documentos/2021_2026/Boletin_de_Normas_Legales/`.
      Some extraordinary editions are missing.
@@ -519,11 +526,14 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
    ```
 
    If one is missing, the tool names it and writes nothing. The law has no
-   `contraste` and stays `en revisión`.
+   `contraste` and stays `en revisión`. The comparison also covers a text that
+   another act changed before it ruled, which no version of the law shows.
 
-   Look for the fe de erratas of each act, usually in the ten days after it. It
-   is one more publication in the list. The archive keeps the corrected words,
-   and the decision on the first printing cites the notice.
+   Look for the fe de erratas of each act, usually in the sixteen days after it.
+   The capture marks what it corrected with "RECTIFICADO POR FE DE ERRATAS", and
+   the daily text of SPIJ of those days has the notice. It is one more
+   publication in the list. The archive keeps the corrected words, and the
+   decision on the first printing cites the notice.
 
 4. Run `python -m leyes construir`, then `python -m leyes cobertura`. The count
    of articles must match the official text.
@@ -574,8 +584,9 @@ Some captures need one more key in `ficha.json`:
   glossary printed in two columns. When later acts amend the lists of an annex
   one by one, declare one unit for each list.
 
-Archive an annex when it is text. Leave out blank forms and tables that the
-capture broke, and say so in `aviso`.
+After the closing formula, look for annexes that `fin` cut off or that the
+reader joined to the last disposition. Archive an annex when it is text. Leave
+out blank forms and tables that the capture broke, and say so in `aviso`.
 
 The unit of an "Artículo único" is `unico`. A law whose only article is that one
 has `articulos: 0`. When a later act prints that text as article 1 to add more
@@ -587,20 +598,20 @@ Store the publication of the act in `fuentes/elperuano/` or `fuentes/congreso/`,
 add its file to `catalogo/actos/` and write one entry per article in the
 `enmiendas.json` of the law, in the order in which the acts take effect:
 
-| Field             | Use                                                                                                        |
-| ----------------- | ---------------------------------------------------------------------------------------------------------- |
-| `unidad`, `acto`  | The article of the archive and the act that changes it                                                     |
-| `tramos`          | The passages to copy, as line ranges (`lineas`) of the publication                                         |
-| `entero`          | The passages replace the whole article                                                                     |
-| `tras`, `nivel`   | The unit is new and goes after `tras`. `nivel` makes it a chapter or other heading                         |
-| `derogar`         | The act repeals the article. `linea` is the line that proves it                                            |
-| `suprimir`        | A ruling removes `expresiones` from `parrafo`, or all of it, and may leave `aviso` on it                   |
-| `restituir`       | A ruling voids the act named in the value. The text that act replaced returns when the ruling takes effect |
-| `por_reglamentar` | The change waits for another act. The value says which one, and `linea` is the line that proves it         |
-| `renumerar`       | The number the act cites and the number the archive uses                                                   |
-| `nota`            | The line of the annotation that announces the change, when it is not in the article                        |
-| `sin_nota`        | The act is later than the capture, so no annotation exists. Its date comes from `catalogo/actos/`          |
-| `nota_parcial`    | The capture notes the act in the article, or in the line of `nota`, and leaves out this part of the change |
+| Field             | Use                                                                                                                                                    |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `unidad`, `acto`  | The article of the archive and the act that changes it                                                                                                 |
+| `tramos`          | The passages to copy, as line ranges (`lineas`) of the publication                                                                                     |
+| `entero`          | The passages replace the whole article                                                                                                                 |
+| `tras`, `nivel`   | The unit is new and goes after `tras`. `nivel` makes it a chapter or other heading                                                                     |
+| `derogar`         | The act repeals the article. `linea` is the line that proves it                                                                                        |
+| `suprimir`        | A ruling removes `expresiones` from `parrafo`, or all of it, and may leave `aviso` on it                                                               |
+| `restituir`       | A ruling voids the act named in the value. The text that act replaced returns when the ruling takes effect. It also serves for an act whose term ended |
+| `por_reglamentar` | The change waits for another act. The value says which one, and `linea` is the line that proves it                                                     |
+| `renumerar`       | The number the act cites and the number the archive uses                                                                                               |
+| `nota`            | The line of the annotation that announces the change, when it is not in the article                                                                    |
+| `sin_nota`        | The act is later than the capture, so no annotation exists. Its date comes from `catalogo/actos/`                                                      |
+| `nota_parcial`    | The capture notes the act in the article, or in the line of `nota`, and leaves out this part of the change                                             |
 
 A passage of `tramos` goes to the end of the article unless `desde` and `hasta`
 give the first words of the paragraph it replaces and of the one that follows.

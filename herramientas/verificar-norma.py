@@ -12,7 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from leyes import carpeta, compilacion, contraste
+from leyes import carpeta, compilacion, contraste, fuentes
 from leyes.corpus import ROOT, a_json
 
 CLASES = {"ley": "ley", "dleg": "decreto-legislativo", "dl": "decreto-ley"}
@@ -37,7 +37,13 @@ def publicacion(acto):
     for editor in OFICIALES:
         if (ROOT / "fuentes" / editor / f"{archivo}.json").exists():
             return f"{editor}-{archivo}"
-    return None
+    return publicacion_de_la_fuente(acto)
+
+
+def publicacion_de_la_fuente(acto):
+    """Un acto que el diario no publica aparte, como el fin de un decreto temporal, se lee en la fuente que declara."""
+    direccion = compilacion.actos().get(acto, {}).get("fuente")
+    return next((clave for clave, ficha in fuentes.indice().items() if ficha["url"] == direccion), None)
 
 
 def verificar(clave):

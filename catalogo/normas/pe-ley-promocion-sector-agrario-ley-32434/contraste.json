@@ -1,0 +1,35 @@
+[
+  {
+    "unidad": "12",
+    "empieza": "EJERCICIOS GRAVABLES",
+    "clase": "extracción",
+    "detalle": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unidad": "12",
+    "empieza": "2026 - 2035",
+    "clase": "extracción",
+    "detalle": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unidad": "12",
+    "empieza": "2036 en adelante",
+    "clase": "extracción",
+    "detalle": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "publicada el 10 de setiembre de",
+    "clase": "ajeno a la ley",
+    "detalle": "Título y fórmula de promulgación de la ley."
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "24 1 la cofide puede encargarse",
+    "clase": "otra versión",
+    "detalle": "Es la redacción publicada, que la fe de erratas corrigió.",
+    "fuentes": [
+      "https://spij.minjus.gob.pe/Normas/textos/180925T.pdf"
+    ]
+  }
+]

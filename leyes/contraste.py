@@ -79,7 +79,7 @@ def versiones_cotejadas(clave, unidad):
     contraste = compilacion.instrumento(clave)["contraste"]
     versiones = spij.versiones(unidad)
     if "publicaciones" in contraste:
-        return versiones
+        return versiones + spij.sin_regir(unidad)
     version = compilacion.version_en(versiones, contraste["fecha"])
     return [version] if version else []
 

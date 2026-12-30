@@ -844,6 +844,7 @@ class Lector:
             return f"Artículo {texto}"
         if self.actual is not None and self.actual.clase == "anexo":
             return g.ANEXO_COMPLETO.sub(r"\1Texto", texto)
+        texto = g.CAMBIO_TRAS_LA_VIGENCIA.sub(r"\2 \1 ", texto)
         return g.PARTICIPIO_ANTEPUESTO.sub(r"\2 \1 ", texto)
 
     def abrir_bloque_vigente(self, numero, texto, acto):
@@ -861,7 +862,7 @@ class Lector:
                 self.fechar_reubicacion(numero, acto)
             resolucion = self.tomar_resolucion(texto)
             if resolucion:
-                self.resolver_mencion(resolucion, numero, texto, acto)
+                self.resolver_mencion(resolucion, numero, marca, texto, acto)
                 return
         interpreta = acto and self.actual and self.vivos() and g.INTERPRETACION.search(texto)
         if acto and acto.fechado and self.actual and g.FALLO_QUE_REDACTA.search(texto):
@@ -894,17 +895,19 @@ class Lector:
             del self.resoluciones[clave]
         return resolucion
 
-    def resolver_mencion(self, resolucion, numero, texto, acto):
+    def resolver_mencion(self, resolucion, numero, marca, texto, acto):
         if resolucion["accion"] == "sin-efecto":
             self.pendiente(numero, resolucion["motivo"], texto, SIN_EFECTO)
             return
-        if resolucion["accion"] not in {"cerrar", "suprimir"}:
+        if resolucion["accion"] not in {"cerrar", "suprimir", "sustituir"}:
             raise ValueError(f"acción inválida para una mención: {resolucion['unidad']}")
 
         fallo = self.acto_registrado(resolucion["acto"]) if "acto" in resolucion else acto
         self.cambios.append(Cambio(self.actual.id, numero, INCONSTITUCIONAL, fallo, texto))
         if resolucion["accion"] == "suprimir":
             self.suprimir(resolucion, fallo)
+        elif resolucion["accion"] == "sustituir":
+            self.aplicar_resolucion(resolucion, Espera(fallo, "unidad", marca, texto, numero, True))
         else:
             self.cerrar_parrafos(resolucion, resolucion["parrafos"], fallo)
 
@@ -1152,6 +1155,8 @@ class Lector:
             return [], "no queda texto vigente que cambiar"
         if espera.ambito in {"unidad", "bloque"}:
             return vivos, None
+        if espera.ambito == "parrafo" and self.anulado(self.actual.parrafos[-1], espera.marca):
+            return [], None
         if espera.marca not in vivos[-1].marcas:
             return [], "el texto anterior no lleva la marca de la anotación"
         if espera.ambito == "parrafo":
@@ -1173,7 +1178,13 @@ class Lector:
 
     def anulada_entera(self):
         """Una sentencia dejó la unidad sin texto: una ley posterior puede escribirla de nuevo."""
-        cierres = {parrafo.acto_fin for parrafo in self.actual.parrafos if parrafo.hasta == self.ultimo_cierre()}
+        return self.anulo_un_fallo({p.acto_fin for p in self.actual.parrafos if p.hasta == self.ultimo_cierre()})
+
+    def anulado(self, parrafo, marca):
+        """Una sentencia dejó sin efecto el párrafo que la ley posterior escribe de nuevo."""
+        return marca in parrafo.marcas and self.anulo_un_fallo({parrafo.acto_fin})
+
+    def anulo_un_fallo(self, cierres):
         return any(
             cambio.unidad == self.actual.id and cambio.verbo in ANULA and cambio.acto.id in cierres
             for cambio in self.cambios
@@ -1374,6 +1385,16 @@ def lecturas_en(unidad, dia):
 
 def parrafos_en(unidad, dia):
     return [p for p in unidad.parrafos if p.desde <= dia and (p.hasta is None or p.hasta > dia)]
+
+
+def sin_regir(unidad):
+    """El texto publicado que otro acto cambió antes de que rigiera, en una versión que no figura en la historia."""
+    parrafos = [p for p in unidad.parrafos if p.hasta and p.hasta <= p.desde]
+    if not parrafos:
+        return []
+    texto = "\n\n".join(p.texto for p in parrafos if not p.es_sumilla)
+    sumilla = next((p.texto for p in parrafos if p.es_sumilla), unidad.sumilla)
+    return [{"desde": parrafos[0].desde, "actos": [parrafos[0].acto], "sumilla": sumilla, "texto": texto}]
 
 
 def versiones(unidad):
