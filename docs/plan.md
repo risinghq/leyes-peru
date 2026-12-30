@@ -17,17 +17,7 @@ python -m leyes check
 On December 30, 2026 the archive has 425 texts: 355 `verificado` and 70
 `en revisión`. Every law in the list of El Peruano is archived and verified.
 
-## 1. Build only what changed
-
-`construir` and `check` read every law each time, on one core. That takes about
-a minute with 425 laws, and grows with each one.
-
-1. Calculate the comparison of a law once per run. Today it is done twice.
-2. Build the laws in parallel.
-3. Skip a law whose sources, decisions and program have not changed. CI keeps
-   building all of them.
-
-## 2. Finish the 70 laws in review
+## 1. Finish the 70 laws in review
 
 El Peruano has no compilation of these laws. Each needs its publication and that
 of every act that gave it text. [Adding and updating sources](ingestion.md) has
@@ -49,7 +39,7 @@ Before the next batch, add two things that this work showed are missing:
 
 Record here each law whose publications cannot be found.
 
-## 3. Correct what the reader gets wrong
+## 2. Correct what the reader gets wrong
 
 - About 1,100 articles store their title as the first paragraph, because SPIJ
   prints a full stop after it. No text is lost.
@@ -60,11 +50,11 @@ Record here each law whose publications cannot be found.
 - The last batch found glued words, split formulas and lost full stops in
   verified laws. Search all the texts for the same patterns.
 
-## 4. Grow the archive
+## 3. Grow the archive
 
 The index of SPIJ has 1,890 laws, decree laws and legislative decrees that the
 archive lacks. Of these, 858 only create or change a district or a province. The
-other 1,032 are the backlog. Do step 1 first.
+other 1,032 are the backlog.
 
 `python -m leyes indice --estado ausente` prints them. The index does not say
 which are repealed, so confirm that before you archive one.

@@ -2,7 +2,7 @@ import re
 from datetime import date
 from urllib.parse import urlsplit
 
-from leyes import compilacion, normas, proyectos, vinculos
+from leyes import proyectos, resultados, vinculos
 from leyes import votaciones as recuentos
 from leyes.corpus import exigir_https, registros
 
@@ -32,7 +32,7 @@ def enlace(ley):
 
 
 def actos_modificatorios(clave):
-    return {cambio.acto.id: cambio.acto.publicacion.isoformat() for cambio in compilacion.lectura(clave).cambios}
+    return {acto: datos["publicacion"] for acto, datos in resultados.todos()[clave].actos.items()}
 
 
 def reunir_publicaciones(por_norma):
@@ -47,7 +47,7 @@ def reunir_publicaciones(por_norma):
 
 
 def publicaciones_de_actos():
-    return reunir_publicaciones((clave, actos_modificatorios(clave)) for clave in normas.codigos())
+    return reunir_publicaciones((clave, actos_modificatorios(clave)) for clave in resultados.todos())
 
 
 def leyes_modificatorias():
@@ -55,10 +55,9 @@ def leyes_modificatorias():
 
 
 def unidades(ley):
-    for clave in normas.codigos():
-        afectadas = [cambio.unidad for cambio in compilacion.lectura(clave).cambios if cambio.acto.id == ley]
-        if afectadas:
-            yield clave, list(dict.fromkeys(afectadas))
+    for clave, resultado in resultados.todos().items():
+        if ley in resultado.actos:
+            yield clave, resultado.actos[ley]["unidades"]
 
 
 def aprobaciones(ley):

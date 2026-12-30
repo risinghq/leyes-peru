@@ -15,6 +15,7 @@ from leyes import (
     ingesta,
     inventario,
     normas,
+    resultados,
     validar,
 )
 from leyes.compilacion import CONSTITUCION
@@ -135,11 +136,11 @@ def revision(args):
         return
     yield "\t".join(("norma", *normas.ESTADOS_DE_REVISION))
     for clave in compilacion.instrumentos():
-        yield "\t".join((clave, *map(str, normas.cuenta_de_revision(clave))))
+        yield "\t".join((clave, *map(str, cobertura.medidas_de(clave)["revision"])))
 
 
 def construir(args):
-    for titulo, componente in (("Constitución", constitucion), ("Colas de revisión", normas)):
+    for titulo, componente in (("Constitución", constitucion), ("Colas de revisión", resultados)):
         total, cambiados = componente.construir()
         yield f"{titulo}. Archivos: {total}. Cambiados: {cambiados}."
 

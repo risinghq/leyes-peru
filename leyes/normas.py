@@ -2,7 +2,6 @@ from collections import Counter
 
 from leyes import calendario, compilacion, contraste, spij, suspensiones, ultractividad
 from leyes.compilacion import CONSTITUCION
-from leyes.corpus import ROOT
 
 ESTADOS_DE_REVISION = (spij.POR_REVISAR, spij.SIN_FECHA, spij.POR_REGLAMENTAR, spij.SIN_EFECTO)
 CAMPOS_DE_REVISION = ("unidad", "estado", "linea", "motivo", "anotacion")
@@ -88,22 +87,10 @@ def cola(clave):
 
 
 def derivados(clave):
-    archivos = {ROOT / "revision" / f"{clave}.tsv": cola(clave)}
+    archivos = {f"revision/{clave}.tsv": cola(clave)}
     if contraste.tiene_referencia(clave):
-        archivos[ROOT / "revision" / f"{clave}-contraste.tsv"] = contraste.tabla(clave)
+        archivos[f"revision/{clave}-contraste.tsv"] = contraste.tabla(clave)
     return archivos
-
-
-def al_dia(ruta, contenido):
-    return ruta.is_file() and ruta.read_text(encoding="utf-8") == contenido
-
-
-def construir():
-    archivos = {ruta: contenido for clave in codigos() for ruta, contenido in derivados(clave).items()}
-    cambiados = [ruta for ruta, contenido in archivos.items() if not al_dia(ruta, contenido)]
-    for ruta in cambiados:
-        ruta.write_text(archivos[ruta], encoding="utf-8")
-    return len(archivos), len(cambiados)
 
 
 def revisar_codigo(clave):
@@ -121,8 +108,3 @@ def revisar_codigo(clave):
     calendario.revisar(clave, articulos)
     ultractividad.revisar(clave, lambda identificador: spij.versiones(unidad(clave, identificador)))
     suspensiones.revisar(clave, compilacion.lectura(clave).unidades)
-
-    for ruta, contenido in derivados(clave).items():
-        if not al_dia(ruta, contenido):
-            raise ValueError(f"{ruta.name} no se reproduce desde la captura: ejecute «construir»")
-    return len(articulos)

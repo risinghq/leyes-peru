@@ -3,7 +3,7 @@ from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
 
-from leyes import carpeta, compilacion, constitucion, contraste, corpus, fuentes, normas, spij
+from leyes import carpeta, compilacion, constitucion, contraste, corpus, fuentes, resultados, spij
 from leyes.compilacion import CONSTITUCION
 
 RUTINARIOS = ("versión nueva", "unidad nueva")
@@ -185,10 +185,11 @@ def guardar(captura, contenido):
 
     fuentes.guardar(archivo, contenido.encode("utf-8"), ficha | {"captura": date.today().isoformat()})
     olvidar_lecturas()
-    return constitucion.construir()[1] + normas.construir()[1]
+    return constitucion.construir()[1] + resultados.construir()[1]
 
 
 def olvidar_lecturas():
     corpus.olvidar()
+    resultados.olvidar()
     for leida in (fuentes.indice, compilacion.lectura, contraste.acuerdo, contraste.ausentes):
         leida.cache_clear()

@@ -9,7 +9,7 @@ from leyes import (
     normas,
     proyectos,
     reformas,
-    spij,
+    resultados,
     votaciones,
 )
 from leyes.compilacion import CONSTITUCION
@@ -44,37 +44,35 @@ def proporcion(parte, total):
     return f"{parte}/{total}" + (f" ({parte / total:.1%})" if total else "")
 
 
-def concordancia(clave):
+def concordancia(clave, medidas):
     if clave == CONSTITUCION:
         return "véase «check»"
-    if not contraste.tiene_referencia(clave):
+    if "contraste" not in medidas:
         return "sin referencia"
-    iguales, distintos = contraste.acuerdo(clave)
-    return proporcion(iguales, iguales + len(distintos))
+    iguales, distintos = medidas["contraste"]["iguales"], medidas["contraste"]["distintos"]
+    return proporcion(iguales, iguales + distintos)
 
 
-def diferencias_por_decidir(clave):
-    return contraste.por_decidir(clave) if contraste.tiene_referencia(clave) else 0
+def medidas_de(clave):
+    return resultados.medir(clave) if clave == CONSTITUCION else resultados.todos()[clave].medidas
 
 
 def instrumentos():
-    medidas = ("articulos", "unidades", "versiones", "actos")
-    yield "norma", "estado", "desde", *medidas, *normas.ESTADOS_DE_REVISION, "coincidencia", contraste.POR_DECIDIR
+    columnas = ("articulos", "unidades", "versiones", "actos")
+    yield "norma", "estado", "desde", *columnas, *normas.ESTADOS_DE_REVISION, "coincidencia", contraste.POR_DECIDIR
     for clave, registro in compilacion.instrumentos().items():
-        norma = compilacion.lectura(clave)
-        numerados = {str(numero) for numero in range(1, registro["articulos"] + 1)}
-        hallados = numerados & {unidad.id for unidad in norma.unidades}
+        medidas = medidas_de(clave)
         yield (
             clave,
             registro["estado"],
             registro["desde"],
-            proporcion(len(hallados), len(numerados)),
-            len(norma.unidades),
-            sum(len(spij.versiones(unidad)) for unidad in norma.unidades),
+            proporcion(medidas["numerados"], registro["articulos"]),
+            medidas["unidades"],
+            medidas["versiones"],
             len(actos_de(clave)),
-            *normas.cuenta_de_revision(clave),
-            concordancia(clave),
-            diferencias_por_decidir(clave),
+            *medidas["revision"],
+            concordancia(clave, medidas),
+            medidas.get("contraste", {}).get("por_decidir", 0),
         )
 
 

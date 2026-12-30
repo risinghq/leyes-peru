@@ -10,9 +10,9 @@ from leyes import (
     hojas,
     indice,
     inventario,
-    normas,
     proyectos,
     reformas,
+    resultados,
     vinculos,
     votaciones,
 )
@@ -27,8 +27,8 @@ def del_texto():
 
     unidades, versiones = constitucion.revisar()
     yield f"Constitución reproducida desde la captura. Unidades: {unidades}. Versiones: {versiones}."
-    for clave in normas.codigos():
-        yield f"{clave} reproducida desde la captura. Artículos: {normas.revisar_codigo(clave)}."
+    for clave, articulos in resultados.revisar():
+        yield f"{clave} reproducida desde la captura. Artículos: {articulos}."
     yield f"Actos con una sola fecha de publicación en todos los textos: {len(expedientes.publicaciones_de_actos())}."
 
 
@@ -39,12 +39,12 @@ def del_cotejo():
         iguales, total = (sum(columna) for columna in zip(*pares))
         yield f"Cotejo de la Constitución, {grupo}. Coinciden: {iguales} de {total}."
     yield f"Diferencias del cotejo registradas: {registradas}. De metadatos: {len(cotejo.metadatos())}."
-    for clave in filter(contraste.tiene_referencia, normas.codigos()):
-        distintos, ausentes = len(contraste.acuerdo(clave)[1]), len(contraste.ausentes(clave))
-        yield (
-            f"Contraste de {clave}. Párrafos distintos: {distintos}. Tramos solo en la referencia: {ausentes}. "
-            f"Por decidir: {contraste.por_decidir(clave)}."
-        )
+    for clave, resultado in resultados.todos().items():
+        if medido := resultado.medidas.get("contraste"):
+            yield (
+                f"Contraste de {clave}. Párrafos distintos: {medido['distintos']}. "
+                f"Tramos solo en la referencia: {medido['ausentes']}. Por decidir: {medido['por_decidir']}."
+            )
 
 
 def del_procedimiento():

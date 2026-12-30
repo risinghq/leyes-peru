@@ -201,6 +201,21 @@ version when the comparison is with the publications. The earlier versions of a
 law compared with an edition rest on SPIJ and on the acts it cites. A mistake
 that SPIJ and the reference share does not show either.
 
+## Results of each law
+
+[`leyes/resultados.py`](../leyes/resultados.py) reads and compares the laws in
+several processes, one law at a time. It keeps each result in `.cache/`, which
+Git ignores: the counts, the acts, the derived files and the first rule the law
+breaks. `construir`, `check`, `cobertura` and `expediente` all use it.
+
+A result is valid while the hash of what the law reads stays the same. The hash
+covers the program, all the acts, the folder of the law, and every capture,
+publication, compilation or other law that its folder names. A change in one law
+therefore recalculates that law. A change in the program or in an act
+recalculates all of them, and so does CI, which starts without `.cache/`.
+
+A new kind of input must enter `archivos_leidos`, or its changes go unseen.
+
 ## Reforms, votes and bills
 
 - [`catalogo/reformas.json`](../catalogo/reformas.json) is the index of 36
