@@ -1,7 +1,14 @@
 {
   "titulo": "Ley General de Sanidad Agraria",
-  "estado": "en revisión",
+  "estado": "verificado",
   "desde": "2008-06-29",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-decreto-legislativo-1059",
+      "elperuano-decreto-legislativo-1701",
+      "elperuano-ley-30190"
+    ]
+  },
   "articulos": 19,
   "capturas": [
     {

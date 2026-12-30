@@ -1,12 +1,22 @@
 {
   "titulo": "Ley Marco del Presupuesto Participativo",
-  "estado": "en revisión",
+  "estado": "verificado",
   "desde": "2003-08-09",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-ley-28056",
+      "elperuano-decreto-legislativo-1486",
+      "elperuano-ley-29298"
+    ]
+  },
+  "secciones": [
+    "PRINCIPIOS RECTORES"
+  ],
   "articulos": 12,
   "capturas": [
     {
       "id": "H849394",
-      "inicio": "CAPÍTULO I",
+      "inicio": "PRINCIPIOS RECTORES",
       "ocurrencia": 1,
       "fin": "Comuníquese al señor Presidente de la República para su"
     }

@@ -1558,6 +1558,28 @@ class ContrasteTest(ConCopia):
         cola = (self.copia / f"revision/{clave}-contraste.tsv").read_text(encoding="utf-8")
         self.assertRegex(cola, r"referencia\tpor decidir\t\tanexo glosario de terminos .*comuniquese al señor presidente")
 
+    def test_el_encabezado_del_decreto_legislativo_no_oculta_el_articulo_que_la_captura_omite(self):
+        clave = "pe-ley-ministerio-ambiente-dleg-1013"
+        archivo = f"catalogo/normas/{clave}/ficha.json"
+        completa = (self.copia / f"revision/{clave}-contraste.tsv").read_text(encoding="utf-8")
+        ficha = self.leer(archivo)
+        ficha["capturas"][0]["inicio"] = "Artículo 2.- Creación y naturaleza jurídica del Ministerio del Ambiente"
+        ficha["articulos"] -= 1
+        self.escribir(archivo, ficha)
+
+        consulta("construir", raiz=self.copia)
+
+        recortada = (self.copia / f"revision/{clave}-contraste.tsv").read_text(encoding="utf-8")
+        self.assertRegex(completa, r"referencia\tajeno a la ley\t[^\t]+\t.*el presidente de la republica por cuanto")
+        self.assertRegex(recortada, r"referencia\tpor decidir\t\t.*la presente ley crea el ministerio del ambiente")
+
+    def test_el_parrafo_rectificado_conserva_el_punto_que_sigue_a_su_marca(self):
+        segunda = consulta(
+            "ver", "complementarias-y-finales-segunda", "--norma", "pe-ley-pasivos-ambientales-mineria-ley-28271", "--fecha", "2004-07-07"
+        ).stdout
+
+        self.assertIn("tratamiento de la remediación de los pasivos ambientales mineros.", segunda)
+
     def test_una_formula_no_admite_una_decision_a_mano(self):
         self.escribir("catalogo/normas/pe-ley-plastico-un-solo-uso-ley-30884/contraste.json", [
             {

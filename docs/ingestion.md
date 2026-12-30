@@ -477,7 +477,16 @@ blank, run the tool on another computer and copy the directory of captures.
    }
    ```
 
-   If one is missing, the law has no `contraste` and stays `en revisión`.
+   Once they are registered, this finds them, writes `contraste` and prints the
+   differences still to decide. With none left it sets the state `verificado`.
+   Run it again after each correction or decision:
+
+   ```sh
+   python herramientas/verificar-norma.py pe-ley-refineria-talara-ley-30130
+   ```
+
+   If one is missing, the tool names it and writes nothing. The law has no
+   `contraste` and stays `en revisión`.
 
    Look for the fe de erratas of each act, usually in the ten days after it. It
    is one more publication in the list. The archive keeps the corrected words,

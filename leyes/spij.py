@@ -288,7 +288,7 @@ class Lector:
         return self.actual is not None and self.actual.clase == "articulo" and not self.actual.parrafos
 
     def leer_encabezado(self, numero, texto):
-        sin_marcas, _ = g.separar_marcas(g.RECTIFICACION.sub("", texto))
+        sin_marcas, _ = g.separar_marcas(g.sin_rectificacion(texto))
         if numero in self.anexos:
             self.volcar_previa()
             self.ruta, self.seccion = {}, None
@@ -773,7 +773,7 @@ class Lector:
 
     def separar_rectificacion(self, numero, texto):
         texto = g.FIN_DE_NOTA_PEGADA.sub(" ", g.MARCADOR_DE_ENLACE.sub("", texto))
-        hallazgo = g.RECTIFICACION.search(texto)
+        hallazgo = g.rectificacion(texto)
         if hallazgo:
             self.actual.notas.append(Nota(numero, hallazgo[1], None))
         return g.sin_aclaraciones(texto)

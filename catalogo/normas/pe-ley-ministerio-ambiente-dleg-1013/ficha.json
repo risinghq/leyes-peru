@@ -1,7 +1,16 @@
 {
   "titulo": "Ley de Creación, Organización y Funciones del Ministerio del Ambiente",
-  "estado": "en revisión",
+  "estado": "verificado",
   "desde": "2008-05-15",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-decreto-legislativo-1013",
+      "elperuano-decreto-legislativo-1039",
+      "elperuano-ley-29968",
+      "elperuano-ley-30011",
+      "elperuano-ley-31785"
+    ]
+  },
   "articulos": 19,
   "capturas": [
     {

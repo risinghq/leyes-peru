@@ -1,7 +1,15 @@
 {
   "titulo": "Ley del Sistema Nacional de Evaluación y Fiscalización Ambiental",
-  "estado": "en revisión",
+  "estado": "verificado",
   "desde": "2009-03-06",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-ley-29325",
+      "elperuano-decreto-legislativo-1389",
+      "elperuano-ley-29514",
+      "elperuano-ley-30011"
+    ]
+  },
   "articulos": 28,
   "capturas": [
     {

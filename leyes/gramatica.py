@@ -116,6 +116,9 @@ RECTIFICACION = re.compile(
     r"\s*\((?:\*|\d)\)\s*(RECTIFICADO POR FE DE ERRATAS)\b(?:\s*[.:]?\s*(?=$|\((?:\*|\d))|(?=\s*[-\w,]))", re.IGNORECASE
 )
 
+RECTIFICACION_ANTES_DEL_PUNTO = re.compile(r"(?<=\w)\s*\((?:\*|\d)\)\s*(RECTIFICADO POR FE DE ERRATAS)(?=[.:])", re.IGNORECASE)
+"""El punto que sigue a la marca es de la norma: sin él, el párrafo parece el título de lo que viene."""
+
 PUBLICACION = re.compile(
     r"publicad[oa]s?\s*(?:en el diario oficial\s*(?:El Peruano)?,?\s*)?(?:el|con fecha)?\s*"
     r"(\d{1,2})\s*(?:de\s+)?([a-záéíóú]+)\s*(?:del?\s+)?(\d{4})",
@@ -249,10 +252,19 @@ def continua_una_cita(texto):
     )
 
 
+def rectificacion(texto):
+    """El aviso de que el texto ya lleva la corrección de una fe de erratas."""
+    return RECTIFICACION_ANTES_DEL_PUNTO.search(texto) or RECTIFICACION.search(texto)
+
+
+def sin_rectificacion(texto):
+    return RECTIFICACION.sub("", RECTIFICACION_ANTES_DEL_PUNTO.sub("", texto))
+
+
 def sin_aclaraciones(texto):
     """El texto de la norma, sin los avisos que SPIJ intercala en él."""
     texto = FIN_DE_NOTA_PEGADA.sub(" ", MARCADOR_DE_ENLACE.sub("", texto))
-    return ACLARACION_EN_NORMA.sub("", RECTIFICACION.sub("", texto)).strip()
+    return ACLARACION_EN_NORMA.sub("", sin_rectificacion(texto)).strip()
 
 
 def separar_marcas(texto):

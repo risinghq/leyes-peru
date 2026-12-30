@@ -11,11 +11,13 @@ CIERRE = re.compile(
     r"|dado en la casa de gobierno en lima a los)\b"
 )
 ENCABEZADO = re.compile(
-    r"(ley )?n \d+ el presidente de la republica por cuanto "
-    r"(el congreso|la comision permanente del congreso) de la republica ha dado la ley siguiente\b"
+    r"((ley|decreto legislativo|decreto ley) )?n \d+ (el presidente|la presidenta)( del congreso)? de la republica por cuanto "
+    r".*\bha dado (la ley siguiente|el siguiente decreto legislativo|el decreto legislativo siguiente)\b"
+    r"(?P<titulo>.*?)( articulo (1|unico))?"
 )
+"""Hasta el título de la ley. Un decreto legislativo expone antes la delegación del Congreso."""
 PALABRAS_DEL_CIERRE = 110
-PALABRAS_DEL_ENCABEZADO = 50
+PALABRAS_DEL_TITULO = 50
 
 TEXTO_DE_LA_NORMA = re.compile(r"\b(anexos?|glosario|definicion(es)?|articulos?|disposicion(es)?|formularios?|cuadros?|tablas?|incisos?|numeral(es)?)\b")
 """Lo que las firmas nunca nombran. Si aparece, tras la fórmula sigue algo que hay que leer."""
@@ -27,10 +29,10 @@ def es_formula(tramo):
     Uno más largo que la fórmula y sus firmas puede llevar detrás texto de la
     ley, y se decide a mano.
     """
-    if TEXTO_DE_LA_NORMA.search(tramo):
+    if encabezado := ENCABEZADO.fullmatch(tramo):
+        resto, maximo = encabezado["titulo"], PALABRAS_DEL_TITULO
+    elif CIERRE.match(tramo):
+        resto, maximo = tramo, PALABRAS_DEL_CIERRE
+    else:
         return False
-    largo = len(tramo.split())
-    return bool(
-        largo <= PALABRAS_DEL_CIERRE and CIERRE.match(tramo)
-        or largo <= PALABRAS_DEL_ENCABEZADO and ENCABEZADO.match(tramo)
-    )
+    return len(resto.split()) <= maximo and not TEXTO_DE_LA_NORMA.search(resto)
