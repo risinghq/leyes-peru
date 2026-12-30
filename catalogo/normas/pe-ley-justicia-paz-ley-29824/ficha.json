@@ -9,17 +9,22 @@
       "id": "H1046519",
       "inicio": "TÍTULO PRELIMINAR",
       "ocurrencia": 1,
-      "fin": "ANEXO DE DEFINICIONES"
+      "fin": "ANEXO DE DEFINICIONES",
+      "anexos": [
+        {
+          "unidad": "anexo",
+          "inicio": "ANEXO DE DEFINICIONES",
+          "fin": "Comuníquese al señor"
+        }
+      ]
     }
   ],
   "contraste": {
     "compilacion": "pe-ley-justicia-paz-ley-29824",
     "fecha": "2018-10-26",
     "cabeceras": [
-      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
-      "^ANEXO DE DEFINICIONES[\\s\\S]*\\Z"
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
     ]
   },
-  "edicion": true,
-  "aviso": "Falta el anexo de definiciones."
+  "edicion": true
 }

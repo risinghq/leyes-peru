@@ -59,6 +59,7 @@ CAMBIO = re.compile(
 DEROGADO_SIN_UNIDAD = re.compile(r"^Derogado por el Art[íi]culo\b")
 """Tras el texto de un artículo, la anotación calla qué deroga: es el artículo entero."""
 PARTICIPIO_ANTEPUESTO = re.compile(r"^(Sustituido) ((?:primer|[úu]ltimo) p[áa]rrafo(?: e inciso \w\))?) (?=por\b)", re.IGNORECASE)
+ANEXO_COMPLETO = re.compile(r"^(El presente )?(?:Anexo|Glosario|Lista)\b", re.IGNORECASE)
 DEFINICION = re.compile(r"^Definici[óo]n\b", re.IGNORECASE)
 DEROGACION_DEL_NIVEL = re.compile(r"^DEROGADO por\b")
 """Bajo el encabezado de un capítulo, anuncia la derogación que la anotación final del capítulo fecha."""

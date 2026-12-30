@@ -18,7 +18,13 @@
       "id": "H756722",
       "inicio": "TITULO I",
       "ocurrencia": 1,
-      "fin": "Dado en la Casa de Gobierno, en Lima, a los seis días del"
+      "fin": "Dado en la Casa de Gobierno, en Lima, a los seis días del",
+      "anexos": [
+        {
+          "unidad": "anexo",
+          "inicio": "ANEXO DE LA LEY DE CONCESIONES ELECTRICAS"
+        }
+      ]
     }
   ]
 }

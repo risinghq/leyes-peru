@@ -96,6 +96,9 @@ def renglones(clave, registro, textos=None):
         fin = ubicar(propios, parte["fin"], parte.get("ocurrencia_fin", 1)) if "fin" in parte else len(propios)
         inicio = ubicar(propios, parte["inicio"], parte["ocurrencia"])
         acotados = propios[inicio:fin]
+        impresos = parte.get("anexos", ())
+        for anexo, (desde, hasta) in zip(impresos, tramos_de_anexos(propios, fin, impresos)):
+            acotados += unir_sangrados(propios[desde:hasta], anexo["sangria"]) if "sangria" in anexo else propios[desde:hasta]
         corregir_lectura(acotados, [c for c in correcciones if carpeta.captura_de(c) == parte["id"]])
         leidos += reemplazar_referencias(acotados, parte.get("sustituciones", ()))
     for inserto in registro.get("insertos", ()):
@@ -103,6 +106,44 @@ def renglones(clave, registro, textos=None):
         ajenos = fuentes.lineas(inserto["id"])
         leidos[posicion:posicion] = ajenos[ubicar(ajenos, inserto["inicio"], 1):ubicar(ajenos, inserto["fin"], 1)]
     return leidos
+
+
+def tramos_de_anexos(propios, cierre, anexos):
+    """Dónde empieza y termina cada anexo. Siguen al cierre de la ley, en el orden de la ficha.
+
+    Sin una línea de fin propia, un anexo termina donde empieza el siguiente.
+    """
+    finales = [anexo["inicio"] for anexo in anexos[1:]] + [None]
+    for anexo, siguiente in zip(anexos, finales):
+        desde = cierre + ubicar(propios[cierre:], anexo["inicio"], 1)
+        fin = anexo.get("fin", siguiente)
+        cierre = desde + 1 + ubicar(propios[desde + 1:], fin, 1) if fin else len(propios)
+        yield desde, cierre
+
+
+def unir_sangrados(lineas, sangria):
+    """Une a su párrafo las líneas de un glosario en dos columnas: la definición sigue bajo sí misma, a esa sangría."""
+    unidas = []
+    for numero, texto in lineas:
+        if unidas and texto.strip() and len(texto) - len(texto.lstrip()) >= sangria:
+            anterior, previo = unidas[-1]
+            unidas[-1] = anterior, f"{previo.rstrip()} {texto.lstrip()}"
+        else:
+            unidas.append((numero, texto))
+    return unidas
+
+
+def anexos(registro, textos=None):
+    """El identificador de cada anexo, por la línea de su encabezado."""
+    identificados = {}
+    for parte in registro["capturas"]:
+        if "anexos" not in parte:
+            continue
+        propios = fuentes.lineas(parte["id"], (textos or {}).get(parte["id"]))
+        cierre = ubicar(propios, parte["fin"], parte.get("ocurrencia_fin", 1))
+        for anexo, (desde, _) in zip(parte["anexos"], tramos_de_anexos(propios, cierre, parte["anexos"])):
+            identificados[propios[desde][0]] = anexo["unidad"]
+    return identificados
 
 
 def quitar_punto_a_titulos(lineas, excepciones):
@@ -202,7 +243,7 @@ def componer(clave, registro, textos=None):
         registro.get("secciones", ()), carpeta.lista(clave, "resoluciones"), edicion=registro.get("edicion", False), actos=actos(),
         incorporaciones=dict(incorporaciones(registro, lineas)), comienzos=comienzos(registro),
         repetidos=registro.get("numeros_repetidos", ()), cuadros=registro.get("cuadros", ()), citados=registro.get("citados", ()),
-        sin_punto_final=registro.get("sin_punto_final", ()),
+        sin_punto_final=registro.get("sin_punto_final", ()), anexos=anexos(registro, textos),
     )
     norma = lector.leer(lineas)
     fechar_parrafos(norma, registro)
@@ -252,7 +293,7 @@ def avisos_territoriales(claves, identificador):
 def titulo(unidad):
     if unidad.clase == "articulo" and unidad.id.startswith("TP-"):
         return f"{unidad.encabezado} del Título Preliminar"
-    if unidad.clase == "articulo" and unidad.seccion is None:
+    if unidad.clase == "anexo" or unidad.clase == "articulo" and unidad.seccion is None:
         return unidad.encabezado
     if unidad.clase == "nivel":
         return ", ".join(f"{ROTULOS[clase]} {numero.upper()}" for clase, numero in unidad.ruta)

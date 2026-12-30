@@ -130,7 +130,7 @@ class Norma:
 
 
 class Lector:
-    def __init__(self, base, acto_base, vigencias, secciones=(), resoluciones=(), *, actos, edicion=False, incorporaciones=None, comienzos=None, repetidos=(), cuadros=(), citados=(), sin_punto_final=()):
+    def __init__(self, base, acto_base, vigencias, secciones=(), resoluciones=(), *, actos, edicion=False, incorporaciones=None, comienzos=None, repetidos=(), cuadros=(), citados=(), sin_punto_final=(), anexos=None):
         self.base = base
         self.comienzos = comienzos or {}
         self.acto_base = acto_base
@@ -147,6 +147,7 @@ class Lector:
         self.cuadros = frozenset(cuadros)
         self.sin_punto_final = frozenset(sin_punto_final)
         self.citados = frozenset(citados)
+        self.anexos = anexos or {}
 
         self.unidades = {}
         self.pendientes = []
@@ -288,6 +289,13 @@ class Lector:
 
     def leer_encabezado(self, numero, texto):
         sin_marcas, _ = g.separar_marcas(g.RECTIFICACION.sub("", texto))
+        if numero in self.anexos:
+            self.volcar_previa()
+            self.ruta, self.seccion = {}, None
+            self.abrir(self.anexos[numero], "anexo", numero, g.separar_comillas(sin_marcas)[0], cita=g.APERTURA.match(texto))
+            return True
+        if self.actual is not None and self.actual.clase == "anexo":
+            return self.sustituir_anexo(numero, sin_marcas) or self.titular_anexo(sin_marcas)
         if sin_marcas in self.secciones and self.espera is None:
             self.volcar_previa()
             self.seccion = None
@@ -342,6 +350,22 @@ class Lector:
             self.reconocer_sumilla()
             return True
         return False
+
+    def sustituir_anexo(self, numero, texto):
+        """El texto nuevo de un anexo repite su encabezado, que no es parte del texto."""
+        encabezado, abre, _ = g.separar_comillas(texto)
+        if self.espera is None or not abre or g.identificador(encabezado) != g.identificador(self.actual.encabezado):
+            return False
+        self.agregar(numero, texto[: texto.index(encabezado)])
+        return True
+
+    def titular_anexo(self, texto):
+        """Un anexo solo tiene título y párrafos: sus capítulos y numerales no son unidades de la ley."""
+        sin_empezar = self.previa is None and not self.actual.parrafos and not self.actual.sumilla
+        if not sin_empezar or self.espera is not None or not g.es_rotulo(texto):
+            return False
+        self.actual.sumilla = texto
+        return True
 
     def sustituye_la_disposicion(self, ordinal):
         """El texto nuevo de una disposición repite su ordinal, que no es parte del texto."""
@@ -818,6 +842,8 @@ class Lector:
         en_un_articulo = self.actual is not None and self.actual.clase == "articulo"
         if en_un_articulo and g.DEROGADO_SIN_UNIDAD.match(texto):
             return f"Artículo {texto}"
+        if self.actual is not None and self.actual.clase == "anexo":
+            return g.ANEXO_COMPLETO.sub(r"\1Texto", texto)
         return g.PARTICIPIO_ANTEPUESTO.sub(r"\2 \1 ", texto)
 
     def abrir_bloque_vigente(self, numero, texto, acto):

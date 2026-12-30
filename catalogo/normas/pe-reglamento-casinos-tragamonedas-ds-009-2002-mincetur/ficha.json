@@ -9,7 +9,26 @@
       "id": "H835452",
       "inicio": "TÍTULO I",
       "ocurrencia": 2,
-      "fin": "ANEXO “A”"
+      "fin": "ANEXO “A”",
+      "anexos": [
+        {
+          "unidad": "anexo-a",
+          "inicio": "ANEXO “A”"
+        },
+        {
+          "unidad": "anexo-b",
+          "inicio": "ANEXO “B”"
+        },
+        {
+          "unidad": "anexo-c",
+          "inicio": "ANEXO “C”"
+        },
+        {
+          "unidad": "anexo-d",
+          "inicio": "ANEXO “D”",
+          "fin": "ANEXO “E”"
+        }
+      ]
     }
   ],
   "contraste": {
@@ -17,9 +36,9 @@
     "fecha": "2020-05-04",
     "cabeceras": [
       "\\A[\\s\\S]*?(?=^TÍTULO I$)",
-      "^ANEXO .A.[\\s\\S]*\\Z"
+      "^ANEXO .E.[\\s\\S]*\\Z"
     ]
   },
   "edicion": true,
-  "aviso": "Los anexos quedan fuera de este archivo."
+  "aviso": "Quedan fuera de este archivo los anexos E, F y G, que son formularios, y el anexo H, con la tabla de infracciones y sanciones."
 }

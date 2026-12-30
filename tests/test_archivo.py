@@ -1430,6 +1430,31 @@ class CodigosTest(unittest.TestCase):
         self.assertIn("+El Estado respeta la identidad cultural de las Comunidades Campesinas, Nativas y del Pueblo Afroperuano.", resultado.stdout)
 
 
+class AnexosTest(unittest.TestCase):
+    def test_una_lista_del_anexo_tiene_sus_propias_versiones(self):
+        norma = ("--norma", "pe-reglamento-estupefacientes-psicotropicos-ds-023-2001-sa")
+
+        historial = consulta("historial", "anexo-2-lista-i-a", *norma)
+        antes = consulta("ver", "anexo-2-lista-i-a", *norma, "--fecha", "2019-02-23")
+        despues = consulta("ver", "anexo-2-lista-i-a", *norma, "--fecha", "2019-02-24")
+
+        self.assertEqual(historial.returncode, 0, historial.stderr)
+        self.assertIn("2019-02-24\tdecreto-supremo-005-2019-sa\t", historial.stdout)
+        self.assertIn("Cannabis, resinas y aceites esenciales", antes.stdout)
+        self.assertEqual(despues.returncode, 0, despues.stderr)
+        self.assertNotIn("Cannabis", despues.stdout)
+
+    def test_una_definicion_con_sangria_se_lee_en_un_solo_parrafo(self):
+        glosario = consulta("ver", "anexo", "--norma", "pe-ley-general-sistema-financiero-seguros-ley-26702", "--fecha", "2008-11-30")
+
+        self.assertEqual(glosario.returncode, 0, glosario.stderr)
+        self.assertIn(
+            "* Intermediación Financiera : La actividad habitual consistente en la captación de fondos, bajo cualquier modalidad, "
+            "y su colocación en forma de créditos o inversiones.\n",
+            glosario.stdout,
+        )
+
+
 class OpcionesTest(unittest.TestCase):
     def test_rechaza_las_opciones_que_no_tendrian_efecto(self):
         codigo = ("--norma", "pe-codigo-penal-dl-635", "--edicion", "2026-05")
@@ -1520,6 +1545,33 @@ class ContrasteTest(ConCopia):
 
         self.assertNotEqual(resultado.returncode, 0)
         self.assertIn("la decisión no corresponde a una sola diferencia", resultado.stderr)
+
+    def test_la_formula_no_oculta_el_anexo_sin_declarar_que_la_precede(self):
+        clave = "pe-ley-plastico-un-solo-uso-ley-30884"
+        archivo = f"catalogo/normas/{clave}/ficha.json"
+        ficha = self.leer(archivo)
+        del ficha["capturas"][0]["anexos"]
+        self.escribir(archivo, ficha)
+
+        consulta("construir", raiz=self.copia)
+
+        cola = (self.copia / f"revision/{clave}-contraste.tsv").read_text(encoding="utf-8")
+        self.assertRegex(cola, r"referencia\tpor decidir\t\tanexo glosario de terminos .*comuniquese al señor presidente")
+
+    def test_una_formula_no_admite_una_decision_a_mano(self):
+        self.escribir("catalogo/normas/pe-ley-plastico-un-solo-uso-ley-30884/contraste.json", [
+            {
+                "unidad": "referencia",
+                "empieza": "comuniquese al señor presidente de la republica",
+                "clase": "ajeno a la ley",
+                "detalle": "Fórmula de promulgación.",
+            }
+        ])
+
+        resultado = consulta("check", raiz=self.copia)
+
+        self.assertNotEqual(resultado.returncode, 0)
+        self.assertIn("la decisión no corresponde a una sola diferencia de pe-ley-plastico-un-solo-uso-ley-30884", resultado.stderr)
 
 
 class VotosTest(ConCopia):

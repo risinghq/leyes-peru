@@ -9,7 +9,14 @@
       "id": "H1223852",
       "inicio": "Artículo 1. Objeto y finalidad de la ley",
       "ocurrencia": 1,
-      "fin": "ANEXO"
+      "fin": "ANEXO",
+      "anexos": [
+        {
+          "unidad": "anexo",
+          "inicio": "ANEXO",
+          "fin": "Comuníquese al señor"
+        }
+      ]
     }
   ],
   "contraste": {
@@ -17,8 +24,7 @@
     "fecha": "2018-12-20",
     "cabeceras": [
       "\\A[\\s\\S]*?(?=^Artículo 1\\. Objeto)",
-      "^ANEXO$[\\s\\S]*\\Z"
+      "^REGLAMENTO DE LA LEY N. 30884[\\s\\S]*\\Z"
     ]
-  },
-  "aviso": "Falta el anexo, con el glosario de términos."
+  }
 }

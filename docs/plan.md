@@ -30,13 +30,6 @@ the steps.
 - **Código de Comercio:** needs the official printing of 1902 and 17 amending
   acts. Five are missing: D. L. 18948 and Leyes 6190, 6500, 13253 and 23327.
 
-Before the next batch, add two things that this work showed are missing:
-
-- A rule that recognises the promulgation formula and the signatures. Today each
-  law needs a decision written by hand for them.
-- A unit for annexes. It would hold the definitions of D. Leg. 1278, annexes I
-  and II of Ley 32392 and the others that the notes list as left out.
-
 Record here each law whose publications cannot be found.
 
 ## 2. Correct what the reader gets wrong

@@ -57,10 +57,11 @@ with any other name, because the program would not read it.
 
 ## Units and intervals
 
-A law is a list of units: articles, dispositions, headings and sections. A unit
-is a list of paragraphs. Each paragraph has the date it took effect, the act
-that wrote it, the date it stopped, the act that ended it and its source line. A
-version of an article is the set of paragraphs in force on a day.
+A law is a list of units: articles, dispositions, annexes, headings and
+sections. A unit is a list of paragraphs. Each paragraph has the date it took
+effect, the act that wrote it, the date it stopped, the act that ended it and
+its source line. A version of an article is the set of paragraphs in force on a
+day.
 
 The interval belongs to the paragraph because Peruvian laws often change one
 paragraph or one numeral. The evidence for each part of an article then stays
@@ -184,7 +185,8 @@ headings and loose numbers, so a lost phrase of seven words or less would not
 appear.
 
 `revision/<law>-contraste.tsv` lists the differences with their class and
-reason. The reasons are in `contraste.json`, in the folder of the law.
+reason. The reasons are in `contraste.json`, in the folder of the law. A rule
+gives the reason for the promulgation formula and its signatures.
 [Adding and updating sources](ingestion.md) explains how to decide one.
 
 A law takes the state `verificado` when it meets four conditions. The check

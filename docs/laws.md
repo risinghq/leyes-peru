@@ -454,9 +454,7 @@ The 18 rows are verified.
   shows their text with that notice.
 - **Tourism, row 70004, and cooperatives, row 120024.** SPIJ does not return
   these norms of 2025 and 2026. The text of both decrees comes from the special
-  supplement of El Peruano, which is a PDF in two columns. The archive leaves
-  out annexes I and II of Ley 32392, and the text says so. Both are in the
-  archived source, so a unit for annexes would be enough to add them.
+  supplement of El Peruano, which is a PDF in two columns.
 - **The consolidated text of cooperatives of 1991.** D. S. 001-2026-PRODUCE
   repeals it except numeral 3 of article 12 and article 73. The new text repeats
   both provisions, so the archive holds only the new one. The older versions of
@@ -483,8 +481,7 @@ environmental impact assessment, hydrocarbons, water resources and forestry.
 - **Water users.** Law 31801 starts the day after its regulation is published.
   Congress dates that publication June 26, 2024.
 - **Forestry.** Law 29763 started with its regulations, on October 1, 2015.
-  Seven articles and three transitional provisions started on July 23, 2011. The
-  four regulations are archived without their annexes.
+  Seven articles and three transitional provisions started on July 23, 2011.
 
 ## Familia
 
@@ -530,8 +527,6 @@ regulation 85 later acts amend.
   `criterio` gives the reason. The original publication of 1999 was not found,
   so its typing errors are recorded without an official source.
 
-- **Banking law.** The archive leaves out the glossary of Law 26702, and the
-  text says so.
 - **Votes on Law 27693 and Law 31143.** Congress publishes only the attendance
   of the first vote on Law 27693, of March 6, 2002. The address of the two votes
   on Law 31143, of December 30, 2020, gives no sheet. The archive has no tally
@@ -540,8 +535,9 @@ regulation 85 later acts amend.
 - **Municipal taxes.** Law 29363 changes the property tax, which is annual. The
   archive starts it on January 1, 2010, because article 74 of the Constitution
   delays such changes to the next year.
-- **Annexes.** The archive leaves out the annexes of D. S. 084-2007-EF and the
-  appendix of D. S. 150-2007-EF, and both texts say so.
+- **Annexes.** The archive leaves out two annexes of D. S. 084-2007-EF, the
+  model contract and the list of activities, and the appendix of D. S.
+  150-2007-EF. Both texts say so.
 - **The second vote on Law 28976.** The transcript says 12 abstentions and the
   sheet says 5. The archive uses the sheet.
 
@@ -555,8 +551,6 @@ commercial e-mail, broadband, personal data and digital government.
   the paragraphs remain in force and the archive keeps them.
 - **Personal data.** D. S. 016-2024-JUS starts on March 30, 2025, 120 days after
   its publication. A notice of El Peruano says March 31.
-- **Annex.** The archive leaves out the glossary of D. S. 029-2021-PCM, and the
-  text says so.
 
 ## Short texts of other subjects
 
@@ -581,8 +575,6 @@ consumers of financial services.
 - **Reading and books.** The printed edition also has Law 31893, D. S.
   003-2024-MC and D. S. 058-2024-EF. The row names only Law 31053, so the
   archive has that law and its regulation.
-- **Annexes.** The archive leaves out the glossaries of Law 31053, D. S.
-  03-94-SA and Law 29824, and the texts say so.
 - **Votes without names.** The record of the Permanent Committee on Law 28710,
   of February 2, 2006, and the record of the first vote on Law 31699 give only
   the total.
@@ -634,7 +626,8 @@ service on, each row has its regulations too.
   number of days after their regulations. No approved regulation was found, so
   the archive shows their changes as pending.
 - **Casinos.** Law 28945 repeals Law 28872 and keeps the text it gave to
-  articles 36 to 39.
+  articles 36 to 39. The archive has annexes A to D of the regulation. It leaves
+  out E, F and G, which are forms, and the table of infractions of annex H.
 - **Conciliation.** Law 26872 starts on January 12, 1998. D. Leg. 1070 repealed
   its chapters V and VI on August 27, 2008. Its regulation is the consolidated
   text of 2021, read from a copy of the official supplement.
@@ -690,8 +683,9 @@ The state of each depends on a text outside SPIJ:
   publication and that of every act that gave it text. Fifteen have them, match
   them in all their versions and are `verificado`. The other 70 stay
   `en revisión`.
-- **Annex of D. Leg. 1278.** Its definitions are in the capture but not in the
-  archive, which has no unit for annexes.
+- **Electric concessions.** SPIJ prints definition 17 of D. L. 25844 again, in
+  the words of Resolution 244-2016-OS-CD. A resolution of the regulator does not
+  amend a law, so the archive leaves that text out.
 
 The seven left out:
 

@@ -519,6 +519,15 @@ Some captures need one more key in `ficha.json`:
   lists each such line, which stays as text.
 - `ocurrencia_fin`: in an entry of `capturas`, the closing line in `fin` appears
   more than once, and the number says which one ends the law.
+- `anexos`: in an entry of `capturas`, the annexes printed after the closing
+  line, in order. Each has the name of its unit in `unidad` and its heading line
+  in `inicio`. An annex ends where the next one starts, or at the line in `fin`.
+  `sangria` joins to a definition the lines indented by that many spaces, for a
+  glossary printed in two columns. When later acts amend the lists of an annex
+  one by one, declare one unit for each list.
+
+Archive an annex when it is text. Leave out blank forms and tables that the
+capture broke, and say so in `aviso`.
 
 The unit of an "Artículo único" is `unico`. A law whose only article is that one
 has `articulos: 0`. When a later act prints that text as article 1 to add more
@@ -583,5 +592,16 @@ the row prints them.
 | `otra versión`             | The edition prints text from before or after the date     | Yes             |
 | `fondo`                    | The rule itself differs, and a source decides             | Yes             |
 
-The check rejects a decision whose difference no longer exists. It also rejects
-the state `verificado` while a row is `por decidir`.
+[`leyes/formulas.py`](../leyes/formulas.py) decides the promulgation formula and
+its signatures, so they need no entry. A formula with other text in it still
+needs one. So does a piece of a table: a rule loose enough to accept mixed
+columns would also accept a paragraph that lost a word such as "no".
+
+The check rejects a decision whose difference no longer exists, or that repeats
+what the rule decides. It also rejects the state `verificado` while a row is
+`por decidir`. After a change to the reader or to the rule, this prints and
+removes the decisions of a law that are no longer needed:
+
+```sh
+python herramientas/podar-decisiones.py pe-ley-residuos-solidos-dleg-1278
+```

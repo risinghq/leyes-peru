@@ -8,7 +8,13 @@
       "id": "H967701",
       "inicio": "TÍTULO I",
       "ocurrencia": 1,
-      "fin": "POR TANTO:"
+      "fin": "POR TANTO:",
+      "anexos": [
+        {
+          "unidad": "anexo",
+          "inicio": "ANEXO"
+        }
+      ]
     }
   ]
 }

@@ -9,17 +9,21 @@
       "id": "H856129",
       "inicio": "TÍTULO I",
       "ocurrencia": 1,
-      "fin": "Comuníquese al señor"
+      "fin": "Comuníquese al señor",
+      "anexos": [
+        {
+          "unidad": "anexo",
+          "inicio": "ANEXO"
+        }
+      ]
     }
   ],
   "contraste": {
     "compilacion": "pe-ley-artista-interprete-ley-28131",
     "fecha": "2026-02-08",
     "cabeceras": [
-      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
-      "^POR TANTO:[\\s\\S]*\\Z"
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
     ]
   },
-  "edicion": true,
-  "aviso": "El anexo con el glosario de la ley queda fuera de este archivo."
+  "edicion": true
 }

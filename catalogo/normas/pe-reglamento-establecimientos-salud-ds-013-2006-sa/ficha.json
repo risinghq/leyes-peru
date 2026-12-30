@@ -9,17 +9,22 @@
       "id": "H920066",
       "inicio": "TÍTULO PRIMERO",
       "ocurrencia": 1,
-      "fin": "ANEXO"
+      "fin": "ANEXO",
+      "anexos": [
+        {
+          "unidad": "anexo",
+          "inicio": "ANEXO"
+        }
+      ]
     }
   ],
   "contraste": {
     "compilacion": "pe-reglamento-establecimientos-salud-ds-013-2006-sa",
     "fecha": "2026-05-17",
     "cabeceras": [
-      "\\A[\\s\\S]*?(?=^TÍTULO PRIMERO$)",
-      "^ANEXO$[\\s\\S]*\\Z"
+      "\\A[\\s\\S]*?(?=^TÍTULO PRIMERO$)"
     ]
   },
   "edicion": true,
-  "aviso": "El anexo queda fuera de este archivo. El primer párrafo del artículo 8 rige en forma gradual, según se aprueban las normas técnicas sobre categorización (décimo cuarta disposición complementaria)."
+  "aviso": "El primer párrafo del artículo 8 rige en forma gradual, según se aprueban las normas técnicas sobre categorización (décimo cuarta disposición complementaria)."
 }

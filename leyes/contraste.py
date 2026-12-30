@@ -4,7 +4,7 @@ import re
 from datetime import date
 from functools import cache
 
-from leyes import carpeta, compilacion, fuentes, spij
+from leyes import carpeta, compilacion, formulas, fuentes, spij
 from leyes.corpus import ROOT, exigir_https, registros
 from leyes.impreso import Corrido, tramos_sin_cubrir
 
@@ -13,8 +13,9 @@ IDENTIFICADOR = re.compile(r"[a-z0-9-]+")
 CAMPOS = ("unidad", "clase", "detalle", "parrafo")
 POR_DECIDIR = "por decidir"
 SOLO_EN_LA_REFERENCIA = "referencia"
+AJENO = "ajeno a la ley"
 CLASES = {
-    "ajeno a la ley": False,
+    AJENO: False,
     "errata de la publicación": True,
     "errata de la referencia": False,
     "errata sin publicación": False,
@@ -100,11 +101,16 @@ def acuerdo(clave):
 
 
 def piezas_cotejadas(clave):
-    """Cada párrafo y sumilla, y ambos unidos: la referencia puede imprimirlos en una sola línea."""
+    """Cada párrafo y sumilla, y ambos unidos: la referencia puede imprimirlos en una sola línea.
+
+    De un anexo también su encabezado, que la referencia imprime a continuación de las firmas.
+    """
     for unidad in compilacion.lectura(clave).unidades:
         for version in versiones_cotejadas(clave, unidad):
             sumilla, parrafos = version["sumilla"] or "", version["texto"].split("\n\n")
             yield from (sumilla, *parrafos, f"{sumilla} {parrafos[0]}")
+            if unidad.clase == "anexo":
+                yield f"{unidad.encabezado} {sumilla}"
 
 
 @cache
@@ -135,14 +141,26 @@ def revisar_decision(clave, decision):
         exigir_https(fuente)
 
 
+def decididas_por_regla(distintos):
+    """La decisión de cada fórmula de promulgación, por su lugar entre las diferencias."""
+    decision = {"clase": AJENO, "detalle": formulas.DETALLE}
+    return {
+        lugar: decision
+        for lugar, (unidad, tramo) in enumerate(distintos)
+        if unidad == SOLO_EN_LA_REFERENCIA and formulas.es_formula(tramo)
+    }
+
+
 def decidir(clave, distintos, decisiones):
     """La decisión de cada diferencia.
 
     Una decisión sobre un párrafo corresponde a una sola diferencia, o a las de
     un párrafo que el artículo repite con el mismo texto. Una sobre la referencia
     puede cubrir varias, porque la edición repite sus propias notas.
+    Decidir a mano lo que ya decide la regla es un error:
+    `podar-decisiones.py` retira esa decisión.
     """
-    halladas = {}
+    halladas = decididas_por_regla(distintos)
     for decision in decisiones:
         revisar_decision(clave, decision)
         lugares = [

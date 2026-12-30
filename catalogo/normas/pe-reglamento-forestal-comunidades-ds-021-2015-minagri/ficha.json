@@ -10,19 +10,28 @@
       "inicio": "TÍTULO I",
       "ocurrencia": 2,
       "fin": "ANEXO Nº 1",
-      "ocurrencia_fin": 2
+      "ocurrencia_fin": 2,
+      "anexos": [
+        {
+          "unidad": "anexo-1",
+          "inicio": "ANEXO Nº 1"
+        },
+        {
+          "unidad": "anexo-2",
+          "inicio": "ANEXO Nº 2"
+        }
+      ]
     }
   ],
   "cuadros": [
-    "H1137351:2747"
+    "H1137351:2747",
+    "H1137351:6139"
   ],
   "contraste": {
     "compilacion": "pe-reglamento-forestal-comunidades-ds-021-2015-minagri",
     "fecha": "2026-06-13",
     "cabeceras": [
-      "\\A[\\s\\S]*(?=^TÍTULO I$)",
-      "^ANEXO N[º°o.]* ?1$[\\s\\S]*\\Z"
+      "\\A[\\s\\S]*(?=^TÍTULO I$)"
     ]
-  },
-  "aviso": "Faltan los anexos."
+  }
 }

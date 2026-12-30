@@ -10,19 +10,24 @@
       "inicio": "TÍTULO I",
       "ocurrencia": 2,
       "fin": "ANEXO Nº 1",
-      "ocurrencia_fin": 2
+      "ocurrencia_fin": 2,
+      "anexos": [
+        {
+          "unidad": "anexo-1",
+          "inicio": "ANEXO Nº 1"
+        }
+      ]
     }
   ],
   "cuadros": [
-    "H1137350:2211"
+    "H1137350:2211",
+    "H1137350:4864"
   ],
   "contraste": {
     "compilacion": "pe-reglamento-plantaciones-forestales-ds-020-2015-minagri",
     "fecha": "2026-06-13",
     "cabeceras": [
-      "\\A[\\s\\S]*(?=^TÍTULO I$)",
-      "^ANEXO N[º°o.]* ?1$[\\s\\S]*\\Z"
+      "\\A[\\s\\S]*(?=^TÍTULO I$)"
     ]
-  },
-  "aviso": "Faltan los anexos."
+  }
 }

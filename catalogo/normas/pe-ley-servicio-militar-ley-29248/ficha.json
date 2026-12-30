@@ -9,17 +9,21 @@
       "id": "H967696",
       "inicio": "TÍTULO I",
       "ocurrencia": 1,
-      "fin": "Comuníquese al señor"
+      "fin": "Comuníquese al señor",
+      "anexos": [
+        {
+          "unidad": "anexo",
+          "inicio": "ANEXO"
+        }
+      ]
     }
   ],
   "contraste": {
     "compilacion": "pe-ley-servicio-militar-ley-29248",
     "fecha": "2026-01-02",
     "cabeceras": [
-      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
-      "^Comun[íi][qc][\\s\\S]*\\Z"
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
     ]
   },
-  "edicion": true,
-  "aviso": "El anexo con el glosario de la ley queda fuera de este archivo."
+  "edicion": true
 }

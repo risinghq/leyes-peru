@@ -57,14 +57,26 @@
   ],
   "articulos": 36,
   "cuadros": [
-    "H1243538:1307"
+    "H1243538:1307",
+    "H1243538:1493"
   ],
   "capturas": [
     {
       "id": "H1243538",
       "inicio": "TITULO I",
       "ocurrencia": 1,
-      "fin": "Artículo Segundo.- Incorporar en el Texto Único"
+      "fin": "Artículo Segundo.- Incorporar en el Texto Único",
+      "anexos": [
+        {
+          "unidad": "anexo-1",
+          "inicio": "ANEXO Nº 1"
+        },
+        {
+          "unidad": "anexo-2",
+          "inicio": "ANEXO Nº 2",
+          "fin": "Enlace Web: TUPA"
+        }
+      ]
     }
   ],
   "contraste": {
@@ -72,8 +84,8 @@
     "fecha": "2024-07-04",
     "cabeceras": [
       "\\A[\\s\\S]*?(?=^TÍTULO I$)",
-      "^Artículo Segundo\\.- Incorporar en el Texto[\\s\\S]*\\Z"
+      "^Artículo Segundo\\.- Incorporar en el Texto[\\s\\S]*?(?=^ANEXO Nº 1$)",
+      "^Nota\\.- El TUPA no fue publicado[\\s\\S]*\\Z"
     ]
-  },
-  "aviso": "Faltan los anexos 1 y 2, con ejemplos de cláusulas y prácticas abusivas."
+  }
 }

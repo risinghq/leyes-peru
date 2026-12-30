@@ -9,6 +9,6 @@
     "text_cutoff_date": "2026-01-01",
     "pdf_sha256": "a4a95c53a7c2dcdc0fbe33463926a47689683771cb02f2d9c6e3d045f2c928fd"
   },
-  "sha256": "23a8620a6d4095cd6ad041679f6af04026b0b89c10d12ee42fbf1c3a942e30e6",
-  "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 14. Retains amendment notes."
+  "sha256": "c68544595b2bc6c7e963d7634817f3f316ae52532ab40999c0a86e097440b0a2",
+  "text_method": "Poppler column crops in page order using herramientas/extraer-codigos.py --paginas 3 16. Retains amendment notes."
 }

@@ -9,7 +9,58 @@
       "id": "H810725",
       "inicio": "TITULO PRIMERO",
       "ocurrencia": 1,
-      "fin": "ANEXO Nº 1"
+      "fin": "ANEXO Nº 1",
+      "anexos": [
+        {
+          "unidad": "anexo-1",
+          "inicio": "ANEXO Nº 1",
+          "fin": "ANEXO Nº 2"
+        },
+        {
+          "unidad": "anexo-2-lista-i-a",
+          "inicio": "LISTA I A *"
+        },
+        {
+          "unidad": "anexo-2-lista-i-b",
+          "inicio": "LISTA I B *"
+        },
+        {
+          "unidad": "anexo-2-lista-ii-a",
+          "inicio": "LISTA II A"
+        },
+        {
+          "unidad": "anexo-2-lista-ii-b",
+          "inicio": "LISTA II B"
+        },
+        {
+          "unidad": "anexo-2-lista-iii-a",
+          "inicio": "LISTA III A"
+        },
+        {
+          "unidad": "anexo-2-lista-iii-b",
+          "inicio": "LISTA III B"
+        },
+        {
+          "unidad": "anexo-2-lista-iii-c",
+          "inicio": "LISTA III C"
+        },
+        {
+          "unidad": "anexo-2-lista-iv-a",
+          "inicio": "LISTA IV A"
+        },
+        {
+          "unidad": "anexo-2-lista-iv-b",
+          "inicio": "LISTA IV B"
+        },
+        {
+          "unidad": "anexo-2-lista-v",
+          "inicio": "LISTA V"
+        },
+        {
+          "unidad": "anexo-2-lista-vi",
+          "inicio": "LISTA VI"
+        }
+      ]
     }
   ],
   "contraste": {
@@ -17,9 +68,8 @@
     "fecha": "2026-05-17",
     "cabeceras": [
       "\\A[\\s\\S]*?(?=^TÍTULO PRIMERO$)",
-      "^ANEXO N° 1[\\s\\S]*\\Z"
+      "^ANEXO N° 2\\s+DE LAS SUSTANCIAS SOMETIDAS\\s+A FISCALIZACIÓN$"
     ]
   },
-  "edicion": true,
-  "aviso": "Los anexos, con las definiciones y las listas de sustancias, quedan fuera de este archivo."
+  "edicion": true
 }

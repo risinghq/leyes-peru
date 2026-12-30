@@ -9,17 +9,22 @@
       "id": "H1268412",
       "inicio": "TÍTULO I",
       "ocurrencia": 1,
-      "fin": "Comuníquese al señor"
+      "fin": "Comuníquese al señor",
+      "anexos": [
+        {
+          "unidad": "anexo",
+          "inicio": "ANEXO"
+        }
+      ]
     }
   ],
   "contraste": {
     "compilacion": "pe-ley-lectura-libro-ley-31053",
     "fecha": "2026-02-15",
     "cabeceras": [
-      "\\A[\\s\\S]*?(?=^DISPOSICIONES GENERALES\\s+Artículo 1\\. Finalidad)",
-      "^Comun[íi]qu[\\s\\S]*\\Z"
+      "\\A[\\s\\S]*?(?=^DISPOSICIONES GENERALES\\s+Artículo 1\\. Finalidad)"
     ]
   },
   "edicion": true,
-  "aviso": "Falta el anexo, un glosario de términos. Los beneficios tributarios de los artículos 29 y 30 duraban tres años y vencieron en octubre de 2023; la Ley 31893, que no está archivada, fija los posteriores."
+  "aviso": "Los beneficios tributarios de los artículos 29 y 30 duraban tres años y vencieron en octubre de 2023; la Ley 31893, que no está archivada, fija los posteriores."
 }

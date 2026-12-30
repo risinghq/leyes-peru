@@ -9,16 +9,21 @@
       "id": "H1144263",
       "inicio": "TÍTULO PRELIMINAR",
       "ocurrencia": 1,
-      "fin": "ANEXO"
+      "fin": "ANEXO",
+      "anexos": [
+        {
+          "unidad": "anexo",
+          "inicio": "ANEXO",
+          "fin": "Comuníquese al señor"
+        }
+      ]
     }
   ],
   "contraste": {
     "compilacion": "pe-ley-proteccion-bienestar-animal-ley-30407",
     "fecha": "2023-06-29",
     "cabeceras": [
-      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
-      "^ANEXO$[\\s\\S]*\\Z"
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
     ]
-  },
-  "aviso": "Falta el anexo, con las definiciones."
+  }
 }

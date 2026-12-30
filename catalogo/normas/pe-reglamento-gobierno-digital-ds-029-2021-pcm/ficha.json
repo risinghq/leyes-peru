@@ -9,7 +9,13 @@
       "id": "H1277162",
       "inicio": "TÍTULO I",
       "ocurrencia": 1,
-      "fin": "ANEXO"
+      "fin": "ANEXO",
+      "anexos": [
+        {
+          "unidad": "anexo",
+          "inicio": "ANEXO"
+        }
+      ]
     }
   ],
   "citados": [
@@ -41,10 +47,8 @@
     "compilacion": "pe-reglamento-gobierno-digital-ds-029-2021-pcm",
     "fecha": "2025-07-31",
     "cabeceras": [
-      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
-      "^ANEXO$[\\s\\S]*\\Z"
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
     ]
   },
-  "edicion": true,
-  "aviso": "Falta el anexo, un glosario de términos que el Decreto Supremo 098-2025-PCM modificó."
+  "edicion": true
 }

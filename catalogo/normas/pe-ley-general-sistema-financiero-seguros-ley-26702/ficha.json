@@ -9,7 +9,15 @@
       "id": "H773064",
       "inicio": "TITULO PRELIMINAR",
       "ocurrencia": 1,
-      "fin": "ANEXO - GLOSARIO"
+      "fin": "ANEXO - GLOSARIO",
+      "anexos": [
+        {
+          "unidad": "anexo",
+          "inicio": "ANEXO - GLOSARIO",
+          "fin": "Comuníquese al señor",
+          "sangria": 20
+        }
+      ]
     }
   ],
   "cuadros": [
@@ -20,10 +28,8 @@
     "compilacion": "pe-ley-general-sistema-financiero-seguros-ley-26702",
     "fecha": "2025-06-01",
     "cabeceras": [
-      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
-      "^“?ANEXO - GLOSARIO[\\s\\S]*\\Z"
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
     ]
   },
-  "edicion": true,
-  "aviso": "Falta el anexo, un glosario de términos."
+  "edicion": true
 }
