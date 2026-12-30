@@ -481,6 +481,10 @@ blank, run the tool on another computer and copy the directory of captures.
 
    If one is missing, the law has no `contraste` and stays `en revisión`.
 
+   Look for the fe de erratas of each act, usually in the ten days after it. It
+   is one more publication in the list. The archive keeps the corrected words,
+   and the decision on the first printing cites the notice.
+
 4. Run `python -m leyes construir`, then `python -m leyes cobertura`. The count
    of articles must match the official text.
 5. Work through the review entries.

@@ -7694,8 +7694,9 @@
   },
   "pe-ley-libre-desafiliacion-ley-28991": {
     "titulo": "Ley de Libre Desafiliación Informada, Pensiones Mínima y Complementarias, y Régimen Especial de Jubilación Anticipada",
-    "estado": "en revisión",
+    "estado": "verificado",
     "desde": "2007-03-28",
+    "contraste": { "publicaciones": ["elperuano-ley-28991", "elperuano-ley-29903"] },
     "articulos": 20,
     "capturas": [
       {
@@ -7723,8 +7724,11 @@
   },
   "pe-ley-mancomunidad-municipal-ley-29029": {
     "titulo": "Ley de la Mancomunidad Municipal",
-    "estado": "en revisión",
+    "estado": "verificado",
     "desde": "2007-09-01",
+    "contraste": {
+      "publicaciones": ["elperuano-ley-29029", "elperuano-decreto-legislativo-1445", "elperuano-ley-29341"]
+    },
     "articulos": 11,
     "capturas": [
       {
@@ -7753,8 +7757,17 @@
   },
   "pe-ley-bono-buen-pagador-ley-29033": {
     "titulo": "Ley de Creación del Bono del Buen Pagador",
-    "estado": "en revisión",
+    "estado": "verificado",
     "desde": "2007-06-08",
+    "contraste": {
+      "publicaciones": [
+        "elperuano-ley-29033",
+        "elperuano-decreto-legislativo-1037",
+        "elperuano-decreto-legislativo-1177",
+        "elperuano-ley-30822",
+        "elperuano-ley-32359"
+      ]
+    },
     "articulos": 9,
     "capturas": [
       {
@@ -7827,8 +7840,9 @@
   },
   "pe-ley-recaudacion-essalud-onp-ley-29135": {
     "titulo": "Ley que establece el porcentaje que EsSalud y la ONP pagan a la SUNAT",
-    "estado": "en revisión",
+    "estado": "verificado",
     "desde": "2008-01-01",
+    "contraste": { "publicaciones": ["elperuano-ley-29135", "elperuano-decreto-legislativo-1172"] },
     "articulos": 7,
     "comienzos": [
       {
@@ -7975,8 +7989,16 @@
   },
   "pe-ley-osinfor-dleg-1085": {
     "titulo": "Ley que crea el Organismo de Supervisión de los Recursos Forestales y de Fauna Silvestre",
-    "estado": "en revisión",
+    "estado": "verificado",
     "desde": "2008-06-29",
+    "contraste": {
+      "publicaciones": [
+        "elperuano-decreto-legislativo-1085",
+        "elperuano-fe-de-erratas-decreto-legislativo-1085",
+        "elperuano-decreto-legislativo-1319",
+        "elperuano-decreto-legislativo-1451"
+      ]
+    },
     "articulos": 15,
     "capturas": [
       {
@@ -8033,8 +8055,9 @@
   },
   "pe-ley-defensa-publica-ley-29360": {
     "titulo": "Ley del Servicio de Defensa Pública",
-    "estado": "en revisión",
+    "estado": "verificado",
     "desde": "2010-01-01",
+    "contraste": { "publicaciones": ["elperuano-ley-29360", "elperuano-decreto-legislativo-1407"] },
     "articulos": 17,
     "comienzos": [
       {
@@ -8100,8 +8123,15 @@
   },
   "pe-ley-ministerio-defensa-dleg-1134": {
     "titulo": "Ley de Organización y Funciones del Ministerio de Defensa",
-    "estado": "en revisión",
+    "estado": "verificado",
     "desde": "2012-12-11",
+    "contraste": {
+      "publicaciones": [
+        "elperuano-decreto-legislativo-1134",
+        "elperuano-fe-de-erratas-decreto-legislativo-1134",
+        "elperuano-decreto-legislativo-1745"
+      ]
+    },
     "articulos": 24,
     "capturas": [
       {
@@ -8114,8 +8144,11 @@
   },
   "pe-comando-conjunto-fuerzas-armadas-dleg-1136": {
     "titulo": "Decreto Legislativo del Comando Conjunto de las Fuerzas Armadas",
-    "estado": "en revisión",
+    "estado": "verificado",
     "desde": "2012-12-11",
+    "contraste": {
+      "publicaciones": ["elperuano-decreto-legislativo-1136", "elperuano-decreto-legislativo-1639"]
+    },
     "articulos": 14,
     "capturas": [
       {
@@ -8170,8 +8203,16 @@
   },
   "pe-cuerpo-bomberos-voluntarios-dleg-1260": {
     "titulo": "Decreto Legislativo que fortalece el Cuerpo General de Bomberos Voluntarios del Perú",
-    "estado": "en revisión",
+    "estado": "verificado",
     "desde": "2016-12-09",
+    "contraste": {
+      "publicaciones": [
+        "elperuano-decreto-legislativo-1260",
+        "elperuano-decreto-legislativo-1593",
+        "elperuano-ley-31329",
+        "elperuano-ley-31417"
+      ]
+    },
     "articulos": 30,
     "comienzos": [
       {
@@ -8208,8 +8249,9 @@
   },
   "pe-ley-ministerio-energia-minas-ley-30705": {
     "titulo": "Ley de Organización y Funciones del Ministerio de Energía y Minas",
-    "estado": "en revisión",
+    "estado": "verificado",
     "desde": "2017-12-22",
+    "contraste": { "publicaciones": ["elperuano-ley-30705", "elperuano-ley-32213"] },
     "articulos": 17,
     "capturas": [
       {
@@ -8369,8 +8411,19 @@
   },
   "pe-ley-general-bienes-estatales-ley-29151": {
     "titulo": "Ley General del Sistema Nacional de Bienes Estatales",
-    "estado": "en revisión",
+    "estado": "verificado",
     "desde": "2008-03-15",
+    "contraste": {
+      "publicaciones": [
+        "elperuano-ley-29151",
+        "elperuano-decreto-legislativo-1358",
+        "elperuano-decreto-legislativo-1439",
+        "elperuano-decreto-legislativo-1559",
+        "elperuano-ley-30047",
+        "elperuano-ley-30230",
+        "elperuano-ley-32019"
+      ]
+    },
     "articulos": 26,
     "capturas": [
       {
@@ -8449,8 +8502,22 @@
   },
   "pe-ley-gestion-riesgo-desastres-ley-29664": {
     "titulo": "Ley que crea el Sistema Nacional de Gestión del Riesgo de Desastres",
-    "estado": "en revisión",
+    "estado": "verificado",
     "desde": "2011-05-27",
+    "contraste": {
+      "publicaciones": [
+        "elperuano-ley-29664",
+        "elperuano-decreto-legislativo-1200",
+        "elperuano-decreto-legislativo-1260",
+        "elperuano-decreto-legislativo-1587",
+        "elperuano-decreto-legislativo-1671",
+        "elperuano-decreto-legislativo-1753",
+        "elperuano-ley-29930",
+        "elperuano-ley-30230",
+        "elperuano-ley-30779",
+        "elperuano-ley-30831"
+      ]
+    },
     "articulos": 25,
     "capturas": [
       {
@@ -8463,8 +8530,21 @@
   },
   "pe-ley-residuos-solidos-dleg-1278": {
     "titulo": "Ley de Gestión Integral de Residuos Sólidos",
-    "estado": "en revisión",
+    "estado": "verificado",
     "desde": "2017-12-22",
+    "contraste": {
+      "publicaciones": [
+        "elperuano-decreto-legislativo-1278",
+        "elperuano-decreto-legislativo-1389",
+        "elperuano-decreto-legislativo-1451",
+        "elperuano-fe-de-erratas-decreto-legislativo-1451",
+        "elperuano-decreto-legislativo-1501",
+        "elperuano-fe-de-erratas-decreto-legislativo-1501",
+        "elperuano-ley-30552",
+        "elperuano-ley-31896",
+        "elperuano-ley-32212"
+      ]
+    },
     "articulos": 86,
     "comienzos": [
       {
@@ -8489,8 +8569,11 @@
   },
   "pe-fondo-invierte-desarrollo-territorial-dleg-1435": {
     "titulo": "Decreto Legislativo del Fondo Invierte para el Desarrollo Territorial",
-    "estado": "en revisión",
+    "estado": "verificado",
     "desde": "2019-01-05",
+    "contraste": {
+      "publicaciones": ["elperuano-decreto-legislativo-1435", "elperuano-decreto-legislativo-1546"]
+    },
     "articulos": 14,
     "capturas": [
       {

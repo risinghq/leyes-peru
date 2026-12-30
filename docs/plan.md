@@ -770,9 +770,11 @@ The state of each depends on a text outside SPIJ:
   passage that differed from the archive was then read on the image. A mistake
   that the program and SPIJ share would not show.
 - **Amended, 85 laws.** El Peruano has no compilation of them. Each needs its
-  publication and that of every act that gave it text. The Código Penal Militar
-  Policial has them, matches them in all its versions and is `verificado`. The
-  other 84 stay `en revisión`.
+  publication and that of every act that gave it text. Fifteen have them, match
+  them in all their versions and are `verificado`. The other 70 stay
+  `en revisión`.
+- **Annex of D. Leg. 1278.** Its definitions are in the capture but not in the
+  archive, which has no unit for annexes.
 
 The seven left out:
 

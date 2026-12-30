@@ -5,6 +5,7 @@ from leyes.compilacion import CONSTITUCION
 from leyes.corpus import exigir_https, leer_json
 
 PALABRA = re.compile(r"\w+")
+LIGADURAS = str.maketrans({"ﬁ": "fi", "ﬂ": "fl"})
 CORTE_DE_LINEA = re.compile(r"(\w)-\n\s*(?:>\s*)?(\w)")
 ARTICULO_ORIGINAL = re.compile(r"^Artículo (\d+)\.-", re.MULTILINE)
 SIGUIENTE_NIVEL = re.compile(r"^(?:T[IÍ]TULO|CAP[IÍ]TULO|DISPOSICIONES)\b", re.MULTILINE)
@@ -12,7 +13,7 @@ EDICIONES = {"2023-12-31": ("2023-12-31",), "2026-05": ("2026-04-11", "2026-04-1
 
 
 def palabras(texto):
-    unido = CORTE_DE_LINEA.sub(r"\1\2", texto)
+    unido = CORTE_DE_LINEA.sub(r"\1\2", texto.translate(LIGADURAS))
     return PALABRA.findall(unido.replace("º", "").translate(gramatica.SIN_TILDE).lower())
 
 
