@@ -1,7 +1,20 @@
 {
   "titulo": "Ley de Elecciones Regionales",
-  "estado": "en revisión",
+  "estado": "verificado",
   "desde": "2002-03-16",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-ley-27683",
+      "elperuano-ley-29470",
+      "elperuano-ley-30353",
+      "elperuano-ley-30673",
+      "elperuano-ley-30688",
+      "elperuano-ley-30692",
+      "elperuano-ley-30717",
+      "elperuano-ley-31030",
+      "elperuano-ley-32058"
+    ]
+  },
   "articulos": 16,
   "capturas": [
     {

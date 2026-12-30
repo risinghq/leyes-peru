@@ -1,7 +1,19 @@
 {
   "titulo": "Ley de los Delitos Aduaneros",
-  "estado": "en revisión",
+  "estado": "verificado",
   "desde": "2003-08-28",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-ley-28008",
+      "elperuano-decreto-legislativo-1111",
+      "elperuano-decreto-legislativo-1122",
+      "elperuano-decreto-legislativo-1542",
+      "elperuano-decreto-legislativo-957",
+      "elperuano-ley-28510",
+      "elperuano-ley-29769",
+      "elperuano-ley-30219"
+    ]
+  },
   "articulos": 50,
   "comienzos": [
     {

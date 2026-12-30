@@ -1,7 +1,16 @@
 {
   "titulo": "Ley de Áreas Naturales Protegidas",
-  "estado": "en revisión",
+  "estado": "verificado",
   "desde": "1997-07-05",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-ley-26834",
+      "elperuano-decreto-legislativo-1451",
+      "elperuano-ley-28611",
+      "elperuano-ley-29408",
+      "elperuano-ley-30230"
+    ]
+  },
   "articulos": 31,
   "capturas": [
     {

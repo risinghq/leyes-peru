@@ -1,7 +1,13 @@
 {
   "titulo": "Ley del Refugiado",
-  "estado": "en revisión",
+  "estado": "verificado",
   "desde": "2002-12-23",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-ley-27891",
+      "elperuano-decreto-legislativo-1719"
+    ]
+  },
   "articulos": 36,
   "capturas": [
     {

@@ -1,7 +1,13 @@
 {
   "titulo": "Ley de Política Nacional de Población",
-  "estado": "en revisión",
+  "estado": "verificado",
   "desde": "1985-07-07",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-decreto-legislativo-346",
+      "elperuano-ley-26530"
+    ]
+  },
   "articulos": 53,
   "capturas": [
     {

@@ -1,7 +1,13 @@
 {
   "titulo": "Ley de Creación del Seguro Social de Salud",
-  "estado": "en revisión",
+  "estado": "verificado",
   "desde": "1999-01-31",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-ley-27056",
+      "elperuano-ley-30680"
+    ]
+  },
   "articulos": 16,
   "capturas": [
     {

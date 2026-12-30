@@ -1,7 +1,14 @@
 {
   "titulo": "Ley para la Contratación de Trabajadores Extranjeros",
-  "estado": "en revisión",
+  "estado": "verificado",
   "desde": "1991-12-05",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-decreto-legislativo-689",
+      "elperuano-decreto-legislativo-1246",
+      "elperuano-ley-26196"
+    ]
+  },
   "articulos": 11,
   "capturas": [
     {
