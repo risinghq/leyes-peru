@@ -141,6 +141,9 @@ ACTO = re.compile(
     re.IGNORECASE,
 )
 
+ACLARACION_DE_SENTENCIA = re.compile(r"\baclaratoria\s+del\s+expediente\b", re.IGNORECASE)
+"""La aclaración se publica otro día que la sentencia: es un acto aparte."""
+
 RESOLUCION_SBS = re.compile(r"^resolucion-sbs-0*(\d+-\d{4})(?:-sbs)?$")
 """El SPIJ escribe la misma resolución con ceros a la izquierda o sin ellos, y a veces repite la sigla al final."""
 
@@ -185,7 +188,8 @@ VIGENCIA_POR_DECRETO = re.compile(
 )
 NIVEL = re.compile(
     r"^\s*[\"“]?\s*(LIBRO|SECCI[ÓO]N|T[ÍI]TULO|SUB[\s-]*CAP[ÍI]TULO|CAP[ÍI]TULO)\s+"
-    r"(PRELIMINAR|[ÚU]NIC[OA]|[IVXL]+(?:\s*-\s*[A-Z])?|D[ÉE]CIM[OA]\s+(?:PRIMER[OA]|SEGUND[OA]|TERCER[OA])|"
+    r"(PRELIMINAR|[ÚU]NIC[OA]|[IVXL]+(?:\s*-\s*[A-Z])?|"
+    r"(?:D[ÉE]CIM|VIG[ÉE]SIM)[OA]\s+(?:PRIMER|SEGUND|TERCER|CUART|QUINT|SEXT|S[ÉE]P?TIM|OCTAV|NOVEN)[OA]|"
     r"[A-ZÁÉÍÓÚ]+|\d{1,2})\b\s*[.:–-]*\s*(.*)$"
 )
 SECCION_DE_DISPOSICIONES = re.compile(
@@ -395,6 +399,8 @@ def leer_acto(texto, vigencias):
     if not actos:
         return None
     clave = identificar_acto(*actos[-1])
+    if ACLARACION_DE_SENTENCIA.search(texto[:posicion]):
+        clave += "-aclaracion"
     desde = vigencias.get(clave) or vigencia_anunciada(texto, publicacion)
     fechado = desde is not None or not MENCION_DE_VIGENCIA.search(texto)
     return Acto(clave, publicacion, desde or vigencia_ordinaria(clave, publicacion), fechado)

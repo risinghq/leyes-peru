@@ -1668,6 +1668,12 @@ class ComienzosTest(unittest.TestCase):
         self.assertIn("2005-07-06\tley-28569\t", historial.stdout)
         self.assertIn("2005-08-17\tley-28599\t", historial.stdout)
 
+    def test_la_aclaracion_de_una_sentencia_es_un_acto_aparte_con_los_efectos_de_esta(self):
+        historial = consulta("historial", "64", "--norma", "pe-ley-organica-ministerio-publico-dl-52")
+
+        self.assertEqual(historial.returncode, 0, historial.stderr)
+        self.assertIn("2005-10-31\texpediente-0023-2003-ai-tc-aclaracion\t", historial.stdout)
+
 
 class RotulosTest(unittest.TestCase):
     def test_un_titulo_preliminar_nombra_sus_normas_sin_dos_puntos(self):
@@ -1683,6 +1689,12 @@ class RotulosTest(unittest.TestCase):
         self.assertIn("\n*Definiciones*\n", articulo.stdout)
         self.assertNotIn("Disposiciones Generales", articulo.stdout)
         self.assertIn("Contratos, Licitaciones e incentivos", capitulo.stdout)
+
+    def test_un_titulo_con_ordinal_de_dos_palabras_abre_su_nivel(self):
+        titulo = consulta("ver", "libro-segundo-seccion-iv-titulo-decimo-cuarto", "--norma", "pe-codigo-justicia-militar-dl-23214")
+
+        self.assertEqual(titulo.returncode, 0, titulo.stderr)
+        self.assertIn("DE LA EXTRADICION", titulo.stdout)
 
     def test_las_disposiciones_sin_ordinal_forman_una_unidad(self):
         finales = consulta("ver", "finales", "--norma", "pe-ley-reeleccion-presidencial-ley-26430")

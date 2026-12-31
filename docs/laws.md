@@ -711,14 +711,13 @@ The state of each depends on a text outside SPIJ:
   the words of Resolution 244-2016-OS-CD. A resolution of the regulator does not
   amend a law, so the archive leaves that text out.
 
-The seven left out:
+The six left out:
 
 | Law         | Reason                                                                                                                                |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------------- |
 | Ley 28237   | Ley 31307 repealed it, published on July 23, 2021                                                                                     |
 | Ley 9024    | D. Leg. 957 repealed it district by district. Old cases may still use it                                                              |
 | D. Leg. 638 | The same rule as Ley 9024                                                                                                             |
-| D. Leg. 961 | D. Leg. 1094 replaced it, with a generic clause. It may still govern earlier cases                                                    |
 | Ley 29426   | Ley 32114 repealed it, published on September 3, 2024, from 90 days later                                                             |
 | Ley 28411   | D. Leg. 1440 repealed it from January 1, 2019, except final provisions 4, 7, 8, 10, 12 and 13 and transitory ones 2, 3, 4, 6, 7 and 9 |
 | Ley 26891   | Leyes 27082 and 29477 repealed it. The index prints it as Ley 26821 (H661021). The real Ley 26821 is H775246, and it is archived      |
@@ -740,6 +739,14 @@ The index has a second wrong number: H921099 is Ley 28778, not Ley 28779.
   it only inside the United States. The code in the library of Congress, number
   018520, is the one of 1853. The copies of the OAS and of esford.pe are
   transcriptions without an official source.
+- **Military code of 1980.** The copy of SPIJ for D. L. 23214 has about 150
+  slips, corrected from the page images of Congress. Some turned the rule
+  around, as in articles 122 and 720. The Constitutional Court put off the
+  effect of ruling 0023-2003-AI for twelve months, so its articles fall on
+  October 31, 2005.
+- **Military code of 2006.** Leyes 28934 and 29182 put off the procedural part
+  of D. Leg. 961. It starts on July 10, 2009, a reading of both laws together.
+  No other law that puts it off was found.
 - **Companies book.** Ley 16123 only authorised it, and no source gives the day
   it started. The archive uses August 2, 1967, the first date that proves it was
   in force. Earlier dates show a notice.
