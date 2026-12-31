@@ -5,6 +5,7 @@ CAPTURA = "H1388988"
 PRIMERA_LINEA = 22
 LINEA_DE_CIERRE = 258
 FICHA = f"catalogo/normas/{CLAVE}/ficha.json"
+REVISAR_INDICE = "from leyes import indice; indice.revisar()"
 
 
 class RegistroTest(ConCopia):
@@ -51,10 +52,21 @@ class RegistroTest(ConCopia):
         self.assertIn(f"el diario que sirve el SPIJ no es una publicación: {diario}", resultado.stderr)
 
     def test_una_ley_ajena_a_las_dos_listas_se_rechaza(self):
+        ajena = "pe-ley-ajena-ley-99999"
         ficha = self.leer(FICHA)
-        ficha["capturas"][0]["id"] = "H1"
+        ficha["capturas"][0]["id"] = "elperuano-ley-99999"
+        (self.copia / "catalogo/normas" / ajena).mkdir()
+        self.escribir(f"catalogo/normas/{ajena}/ficha.json", ficha)
+
+        resultado = ejecutar(self.copia, "-c", REVISAR_INDICE)
+
+        self.assertIn(f"instrumentos sin fila en el inventario ni en el índice del SPIJ: ['{ajena}']", resultado.stderr)
+
+    def test_una_ley_archivada_desde_su_publicacion_se_reconoce_por_su_numero(self):
+        ficha = self.leer(FICHA)
+        ficha["capturas"][0]["id"] = "elperuano-ley-32159"
         self.escribir(FICHA, ficha)
 
-        resultado = ejecutar(self.copia, "-c", "from leyes import indice; indice.revisar()")
+        resultado = ejecutar(self.copia, "-c", REVISAR_INDICE)
 
-        self.assertIn(f"instrumentos sin fila en el inventario ni en el índice del SPIJ: ['{CLAVE}']", resultado.stderr)
+        self.assertEqual(resultado.returncode, 0, resultado.stderr)

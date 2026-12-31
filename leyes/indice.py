@@ -85,6 +85,10 @@ def clave_de_ley(nombre, numero):
     return ("ley" if es_ley else "decreto legislativo", cifra)
 
 
+def leyes_de_la_clave(clave):
+    return {clave_de_ley(*par) for par in LEY_DE_LA_CLAVE.findall(clave)}
+
+
 def leyes_citadas(texto):
     return {clave_de_ley(*par) for par in LEY.findall(plano(texto))}
 
@@ -101,8 +105,7 @@ def leyes_con_texto():
 
     nombres = [f"{fila['titulo']} {fila['norma']}" for fila in inventario.filas() if fila["id"] in archivadas]
     nombres += [registro["titulo"] for registro in leyes.values()]
-    de_las_claves = {clave_de_ley(*par) for clave in leyes for par in LEY_DE_LA_CLAVE.findall(clave)}
-    return de_las_claves.union(*map(leyes_citadas, nombres))
+    return set().union(*map(leyes_de_la_clave, leyes), *map(leyes_citadas, nombres))
 
 
 def leyes_como_acto():
@@ -126,11 +129,16 @@ def estados():
             yield fila, "solo como acto" if clave in como_acto else "ausente"
 
 
-def fuera_de_las_listas(identificadores):
+def fuera_de_las_listas(registradas):
+    """Una ley sin texto en el SPIJ se archiva desde su publicación: la enlaza con el índice el número de su clave."""
+    identificadores = {fila["identificador"] for fila in registradas}
+    leyes = {ley(fila) for fila in registradas}
     return [
         clave
         for clave, registro in compilacion.instrumentos().items()
-        if "inventario" not in registro and identificadores.isdisjoint(captura["id"] for captura in registro["capturas"])
+        if "inventario" not in registro
+        and identificadores.isdisjoint(captura["id"] for captura in registro["capturas"])
+        and leyes.isdisjoint(leyes_de_la_clave(clave))
     ]
 
 
@@ -158,6 +166,6 @@ def revisar():
 
     identificadores = {fila["identificador"] for fila in registradas}
     revisar_descartes(identificadores)
-    if sueltos := fuera_de_las_listas(identificadores):
+    if sueltos := fuera_de_las_listas(registradas):
         raise ValueError(f"instrumentos sin fila en el inventario ni en el índice del SPIJ: {sueltos}")
     return len(registradas)
