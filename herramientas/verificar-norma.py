@@ -12,7 +12,6 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from leyes import carpeta, compilacion, contraste, publicaciones
-from leyes.corpus import ROOT, a_json
 
 
 def verificar(clave):
@@ -32,7 +31,7 @@ def verificar(clave):
     ficha["estado"] = "en revisión" if pendientes else "verificado"
     orden = ("titulo", "estado", "desde", "contraste")
     ordenada = {campo: ficha[campo] for campo in (*orden, *(campo for campo in ficha if campo not in orden)) if campo in ficha}
-    (ROOT / carpeta.ruta(clave, "ficha")).write_text(a_json(ordenada), encoding="utf-8")
+    carpeta.guardar_ficha(clave, ordenada)
     return pendientes
 
 

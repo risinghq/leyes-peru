@@ -25,6 +25,11 @@ BASE_DE_LA_PROMULGACION = re.compile(r"\barticulos? 108 de la constitucion polit
 """Lo que el Congreso cita cuando promulga una ley que el presidente observó o no firmó."""
 SEGUNDA_FORMULA = re.compile(r"\bpor tanto\b")
 """La que sigue a las firmas del Congreso, con las suyas."""
+HA_DADO = re.compile(r"\bha dado (la ley siguiente|el siguiente decreto legislativo|el decreto legislativo siguiente)\b")
+PALABRAS_ENTRE_DOS_FORMULAS = 12
+"""El diario imprime a veces «ha dado la Ley siguiente» dos veces, la del presidente y la del Congreso."""
+PALABRAS_DE_UN_TROZO = 8
+"""Un trozo más corto del preámbulo puede ser también una frase que la ley perdió."""
 PALABRAS_DEL_CIERRE = 120
 PALABRAS_DE_DOS_CIERRES = 170
 PALABRAS_DEL_TITULO = 50
@@ -47,6 +52,29 @@ def es_del_titulo(tramo, titulo):
     return sin_espacios(ROTULO_FINAL.sub("", tramo)) in sin_espacios(titulo)
 
 
+def preambulo_de(publicacion):
+    """Lo que la publicación imprime antes de la ley: quién la promulga y, en un decreto legislativo, por qué se dicta."""
+    formula = HA_DADO.search(publicacion)
+    if not formula:
+        return ""
+    segunda = HA_DADO.search(publicacion, formula.end())
+    if segunda and len(publicacion[formula.end() : segunda.start()].split()) <= PALABRAS_ENTRE_DOS_FORMULAS:
+        return publicacion[: segunda.end()]
+    return publicacion[: formula.end()]
+
+
+def es_del_preambulo(tramo, titulo, preambulo):
+    """Un trozo seguido del preámbulo, que el diario parte entre columnas. El último lleva detrás el título."""
+    halladas = list(HA_DADO.finditer(tramo))
+    corte = halladas[-1].end() if halladas else len(tramo)
+    trozo, resto = tramo[:corte], tramo[corte:]
+    if not halladas and len(trozo.split()) < PALABRAS_DE_UN_TROZO:
+        return False
+    if f" {trozo} " not in f" {preambulo} ":
+        return False
+    return not resto or es_del_titulo(resto, titulo)
+
+
 def es_encabezado(encabezado, titulo):
     antes, impreso = encabezado["antes"], encabezado["titulo"]
     if not QUIEN_PROMULGA.search(antes) or len(antes.split()) > PALABRAS_DEL_TITULO:
@@ -59,13 +87,13 @@ def es_cierre(tramo):
     return cabe(BASE_DE_LA_PROMULGACION.sub("", tramo), maximo)
 
 
-def es_formula(tramo, titulo):
-    """Reconoce un tramo de la ley que lleva ese título. Ambos llegan reducidos a palabras sin tildes.
+def es_formula(tramo, titulo, preambulo=""):
+    """Reconoce un tramo de la ley que lleva ese título y ese preámbulo. Todos llegan reducidos a palabras sin tildes.
 
     Uno más largo que la fórmula y sus firmas puede llevar detrás texto de la
     ley, y se decide a mano.
     """
-    if es_del_titulo(tramo, titulo):
+    if es_del_titulo(tramo, titulo) or es_del_preambulo(tramo, titulo, preambulo):
         return True
     encabezado = ENCABEZADO.fullmatch(tramo)
     if encabezado and es_encabezado(encabezado, titulo):

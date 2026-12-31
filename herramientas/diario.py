@@ -52,6 +52,8 @@ AVISO_ANTIGUO = re.compile(r"^\W{0,2}\d{4,6}\W{0,2}$")
 """Hasta 2006 el aviso lleva un número sin guion, que también puede ser una página del índice o una cifra de un cuadro.
 
 Cada edición usa una sola de las dos formas: la que más se repite."""
+TERMINA_EN_FECHA = re.compile(r"\bde$")
+"""El año de una fecha que pasa de renglón también son cuatro cifras."""
 AVISOS_POR_PROBAR = 3
 """Un anuncio a todo lo ancho puede partir un acto en dos, y entonces su final es un aviso posterior."""
 FECHA_DE_CABECERA = re.compile(r"^Lima, (?:lunes|martes|miércoles|jueves|viernes|sábado|domingo) \d{1,2} de \w+ de \d{4}$", re.IGNORECASE)
@@ -269,7 +271,11 @@ def finales(lineas, desde, firmado=True):
     Una fe de erratas no lleva firma, y el número de su aviso antiguo se reconoce sin ella.
     """
     con_guion = [lugar for lugar, linea in enumerate(lineas) if AVISO.search(linea)]
-    numeros = [lugar for lugar, linea in enumerate(lineas) if AVISO_ANTIGUO.match(linea)]
+    numeros = [
+        lugar
+        for lugar, linea in enumerate(lineas)
+        if AVISO_ANTIGUO.match(linea) and not TERMINA_EN_FECHA.search(lineas[lugar - 1])
+    ]
     sin_guion = [lugar for lugar in numeros if sigue_a_una_firma(lineas, lugar)]
     if len(sin_guion) > len(con_guion):
         cierres = sin_guion if firmado else numeros

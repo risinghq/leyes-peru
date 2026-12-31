@@ -756,9 +756,10 @@ the row prints them.
 | `fondo`                    | The rule itself differs, and a source decides             | Yes             |
 
 [`leyes/formulas.py`](../leyes/formulas.py) decides the promulgation formula and
-its signatures, so they need no entry. A formula with other text in it still
-needs one. So does a piece of a table: a rule loose enough to accept mixed
-columns would also accept a paragraph that lost a word such as "no".
+its signatures, so they need no entry. It also decides the preamble, even when
+the columns of the gazette split it. A formula with other text in it still needs
+one. So does a piece of a table: a rule loose enough to accept mixed columns
+would also accept a paragraph that lost a word such as "no".
 
 The comparison ignores how a number is printed: `No. 5` is `Nº 5`, and `28o.` is
 `28º`. Older issues use both forms.

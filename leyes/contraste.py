@@ -149,11 +149,14 @@ def revisar_decision(clave, decision):
 def decididas_por_regla(clave, distintos):
     """La decisión de cada fórmula de promulgación, por su lugar entre las diferencias."""
     decision = {"clase": AJENO, "detalle": formulas.DETALLE}
-    titulo = " ".join(cotejo.palabras(compilacion.instrumento(clave)["titulo"]))
+    instrumento = compilacion.instrumento(clave)
+    titulo = " ".join(cotejo.palabras(instrumento["titulo"]))
+    publicado = "publicaciones" in instrumento["contraste"]
+    preambulo = formulas.preambulo_de(" ".join(cotejo.palabras(impresos(clave)[0]))) if publicado else ""
     return {
         lugar: decision
         for lugar, (unidad, tramo) in enumerate(distintos)
-        if unidad == SOLO_EN_LA_REFERENCIA and formulas.es_formula(tramo, titulo)
+        if unidad == SOLO_EN_LA_REFERENCIA and formulas.es_formula(tramo, titulo, preambulo)
     }
 
 

@@ -75,6 +75,13 @@ class RecorteTest(unittest.TestCase):
 
         self.assertTrue(texto.endswith("DEBE DECIR: rectoras el\n"))
 
+    def test_el_ano_que_pasa_de_renglon_no_cierra_una_fe_de_erratas(self):
+        aviso = "FE DE ERRATAS\nLEY Nº 28770\nPublicada el 4 de julio de\n2006.\nDICE: técnica\nDEBE DECIR: médica\n15214\n"
+
+        texto, _ = self.recorte("fe-de-erratas-ley-28770", EDICION_ANTIGUA + aviso)
+
+        self.assertTrue(texto.endswith("DEBE DECIR: médica\n"))
+
     def test_una_edicion_con_comillas_en_lugar_del_signo_de_numero_da_su_ley(self):
         texto, _ = self.recorte("ley-27005", "LEY N” 27005\nArtículo l”.- Referencia\nALBERTO FUJIMORI FUJIMORI\n14117-1\n")
 

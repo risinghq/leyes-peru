@@ -24,6 +24,21 @@ class FormulasTest(unittest.TestCase):
             with self.subTest(tramo=tramo):
                 self.assertFalse(es_formula(tramo))
 
+    def test_reconoce_un_trozo_del_preambulo_que_el_diario_partio(self):
+        delegacion = "el Congreso ha delegado en el Poder Ejecutivo la facultad de legislar en materia de salud"
+        publicacion = f"EL PRESIDENTE DE LA REPÚBLICA POR CUANTO: {delegacion}; Ha dado el Decreto Legislativo siguiente: {TITULO} Artículo 1 Los ovinos se entregan en Lima"
+        preambulo = formulas.preambulo_de(" ".join(palabras(publicacion)))
+        ultimo = "la facultad de legislar en materia de salud ha dado el decreto legislativo siguiente"
+        titulo = " ".join(palabras(TITULO))
+
+        for tramo in ("ha delegado en el poder ejecutivo la facultad de legislar", ultimo, f"{ultimo} {titulo}"):
+            with self.subTest(tramo=tramo):
+                self.assertTrue(formulas.es_formula(tramo, titulo, preambulo))
+
+        for tramo in ("la facultad de legislar", f"{ultimo} los ovinos se entregan en lima", "los ovinos se entregan en lima los dias de fiesta"):
+            with self.subTest(tramo=tramo):
+                self.assertFalse(formulas.es_formula(tramo, titulo, preambulo))
+
 
 if __name__ == "__main__":
     unittest.main()

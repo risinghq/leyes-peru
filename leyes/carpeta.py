@@ -1,5 +1,6 @@
 """La carpeta de cada norma en `catalogo/normas`: su ficha y todo lo que se decidió sobre ella."""
 
+import os
 from functools import cache
 
 from leyes.corpus import ROOT, a_json, leer_json
@@ -42,9 +43,13 @@ def lista(clave, pieza):
 
 
 def guardar_ficha(clave, ficha):
+    """Reemplaza el archivo de una vez, porque otra orden puede estar leyéndolo."""
     archivo = ROOT / ruta(clave, FICHA)
     archivo.parent.mkdir(exist_ok=True)
-    archivo.write_text(a_json(ficha), encoding="utf-8")
+
+    provisional = archivo.with_suffix(f".{os.getpid()}.tmp")
+    provisional.write_text(a_json(ficha), encoding="utf-8")
+    provisional.replace(archivo)
 
 
 def revisar():
