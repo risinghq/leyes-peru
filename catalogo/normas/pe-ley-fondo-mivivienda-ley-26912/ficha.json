@@ -1,7 +1,19 @@
 {
   "titulo": "Ley de Promoción del Acceso de la Población a la Propiedad Privada de Vivienda y Fomento del Ahorro",
-  "estado": "en revisión",
+  "estado": "verificado",
   "desde": "1998-01-17",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-ley-26912",
+      "elperuano-decreto-de-urgencia-008-2002",
+      "elperuano-decreto-de-urgencia-020-2001",
+      "elperuano-decreto-de-urgencia-072-2001",
+      "elperuano-decreto-de-urgencia-091-2000",
+      "elperuano-ley-27089",
+      "elperuano-ley-27511",
+      "elperuano-fe-de-erratas-decreto-de-urgencia-072-2001"
+    ]
+  },
   "articulos": 7,
   "titulos_con_punto": {
     "salvo": []

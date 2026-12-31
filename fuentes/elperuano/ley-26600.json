@@ -1,0 +1,10 @@
+{
+  "titulo": "Ley 26600",
+  "editor": "Diario Oficial El Peruano, publicado por el Congreso de la República",
+  "url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26600.pdf",
+  "oficial": true,
+  "publicacion": "1996-05-09",
+  "captura": "2026-12-31",
+  "metodo": "Lectura óptica de la imagen del PDF, en cuatro pasadas. Donde difieren vale la que coincide con la edición del SPIJ; una palabra deformada que no existe se lee como la que trae esa edición en su lugar. Los demás pasajes dudosos se leyeron en la imagen.",
+  "sha256": "a4f3b852aff0e5e7cb876f10c26d85f26a6dbabb26f8384a022ab19b221454fc"
+}

@@ -520,8 +520,9 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
    These places have the text of a publication, the best first:
 
    - The edition of the day in El Peruano. Its search page keeps the PDF of each
-     edition from 1998 on, with real text. The tool finds the edition, cuts each
-     act that the law still needs and registers it:
+     edition from May 1997 on, with real text. Editions from January 1996 to
+     April 1997 are page images, so read them with OCR. The tool finds the
+     edition, cuts each act that the law still needs and registers it:
 
      ```sh
      python herramientas/reunir-publicaciones.py pe-ley-refineria-talara-ley-30130
@@ -533,6 +534,13 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
      2014-04-24. The tool then tries the bulletin of Congress. An act printed in
      a special supplement is missing from the edition, so the tool also reads
      the PDF of each notice of the day that names it.
+
+     SPIJ dates a few acts wrongly. When no edition of the day has the act, the
+     tool looks for its number a year before and after, and says the day it came
+     out. Correct the date in `correcciones.json`. The search only knows the
+     number of a notice since the end of 2006. For an older act, look for it in
+     the summary of each edition: SPIJ dates D. U. 001-2002 on February 5, 2002,
+     and it was printed on January 5.
 
    - The page of the notice in El Peruano,
      `busquedas.elperuano.pe/dispositivo/NL/` and its number, links a PDF with
@@ -623,7 +631,9 @@ Some captures need one more key in `ficha.json`:
   that quotes it.
 - `sin_punto_final`: the publication leaves out the period at the end of a
   paragraph, so the reader takes it for the title of the next article. The key
-  lists each such line, which stays as text.
+  lists each such line, which stays as text. `check` rejects an article or a
+  disposition that has a title and no text, because its only paragraph was read
+  as the title.
 - `rotulos`: an article prints its own title, and the line above it has no final
   period. The reader stops, because that line may be the last cell of a table or
   a paragraph of the article before. When it is text, declare it in
@@ -752,7 +762,8 @@ and read it:
 - **The archive is right, or no publication settles it.** Add a decision to
   `contraste.json` with `unidad`, `empieza`, `clase` and `detalle`. `empieza`
   holds the first words of the paragraph. One decision covers a paragraph that
-  the article repeats word for word.
+  the article repeats word for word. When `empieza` holds a whole paragraph, it
+  wins over longer paragraphs that start the same way.
 
 For a row whose unit is `referencia`, the edition prints a passage that no
 current paragraph contains. It can be text that the archive lost, so look for it

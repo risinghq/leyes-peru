@@ -1,0 +1,10 @@
+{
+  "titulo": "Decreto Ley 23018",
+  "editor": "Diario Oficial El Peruano, publicado por el Congreso de la República",
+  "url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/23018.pdf",
+  "oficial": true,
+  "publicacion": "1980-05-02",
+  "captura": "2026-12-31",
+  "metodo": "Lectura óptica de la imagen del PDF, en cuatro pasadas. Donde difieren vale la que coincide con la edición del SPIJ; una palabra deformada que no existe se lee como la que trae esa edición en su lugar. Los demás pasajes dudosos se leyeron en la imagen.",
+  "sha256": "38eee89afad2867057b3dc411146138a6328940e3c0423c430cca2f6e314c80d"
+}

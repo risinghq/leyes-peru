@@ -53,6 +53,29 @@ class ListaDeConcordanciasTest(unittest.TestCase):
         self.assertEqual(norma.unidades[0].parrafos[-1].texto, "B. El patrimonio suplementario suma el nivel 2 y el nivel 3.")
 
 
+class BloqueIncorporadoTest(unittest.TestCase):
+    INCORPORACION = "(*) Título incorporado por el Artículo 2 de la Ley Nº 27000, publicada el 05-12-1998, cuyo texto es el siguiente:"
+
+    def pendientes_de(self, cierre):
+        norma = leer(
+            "TÍTULO I",
+            "Artículo 1.- Créase el registro de ferias.",
+            self.INCORPORACION,
+            "“TÍTULO II",
+            "Artículo 2.- El registro es público.",
+            f"Artículo 3.- La sanción es la multa.{cierre}",
+            "DISPOSICIONES FINALES",
+            "PRIMERA.- El Ministerio reglamenta la ley.",
+        )
+        return [pendiente.motivo for pendiente in norma.pendientes]
+
+    def test_un_bloque_sin_comillas_de_cierre_queda_pendiente(self):
+        self.assertIn("bloque incorporado sin comillas de cierre", self.pendientes_de(""))
+
+    def test_un_bloque_cerrado_no_queda_pendiente(self):
+        self.assertEqual(self.pendientes_de("”"), [])
+
+
 class RotuloDeArticuloTest(unittest.TestCase):
     def test_la_raya_de_los_impresos_antiguos_separa_el_rotulo_del_texto(self):
         norma = leer("ARTICULO 1º—Créase el registro de ferias.", "Artículo 2o.—El Ministerio lo reglamenta.")
@@ -71,6 +94,11 @@ class RotuloDeArticuloTest(unittest.TestCase):
         norma = leer("ARTICULO UNICO:—Créase el registro de ferias.")
 
         self.assertEqual([unidad.id for unidad in norma.unidades], ["unico"])
+
+    def test_el_rotulo_abreviado_necesita_su_punto_y_raya(self):
+        norma = leer("Art. 1.- Créase el registro de ferias.", "Art. 5 del Código Civil, en lo que corresponda.")
+
+        self.assertEqual([unidad.id for unidad in norma.unidades], ["1"])
 
 
 if __name__ == "__main__":

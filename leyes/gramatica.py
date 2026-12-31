@@ -148,7 +148,7 @@ RESOLUCION_SBS = re.compile(r"^resolucion-sbs-0*(\d+-\d{4})(?:-sbs)?$")
 NORMA = re.compile(r"^\s*[\"“”«']?\s*Norma\s+[IVXL]+\s*(?::|$)", re.IGNORECASE)
 ARTICULO_EN_LETRAS = ("primero", "segundo", "tercero", "cuarto", "quinto", "sexto", "s[ée]p?timo", "octavo", "noveno", "d[ée]cimo")
 ARTICULO = re.compile(
-    r"^\s*[\"“”«']?\s*(?:Art[íi]culo(?:\s+|(?=\d))|Norma\s+(?=[IVXL]+\s*(?::|$)))(\d+(?:\s*-\s*[A-ZÑ]{1,2}(?![A-Za-záéíóúñ])(?:-\d{1,2}(?=\s*\.\s*-))?|\s*\.\s*-\s*[A-Z](?=\s*\.\s*-)|\s+[A-Z](?=\s*\.\s*-)|\s+(?-i:[A-Z])(?=\.\s+(?-i:[A-ZÁÉÍÓÚ]))|(?-i:[A-NP-Z])(?=\s*\.|\s+(?-i:[A-ZÁÉÍÓÚ])))?|[IVXL]+|[úu]nico(?=\s*[.:])|adicional(?=\s*\.)|" + "|".join(ARTICULO_EN_LETRAS) + r")(?:\s*[°º]|o\b)?"
+    r"^\s*[\"“”«']?\s*(?:Art[íi]culo(?:\s+|(?=\d))|Art\.\s+(?=\d+\s*\.\s*-)|Norma\s+(?=[IVXL]+\s*(?::|$)))(\d+(?:\s*-\s*[A-ZÑ]{1,2}(?![A-Za-záéíóúñ])(?:-\d{1,2}(?=\s*\.\s*-))?|\s*\.\s*-\s*[A-Z](?=\s*\.\s*-)|\s+[A-Z](?=\s*\.\s*-)|\s+(?-i:[A-Z])(?=\.\s+(?-i:[A-ZÁÉÍÓÚ]))|(?-i:[A-NP-Z])(?=\s*\.|\s+(?-i:[A-ZÁÉÍÓÚ])))?|[IVXL]+|[úu]nico(?=\s*[.:])|adicional(?=\s*\.)|" + "|".join(ARTICULO_EN_LETRAS) + r")(?:\s*[°º]|o\b)?"
     r"(?:\s*\(art[^)]{1,40}\))?\s*(?:\.\s*[-—]|[.:]—?|[-–—]|(?=\s(?-i:[A-ZÁÉÍÓÚ])[^\s.;:]{1,})|(?<=[IVXL])$)\s*",
     re.IGNORECASE,
 )

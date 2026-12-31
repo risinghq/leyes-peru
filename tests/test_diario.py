@@ -99,6 +99,16 @@ class NumeroTest(unittest.TestCase):
             with self.subTest(acto=acto):
                 self.assertEqual(diario.numero(acto), numero)
 
+    def test_los_dias_de_un_acto_no_cuentan_los_avisos_que_solo_lo_nombran(self):
+        hallados = [
+            {"tipoDispositivo": "LEY", "numeroDispositivo": "N° 31025", "fechaPublicacion": "20200618"},
+            {"tipoDispositivo": "DECRETO SUPREMO", "numeroDispositivo": "N° 31025", "fechaPublicacion": "20200701"},
+            {"tipoDispositivo": "Avisos Diversos", "fechaPublicacion": "20200812"},
+            {"tipoDispositivo": None, "numeroDispositivo": None, "fechaPublicacion": "20201221"},
+        ]
+
+        self.assertEqual(diario.dias_del_acto("ley-31025", hallados), ["2020-06-18"])
+
 
 class ResultadosTest(unittest.TestCase):
     def test_un_valor_que_la_pagina_comparte_se_copia_una_sola_vez(self):

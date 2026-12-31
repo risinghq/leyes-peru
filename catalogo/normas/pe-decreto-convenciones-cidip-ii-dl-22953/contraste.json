@@ -1,0 +1,44 @@
+[
+  {
+    "unidad": "unico",
+    "empieza": "8. Protocolo Adicional a la Convención Intera",
+    "clase": "extracción",
+    "detalle": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "facultan convenciones suscritas por peru en c",
+    "clase": "extracción",
+    "detalle": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "2 convencion interamericana sobre conflictos d",
+    "clase": "extracción",
+    "detalle": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "que las citadas convenciones constituyen un i",
+    "clase": "extracción",
+    "detalle": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "1 convencion interamericana sobre conflicto d",
+    "clase": "extracción",
+    "detalle": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "3 convencion interamericana sobre eficacia fx",
+    "clase": "extracción",
+    "detalle": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "yt convencion interamerienna sobre normas gen",
+    "clase": "extracción",
+    "detalle": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

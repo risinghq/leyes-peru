@@ -22,5 +22,8 @@
       "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
       "^REGLAMENTO DE LA LEY DE$[\\s\\S]*\\Z"
     ]
-  }
+  },
+  "sin_punto_final": [
+    "H977102:880"
+  ]
 }

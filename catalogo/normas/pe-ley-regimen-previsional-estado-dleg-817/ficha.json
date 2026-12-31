@@ -1,0 +1,31 @@
+{
+  "titulo": "Ley del Régimen Previsional a cargo del Estado",
+  "estado": "verificado",
+  "desde": "1996-04-24",
+  "comienzos": [
+    {
+      "desde": "1996-07-01",
+      "unidades": [
+        "complementarias-sexta"
+      ],
+      "clausula": "Esta Disposición entrará en vigencia a partir del 1 de julio de 1996",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00817.pdf"
+    }
+  ],
+  "contraste": {
+    "publicaciones": [
+      "elperuano-decreto-legislativo-817",
+      "tc-exp-00008-1996",
+      "elperuano-ley-27617"
+    ]
+  },
+  "articulos": 28,
+  "capturas": [
+    {
+      "id": "H770814",
+      "inicio": "Capítulo I",
+      "ocurrencia": 1,
+      "fin": "POR TANTO:"
+    }
+  ]
+}

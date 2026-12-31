@@ -677,7 +677,15 @@ service on, each row has its regulations too.
   through both chambers. Its record joins the docket of each one.
 - **One date for each act.** SPIJ printed a wrong publication date for Law 27616
   and D. Leg. 1451 in four texts. They are fixed, and the check now stops when
-  two texts give one act different dates.
+  two texts give one act different dates. The gazette also corrects two dates of
+  SPIJ: D. U. 001-2002 came out on January 5, 2002, and Ley 31025 on June
+  18, 2020.
+- **A lost quotation mark.** SPIJ left out the mark that closes an added block
+  in Ley 27692 and D. Leg. 1343, so the provisions after it took the date of the
+  later act. They start on April 13, 2002 and January 8, 2017. `check` now stops
+  at an open block.
+- **Ley 26671.** It ended article 1 of Ley 26447 on October 15, 1997. SPIJ does
+  not note it, and the copy of Congress proves it.
 - **Votes.** The Permanent Commission marks some votes by hand on a printed
   table. Those lists were read by eye and add up to the totals on the sheet.
 
@@ -697,9 +705,8 @@ The state of each depends on a text outside SPIJ:
   passage that differed from the archive was then read on the image. A mistake
   that the program and SPIJ share would not show.
 - **Amended, 85 laws.** El Peruano has no compilation of them. Each needs its
-  publication and that of every act that gave it text. Fifteen have them, match
-  them in all their versions and are `verificado`. The other 70 stay
-  `en revisión`.
+  publication and that of every act that gave it text. All but the Código de
+  Comercio have them, match them in all their versions and are `verificado`.
 - **Electric concessions.** SPIJ prints definition 17 of D. L. 25844 again, in
   the words of Resolution 244-2016-OS-CD. A resolution of the regulator does not
   amend a law, so the archive leaves that text out.

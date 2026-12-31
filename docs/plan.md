@@ -14,34 +14,27 @@ python -m leyes check
 
 ## State
 
-On December 31, 2026 the archive has 1,261 texts: 1,257 `verificado` and 4
+On December 31, 2026 the archive has 1,365 texts: 1,364 `verificado` and 1
 `en revisión`. Every law in the list of El Peruano is archived and verified.
 
-## 1. Finish the four laws in review
+## 1. Finish the Código de Comercio
 
-They wait for an official printing that was not found open to read. The
-emergency decrees were searched in El Peruano, the archive of Congress, gob.pe
-and the web. [Adding and updating sources](ingestion.md) has the steps to verify
-a law once its publications are at hand.
-
-| Law                               | Waits for                                                           |
-| --------------------------------- | ------------------------------------------------------------------- |
-| Código de Comercio                | The official printing of 1902. [The notes](laws.md) say where it is |
-| Ley 27506, on the canon           | D. U. 001-2002. Only a copy taken from SPIJ was found               |
-| Ley 26790, on health insurance    | D. U. 008-2000                                                      |
-| Ley 26912, on the Mivivienda fund | D. U. 091-2000, 020-2001, 072-2001 and 008-2002                     |
+It waits for the official printing of 1902, which was not found open to read.
+[The notes](laws.md) say where it is.
+[Adding and updating sources](ingestion.md) has the steps to verify a law once
+its publications are at hand.
 
 ## 2. Grow the archive
 
-The index of SPIJ has 987 laws, decree laws and legislative decrees that the
+The index of SPIJ has 883 laws, decree laws and legislative decrees that the
 archive lacks. Of these, 858 only create or change a district or a province. The
-other 129 are the backlog. `python -m leyes indice --estado ausente` prints
-them. Every law of the backlog goes in, even one that only amends others or
-whose term has passed. Leave out only what was repealed.
+other 25 are the backlog. `python -m leyes indice --estado ausente` prints them.
+Every law of the backlog goes in, even one that only amends others or whose term
+has passed. Leave out only what was repealed.
 
-1. Archive the laws before 1998 whose capture reads without a mistake. The
-   gazette online starts in 1998, so each needs the scan that Congress keeps.
-2. Archive those that need a decision while they are read.
+1. Some amending laws show an article they only quote as an article of their
+   own. Declare those lines in `citados`, and make `check` reject the next one.
+2. Archive the backlog. Each law needs a decision while it is read.
 
 ## Waiting for a publication
 

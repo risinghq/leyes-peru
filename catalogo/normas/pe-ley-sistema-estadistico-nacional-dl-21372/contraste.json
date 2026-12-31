@@ -1,0 +1,38 @@
+[
+  {
+    "unidad": "4",
+    "empieza": "El SEN está conformado por:",
+    "clase": "extracción",
+    "detalle": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unidad": "4",
+    "empieza": "a. El Instituto Nacional de Estadística -INE-",
+    "clase": "extracción",
+    "detalle": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unidad": "4",
+    "empieza": "c. Las Oficinas de Estadística de los Organis",
+    "clase": "extracción",
+    "detalle": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "estadistico nacional decreto ley n 21372 el p",
+    "clase": "extracción",
+    "detalle": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "nacional de estadistica e informatica que mie",
+    "clase": "extracción",
+    "detalle": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "de informatica es necesario establecer el sis",
+    "clase": "extracción",
+    "detalle": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

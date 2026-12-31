@@ -164,7 +164,8 @@ def decidir(clave, distintos, decisiones):
     """La decisión de cada diferencia.
 
     Una decisión sobre un párrafo corresponde a una sola diferencia, o a las de
-    un párrafo que el artículo repite con el mismo texto. Una sobre la referencia
+    un párrafo que el artículo repite con el mismo texto. Si `empieza` es un
+    párrafo entero, gana sobre los que solo empiezan igual. Una sobre la referencia
     puede cubrir varias, porque la edición repite sus propias notas.
     Decidir a mano lo que ya decide la regla es un error:
     `podar-decisiones.py` retira esa decisión.
@@ -177,6 +178,9 @@ def decidir(clave, distintos, decisiones):
             for lugar, (unidad, parrafo) in enumerate(distintos)
             if unidad == decision["unidad"] and parrafo.startswith(decision["empieza"])
         ]
+        if decision["unidad"] != SOLO_EN_LA_REFERENCIA:
+            exactos = [lugar for lugar in lugares if distintos[lugar][1] == decision["empieza"]]
+            lugares = exactos or lugares
         textos = {distintos[lugar][1] for lugar in lugares}
         ambigua = len(textos) > 1 and decision["unidad"] != SOLO_EN_LA_REFERENCIA
         if not lugares or ambigua or halladas.keys() & set(lugares):

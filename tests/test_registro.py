@@ -42,6 +42,18 @@ class RegistroTest(ConCopia):
 
         self.assertIn(f"{CLAVE} figura como verificado y no tiene un texto de referencia", resultado.stderr)
 
+    def test_un_articulo_con_titulo_y_sin_texto_se_rechaza(self):
+        clave = "pe-ley-fomento-inversion-construccion-dleg-727"
+        archivo = f"catalogo/normas/{clave}/ficha.json"
+        ficha = self.leer(archivo)
+        ficha.pop("sin_punto_final")
+        self.escribir(archivo, ficha)
+
+        resultado = ejecutar(self.copia, "-c", f"from leyes import normas; normas.revisar_codigo('{clave}')")
+
+        self.assertIn(f"unidades de {clave} con título y sin texto", resultado.stderr)
+        self.assertIn("finales-tercera", resultado.stderr)
+
     def test_el_diario_que_sirve_el_spij_no_vale_como_publicacion(self):
         diario = "https://spij.minjus.gob.pe/Normas/textos/250606T.pdf"
         archivo = min((self.copia / "fuentes/elperuano").glob("*.json")).relative_to(self.copia)

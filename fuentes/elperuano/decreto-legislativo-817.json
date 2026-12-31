@@ -1,0 +1,10 @@
+{
+  "titulo": "Decreto Legislativo 817",
+  "editor": "Diario Oficial El Peruano, publicado por el Congreso de la República",
+  "url": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00817.pdf",
+  "oficial": true,
+  "publicacion": "1996-04-23",
+  "captura": "2026-12-31",
+  "metodo": "Lectura óptica de la imagen del PDF, en cuatro pasadas. Donde difieren vale la que coincide con la edición del SPIJ; una palabra deformada que no existe se lee como la que trae esa edición en su lugar. Los demás pasajes dudosos se leyeron en la imagen.",
+  "sha256": "26065758950f64cb21469c0d35a329d0d2616c8cf1b632211b2c8aa52348dd3b"
+}

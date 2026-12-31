@@ -105,9 +105,18 @@
     "detalle": "Concordancia que agrega la edición, sin valor de texto legal."
   },
   {
+    "unidad": "finales-tercera",
+    "empieza": "La presente Ley entrará en vigencia",
+    "clase": "errata de la publicación",
+    "detalle": "La publicación imprime «Ley N° 25377» y su propia concordancia cita la Ley 25327, artículo 3.",
+    "fuentes": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00727.pdf"
+    ]
+  },
+  {
     "unidad": "referencia",
-    "empieza": "entrara en vigencia de conformidad con lo dispuesto en el",
+    "empieza": "25377 concordante con la ley 25327",
     "clase": "ajeno a la ley",
-    "detalle": "Concordancia que agrega la edición, sin valor de texto legal."
+    "detalle": "Concordancia que agrega la edición y fórmula de promulgación."
   }
 ]

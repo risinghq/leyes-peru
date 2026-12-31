@@ -4,7 +4,7 @@
   "url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26865.pdf",
   "oficial": true,
   "publicacion": "1997-10-15",
-  "captura": "2026-12-30",
-  "metodo": "Lectura óptica de la imagen del PDF; los pasajes dudosos se volvieron a leer en la imagen.",
-  "sha256": "63869f0d7cdcc75323b4928072bec7ff00ecc801a87e249888f328c03d45c7d1"
+  "captura": "2026-12-31",
+  "metodo": "Lectura óptica de la imagen del PDF, en cuatro pasadas. Donde difieren vale la que coincide con la edición del SPIJ; una palabra deformada que no existe se lee como la que trae esa edición en su lugar. Los demás pasajes dudosos se leyeron en la imagen.",
+  "sha256": "08f73b2aaed253cbc8eab4fc775ffe8d14a110c3a91c695f118cf0347a350f9f"
 }

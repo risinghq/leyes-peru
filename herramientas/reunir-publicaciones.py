@@ -111,7 +111,9 @@ def reunir(acto, fecha, parrafos, del_dia):
     if not hallado or hallado[0] < PARTE_EXIGIDA:
         hallado = mejor_recorte(acto, parrafos, del_dia | avisos(acto, fecha))
     if not hallado:
-        return f"{acto} {fecha}: ninguna edición ni aviso del día lo imprime"
+        dias = [] if acto.startswith(diario.FE_DE_ERRATAS) else diario.otros_dias(acto, fecha)
+        pista = f". Salió el {', '.join(dias)}" if dias else ""
+        return f"{acto} {fecha}: ninguna edición ni aviso del día lo imprime{pista}"
     parte, recorte, hojas, direccion = hallado
     if parte < PARTE_EXIGIDA:
         return f"{acto} {fecha}: el recorte solo trae {parte:.0%} de su texto, en {direccion}"

@@ -1,0 +1,10 @@
+{
+  "titulo": "Decreto Ley 22419",
+  "editor": "Diario Oficial El Peruano, publicado por el Congreso de la República",
+  "url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/22419.pdf",
+  "oficial": true,
+  "publicacion": "1979-01-17",
+  "captura": "2026-12-31",
+  "metodo": "Lectura óptica de la imagen del PDF, en cuatro pasadas. Donde difieren vale la que coincide con la edición del SPIJ; una palabra deformada que no existe se lee como la que trae esa edición en su lugar. Los demás pasajes dudosos se leyeron en la imagen.",
+  "sha256": "8e03095c30822e0d78ca927906411e0e6b565de9f9cfe34240b144c81076f420"
+}

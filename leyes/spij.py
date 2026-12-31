@@ -183,6 +183,7 @@ class Lector:
                 continue
             self.leer_linea(numero, texto)
         self.volcar_previa()
+        self.revisar_bloque_abierto()
         self.cerrar_unidad(None)
         for derogacion in self.bloques_derogados:
             self.cerrar_ruta(*derogacion)
@@ -198,6 +199,12 @@ class Lector:
         if ajenas := set(self.comienzos) - set(self.unidades):
             raise ValueError(f"fechas de inicio de unidades que la norma no contiene: {sorted(ajenas)}")
         return Norma(list(self.unidades.values()), self.pendientes, self.anotaciones, self.cambios)
+
+    def revisar_bloque_abierto(self):
+        """Sin la comilla de cierre, el resto de la ley toma la fecha de la norma que incorporó el bloque."""
+        for cita in self.citas:
+            if cita.ambito == "bloque" and cita.acto is not None:
+                self.pendiente(None, "bloque incorporado sin comillas de cierre", cita.acto.id)
 
     def buscar_reincorporaciones(self, lineas):
         reincorporaciones = {}
@@ -286,6 +293,9 @@ class Lector:
             self.volcar_previa()
             return ""
         self.sumilla_tomada, self.previa = self.previa, None
+        if self.sumilla_tomada[0] in self.rotulos:
+            self.sumilla_tomada = None
+            return ""
         return texto
 
     def falta_el_nombre_del_nivel(self):
@@ -293,7 +303,7 @@ class Lector:
 
     def falta_el_texto_del_articulo(self):
         """Tras el título de un artículo sin párrafos viene su texto, aunque la publicación omita el punto final."""
-        return self.actual is not None and self.actual.clase == "articulo" and not self.actual.parrafos
+        return self.actual is not None and self.actual.clase in ("articulo", "disposicion") and not self.actual.parrafos
 
     def leer_encabezado(self, numero, texto):
         sin_marcas, _ = g.separar_marcas(g.sin_rectificacion(texto))

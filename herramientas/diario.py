@@ -1,6 +1,6 @@
 """El Diario Oficial El Peruano: las ediciones de un día y el texto de cada acto.
 
-Su propio buscador guarda el cuadernillo entero de casi todos los días desde 1998, con capa de texto.
+Su propio buscador guarda el cuadernillo entero de casi todos los días desde mayo de 1997, con capa de texto.
 El Congreso guarda el mismo cuadernillo, y sirve para los días que faltan en el buscador.
 """
 
@@ -9,6 +9,7 @@ import re
 import subprocess
 import time
 import xml.etree.ElementTree as ET
+from datetime import date, timedelta
 from http.client import HTTPException
 from statistics import median
 from urllib.error import HTTPError
@@ -22,6 +23,7 @@ EDICIONES = ("NL", "EX", "SE")
 """Normas legales, edición extraordinaria y separata. El buscador también guarda avisos judiciales y boletines."""
 INTENTOS = 5
 PAUSA = 2
+UN_ANO = timedelta(days=366)
 """Segundos que se suman a la espera antes de cada nuevo intento."""
 DATOS = re.compile(r'streamController\.enqueue\("((?:[^"\\]|\\.)*)"\)')
 
@@ -105,9 +107,9 @@ def leer_resultados(pagina):
     return resolver(datos, 0, {})["loaderData"]["routes/_index"]["results"]["hits"]
 
 
-def buscar(dia, **filtros):
-    """Lo que el buscador guarda de un día."""
-    consulta = urlencode({"start": 0, "fechaIni": dia, "fechaFin": dia} | filtros)
+def buscar(dia, hasta=None, **filtros):
+    """Lo que el buscador guarda de un día, o de todos los que hay de `dia` a `hasta`."""
+    consulta = urlencode({"start": 0, "fechaIni": dia, "fechaFin": hasta or dia} | filtros)
     return leer_resultados(bajar(f"{BUSCADOR}/?{consulta}").decode("utf-8"))
 
 
@@ -124,6 +126,25 @@ def avisos(acto, fecha):
     El cuadernillo no trae las separatas especiales. El aviso sí trae sus páginas."""
     hallados = buscar(fecha.replace("-", ""), query=numero(acto))
     return {hallado["op"]: BUSCADOR + hallado["urlPDF"] for hallado in hallados if hallado.get("op")}
+
+
+def dias_del_acto(acto, hallados):
+    """Los días de los avisos que son el acto y no solo lo nombran: `2020-06-18`."""
+    clase = next(titulo for prefijo, titulo in CLASES.items() if acto.startswith(f"{prefijo}-"))
+    dias = {
+        hallado["fechaPublicacion"]
+        for hallado in hallados
+        if re.fullmatch(clase, hallado.get("tipoDispositivo") or "")
+        and (hallado.get("numeroDispositivo") or "").upper().split()[-1:] == [numero(acto).upper()]
+    }
+    return sorted(f"{dia[:4]}-{dia[4:6]}-{dia[6:]}" for dia in dias)
+
+
+def otros_dias(acto, fecha):
+    """Cuándo salió un acto que no está en el día que da su captura: el SPIJ equivoca el mes o el año de algunos."""
+    dia = date.fromisoformat(fecha)
+    desde, hasta = (f"{dia + margen:%Y%m%d}" for margen in (-UN_ANO, UN_ANO))
+    return dias_del_acto(acto, buscar(desde, hasta, query=numero(acto)))
 
 
 def ediciones(fecha):

@@ -8,7 +8,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from leyes import expedientes
+from leyes import contraste, expedientes
 
 ROOT =Path(__file__).resolve().parents[1]
 CAPTURA = "H682678"
@@ -1667,6 +1667,12 @@ class RotulosTest(unittest.TestCase):
         self.assertIn("\n*De las ayudas mecánicas y condiciones similares*\n", articulo.stdout)
         self.assertNotIn("Subcapítulo", articulo.stdout)
 
+    def test_un_rotulo_declarado_no_es_la_sumilla_del_articulo_que_sigue(self):
+        articulo = consulta("ver", "199", "--norma", "pe-codigo-penal-militar-policial-dleg-1094")
+
+        self.assertEqual(articulo.returncode, 0, articulo.stderr)
+        self.assertIn("\n*Derechos del Imputado*\n", articulo.stdout)
+
 
 class OpcionesTest(unittest.TestCase):
     def test_rechaza_las_opciones_que_no_tendrian_efecto(self):
@@ -1695,6 +1701,16 @@ class ContrasteTest(ConCopia):
 
                 self.assertNotEqual(resultado.returncode, 0)
                 self.assertIn("conserva diferencias por decidir", resultado.stderr)
+
+    def test_la_decision_de_un_parrafo_entero_gana_sobre_los_que_empiezan_igual(self):
+        breve, largo = "El monto del impuesto", "El monto del impuesto se paga cada mes"
+        decisiones = [
+            {"unidad": "24", "empieza": texto, "clase": "errata sin publicación", "detalle": texto} for texto in (breve, largo)
+        ]
+
+        halladas = contraste.decidir("pe-codigo-penal-dl-635", [("24", breve), ("24", largo)], decisiones)
+
+        self.assertEqual([decision["detalle"] for decision in halladas], [breve, largo])
 
     def test_lo_que_falta_en_el_corpus_aparece_desde_la_referencia(self):
         correcciones = "catalogo/normas/pe-codigo-penal-dl-635/correcciones.json"

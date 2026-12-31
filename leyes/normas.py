@@ -93,12 +93,19 @@ def derivados(clave):
     return archivos
 
 
+def sin_texto(unidad):
+    """Un artículo que otra ley incorpora puede no tener texto todavía. Los demás siempre lo tienen."""
+    return unidad.clase in ("articulo", "disposicion") and not unidad.parrafos and not unidad.incorporacion_pendiente
+
+
 def revisar_codigo(clave):
     registro = compilacion.instrumento(clave)
     articulos = {unidad.id for unidad in compilacion.lectura(clave).unidades if unidad.clase == "articulo"}
     ausentes = [str(numero) for numero in range(1, registro["articulos"] + 1) if str(numero) not in articulos]
     if ausentes:
         raise ValueError(f"artículos ausentes de {clave}: {ausentes[:5]}")
+    if vacias := [unidad.id for unidad in compilacion.lectura(clave).unidades if sin_texto(unidad)]:
+        raise ValueError(f"unidades de {clave} con título y sin texto, por un párrafo sin punto final: {vacias[:5]}")
     if registro["estado"] == "verificado" and compilacion.lectura(clave).por_revisar:
         raise ValueError(f"{clave} figura como verificado y conserva anotaciones sin resolver")
     if registro["estado"] == "verificado" and not contraste.tiene_referencia(clave):

@@ -25,5 +25,8 @@
     "H767677:1014",
     "H767677:1029"
   ],
-  "aviso": "Los anexos, con los formatos de solicitud, quedan fuera de este archivo."
+  "aviso": "Los anexos, con los formatos de solicitud, quedan fuera de este archivo.",
+  "sin_punto_final": [
+    "H767677:227"
+  ]
 }

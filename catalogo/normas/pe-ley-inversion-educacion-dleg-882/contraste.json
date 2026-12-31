@@ -1,0 +1,38 @@
+[
+  {
+    "unidad": "10",
+    "empieza": "Las sanciones son aplicadas en función a la g",
+    "clase": "extracción",
+    "detalle": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unidad": "13",
+    "empieza": "Las características de los programas de reinv",
+    "clase": "extracción",
+    "detalle": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unidad": "14",
+    "empieza": "Incorpórase como inciso i) del Artículo 28 de",
+    "clase": "extracción",
+    "detalle": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unidad": "15",
+    "empieza": "j) Las Instituciones Educativas Particulares.",
+    "clase": "extracción",
+    "detalle": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "decreto legislativo n 882 el presidente de la",
+    "clase": "extracción",
+    "detalle": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "economia y finanzas valorizaciones a setiembr",
+    "clase": "ajeno a la ley",
+    "detalle": "Es un cuadro de otra norma de la misma página del diario."
+  }
+]
