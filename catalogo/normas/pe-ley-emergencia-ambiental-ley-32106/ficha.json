@@ -1,7 +1,16 @@
 {
   "titulo": "Ley de declaratoria de emergencia ambiental",
   "estado": "verificado",
-  "desde": "2024-08-09",
+  "desde": "2025-05-24",
+  "comienzos": [
+    {
+      "desde": "2024-08-09",
+      "unidades": ["complementarias-finales-tercera", "complementarias-finales-cuarta"],
+      "clausula": "La presente ley entra en vigor al día siguiente de la publicación de su reglamento, con excepción de la tercera disposición complementaria final que entra en vigor al día siguiente de publicada la presente ley",
+      "fuente": "https://busquedas.elperuano.pe/api/archivo/file/4pRgSiCTawQ8BpzYz-Va26/*/NL20240808.pdf",
+      "criterio": "La cuarta fija la vigencia y rige desde el mismo día que la tercera. El Decreto Supremo 009-2025-MINAM se publicó el 23 de mayo de 2025 (https://busquedas.elperuano.pe/dispositivo/NL/2402215-4)."
+    }
+  ],
   "contraste": {
     "publicaciones": [
       "elperuano-ley-32106"

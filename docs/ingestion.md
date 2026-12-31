@@ -480,6 +480,15 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
    others repeat a `desde` that is already right. The tool misses a clause that
    does not use a verb such as "entra en vigencia" or "rige".
 
+   A line marked `desacorde` says that the law changes another one on a day when
+   none of its own parts starts. One of the two dates is wrong. Correct the
+   `desde` of the law, or record the start of its changes in `catalogo/actos/`.
+
+   A law may wait for its regulation. Search El Peruano for that act by its
+   number: `numeroDispositivo` holds it. If the regulation is not published yet,
+   suspend every unit from the first day with `"indefinida": true`, and add the
+   regulation to the table of [the plan](plan.md).
+
 3. If El Peruano has a compilation, extract the pages of the law from the PDF
    with `herramientas/extraer-codigos.py`, into a file with the key of the law
    as its name. Use `--sin-pie` when its pages have no footer. Then run
@@ -521,7 +530,9 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
      It refuses a cut that lacks the words the act gave to the law. It reads
      `ley`, `decreto-ley`, `decreto-legislativo`, `decreto-de-urgencia`,
      `decreto-supremo` and `resolucion-sbs`. A few days have no edition, such as
-     2014-04-24. The tool then tries the bulletin of Congress.
+     2014-04-24. The tool then tries the bulletin of Congress. An act printed in
+     a special supplement is missing from the edition, so the tool also reads
+     the PDF of each notice of the day that names it.
 
    - The page of the notice in El Peruano,
      `busquedas.elperuano.pe/dispositivo/NL/` and its number, links a PDF with

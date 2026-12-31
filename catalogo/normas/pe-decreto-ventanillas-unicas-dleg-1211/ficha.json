@@ -1,0 +1,27 @@
+{
+  "titulo": "Decreto Legislativo que aprueba medidas para el fortalecimiento e implementación de servicios públicos integrados a través de ventanillas únicas e intercambio de información entre entidades públicas",
+  "estado": "verificado",
+  "desde": "2015-09-25",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-decreto-legislativo-1211",
+      "elperuano-decreto-legislativo-1447",
+      "elperuano-ley-31687"
+    ]
+  },
+  "articulos": 12,
+  "capturas": [
+    {
+      "id": "H1136937",
+      "inicio": "TÍTULO I",
+      "ocurrencia": 1,
+      "fin": "POR TANTO:"
+    }
+  ],
+  "incorporaciones": {
+    "H1136937:477": {
+      "anotacion": "H1136937:509",
+      "acto": "decreto-legislativo-1447"
+    }
+  }
+}

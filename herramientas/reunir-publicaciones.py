@@ -64,6 +64,11 @@ def ediciones(fecha):
     return {direccion: leer_edicion(codigo, direccion) for codigo, direccion in diario.ediciones(fecha).items()}
 
 
+def avisos(acto, fecha):
+    """El texto de cada aviso del día que nombra el acto, por su dirección."""
+    return {direccion: leer_edicion(codigo, direccion) for codigo, direccion in diario.avisos(acto, fecha).items()}
+
+
 def trios(texto):
     palabras = cotejo.palabras(texto)
     return set(zip(palabras, palabras[1:], palabras[2:]))
@@ -96,17 +101,17 @@ def archivar(acto, fecha, recorte, hojas, direccion):
         "oficial": True,
         "publicacion": fecha,
         "captura": date.today().isoformat(),
-        "metodo": f"Capa de texto del PDF de la edición, {lugar}, leída por columnas y recortada a la norma.",
+        "metodo": f"Capa de texto del PDF de El Peruano, {lugar}, leída por columnas y recortada a la norma.",
     })
 
 
 def reunir(acto, fecha, parrafos, del_dia):
     """Archiva el acto y devuelve qué pasó, en una línea."""
-    if not del_dia:
-        return f"{acto} {fecha}: el buscador no tiene la edición"
     hallado = mejor_recorte(acto, parrafos, del_dia)
+    if not hallado or hallado[0] < PARTE_EXIGIDA:
+        hallado = mejor_recorte(acto, parrafos, del_dia | avisos(acto, fecha))
     if not hallado:
-        return f"{acto} {fecha}: ninguna edición del día lo imprime"
+        return f"{acto} {fecha}: ninguna edición ni aviso del día lo imprime"
     parte, recorte, hojas, direccion = hallado
     if parte < PARTE_EXIGIDA:
         return f"{acto} {fecha}: el recorte solo trae {parte:.0%} de su texto, en {direccion}"

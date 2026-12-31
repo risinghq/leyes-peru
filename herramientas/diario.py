@@ -12,6 +12,7 @@ import xml.etree.ElementTree as ET
 from http.client import HTTPException
 from statistics import median
 from urllib.error import HTTPError
+from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 BUSCADOR = "https://busquedas.elperuano.pe"
@@ -83,26 +84,52 @@ def bajar(direccion):
     raise ValueError(f"no se pudo bajar {direccion}")
 
 
-def resolver(datos, lugar):
-    """La página lleva sus datos en una sola lista, donde cada valor señala a otros por su lugar."""
+def resolver(datos, lugar, resueltos):
+    """La página lleva sus datos en una sola lista, donde cada valor señala a otros por su lugar.
+
+    Muchos valores se señalan más de una vez. `resueltos` guarda cada uno: copiarlos en cada uso agota la memoria."""
     if lugar < 0:
         return None
-    valor = datos[lugar]
-    if isinstance(valor, dict):
-        return {datos[int(clave[1:])]: resolver(datos, otro) for clave, otro in valor.items()}
-    return [resolver(datos, otro) for otro in valor] if isinstance(valor, list) else valor
+    if lugar not in resueltos:
+        valor = datos[lugar]
+        if isinstance(valor, dict):
+            valor = {datos[int(clave[1:])]: resolver(datos, otro, resueltos) for clave, otro in valor.items()}
+        elif isinstance(valor, list):
+            valor = [resolver(datos, otro, resueltos) for otro in valor]
+        resueltos[lugar] = valor
+    return resueltos[lugar]
 
 
 def leer_resultados(pagina):
     datos = json.loads(json.loads(f'"{DATOS.search(pagina)[1]}"'))
-    return resolver(datos, 0)["loaderData"]["routes/_index"]["results"]["hits"]
+    return resolver(datos, 0, {})["loaderData"]["routes/_index"]["results"]["hits"]
+
+
+def buscar(dia, **filtros):
+    """Lo que el buscador guarda de un día."""
+    consulta = urlencode({"start": 0, "fechaIni": dia, "fechaFin": dia} | filtros)
+    return leer_resultados(bajar(f"{BUSCADOR}/?{consulta}").decode("utf-8"))
+
+
+def numero(acto):
+    """El número con que se busca un acto: `035-2010` para `decreto-de-urgencia-035-2010`."""
+    rectificado = acto.removeprefix(FE_DE_ERRATAS)
+    clase = next(clase for clase in CLASES if rectificado.startswith(f"{clase}-"))
+    return rectificado.removeprefix(f"{clase}-")
+
+
+def avisos(acto, fecha):
+    """La dirección del PDF de cada aviso del día que nombra el acto, por su número: `2438846-1`.
+
+    El cuadernillo no trae las separatas especiales. El aviso sí trae sus páginas."""
+    hallados = buscar(fecha.replace("-", ""), query=numero(acto))
+    return {hallado["op"]: BUSCADOR + hallado["urlPDF"] for hallado in hallados if hallado.get("op")}
 
 
 def ediciones(fecha):
     """La dirección de cada cuadernillo de normas del día, por su código: `NL20121211`."""
     dia = fecha.replace("-", "")
-    pagina = bajar(f"{BUSCADOR}/?start=0&ci=full&fechaIni={dia}&fechaFin={dia}").decode("utf-8")
-    direcciones = [BUSCADOR + hallado["urlPDF"] for hallado in leer_resultados(pagina)]
+    direcciones = [BUSCADOR + hallado["urlPDF"] for hallado in buscar(dia, ci="full")]
     por_codigo = {direccion.rsplit("/", 1)[1].removesuffix(".pdf").upper(): direccion for direccion in direcciones}
     halladas = {codigo: por_codigo[codigo] for codigo in sorted(por_codigo) if codigo.startswith(EDICIONES)}
     return halladas if any(codigo.startswith("NL") for codigo in halladas) else halladas | boletin_del_congreso(dia)

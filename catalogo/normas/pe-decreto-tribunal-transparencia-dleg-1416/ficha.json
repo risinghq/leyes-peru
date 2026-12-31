@@ -1,0 +1,31 @@
+{
+  "titulo": "Decreto Legislativo que fortalece el Tribunal de Transparencia y Acceso a la Información Pública",
+  "estado": "verificado",
+  "desde": "2018-11-15",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-decreto-legislativo-1416"
+    ]
+  },
+  "articulos": 6,
+  "capturas": [
+    {
+      "id": "H1216101",
+      "inicio": "Artículo 1.- Objeto",
+      "ocurrencia": 1,
+      "fin": "POR TANTO:"
+    }
+  ],
+  "comienzos": [
+    {
+      "desde": "2018-09-14",
+      "unidades": [
+        "complementarias-finales-cuarta",
+        "complementarias-finales-quinta"
+      ],
+      "clausula": "El presente Decreto Legislativo entra en vigencia al día siguiente de la publicación del Decreto Supremo que modifica el Reglamento",
+      "fuente": "https://busquedas.elperuano.pe/api/archivo/file/2XH0dE4ZKjJAJzGFyit-ag/*/NL20180913.pdf",
+      "criterio": "Fijan la vigencia y mandan preparar el reglamento: rigen desde el día siguiente al de la publicación de la ley. El Decreto Supremo 011-2018-JUS se publicó el 14 de noviembre de 2018 (https://busquedas.elperuano.pe/dispositivo/NL/1712240-1)."
+    }
+  ]
+}

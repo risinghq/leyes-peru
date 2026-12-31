@@ -88,6 +88,29 @@ class RecorteTest(unittest.TestCase):
         self.assertTrue(texto.startswith("LEY N” 27005\n"))
 
 
+class NumeroTest(unittest.TestCase):
+    def test_el_numero_de_un_acto_no_lleva_su_clase_ni_su_fe_de_erratas(self):
+        for acto, numero in (
+            ("ley-28476", "28476"),
+            ("decreto-legislativo-1447", "1447"),
+            ("decreto-de-urgencia-035-2010", "035-2010"),
+            ("fe-de-erratas-ley-27333", "27333"),
+        ):
+            with self.subTest(acto=acto):
+                self.assertEqual(diario.numero(acto), numero)
+
+
+class ResultadosTest(unittest.TestCase):
+    def test_un_valor_que_la_pagina_comparte_se_copia_una_sola_vez(self):
+        datos = [[1, 1, -1], {"_2": 3}, "titulo", "Fe de erratas"]
+
+        primero, segundo, nada = diario.resolver(datos, 0, {})
+
+        self.assertEqual(primero, {"titulo": "Fe de erratas"})
+        self.assertIs(primero, segundo)
+        self.assertIsNone(nada)
+
+
 class PaginaTest(unittest.TestCase):
     def test_una_cabecera_sin_titulo_no_entra_en_el_texto(self):
         palabras = [

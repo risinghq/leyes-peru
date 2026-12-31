@@ -256,6 +256,14 @@ RENGLON_DE_LISTA = re.compile(r"\s{15}")
 """El SPIJ alinea con esta sangría los renglones de una lista de concordancias; los párrafos de la ley llevan cinco espacios."""
 
 
+LITERAL_EN_MAYUSCULA = re.compile(r"[A-Z]\.\s[A-ZÁÉÍÓÚ][a-záéíóú]*\s[a-záéíóú]")
+
+
+def empieza_un_parrafo(texto):
+    """«SEXTA.» y «B. El patrimonio» tienen la forma de la sigla de una norma citada, como «D.S. Nº 5»."""
+    return DISPOSICION.match(texto) or LITERAL_EN_MAYUSCULA.match(texto)
+
+
 def continua_una_cita(texto):
     sin_remisiones = INCISO_CITADO.sub("", texto)
     return etiqueta(texto) is None and not ARTICULO.match(texto) and (

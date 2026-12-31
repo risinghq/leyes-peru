@@ -1,0 +1,31 @@
+{
+  "titulo": "Ley de Equilibrio Financiero del Presupuesto del Sector Público para el Año Fiscal 2007",
+  "estado": "verificado",
+  "desde": "2007-01-01",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-ley-28929",
+      "elperuano-decreto-de-urgencia-043-2007"
+    ]
+  },
+  "articulos": 10,
+  "capturas": [
+    {
+      "id": "H933497",
+      "inicio": "CAPÍTULO I",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor Presidente de la República para su"
+    }
+  ],
+  "comienzos": [
+    {
+      "desde": "2006-12-13",
+      "unidades": [
+        "finales-tercera",
+        "finales-decima-segunda"
+      ],
+      "clausula": "con excepción de la Tercera y Décima Segunda Disposiciones Finales que rigen a partir del día siguiente de su publicación",
+      "fuente": "https://busquedas.elperuano.pe/api/archivo/file/3WWZjbuwKvo8x4eytq4KTd/*/NL20061212.pdf"
+    }
+  ]
+}

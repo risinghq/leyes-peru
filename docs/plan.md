@@ -14,7 +14,7 @@ python -m leyes check
 
 ## State
 
-On December 31, 2026 the archive has 1,103 texts: 1,099 `verificado` and 4
+On December 31, 2026 the archive has 1,261 texts: 1,257 `verificado` and 4
 `en revisión`. Every law in the list of El Peruano is archived and verified.
 
 ## 1. Finish the four laws in review
@@ -33,14 +33,14 @@ a law once its publications are at hand.
 
 ## 2. Grow the archive
 
-The index of SPIJ has 1,146 laws, decree laws and legislative decrees that the
+The index of SPIJ has 987 laws, decree laws and legislative decrees that the
 archive lacks. Of these, 858 only create or change a district or a province. The
-other 288 are the backlog. `python -m leyes indice --estado ausente` prints
-them.
+other 129 are the backlog. `python -m leyes indice --estado ausente` prints
+them. Every law of the backlog goes in, even one that only amends others or
+whose term has passed. Leave out only what was repealed.
 
 1. Archive the laws before 1998 whose capture reads without a mistake. The
    gazette online starts in 1998, so each needs the scan that Congress keeps.
-   Leave out a budget or a credit law that has expired.
 2. Archive those that need a decision while they are read.
 
 ## Waiting for a publication
@@ -55,7 +55,7 @@ Look for these each month. The archive shows the earlier text until they appear.
 | Decree named by D. Leg. 1533                        | Código Tributario, article 39                         |
 | Adaptation of D. S. 015-2003-JUS                    | Código de Ejecución Penal, nine changes               |
 | Regulation of Ley 32353                             | The consolidated text of micro and small enterprises  |
-| Regulation of Ley 32421                             | Ley 26574, on nationality                             |
+| Regulation of Ley 32421                             | Ley 32421, not yet in force, and Ley 26574            |
 | Regulations of D. Leg. 1568 and 1595                | Urban development and the regularization of buildings |
 | Amended regulation of D. Leg. 1687                  | Migration                                             |
 | Regulation of Ley 32732                             | Public procurement                                    |

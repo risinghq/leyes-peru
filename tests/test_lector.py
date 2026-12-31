@@ -31,6 +31,28 @@ class TextoSinUnidadTest(unittest.TestCase):
         )
 
 
+class ListaDeConcordanciasTest(unittest.TestCase):
+    def test_la_disposicion_que_sigue_a_una_lista_no_es_un_renglon_suyo(self):
+        norma = leer(
+            "DISPOSICIONES FINALES",
+            "QUINTA.- Los fondos se incorporan al presupuesto.",
+            "CONCORDANCIAS:      D.S. Nº 008-2006-EF",
+            "D.S. Nº 017-2006-EF",
+            "SEXTA.- El presupuesto suma 1 566 165 soles.",
+        )
+
+        self.assertEqual([unidad.id for unidad in norma.unidades], ["finales-quinta", "finales-sexta"])
+
+    def test_el_literal_en_mayuscula_que_sigue_a_una_lista_no_es_un_renglon_suyo(self):
+        norma = leer(
+            "Artículo 1.- El patrimonio se determina así:",
+            "CONCORDANCIAS:      R. SBS Nº 4727-2009, Art. 20",
+            "B. El patrimonio suplementario suma el nivel 2 y el nivel 3.",
+        )
+
+        self.assertEqual(norma.unidades[0].parrafos[-1].texto, "B. El patrimonio suplementario suma el nivel 2 y el nivel 3.")
+
+
 class RotuloDeArticuloTest(unittest.TestCase):
     def test_la_raya_de_los_impresos_antiguos_separa_el_rotulo_del_texto(self):
         norma = leer("ARTICULO 1º—Créase el registro de ferias.", "Artículo 2o.—El Ministerio lo reglamenta.")

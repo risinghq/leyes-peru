@@ -230,10 +230,15 @@ class Lector:
         if g.ROTULO_EDITORIAL.match(texto):
             self.listando = True
             return True
-        if self.listando and (g.CITA_DE_NORMA.match(texto) or g.continua_una_cita(texto) or g.RENGLON_DE_LISTA.match(cruda)):
+        if self.listando and self.sigue_la_lista(cruda, texto):
             return True
         self.listando = False
         return False
+
+    def sigue_la_lista(self, cruda, texto):
+        if g.RENGLON_DE_LISTA.match(cruda):
+            return True
+        return not g.empieza_un_parrafo(texto) and (g.CITA_DE_NORMA.match(texto) or g.continua_una_cita(texto))
 
     def leer_linea(self, numero, texto):
         if numero in self.incorporaciones:

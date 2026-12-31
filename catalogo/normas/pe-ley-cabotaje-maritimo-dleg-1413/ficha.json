@@ -1,7 +1,16 @@
 {
   "titulo": "Decreto Legislativo para promover y facilitar el transporte maritimo en tráfico de cabotaje de pasajeros y de carga",
   "estado": "verificado",
-  "desde": "2018-09-14",
+  "desde": "2019-08-07",
+  "comienzos": [
+    {
+      "desde": "2018-09-14",
+      "unidades": ["complementarias-finales-primera", "complementarias-finales-segunda"],
+      "clausula": "El presente Decreto Legislativo entra en vigencia a partir del día siguiente de la publicación de su Reglamento",
+      "fuente": "https://busquedas.elperuano.pe/api/archivo/file/2XH0dE4ZKjJAJzGFyit-ag/*/NL20180913.pdf",
+      "criterio": "Fijan la vigencia y mandan preparar el reglamento: rigen desde el día siguiente al de la publicación. El Decreto Supremo 029-2019-MTC se publicó el 6 de agosto de 2019 (https://busquedas.elperuano.pe/dispositivo/NL/1794666-1)."
+    }
+  ],
   "contraste": {
     "publicaciones": [
       "elperuano-decreto-legislativo-1413",
