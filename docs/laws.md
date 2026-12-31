@@ -323,7 +323,10 @@ day was found for Ley 4428, so its start is counted from its promulgation. Ley
 6278 and D. L. 17105 also show only an image, and they are repealed.
 
 Leyes 29477, 29563, 29629 and 29744 took 13,950 norms out of the legal order. No
-archived law and no entry of the backlog is in their lists.
+archived law and no entry of the backlog is in their lists. The gazette prints
+the numbers in columns, and the archive writes them in that order, separated by
+commas. Every number was compared with the gazette. SPIJ has 23 wrong ones, most
+of them a neighbor printed twice, and each correction names both numbers.
 
 Ley 24710, on extradition, stays in the archive with a notice. Book Seven of the
 Código Procesal Penal rules the same matter since February 1, 2006, but D. Leg.
