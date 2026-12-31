@@ -1,0 +1,30 @@
+{
+  "titulo": "Ley de Trabajo de la Obstetriz",
+  "estado": "verificado",
+  "desde": "2002-10-24",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-ley-27853",
+      "elperuano-decreto-legislativo-1153"
+    ]
+  },
+  "articulos": 21,
+  "capturas": [
+    {
+      "id": "H834314",
+      "inicio": "CAPÍTULO I",
+      "ocurrencia": 1,
+      "fin": "Comuníquese al señor Presidente de la República para su"
+    }
+  ],
+  "comienzos": [
+    {
+      "desde": "2004-01-01",
+      "unidades": [
+        "9..14"
+      ],
+      "clausula": "excepto el “CAPÍTULO IV” que entrará en vigencia el 1 de enero de 2004",
+      "fuente": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27853.pdf"
+    }
+  ]
+}

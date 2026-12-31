@@ -47,17 +47,18 @@ def publicacion_de_la_fuente(acto):
 
 
 def verificar(clave):
-    """Escribe la ficha con su contraste y devuelve las diferencias por decidir."""
+    """Escribe la ficha con su contraste y devuelve las diferencias por decidir y las anotaciones por revisar."""
     publicaciones = {acto: publicacion(acto) for acto in actos_que_dan_texto(clave)}
     faltan = [acto for acto, archivada in publicaciones.items() if not archivada]
     if faltan:
         raise ValueError(f"{clave}: falta archivar {', '.join(faltan)}")
 
     ficha = compilacion.instrumento(clave)
-    fe_de_erratas = publicacion(f"fe-de-erratas-{acto_propio(clave)}")
-    ficha["contraste"] = {"publicaciones": [*publicaciones.values(), *filter(None, [fe_de_erratas])]}
+    fes_de_erratas = filter(None, (publicacion(f"fe-de-erratas-{acto}") for acto in publicaciones))
+    ficha["contraste"] = {"publicaciones": [*publicaciones.values(), *fes_de_erratas]}
     decididas = contraste.decisiones(clave)
     pendientes = [diferencia for diferencia, decision in zip(contraste.diferencias(clave), decididas) if not decision]
+    pendientes += [(anotacion.unidad, f"{anotacion.motivo}: {anotacion.anotacion}") for anotacion in compilacion.lectura(clave).por_revisar]
 
     ficha["estado"] = "en revisión" if pendientes else "verificado"
     orden = ("titulo", "estado", "desde", "contraste")

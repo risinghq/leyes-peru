@@ -1,0 +1,91 @@
+{
+  "titulo": "Decreto Legislativo que aprueba la Ley General de Aduanas",
+  "estado": "verificado",
+  "desde": "2009-03-17",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-decreto-legislativo-1053",
+      "elperuano-decreto-legislativo-1109",
+      "elperuano-decreto-legislativo-1122",
+      "elperuano-decreto-legislativo-1235",
+      "elperuano-decreto-legislativo-1263",
+      "elperuano-decreto-legislativo-1433",
+      "elperuano-decreto-legislativo-1530",
+      "elperuano-decreto-legislativo-1535",
+      "elperuano-decreto-legislativo-1711",
+      "elperuano-ley-29502",
+      "elperuano-ley-29973",
+      "elperuano-ley-30038",
+      "elperuano-ley-30230",
+      "elperuano-ley-30296",
+      "elperuano-ley-30498",
+      "elperuano-ley-30730",
+      "elperuano-ley-32392",
+      "elperuano-ley-32449",
+      "elperuano-fe-de-erratas-decreto-legislativo-1433"
+    ]
+  },
+  "articulos": 211,
+  "capturas": [
+    {
+      "id": "H967619",
+      "inicio": "SECCIÓN PRIMERA",
+      "ocurrencia": 1,
+      "fin": "(*) Sección Cuarta"
+    },
+    {
+      "id": "H967619",
+      "inicio": "Artículo 111.-",
+      "ocurrencia": 1,
+      "fin": "SECCIÓN QUINTA"
+    },
+    {
+      "id": "H967619",
+      "inicio": "(*) Sección Cuarta",
+      "ocurrencia": 1,
+      "fin": "Artículo 111.-"
+    },
+    {
+      "id": "H967619",
+      "inicio": "SECCIÓN QUINTA",
+      "ocurrencia": 1,
+      "fin": "POR TANTO:"
+    }
+  ],
+  "cuadros": [
+    "H967619:4851",
+    "H967619:5592"
+  ],
+  "comienzos": [
+    {
+      "desde": "2008-06-28",
+      "unidades": [
+        "31",
+        "complementarias-finales-primera"
+      ],
+      "clausula": "entrará en vigor a partir de la vigencia de su Reglamento, con excepción del primer párrafo del literal a) del artículo 150 relativo a la exigibilidad de la obligación tributaria para el despacho anticipado, que entrará en vigencia a partir del 60avo día siguiente a la publicación del presente Decreto Legislativo en el Diario Oficial el Peruano, y del Artículo 31 que entrará en vigencia al día siguiente de su publicación salvo lo establecido en su literal d)",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/219140-4",
+      "criterio": "La disposición primera fija la vigencia y rige desde el mismo día que el artículo 31."
+    },
+    {
+      "desde": "2009-03-17",
+      "unidades": [
+        "31"
+      ],
+      "clausula": "entrará en vigor a partir de la vigencia de su Reglamento, con excepción del primer párrafo del literal a) del artículo 150 relativo a la exigibilidad de la obligación tributaria para el despacho anticipado, que entrará en vigencia a partir del 60avo día siguiente a la publicación del presente Decreto Legislativo en el Diario Oficial el Peruano, y del Artículo 31 que entrará en vigencia al día siguiente de su publicación salvo lo establecido en su literal d)",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/219140-4",
+      "parrafo": "d) Estar localizado",
+      "criterio": "El Reglamento, el Decreto Supremo 010-2009-EF, rige desde el 17 de marzo de 2009."
+    },
+    {
+      "desde": "2008-08-26",
+      "unidades": [
+        "150"
+      ],
+      "clausula": "entrará en vigor a partir de la vigencia de su Reglamento, con excepción del primer párrafo del literal a) del artículo 150 relativo a la exigibilidad de la obligación tributaria para el despacho anticipado, que entrará en vigencia a partir del 60avo día siguiente a la publicación del presente Decreto Legislativo en el Diario Oficial el Peruano, y del Artículo 31 que entrará en vigencia al día siguiente de su publicación salvo lo establecido en su literal d)",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/219140-4",
+      "parrafo": "a) En la importación para el consumo, bajo despacho anticipado",
+      "criterio": "El decreto legislativo se publicó el 27 de junio de 2008."
+    }
+  ]
+}

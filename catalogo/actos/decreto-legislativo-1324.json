@@ -1,0 +1,31 @@
+{
+  "titulo": "Decreto Legislativo 1324. Modifica la Ley 29709, de la Carrera Especial Pública Penitenciaria",
+  "publicacion": "2017-01-06",
+  "clase": "reforma",
+  "norma": "pe-ley-carrera-publica-penitenciaria-ley-29709",
+  "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1471010-3",
+  "vigencia": {
+    "desde": "2017-01-07",
+    "no_antes": "2017-01-07",
+    "clausula": "El presente Decreto Legislativo entra en vigencia al día siguiente de su publicación en el Diario Oficial El Peruano, con excepción de las modificaciones del numeral 1 del artículo 9, literal b) del numeral 37.2 del artículo 37, los artículos 46 y 50",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/120117T.pdf",
+    "criterio": "Es el texto de la fe de erratas, que quitó de las excepciones los numerales 45.2 y 45.3 y agregó el artículo 50. El artículo 50 y las partes exceptuadas de los artículos 9 y 37 constan en las suspensiones de la ley.",
+    "aparte": [
+      {
+        "unidades": [
+          "46",
+          "47",
+          "48",
+          "49",
+          "51",
+          "52"
+        ],
+        "desde": "2025-10-30",
+        "no_antes": "2017-01-07",
+        "clausula": "así como la Única Disposición Complementaria Derogatoria, que entran en vigencia al día siguiente de la aprobación de la modificación del Reglamento de la Ley Nº 29709",
+        "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2452952-3",
+        "criterio": "El Decreto Supremo 020-2025-JUS, publicado el 29 de octubre de 2025, aprobó el reglamento de faltas y derogó los artículos 84 a 95 del Reglamento de la Ley 29709. El Decreto Legislativo 1617 mantuvo los artículos 47, 48, 49 y 52 hasta esa publicación."
+      }
+    ]
+  }
+}

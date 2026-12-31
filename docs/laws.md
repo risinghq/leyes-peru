@@ -733,8 +733,8 @@ The index has a second wrong number: H921099 is Ley 28778, not Ley 28779.
 - **Acts not found.** The decree that regulates article 9 of D. Leg. 1310, and
   the act that completes the restructuring named by Ley 27617. Both texts show a
   notice. Only a draft of the regulation of D. Leg. 1670 was found.
-- **No deferral clause found.** D. L. 770, D. L. 26002 and Leyes 13253 and 27728
-  have the ordinary date. Their scans were read only in part.
+- **No deferral clause found.** D. L. 770, D. L. 26002 and Ley 13253 have the
+  ordinary date. Their scans were read only in part.
 - **Laws without a repeal.** Some of these laws approve a treaty or ruled for a
   limited time. No act repeals them, so the archive keeps them.
 
@@ -787,6 +787,28 @@ Each `ficha.json` has the day, and `comienzos` has the parts that start apart.
   out of force.
 - **D. Leg. 1084.** D. U. 019-2011 changed it for a limited time. The first text
   of articles 15, 16 and 17 returns on May 1, 2012.
+- **Customs, D. Leg. 1053.** It starts on March 17, 2009, with its regulation,
+  D. S. 010-2009-EF. Article 31 and the first final provision start on June 28,
+  2008, and paragraph a) of article 150 on August 26, 2008. Paragraph d) of
+  article 31 waits for the regulation.
+- **Ley 27688.** It starts on December 18, 2002, with its regulation, D. S.
+  011-2002-MINCETUR. The gazette of that decree was not seen. Its date comes
+  from pages of SUNAT, and the text of Ley 28629 agrees with it.
+- **They name a day or a term.** Leyes 29108 and 29173 start on January 1, 2008;
+  Ley 30077 on July 1, 2014; and D. Leg. 937 on January 1, 2004. Ley 27728
+  starts 90 days after its publication, on August 22, 2002; Ley 28278 after 120
+  days, on November 13, 2004; and D. Leg. 862 after 45 working days, on December
+  26, 1996. Articles 9 to 14 of Ley 27853 start on January 1, 2004.
+- **Police career, D. Leg. 1149.** It starts on January 1, 2013, and its
+  articles 36 to 38 a year later. Its errata says that the changes of D. Leg.
+  1230 start in 2016, except numeral 31 of article 3.
+- **Ley 28359, article 45.** Ley 28418 delayed it to January 1, 2005, when the
+  law was already in force. `suspensiones.json` has the period.
+- **Electronic surveillance, D. Leg. 1322.** It starts by judicial district. The
+  archive dates its text from publication and says so in `aviso`.
+- **D. L. 25844, definition 12.** D. Leg. 1041 added two paragraphs on firm
+  power. The first waited 18 months from the end of an auction whose date is
+  unknown, and D. U. 032-2010 removed both on April 30, 2010.
 - **D. Leg. 1130.** D. Leg. 1236 was to repeal it 90 working days after its own
   regulation was published. That regulation was not found, and D. Leg. 1350
   repealed D. Leg. 1236, so the archive leaves that repeal out.

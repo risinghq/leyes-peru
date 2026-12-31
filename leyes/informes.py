@@ -50,7 +50,10 @@ def avisos(norma, unidad, dia, distrito=None):
 
 
 def exigir_cobertura(norma, unidad, dia):
-    if dia < compilacion.instrumento(norma)["desde"]:
+    """Un artículo puede regir antes que el resto de su norma: entonces cuenta desde su propio comienzo."""
+    base = compilacion.instrumento(norma)["desde"]
+    primeras = [version["desde"] for version in registro_de(norma, unidad)["versiones"][:1]]
+    if dia < min(base, *primeras):
         raise ValueError(f"fecha anterior a la cobertura del artículo {unidad}")
 
 

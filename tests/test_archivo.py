@@ -1552,6 +1552,66 @@ class AnexosTest(unittest.TestCase):
         self.assertEqual(escala.returncode, 0, escala.stderr)
         self.assertIn("\n\n1 | [ 0 | 10% [ | 2.00%\n\n2 | [ 10% | 15% [ | 2.40%\n", escala.stdout)
 
+    def test_un_glosario_en_dos_columnas_une_el_termino_partido(self):
+        definiciones = consulta("ver", "1", "--norma", "pe-ley-nuevo-regimen-unico-simplificado-dleg-937")
+
+        self.assertEqual(definiciones.returncode, 0, definiciones.stderr)
+        self.assertIn(
+            "\n\ne. Ley del Impuesto General a las Ventas (IGV) e Impuesto Selectivo al Consumo (ISC) : Al Texto Único Ordenado",
+            definiciones.stdout,
+        )
+        self.assertIn("\n\nf. Régimen General : A las normas", definiciones.stdout)
+
+
+class PartesDeLaCapturaTest(ConCopia):
+    ADUANAS = "pe-ley-general-aduanas-dleg-1053"
+
+    def test_una_seccion_sustituida_conserva_el_articulo_que_dejo_fuera(self):
+        historial = consulta("historial", "111", "--norma", self.ADUANAS)
+
+        self.assertEqual(historial.returncode, 0, historial.stderr)
+        self.assertRegex(historial.stdout, r"2016-06-23\tdecreto-legislativo-1235\t\S+\tderogado\n")
+
+    def test_una_correccion_fuera_de_las_partes_leidas_se_rechaza(self):
+        archivo = f"catalogo/normas/{self.ADUANAS}/correcciones.json"
+        correcciones = self.leer(archivo)
+        self.escribir(archivo, [*correcciones, {**correcciones[0], "linea": "H967619:1"}])
+
+        resultado = consulta("ver", "1", "--norma", self.ADUANAS, raiz=self.copia)
+
+        self.assertNotEqual(resultado.returncode, 0)
+        self.assertIn("fuera del texto que lee la ficha: ['H967619:1']", resultado.stderr)
+
+
+class ComienzosTest(unittest.TestCase):
+    ADUANAS = ("--norma", "pe-ley-general-aduanas-dleg-1053")
+
+    def test_un_articulo_rige_antes_que_su_ley_sin_el_inciso_que_espera(self):
+        antes = consulta("ver", "31", *self.ADUANAS, "--fecha", "2008-07-10")
+        despues = consulta("ver", "31", *self.ADUANAS, "--fecha", "2009-03-17")
+
+        self.assertEqual(antes.returncode, 0, antes.stderr)
+        self.assertIn("\nc) Contar con", antes.stdout)
+        self.assertNotIn("\nd) Estar localizado", antes.stdout)
+        self.assertIn("\nd) Estar localizado", despues.stdout)
+
+    def test_un_articulo_con_un_solo_parrafo_vigente_no_se_muestra_antes(self):
+        adelantado = consulta("ver", "150", *self.ADUANAS, "--fecha", "2008-09-01")
+        previo = consulta("ver", "150", *self.ADUANAS, "--fecha", "2008-07-10")
+
+        self.assertEqual(adelantado.returncode, 0, adelantado.stderr)
+        self.assertIn("\na) En la importación para el consumo, bajo despacho anticipado", adelantado.stdout)
+        self.assertNotIn("\nb) ", adelantado.stdout)
+        self.assertNotEqual(previo.returncode, 0)
+        self.assertIn("fecha anterior a la cobertura del artículo 150", previo.stderr)
+
+    def test_un_articulo_reincorporado_toma_la_fecha_de_su_ley(self):
+        historial = consulta("historial", "8", "--norma", "pe-ley-zona-franca-tacna-ley-27688")
+
+        self.assertEqual(historial.returncode, 0, historial.stderr)
+        self.assertIn("2005-07-06\tley-28569\t", historial.stdout)
+        self.assertIn("2005-08-17\tley-28599\t", historial.stdout)
+
 
 class RotulosTest(unittest.TestCase):
     def test_un_titulo_preliminar_nombra_sus_normas_sin_dos_puntos(self):

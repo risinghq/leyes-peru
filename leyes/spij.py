@@ -245,7 +245,7 @@ class Lector:
             if self.incorporacion and numero == self.incorporacion.fin:
                 self.terminar_incorporacion(numero, anotacion[2])
                 return
-            self.leer_anotacion(numero, anotacion[1], anotacion[2])
+            self.leer_anotacion(numero, anotacion[1].replace(" ", ""), anotacion[2])
             return
 
         if self.leer_encabezado(numero, texto):
@@ -498,7 +498,10 @@ class Lector:
             return
 
         reincorporacion = self.reincorporaciones.get(numero) if mismo and not self.vivos() else None
-        acto = reincorporacion[1] if reincorporacion else self.renumerar_unico(clave) if citado else None
+        if reincorporacion:
+            acto = self.acto_de_la_unidad(reincorporacion[1], clave)
+        else:
+            acto = self.renumerar_unico(clave) if citado else None
         self.abrir(clave, "articulo", numero, f"{g.denominacion(texto)} {articulo}", sumilla, citado, acto)
         if reincorporacion:
             self.reincorporaciones_leidas.add(reincorporacion[0])

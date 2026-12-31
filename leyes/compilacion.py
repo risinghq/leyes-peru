@@ -1,4 +1,5 @@
-from functools import cache
+import re
+from functools import cache, reduce
 from itertools import pairwise
 
 from leyes import carpeta, enmiendas, fuentes, gramatica, notas_al_pie, spij, tablas, titulos
@@ -13,8 +14,11 @@ ROTULOS = {
     "libro": "Libro",
 }
 SEPARADORES = {":": ": ", "=": " = "}
-ENTRE_CELDAS, ENTRE_RENGLONES = 4, 5
+ENTRE_CELDAS, ENTRE_RENGLONES = 4, (5, 17)
 """Líneas que avanza la captura del SPIJ de una celda a otra, y dentro de una celda de un renglón al siguiente."""
+APARTE = re.compile(r"\(\*\)|[“\"]?\w{1,2}\)")
+"""Lo que empieza párrafo aunque siga a una definición: una anotación o el inciso siguiente."""
+CELDAS_SANGRADAS = re.compile(r"\s*(?P<termino>\S.*?)\s{2,}(?P<definicion>\S.*)")
 
 
 def instrumentos():
@@ -84,6 +88,21 @@ def corregir_fragmento(renglones, correccion):
     renglones[posicion:posicion + 1] = [(linea, parte) for parte in lectura.split("\n")]
 
 
+def correcciones_de_la_parte(acotados, captura, registro, correcciones):
+    """Las correcciones de una captura; si la ficha la lee en varias partes, solo las que caen en esta."""
+    propias = [c for c in correcciones if carpeta.captura_de(c) == captura]
+    if sum(parte["id"] == captura for parte in registro["capturas"]) == 1:
+        return propias
+    lineas = {linea for linea, _ in acotados}
+    return [c for c in propias if c.get("linea") in lineas]
+
+
+def exigir_aplicadas(clave, correcciones, aplicadas):
+    """Una corrección cuya línea no cae en ninguna parte leída no corregiría nada."""
+    if perdidas := [c.get("linea", c["leer"]) for c in correcciones if c not in aplicadas]:
+        raise ValueError(f"correcciones de {clave} fuera del texto que lee la ficha: {perdidas}")
+
+
 def corregir_lectura(renglones, correcciones):
     for correccion in correcciones:
         exigir_https(correccion["fuente"])
@@ -120,7 +139,7 @@ def reemplazar_referencias(renglones, sustituciones):
 
 def renglones(clave, registro, textos=None):
     correcciones = carpeta.lista(clave, "correcciones")
-    leidos = []
+    leidos, aplicadas = [], []
     for parte in registro["capturas"]:
         propios = fuentes.lineas(parte["id"], (textos or {}).get(parte["id"]))
         fin = ubicar(propios, parte["fin"], parte.get("ocurrencia_fin", 1)) if "fin" in parte else len(propios)
@@ -129,8 +148,14 @@ def renglones(clave, registro, textos=None):
         impresos = parte.get("anexos", ())
         for anexo, (desde, hasta) in zip(impresos, tramos_de_anexos(propios, fin, impresos)):
             acotados += unir_sangrados(propios[desde:hasta], anexo["sangria"]) if "sangria" in anexo else propios[desde:hasta]
-        corregir_lectura(acotados, [c for c in correcciones if carpeta.captura_de(c) == parte["id"]])
+        if glosario := parte.get("glosario"):
+            desde, hasta = (ubicar(acotados, glosario[borde], 1) for borde in ("inicio", "fin"))
+            acotados[desde:hasta] = unir_sangrados(acotados[desde:hasta], glosario["sangria"])
+        de_la_parte = correcciones_de_la_parte(acotados, parte["id"], registro, correcciones)
+        corregir_lectura(acotados, de_la_parte)
+        aplicadas += de_la_parte
         leidos += reemplazar_referencias(unir_definiciones(acotados), parte.get("sustituciones", ()))
+    exigir_aplicadas(clave, correcciones, aplicadas)
     for inserto in registro.get("insertos", ()):
         posicion = ubicar(leidos, inserto["antes_de"], 1)
         ajenos = fuentes.lineas(inserto["id"])
@@ -151,15 +176,36 @@ def tramos_de_anexos(propios, cierre, anexos):
         yield desde, cierre
 
 
+def pegar(previo, renglon):
+    """Une dos renglones. El guion que cortaba una palabra se va; el de una cifra o una sigla, como «054-99-EF», se queda."""
+    previo, renglon = previo.rstrip(), renglon.lstrip()
+    if not previo.endswith("-"):
+        return f"{previo} {renglon}"
+    return previo[:-1] + renglon if previo[-2:-1].isalpha() and renglon[:1].islower() else previo + renglon
+
+
 def unir_sangrados(lineas, sangria):
-    """Une a su párrafo las líneas de un glosario en dos columnas: la definición sigue bajo sí misma, a esa sangría."""
-    unidas = []
+    """Une a su párrafo las líneas de un glosario en dos columnas: la definición sigue bajo sí misma, a esa sangría.
+
+    Un término largo también sigue bajo sí mismo, en el mismo renglón que su definición y antes de esa sangría.
+    """
+    unidas, escrita = [], None
     for numero, texto in lineas:
-        if unidas and texto.strip() and len(texto) - len(texto.lstrip()) >= sangria:
-            anterior, previo = unidas[-1]
-            unidas[-1] = anterior, f"{previo.rstrip()} {texto.lstrip()}"
+        celdas = CELDAS_SANGRADAS.fullmatch(texto)
+        sigue_el_termino = (
+            celdas and escrita is not None and celdas.start("definicion") >= sangria
+            and ":" in unidas[escrita][1] and ":" not in celdas["termino"] and not celdas["definicion"].startswith(":")
+        )
+        if escrita is not None and texto.strip() and len(texto) - len(texto.lstrip()) >= sangria:
+            unidas[escrita] = unidas[escrita][0], pegar(unidas[escrita][1], texto)
+        elif sigue_el_termino:
+            linea, previo = unidas[escrita]
+            termino, _, definicion = previo.partition(":")
+            unidas[escrita] = linea, f"{pegar(termino, celdas['termino'])} : {pegar(definicion.lstrip(), celdas['definicion'])}"
         else:
             unidas.append((numero, texto))
+            if texto.strip():
+                escrita = len(unidas) - 1
     return unidas
 
 
@@ -183,11 +229,12 @@ def unir_definiciones(lineas):
         inicio, fin = i - 1, i + 1
         while inicio > siguiente_fila and avances[inicio - 1] == ENTRE_CELDAS:
             inicio -= 1
-        while avances[fin] == ENTRE_RENGLONES and avances[fin + 1] != ENTRE_CELDAS:
+        while avances[fin] in ENTRE_RENGLONES and avances[fin + 1] != ENTRE_CELDAS and not APARTE.match(escritas[fin + 1][1]):
             fin += 1
         siguiente_fila = fin + 1
 
-        termino, definicion = (" ".join(texto for _, texto in celdas) for celdas in (escritas[inicio:i], escritas[i + 1:fin + 1]))
+        termino = " ".join(texto for _, texto in escritas[inicio:i])
+        definicion = reduce(pegar, (texto for _, texto in escritas[i + 1:fin + 1]))
         for posicion, _ in escritas[inicio:fin + 1]:
             unidas[posicion] = lineas[posicion][0], ""
         primera = escritas[inicio][0]
@@ -226,7 +273,7 @@ def incorporaciones(registro, lineas):
         acto = gramatica.leer_acto(nota[2], vigencias()) if nota else None
 
         if (
-            primero >= ultimo or not nivel or not nota or "incorporad" not in nota[2].lower()
+            primero >= ultimo or not nivel or not nota or not re.search("incorporad|adicionad", nota[2].lower())
             or not acto or acto.id != clave or not acto.fechado
             or actos()[clave]["publicacion"] != acto.publicacion.isoformat()
         ):
@@ -264,13 +311,14 @@ def comienzos(registro):
 def fechar_parrafos(norma, registro):
     """La cláusula de vigencia puede retrasar un solo párrafo de un artículo que ya rige."""
     unidades = {unidad.id: unidad for unidad in norma.unidades}
+    inicios = comienzos(registro)
     for comienzo in registro.get("comienzos", ()):
         if "parrafo" not in comienzo:
             continue
         for unidad in comienzo["unidades"]:
             hallados = [
                 parrafo for parrafo in unidades[unidad].parrafos
-                if parrafo.desde == registro["desde"] and parrafo.texto.startswith(comienzo["parrafo"])
+                if parrafo.desde == inicios.get(unidad, registro["desde"]) and parrafo.texto.startswith(comienzo["parrafo"])
             ]
             if len(hallados) != 1:
                 raise ValueError(f"la fecha de inicio no señala un único párrafo: {unidad}, {comienzo['parrafo']}")

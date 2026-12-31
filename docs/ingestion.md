@@ -462,7 +462,7 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
    `comienzos` with that day, the clause and its source. A range such as
    `143..311` names every article between the two numbers. When the clause
    delays one paragraph and not the whole article, add `parrafo` with the first
-   words of that paragraph.
+   words of that paragraph. A part may also start before the rest of the law.
 
 3. If El Peruano has a compilation, extract the pages of the law from the PDF
    with `herramientas/extraer-codigos.py`, into a file with the key of the law
@@ -531,9 +531,10 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
 
    Look for the fe de erratas of each act, usually in the sixteen days after it.
    The capture marks what it corrected with "RECTIFICADO POR FE DE ERRATAS", and
-   the daily text of SPIJ of those days has the notice. It is one more
-   publication in the list. The archive keeps the corrected words, and the
-   decision on the first printing cites the notice.
+   the daily text of SPIJ of those days has the notice. Register it with the
+   title "Fe de erratas de" and the name of the act, and the tool adds it to the
+   list. The archive keeps the corrected words, and the decision on the first
+   printing cites the notice. A notice can also change a start date.
 
 4. Run `python -m leyes construir`, then `python -m leyes cobertura`. The count
    of articles must match the official text.
@@ -583,6 +584,12 @@ Some captures need one more key in `ficha.json`:
   `sangria` joins to a definition the lines indented by that many spaces, for a
   glossary printed in two columns. When later acts amend the lists of an annex
   one by one, declare one unit for each list.
+- `glosario`: in an entry of `capturas`, an article is a glossary printed in two
+  columns. The key gives the first line of the article in `inicio`, the line
+  that follows it in `fin` and the column of the definitions in `sangria`.
+- The same capture may appear in several entries of `capturas`, in the order in
+  which the parts are read. Use it when the capture prints the text of a
+  replaced section away from its place.
 
 After the closing formula, look for annexes that `fin` cut off or that the
 reader joined to the last disposition. Archive an annex when it is text. Leave

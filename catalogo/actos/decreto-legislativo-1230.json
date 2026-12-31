@@ -1,0 +1,38 @@
+{
+  "titulo": "Decreto Legislativo 1230. Modifica las leyes de la Policía Nacional del Perú y de su carrera",
+  "publicacion": "2015-09-25",
+  "clase": "reforma",
+  "norma": "pe-ley-carrera-personal-policia-nacional-dleg-1149",
+  "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1292138-9",
+  "vigencia": {
+    "desde": "2016-01-01",
+    "no_antes": "2016-01-01",
+    "clausula": "El presente decreto legislativo entrará en vigencia en el año 2016, con excepción del numeral 31 del artículo 3 del Decreto Legislativo Nº 1149 (…), que entrarán en vigencia a partir del día siguiente de la publicación del presente decreto legislativo.",
+    "fuente": "https://spij.minjus.gob.pe/Normas/textos/071015T.pdf",
+    "criterio": "La fe de erratas del 7 de octubre de 2015 reescribe la cláusula de vigencia, que antes solo aplazaba dos artículos del Decreto Legislativo 1148.",
+    "aparte": [
+      {
+        "unidades": [
+          "3"
+        ],
+        "parrafo": "31) Tiempo",
+        "desde": "2015-09-26",
+        "no_antes": "2015-09-26",
+        "clausula": "El presente decreto legislativo entrará en vigencia en el año 2016, con excepción del numeral 31 del artículo 3 del Decreto Legislativo Nº 1149 (…), que entrarán en vigencia a partir del día siguiente de la publicación del presente decreto legislativo.",
+        "fuente": "https://spij.minjus.gob.pe/Normas/textos/071015T.pdf",
+        "criterio": "Es la excepción de la cláusula."
+      },
+      {
+        "unidades": [
+          "3"
+        ],
+        "derogado": "31) Tiempo",
+        "desde": "2015-09-26",
+        "no_antes": "2015-09-26",
+        "clausula": "El presente decreto legislativo entrará en vigencia en el año 2016, con excepción del numeral 31 del artículo 3 del Decreto Legislativo Nº 1149 (…), que entrarán en vigencia a partir del día siguiente de la publicación del presente decreto legislativo.",
+        "fuente": "https://spij.minjus.gob.pe/Normas/textos/071015T.pdf",
+        "criterio": "El texto anterior del numeral rige hasta que empieza el nuevo."
+      }
+    ]
+  }
+}
