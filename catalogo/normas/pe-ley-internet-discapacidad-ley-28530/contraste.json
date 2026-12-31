@@ -1,0 +1,20 @@
+[
+  {
+    "unidad": "3",
+    "empieza": "Las entidades públicas y",
+    "clase": "extracción",
+    "detalle": "La lectura óptica de la Ley 29973 pega palabras y lee «Intemet» por «Internet»."
+  },
+  {
+    "unidad": "3",
+    "empieza": "Para efectos de la",
+    "clase": "extracción",
+    "detalle": "La lectura óptica de la Ley 29973 lee una barra en lugar del «I» del artículo."
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "y de adecuacion del espacio",
+    "clase": "ajeno a la ley",
+    "detalle": "Título de la ley, que la edición imprime antes del artículo 1."
+  }
+]

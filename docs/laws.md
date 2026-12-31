@@ -812,6 +812,32 @@ Each `ficha.json` has the day, and `comienzos` has the parts that start apart.
 - **D. Leg. 1130.** D. Leg. 1236 was to repeal it 90 working days after its own
   regulation was published. That regulation was not found, and D. Leg. 1350
   repealed D. Leg. 1236, so the archive leaves that repeal out.
+- **They wait for a regulation.** Each starts the day after its regulation was
+  published, a date read in the booklet of that day. `comienzos` has the parts
+  that started earlier.
+
+  | Law          | Starts             | Regulation              |
+  | ------------ | ------------------ | ----------------------- |
+  | Ley 26935    | January 1, 1999    | D. S. 024-98-ITINCI     |
+  | Ley 27767    | January 19, 2003   | D. S. 001-2003-MIMDES   |
+  | Ley 28905    | February 9, 2008   | D. S. 021-2008-EF       |
+  | Ley 29022    | November 14, 2007  | D. S. 039-2007-MTC      |
+  | Ley 30952    | August 6, 2019     | D. S. 023-2019-VIVIENDA |
+  | Ley 31564    | July 20, 2023      | D. S. 082-2023-PCM      |
+  | D. Leg. 1203 | March 24, 2018     | D. S. 031-2018-PCM      |
+  | D. Leg. 1252 | February 24, 2017  | D. S. 027-2017-EF       |
+  | D. Leg. 1399 | January 12, 2019   | D. S. 007-2019-EF       |
+  | D. Leg. 1684 | September 14, 2025 | D. S. 116-2025-PCM      |
+
+- **More that name a day or a term.** Ley 27130 starts on July 1, 1999. Ley
+  28530 starts 120 days after its publication, on September 22, 2005, and Ley
+  28559 after 30 days, on July 28, 2005. Chapter V of Ley 28561 starts on
+  January 1, 2006.
+- **D. Leg. 1341.** It starts 15 days after the change to the procurement
+  regulation, D. S. 056-2017-EF, was published on March 19, 2017. Its changes to
+  D. Leg. 1252 therefore start on April 3, 2017.
+- **Ley 28579, Fondo MIVIVIENDA.** Its `aviso` says when the fund became a
+  company. That date comes from the fund's annual report, not from the gazette.
 
 ## Start clauses
 

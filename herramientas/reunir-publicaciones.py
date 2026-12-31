@@ -7,6 +7,7 @@ Una fe de erratas, o un acto del que la norma guarda muy poco, se pide con el d�
 """
 
 import argparse
+import hashlib
 import sys
 import tempfile
 from concurrent.futures import ProcessPoolExecutor
@@ -20,7 +21,9 @@ import diario
 from leyes import cotejo, fuentes, publicaciones
 from leyes.corpus import ROOT
 
-LEIDAS = ROOT / "capturas/diario"
+LECTOR = hashlib.sha256(Path(diario.__file__).read_bytes()).hexdigest()[:12]
+LEIDAS = ROOT / "capturas/diario" / LECTOR
+"""Una lectura solo vale para el código que la hizo: si cambia el lector, la edición se lee de nuevo."""
 DESCARGAS_A_LA_VEZ = 3
 PARTE_EXIGIDA = 0.8
 """El resto pueden ser erratas de la captura: en un artículo corto, tres ya son la décima parte. Las decide el contraste."""

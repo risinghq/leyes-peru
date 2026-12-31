@@ -23,6 +23,16 @@ ORDENANZA Nº 7
 LUIS CASTAÑEDA LOSSIO
 Alcalde de Lima
 15211
+FE DE ERRATAS
+LEY Nº 27333
+DICE: rectoras del
+DEBE DECIR: rectoras el
+15212
+FE DE ERRATAS
+LEY Nº 27334
+DICE: abtenida
+DEBE DECIR: obtenida
+15213
 """
 EDICION = """LEY Nº 27.762
 Artículo Único.- Precisa la ley
@@ -60,6 +70,16 @@ class RecorteTest(unittest.TestCase):
         self.assertTrue(texto.endswith("DEBE DECIR: ocho\n"))
         self.assertEqual(list(diario.recortes("ley-1132", EDICION)), [])
 
+    def test_una_fe_de_erratas_antigua_termina_en_su_numero_aunque_no_lleve_firma(self):
+        texto, _ = self.recorte("fe-de-erratas-ley-27333", EDICION_ANTIGUA)
+
+        self.assertTrue(texto.endswith("DEBE DECIR: rectoras el\n"))
+
+    def test_una_edicion_con_comillas_en_lugar_del_signo_de_numero_da_su_ley(self):
+        texto, _ = self.recorte("ley-27005", "LEY N” 27005\nArtículo l”.- Referencia\nALBERTO FUJIMORI FUJIMORI\n14117-1\n")
+
+        self.assertTrue(texto.startswith("LEY N” 27005\n"))
+
 
 class PaginaTest(unittest.TestCase):
     def test_una_cabecera_sin_titulo_no_entra_en_el_texto(self):
@@ -70,6 +90,24 @@ class PaginaTest(unittest.TestCase):
         ]  # fmt: skip
 
         self.assertEqual(diario.leer_pagina(595, palabras), ["vinculados", "mecanismos"])
+
+    def test_la_cabecera_de_1999_es_el_primer_renglon_a_cualquier_altura(self):
+        palabras = [
+            (100, 149, 130, 157, "Pág."), (132, 149, 170, 157, "172762"), (330, 149, 370, 157, "NORMAS"),
+            (372, 149, 410, 157, "LEGALES"), (100, 166, 160, 174, "lada"), (390, 166, 440, 174, "Artículo"),
+        ]  # fmt: skip
+
+        self.assertEqual(diario.leer_pagina(739, palabras), ["lada", "Artículo"])
+
+    def test_la_portada_de_1998_acaba_en_la_fecha(self):
+        fecha = "Lima, sábado 19 de diciembre de 1998 AÑO XVI - N” 6751 Pás. 167439".split()
+        palabras = [
+            (200, 125, 300, 133, "LEGALES"),
+            *((40 + 30 * lugar, 172, 68 + 30 * lugar, 180, trozo) for lugar, trozo in enumerate(fecha)),
+            (40, 200, 140, 208, "CONGRESO"), (330, 188, 400, 196, "presente"),
+        ]  # fmt: skip
+
+        self.assertEqual(diario.leer_pagina(593, palabras), ["CONGRESO", "presente"])
 
     def test_un_titulo_a_todo_lo_ancho_separa_dos_tramos_de_columnas(self):
         def palabra(izquierda, arriba, texto, largo=60):

@@ -14,15 +14,22 @@ python -m leyes check
 
 ## State
 
-On December 31, 2026 the archive has 587 texts: 583 `verificado` and 4
+On December 31, 2026 the archive has 686 texts: 673 `verificado` and 13
 `en revisión`. Every law in the list of El Peruano is archived and verified.
 
-## 1. Finish the four laws in review
+## 1. Finish the thirteen laws in review
 
-Each waits for an official printing that was not found open to read. The
-emergency decrees were searched in El Peruano, the archive of Congress, gob.pe
-and the web. [Adding and updating sources](ingestion.md) has the steps to verify
-a law once its publications are at hand.
+Nine are still being compared. For Leyes 26983, 26997, 27005, 27015, 27028 and
+27040, of 1998, the scanned booklet has words that were misread, and each
+difference is decided on the page. Leyes 29022, 29542 and 30254 need a text from
+a day whose booklet is missing: Ley 30228 of July 12, 2014, which amends Ley
+29022, and the first text of the other two. The page images of Congress have the
+three.
+
+The other four wait for an official printing that was not found open to read.
+The emergency decrees were searched in El Peruano, the archive of Congress,
+gob.pe and the web. [Adding and updating sources](ingestion.md) has the steps to
+verify a law once its publications are at hand.
 
 | Law                               | Waits for                                                           |
 | --------------------------------- | ------------------------------------------------------------------- |
@@ -33,9 +40,9 @@ a law once its publications are at hand.
 
 ## 2. Grow the archive
 
-The index of SPIJ has 1,669 laws, decree laws and legislative decrees that the
+The index of SPIJ has 1,569 laws, decree laws and legislative decrees that the
 archive lacks. Of these, 858 only create or change a district or a province. The
-other 811 are the backlog. `python -m leyes indice --estado ausente` prints
+other 711 are the backlog. `python -m leyes indice --estado ausente` prints
 them.
 
 1. Archive the laws whose capture reads without a mistake, the longest first.

@@ -1,0 +1,35 @@
+{
+  "titulo": "Decreto Legislativo que crea la Secretaría de Seguridad y Defensa Nacional - SEDENA",
+  "estado": "verificado",
+  "desde": "2025-09-14",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-decreto-legislativo-1684"
+    ]
+  },
+  "articulos": 11,
+  "capturas": [
+    {
+      "id": "H1386146",
+      "inicio": "CAPÍTULO I",
+      "ocurrencia": 1,
+      "fin": "POR TANTO:"
+    }
+  ],
+  "comienzos": [
+    {
+      "desde": "2024-10-03",
+      "unidades": [
+        "complementarias-finales-segunda",
+        "complementarias-finales-tercera",
+        "complementarias-transitorias-primera",
+        "complementarias-transitorias-segunda",
+        "complementarias-transitorias-cuarta",
+        "complementarias-transitorias-quinta"
+      ],
+      "clausula": "con excepción de la Tercera Disposición Complementaria Final y de la Primera, Segunda, Cuarta y Quinta Disposiciones Complementarias Transitorias, que entran en vigencia al día siguiente de la publicación del presente Decreto Legislativo en el diario oficial El Peruano.",
+      "fuente": "https://busquedas.elperuano.pe/api/archivo/file/Esao7t7_q1MAWNPK8vVgFO/*/NL20241002.pdf",
+      "criterio": "El Decreto Supremo 116-2025-PCM, que aprueba los lineamientos, se publicó el 13 de septiembre de 2025. La disposición segunda fija la vigencia y rige desde el mismo día que la tercera."
+    }
+  ]
+}

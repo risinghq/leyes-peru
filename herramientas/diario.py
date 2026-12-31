@@ -27,6 +27,8 @@ DATOS = re.compile(r'streamController\.enqueue\("((?:[^"\\]|\\.)*)"\)')
 XHTML = "{http://www.w3.org/1999/xhtml}"
 CONTROL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]")
 FIN_DE_CABECERA = 100
+ALTO_DE_CABECERA = 15
+FIN_DE_PORTADA = 300
 ENTRE_BLOQUES = 40
 MARGEN_DE_BLOQUE = 14
 PAGINA_IMPRESA = re.compile(r"\b(\d{5,6})$")
@@ -41,6 +43,8 @@ CLASES = {
     "decreto-supremo": "DECRETO SUPREMO",
     "resolucion-sbs": r"RESOLUCI[ÓO]N S\.?\s?B\.?\s?S\.?",
 }
+GRADO = "ºª°oÇ”’*"
+"""Las formas en que sale la «°» de «N°». Las ediciones de 1998 traen una lectura óptica que la confunde con comillas."""
 FE_DE_ERRATAS = "fe-de-erratas-"
 RENGLONES_DE_UN_TITULO = 12
 AVISO = re.compile(r"(?:^|\s)(\d{4,7}\s?-\s?\d{1,3})\W{0,2}$")
@@ -54,6 +58,9 @@ FECHA_DE_CABECERA = re.compile(r"^Lima, (?:lunes|martes|miércoles|jueves|vierne
 FECHA_SIN_TITULO = re.compile(
     r"^(?:\d{5,6} )?(?:lunes|martes|miércoles|jueves|viernes|sábado|domingo) \d{1,2} de \w+ de \d{4}(?: \d{5,6})?$", re.IGNORECASE
 )
+LIMA_Y_DIA = r"Lima, ?(?:lunes|martes|miércoles|jueves|viernes|sábado|domingo) \d{1,2} de \w+\.? de \d{4}"
+ROTULO = re.compile(rf"P[áa][gs]\. ?\d{{6}}|{LIMA_Y_DIA}", re.IGNORECASE)
+FECHA_DE_PORTADA = re.compile(rf"^{LIMA_Y_DIA} AÑO [XVI]+", re.IGNORECASE)
 FIRMA = re.compile(r"^[A-ZÁÉÍÓÚÑÜ][A-ZÁÉÍÓÚÑÜ.\s-]{8,}$")
 RENGLONES_DE_FIRMAS = 6
 
@@ -153,11 +160,22 @@ def renglones(palabras):
 
 
 def fin_de_cabecera(palabras):
-    """La altura donde acaba la cabecera. Hacia 2013 el título «NORMAS LEGALES» es un dibujo y solo queda la fecha."""
+    """La altura donde acaba la cabecera.
+
+    Hacia 2013 el título «NORMAS LEGALES» es un dibujo y solo queda la fecha. En 1998 y 1999 las hojas tienen varios
+    tamaños: la cabecera es el primer renglón, a cualquier altura, y en la portada acaba en la fecha.
+    """
     altas = [palabra for palabra in palabras if palabra[1] < FIN_DE_CABECERA]
     titulos = [altura(palabra) for palabra in altas if palabra[4] == "LEGALES"]
     fechas = [arriba for arriba, renglon in renglones_con_altura(altas) if FECHA_SIN_TITULO.match(renglon)]
-    return max(titulos + fechas, default=0) + 2
+
+    borde = min((palabra[1] for palabra in palabras), default=0) + ALTO_DE_CABECERA
+    primeros = renglones_con_altura([palabra for palabra in palabras if palabra[1] < borde])
+    rotulos = [arriba for arriba, renglon in primeros if ROTULO.search(renglon)]
+
+    emblema = renglones_con_altura([palabra for palabra in palabras if palabra[1] < FIN_DE_PORTADA])
+    portadas = [arriba for arriba, renglon in emblema if FECHA_DE_PORTADA.match(renglon)]
+    return max(titulos + fechas + rotulos + portadas, default=0) + 2
 
 
 def canal(ancho, palabras):
@@ -227,7 +245,7 @@ def encabezado(acto):
     cifras = acto.removeprefix(f"{clase}-")
     if cifras.isdigit() and len(cifras) > 3:
         cifras = rf"{cifras[:-3]}\.?{cifras[-3:]}"
-    return re.compile(rf"^\W*{CLASES[clase]}\s*(?:N\s?[ºª°oÇ.]{{0,3}})?\s*{cifras}(?:/[A-Z]+)?\W*$", re.IGNORECASE)
+    return re.compile(rf"^\W*{CLASES[clase]}\s*(?:N\s?[{GRADO}.]{{0,3}})?\s*{cifras}(?:/[A-Z]+)?\W*$", re.IGNORECASE)
 
 
 def comienzos(acto, lineas):
@@ -245,11 +263,19 @@ def comienzos(acto, lineas):
             yield min(lugar, anuncio[0])
 
 
-def finales(lineas, desde):
-    """Los renglones siguientes con el número de un aviso, que cierra lo que el diario imprime de cada acto."""
+def finales(lineas, desde, firmado=True):
+    """Los renglones siguientes con el número de un aviso, que cierra lo que el diario imprime de cada acto.
+
+    Una fe de erratas no lleva firma, y el número de su aviso antiguo se reconoce sin ella.
+    """
     con_guion = [lugar for lugar, linea in enumerate(lineas) if AVISO.search(linea)]
-    sin_guion = [lugar for lugar, linea in enumerate(lineas) if AVISO_ANTIGUO.match(linea) and sigue_a_una_firma(lineas, lugar)]
-    return [lugar for lugar in max(con_guion, sin_guion, key=len) if lugar > desde]
+    numeros = [lugar for lugar, linea in enumerate(lineas) if AVISO_ANTIGUO.match(linea)]
+    sin_guion = [lugar for lugar in numeros if sigue_a_una_firma(lineas, lugar)]
+    if len(sin_guion) > len(con_guion):
+        cierres = sin_guion if firmado else numeros
+    else:
+        cierres = con_guion
+    return [lugar for lugar in cierres if lugar > desde]
 
 
 def sigue_a_una_firma(lineas, lugar):
@@ -266,7 +292,7 @@ def recortes(acto, edicion):
     ]
     lineas = [linea for _, linea in numeradas]
     for desde in comienzos(acto, lineas):
-        for hasta in finales(lineas, desde)[:AVISOS_POR_PROBAR]:
+        for hasta in finales(lineas, desde, firmado=not acto.startswith(FE_DE_ERRATAS))[:AVISOS_POR_PROBAR]:
             ultima = AVISO.sub("", lineas[hasta]).strip()
             propias = [*lineas[desde:hasta], *([ultima] if ultima and not AVISO_ANTIGUO.match(ultima) else [])]
             yield "\n".join(propias) + "\n", (numeradas[desde][0], numeradas[hasta][0])
