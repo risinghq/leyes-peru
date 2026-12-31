@@ -307,11 +307,17 @@ compared with the subject index of SPIJ, which
 Of the absent entries, 858 appear only under territorial demarcation, and most
 of them create a district or a province. The other 854 are the backlog that the
 list of El Peruano does not show. The index does not say which ones were
-repealed, so the page of each was read, except 16 that did not load:
+repealed, so the page of each was read, except 16 that show no text:
 [`catalogo/indice-descartes.csv`](../catalogo/indice-descartes.csv) keeps those
 that are, with the act that repealed them. A law repealed with exceptions is
 there too, with a note. The Código de Comercio is in the index without a number,
 so these counts leave it out.
+
+SPIJ shows Leyes 28126 and 28175 only to its subscribers. For the other 14 it
+links an image: Leyes 4428, 6278, 10395, 12633, 13770, 14084, 14104, 15641,
+16447, 16699, 16700 and 26171, and D. L. 10959 and 17105. Congress keeps an open
+copy of the 16, under `leyes.congreso.gob.pe/Documentos/Leyes/`. Its file name
+has five digits, such as `04428.pdf`.
 
 `python -m leyes indice --estado ausente` prints the absent laws with their
 subjects.

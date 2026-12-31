@@ -41,7 +41,8 @@ them.
 1. Archive the laws whose capture reads without a mistake, the longest first.
    Leave out a budget or a credit law that has expired.
 2. Archive those that need a decision while they are read.
-3. Capture again the 16 pages of SPIJ that did not load.
+3. Archive from Congress the 16 laws that SPIJ shows without text.
+   [The notes](laws.md) list them. Start with Ley 28175, on public employment.
 4. Find the right document of the five laws that SPIJ links to another one.
 5. Decide the six held out: Leyes 24710, 28864 and 32106, and D. Leg. 931, 1565
    and 1677.
