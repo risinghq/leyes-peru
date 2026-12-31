@@ -4,7 +4,7 @@ import re
 from datetime import date
 from functools import cache
 
-from leyes import carpeta, compilacion, formulas, fuentes, spij
+from leyes import carpeta, compilacion, cotejo, formulas, fuentes, spij
 from leyes.corpus import ROOT, exigir_https, registros
 from leyes.columnas import en_filas
 from leyes.impreso import Corrido, tramos_sin_cubrir
@@ -146,13 +146,14 @@ def revisar_decision(clave, decision):
         exigir_https(fuente)
 
 
-def decididas_por_regla(distintos):
+def decididas_por_regla(clave, distintos):
     """La decisión de cada fórmula de promulgación, por su lugar entre las diferencias."""
     decision = {"clase": AJENO, "detalle": formulas.DETALLE}
+    titulo = " ".join(cotejo.palabras(compilacion.instrumento(clave)["titulo"]))
     return {
         lugar: decision
         for lugar, (unidad, tramo) in enumerate(distintos)
-        if unidad == SOLO_EN_LA_REFERENCIA and formulas.es_formula(tramo)
+        if unidad == SOLO_EN_LA_REFERENCIA and formulas.es_formula(tramo, titulo)
     }
 
 
@@ -165,7 +166,7 @@ def decidir(clave, distintos, decisiones):
     Decidir a mano lo que ya decide la regla es un error:
     `podar-decisiones.py` retira esa decisión.
     """
-    halladas = decididas_por_regla(distintos)
+    halladas = decididas_por_regla(clave, distintos)
     for decision in decisiones:
         revisar_decision(clave, decision)
         lugares = [

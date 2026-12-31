@@ -25,7 +25,7 @@ def hace_falta(decision, pendientes):
 def pendientes(clave):
     """Las diferencias que esperan una decisión registrada."""
     distintos = contraste.diferencias(clave)
-    por_regla = contraste.decididas_por_regla(distintos)
+    por_regla = contraste.decididas_por_regla(clave, distintos)
     return [diferencia for lugar, diferencia in enumerate(distintos) if lugar not in por_regla]
 
 

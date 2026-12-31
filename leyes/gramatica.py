@@ -108,6 +108,12 @@ NUMERAL_COMPLETO = re.compile(r"quedando redactado el numeral", re.IGNORECASE)
 EPIGRAFE_Y_PARRAFO = re.compile(r"^Ep[íi]grafe y (?:encabezado|primer p[áa]rrafo)\b", re.IGNORECASE)
 NUMERAL_CON_CITA = re.compile(r'^\d+\.\s+["“«]\s*Art[íi]culo\b', re.IGNORECASE)
 
+ANTES_DEL_TITULO = re.compile(r"^(?:\(\d+\)|[\s.\-–])+")
+"""La llamada a una nota o la puntuación repetida entre el número del artículo y su título."""
+
+ROTULO_DE_SECCION = re.compile(r"(?i:(?:\(Texto según .*?\)\s*)?(?:(?:(?:sub-?)?cap[íi]tulo|t[íi]tulo|secci[óo]n)\b|\d+º\s))|[^a-záéíóúñü\d]+$")
+"""La línea que nombra una sección de la ley: lo dice, la numera o la escribe en mayúsculas y sin cifras."""
+
 ACLARACION_EN_NORMA = re.compile(r"\s*\(\*\)\s*NOTA (?:SPIJ|DE EDITOR)")
 """SPIJ pega a veces la palabra que sigue («NOTA SPIJpor»). La coma que sigue a la marca es de la norma. En una
 anotación es de la marca."""

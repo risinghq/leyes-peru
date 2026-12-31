@@ -339,7 +339,7 @@ def componer(clave, registro, textos=None):
         registro.get("secciones", ()), carpeta.lista(clave, "resoluciones"), edicion=registro.get("edicion", False), actos=actos_para(clave),
         incorporaciones=dict(incorporaciones(registro, lineas)), comienzos=comienzos(registro),
         repetidos=registro.get("numeros_repetidos", ()), cuadros=registro.get("cuadros", ()), citados=registro.get("citados", ()),
-        sin_punto_final=registro.get("sin_punto_final", ()), anexos=anexos(registro, textos),
+        sin_punto_final=registro.get("sin_punto_final", ()), rotulos=registro.get("rotulos", ()), anexos=anexos(registro, textos),
     )
     norma = lector.leer(lineas)
     fechar_parrafos(norma, registro)

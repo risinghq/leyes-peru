@@ -130,7 +130,7 @@ class Norma:
 
 
 class Lector:
-    def __init__(self, base, acto_base, vigencias, secciones=(), resoluciones=(), *, actos, edicion=False, incorporaciones=None, comienzos=None, repetidos=(), cuadros=(), citados=(), sin_punto_final=(), anexos=None):
+    def __init__(self, base, acto_base, vigencias, secciones=(), resoluciones=(), *, actos, edicion=False, incorporaciones=None, comienzos=None, repetidos=(), cuadros=(), citados=(), sin_punto_final=(), rotulos=(), anexos=None):
         self.base = base
         self.comienzos = comienzos or {}
         self.acto_base = acto_base
@@ -146,6 +146,7 @@ class Lector:
         self.repetidos = frozenset(repetidos)
         self.cuadros = frozenset(cuadros)
         self.sin_punto_final = frozenset(sin_punto_final)
+        self.rotulos = frozenset(rotulos)
         self.citados = frozenset(citados)
         self.anexos = anexos or {}
 
@@ -168,6 +169,7 @@ class Lector:
         self.seccion = None
         self.seccion_singular = False
         self.previa = None
+        self.sumilla_tomada = None
         self.listando = False
         self.reabierta = False
 
@@ -271,13 +273,14 @@ class Lector:
             self.agregar(numero, texto)
 
     def tomar_sumilla(self):
+        self.sumilla_tomada = None
         if self.previa is None:
             return ""
         texto = g.sin_aclaraciones(self.previa[1])
         if self.falta_el_nombre_del_nivel() or self.falta_el_texto_del_articulo() or not g.es_rotulo(texto):
             self.volcar_previa()
             return ""
-        self.previa = None
+        self.sumilla_tomada, self.previa = self.previa, None
         return texto
 
     def falta_el_nombre_del_nivel(self):
@@ -542,13 +545,22 @@ class Lector:
                 self.agregar(numero, resto)
             return
 
-        sumilla = g.separar_comillas(sin_marcas)[0].removesuffix("-").rstrip(" .")
+        sumilla = g.ANTES_DEL_TITULO.sub("", g.separar_comillas(sin_marcas)[0]).removesuffix("-").rstrip(" .")
         if self.actual.sumilla:
+            self.revisar_sumilla_tomada()
             desde, acto = self.origen()
             cita = self.citas[-1].numero if self.citas else 0
             self.actual.parrafos.append(Parrafo(sumilla, desde, acto, cita=cita, es_sumilla=True, linea=numero))
         else:
             self.actual.sumilla = sumilla
+
+    def revisar_sumilla_tomada(self):
+        """El artículo trae su título en su propia línea: la línea anterior nombra una sección o es texto del artículo previo."""
+        if self.sumilla_tomada is None:
+            return
+        numero, texto = self.sumilla_tomada
+        if numero not in self.rotulos and not g.ROTULO_DE_SECCION.match(texto):
+            self.pendiente(numero, "línea sin punto final antes de un artículo que ya trae su título", texto)
 
     def abrir(self, clave, clase, linea, encabezado, sumilla="", cita=None, acto=None):
         self.cerrar_unidad(linea)

@@ -712,6 +712,24 @@ class CodigosTest(unittest.TestCase):
         self.assertIn(texto, consulta("ver", "56", *norma).stdout)
         self.assertNotIn(texto, consulta("ver", "57", *norma).stdout)
 
+    def test_la_ultima_celda_de_un_cuadro_no_se_pierde_ante_un_articulo_con_titulo(self):
+        for norma, unidad, celda in (
+            ("pe-ley-carrera-personal-policia-nacional-dleg-1149", "84", "55 años"),
+            ("pe-reglamento-gestion-forestal-ds-018-2015-minagri", "4", "ZF: Zonificación Forestal"),
+        ):
+            with self.subTest(norma=norma):
+                self.assertIn(celda, consulta("ver", unidad, "--norma", norma).stdout)
+
+    def test_el_nombre_de_una_seccion_no_entra_en_el_articulo_anterior(self):
+        articulo = consulta("ver", "121", "--norma", "pe-codigo-penal-militar-policial-dleg-1094").stdout
+
+        self.assertNotIn("Omisión de deberes del mando", articulo)
+
+    def test_la_llamada_a_una_nota_no_entra_en_el_titulo(self):
+        articulo = consulta("ver", "171", "--norma", "pe-codigo-tributario-dl-816").stdout
+
+        self.assertIn("*PRINCIPIOS DE LA POTESTAD SANCIONADORA*", articulo)
+
     def test_un_inciso_con_letra_y_numero_sigue_despues_de_las_concordancias(self):
         articulo = consulta("ver", "31", "--norma", "pe-reglamento-recursos-hidricos-ds-001-2010-ag").stdout
 

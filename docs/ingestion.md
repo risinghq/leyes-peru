@@ -613,6 +613,12 @@ Some captures need one more key in `ficha.json`:
 - `sin_punto_final`: the publication leaves out the period at the end of a
   paragraph, so the reader takes it for the title of the next article. The key
   lists each such line, which stays as text.
+- `rotulos`: an article prints its own title, and the line above it has no final
+  period. The reader stops, because that line may be the last cell of a table or
+  a paragraph of the article before. When it is text, declare it in
+  `sin_punto_final`. When it names a section, or SPIJ added it, declare it here
+  and it stays out of the articles. The reader already knows a line that says
+  "Capítulo", "Título" or "Sección", or that is all in capitals.
 - `ocurrencia_fin`: in an entry of `capturas`, the closing line in `fin` appears
   more than once, and the number says which one ends the law.
 - `anexos`: in an entry of `capturas`, the annexes printed after the closing
