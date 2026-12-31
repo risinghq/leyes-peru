@@ -4,6 +4,11 @@
   "inventario": "23",
   "desde": "2013-05-08",
   "articulos": 40,
+  "disposiciones_omitidas": {
+    "complementarias-finales": [
+      11
+    ]
+  },
   "comienzos": [
     {
       "desde": "2011-07-04",

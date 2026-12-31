@@ -937,10 +937,15 @@ class Lector:
         if resolucion["accion"] == "sin-efecto":
             self.pendiente(numero, resolucion["motivo"], texto, SIN_EFECTO)
             return
-        if resolucion["accion"] not in {"cerrar", "suprimir", "sustituir"}:
+        if resolucion["accion"] not in {"cerrar", "suprimir", "sustituir", "interpretar"}:
             raise ValueError(f"acción inválida para una mención: {resolucion['unidad']}")
 
         fallo = self.acto_registrado(resolucion["acto"]) if "acto" in resolucion else acto
+        if resolucion["accion"] == "interpretar":
+            leido = self.parrafo_vigente(resolucion, resolucion["parrafo"])
+            self.actual.interpretaciones.append(Interpretacion(leido, fallo.desde, texto))
+            return
+
         self.cambios.append(Cambio(self.actual.id, numero, INCONSTITUCIONAL, fallo, texto))
         if resolucion["accion"] == "suprimir":
             self.suprimir(resolucion, fallo)

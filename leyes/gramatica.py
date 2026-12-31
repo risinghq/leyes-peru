@@ -74,7 +74,7 @@ REUBICACION_EN_DESTINO = re.compile(
     re.IGNORECASE,
 )
 INCONSTITUCIONAL = re.compile(r"((?:Ley|Decreto Legislativo)\s*N?\s*[°º]?\s*\d+)\s+fue\s+DECLARAD[OA]\s+INCONSTITUCIONAL")
-FALLO_EN_UNA_MENCION = re.compile(r"\binconstitucional", re.IGNORECASE)
+FALLO_EN_UNA_MENCION = re.compile(r"\binconstitucional|\bfundadas?\b", re.IGNORECASE)
 FALLO_QUE_REDACTA = re.compile(
     r"\bINCONSTITUCIONAL.*\b(?:subsistiendo|queda(?:ndo)? subsistente)\b.*\b(?:de la siguiente forma|con la siguiente redacci[óo]n):$",
     re.IGNORECASE | re.DOTALL,
@@ -197,11 +197,11 @@ SECCION_DE_DISPOSICIONES = re.compile(
 )
 UNIDAD_DE_DISPOSICION = r"(?:PRIMERA|SEGUNDA|TERCERA|CUARTA|QUINTA|SEXTA|S[EÉ]P?TIMA|OCTAVA|NOVENA)"
 ORDINAL_DE_DISPOSICION = (
-    rf"(?:{UNIDAD_DE_DISPOSICION}|D[EÉ]CIMO?A?|UND[EÉ]CIM[OA]|DUOD[EÉ]CIM[OA]|"
-    rf"(?:VI|TRI|CUADRA|QUINCUA|SEXA|SEPTUA)G[EÉ]SIM[OA]|[ÚU]NICA)(?:(?:\s*-\s*|\s*){UNIDAD_DE_DISPOSICION})?"
+    rf"(?:CENT[EÉ]SIM[OA](?!\w)|(?:CENT[EÉ]SIM[OA]\s+)?(?:{UNIDAD_DE_DISPOSICION}|D[EÉ]CIMO?A?|UND[EÉ]CIM[OA]|DUOD[EÉ]CIM[OA]|"
+    rf"(?:VI|TRI|CUADRA|QUINCUA|SEXA|SEPTUA|OCT[OA]|NONA)G[EÉ]SIM[OA]|[ÚU]NICA)(?:(?:\s*-\s*|\s*){UNIDAD_DE_DISPOSICION})?)"
     r"(?:\s*-\s*(?-i:[A-H])(?=\s*[.:–-]))?"
 )
-DISPOSICION = re.compile(rf"^\s*[\"“]?\s*({ORDINAL_DE_DISPOSICION})\s*(?:\.\s*-|[.:]|-|–)\s*", re.IGNORECASE)
+DISPOSICION = re.compile(rf"^\s*[\"“«]?\s*({ORDINAL_DE_DISPOSICION})\s*(?:\.\s*-|[.:]|-|–)\s*", re.IGNORECASE)
 DISPOSICION_TITULADA = re.compile(
     rf"^\s*[\"“]?\s*({ORDINAL_DE_DISPOSICION})\s+DISPOSICI[ÓO]N\s+"
     r"((?:COMPLEMENTARIA\s+(?:Y\s+)?)?(?:TRANSITORIA|FINAL|DEROGATORIA|MODIFICATORIA)|COMPLEMENTARIA)\s*(?:$|\.\s*-\s*|:\s*)",
@@ -248,8 +248,22 @@ def compactar(texto):
 
 
 def identificador(texto):
-    plano = texto.translate(SIN_TILDE).lower().replace("ñ", "n")
+    """El Peruano imprime «OCTAGÉSIMA» en algunas leyes: es la misma disposición que «OCTOGÉSIMA»."""
+    plano = texto.translate(SIN_TILDE).lower().replace("ñ", "n").replace("octagesim", "octogesim")
     return re.sub(r"[^a-z0-9]+", "-", plano).strip("-")
+
+
+VALOR_DE_ORDINAL = {
+    "unic": 1, "primer": 1, "segund": 2, "tercer": 3, "cuart": 4, "quint": 5, "sext": 6, "setim": 7, "septim": 7, "octav": 8, "noven": 9,
+    "decim": 10, "undecim": 11, "duodecim": 12, "vigesim": 20, "trigesim": 30, "cuadragesim": 40, "quincuagesim": 50, "sexagesim": 60,
+    "septuagesim": 70, "octogesim": 80, "nonagesim": 90, "centesim": 100,
+}
+RAIZ_DE_ORDINAL = re.compile("|".join(sorted(VALOR_DE_ORDINAL, key=len, reverse=True)))
+
+
+def numero_de_ordinal(identidad):
+    """«decimo-quinta» y «decimoquinta» valen 15. Da 0 si la identidad no lleva un ordinal."""
+    return sum(VALOR_DE_ORDINAL[raiz] for raiz in RAIZ_DE_ORDINAL.findall(identidad))
 
 
 RENGLON_DE_LISTA = re.compile(r"\s{15}")

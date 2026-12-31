@@ -265,12 +265,27 @@ class IngestaTest(ConDirectorio):
         casos = (
             ("20", "pe-codigo-civil-dl-295", "orden de prelación entre los apellidos", "2021-10-13", "2021-10-14"),
             ("1", "pe-ley-cas-dl-1057", "régimen “especial” de contratación laboral", "2010-09-20", "2010-09-21"),
+            ("6", "pe-ley-presupuesto-2013-ley-29951", "beneficios de toda índole", "2017-07-27", "2017-07-28"),
         )
         for articulo, norma, interpretacion, antes, desde in casos:
             for dia, avisa in ((antes, False), (desde, True)):
                 with self.subTest(norma=norma, dia=dia):
                     resultado = consulta("ver", articulo, "--fecha", dia, "--norma", norma)
                     self.assertEqual(interpretacion in resultado.stderr, avisa)
+
+    def test_las_disposiciones_pasan_de_la_septuagesima_novena(self):
+        casos = (
+            ("octogesima", "2012-12-05"),
+            ("nonagesima-sexta", "2013-01-01"),
+            ("centesima", "2013-01-01"),
+            ("centesima-trigesima", "2013-01-01"),
+        )
+        for ordinal, dia in casos:
+            with self.subTest(ordinal=ordinal):
+                resultado = consulta(
+                    "ver", f"complementarias-finales-{ordinal}", "--fecha", dia, "--norma", "pe-ley-presupuesto-2013-ley-29951",
+                )
+                self.assertEqual(resultado.returncode, 0, resultado.stderr)
 
     def test_una_disposicion_complementaria_transitoria_rige_desde_que_se_incorpora(self):
         quinta = ("ver", "complementarias-transitorias-quinta", "--norma", "pe-reglamento-cas-ds-075-2008-pcm", "--fecha")

@@ -80,6 +80,20 @@ class RegistroTest(ConCopia):
         self.assertEqual(declarado.returncode, 0, declarado.stderr)
         self.assertIn(f"artículos ausentes de {clave}: ['2']", sin_declarar.stderr)
 
+    def test_una_disposicion_que_la_ley_omite_se_declara(self):
+        clave = "pe-ley-proteccion-datos-personales-ley-29733"
+        archivo = f"catalogo/normas/{clave}/ficha.json"
+        ficha = self.leer(archivo)
+        revisar = f"from leyes import normas; normas.revisar_codigo('{clave}')"
+
+        declarada = ejecutar(self.copia, "-c", revisar)
+        ficha.pop("disposiciones_omitidas")
+        self.escribir(archivo, ficha)
+        sin_declarar = ejecutar(self.copia, "-c", revisar)
+
+        self.assertEqual(declarada.returncode, 0, declarada.stderr)
+        self.assertIn("fuera de orden, quizá citada de otra ley: complementarias-finales-duodecima", sin_declarar.stderr)
+
     def test_el_diario_que_sirve_el_spij_no_vale_como_publicacion(self):
         diario = "https://spij.minjus.gob.pe/Normas/textos/250606T.pdf"
         archivo = min((self.copia / "fuentes/elperuano").glob("*.json")).relative_to(self.copia)

@@ -1,6 +1,7 @@
+import re
 from collections import Counter
 
-from leyes import calendario, compilacion, contraste, spij, suspensiones, ultractividad
+from leyes import calendario, compilacion, contraste, gramatica, spij, suspensiones, ultractividad
 from leyes.compilacion import CONSTITUCION
 
 ESTADOS_DE_REVISION = (spij.POR_REVISAR, spij.SIN_FECHA, spij.POR_REGLAMENTAR, spij.SIN_EFECTO)
@@ -118,10 +119,40 @@ def revisar_numeracion(clave, articulos):
         raise ValueError(f"artículos de {clave} mayores que su cuenta, quizá citados de otra ley: {ajenos[:5]}")
 
 
+def ordinal_de_disposicion(unidad):
+    return gramatica.numero_de_ordinal(unidad.id.removeprefix(unidad.seccion or ""))
+
+
+def comparte_numero(unidad):
+    """«Primera-A» y una disposición de número repetido siguen a otra del mismo número."""
+    return unidad.id.endswith("-repetido") or re.search(r"-[a-h]$", unidad.id) is not None
+
+
+def siguiente_ordinal(numero, omitidos):
+    siguiente = numero + 1
+    while siguiente in omitidos:
+        siguiente += 1
+    return siguiente
+
+
+def revisar_disposiciones(clave, disposiciones):
+    """En cada sección los ordinales suben de uno en uno. Un salto esconde una disposición, o la que lo da es de la ley que esta cita."""
+    omitidas = compilacion.instrumento(clave).get("disposiciones_omitidas", {})
+    previos = {}
+
+    for unidad in filter(ordinal_de_disposicion, disposiciones):
+        numero, previo = ordinal_de_disposicion(unidad), previos.get(unidad.seccion, 0)
+        repite = numero == previo and comparte_numero(unidad)
+        if not repite and numero != siguiente_ordinal(previo, omitidas.get(unidad.seccion, ())):
+            raise ValueError(f"disposición de {clave} fuera de orden, quizá citada de otra ley: {unidad.id} ({unidad.linea})")
+        previos[unidad.seccion] = numero
+
+
 def revisar_codigo(clave):
     registro = compilacion.instrumento(clave)
     articulos = [unidad for unidad in compilacion.lectura(clave).unidades if unidad.clase == "articulo"]
     revisar_numeracion(clave, articulos)
+    revisar_disposiciones(clave, [unidad for unidad in compilacion.lectura(clave).unidades if unidad.clase == "disposicion"])
     if vacias := [unidad.id for unidad in compilacion.lectura(clave).unidades if sin_texto(unidad)]:
         raise ValueError(f"unidades de {clave} con título y sin texto, por un párrafo sin punto final: {vacias[:5]}")
     if registro["estado"] == "verificado" and compilacion.lectura(clave).por_revisar:

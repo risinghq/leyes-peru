@@ -96,6 +96,7 @@ in the state `por revisar` needs a decision. These are the outcomes:
   | `cerrar`          | Ends the paragraph that starts with the words in `parrafo`                                 |
   | `sustituir`       | Ends the paragraphs that start with the words in `parrafos` and puts the quoted text there |
   | `suprimir`        | Removes the words in `expresiones` from `parrafo`, when a ruling struck only those words   |
+  | `interpretar`     | Keeps the text of `parrafo` and warns how a ruling orders it to be read                    |
   | `sin-fecha`       | Leaves the change out of the dated text, because no source gives its date                  |
   | `por-reglamentar` | Leaves the change out until the act that starts it is published                            |
   | `sin-efecto`      | Leaves the change out, because it never altered a dated text                               |
@@ -115,11 +116,11 @@ in the state `por revisar` needs a decision. These are the outcomes:
   each. They apply in the order of the capture.
 
   An annotation that only mentions a ruling accepts `cerrar`, `suprimir`,
-  `sustituir` and `sin-efecto`. There, `cerrar` takes a list in `parrafos`, and
-  `sustituir` puts the text after the annotation in place of the article. An
-  annotation that repeals a whole chapter or title accepts `sin-efecto` and
-  `por-reglamentar`, and `cerrar` when the act repeals the heading and keeps the
-  articles.
+  `sustituir`, `interpretar` and `sin-efecto`. There, `cerrar` takes a list in
+  `parrafos`, and `sustituir` puts the text after the annotation in place of the
+  article. An annotation that repeals a whole chapter or title accepts
+  `sin-efecto` and `por-reglamentar`, and `cerrar` when the act repeals the
+  heading and keeps the articles.
 
 - **The date is known but SPIJ does not print it.** Add `vigencia` to the act.
   If only some articles start on that day, list them in `vigencia.unidades`. The
@@ -638,6 +639,11 @@ Some captures need one more key in `ficha.json`:
   lacks those articles. The key lists numbers and ranges such as `64..115`.
   `check` rejects any other gap. A gap may hide an article whose heading is
   misspelled, so look for it in the article before.
+- `disposiciones_omitidas`: the publication skips these dispositions. The key
+  gives the numbers of each section, as in `{"complementarias-finales": [11]}`.
+  `check` rejects any other gap or step back in the ordinals of a section. The
+  disposition that breaks the order is quoted from another law and belongs in
+  `citados`, or the heading of the missing one is misspelled.
 - `sin_punto_final`: the publication leaves out the period at the end of a
   paragraph, so the reader takes it for the title of the next article. The key
   lists each such line, which stays as text. `check` rejects an article or a

@@ -1,0 +1,49 @@
+{
+  "titulo": "Ley 30230. Establece medidas tributarias, simplificación de procedimientos y permisos para la promoción y dinamización de la inversión en el país",
+  "norma": "pe-ley-general-aduanas-dleg-1053",
+  "publicacion": "2014-07-12",
+  "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1109885-2",
+  "clase": "modificación",
+  "vigencia": {
+    "desde": "2014-07-13",
+    "no_antes": "2014-07-13",
+    "clausula": "La ley no fija un día general: rige desde el siguiente al de su publicación.",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1109885-2",
+    "aparte": [
+      {
+        "norma": "pe-ley-general-aduanas-dleg-1053",
+        "unidades": [
+          "25",
+          "151"
+        ],
+        "desde": "2014-08-22",
+        "no_antes": "2014-07-13",
+        "clausula": "La modificación dispuesta en el Capítulo VI del Título I de la presente Ley entrará en vigencia a partir del día siguiente de publicada la norma que reglamente lo señalado en el literal a) del artículo 25 de la Ley General de Aduanas, aprobada por Decreto Legislativo 1053.",
+        "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1109885-2",
+        "criterio": "El Decreto Supremo 244-2014-EF reglamentó ese literal y salió el 21 de agosto de 2014. La SUNAT también anota el 22 de agosto como primer día de vigencia: https://www.sunat.gob.pe/legislacion/procedim/normasadua/gja-03/ctrlCambios/cc-gja-03-30230_25-12.07.2014.htm"
+      },
+      {
+        "norma": "pe-codigo-tributario-dl-816",
+        "unidades": [
+          "159"
+        ],
+        "desde": "2015-01-01",
+        "no_antes": "2014-07-13",
+        "clausula": "Las modificaciones referidas al artículo 159 del Texto Único Ordenado del Código Tributario aprobado por el Decreto Supremo 133-2013-EF, realizadas por la presente Ley entrarán en vigencia a partir del 1 de enero del 2015.",
+        "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1109885-2"
+      },
+      {
+        "norma": "pe-ley-percepciones-igv-ley-29173",
+        "unidades": [
+          "12",
+          "13",
+          "15"
+        ],
+        "desde": "2014-08-01",
+        "no_antes": "2014-07-13",
+        "clausula": "Las modificaciones a la Ley 29173, que aprueba el Régimen de Percepciones del Impuesto General a las Ventas, realizadas por el Capítulo IV de la presente Ley entrarán en vigencia el primer día calendario del mes siguiente al de su publicación en el diario oficial El Peruano.",
+        "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/1109885-2"
+      }
+    ]
+  }
+}
