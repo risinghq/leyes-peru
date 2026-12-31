@@ -641,9 +641,10 @@ After the closing formula, look for annexes that `fin` cut off or that the
 reader joined to the last disposition. Archive an annex when it is text. Leave
 out blank forms and tables that the capture broke, and say so in `aviso`.
 
-The unit of an "Artículo único" is `unico`. A law whose only article is that one
-has `articulos: 0`. When a later act prints that text as article 1 to add more
-articles, `unico` ends on that day and `1` starts.
+The unit of an "Artículo adicional" is `adicional`, and `articulos` leaves it
+out. The unit of an "Artículo único" is `unico`. A law whose only article is
+that one has `articulos: 0`. When a later act prints that text as article 1 to
+add more articles, `unico` ends on that day and `1` starts.
 
 ## Amendments announced without their text
 

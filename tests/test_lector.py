@@ -31,5 +31,25 @@ class TextoSinUnidadTest(unittest.TestCase):
         )
 
 
+class RotuloDeArticuloTest(unittest.TestCase):
+    def test_la_raya_de_los_impresos_antiguos_separa_el_rotulo_del_texto(self):
+        norma = leer("ARTICULO 1º—Créase el registro de ferias.", "Artículo 2o.—El Ministerio lo reglamenta.")
+
+        self.assertEqual(
+            [(unidad.id, unidad.parrafos[0].texto) for unidad in norma.unidades],
+            [("1", "Créase el registro de ferias."), ("2", "El Ministerio lo reglamenta.")],
+        )
+
+    def test_el_articulo_adicional_es_una_unidad_propia(self):
+        norma = leer("Artículo 1.- Créase el registro de ferias.", "Artículo Adicional.- El registro es público.")
+
+        self.assertEqual([unidad.id for unidad in norma.unidades], ["1", "adicional"])
+
+    def test_el_articulo_unico_admite_dos_puntos(self):
+        norma = leer("ARTICULO UNICO:—Créase el registro de ferias.")
+
+        self.assertEqual([unidad.id for unidad in norma.unidades], ["unico"])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -300,7 +300,7 @@ the state of each one, and `--estado ausente` prints those the archive lacks.
 Of the absent entries, 858 appear only under territorial demarcation, and most
 of them create a district or a province. The others are the backlog, which
 [the plan](plan.md) counts. The index does not say which ones were repealed, so
-the page of each was read, except 14 that show no text:
+the page of each was read:
 [`catalogo/indice-descartes.csv`](../catalogo/indice-descartes.csv) keeps those
 that are, with the act that repealed them. A law repealed with exceptions is
 there too, with a note. The Código de Comercio is in the index without a number,
@@ -312,10 +312,18 @@ to another document. For these the comparison with the publication only proves
 that the reader kept every word, since both sides are the same text. The scan
 that Congress keeps was the second reading of the first two.
 
-SPIJ links an image for 14 more: Leyes 4428, 6278, 10395, 12633, 13770, 14084,
-14104, 15641, 16447, 16699, 16700 and 26171, and D. L. 10959 and 17105. Congress
-keeps an open copy of them, under `leyes.congreso.gob.pe/Documentos/Leyes/`. Its
-file name has five digits, such as `04428.pdf`.
+It took 12 more from the scans of Congress, because SPIJ shows only an image of
+them: Leyes 4428, 10395, 12633, 13770, 14084, 14104, 15641, 16447, 16699, 16700
+and 26171, and D. L. 10959. The scans are under
+`leyes.congreso.gob.pe/Documentos/Leyes/`, with five digits in the name, such as
+`04428.pdf`. Each text was typed from the page image and compared word by word
+with an OCR reading. Misprints stay as printed. The heading of the SPIJ page
+gives the day of publication and the repeal, even when the text is an image. No
+day was found for Ley 4428, so its start is counted from its promulgation. Ley
+6278 and D. L. 17105 also show only an image, and they are repealed.
+
+Leyes 29477, 29563, 29629 and 29744 took 13,950 norms out of the legal order. No
+archived law and no entry of the backlog is in their lists.
 
 Ley 24710, on extradition, stays in the archive with a notice. Book Seven of the
 Código Procesal Penal rules the same matter since February 1, 2006, but D. Leg.
