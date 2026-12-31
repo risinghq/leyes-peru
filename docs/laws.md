@@ -836,6 +836,16 @@ Each `ficha.json` has the day, and `comienzos` has the parts that start apart.
 - **D. Leg. 1341.** It starts 15 days after the change to the procurement
   regulation, D. S. 056-2017-EF, was published on March 19, 2017. Its changes to
   D. Leg. 1252 therefore start on April 3, 2017.
+- **Ley 29022, telecommunications infrastructure.** It was made for four years,
+  so it lapsed on November 15, 2011, a day after its fourth anniversary. Ley
+  29868 restored it on May 30, 2012. Its `aviso` says that the current term ends
+  in May 2032.
+- **Ley 27131, article 5.** It expired on August 31, 1999, the day the article
+  names.
+- **Corrections of 1998.** The booklet shows that SPIJ miscopied Leyes 26983,
+  26997, 27005 and 27040. In article 13 of Ley 26983 the word is "supresión",
+  not "suspensión". Article 13.2 of Ley 27005 denies both "compensación" and
+  "devolución".
 - **Ley 28579, Fondo MIVIVIENDA.** Its `aviso` says when the fund became a
   company. That date comes from the fund's annual report, not from the gazette.
 

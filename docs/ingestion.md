@@ -464,6 +464,10 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
    delays one paragraph and not the whole article, add `parrafo` with the first
    words of that paragraph. A part may also start before the rest of the law.
 
+   Read the final provisions for an end date too. The comparison with the
+   printing cannot show that a law or an article has expired. Add the period to
+   `suspensiones.json` with `vencimiento`.
+
 3. If El Peruano has a compilation, extract the pages of the law from the PDF
    with `herramientas/extraer-codigos.py`, into a file with the key of the law
    as its name. Use `--sin-pie` when its pages have no footer. Then run

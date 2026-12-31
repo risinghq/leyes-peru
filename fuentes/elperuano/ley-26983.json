@@ -5,6 +5,6 @@
   "oficial": true,
   "publicacion": "1998-10-25",
   "captura": "2026-12-31",
-  "metodo": "Capa de texto del PDF de la edición, páginas 1 a 2, leída por columnas y recortada a la norma.",
-  "sha256": "71c5ab05e2389bd84ebfc022e740599fc4ae3b4cc7e9086086763caea85741b7"
+  "metodo": "Capa de texto del PDF de la edición, páginas 1 a 2, leída por columnas y recortada a la norma. Las palabras que el lector deformó se restituyeron por comparación con el texto del SPIJ, y los pasajes dudosos se leyeron en la imagen.",
+  "sha256": "6708312863758e70462ef92c1594fe74e2ae9a68cb02021c182564fd445b5434"
 }
