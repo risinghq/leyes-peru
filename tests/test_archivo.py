@@ -1638,6 +1638,28 @@ class RotulosTest(unittest.TestCase):
         self.assertEqual(norma.returncode, 0, norma.stderr)
         self.assertIn("La presente Ley Orgánica norma lo relativo al aprovechamiento de los recursos geotérmicos", norma.stdout)
 
+    def test_un_capitulo_con_ordinal_en_letras_no_titula_el_articulo_que_sigue(self):
+        articulo = consulta("ver", "1", "--norma", "pe-ley-generacion-electrica-ley-28832")
+        capitulo = consulta("ver", "capitulo-segundo", "--norma", "pe-ley-generacion-electrica-ley-28832")
+
+        self.assertIn("\n*Definiciones*\n", articulo.stdout)
+        self.assertNotIn("Disposiciones Generales", articulo.stdout)
+        self.assertIn("Contratos, Licitaciones e incentivos", capitulo.stdout)
+
+    def test_las_disposiciones_sin_ordinal_forman_una_unidad(self):
+        finales = consulta("ver", "finales", "--norma", "pe-ley-reeleccion-presidencial-ley-26430")
+
+        self.assertEqual(finales.returncode, 0, finales.stderr)
+        self.assertIn("# Disposiciones finales\n", finales.stdout)
+        self.assertIn("\n1. Los recursos personales y materiales", finales.stdout)
+        self.assertIn("\n6. Ningún candidato", finales.stdout)
+
+    def test_el_rotulo_de_una_disposicion_modificatoria_abre_su_unidad(self):
+        primera = consulta("ver", "complementarias-modificatorias-primera", "--norma", "pe-ley-ministerio-ambiente-dleg-1013")
+
+        self.assertEqual(primera.returncode, 0, primera.stderr)
+        self.assertIn("Modifícase el artículo 2, párrafo segundo, del Decreto Ley Nº 26154", primera.stdout)
+
     def test_el_nombre_del_subcapitulo_no_es_la_sumilla_del_articulo_que_sigue(self):
         articulo = consulta("ver", "14", "--norma", "pe-ley-estibadores-transportistas-manuales-ley-29088")
 

@@ -1,0 +1,35 @@
+[
+  {
+    "unidad": "1",
+    "empieza": "Si un propietario estimare que no ha incurrid",
+    "clase": "errata de la publicación",
+    "detalle": "La publicación imprime «resuelto». La referencia lo corrige.",
+    "fuentes": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/20554.pdf"
+    ]
+  },
+  {
+    "unidad": "2",
+    "empieza": "Si fuera denegado el recurso, la Dirección Ge",
+    "clase": "errata de la publicación",
+    "detalle": "La publicación imprime «este el Juez». La referencia lo corrige.",
+    "fuentes": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/20554.pdf"
+    ]
+  },
+  {
+    "unidad": "2",
+    "empieza": "La Dirección General de Reforma Agraria y Ase",
+    "clase": "errata de la publicación",
+    "detalle": "La publicación imprime «caules, la». La referencia lo corrige.",
+    "fuentes": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/20554.pdf"
+    ]
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "precisan la composicion y el funcionamiento del tribunal agrario decreto",
+    "clase": "extracción",
+    "detalle": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

@@ -2,6 +2,13 @@
   "titulo": "Código Penal Militar Policial",
   "estado": "verificado",
   "desde": "2010-09-02",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-decreto-legislativo-1094",
+      "tc-exp-00022-2011",
+      "elperuano-ley-32735"
+    ]
+  },
   "articulos": 514,
   "comienzos": [
     {
@@ -28,13 +35,6 @@
       "fin": "POR TANTO:"
     }
   ],
-  "contraste": {
-    "publicaciones": [
-      "elperuano-decreto-legislativo-1094",
-      "tc-exp-00022-2011",
-      "elperuano-ley-32735"
-    ]
-  },
   "sin_punto_final": [
     "H682700:7025"
   ]

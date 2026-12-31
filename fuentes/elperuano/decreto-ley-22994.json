@@ -1,0 +1,10 @@
+{
+  "titulo": "Decreto Ley 22994",
+  "editor": "Diario Oficial El Peruano, publicado por el Congreso de la República",
+  "url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/22994.pdf",
+  "oficial": true,
+  "publicacion": "1980-04-24",
+  "captura": "2026-12-31",
+  "metodo": "Lectura óptica de la imagen del PDF, en cuatro pasadas. Donde difieren vale la que coincide con la edición del SPIJ; una palabra deformada que no existe se lee como la que trae esa edición en su lugar. Los demás pasajes dudosos se leyeron en la imagen.",
+  "sha256": "d6974948117de721a0479a7764a80306f93d032fdf98e9d7e7d8e2b2249df56f"
+}

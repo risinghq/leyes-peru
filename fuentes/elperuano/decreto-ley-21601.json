@@ -1,0 +1,10 @@
+{
+  "titulo": "Decreto Ley 21601",
+  "editor": "Diario Oficial El Peruano, publicado por el Congreso de la República",
+  "url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/21601.pdf",
+  "oficial": true,
+  "publicacion": "1976-09-01",
+  "captura": "2026-12-31",
+  "metodo": "Lectura óptica de la imagen del PDF, en cuatro pasadas. Donde difieren vale la que coincide con la edición del SPIJ; una palabra deformada que no existe se lee como la que trae esa edición en su lugar. Los demás pasajes dudosos se leyeron en la imagen.",
+  "sha256": "f87ee5d002a6eb423de1a49114f66d269e3eed487009edbab3f13c0668abe290"
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "unidad": "referencia",
+    "empieza": "fijan el monto minimo de las pensiones de invalidez jubilacion",
+    "clase": "extracción",
+    "detalle": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "habiendo sido reconsiderado por el congreso el proyecto de ley",
+    "clase": "extracción",
+    "detalle": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

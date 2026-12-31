@@ -406,7 +406,8 @@ def titulo(unidad):
         return {"PREAMBULO": "Preámbulo", "DECLARACION": "Declaración"}.get(unidad.encabezado, unidad.encabezado)
     seccion = unidad.seccion.replace("-", " ")
     rotulo = "Disposiciones" if seccion.partition(" ")[0].endswith("s") else "Disposición"
-    return f"{rotulo} {seccion}. {unidad.encabezado.strip(' .-').capitalize()}"
+    ordinal = unidad.encabezado.strip(" .-").capitalize()
+    return f"{rotulo} {seccion}. {ordinal}" if ordinal else f"{rotulo} {seccion}"
 
 
 def evidencia(norma, unidad, version):

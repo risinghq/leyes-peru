@@ -630,6 +630,9 @@ Some captures need one more key in `ficha.json`:
 - `glosario`: in an entry of `capturas`, an article is a glossary printed in two
   columns. The key gives the first line of the article in `inicio`, the line
   that follows it in `fin` and the column of the definitions in `sangria`.
+- Text under a heading such as "Disposiciones Finales" with no ordinal forms one
+  unit, named after the heading. Text that no unit takes is a pending item,
+  "texto fuera de toda unidad", and the command `revision` lists it.
 - The same capture may appear in several entries of `capturas`, in the order in
   which the parts are read. Use it when the capture prints the text of a
   replaced section away from its place.

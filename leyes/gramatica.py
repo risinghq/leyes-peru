@@ -153,7 +153,8 @@ ARTICULO = re.compile(
     re.IGNORECASE,
 )
 NIVEL_SUELTO = re.compile(
-    r"^\s*[\"“]?\s*(T[íi]tulo|Cap[íi]tulo|Secci[óo]n|Sub[\s-]*[Cc]ap[íi]tulo)\s+([IVXL]+(?:\s*-\s*[A-Z])?|\d{1,2}|(?<=T[íi]tulo\s)Preliminar)"
+    r"^\s*[\"“]?\s*(T[íi]tulo|Cap[íi]tulo|Secci[óo]n|Sub[\s-]*[Cc]ap[íi]tulo)\s+([IVXL]+(?:\s*-\s*[A-Z])?|\d{1,2}|(?<=T[íi]tulo\s)Preliminar|"
+    r"(?:Primer|Segund|Tercer|Cuart|Quint|Sext|S[ée]ptim|Octav|Noven|D[ée]cim|[ÚU]nic)[oa](?=\s*$))"
     r"(?:(?=\s*$)|\s*\.\s*-\s*(?=\S))(.*)$"
 )
 INICIO_DE_VIGENCIA = r"(?:\bentr(?:a|ó|ará|an|aron|arán)\s+en\s+vig(?:encia|or)|\brigen?|\bvigentes?)(?:(?!\bhasta\b)[^,.;(]){0,40}?"
@@ -203,12 +204,13 @@ ORDINAL_DE_DISPOSICION = (
 DISPOSICION = re.compile(rf"^\s*[\"“]?\s*({ORDINAL_DE_DISPOSICION})\s*(?:\.\s*-|[.:]|-|–)\s*", re.IGNORECASE)
 DISPOSICION_TITULADA = re.compile(
     rf"^\s*[\"“]?\s*({ORDINAL_DE_DISPOSICION})\s+DISPOSICI[ÓO]N\s+"
-    r"((?:COMPLEMENTARIA\s+(?:Y\s+)?)?(?:TRANSITORIA|FINAL|DEROGATORIA)|COMPLEMENTARIA)\s*(?:$|\.\s*-\s*|:\s*)",
+    r"((?:COMPLEMENTARIA\s+(?:Y\s+)?)?(?:TRANSITORIA|FINAL|DEROGATORIA|MODIFICATORIA)|COMPLEMENTARIA)\s*(?:$|\.\s*-\s*|:\s*)",
     re.IGNORECASE,
 )
 """«Quinta Disposición Transitoria»: la clase va en cada rótulo y no solo en un título común."""
 PLURAL_DE_DISPOSICION = {
     "transitoria": "transitorias", "final": "finales", "complementaria": "complementarias", "derogatoria": "derogatorias",
+    "modificatoria": "modificatorias",
 }
 ETIQUETA = re.compile(
     r"^\s*[\"“”']?\s*((?:\d+(?:-[A-ZÑ](?:-\d{1,2})?|\.[A-Za-zÑñ](?=\.\d))?|[a-zñ])(?:\.\d+)+(?:-[A-ZÑ])?)(?:\s*\)\s*|\.\s*-?\s*|\s+)(?=\S)"

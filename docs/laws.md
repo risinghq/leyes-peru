@@ -293,21 +293,14 @@ the count, which leaves 156 laws. The archive holds the 156.
 
 The list does not contain every law in force. On December 29, 2026 it was
 compared with the subject index of SPIJ, which
-[`catalogo/indice-spij.csv`](../catalogo/indice-spij.csv) keeps:
-
-| Laws, decree laws and legislative decrees in the index | Entries |
-| ------------------------------------------------------ | ------- |
-| Total                                                  | 2,181   |
-| With text in the archive                               | 384     |
-| Only as an act that amends an archived text            | 32      |
-| Repealed, so not archived                              | 48      |
-| Linked by SPIJ to another document                     | 5       |
-| Absent                                                 | 1,712   |
+[`catalogo/indice-spij.csv`](../catalogo/indice-spij.csv) keeps. The index has
+2,181 laws, decree laws and legislative decrees. `python -m leyes indice` prints
+the state of each one, and `--estado ausente` prints those the archive lacks.
 
 Of the absent entries, 858 appear only under territorial demarcation, and most
-of them create a district or a province. The other 854 are the backlog that the
-list of El Peruano does not show. The index does not say which ones were
-repealed, so the page of each was read, except 16 that show no text:
+of them create a district or a province. The others are the backlog, which
+[the plan](plan.md) counts. The index does not say which ones were repealed, so
+the page of each was read, except 16 that show no text:
 [`catalogo/indice-descartes.csv`](../catalogo/indice-descartes.csv) keeps those
 that are, with the act that repealed them. A law repealed with exceptions is
 there too, with a note. The Código de Comercio is in the index without a number,
@@ -318,9 +311,6 @@ links an image: Leyes 4428, 6278, 10395, 12633, 13770, 14084, 14104, 15641,
 16447, 16699, 16700 and 26171, and D. L. 10959 and 17105. Congress keeps an open
 copy of the 16, under `leyes.congreso.gob.pe/Documentos/Leyes/`. Its file name
 has five digits, such as `04428.pdf`.
-
-`python -m leyes indice --estado ausente` prints the absent laws with their
-subjects.
 
 ## Seven more codes
 

@@ -19,6 +19,14 @@ class FormulasTest(unittest.TestCase):
             with self.subTest(tramo=tramo):
                 self.assertTrue(es_formula(tramo))
 
+    def test_reconoce_las_firmas_de_un_gabinete_militar(self):
+        ministros = "General de Brigada EP. JAVIER TANTALEAN VANINI, Ministro de Pesquería. " * 14
+        cierre = f"Dado en la Casa de Gobierno, en Lima, a dieciséis días del mes de noviembre. {ministros} Por tanto: Mando se publique y cumpla."
+
+        self.assertTrue(es_formula(cierre))
+        self.assertTrue(es_formula(f"EL PRESIDENTE DE LA REPÚBLICA POR CUANTO: El Gobierno Revolucionario ha dado el Decreto Ley siguiente: {TITULO}"))
+        self.assertFalse(es_formula(f"{cierre} Artículo 9.- Los ovinos se entregan en Lima."))
+
     def test_no_da_por_formula_el_texto_de_la_ley(self):
         for tramo in (f"{CIERRE} ANEXO Lista de bienes", "Los ovinos se entregan en Lima", "Por cuanto el Congreso ha dado la ley siguiente"):
             with self.subTest(tramo=tramo):

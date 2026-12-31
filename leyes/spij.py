@@ -333,7 +333,7 @@ class Lector:
             return True
 
         titulada = g.DISPOSICION_TITULADA.match(sin_marcas)
-        if titulada and not self.modifica_otras_normas():
+        if titulada and not self.es_rotulo_de_otra_norma(titulada[2]):
             self.leer_disposicion_titulada(numero, texto, titulada)
             return True
 
@@ -393,9 +393,9 @@ class Lector:
             self.volcar_previa()
             self.empezar_seccion(disposiciones)
 
-    def modifica_otras_normas(self):
-        """Las disposiciones modificatorias transcriben rótulos que son de otra norma."""
-        return "modificatorias" in (self.seccion or "")
+    def es_rotulo_de_otra_norma(self, clase):
+        """Las disposiciones modificatorias transcriben rótulos ajenos, salvo los que dicen «Disposición Modificatoria»."""
+        return "modificatorias" in (self.seccion or "") and "modificatoria" not in clase.lower()
 
     def leer_disposicion_titulada(self, numero, texto, titulada):
         ordinal = g.identificador(titulada[1])
@@ -413,6 +413,10 @@ class Lector:
         clave = self.seccion
         self.seccion = clave.removesuffix("-unica")
         self.abrir(clave, "disposicion", numero, "Única")
+
+    def abrir_disposiciones_sin_ordinal(self, numero):
+        """Bajo «DISPOSICIONES FINALES», los párrafos sueltos o con numerales arábigos forman una sola unidad."""
+        self.abrir(self.seccion, "disposicion", numero, "")
 
     def sustituir_bloque(self, nivel):
         espera, self.espera = self.espera, None
@@ -742,9 +746,13 @@ class Lector:
         return comienzo, self.acto_base
 
     def agregar(self, numero, crudo, inicio=0):
-        if self.actual is None and self.seccion and self.seccion_singular:
-            self.abrir_disposicion_unica(numero)
+        if self.actual is None and self.seccion:
+            if self.seccion_singular:
+                self.abrir_disposicion_unica(numero)
+            else:
+                self.abrir_disposiciones_sin_ordinal(numero)
         if self.actual is None:
+            self.pendiente(numero, "texto fuera de toda unidad", crudo)
             return
         texto, marcas = g.separar_marcas(self.separar_rectificacion(numero, crudo))
         cuerpo, abre, cierra = g.separar_comillas(g.LLAMADA_INTERCALADA.sub("", texto))

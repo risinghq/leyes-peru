@@ -1,0 +1,26 @@
+[
+  {
+    "unidad": "1",
+    "empieza": "En las zonas declaradas en estado de excepció",
+    "clase": "errata de la publicación",
+    "detalle": "La publicación imprime «la Zonas». La referencia lo corrige.",
+    "fuentes": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00748.pdf"
+    ]
+  },
+  {
+    "unidad": "4",
+    "empieza": "Los Magistrados y Funcionarios del Ministerio",
+    "clase": "errata de la publicación",
+    "detalle": "La publicación imprime «informado». La referencia lo corrige.",
+    "fuentes": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25103.pdf"
+    ]
+  },
+  {
+    "unidad": "referencia",
+    "empieza": "establece reduccion exencion o remision de la pena a la",
+    "clase": "extracción",
+    "detalle": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

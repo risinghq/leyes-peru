@@ -1,0 +1,10 @@
+{
+  "titulo": "Decreto Ley 25525",
+  "editor": "Diario Oficial El Peruano, publicado por el Congreso de la República",
+  "url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25525.pdf",
+  "oficial": true,
+  "publicacion": "1992-06-05",
+  "captura": "2026-12-31",
+  "metodo": "Lectura óptica de la imagen del PDF, en cuatro pasadas. Donde difieren vale la que coincide con la edición del SPIJ; una palabra deformada que no existe se lee como la que trae esa edición en su lugar. Los demás pasajes dudosos se leyeron en la imagen.",
+  "sha256": "32058b6d47fa4a664fd82c11f261ed9771f74cc045e84566634f86234f11c700"
+}
