@@ -54,6 +54,32 @@ class RegistroTest(ConCopia):
         self.assertIn(f"unidades de {clave} con título y sin texto", resultado.stderr)
         self.assertIn("finales-tercera", resultado.stderr)
 
+    def test_un_articulo_citado_sin_declarar_se_rechaza(self):
+        clave = "pe-ley-apellidos-del-hijo-ley-28720"
+        archivo = f"catalogo/normas/{clave}/ficha.json"
+        ficha = self.leer(archivo)
+        ficha.pop("citados")
+        self.escribir(archivo, ficha)
+
+        resultado = ejecutar(self.copia, "-c", f"from leyes import normas; normas.revisar_codigo('{clave}')")
+
+        self.assertIn(f"artículos de {clave} mayores que su cuenta", resultado.stderr)
+        self.assertIn("['20', '21']", resultado.stderr)
+
+    def test_un_numero_que_la_ley_omite_se_declara(self):
+        clave = "pe-decreto-compensaciones-competitividad-dleg-1077"
+        archivo = f"catalogo/normas/{clave}/ficha.json"
+        ficha = self.leer(archivo)
+        revisar = f"from leyes import normas; normas.revisar_codigo('{clave}')"
+
+        declarado = ejecutar(self.copia, "-c", revisar)
+        ficha.pop("articulos_omitidos")
+        self.escribir(archivo, ficha)
+        sin_declarar = ejecutar(self.copia, "-c", revisar)
+
+        self.assertEqual(declarado.returncode, 0, declarado.stderr)
+        self.assertIn(f"artículos ausentes de {clave}: ['2']", sin_declarar.stderr)
+
     def test_el_diario_que_sirve_el_spij_no_vale_como_publicacion(self):
         diario = "https://spij.minjus.gob.pe/Normas/textos/250606T.pdf"
         archivo = min((self.copia / "fuentes/elperuano").glob("*.json")).relative_to(self.copia)

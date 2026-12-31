@@ -1,6 +1,6 @@
 {
   "titulo": "Decreto Legislativo que aprueba la nueva estructura de ingresos aplicable al personal militar de las Fuerzas Armadas y policial de la Policía Nacional del Perú",
-  "estado": "verificado",
+  "estado": "en revisión",
   "desde": "2012-12-10",
   "contraste": {
     "publicaciones": [
@@ -20,7 +20,7 @@
       "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/876205-1"
     }
   ],
-  "articulos": 20,
+  "articulos": 22,
   "capturas": [
     {
       "id": "H1068884",
@@ -32,6 +32,10 @@
   "cuadros": [
     "H1068884:314",
     "H1068884:636",
-    "H1068884:1030"
+    "H1068884:1030",
+    "H1068884:1223"
+  ],
+  "sin_punto_final": [
+    "H1068884:1221"
   ]
 }

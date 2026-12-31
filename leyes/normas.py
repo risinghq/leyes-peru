@@ -98,12 +98,30 @@ def sin_texto(unidad):
     return unidad.clase in ("articulo", "disposicion") and not unidad.parrafos and not unidad.incorporacion_pendiente
 
 
+def nacio_con(unidad, clave):
+    return bool(unidad.parrafos) and unidad.parrafos[0].acto == clave
+
+
+def revisar_numeracion(clave, articulos):
+    """La ley tiene los artículos del 1 a su cuenta, salvo los omitidos. Uno mayor es de la ley que ella cita."""
+    registro = compilacion.instrumento(clave)
+    numeros = [str(numero) for numero in range(1, registro["articulos"] + 1)]
+    omitidos = set(compilacion.desplegar(registro.get("articulos_omitidos", ())))
+    leidos = {unidad.id for unidad in articulos}
+
+    if ausentes := [numero for numero in numeros if numero not in leidos | omitidos]:
+        raise ValueError(f"artículos ausentes de {clave}: {ausentes[:5]}")
+    if hallados := sorted(omitidos & leidos):
+        raise ValueError(f"artículos de {clave} declarados como omitidos y leídos: {hallados[:5]}")
+    propios = [unidad.id for unidad in articulos if unidad.id.isdigit() and nacio_con(unidad, clave)]
+    if ajenos := [numero for numero in propios if numero not in numeros]:
+        raise ValueError(f"artículos de {clave} mayores que su cuenta, quizá citados de otra ley: {ajenos[:5]}")
+
+
 def revisar_codigo(clave):
     registro = compilacion.instrumento(clave)
-    articulos = {unidad.id for unidad in compilacion.lectura(clave).unidades if unidad.clase == "articulo"}
-    ausentes = [str(numero) for numero in range(1, registro["articulos"] + 1) if str(numero) not in articulos]
-    if ausentes:
-        raise ValueError(f"artículos ausentes de {clave}: {ausentes[:5]}")
+    articulos = [unidad for unidad in compilacion.lectura(clave).unidades if unidad.clase == "articulo"]
+    revisar_numeracion(clave, articulos)
     if vacias := [unidad.id for unidad in compilacion.lectura(clave).unidades if sin_texto(unidad)]:
         raise ValueError(f"unidades de {clave} con título y sin texto, por un párrafo sin punto final: {vacias[:5]}")
     if registro["estado"] == "verificado" and compilacion.lectura(clave).por_revisar:
@@ -112,6 +130,6 @@ def revisar_codigo(clave):
         raise ValueError(f"{clave} figura como verificado y no tiene un texto de referencia")
     if registro["estado"] == "verificado" and contraste.por_decidir(clave):
         raise ValueError(f"{clave} figura como verificado y conserva diferencias por decidir")
-    calendario.revisar(clave, articulos)
+    calendario.revisar(clave, {unidad.id for unidad in articulos})
     ultractividad.revisar(clave, lambda identificador: spij.versiones(unidad(clave, identificador)))
     suspensiones.revisar(clave, compilacion.lectura(clave).unidades)

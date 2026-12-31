@@ -8,6 +8,10 @@
     ]
   },
   "articulos": 2,
+  "citados": [
+    "H922202:34",
+    "H922202:71"
+  ],
   "capturas": [
     {
       "id": "H922202",
@@ -20,8 +24,7 @@
     {
       "desde": "2006-10-25",
       "unidades": [
-        "1",
-        "21"
+        "1"
       ],
       "clausula": "La modificación del artículo 1 de la presente Ley entrará en vigencia a los noventa (90) días posteriores a su publicación",
       "fuente": "https://busquedas.elperuano.pe/api/archivo/file/1uY-jk2T4wqA12_tu62NkU/*/NL20060727.pdf",

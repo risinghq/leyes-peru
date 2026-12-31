@@ -11,7 +11,10 @@
       "elperuano-fe-de-erratas-decreto-legislativo-1077"
     ]
   },
-  "articulos": 1,
+  "articulos": 7,
+  "articulos_omitidos": [
+    "2"
+  ],
   "capturas": [
     {
       "id": "H967719",

@@ -2,7 +2,13 @@
   "titulo": "Código de Comercio",
   "estado": "en revisión",
   "desde": "1902-07-01",
-  "articulos": 63,
+  "articulos": 966,
+  "articulos_omitidos": [
+    "64..115",
+    "119",
+    "434..556",
+    "883..952"
+  ],
   "titulos_en_su_linea": {
     "solo": []
   },

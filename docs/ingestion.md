@@ -628,7 +628,13 @@ Some captures need one more key in `ficha.json`:
 - `citados`: the article quotes an article, a title or a disposition of another
   law, and the quoted heading has the same form as the headings of this law. The
   key lists the line of each quoted heading, which stays as text of the article
-  that quotes it.
+  that quotes it. `articulos` is the number of the last article of the law
+  itself. `check` rejects a higher number in the first text of the law, because
+  it is a quoted article or `articulos` is wrong.
+- `articulos_omitidos`: the publication skips these numbers, or the capture
+  lacks those articles. The key lists numbers and ranges such as `64..115`.
+  `check` rejects any other gap. A gap may hide an article whose heading is
+  misspelled, so look for it in the article before.
 - `sin_punto_final`: the publication leaves out the period at the end of a
   paragraph, so the reader takes it for the title of the next article. The key
   lists each such line, which stays as text. `check` rejects an article or a

@@ -30,11 +30,8 @@ The index of SPIJ has 883 laws, decree laws and legislative decrees that the
 archive lacks. Of these, 858 only create or change a district or a province. The
 other 25 are the backlog. `python -m leyes indice --estado ausente` prints them.
 Every law of the backlog goes in, even one that only amends others or whose term
-has passed. Leave out only what was repealed.
-
-1. Some amending laws show an article they only quote as an article of their
-   own. Declare those lines in `citados`, and make `check` reject the next one.
-2. Archive the backlog. Each law needs a decision while it is read.
+has passed. Leave out only what was repealed. Each one needs a decision while it
+is read.
 
 ## Waiting for a publication
 
