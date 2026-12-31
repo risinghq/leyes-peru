@@ -1,10 +1,10 @@
 {
   "titulo": "Decreto de Urgencia 007-2008",
   "editor": "Diario Oficial El Peruano",
-  "url": "https://spij.minjus.gob.pe/Normas/textos/310108T.pdf",
+  "url": "https://busquedas.elperuano.pe/api/archivo/file/Eln77JbB4-F9mdz1iaJ1-B/*/NL20080131.pdf",
   "oficial": true,
   "publicacion": "2008-01-31",
   "captura": "2026-12-31",
-  "metodo": "Capa de texto del PDF, recortada a la norma.",
-  "sha256": "56b77b9d3e630464cc88005f380b99e4dd9b44ee2db9ea4c128ef8605bf51d03"
+  "metodo": "Capa de texto del PDF de la edición, páginas 4 a 5, leída por columnas y recortada a la norma.",
+  "sha256": "ac55375572af7013029658d5530bf58f30bbb0a14c548f34f8025389acdf6e03"
 }

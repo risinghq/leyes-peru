@@ -1,0 +1,85 @@
+import sys
+import unittest
+
+from leyes.corpus import ROOT
+
+sys.path.insert(0, str(ROOT / "herramientas"))
+import diario
+
+EDICION_ANTIGUA = """DECRETO DE URGENCIA
+N° 041-2002
+Artículo 1.- Objeto
+Créase el Programa.
+Artículo 2.- Recursos
+Se financia según el Informe Nº 0002-94
+con cargo a la partida
+498981
+Lima, jueves 8 de agosto de 2002
+que se indica.
+ALEJANDRO TOLEDO MANRIQUE
+Presidente de la República
+15210
+ORDENANZA Nº 7
+LUIS CASTAÑEDA LOSSIO
+Alcalde de Lima
+15211
+"""
+EDICION = """LEY Nº 27.762
+Artículo Único.- Precisa la ley
+\fLa presente Ley rige desde mañana. 15211-1
+FE DE ERRATAS
+DECRETO LEGISLATIVO Nº 1132
+DICE: siete
+DEBE DECIR: ocho
+876543-2
+"""
+
+
+class RecorteTest(unittest.TestCase):
+    def recorte(self, acto, edicion=EDICION):
+        return next(diario.recortes(acto, edicion))
+
+    def test_un_aviso_antiguo_termina_en_el_numero_que_sigue_a_la_firma(self):
+        texto, hojas = self.recorte("decreto-de-urgencia-041-2002", EDICION_ANTIGUA)
+
+        self.assertTrue(texto.startswith("DECRETO DE URGENCIA\nN° 041-2002\n"))
+        self.assertIn("498981\nque se indica.\n", texto)
+        self.assertTrue(texto.endswith("Presidente de la República\n"))
+        self.assertEqual(hojas, (1, 1))
+
+    def test_una_ley_que_pasa_de_pagina_conserva_su_ultimo_renglon_sin_el_numero_del_aviso(self):
+        texto, hojas = self.recorte("ley-27762")
+
+        self.assertTrue(texto.endswith("Precisa la ley\nLa presente Ley rige desde mañana.\n"))
+        self.assertEqual(hojas, (1, 2))
+
+    def test_una_fe_de_erratas_no_se_confunde_con_el_acto_que_corrige(self):
+        texto, _ = self.recorte("fe-de-erratas-decreto-legislativo-1132")
+
+        self.assertTrue(texto.startswith("FE DE ERRATAS\n"))
+        self.assertTrue(texto.endswith("DEBE DECIR: ocho\n"))
+        self.assertEqual(list(diario.recortes("ley-1132", EDICION)), [])
+
+
+class PaginaTest(unittest.TestCase):
+    def test_una_cabecera_sin_titulo_no_entra_en_el_texto(self):
+        palabras = [
+            (89, 89, 94, 97, "El"), (95, 89, 130, 97, "Peruano"), (481, 95, 510, 103, "498981"),
+            *((90 + 22 * lugar, 98, 108 + 22 * lugar, 106, trozo) for lugar, trozo in enumerate("Miércoles 10 de julio de 2013".split())),
+            (81, 112, 140, 120, "vinculados"), (323, 112, 380, 120, "mecanismos"),
+        ]  # fmt: skip
+
+        self.assertEqual(diario.leer_pagina(595, palabras), ["vinculados", "mecanismos"])
+
+    def test_un_titulo_a_todo_lo_ancho_separa_dos_tramos_de_columnas(self):
+        def palabra(izquierda, arriba, texto, largo=60):
+            return izquierda, arriba, izquierda + largo, arriba + 10, texto
+
+        palabras = [
+            palabra(50, 100, "uno"), palabra(350, 100, "tres"),
+            palabra(50, 112, "dos"), palabra(350, 112, "cuatro"),
+            palabra(200, 300, "TÍTULO", 200),
+            palabra(50, 500, "cinco"), palabra(350, 500, "seis"),
+        ]  # fmt: skip
+
+        self.assertEqual(diario.leer_pagina(600, palabras), ["uno", "dos", "tres", "cuatro", "TÍTULO", "cinco", "seis"])

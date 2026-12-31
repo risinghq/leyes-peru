@@ -1,10 +1,10 @@
 {
   "titulo": "Ley 29131",
   "editor": "Diario Oficial El Peruano",
-  "url": "https://spij.minjus.gob.pe/Normas/textos/091107T.pdf",
+  "url": "https://busquedas.elperuano.pe/api/archivo/file/0FOLuBmO4xmB2tUTMqsy8y/*/NL20071109.pdf",
   "oficial": true,
   "publicacion": "2007-11-09",
   "captura": "2026-12-31",
-  "metodo": "Capa de texto del PDF, recortada a la norma.",
-  "sha256": "61bb4225932077c9547efabff92abda1b11cbd4a13690fb0c6c8bb8b7d80b17b"
+  "metodo": "Capa de texto del PDF de la edición, páginas 4 a 20, leída por columnas y recortada a la norma. Se quitaron tres comunicados intercalados y los Anexos I, II y III, que la norma no archiva.",
+  "sha256": "07f245db16f9759595f85b29836ee43c99b9efc9a3e5aa82e679f2eb295e97a4"
 }

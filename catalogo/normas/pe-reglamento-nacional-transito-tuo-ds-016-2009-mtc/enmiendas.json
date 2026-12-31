@@ -463,15 +463,15 @@
     "tramos": [
       {
         "lineas": [
-          5,
-          5
+          86,
+          86
         ],
         "sumilla": true
       },
       {
         "lineas": [
-          6,
-          9
+          87,
+          90
         ]
       }
     ]
@@ -517,8 +517,8 @@
     "tramos": [
       {
         "lineas": [
-          41,
-          41
+          45,
+          45
         ],
         "desde": "4. Reducción de puntos"
       }

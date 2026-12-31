@@ -826,4 +826,6 @@ and 861, on the securities market, 45 days after. They are fixed.
 
 On December 29 the comparison went on with 191 other acts, taken from the daily
 gazettes of SPIJ. It read 169 and found no difference. The text of the other 22
-was not found.
+was not found. Those gazettes are SPIJ's own transcription. On December 31 the
+clauses that the archive quotes from them were found again in the editions of El
+Peruano or in the page of the act that its ministry keeps.

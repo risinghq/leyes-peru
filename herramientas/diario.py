@@ -1,0 +1,272 @@
+"""El Diario Oficial El Peruano: las ediciones de un día y el texto de cada acto.
+
+Su propio buscador guarda el cuadernillo entero de casi todos los días desde 1998, con capa de texto.
+El Congreso guarda el mismo cuadernillo, y sirve para los días que faltan en el buscador.
+"""
+
+import json
+import re
+import subprocess
+import time
+import xml.etree.ElementTree as ET
+from http.client import HTTPException
+from statistics import median
+from urllib.error import HTTPError
+from urllib.request import Request, urlopen
+
+BUSCADOR = "https://busquedas.elperuano.pe"
+CONGRESO = "https://www.leyes.congreso.gob.pe/Documentos"
+CARPETAS_DEL_CONGRESO = ("2016_2021/Boletin_de_Normas_Legales", "2021_2026/Boletin_de_Normas_Legales")
+EDICIONES = ("NL", "EX", "SE")
+"""Normas legales, edición extraordinaria y separata. El buscador también guarda avisos judiciales y boletines."""
+INTENTOS = 5
+PAUSA = 2
+"""Segundos que se suman a la espera antes de cada nuevo intento."""
+DATOS = re.compile(r'streamController\.enqueue\("((?:[^"\\]|\\.)*)"\)')
+
+XHTML = "{http://www.w3.org/1999/xhtml}"
+CONTROL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]")
+FIN_DE_CABECERA = 100
+ENTRE_BLOQUES = 40
+MARGEN_DE_BLOQUE = 14
+PAGINA_IMPRESA = re.compile(r"\b(\d{5,6})$")
+ALCANCE_DEL_INDICE = 500
+ENTRADAS_DE_UN_INDICE = 3
+
+CLASES = {
+    "ley": "LEY",
+    "decreto-ley": "DECRETO LEY",
+    "decreto-legislativo": "DECRETO LEGISLATIVO",
+    "decreto-de-urgencia": "DECRETO DE URGENCIA",
+    "decreto-supremo": "DECRETO SUPREMO",
+    "resolucion-sbs": r"RESOLUCI[ÓO]N S\.?\s?B\.?\s?S\.?",
+}
+FE_DE_ERRATAS = "fe-de-erratas-"
+RENGLONES_DE_UN_TITULO = 12
+AVISO = re.compile(r"(?:^|\s)(\d{4,7}\s?-\s?\d{1,3})\W{0,2}$")
+AVISO_ANTIGUO = re.compile(r"^\W{0,2}\d{4,6}\W{0,2}$")
+"""Hasta 2006 el aviso lleva un número sin guion, que también puede ser una página del índice o una cifra de un cuadro.
+
+Cada edición usa una sola de las dos formas: la que más se repite."""
+AVISOS_POR_PROBAR = 3
+"""Un anuncio a todo lo ancho puede partir un acto en dos, y entonces su final es un aviso posterior."""
+FECHA_DE_CABECERA = re.compile(r"^Lima, (?:lunes|martes|miércoles|jueves|viernes|sábado|domingo) \d{1,2} de \w+ de \d{4}$", re.IGNORECASE)
+FECHA_SIN_TITULO = re.compile(
+    r"^(?:\d{5,6} )?(?:lunes|martes|miércoles|jueves|viernes|sábado|domingo) \d{1,2} de \w+ de \d{4}(?: \d{5,6})?$", re.IGNORECASE
+)
+FIRMA = re.compile(r"^[A-ZÁÉÍÓÚÑÜ][A-ZÁÉÍÓÚÑÜ.\s-]{8,}$")
+RENGLONES_DE_FIRMAS = 6
+
+
+# El buscador
+
+
+def bajar(direccion):
+    """El buscador rechaza las ráfagas, corta algunas respuestas a la mitad y devuelve otras vacías."""
+    for intento in range(INTENTOS):
+        time.sleep(intento * PAUSA)
+        try:
+            with urlopen(direccion, timeout=120) as respuesta:
+                if contenido := respuesta.read():
+                    return contenido
+        except (OSError, HTTPException):
+            continue
+    raise ValueError(f"no se pudo bajar {direccion}")
+
+
+def resolver(datos, lugar):
+    """La página lleva sus datos en una sola lista, donde cada valor señala a otros por su lugar."""
+    if lugar < 0:
+        return None
+    valor = datos[lugar]
+    if isinstance(valor, dict):
+        return {datos[int(clave[1:])]: resolver(datos, otro) for clave, otro in valor.items()}
+    return [resolver(datos, otro) for otro in valor] if isinstance(valor, list) else valor
+
+
+def leer_resultados(pagina):
+    datos = json.loads(json.loads(f'"{DATOS.search(pagina)[1]}"'))
+    return resolver(datos, 0)["loaderData"]["routes/_index"]["results"]["hits"]
+
+
+def ediciones(fecha):
+    """La dirección de cada cuadernillo de normas del día, por su código: `NL20121211`."""
+    dia = fecha.replace("-", "")
+    pagina = bajar(f"{BUSCADOR}/?start=0&ci=full&fechaIni={dia}&fechaFin={dia}").decode("utf-8")
+    direcciones = [BUSCADOR + hallado["urlPDF"] for hallado in leer_resultados(pagina)]
+    por_codigo = {direccion.rsplit("/", 1)[1].removesuffix(".pdf").upper(): direccion for direccion in direcciones}
+    halladas = {codigo: por_codigo[codigo] for codigo in sorted(por_codigo) if codigo.startswith(EDICIONES)}
+    return halladas if any(codigo.startswith("NL") for codigo in halladas) else halladas | boletin_del_congreso(dia)
+
+
+def boletin_del_congreso(dia):
+    """El cuadernillo ordinario del día en el Congreso, que guarda algunos años en una carpeta aparte."""
+    codigo = f"NL{dia}"
+    for carpeta in CARPETAS_DEL_CONGRESO:
+        for direccion in (f"{CONGRESO}/{carpeta}/{dia[:4]}/{codigo}.pdf", f"{CONGRESO}/{carpeta}/{codigo}.pdf"):
+            if existe(direccion):
+                return {codigo: direccion}
+    return {}
+
+
+def existe(direccion):
+    try:
+        with urlopen(Request(direccion, method="HEAD"), timeout=60) as respuesta:
+            return respuesta.headers.get_content_type() == "application/pdf"
+    except HTTPError as error:
+        if error.code == 404:
+            return False
+        raise
+
+
+# La página
+
+
+def paginas(pdf):
+    """El ancho de cada página y sus palabras: izquierda, arriba, derecha, abajo y texto."""
+    xml = subprocess.run(["pdftotext", "-bbox", pdf, "-"], capture_output=True, check=True).stdout.decode("utf-8", "replace")
+    for pagina in ET.fromstring(CONTROL.sub("", xml)).iter(f"{XHTML}page"):
+        palabras = [
+            (*(float(palabra.get(lado)) for lado in ("xMin", "yMin", "xMax", "yMax")), palabra.text or "")
+            for palabra in pagina.iter(f"{XHTML}word")
+        ]
+        yield float(pagina.get("width")), palabras
+
+
+def altura(palabra):
+    return (palabra[1] + palabra[3]) / 2
+
+
+def renglones_con_altura(palabras):
+    """Los renglones de arriba abajo, con su altura: dos palabras son del mismo si se solapan en más de la mitad."""
+    filas = []
+    for palabra in sorted(palabras, key=lambda palabra: (altura(palabra), palabra[0])):
+        if filas and altura(palabra) - filas[-1][0] < (palabra[3] - palabra[1]) / 2:
+            filas[-1][1].append(palabra)
+        else:
+            filas.append((altura(palabra), [palabra]))
+    return [(max(map(altura, fila)), " ".join(palabra[4] for palabra in sorted(fila))) for _, fila in filas]
+
+
+def renglones(palabras):
+    return [renglon for _, renglon in renglones_con_altura(palabras)]
+
+
+def fin_de_cabecera(palabras):
+    """La altura donde acaba la cabecera. Hacia 2013 el título «NORMAS LEGALES» es un dibujo y solo queda la fecha."""
+    altas = [palabra for palabra in palabras if palabra[1] < FIN_DE_CABECERA]
+    titulos = [altura(palabra) for palabra in altas if palabra[4] == "LEGALES"]
+    fechas = [arriba for arriba, renglon in renglones_con_altura(altas) if FECHA_SIN_TITULO.match(renglon)]
+    return max(titulos + fechas, default=0) + 2
+
+
+def canal(ancho, palabras):
+    """El centro de la franja sin texto entre las dos columnas, que no está en el mismo lugar en todas las páginas."""
+    centro = int(ancho / 2)
+    cruces = {x: sum(palabra[0] < x < palabra[2] for palabra in palabras) for x in range(centro - 25, centro + 26)}
+    libres = [x for x, cruce in cruces.items() if cruce == min(cruces.values())]
+    return sum(libres) / len(libres)
+
+
+def bloques_a_todo_lo_ancho(cruzan):
+    """Las franjas de la página que ocupa un título, un cuadro o un anuncio que no respeta las columnas."""
+    franjas = []
+    for palabra in sorted(cruzan, key=lambda palabra: palabra[1]):
+        if franjas and palabra[1] - franjas[-1][1] < ENTRE_BLOQUES:
+            franjas[-1][1] = max(franjas[-1][1], palabra[3])
+        else:
+            franjas.append([palabra[1], palabra[3]])
+    return [(arriba - MARGEN_DE_BLOQUE, abajo + MARGEN_DE_BLOQUE) for arriba, abajo in franjas]
+
+
+def entradas_del_indice(columna, cifras):
+    """Los renglones que terminan en el número de otra página del día, como los del índice."""
+    return [
+        lugar
+        for lugar, renglon in enumerate(columna)
+        if cifras and (hallada := PAGINA_IMPRESA.search(renglon)) and abs(int(hallada[1]) - median(cifras)) < ALCANCE_DEL_INDICE
+    ]
+
+
+def sin_indice(columnas, cifras):
+    """Quita de cada columna el índice del día. Un cuadro puede partirlo y dejar una sola entrada en un tramo."""
+    entradas = [entradas_del_indice(columna, cifras) for columna in columnas]
+    if sum(map(len, entradas)) < ENTRADAS_DE_UN_INDICE:
+        return columnas
+    return [columna[lugares[-1] + 1:] if lugares else columna for columna, lugares in zip(columnas, entradas)]
+
+
+def leer_pagina(ancho, palabras):
+    """Los renglones de la página: la columna izquierda y luego la derecha, por tramos si algo las interrumpe."""
+    medio = canal(ancho, palabras)
+    cabecera = fin_de_cabecera(palabras)
+    cifras = [int(p[4]) for p in palabras if altura(p) <= cabecera + 4 and re.fullmatch(r"\d{5,6}", p[4])]
+    cuerpo = [palabra for palabra in palabras if altura(palabra) > cabecera]
+
+    columnas, desde = [], 0
+    franjas = bloques_a_todo_lo_ancho([p for p in cuerpo if p[0] < medio - 2 and p[2] > medio + 2])
+    for arriba, abajo in [*franjas, (float("inf"), float("inf"))]:
+        tramo = [palabra for palabra in cuerpo if desde <= altura(palabra) < arriba]
+        columnas.append(renglones([palabra for palabra in tramo if palabra[0] < medio]))
+        columnas.append(renglones([palabra for palabra in tramo if palabra[0] >= medio]))
+        columnas.append(renglones([palabra for palabra in cuerpo if max(desde, arriba) <= altura(palabra) < abajo]))
+        desde = max(desde, abajo)
+    return [renglon for columna in sin_indice(columnas, cifras) for renglon in columna]
+
+
+def leer(pdf):
+    """El texto de la edición: un renglón por línea y un salto de página entre páginas."""
+    return "\f".join("\n".join(leer_pagina(ancho, palabras)) for ancho, palabras in paginas(pdf) if palabras)
+
+
+# El acto
+
+
+def encabezado(acto):
+    clase = next(clase for clase in sorted(CLASES, key=len, reverse=True) if acto.startswith(f"{clase}-"))
+    cifras = acto.removeprefix(f"{clase}-")
+    if cifras.isdigit() and len(cifras) > 3:
+        cifras = rf"{cifras[:-3]}\.?{cifras[-3:]}"
+    return re.compile(rf"^\W*{CLASES[clase]}\s*(?:N\s?[ºª°oÇ.]{{0,3}})?\s*{cifras}(?:/[A-Z]+)?\W*$", re.IGNORECASE)
+
+
+def comienzos(acto, lineas):
+    """Los renglones donde empieza el acto. Su encabezado puede ir partido en dos: la clase y debajo el número."""
+    rectificado = acto.removeprefix(FE_DE_ERRATAS)
+    patron = encabezado(rectificado)
+    for lugar, linea in enumerate(lineas):
+        if not patron.match(linea) and not patron.match(" ".join(lineas[lugar:lugar + 2])):
+            continue
+        if rectificado == acto:
+            yield lugar
+            continue
+        cerca = range(max(0, lugar - 3), min(len(lineas), lugar + RENGLONES_DE_UN_TITULO))
+        if anuncio := [otro for otro in cerca if re.search(r"fe de erratas", lineas[otro], re.IGNORECASE)]:
+            yield min(lugar, anuncio[0])
+
+
+def finales(lineas, desde):
+    """Los renglones siguientes con el número de un aviso, que cierra lo que el diario imprime de cada acto."""
+    con_guion = [lugar for lugar, linea in enumerate(lineas) if AVISO.search(linea)]
+    sin_guion = [lugar for lugar, linea in enumerate(lineas) if AVISO_ANTIGUO.match(linea) and sigue_a_una_firma(lineas, lugar)]
+    return [lugar for lugar in max(con_guion, sin_guion, key=len) if lugar > desde]
+
+
+def sigue_a_una_firma(lineas, lugar):
+    return any(FIRMA.match(linea) for linea in lineas[max(0, lugar - RENGLONES_DE_FIRMAS):lugar])
+
+
+def recortes(acto, edicion):
+    """Los tramos de la edición que pueden ser el acto: sus renglones y sus páginas."""
+    numeradas = [
+        (numero, linea.strip())
+        for numero, pagina in enumerate(edicion.split("\f"), 1)
+        for linea in pagina.split("\n")
+        if linea.strip() and not FECHA_DE_CABECERA.match(linea.strip())
+    ]
+    lineas = [linea for _, linea in numeradas]
+    for desde in comienzos(acto, lineas):
+        for hasta in finales(lineas, desde)[:AVISOS_POR_PROBAR]:
+            ultima = AVISO.sub("", lineas[hasta]).strip()
+            propias = [*lineas[desde:hasta], *([ultima] if ultima and not AVISO_ANTIGUO.match(ultima) else [])]
+            yield "\n".join(propias) + "\n", (numeradas[desde][0], numeradas[hasta][0])

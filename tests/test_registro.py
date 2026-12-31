@@ -41,6 +41,15 @@ class RegistroTest(ConCopia):
 
         self.assertIn(f"{CLAVE} figura como verificado y no tiene un texto de referencia", resultado.stderr)
 
+    def test_el_diario_que_sirve_el_spij_no_vale_como_publicacion(self):
+        diario = "https://spij.minjus.gob.pe/Normas/textos/250606T.pdf"
+        archivo = min((self.copia / "fuentes/elperuano").glob("*.json")).relative_to(self.copia)
+        self.escribir(archivo, self.leer(archivo) | {"url": diario})
+
+        resultado = ejecutar(self.copia, "-c", "from leyes import fuentes; fuentes.revisar()")
+
+        self.assertIn(f"el diario que sirve el SPIJ no es una publicación: {diario}", resultado.stderr)
+
     def test_una_ley_ajena_a_las_dos_listas_se_rechaza(self):
         ficha = self.leer(FICHA)
         ficha["capturas"][0]["id"] = "H1"

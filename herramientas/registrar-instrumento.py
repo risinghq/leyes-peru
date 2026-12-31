@@ -2,25 +2,15 @@
 """Crea en catalogo/normas la ficha de una ley cuya captura ya está en el archivo."""
 
 import argparse
-import re
 import sys
 from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from leyes import carpeta, compilacion, fuentes, gramatica
+from leyes import carpeta, compilacion, fuentes, gramatica, publicaciones
 
-CLASES = {"ley": "ley", "dl": "decreto-ley", "dleg": "decreto-legislativo"}
-NUMERO = re.compile(r"-(ley|dl|dleg)-(\d+)\Z")
 MAXIMO_DE_LINEA = 60
-
-
-def acto_propio(clave):
-    hallado = NUMERO.search(clave)
-    if not hallado:
-        raise ValueError(f"la clave no termina en ley-N, dl-N o dleg-N: {clave}")
-    return f"{CLASES[hallado[1]]}-{hallado[2]}"
 
 
 def lindero(lineas, numero):
@@ -53,7 +43,7 @@ def borrador(opciones):
         captura["ocurrencia_fin"] = ocurrencia_fin
 
     publicacion = date.fromisoformat(fuentes.fuente(opciones.captura)["publicacion"])
-    desde = opciones.desde.isoformat() if opciones.desde else gramatica.vigencia_ordinaria(acto_propio(opciones.clave), publicacion)
+    desde = opciones.desde.isoformat() if opciones.desde else gramatica.vigencia_ordinaria(publicaciones.acto_propio(opciones.clave), publicacion)
     registro = {"titulo": opciones.titulo, "estado": "en revisión", "desde": desde, "articulos": 0, "capturas": [captura]}
     registro["articulos"] = cuenta_de_articulos(compilacion.componer(opciones.clave, registro))
     return registro

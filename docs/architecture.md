@@ -173,8 +173,11 @@ consolidated edition, on the date of that edition. A law that no act has amended
 is compared with its own publication instead. An amended law without a
 compilation is compared with its publication and those of the acts that gave it
 text, in all its versions. A law with none of these has no comparison, so it
-cannot take the state `verificado`. When a publication is a scan, `metodo` in
-its `.json` file says how it was read. The comparison works in both directions:
+cannot take the state `verificado`. The archive takes its text from SPIJ, so
+nothing that SPIJ typed can prove it. That includes the daily gazettes on its
+site, and the check rejects them as a source. When a publication is a scan,
+`metodo` in its `.json` file says how it was read. The comparison works in both
+directions:
 
 - Each paragraph compared must appear in the edition or in one of the
   publications. With several publications, this does not prove which act gave a

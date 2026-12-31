@@ -5,6 +5,8 @@ from pathlib import Path
 from leyes.gramatica import SIN_TILDE
 
 ROOT = Path(__file__).resolve().parents[1]
+DIARIO_DEL_SPIJ = "https://spij.minjus.gob.pe/Normas/textos/"
+"""Es una transcripción del propio SPIJ y repite sus erratas: no prueba lo que dicen sus capturas."""
 
 
 @cache
@@ -35,6 +37,8 @@ def olvidar():
 def exigir_https(url):
     if not url.startswith("https://"):
         raise ValueError(f"fuente sin URL HTTPS: {url}")
+    if url.startswith(DIARIO_DEL_SPIJ):
+        raise ValueError(f"el diario que sirve el SPIJ no es una publicación: {url}")
     return url
 
 

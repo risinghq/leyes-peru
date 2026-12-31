@@ -34,6 +34,7 @@ def texto_de(ficha):
 
 def guardar(ubicacion, contenido, ficha):
     """Archiva un texto y sus datos, con la huella del texto."""
+    exigir_https(ficha["url"])
     texto = ROOT / ubicacion
     texto.write_bytes(contenido)
     texto.with_suffix(".json").write_text(a_json(ficha | {"sha256": resumen(contenido)}), encoding="utf-8")

@@ -494,18 +494,34 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
 
    These places have the text of a publication, the best first:
 
+   - The edition of the day in El Peruano. Its search page keeps the PDF of each
+     edition from 1998 on, with real text. The tool finds the edition, cuts each
+     act that the law still needs and registers it:
+
+     ```sh
+     python herramientas/reunir-publicaciones.py pe-ley-refineria-talara-ley-30130
+     ```
+
+     It refuses a cut that lacks the words the act gave to the law. It reads
+     `ley`, `decreto-ley`, `decreto-legislativo`, `decreto-de-urgencia`,
+     `decreto-supremo` and `resolucion-sbs`. A few days have no edition, such as
+     2014-04-24. The tool then tries the bulletin of Congress.
+
    - The page of the notice in El Peruano,
      `busquedas.elperuano.pe/dispositivo/NL/` and its number, links a PDF with
      real text. For a supplement, `SE` replaces `NL`, and for an extraordinary
-     edition, `EX`. Do not use `api/visor_html` for notices of 2007 to 2016: it
-     loses the accents.
-   - The bulletin that Congress keeps for each day, under
-     `www.leyes.congreso.gob.pe/Documentos/2021_2026/Boletin_de_Normas_Legales/`.
-     Some extraordinary editions are missing.
-   - The daily text of SPIJ, `spij.minjus.gob.pe/Normas/textos/DDMMYYT.pdf`. It
-     answers for some years, such as 2006, 2008, 2016, 2017 and 2020.
-   - The scan at Congress, `leyes.congreso.gob.pe/Documentos/Leyes/27304.pdf`.
-     It needs OCR.
+     edition, `EX`. Its text keeps each paragraph on one line, so use it for an
+     act that `enmiendas.json` quotes by lines. It leaves out the tables. Do not
+     use `api/visor_html` for notices of 2007 to 2016: it loses the accents.
+   - The page of the act on gob.pe. The transport ministry keeps the clipping of
+     the gazette, and other ministries the signed act.
+   - The page of the gazette that Congress keeps,
+     `leyes.congreso.gob.pe/Documentos/Leyes/27304.pdf`. It is an image and
+     needs OCR.
+
+   The daily text of SPIJ, `spij.minjus.gob.pe/Normas/textos/`, is not a
+   publication. SPIJ types it, and it repeats the mistakes of the captures. The
+   check rejects it as the source of any record.
 
    An amended law without a compilation needs its own publication and that of
    each act that gave it text. Register them all, and list them in `contraste`
@@ -530,11 +546,16 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
    another act changed before it ruled, which no version of the law shows.
 
    Look for the fe de erratas of each act, usually in the sixteen days after it.
-   The capture marks what it corrected with "RECTIFICADO POR FE DE ERRATAS", and
-   the daily text of SPIJ of those days has the notice. Register it with the
-   title "Fe de erratas de" and the name of the act, and the tool adds it to the
-   list. The archive keeps the corrected words, and the decision on the first
-   printing cites the notice. A notice can also change a start date.
+   The capture marks what it corrected with "RECTIFICADO POR FE DE ERRATAS".
+   Register the notice with the day it came out, and `verificar-norma.py` adds
+   it to the list:
+
+   ```sh
+   python herramientas/reunir-publicaciones.py --acto fe-de-erratas-decreto-legislativo-1132 2012-12-11
+   ```
+
+   The archive keeps the corrected words, and the decision on the first printing
+   cites the notice. A notice can also change a start date.
 
 4. Run `python -m leyes construir`, then `python -m leyes cobertura`. The count
    of articles must match the official text.

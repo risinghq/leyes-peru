@@ -30,9 +30,15 @@ def correr(lote):
     return hecho.returncode, int(corridas[1]) if corridas else 0, hecho.stderr
 
 
+def leer_el_archivo():
+    """Sin los resultados guardados, cada lote leería todas las normas a la vez y agotaría la memoria."""
+    subprocess.run([sys.executable, "-c", "from leyes import resultados; resultados.todos()"], check=True)
+
+
 def main():
     procesos = int(sys.argv[1]) if len(sys.argv) > 1 else os.cpu_count()
     inicio = time.monotonic()
+    leer_el_archivo()
 
     todas = list(nombres(unittest.defaultTestLoader.discover("tests", top_level_dir=".")))
     lotes = [todas[primera : primera + LOTE] for primera in range(0, len(todas), LOTE)]

@@ -1,9 +1,10 @@
 {
-  "titulo": "Decreto Supremo 003-2020-IN. Reglamento de la Ley que regula el Régimen Disciplinario de la Policía Nacional del Perú, páginas 31 a 76 del boletín diario",
+  "titulo": "Decreto Supremo 003-2020-IN. Reglamento de la Ley que regula el Régimen Disciplinario de la Policía Nacional del Perú",
   "editor": "Diario Oficial El Peruano",
-  "url": "https://spij.minjus.gob.pe/Normas/textos/140320T.pdf",
+  "url": "https://busquedas.elperuano.pe/api/archivo/file/8_2P2OFF49o8PYsGP0SBPZ/*/NL20200314.pdf",
   "oficial": true,
   "publicacion": "2020-03-14",
-  "captura": "2026-12-29",
-  "sha256": "b2806ffb3cbe31e668479d063d47be38f9ffa877bfc516d332b5d0cdd796de2b"
+  "captura": "2026-12-31",
+  "metodo": "Capa de texto del PDF de la edición, páginas 17 a 42, leída por columnas y recortada a la norma.",
+  "sha256": "cd49145e5a5ebc4f5715e4e41b54f51b7019de7796d3527a0efd40e3e17ebfd5"
 }
