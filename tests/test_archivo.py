@@ -173,6 +173,29 @@ class IngestaTest(ConDirectorio):
         self.assertEqual(resultado.returncode, 0, resultado.stderr)
         self.assertIn("2024-08-31\tdecreto-legislativo-1633\thttps://busquedas.elperuano.pe/dispositivo/NL/2320348-1", resultado.stdout)
 
+    def test_una_enmienda_toma_el_pasaje_de_la_fe_de_erratas_que_lo_corrige(self):
+        articulo = consulta("ver", "6", "--fecha", "2008-07-01", "--norma", "pe-ley-sancion-certificacion-origen-ley-28412")
+
+        self.assertEqual(articulo.returncode, 0, articulo.stderr)
+        self.assertIn("en los plazos que se otorguen", articulo.stdout)
+        self.assertIn("información clasificada como confidencial", articulo.stdout)
+        self.assertNotIn("posplazos", articulo.stdout)
+
+    def test_un_cambio_que_esperaba_un_reglamento_nunca_publicado_no_altera_el_texto(self):
+        articulo = consulta("ver", "3", "--norma", "pe-decreto-inversion-proyectos-irrigacion-dleg-994")
+
+        self.assertEqual(articulo.returncode, 0, articulo.stderr)
+        self.assertIn("\n3.2. Para los fines de esta norma, las tierras eriazas", articulo.stdout)
+        self.assertEqual(articulo.stdout.count("\n3.2."), 1)
+
+    def test_un_acto_que_cambia_solo_la_tabla_conserva_su_nota_al_pie(self):
+        articulo = consulta("ver", "3", "--fecha", "2017-01-01", "--norma", "pe-ley-fondo-compensacion-social-electrica-ley-27510")
+
+        self.assertEqual(articulo.returncode, 0, articulo.stderr)
+        self.assertIn("Sistema Interconectado | Urbano-Rural y Rural | 50,0% | 15,0\n", articulo.stdout)
+        self.assertNotIn("62% del cargo", articulo.stdout)
+        self.assertLess(articulo.stdout.index("23,25"), articulo.stdout.index("*El sector será considerado"))
+
     def test_las_tablas_de_sanciones_cambian_fila_por_fila(self):
         norma = "pe-codigo-tributario-dl-816"
         cambio = consulta("diferencia", "tabla-2", "2023-06-30", "2023-07-01", "--norma", norma)

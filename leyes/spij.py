@@ -1001,6 +1001,10 @@ class Lector:
         if not acto.fechado and g.VIGENCIA_POR_DECRETO.search(texto):
             espera = Espera(acto, "vigencia-pendiente", marca, texto, numero, False)
             self.cambios.append(Cambio(self.actual.id, numero, verbo, acto))
+            resolucion = self.tomar_resolucion(texto)
+            if resolucion:
+                self.aplicar_resolucion(resolucion, espera)
+                return
             if incorpora and ambito == "unidad" and not anuncia:
                 self.aplazar_incorporacion(espera)
                 self.pendiente(numero, "vigencia pendiente de la publicación del reglamento", texto, POR_REGLAMENTAR)

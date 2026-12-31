@@ -105,6 +105,9 @@ in the state `por revisar` needs a decision. These are the outcomes:
   `parrafo` or `parrafos`. It ends every live paragraph from the one that starts
   with those words up to the annotation.
 
+  `sin-efecto` also settles a change that waited for a regulation that was never
+  published.
+
   `cerrar` with `parrafo` removes a paragraph that a later act repeals before it
   starts. The queue then marks the act that added it as `sin efecto`.
 
@@ -697,7 +700,9 @@ add its file to `catalogo/actos/` and write one entry per article in the
 A passage of `tramos` goes to the end of the article unless `desde` and `hasta`
 give the first words of the paragraph it replaces and of the one that follows.
 `sumilla` marks the title of the article, `unir` joins the lines that a PDF
-split, and `numerales` adds the numbers that the act does not print.
+split, and `numerales` adds the numbers that the act does not print. When a
+correction notice reprints the passage, `rectificado` names the archived source
+of the notice, and `lineas` counts the lines of that source.
 
 The build stops when the date of the annotation and the date of the publication
 disagree, or when a passage matches more than one paragraph.

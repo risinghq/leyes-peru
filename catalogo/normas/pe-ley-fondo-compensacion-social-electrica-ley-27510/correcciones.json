@@ -1,0 +1,61 @@
+[
+  {
+    "linea": "H812779:75",
+    "hasta": "H812779:109",
+    "empieza": "Usuarios",
+    "linea_completa": true,
+    "leer": "Usuarios | Reducción Tarifaria para consumos menores a 30 kwh/mes | Factor mensual del descuento (S/.) para consumos de 31 a 100 kwh/mes\nSistemas Interconectados | 25% del cargo de energía | 7.5 kwh/mes por cargo de energía\nSistemas Aislados | 50% del cargo de energía | 15 kwh/mes por cargo de energía",
+    "fuente": "https://leyes.congreso.gob.pe/Documentos/Leyes/27510.pdf",
+    "ubicacion": "Artículo 3, tabla. La captura parte cada celda en varias líneas."
+  },
+  {
+    "linea": "H812779:114",
+    "hasta": "H812779:265",
+    "empieza": "Usuarios",
+    "linea_completa": true,
+    "leer": "Usuarios | Sector* | Reducción Tarifaria para consumos menores o iguales a 30 kw.h/mes | Reducción Tarifaria para consumos mayores a 30 kw.h/mes hasta 100 kw.h/mes\nSistema Interconectado | Urbano | 25% del cargo de energía | 7.5 kw.h/mes por cargo de energía\nSistema Interconectado | Urbano-rural y Rural | 50% del cargo de energía | 15 kw.h/mes por cargo de energía\nSistemas Aislados | Urbano | 50% del cargo de energía | 15 kw.h/mes por cargo de energía\nSistemas Aislados | Urbano-rural y Rural | 62.5% del cargo de energía | 18.75 kw.h/mes por cargo de energía",
+    "fuente": "https://busquedas.elperuano.pe/api/archivo/file/6fyo-PnrK2KA5mjWI2EqQC/*/NL20040729.pdf",
+    "ubicacion": "Artículo 1, tabla. La captura parte cada celda en varias líneas."
+  },
+  {
+    "linea": "H812779:282",
+    "hasta": "H812779:434",
+    "empieza": "Usuarios",
+    "linea_completa": true,
+    "leer": "Usuarios | Sector* | Reducción tarifaria para consumos menores o iguales a 30 kW.h/mes | Reducción tarifaria para consumos mayores a 30 kW.h/mes hasta 100 kW.h/mes\nSistemas Interconectados | Urbano | 25% del cargo de energía | 7.5 kW.h/mes por cargo de energía\nSistemas Interconectados | Urbano-Rural y Rural | 62% del cargo de energía | 18.6 kW.h/mes por cargo de energía\nSistemas Aislados | Urbano | 50% del cargo de energía | 15 kW.h/mes por cargo de energía\nSistemas Aislados | Urbano-Rural y Rural | 77.5% del cargo de energía | 23.25 kW.h/mes por cargo de energía",
+    "fuente": "https://busquedas.elperuano.pe/api/archivo/file/CGr_reI9aCoAdMDVT7iHFK/*/NL20150422.pdf",
+    "ubicacion": "Artículo 2, tabla. La captura parte cada celda en varias líneas."
+  },
+  {
+    "linea": "H812779:448",
+    "hasta": "H812779:548",
+    "empieza": "\" Rango de Consumo",
+    "linea_completa": true,
+    "leer": "“Usuarios | Sector* | Rango de Consumo: 0-30 kW.h/mes (% del Cargo por Energía) | Rango de Consumo: 31-100 kW.h/mes (kW.h)\nSistema Interconectado | Urbano | 25,0% | 7,50\nSistema Interconectado | Urbano-Rural y Rural | 50,0% | 15,0\nSistemas Aislados | Urbano | 50,0% | 15,00\nSistemas Aislados | Urbano-Rural y Rural | 77,5% | 23,25” (*)",
+    "fuente": "https://busquedas.elperuano.pe/api/archivo/file/CdY-Ga1GqtlA8RC77q_yqm/*/NL20160805.pdf",
+    "ubicacion": "Segunda disposición complementaria modificatoria, tabla. La captura parte cada celda en varias líneas."
+  },
+  {
+    "linea": "H812779:557",
+    "hasta": "H812779:650",
+    "empieza": "Usuarios (*)",
+    "linea_completa": true,
+    "leer": "Usuarios* | Sector** | Reducción tarifaria para consumos menores o iguales a 30 kWh/mes | Reducción tarifaria para consumos mayores a 30 kWh/mes hasta 140 kWh/mes\nSistemas interconectados | Urbano | 30% del cargo de energía | 9 kWh/mes por cargo de energía\nSistemas interconectados | Urbano-rural y rural | 60% del cargo de energía | 18 kWh/mes por cargo de energía\nSistemas aislados | Urbano | 60% del cargo de energía | 18 kWh/mes por cargo de energía\nSistemas aislados | Urbano-rural y rural | 77,5% del cargo de energía | 23,25 kWh/mes por cargo de energía",
+    "fuente": "https://busquedas.elperuano.pe/api/archivo/file/76_Of2Laq178AhlM9offg5/*/NL20220226.pdf",
+    "ubicacion": "Artículo 1, tabla. La captura parte cada celda en varias líneas."
+  },
+  {
+    "linea": "H812779:652",
+    "empieza": "(*) En el caso",
+    "leer": "* En el caso",
+    "fuente": "https://busquedas.elperuano.pe/api/archivo/file/76_Of2Laq178AhlM9offg5/*/NL20220226.pdf",
+    "ubicacion": "Artículo 1, primera nota de la tabla. Se escribe sin paréntesis porque (*) marca las anotaciones del SPIJ."
+  },
+  {
+    "linea": "H812779:654",
+    "empieza": "(**) El sector",
+    "leer": "** El sector",
+    "fuente": "https://busquedas.elperuano.pe/api/archivo/file/76_Of2Laq178AhlM9offg5/*/NL20220226.pdf",
+    "ubicacion": "Artículo 1, segunda nota de la tabla. Se escribe sin paréntesis porque (**) marca las anotaciones del SPIJ."
+  }
+]

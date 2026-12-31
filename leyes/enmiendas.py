@@ -6,6 +6,8 @@ from dataclasses import replace
 from leyes import fuentes, gramatica, spij
 
 SIN_TEXTO = "modificación anunciada sin su texto"
+# La capa de texto de El Peruano separa «fi» y «fl» del resto de la palabra: «certifi cación».
+LIGADURA = re.compile(r"(?<=f[il])(?<![Ww]ifi)(?<![Ww]i-fi) (?=[a-záéíóúñ])")
 NUMERO_SUELTO = re.compile(r"^\s*[\"“]?\s*\d+-[A-ZÑ]\.\s*")
 
 
@@ -53,7 +55,7 @@ def efectuar(norma, unidad, enmienda, acto, registro):
     if "restituir" in enmienda:
         return [(linea, "modificado") for linea in restituir(unidad, enmienda["restituir"], acto)]
 
-    impreso = publicacion(acto.id, registro)
+    impreso = publicacion(registro["captura"])
     if "por_reglamentar" in enmienda:
         linea, texto = impreso[enmienda["linea"] - 1]
         norma.pendientes.append(
@@ -72,7 +74,8 @@ def reescribir(unidad, enmienda, acto, impreso):
 
     cambios = []
     for tramo in enmienda["tramos"]:
-        nuevos = transcribir(impreso, tramo, acto, enmienda.get("renumerar"))
+        rectificado = publicacion(tramo["rectificado"]) if "rectificado" in tramo else impreso
+        nuevos = transcribir(rectificado, tramo, acto, enmienda.get("renumerar"))
         sustituir(unidad, acto, tramo, nuevos)
         modifica = enmienda.get("entero") or "desde" in tramo or tramo.get("sumilla")
         cambios.append((nuevos[0].linea, "modificado" if modifica and "tras" not in enmienda else "incorporado"))
@@ -97,10 +100,9 @@ def restituir(unidad, anulado, acto):
     return [parrafo.linea for parrafo in repuestos]
 
 
-def publicacion(clave, registro):
-    captura = registro["captura"]
+def publicacion(captura):
     if not fuentes.fuente(captura)["oficial"]:
-        raise ValueError(f"la enmienda requiere una publicación oficial: {clave}")
+        raise ValueError(f"la enmienda requiere una publicación oficial: {captura}")
     return fuentes.lineas(captura)
 
 
@@ -181,7 +183,7 @@ def transcribir(impreso, tramo, acto, renumerar):
     inicio, fin = tramo["lineas"]
     if not 1 <= inicio <= fin <= len(impreso):
         raise ValueError(f"rango fuera de la publicación: {acto.id}, {inicio}-{fin}")
-    renglones = [(linea, gramatica.compactar(texto)) for linea, texto in impreso[inicio - 1:fin] if texto.strip()]
+    renglones = [(linea, LIGADURA.sub("", gramatica.compactar(texto))) for linea, texto in impreso[inicio - 1:fin] if texto.strip()]
     if tramo.get("unir"):
         renglones = unir(renglones)
 
@@ -229,6 +231,9 @@ def limpiar_parrafo(texto):
     nivel = gramatica.NIVEL.match(cuerpo)
     if nivel and nivel[3]:
         return nivel[3]
+    disposicion = gramatica.DISPOSICION.match(cuerpo)
+    if disposicion:
+        return cuerpo[disposicion.end():]
     return gramatica.ARTICULO.sub("", cuerpo, count=1)
 
 

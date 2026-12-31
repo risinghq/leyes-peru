@@ -46,7 +46,7 @@ ORDINAL_SIMPLE = r"(?:Primer[oa]?|Segund[oa]|Tercer[oa]?|Cuart[oa]|Quint[oa]|Sex
 ORDINAL = rf"(?:(?:D[ée]cim[oa]|Vig[ée]sim[oa])(?:\s+{ORDINAL_SIMPLE})?|{ORDINAL_SIMPLE})"
 UNIDAD = (
     rf"(?:(?:{ORDINAL}(?:\s+y\s+{ORDINAL})?|(?:Dos|Tres)\s+[úu]ltimos)\s+)?"
-    r"(?:Art[íi]culos?|Norma|Incisos?|(?:Sub[\s-]*)?Numeral(?:es)?|Literal(?:es)?|Acápites?|Apartados?|P[áa]rrafos?|Extremos?|Encabezado|Ep[íi]grafe|"
+    r"(?:Art[íi]culos?|Norma|Incisos?|(?:Sub[\s-]*)?Numeral(?:es)?|Literal(?:es)?|Acápites?|Apartados?|P[áa]rrafos?|Principios?|Extremos?|Encabezado|Ep[íi]grafe|"
     r"Denominaci[óo]n|Subt[íi]tulo|Sumilla|T[íi]tulo|(?:Sub[\s-]*)?Cap[íi]tulo|Secci[óo]n|Libro|Texto(?:\s+introductorio)?|Disposici[óo]n(?:es)?|"
     r"Definici[óo]n|Rubro|Viñetas?|Etapa|Organismo|Nombre(?:\s+del\s+(?:T[íi]tulo|Cap[íi]tulo))?)"
 )
