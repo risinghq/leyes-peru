@@ -798,7 +798,15 @@ Each `ficha.json` has the day, and `comienzos` has the parts that start apart.
   Ley 30077 on July 1, 2014; and D. Leg. 937 on January 1, 2004. Ley 27728
   starts 90 days after its publication, on August 22, 2002; Ley 28278 after 120
   days, on November 13, 2004; and D. Leg. 862 after 45 working days, on December
-  26, 1996. Articles 9 to 14 of Ley 27853 start on January 1, 2004.
+  26, 1996. Articles 9 to 14 of Ley 27853 start on January 1, 2004. Ley 26848
+  starts 30 days after its publication, on August 28, 1997. D. Leg. 910 and its
+  regulation, D. S. 020-2001-TR, start on July 1, 2001.
+- **Ley 28991, article 17.** The special early retirement ran from May 29, 2007,
+  when D. S. 063-2007-EF published the regulation, to December 31, 2008.
+- **Ley 30021, articles 8 a) and 10.** They wait 120 days after the regulation
+  is in force. D. S. 017-2017-SA was published on June 17, 2017 and names a term
+  of six months. The day depends on how both terms are counted, so `aviso` gives
+  the rule and no date.
 - **Police career, D. Leg. 1149.** It starts on January 1, 2013, and its
   articles 36 to 38 a year later. Its errata says that the changes of D. Leg.
   1230 start in 2016, except numeral 31 of article 3.

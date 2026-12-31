@@ -3,6 +3,17 @@
   "estado": "verificado",
   "inventario": "100009",
   "desde": "1996-12-10",
+  "comienzos": [
+    {
+      "desde": "1997-06-30",
+      "unidades": [
+        "188..193",
+        "195"
+      ],
+      "clausula": "Los factores de ponderación de riesgo crediticio a que se refieren los artículos 188 a 193, y 195, entrarán en vigencia el 30 de junio de 1997",
+      "fuente": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100009"
+    }
+  ],
   "articulos": 381,
   "titulos_en_su_linea": {
     "salvo": []

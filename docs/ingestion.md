@@ -464,9 +464,21 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
    delays one paragraph and not the whole article, add `parrafo` with the first
    words of that paragraph. A part may also start before the rest of the law.
 
-   Read the final provisions for an end date too. The comparison with the
-   printing cannot show that a law or an article has expired. Add the period to
-   `suspensiones.json` with `vencimiento`.
+   Read the final provisions for an end date too. Add the period to
+   `suspensiones.json` with `vencimiento`. When the clause names an event whose
+   day is not known, explain it in `aviso`.
+
+   The comparison with the printing cannot show a wrong start or a missed end,
+   because the text matches either way. This tool prints the clauses of a law
+   that its `ficha.json` does not answer:
+
+   ```sh
+   python herramientas/revisar-plazos.py pe-ley-control-tabaco-ley-32159
+   ```
+
+   Each line is a lead, not an error. Some rule a contract or another law, and
+   others repeat a `desde` that is already right. The tool misses a clause that
+   does not use a verb such as "entra en vigencia" or "rige".
 
 3. If El Peruano has a compilation, extract the pages of the law from the PDF
    with `herramientas/extraer-codigos.py`, into a file with the key of the law

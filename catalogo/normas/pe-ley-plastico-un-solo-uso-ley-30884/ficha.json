@@ -3,6 +3,16 @@
   "estado": "verificado",
   "inventario": "56",
   "desde": "2018-12-20",
+  "comienzos": [
+    {
+      "desde": "2019-08-01",
+      "unidades": [
+        "12"
+      ],
+      "clausula": "El impuesto al consumo de las bolsas de plástico entra en vigencia el 1 de agosto del año 2019",
+      "fuente": "https://busquedas.elperuano.pe/api/archivo/file/ATlzXjoEKnC8q1lIfm9sri/*/NL20181219.pdf"
+    }
+  ],
   "articulos": 12,
   "capturas": [
     {
@@ -21,7 +31,7 @@
   ],
   "contraste": {
     "compilacion": "pe-ley-plastico-un-solo-uso-ley-30884",
-    "fecha": "2018-12-20",
+    "fecha": "2019-08-01",
     "cabeceras": [
       "\\A[\\s\\S]*?(?=^Artículo 1\\. Objeto)",
       "^REGLAMENTO DE LA LEY N. 30884[\\s\\S]*\\Z"
