@@ -44,6 +44,7 @@ Look for these each month. The archive shows the earlier text until they appear.
 | Regulations of D. Leg. 1568 and 1595                | Urban development and the regularization of buildings |
 | Amended regulation of D. Leg. 1687                  | Migration                                             |
 | Regulation of Ley 32732                             | Public procurement                                    |
+| Amended regulation of Ley 32441                     | D. Leg. 1754, on public-private partnerships          |
 | Regulation of organization of the INPE              | D. Leg. 1747, articles 8 to 21                        |
 | Decree that approves the transfer to the ONP        | Ley 32123, article 13                                 |
 | Decree named by article 132 of D. Leg. 1053         | Customs, articles 132, 140 and 150                    |
