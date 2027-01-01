@@ -1,0 +1,31 @@
+{
+  "title": "TUO de la Ley del Mercado de Valores, Decreto Legislativo 861",
+  "state": "verified",
+  "start": "2023-02-11",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-supremo-020-2023-ef"
+    ],
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Título I$)",
+      "^\\(Textos?\\s+(?:según|incorporados?|adicionados?|agregados?)(?:(?!\\n\\n|\\nArtículo )[\\s\\S]){0,400}?(?:\\d|Renta|CONASEV)\\.?\\)?\\.?$(?!\\n(?:N°|Nº|del ))"
+    ]
+  },
+  "articles": 354,
+  "captures": [
+    {
+      "id": "H1340226",
+      "first_line": "Título I",
+      "occurrence": 1
+    }
+  ],
+  "quoted_articles": [
+    "H1340226:3589",
+    "H1340226:3597",
+    "H1340226:3607",
+    "H1340226:3611",
+    "H1340226:3613",
+    "H1340226:3621"
+  ],
+  "origins": true
+}

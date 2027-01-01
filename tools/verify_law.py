@@ -11,6 +11,8 @@ import argparse
 from laws import comparison, compilation, law_folder, publications
 
 FIRST_FIELDS = ("title", "state", "start", "comparison")
+# What a person states about the reference, which the acts do not tell.
+DECLARED_FIELDS = ("other_publications", "running_heads", "column")
 
 
 def reference_of(key):
@@ -21,10 +23,10 @@ def reference_of(key):
         raise ValueError(f"{key}: not archived yet: {', '.join(missing)}")
 
     corrections = filter(None, (publications.archived(f"fe-de-erratas-{act}") for act in archived))
-    others = compilation.instrument(key).get("comparison", {}).get("other_publications", [])
+    declared = compilation.instrument(key).get("comparison", {})
+    others = declared.get("other_publications", [])
     reference = {"publications": [*filter(None, archived.values()), *corrections, *others]}
-    if others:
-        reference["other_publications"] = others
+    reference |= {field: declared[field] for field in DECLARED_FIELDS if field in declared}
     if without_publication:
         reference["without_publication"] = without_publication
     return reference

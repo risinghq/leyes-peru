@@ -174,13 +174,18 @@ def bulletin_of_congress(day):
 
 
 def exists(address):
-    try:
-        with urlopen(Request(address, method="HEAD"), timeout=60) as response:
-            return response.headers.get_content_type() == "application/pdf"
-    except HTTPError as error:
-        if error.code == 404:
-            return False
-        raise
+    """The server of Congress answers 503 when it is busy. That does not say if the booklet is there."""
+    for attempt in range(ATTEMPTS):
+        time.sleep(attempt * PAUSE)
+        try:
+            with urlopen(Request(address, method="HEAD"), timeout=60) as response:
+                return response.headers.get_content_type() == "application/pdf"
+        except HTTPError as error:
+            if error.code == 404:
+                return False
+        except (OSError, HTTPException):
+            continue
+    raise ValueError(f"could not ask for {address}")
 
 
 # The page

@@ -1,0 +1,44 @@
+{
+  "title": "Decreto Legislativo que regula la calificación de los sujetos que deben cumplir obligaciones administradas y/o recaudadas por la SUNAT, conforme a un perfil de cumplimiento",
+  "state": "verified",
+  "start": "2022-03-20",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1535"
+    ]
+  },
+  "articles": 12,
+  "captures": [
+    {
+      "id": "H1307521",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "quoted_articles": [
+    "H1307521:429",
+    "H1307521:441",
+    "H1307521:459",
+    "H1307521:471",
+    "H1307521:483",
+    "H1307521:493",
+    "H1307521:501",
+    "H1307521:513",
+    "H1307521:535",
+    "H1307521:543",
+    "H1307521:551",
+    "H1307521:563"
+  ],
+  "own_starts": [
+    {
+      "start": "2023-12-31",
+      "units": [
+        "complementarias-modificatorias-septima"
+      ],
+      "clause": "salvo lo dispuesto en la séptima disposición complementaria modificatoria que lo hace con la entrada en vigor del reglamento del presente decreto legislativo",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2249423-4",
+      "criterion": "Es el Decreto Supremo 320-2023-EF, publicado el 30 de diciembre de 2023. No fija otra fecha, así que rige desde el día siguiente (Constitución, artículo 109)."
+    }
+  ]
+}

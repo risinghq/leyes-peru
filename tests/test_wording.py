@@ -92,6 +92,8 @@ class OriginTest(unittest.TestCase):
             "(Artículo 12, Decreto Legislativo Nº 109)",
             "(Art. 20, inc. a), Dec. Leg. Nº 708)",
             "(Primera Disposición Final, Dec. Leg. Nº 708)",
+            "(Texto según el artículo 20 del Decreto Legislativo Nº 861)",
+            "(Textos incorporados como párrafos finales del artículo 20 del Decreto Legislativo Nº 861, según la Ley Nº 30050).",
         ):
             with self.subTest(origin=origin):
                 self.assertEqual(self.without_origins(self.RULE, origin), [self.RULE])

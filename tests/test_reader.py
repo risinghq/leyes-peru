@@ -91,6 +91,24 @@ class AddedBlockTest(unittest.TestCase):
         self.assertEqual(self.issues_of("”"), [])
 
 
+class RepealedBlockTest(unittest.TestCase):
+    def test_the_articles_that_the_repeal_spares_stay_in_force(self):
+        reader = Reader("1995-01-07", "ley-1", {}, acts={"ley-27000": {"title": "Ley 27000"}})
+        lines = (
+            "TÍTULO I",
+            "DEL REGISTRO",
+            "(*) TÍTULO I, derogado por el Artículo 2 de la Ley Nº 27000, publicada el 05-12-1998,excepto los artículos 2 y 3.",
+            "Artículo 1.- Créase el registro de ferias.",
+            "Artículo 2.- El registro es público.",
+            "Artículo 3.- El registro es gratuito.",
+        )
+
+        law = reader.read([(f"H1:{number}", text) for number, text in enumerate(lines, 1)])
+
+        ends = {unit.id: unit.paragraphs[0].end for unit in law.units}
+        self.assertEqual(ends, {"titulo-i": "1998-12-06", "1": "1998-12-06", "2": None, "3": None})
+
+
 class ArticleLabelTest(unittest.TestCase):
     def test_the_dash_of_old_prints_separates_the_label_from_the_text(self):
         law = read("ARTICULO 1º—Créase el registro de ferias.", "Artículo 2o.—El Ministerio lo reglamenta.")

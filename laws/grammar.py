@@ -90,6 +90,7 @@ ANNOUNCED_CHANGE = re.compile(
     r"(?!\s+\S+\s+de(?:\s+la\s+ley|l\s+[“\"]?decreto)\b)",
     re.IGNORECASE | re.DOTALL,
 )
+SPARED_ARTICLES = re.compile(r"\b(?:excepto|salvo)\s+(?:el|los)\s+art[íi]culos?\s+((?:\d+[°º]?(?:-[A-Z])?(?:,\s*|\s+y\s+)?)+)", re.IGNORECASE)
 INTERPRETATION = re.compile(r"\bse\s+resuelve\s+INTERPRETAR\b|\binfundada\s+la\s+demanda\b.{0,60}?\b(?:debiendo\s+interpretarse|debi[ée]ndose\s+INTERPRETAR)\b", re.DOTALL)
 CREDIT = re.compile(
     r"^\((?:Texto|Art[íi]culo|Numeral|P[áa]rrafo|Literal|Inciso)\b.*\bDecreto Legislativo\b.*\)$"
@@ -171,7 +172,7 @@ CITED_LABEL = re.compile(r"\b(?!y\s+p[áa]rrafo)((?:\d{1,3}|[a-zñ])(?:\.\d{1,2}
 CITED_ITEM = re.compile(r"\b(?:incisos?|literal(?:es)?|numeral(?:es)?)\s+(?:\w{1,3}\)(?:,|\s+[yeo]\b)?\s*)+", re.IGNORECASE)
 """The parenthesis of «inciso d)» closes none."""
 OMISSION = re.compile(r"\.\.\.|…")
-OMITTED_PARAGRAPH = re.compile(rf"\(?(?:{OMISSION.pattern})\)?|\(\.\)")
+OMITTED_PARAGRAPH = re.compile(rf"[(\[]?(?:{OMISSION.pattern})[)\]]?|\(\.\)")
 """SPIJ sometimes reduces the three dots in parentheses to one."""
 QUOTES = re.compile(r"[\"“”«»]")
 OPENING_QUOTE = re.compile(r"^\s*[\"“”«]\s*")
@@ -297,6 +298,12 @@ def verb(change):
 def is_title(text, maximum=220):
     """MAXIMUM can be higher when the text follows the number of its article: a long title there is not a paragraph."""
     return len(text) < maximum and not text.endswith((".", ";", ":", ",", "”", "»", '"', ")")) and label(text) is None
+
+
+def spared_articles(text):
+    """The articles that the repeal of a block leaves in force."""
+    exception = SPARED_ARTICLES.search(text)
+    return frozenset(re.findall(r"\d+(?:-[A-Z])?", exception[1])) if exception else frozenset()
 
 
 def scope(unit):

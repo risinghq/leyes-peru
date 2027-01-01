@@ -45,3 +45,8 @@ pages and the catalog name what was searched.
 - The official printing of the
   [Código de Comercio](laws/codes.md#código-de-comercio) of 1902, which is not
   open to read. The code is compared with a private edition.
+- The gazette of November 13, 1991, with D. Leg. 757. The law is compared with
+  the text of Congress and a private edition, and its record marks the words
+  that only SPIJ has.
+- The erratum of Ley 26332, of 1994. SPIJ marks the place in its first final
+  provision, and the copy of Congress reads the same.

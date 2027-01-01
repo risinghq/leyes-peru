@@ -56,8 +56,11 @@ def read_edition(code, address):
 
 
 def editions(day):
-    """The text of each edition of the day, by its address."""
-    return {address: read_edition(code, address) for code, address in gazette.editions(day).items()}
+    """The text of each edition of the day, by its address, and the reason when a server does not give them."""
+    try:
+        return {address: read_edition(code, address) for code, address in gazette.editions(day).items()}, None
+    except ValueError as failure:
+        return {}, str(failure)
 
 
 def announcements(act, day):
@@ -101,15 +104,16 @@ def archive(act, day, cutting, sheets, address):
     })
 
 
-def gather(act, day, paragraphs, of_the_day):
-    """Archive the act and return what happened, in one line."""
+def gather(act, day, paragraphs, of_the_day, failure):
+    """Archive the act and return what happened, in one line. Without the editions, the announcements can have it."""
     found = best_cutting(act, paragraphs, of_the_day)
     if not found or found[0] < REQUIRED_SHARE:
         found = best_cutting(act, paragraphs, of_the_day | announcements(act, day))
     if not found:
         days = [] if act.startswith(gazette.CORRECTION) else gazette.other_days(act, day)
         hint = f". It came out on {', '.join(days)}" if days else ""
-        return f"{act} {day}: no edition or announcement of the day prints it{hint}"
+        reason = failure or "no edition or announcement of the day prints it"
+        return f"{act} {day}: {reason}{hint}"
 
     share, cutting, sheets, address = found
     if share < REQUIRED_SHARE:
@@ -147,7 +151,7 @@ def main():
         by_day = dict(zip(days, processes.map(editions, days)))
 
     for (act, day), paragraphs in sorted(wanted.items(), key=str):
-        print(gather(act, day, paragraphs, by_day[day]) if day else f"{act}: the capture does not give its date")
+        print(gather(act, day, paragraphs, *by_day[day]) if day else f"{act}: the capture does not give its date")
 
 
 if __name__ == "__main__":

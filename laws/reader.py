@@ -384,10 +384,10 @@ class Reader:
     def close_block(self, division, line, act, verb=REPLACED_BLOCK):
         self.close_path(tuple(self.division_path(division).items()), line, act, verb)
 
-    def close_path(self, path, line, act, verb):
+    def close_path(self, path, line, act, verb, spared=()):
         self.announced_repeals.pop(path, None)
         for unit in self.units.values():
-            if unit.path[: len(path)] != path:
+            if unit.path[: len(path)] != path or unit.id in spared:
                 continue
             applicable = self.act_for_unit(act, unit.id)
             replaced = [p for p in unit.paragraphs if p.end is None and p.start <= applicable.start]
@@ -981,7 +981,7 @@ class Reader:
             division = g.DIVISION.match((change[1] + change[2]).upper())
             cited = tuple(self.division_path(division).items()) if division else None
             if cited and tuple(self.path.items())[:len(cited)] == cited:
-                self.close_block(division, number, act, verb)
+                self.close_path(cited, number, act, verb, g.spared_articles(text))
                 return
         if verb == "derogad" and scope == "block" and self.repeal_block(number, text, act, change[1] + change[2]):
             return
@@ -1037,7 +1037,7 @@ class Reader:
         elif not act.dated or act.id not in self.acts:
             self.issue(line, "derogación de un bloque por una norma sin registrar en catalog/acts", text)
         else:
-            self.repealed_blocks.append((cited, line, act, "derogad"))
+            self.repealed_blocks.append((cited, line, act, "derogad", g.spared_articles(text)))
         return True
 
     def is_repealed_by(self, act):
@@ -1353,5 +1353,5 @@ class Reader:
 
 def numbers_an_item(mark, text):
     """«(1) Hasta el 10 %» numbers an item of the law: it names no act and does not comment on the text."""
-    comments = g.CHANGE.match(text) or g.NOTE.match(text) or a.ACT.search(text) or a.PUBLICATION.search(text)
+    comments = g.CHANGE.match(text) or g.NOTE.match(text) or a.ACT.search(text) or a.PUBLICATION.search(text) or a.NUMERIC_PUBLICATION.search(text)
     return "*" not in mark and comments is None

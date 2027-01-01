@@ -16,8 +16,8 @@ The list does not contain every law in force. It was compared with the subject
 index of SPIJ, which [`catalog/spij-index.csv`](../../catalog/spij-index.csv)
 keeps. `python -m laws index` prints the state of each one, and `--state absent`
 prints those the archive lacks. `--state act-only` prints those it has only as
-an act that changed another law. Most of them also have rules of their own, and
-their text is still missing here.
+an act that changed another law, without their own text. None is left in that
+state.
 
 The absent entries all appear under territorial demarcation. The title of each
 one was read, and those without a title were opened. Each one concerns a single
@@ -39,6 +39,8 @@ These laws of the index stay out because they are repealed or wrongly linked:
 | D. Leg. 638 | The same rule as Ley 9024                                                                                                             |
 | Ley 29426   | Ley 32114 repealed it, published on September 3, 2024, from 90 days later                                                             |
 | Ley 28411   | D. Leg. 1440 repealed it from January 1, 2019, except final provisions 4, 7, 8, 10, 12 and 13 and transitory ones 2, 3, 4, 6, 7 and 9 |
+| Ley 28677   | D. Leg. 1400 repealed it from March 3, 2025                                                                                           |
+| Ley 26182   | The index links it to a list. It only restores article 11 of D. Leg. 688, which the archive applies                                   |
 | Ley 26891   | Leyes 27082 and 29477 repealed it. The index prints it as Ley 26821 (H661021). The real Ley 26821 is H775246, and it is archived      |
 
 The index has a second wrong number: H921099 is Ley 28778, not Ley 28779.
@@ -103,6 +105,7 @@ decree it orders.
 | Telecommunications, D. S. 013-93-TCC    | D. Leg. 702 | A copy typed for Congress                                                |
 | Mining, D. S. 014-92-EM                 | D. Leg. 109 | Two editions of the ministry and the decrees of 1981 and 1991 it gathers |
 | Sales and excise taxes, D. S. 055-99-EF | D. Leg. 821 | The gazette of April 15, 1999, and the text that SUNAT publishes         |
+| Securities market, D. S. 020-2023-EF    | D. Leg. 861 | The gazette of February 10, 2023                                         |
 
 - **Old numbers.** Some laws cite the decree and not the consolidated text. Ley
   32387, for one, changes D. Leg. 821.

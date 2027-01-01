@@ -1,0 +1,34 @@
+{
+  "title": "Ley que regula la Hipoteca Inversa",
+  "state": "verified",
+  "start": "2018-09-06",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-30741"
+    ]
+  },
+  "articles": 9,
+  "captures": [
+    {
+      "id": "H1203472",
+      "first_line": "Artículo 1. Objeto de la Ley",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su"
+    }
+  ],
+  "quoted_articles": [
+    "H1203472:152",
+    "H1203472:191"
+  ],
+  "own_starts": [
+    {
+      "start": "2018-03-29",
+      "units": [
+        "complementarias-finales-primera"
+      ],
+      "clause": "La presente ley entra en vigencia a partir del día siguiente de la publicación de su reglamento, con excepción de la primera disposición complementaria final, que entra en vigencia el día siguiente de su publicación.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30741-LEY.pdf",
+      "criterion": "La ley se publicó el 28 de marzo de 2018."
+    }
+  ]
+}

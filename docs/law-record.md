@@ -62,8 +62,9 @@ Add one of these only when the capture needs it:
   somewhere else. The key gives the line of the heading, the line of the
   annotation and the act.
 - `origins: true`: a consolidated text prints under each article the old
-  provision it comes from, as in "(Art. 20, inc. a), Dec. Leg. Nº 708)". The
-  reader drops those lines and keeps the mark of an amendment that follows one.
+  provision it comes from, as in "(Art. 20, inc. a), Dec. Leg. Nº 708)" or
+  "(Texto según el artículo 20 del Decreto Legislativo Nº 861)". The reader
+  drops those lines and keeps the mark of an amendment that follows one.
 - `titles_with_stop`: the capture prints the title of an article on the line
   above it and ends it with a period. `except` lists the lines that look like a
   title and are the end of the previous article.

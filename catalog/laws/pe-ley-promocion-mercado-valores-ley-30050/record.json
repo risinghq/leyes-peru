@@ -1,0 +1,82 @@
+{
+  "title": "Ley de Promoción del Mercado de Valores",
+  "state": "verified",
+  "start": "2013-06-27",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-30050",
+      "elperuano-decreto-de-urgencia-013-2020"
+    ]
+  },
+  "articles": 14,
+  "captures": [
+    {
+      "id": "H1081359",
+      "first_line": "Artículo 1. Mercado de inversionistas institucionales",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente Constitucional de la"
+    }
+  ],
+  "quoted_articles": [
+    "H1081359:87",
+    "H1081359:105",
+    "H1081359:134",
+    "H1081359:171",
+    "H1081359:183",
+    "H1081359:198",
+    "H1081359:226",
+    "H1081359:229",
+    "H1081359:236",
+    "H1081359:241",
+    "H1081359:251",
+    "H1081359:256",
+    "H1081359:272",
+    "H1081359:280",
+    "H1081359:286",
+    "H1081359:291",
+    "H1081359:306",
+    "H1081359:309",
+    "H1081359:317",
+    "H1081359:329",
+    "H1081359:354",
+    "H1081359:380",
+    "H1081359:402",
+    "H1081359:429",
+    "H1081359:448",
+    "H1081359:460",
+    "H1081359:478",
+    "H1081359:489",
+    "H1081359:528"
+  ],
+  "own_starts": [
+    {
+      "start": "2013-07-01",
+      "units": [
+        "13"
+      ],
+      "clause": "con excepción de lo dispuesto en el artículo 13 y en el inciso 2 de la única disposición complementaria derogatoria, que entran en vigencia a partir del primer día del mes siguiente de su publicación",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30050.pdf",
+      "criterion": "La ley se publicó el 26 de junio de 2013."
+    },
+    {
+      "start": "2013-07-01",
+      "units": [
+        "complementaria-derogatoria-unica"
+      ],
+      "paragraph": "2. Los numerales 1 y 7 del Apéndice II",
+      "clause": "y en el inciso 2 de la única disposición complementaria derogatoria, que entran en vigencia a partir del primer día del mes siguiente de su publicación",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30050.pdf",
+      "criterion": "La ley se publicó el 26 de junio de 2013."
+    },
+    {
+      "start": "2014-01-01",
+      "units": [
+        "11",
+        "12"
+      ],
+      "clause": "y en los artículos 11 y 12, que entran en vigencia a partir del 1 de enero de 2014",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30050.pdf",
+      "criterion": "Primera Disposición Complementaria Final."
+    }
+  ]
+}

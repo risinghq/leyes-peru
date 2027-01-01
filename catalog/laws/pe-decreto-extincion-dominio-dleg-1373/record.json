@@ -1,0 +1,29 @@
+{
+  "title": "Decreto Legislativo sobre Extinción de Dominio",
+  "state": "verified",
+  "start": "2019-02-02",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1373",
+      "elperuano-ley-32326"
+    ]
+  },
+  "articles": 54,
+  "captures": [
+    {
+      "id": "H1213128",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "quoted_articles": [
+    "H1213128:1114",
+    "H1213128:1119",
+    "H1213128:1133",
+    "H1213128:1141",
+    "H1213128:1152",
+    "H1213128:1163",
+    "H1213128:1182"
+  ]
+}

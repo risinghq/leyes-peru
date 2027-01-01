@@ -36,13 +36,14 @@ def save(location, content, record):
     """Archive a text and its data, with the hash of the text."""
     require_https(record["url"])
     file = ROOT / location
+    file.parent.mkdir(exist_ok=True)
     file.write_bytes(content)
     file.with_suffix(".json").write_text(to_json(record | {"sha256": digest(content)}), encoding="utf-8")
 
 
 def source(key):
     if key not in index():
-        raise ValueError(f"capture not archived in fuentes: {key}")
+        raise ValueError(f"capture not archived in sources: {key}")
     return index()[key]
 
 
@@ -101,5 +102,5 @@ def check():
     archived = {path for path in (ROOT / "sources").rglob("*") if path.is_file()}
     if archived != registered:
         loose = sorted(str(path.relative_to(ROOT)) for path in archived ^ registered)
-        raise ValueError(f"texts without their data in fuentes: {loose}")
+        raise ValueError(f"texts without their data in sources: {loose}")
     return len(index())
