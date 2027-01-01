@@ -1,0 +1,31 @@
+{
+  "titulo": "Decreto Legislativo que aprueba las normas de ajuste integral por inflación de los estados financieros",
+  "estado": "verificado",
+  "desde": "1990-04-01",
+  "contraste": {
+    "publicaciones": [
+      "congreso-decreto-legislativo-561"
+    ],
+    "sin_publicacion": {
+      "decreto-supremo-116-90-ef": "El Peruano no ofrece en línea ediciones de 1990 y el Congreso no publica decretos supremos."
+    }
+  },
+  "articulos": 10,
+  "cuadros": [
+    "H747080:104"
+  ],
+  "capturas": [
+    {
+      "id": "H747080",
+      "inicio": "Artículo 1.- Apruébase las normas de ajuste integral por",
+      "ocurrencia": 1,
+      "fin": "POR TANTO:",
+      "anexos": [
+        {
+          "unidad": "anexo-1",
+          "inicio": "ANEXO Nº 1"
+        }
+      ]
+    }
+  ]
+}

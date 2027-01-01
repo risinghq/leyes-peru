@@ -1,0 +1,39 @@
+{
+  "titulo": "Ley de Promoción y Desarrollo Agrario",
+  "estado": "verificado",
+  "desde": "1980-12-11",
+  "contraste": {
+    "publicaciones": [
+      "elperuano-decreto-legislativo-2",
+      "elperuano-decreto-legislativo-45",
+      "elperuano-ley-24030"
+    ],
+    "sin_publicacion": {
+      "decreto-supremo-009-86-ag": "Se buscó en el diario oficial, en el Congreso y en la web."
+    }
+  },
+  "articulos": 82,
+  "capturas": [
+    {
+      "id": "H722068",
+      "inicio": "TITULO I",
+      "ocurrencia": 1,
+      "fin": "POR TANTO:"
+    }
+  ],
+  "citados": [
+    "H722068:459",
+    "H722068:462",
+    "H722068:468",
+    "H722068:471",
+    "H722068:474",
+    "H722068:484",
+    "H722068:494",
+    "H722068:497",
+    "H722068:500",
+    "H722068:521",
+    "H722068:530",
+    "H722068:539",
+    "H722068:571"
+  ]
+}
