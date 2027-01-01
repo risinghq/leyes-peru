@@ -1,36 +1,11 @@
-# Delivery plan
+# Gaps in the sources
 
-The goal is a national archive in which every version of a law leads to an
-official source, and every amendment by Congress leads to its bill and its
-votes.
-
-This page lists only open work. [Notes on the laws](laws.md) holds what is
-settled, with its sources. These commands print the current figures:
-
-```sh
-python -m laws coverage
-python -m laws check
-```
-
-## State
-
-On January 1, 2027 the archive has 1,393 texts, all `verified`. Every law in the
-list of El Peruano is among them. The Código de Comercio is verified against a
-private edition, because the official one of 1902 is not open to read.
-[The notes](laws.md) say where it is.
-
-## Grow the archive
-
-The backlog is empty. The index of SPIJ still has laws that the archive lacks,
-which `python -m laws index --state absent` prints. Each one only creates or
-changes a single district, province or department, and stays out.
-
-The next laws come from El Peruano as they are published. Compare the index of
-SPIJ again from time to time, since it can list laws it lacked before.
+What no official source gives yet. [Keep the archive current](update.md) says
+when to look again.
 
 ## Waiting for a publication
 
-Look for these each month. The archive shows the earlier text until they appear.
+The archive shows the earlier text until these appear.
 
 | Waits for                                           | Affects                                               |
 | --------------------------------------------------- | ----------------------------------------------------- |
@@ -55,26 +30,18 @@ Look for these each month. The archive shows the earlier text until they appear.
 | Regulation of D. Leg. 1623                          | Sales tax, article 49-B                               |
 | Computer systems of Resolution 00272-2026-SUNARP/SN | Company registry, articles 35, 35-A and 122           |
 
-## Gaps without a known source
+## Not found
 
-Do not search for these again without a new lead. The notes and the catalog name
-what was searched.
+These were searched without result. Look again only with a new lead. The linked
+pages and the catalog name what was searched.
 
-- Bills of 1992 to 1995: no register was found.
-- The bill of 22 amending laws: eight of the first four laws, three of the
-  organic laws, nine of the laws that only SPIJ lists, and Leyes 25002
-  and 25224.
-- The names of four constitutional votes of 1994 and 1995.
-- The calendar of districts of Ley 29499, for articles 29-A and 52 of the Penal
-  Code.
-
-## Routine work
-
-Run these after each change in the law, and at least once a month:
-
-1. Capture the Constitution and the codes again and ingest the differences.
-2. Update the bill registers of 2026 and the national inventory.
-3. Link new amending laws to their bills, and add the names of their votes.
-4. Run `mise run check`.
-
-[Adding and updating sources](ingestion.md) has the commands.
+- The registers of the bills of 1992 to 1995.
+- [The bills of 22 amending laws](laws/bills-and-votes.md#laws-without-a-known-bill),
+  each with a `gap` in `catalog/bill-files/`.
+- The names of four votes of 1994 and 1995 on
+  [reforms of the Constitution](laws/constitution.md).
+- The calendar of districts of Ley 29499, for
+  [articles 29-A and 52 of the Penal Code](laws/penal-code.md#annotations-without-effect-on-dated-text).
+- The official printing of the
+  [Código de Comercio](laws/codes.md#código-de-comercio) of 1902, which is not
+  open to read. The code is compared with a private edition.

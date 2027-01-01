@@ -18,7 +18,7 @@ fails the check.
 
 ## Sources
 
-Every archived text in [`sources/`](../fuentes) has a `.json` file of the same
+Every archived text in [`sources/`](../sources) has a `.json` file of the same
 name beside it, with its publisher, URL, capture date and SHA-256 hash. The
 field `official` says whether a State body publishes the copy. A law whose
 official printing is not open can be compared with a private one: then `show`
@@ -149,7 +149,7 @@ points to the published paragraphs and identifies the text they replace.
 against the annotation, then applies the text under the TUO's article numbers.
 The same file carries acts published after the capture (`without_note`), which
 take their date from `catalog/acts/`. The fields are in
-[Adding and updating sources](ingestion.md#amendments-announced-without-their-text).
+[Write a change that the capture lacks](amendments.md#amendments-announced-without-their-text).
 
 A ruling can order how a text must be read without changing it. The archive
 shows that reading as a notice on the article, from the day the ruling binds
@@ -165,8 +165,8 @@ The Constitution admits no entry `to-review`. A law with one has the state
 `in-review`, never `verified`. The other three states do not block a law: they
 describe the sources, not pending work.
 
-When a ruling strikes down some words of an article, a resolution names them.
-The archive closes the paragraph and opens one without those words. It does not
+When a ruling strikes down some words of an article, a decision names them. The
+archive closes the paragraph and opens one without those words. It does not
 repair the grammar of what is left.
 
 ## Comparison with a reference edition
@@ -198,14 +198,13 @@ appear.
 `review/<law>-comparison.tsv` lists the differences with their class and reason.
 The reasons are in `comparison.json`, in the folder of the law. A rule gives the
 reason for the promulgation formula and its signatures.
-[Adding and updating sources](ingestion.md) explains how to decide one.
+[Decide a difference](comparison.md) explains how.
 
-A law takes the state `verified` when it meets four conditions. The check stops
+A law takes the state `verified` when it meets three conditions. The check stops
 when a law with that state fails one of the first two:
 
 - It has no annotation `to-review`.
 - Each of these differences has a reason, in both directions.
-- Each amending law of Congress has a bill or a recorded gap.
 - Its dates follow the commencement that the sources give.
 
 An annotation `undated` or `awaiting-regulation` does not block it: the gap is
@@ -291,11 +290,13 @@ can have another number than its bill, so the file keeps both.
 ## Bills and votes of the amending laws
 
 [`catalog/bill-files/`](../catalog/bill-files) links each law that amends a code
-to its bill. A law without a known bill has a `gap` in its place. It can still
-have steps, each with its own source. Bills of the Democratic Constituent
-Congress of 1993-1995 end in `-CCD` and have no register, so the check cannot
-look them up. The `state` of a step decides whether it is an approval. The words
-of `detail` do not, because committee reports also say "por unanimidad".
+to its bill. Most of the amending laws have a file there, and
+`python -m laws coverage` counts those without one. A file whose bill is unknown
+has a `gap` in its place. It can still have steps, each with its own source.
+Bills of the Democratic Constituent Congress of 1993-1995 end in `-CCD` and have
+no register, so the check cannot look them up. The `state` of a step decides
+whether it is an approval. The words of `detail` do not, because committee
+reports also say "por unanimidad".
 
 A law of the two chambers that started in July 2026 has two dockets. `bill` is
 the bill of the chamber that approved it first, and `review` is its number in
@@ -338,9 +339,9 @@ sent them, such as `64/81-CD-SEN`. `SN` marks a bill without a number.
 ## National inventory
 
 [`catalog/inventory.csv`](../catalog/inventory.csv) is the list of laws that El
-Peruano keeps up to date. It is the denominator of the national backlog. A law
-of the archive points to its row, and every other row is pending. A law that the
-list leaves out has no row, and must be in the index below.
+Peruano keeps up to date. A law of the archive points to its row, and every
+other row is pending. A law that the list leaves out has no row, and must be in
+the index below.
 
 [`catalog/spij-index.csv`](../catalog/spij-index.csv) is a second, wider list:
 every norm of the public subject index of SPIJ, one row each, with its number,
@@ -353,7 +354,8 @@ share one numbering. Legislative decrees have their own.
 [`catalog/index-discards.csv`](../catalog/index-discards.csv) names the entries
 that were read and are not archived, each with its reason. An entry is
 `repealed`, or `wrong-link` when SPIJ links it to another document. The rest of
-the laws without a text are `absent`: they are the backlog.
+the laws without a text are `act-only`, when the archive has them only as an act
+that changed another law, or `absent`.
 
 ## Git history
 

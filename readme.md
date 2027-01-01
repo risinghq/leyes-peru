@@ -14,27 +14,26 @@ The archive needs Python 3.12 and no other package.
 
 ## Coverage
 
-The 1993 Constitution is verified from its first day in force. It includes the
-36 reforms that Congress indexes, the bills behind them and their votes.
-
-Ten codes, the TUO of Ley 27444, nine organic laws of the State and the rules of
-Congress and its two chambers are verified: their current text was compared with
-an official edition, and each difference has a recorded reason. A query says
-when no source gives the date of a change. For the Criminal Procedure Code and
-the code on the criminal responsibility of adolescents, it also says whether the
-code already applied in a judicial district.
-
-Every law of Congress that changed these texts since 2001 leads to its bill, and
-almost every vote on them has the vote of each member. The archive gives a
-reason for each vote without names.
+- The 1993 Constitution from its first day in force, with the 36 reforms that
+  Congress indexes, their bills and their votes.
+- The codes, the organic laws, and the main laws, decree-laws, legislative
+  decrees and regulations. Every law in the national list of El Peruano is here.
+- A comparison of each text with a printing: the gazette, an official
+  compilation or a copy of Congress. Each difference has a recorded reason. The
+  Código de Comercio is compared with a private edition, and `show` says so.
+- The bill and the votes of most of the laws of Congress that amended these
+  texts, with the vote of each member when a source prints it.
+- The registers of bills of Congress from 1980 to 1992 and since 1995.
 
 ```sh
 python -m laws coverage
+python -m laws index --state absent
 ```
 
-This command measures the archive by law, period and chamber, with the
-denominator of each figure. The [delivery plan](docs/plan.md) lists what is
-missing.
+The first command measures the archive by law, period and chamber, with the
+denominator of each figure. The second prints the laws in the index of SPIJ that
+the archive lacks. [Gaps in the sources](docs/gaps.md) lists what no source
+gives.
 
 ## Queries
 
@@ -61,7 +60,7 @@ The printed editions are the [December 2023](editions/2023-12-31.md) and the
 
 ```sh
 python -m laws export-history ../constitucion
-git -C ../constitucion blame constitucion/articulos/89.md
+git -C ../constitucion blame constitution/articles/89.md
 ```
 
 The first command writes a separate repository with one commit for each group of
