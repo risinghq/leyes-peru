@@ -18,7 +18,7 @@ ROTULO_EDITORIAL = re.compile(
     re.IGNORECASE,
 )
 CITA_DE_NORMA = re.compile(
-    r"^(?:[A-Z]{1,5}\.|R\s+N[°º]|Ley|LEY|Res|Acuerdo|Directiva|DIRECTIVA|Decreto|Ordenanza|Oficio|Casaci|Exp|EXP|STC|Fe de|TUO|"
+    r"^(?:[A-Z]{1,5}\.|Const\.|Reg\.|\(Reg\)|R\s+N[°º]|Ley|LEY|Res|Acuerdo|Directiva|DIRECTIVA|Decreto|Ordenanza|Oficio|Casaci|Exp|EXP|STC|Fe de|TUO|"
     r"PROYECTO|Comunicado|COMUNICADO|Convenio|Convención|RTF|Sentencia|Pleno|Anexo|Reglamento)[^a-z]*\b.*(?:N\s*[°º.]|\d)"
 )
 

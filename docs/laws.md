@@ -711,8 +711,9 @@ The state of each depends on a text outside SPIJ:
   passage that differed from the archive was then read on the image. A mistake
   that the program and SPIJ share would not show.
 - **Amended, 86 laws.** El Peruano has no compilation of them. Each needs its
-  publication and that of every act that gave it text. All but the Código de
-  Comercio have them, match them in all their versions and are `verificado`.
+  publication and that of every act that gave it text. All have them, match them
+  in all their versions and are `verificado`. The Código de Comercio has a
+  private printing instead of the official one.
 - **Electric concessions.** SPIJ prints definition 17 of D. L. 25844 again, in
   the words of Resolution 244-2016-OS-CD. A resolution of the regulator does not
   amend a law, so the archive leaves that text out.
@@ -737,14 +738,26 @@ The index has a second wrong number: H921099 is Ley 28778, not Ley 28779.
   for 27887, 28322, 28329 and 28337.
 - **A tie on the board.** The board of Ley 32434 shows 35 to 35. The law passed
   with the votes stated aloud, which `votos_finales` holds.
-- **Código de Comercio.** SPIJ omits the text of repealed sections, so articles
-  64 to 115, 119, 434 to 556 and 883 to 952 are missing. Why article 119 is
-  missing was not checked. The corrections of Ley 1175 apply from the start.
+- **Código de Comercio.** It is compared with the Spanish text in
+  [The Commercial Laws of the World](https://archive.org/details/commerciallawsof05scru),
+  volume 5, printed in London in 1911. Four readings of its pages were put to a
+  vote, and the doubts were read on the image. Where SPIJ and that edition
+  differ, the
+  [Spanish code of 1885](https://www.boe.es/buscar/act.php?id=BOE-A-1885-6627),
+  which Peru adapted, helped to decide. SPIJ had about 350 slips. Some turned
+  the rule around, as in articles 386 and 787, which had lost a "no". The
+  corrections of Ley 1175 apply from the start.
+- **Its repealed sections.** SPIJ omits articles 64 to 115, 434 to 556 and 883
+  to 952. The archive takes them from the edition of 1911 alone, with its
+  misprints: "en juez mandará" in article 944, for example. Article 119 was
+  hidden inside 118.
 - **The printing of 1902.** HathiTrust has the
   [official edition](https://catalog.hathitrust.org/Record/100353907), but opens
   it only inside the United States. The code in the library of Congress, number
   018520, is the one of 1853. The copies of the OAS and of esford.pe are
   transcriptions without an official source.
+- **Article 307 of the Código de Comercio.** Ley 23327 replaced one paragraph,
+  and SPIJ shows it as the whole article. The other two ruled until 1984.
 - **Military code of 1980.** The copy of SPIJ for D. L. 23214 has about 150
   slips, corrected from the page images of Congress. Some turned the rule
   around, as in articles 122 and 720. The Constitutional Court put off the

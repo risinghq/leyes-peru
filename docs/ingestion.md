@@ -661,6 +661,12 @@ Some captures need one more key in `ficha.json`:
   lacks those articles. The key lists numbers and ranges such as `64..115`.
   `check` rejects any other gap. A gap may hide an article whose heading is
   misspelled, so look for it in the article before.
+- `insertos`: SPIJ omits the text of repealed articles, and a printing in
+  `fuentes/` has them. Each entry takes from the printing `id` the lines from
+  `inicio` up to `fin`, which stays out, and puts them before the line
+  `antes_de` of the capture. `ocurrencia` says which one, when that line
+  repeats. The corrections of the law do not reach these lines, and no second
+  copy checks them, so proofread them against the page images.
 - `disposiciones_omitidas`: the publication skips these dispositions. The key
   gives the numbers of each section, as in `{"complementarias-finales": [11]}`.
   `check` rejects any other gap or step back in the ordinals of a section. The

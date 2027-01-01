@@ -7,12 +7,18 @@ from leyes.corpus import ROOT
 
 CLASES = {"ley": "ley", "dleg": "decreto-legislativo", "dl": "decreto-ley", "ds": "decreto-supremo"}
 NUMERO = re.compile(r"-(?:(ley|dl|dleg)-(\d+)|(ds)-(\d+-\d+-[a-z]+))\Z")
+SIN_NUMERO = ("pe-codigo-comercio-1902",)
+"""Normas anteriores a la numeración de las leyes: su clave es también la de su publicación."""
 OFICIALES = ("elperuano", "congreso", "tc")
+PRIVADOS = ("sweet-maxwell",)
+"""Editores que imprimieron una ley cuya publicación oficial no está abierta."""
 
 
 def acto_propio(clave):
     """El acto que publicó la norma: `pe-ley-canon-ley-27506` salió como `ley-27506`.
     Un texto único ordenado sale con el decreto supremo que lo aprueba."""
+    if clave in SIN_NUMERO:
+        return clave
     hallado = NUMERO.search(clave)
     if not hallado:
         raise ValueError(f"la clave no termina en ley-N, dl-N, dleg-N o ds-N-AÑO-SECTOR: {clave}")
@@ -46,7 +52,7 @@ def archivada(acto):
     Su aclaración añade `-aclaracion`."""
     expediente = re.match(r"expediente-(\d+)-(\d{4}).*?(-aclaracion)?$", acto)
     archivo = f"exp-{expediente[1]:0>5}-{expediente[2]}{expediente[3] or ''}" if expediente else acto
-    for editor in OFICIALES:
+    for editor in (*OFICIALES, *PRIVADOS):
         if (ROOT / "fuentes" / editor / f"{archivo}.json").exists():
             return f"{editor}-{archivo}"
     return de_la_fuente_declarada(acto)

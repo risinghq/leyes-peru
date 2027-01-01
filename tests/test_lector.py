@@ -53,6 +53,19 @@ class ListaDeConcordanciasTest(unittest.TestCase):
         self.assertEqual(norma.unidades[0].parrafos[-1].texto, "B. El patrimonio suplementario suma el nivel 2 y el nivel 3.")
 
 
+    def test_la_cita_abreviada_de_un_codigo_antiguo_sigue_en_la_lista(self):
+        norma = leer(
+            "Artículo 1.- El comercio es libre.",
+            "CONCORDANCIAS:      C.C. Art. 9",
+            "Const. Art. 2 inc. 14",
+            "Reg. Mercantil, Art. 30",
+            "Artículo 2.- El comerciante lleva libros.",
+        )
+
+        self.assertEqual([parrafo.texto for parrafo in norma.unidades[0].parrafos], ["El comercio es libre."])
+        self.assertEqual(norma.pendientes, [])
+
+
 class BloqueIncorporadoTest(unittest.TestCase):
     INCORPORACION = "(*) Título incorporado por el Artículo 2 de la Ley Nº 27000, publicada el 05-12-1998, cuyo texto es el siguiente:"
 

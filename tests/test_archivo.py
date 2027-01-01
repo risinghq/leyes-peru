@@ -8,7 +8,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from leyes import contraste, expedientes
+from leyes import contraste, expedientes, normas
 
 ROOT =Path(__file__).resolve().parents[1]
 CAPTURA = "H682678"
@@ -650,6 +650,18 @@ class CodigosTest(unittest.TestCase):
             with self.subTest(articulo=articulo):
                 resultado = consulta("historial", articulo, "--norma", norma)
                 self.assertIn(f"{desde}\t{norma}", resultado.stdout)
+
+    def test_el_codigo_de_comercio_recupera_los_articulos_que_la_captura_omite(self):
+        norma = "pe-codigo-comercio-1902"
+        antes, despues = (consulta("ver", "883", "--norma", norma, "--fecha", dia) for dia in ("1932-08-27", "1932-08-28"))
+
+        self.assertIn("podrá constituirse en estado de suspensión de pagos", antes.stdout)
+        self.assertNotIn("suspensión de pagos", despues.stdout)
+        self.assertIn("edición privada, no con la publicación oficial", antes.stdout + antes.stderr)
+
+        orden = [unidad for unidad in normas.unidades(norma) if unidad.isdigit()]
+        self.assertEqual(orden[orden.index("882"):][:2], ["882", "883"])
+        self.assertEqual(orden[orden.index("952"):][:2], ["952", "953"])
 
     def test_la_constitucion_de_1979_da_dieciseis_dias_a_la_ley_sin_clausula(self):
         for norma, articulo, entrada in [

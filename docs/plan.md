@@ -14,17 +14,12 @@ python -m leyes check
 
 ## State
 
-On January 1, 2027 the archive has 1,393 texts: 1,392 `verificado` and 1
-`en revisión`. Every law in the list of El Peruano is archived and verified.
-
-## 1. Finish the Código de Comercio
-
-It waits for the official printing of 1902, which was not found open to read.
+On January 1, 2027 the archive has 1,393 texts, all `verificado`. Every law in
+the list of El Peruano is among them. The Código de Comercio is verified against
+a private edition, because the official one of 1902 is not open to read.
 [The notes](laws.md) say where it is.
-[Adding and updating sources](ingestion.md) has the steps to verify a law once
-its publications are at hand.
 
-## 2. Grow the archive
+## Grow the archive
 
 The backlog is empty. The index of SPIJ still has laws that the archive lacks,
 which `python -m leyes indice --estado ausente` prints. Each one only creates or

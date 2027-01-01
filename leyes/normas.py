@@ -1,7 +1,7 @@
 import re
 from collections import Counter
 
-from leyes import calendario, compilacion, contraste, gramatica, publicaciones, spij, suspensiones, ultractividad
+from leyes import calendario, compilacion, contraste, fuentes, gramatica, publicaciones, spij, suspensiones, ultractividad
 from leyes.compilacion import CONSTITUCION
 
 ESTADOS_DE_REVISION = (spij.POR_REVISAR, spij.SIN_FECHA, spij.POR_REGLAMENTAR, spij.SIN_EFECTO)
@@ -58,6 +58,7 @@ def avisos(clave, identificador, dia):
         yield registro["hasta"]["nota"]
     elif "corte" in registro and dia > registro["corte"]:
         yield f'La captura llega al {registro["corte"]}. No recoge cambios posteriores.'
+    yield from avisos_de_edicion_privada(clave)
     hallada = unidad(clave, identificador)
     yield from spij.lecturas_en(hallada, dia)
     yield from compilacion.avisos_territoriales(actos_en(hallada, dia), hallada.id)
@@ -66,6 +67,12 @@ def avisos(clave, identificador, dia):
     for pendiente in compilacion.lectura(clave).pendientes:
         if pendiente.unidad == identificador:
             yield f"Anotación {pendiente.estado} en {pendiente.linea}: {pendiente.motivo.rstrip('.')}. «{pendiente.anotacion}»"
+
+
+def avisos_de_edicion_privada(clave):
+    for captura in compilacion.instrumento(clave).get("contraste", {}).get("publicaciones", ()):
+        if not fuentes.fuente(captura)["oficial"]:
+            yield f"Texto contrastado con una edición privada, no con la publicación oficial: {fuentes.fuente(captura)['titulo']}."
 
 
 def avisos_sin_publicacion(clave, unidad, dia):

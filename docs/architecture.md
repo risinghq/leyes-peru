@@ -20,8 +20,10 @@ fails the check.
 
 Every archived text in [`fuentes/`](../fuentes) has a `.json` file of the same
 name beside it, with its publisher, URL, capture date and SHA-256 hash. The
-field `oficial` says whether a State body publishes the copy. A line of evidence
-is written `H682678:2466`, which is the source and the line number in its file.
+field `oficial` says whether a State body publishes the copy. A law whose
+official printing is not open can be compared with a private one: then `ver`
+says so above every article. A line of evidence is written `H682678:2466`, which
+is the source and the line number in its file.
 
 The dated text comes from SPIJ, the legal database of the Ministry of Justice.
 SPIJ prints the original wording of an article and then each change, with the

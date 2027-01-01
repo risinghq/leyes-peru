@@ -157,7 +157,7 @@ def renglones(clave, registro, textos=None):
         leidos += reemplazar_referencias(unir_definiciones(acotados), parte.get("sustituciones", ()))
     exigir_aplicadas(clave, correcciones, aplicadas)
     for inserto in registro.get("insertos", ()):
-        posicion = ubicar(leidos, inserto["antes_de"], 1)
+        posicion = ubicar(leidos, inserto["antes_de"], inserto.get("ocurrencia", 1))
         ajenos = fuentes.lineas(inserto["id"])
         leidos[posicion:posicion] = ajenos[ubicar(ajenos, inserto["inicio"], 1):ubicar(ajenos, inserto["fin"], 1)]
     return leidos

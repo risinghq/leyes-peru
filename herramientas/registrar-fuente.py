@@ -23,8 +23,11 @@ EDITORES = {
     "produce": ("elperuano", "Ministerio de la Producción"),
     "congreso": ("congreso", "Congreso de la República, Archivo Digital de la Legislación del Perú"),
     "tc": ("tc", "Tribunal Constitucional"),
+    "sweet-maxwell": ("sweet-maxwell", "Sweet & Maxwell, Londres"),
 }
 """Carpeta y nombre de quien imprimió el texto."""
+PRIVADOS = {"sweet-maxwell"}
+"""Editores sin carácter oficial: su texto sirve de contraste y no puede respaldar una enmienda."""
 PUBLICACION = re.compile(r"\AFecha de Publicación: (\d{1,2}) de (\w+) de (\d{4})\n")
 MESES = (
     "enero", "febrero", "marzo", "abril", "mayo", "junio",
@@ -70,7 +73,7 @@ def registrar_publicacion(opciones):
         "titulo": opciones.titulo,
         "editor": editor,
         "url": opciones.url,
-        "oficial": True,
+        "oficial": opciones.editor not in PRIVADOS,
         "publicacion": opciones.fecha.isoformat(),
         "captura": opciones.captura.isoformat(),
     }
