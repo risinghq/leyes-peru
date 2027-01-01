@@ -657,7 +657,7 @@ class CodigosTest(unittest.TestCase):
             ("pe-codigo-penal-dl-635", "195", "1992-03-13\tley-25404"),
             ("pe-codigo-penal-dl-635", "20", "1992-06-21\tdecreto-ley-25564"),
             ("pe-codigo-civil-dl-295", "1599", "1991-12-13\tdecreto-legislativo-757"),
-            ("pe-codigo-civil-dl-295", "2", "1993-04-23\tresolucion-ministerial-010-93-jus"),
+            ("pe-codigo-civil-dl-295", "2", "1993-07-28\tresolucion-ministerial-010-93-jus"),
         ]:
             with self.subTest(norma=norma, articulo=articulo):
                 resultado = consulta("historial", articulo, "--norma", norma)
@@ -1284,6 +1284,16 @@ class CodigosTest(unittest.TestCase):
                     self.assertIn(aviso, resultado.stderr)
                 else:
                     self.assertNotIn("en suspenso", resultado.stderr)
+
+    def test_un_texto_sin_publicacion_hallada_lo_avisa_solo_en_las_fechas_en_que_rige(self):
+        presupuesto = "pe-ley-financiamiento-presupuesto-1982-ley-23337"
+        aviso = "no se halló la publicación de decreto-supremo-008-85-ef"
+        for fecha, avisa in (("1983-01-01", False), ("1986-01-01", True)):
+            with self.subTest(fecha=fecha):
+                resultado = consulta("ver", "3", "--norma", presupuesto, "--fecha", fecha)
+
+                self.assertEqual(resultado.returncode, 0, resultado.stderr)
+                self.assertEqual(aviso in resultado.stderr, avisa)
 
     def test_un_articulo_temporal_avisa_que_vencio_hasta_que_otra_ley_lo_prorroga(self):
         for fecha, vencido in (("2010-12-31", False), ("2011-01-01", True), ("2011-06-20", False), ("2015-06-24", True)):

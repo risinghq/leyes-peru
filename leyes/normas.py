@@ -1,7 +1,7 @@
 import re
 from collections import Counter
 
-from leyes import calendario, compilacion, contraste, gramatica, spij, suspensiones, ultractividad
+from leyes import calendario, compilacion, contraste, gramatica, publicaciones, spij, suspensiones, ultractividad
 from leyes.compilacion import CONSTITUCION
 
 ESTADOS_DE_REVISION = (spij.POR_REVISAR, spij.SIN_FECHA, spij.POR_REGLAMENTAR, spij.SIN_EFECTO)
@@ -62,9 +62,17 @@ def avisos(clave, identificador, dia):
     yield from spij.lecturas_en(hallada, dia)
     yield from compilacion.avisos_territoriales(actos_en(hallada, dia), hallada.id)
     yield from suspensiones.avisos(clave, identificador, dia)
+    yield from avisos_sin_publicacion(clave, hallada, dia)
     for pendiente in compilacion.lectura(clave).pendientes:
         if pendiente.unidad == identificador:
             yield f"Anotación {pendiente.estado} en {pendiente.linea}: {pendiente.motivo.rstrip('.')}. «{pendiente.anotacion}»"
+
+
+def avisos_sin_publicacion(clave, unidad, dia):
+    buscado = contraste.actos_sin_publicacion(clave)
+    for acto in actos_en(unidad, dia):
+        if acto in buscado:
+            yield f"Texto según SPIJ, sin contrastar: no se halló la publicación de {acto}. {buscado[acto]}"
 
 
 def actos_en(unidad, dia):
@@ -148,6 +156,15 @@ def revisar_disposiciones(clave, disposiciones):
         previos[unidad.seccion] = numero
 
 
+def revisar_actos_sin_publicacion(clave):
+    dados = publicaciones.parrafos_por_acto(clave) if contraste.actos_sin_publicacion(clave) else {}
+    for acto in contraste.actos_sin_publicacion(clave):
+        if acto not in dados:
+            raise ValueError(f"{clave} declara sin publicación un acto que no le dio texto: {acto}")
+        if archivada := publicaciones.archivada(acto):
+            raise ValueError(f"{clave} declara sin publicación un acto archivado: {acto} está en {archivada}")
+
+
 def revisar_codigo(clave):
     registro = compilacion.instrumento(clave)
     articulos = [unidad for unidad in compilacion.lectura(clave).unidades if unidad.clase == "articulo"]
@@ -161,6 +178,7 @@ def revisar_codigo(clave):
         raise ValueError(f"{clave} figura como verificado y no tiene un texto de referencia")
     if registro["estado"] == "verificado" and contraste.por_decidir(clave):
         raise ValueError(f"{clave} figura como verificado y conserva diferencias por decidir")
+    revisar_actos_sin_publicacion(clave)
     calendario.revisar(clave, {unidad.id for unidad in articulos})
     ultractividad.revisar(clave, lambda identificador: spij.versiones(unidad(clave, identificador)))
     suspensiones.revisar(clave, compilacion.lectura(clave).unidades)

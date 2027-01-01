@@ -74,6 +74,16 @@ def impresos(clave):
     return textos
 
 
+def actos_sin_publicacion(clave):
+    """Los actos cuya publicación se buscó y no apareció, con lo que se buscó. Su texto es el de SPIJ y no se contrasta."""
+    return compilacion.instrumento(clave).get("contraste", {}).get("sin_publicacion", {})
+
+
+def parrafos_sin_publicacion(clave, unidad):
+    actos = actos_sin_publicacion(clave)
+    return {parrafo.texto for parrafo in unidad.parrafos if parrafo.acto in actos}
+
+
 def versiones_cotejadas(clave, unidad):
     """La versión del día de la edición. Las publicaciones no tienen un día: responden por todas las versiones."""
     contraste = compilacion.instrumento(clave)["contraste"]
@@ -87,8 +97,12 @@ def versiones_cotejadas(clave, unidad):
 def parrafos_cotejados(clave, unidad):
     versiones = [version["texto"].split("\n\n") for version in versiones_cotejadas(clave, unidad) if version["texto"]]
     if len(versiones) == 1:
-        return versiones[0]
-    return list(dict.fromkeys(parrafo for parrafos in versiones for parrafo in parrafos))
+        parrafos = versiones[0]
+    else:
+        parrafos = list(dict.fromkeys(parrafo for parrafos in versiones for parrafo in parrafos))
+
+    ajenos = parrafos_sin_publicacion(clave, unidad)
+    return [parrafo for parrafo in parrafos if parrafo not in ajenos]
 
 
 @cache

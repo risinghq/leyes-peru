@@ -3,6 +3,8 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
+from leyes import compilacion
+
 RUTA = Path(__file__).resolve().parents[1] / "herramientas" / "revisar-plazos.py"
 especificacion = importlib.util.spec_from_file_location("revisar_plazos", RUTA)
 plazos = importlib.util.module_from_spec(especificacion)
@@ -17,6 +19,7 @@ class InicioTest(unittest.TestCase):
         for clausula in (
             "La presente ley entra en vigor al día siguiente de la publicación de su reglamento",
             "La presente ley entra en vigencia al día siguiente de su publicación, con excepción del artículo 7",
+            "La presente ley entra en vigencia a los sesenta días calendario contados a partir del día siguiente de su publicación",
         ):
             with self.subTest(clausula=clausula):
                 self.assertEqual(plazos.inicios(clausula), [clausula])
@@ -47,6 +50,24 @@ class DesacordeTest(unittest.TestCase):
 
     def test_el_cambio_que_empieza_con_una_de_las_dos_leyes_es_correcto(self):
         self.assertEqual(self.desacordes(("pe-codigo-procesal-civil-dl-768", "1998-01-12"), ("pe-ley-posterior-ley-99999", "2030-06-01")), [])
+
+
+class ClausulaDesoidaTest(unittest.TestCase):
+    DROGAS = "pe-ley-represion-trafico-drogas-dl-22095"
+
+    def desoidas(self, dia, registros):
+        """El Decreto Legislativo 122 salió el 15 de junio de 1981 y dice regir al día siguiente."""
+        with mock.patch.object(compilacion, "actos", return_value=registros):
+            return list(plazos.desoidas({"decreto-legislativo-122": {(self.DROGAS, dia)}}))
+
+    def test_el_plazo_de_la_constitucion_no_vale_si_el_acto_fija_su_inicio(self):
+        hallados = self.desoidas("1981-07-01", {})
+
+        self.assertEqual(hallados, [("decreto-legislativo-122", "1981-06-16", self.DROGAS, "1981-07-01")])
+
+    def test_el_dia_que_manda_el_acto_y_el_que_ya_se_registro_son_correctos(self):
+        self.assertEqual(self.desoidas("1981-06-16", {}), [])
+        self.assertEqual(self.desoidas("1981-07-01", {"decreto-legislativo-122": {"vigencia": {"desde": "1981-07-01"}}}), [])
 
 
 if __name__ == "__main__":

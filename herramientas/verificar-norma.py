@@ -17,13 +17,16 @@ from leyes import carpeta, compilacion, contraste, publicaciones
 def verificar(clave):
     """Escribe la ficha con su contraste y devuelve las diferencias por decidir y las anotaciones por revisar."""
     archivadas = {acto: publicaciones.archivada(acto) for acto in publicaciones.parrafos_por_acto(clave)}
-    faltan = [acto for acto, archivada in archivadas.items() if not archivada]
+    sin_publicacion = contraste.actos_sin_publicacion(clave)
+    faltan = [acto for acto, archivada in archivadas.items() if not archivada and acto not in sin_publicacion]
     if faltan:
         raise ValueError(f"{clave}: falta archivar {', '.join(faltan)}")
 
     ficha = compilacion.instrumento(clave)
     fes_de_erratas = filter(None, (publicaciones.archivada(f"fe-de-erratas-{acto}") for acto in archivadas))
-    ficha["contraste"] = {"publicaciones": [*archivadas.values(), *fes_de_erratas]}
+    ficha["contraste"] = {"publicaciones": [*filter(None, archivadas.values()), *fes_de_erratas]}
+    if sin_publicacion:
+        ficha["contraste"]["sin_publicacion"] = sin_publicacion
     decididas = contraste.decisiones(clave)
     pendientes = [diferencia for diferencia, decision in zip(contraste.diferencias(clave), decididas) if not decision]
     pendientes += [(anotacion.unidad, f"{anotacion.motivo}: {anotacion.anotacion}") for anotacion in compilacion.lectura(clave).por_revisar]

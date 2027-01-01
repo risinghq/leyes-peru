@@ -7,6 +7,9 @@ es una pista, y se decide al leer la ley. Un inicio se registra con `desde` o `c
 
 Un «desacorde» es una ley que cambia a otra en un día en que ninguna parte suya empieza a regir. La fecha del cambio
 se registra en la `vigencia` del acto.
+
+Una «cláusula desoída» es la de un acto que dice regir al día siguiente de publicarse y cuyo cambio está puesto otro día.
+Entre 1980 y 1993 una ley sin cláusula regía al decimosexto día, y es lo que se aplica si el acto no registra la suya.
 """
 
 import argparse
@@ -19,7 +22,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from leyes import carpeta, compilacion, fuentes
+from leyes import carpeta, compilacion, fuentes, publicaciones
 
 FRASE = r"[^.;]"
 CANTIDAD = r"(?:\S+ ){1,4}(?:días|meses|años?)"
@@ -35,6 +38,8 @@ TERMINO = re.compile(rf"{FRASE}{{0,90}}\b{RIGE},? {PLAZO}{FRASE}{{0,160}}", re.I
 INICIO_ORDINARIO = re.compile(r"día siguiente (?:al )?de (?:la fecha de )?(?:su |la )?publicaci|día siguiente de publicad", re.I)
 PUBLICACION_DE_OTRO_ACTO = re.compile(r"publica\S* (?:[^,.;]{0,60} )?(?:del?|su|el|la|los) (?:\S+ )?(?:reglament|decreto supremo|resoluci)", re.I)
 SALVEDAD = re.compile(r"\b(?:except|excepci|salvo\b)", re.I)
+PLAZO_CONTADO = re.compile(rf"\b(?:a los|luego de|transcurrid\S+|después de) {CANTIDAD}|\bcontad[oa]s? ", re.I)
+"""«A los sesenta días contados a partir del día siguiente de su publicación» no es el día siguiente."""
 CLASES_DE_ACTO = {"ley": "ley", "dleg": "decreto-legislativo", "dl": "decreto-ley", "du": "decreto-de-urgencia"}
 ACTO_EN_CLAVE = re.compile(r"-(ley|dleg|dl|du)-(\d[\d-]*)$")
 
@@ -83,6 +88,28 @@ def desacordes(cambios):
                 yield clave, ficha["desde"], modificada, dia
 
 
+def manda_al_dia_siguiente(acto):
+    """Si la publicación archivada del acto lo pone en vigencia al día siguiente, sin otra cláusula de inicio."""
+    texto = " ".join(fuentes.texto(publicaciones.archivada(acto)).split())
+    halladas = [hallado[0] for hallado in INICIO.finditer(texto)]
+    return bool(halladas) and all(solo_ordinaria(clausula) for clausula in halladas)
+
+
+def desoidas(cambios):
+    """Los cambios puestos en un día que contradice la cláusula del acto que los hizo."""
+    fichas = compilacion.instrumentos()
+    for acto, puestos in sorted(cambios.items()):
+        archivada = publicaciones.archivada(acto)
+        es_su_impreso = archivada and archivada.endswith(acto)
+        if not es_su_impreso or "vigencia" in compilacion.actos().get(acto, {}):
+            continue
+        publicado = date.fromisoformat(fuentes.indice()[archivada]["publicacion"])
+        siguiente = (publicado + timedelta(days=1)).isoformat()
+        otros = [(clave, dia) for clave, dia in sorted(puestos) if dia != siguiente and dia not in dias_de_inicio(fichas[clave])]
+        if otros and manda_al_dia_siguiente(acto):
+            yield from ((acto, siguiente, clave, dia) for clave, dia in otros)
+
+
 def clausulas(clave):
     """Las cláusulas sin respuesta en la ficha, con la clase y la unidad de cada una."""
     ficha = compilacion.instrumento(clave)
@@ -110,7 +137,7 @@ def inicios(texto):
 
 def solo_ordinaria(clausula):
     """«Al día siguiente de la publicación de su reglamento» no es ordinaria: la ley espera a otro acto."""
-    if PUBLICACION_DE_OTRO_ACTO.search(clausula) or SALVEDAD.search(clausula):
+    if any(patron.search(clausula) for patron in (PUBLICACION_DE_OTRO_ACTO, SALVEDAD, PLAZO_CONTADO)):
         return False
     return bool(INICIO_ORDINARIO.search(clausula))
 
@@ -135,6 +162,9 @@ def main():
     for clave, desde, modificada, dia in desacordes(cambios):
         if not pedidas or clave in pedidas:
             print(f"{clave} | desde {desde} | desacorde | {modificada} | la cambia desde {dia}")
+
+    for acto, siguiente, clave, dia in desoidas(cambios):
+        print(f"{clave} | {acto} | cláusula desoída | rige desde {siguiente} | la cambia desde {dia}")
 
 
 if __name__ == "__main__":

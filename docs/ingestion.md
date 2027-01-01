@@ -488,6 +488,13 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
    none of its own parts starts. One of the two dates is wrong. Correct the
    `desde` of the law, or record the start of its changes in `catalogo/actos/`.
 
+   A line marked `cláusula desoída` says that an amending act orders its own
+   start for the day after its publication, but its changes start on another
+   day. This happens with acts of 1980 to 1993: without a clause, those started
+   on the 16th day. Copy the clause to the `vigencia` of the act in
+   `catalogo/actos/`. The tool reads only acts whose printing is archived, and
+   it misses a clause that the scan garbled.
+
    A law may wait for its regulation. Search El Peruano for that act by its
    number: `numeroDispositivo` holds it. If the regulation is not published yet,
    suspend every unit from the first day with `"indefinida": true`, and add the
@@ -583,6 +590,12 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
    If one is missing, the tool names it and writes nothing. The law has no
    `contraste` and stays `en revisión`. The comparison also covers a text that
    another act changed before it ruled, which no version of the law shows.
+
+   When a wide search does not find the publication of one act, name the act in
+   `contraste.sin_publicacion` of `ficha.json` and say where you searched. The
+   tool then compares every other text, and `ver` warns that the texts of that
+   act come from SPIJ alone. The act must have given the law a text and must not
+   be archived; the reader rejects the entry otherwise.
 
    Look for the fe de erratas of each act, usually in the sixteen days after it.
    The capture marks what it corrected with "RECTIFICADO POR FE DE ERRATAS".
