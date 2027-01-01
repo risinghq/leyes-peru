@@ -14,7 +14,7 @@ python -m leyes check
 
 ## State
 
-On December 31, 2026 the archive has 1,382 texts: 1,381 `verificado` and 1
+On January 1, 2027 the archive has 1,390 texts: 1,389 `verificado` and 1
 `en revisión`. Every law in the list of El Peruano is archived and verified.
 
 ## 1. Finish the Código de Comercio
@@ -26,12 +26,11 @@ its publications are at hand.
 
 ## 2. Grow the archive
 
-The index of SPIJ has 866 laws, decree laws and legislative decrees that the
-archive lacks. Of these, 858 only create or change a district or a province. The
-other 8 are the backlog. `python -m leyes indice --estado ausente` prints them.
-Every law of the backlog goes in, even one that only amends others or whose term
-has passed. Leave out only what was repealed. Each one needs a decision while it
-is read.
+The index of SPIJ has 858 laws, decree laws and legislative decrees that the
+archive lacks. `python -m leyes indice --estado ausente` prints them, all under
+the subject of territorial demarcation. Most only create or change a district or
+a province and stay out. Leyes 27795, 28920 and 29533 are general rules and go
+in. About 30 have no title in the index, so each one has to be opened.
 
 ## Waiting for a publication
 
@@ -55,6 +54,8 @@ Look for these each month. The archive shows the earlier text until they appear.
 | Regulation of organization of the Ceplan            | D. Leg. 1088, articles 6, 7 and 12                    |
 | Regulations of D. Leg. 1222                         | Ley 30063, on fishery health                          |
 | Calendars of D. Leg. 1322                           | Electronic surveillance, by judicial district         |
+| Resolution of SUNAT named by D. Leg. 1669           | Sales tax, articles 19 and 37                         |
+| Regulation of D. Leg. 1623                          | Sales tax, article 49-B                               |
 | Computer systems of Resolution 00272-2026-SUNARP/SN | Company registry, articles 35, 35-A and 122           |
 
 ## Gaps without a known source

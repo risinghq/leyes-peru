@@ -273,7 +273,7 @@ def incorporaciones(registro, lineas):
         acto = gramatica.leer_acto(nota[2], vigencias()) if nota else None
 
         if (
-            primero >= ultimo or not nivel or not nota or not re.search("incorporad|adicionad", nota[2].lower())
+            primero >= ultimo or not nivel or not nota or not re.search("incorporad|adicionad|incluid", nota[2].lower())
             or not acto or acto.id != clave or not acto.fechado
             or actos()[clave]["publicacion"] != acto.publicacion.isoformat()
         ):

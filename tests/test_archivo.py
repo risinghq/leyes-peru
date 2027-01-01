@@ -827,6 +827,17 @@ class CodigosTest(unittest.TestCase):
         self.assertIn("incorporado desde 2009-06-10 por decreto-supremo-048-2009-em", antes)
         self.assertIn("*Prohibición del venteo de Gas Natural*", despues)
 
+    def test_un_titulo_incluido_nace_con_el_acto_que_lo_incluye_y_muere_con_el_que_lo_deroga(self):
+        historial = consulta(
+            "historial", "titulo-iv", "--norma", "pe-ley-igv-isc-tuo-ds-055-99-ef"
+        ).stdout
+
+        incluido, derogado = (linea.split("\t") for linea in historial.splitlines())
+        self.assertEqual(incluido[:2] + incluido[-1:], ["2000-11-01", "ley-27350", "incorporado"])
+        self.assertEqual(
+            derogado[:2] + derogado[-1:], ["2001-05-01", "decreto-legislativo-918", "derogado"]
+        )
+
     def test_los_parrafos_agregados_a_un_texto_sustituido_no_fechan_a_sus_vecinos(self):
         norma = ("--norma", "pe-ley-organica-municipalidades-ley-27972")
         antes = consulta("ver", "133", *norma, "--fecha", "2025-06-16").stdout

@@ -1,0 +1,38 @@
+[
+  {
+    "unidad": "17",
+    "acto": "ley-32387",
+    "entero": true,
+    "tramos": [
+      {
+        "lineas": [
+          208,
+          208
+        ],
+        "sumilla": true
+      },
+      {
+        "lineas": [
+          209,
+          209
+        ]
+      }
+    ]
+  },
+  {
+    "unidad": "7",
+    "acto": "ley-32542",
+    "nota_parcial": true,
+    "tramos": [
+      {
+        "lineas": [
+          22,
+          24
+        ],
+        "unir": true,
+        "desde": "Las exoneraciones contenidas",
+        "hasta": "Los contribuyentes que realicen"
+      }
+    ]
+  }
+]

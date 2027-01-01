@@ -887,6 +887,40 @@ Each `ficha.json` has the day, and `comienzos` has the parts that start apart.
 - **Ley 28579, Fondo MIVIVIENDA.** Its `aviso` says when the fund became a
   company. That date comes from the fund's annual report, not from the gazette.
 
+## Consolidated texts in place of the decrees they order
+
+The archive holds the consolidated text that courts and ministries cite, not the
+decree it orders.
+
+| Consolidated text                       | Orders      | Compared with                                                            |
+| --------------------------------------- | ----------- | ------------------------------------------------------------------------ |
+| Telecommunications, D. S. 013-93-TCC    | D. Leg. 702 | A copy typed for Congress                                                |
+| Mining, D. S. 014-92-EM                 | D. Leg. 109 | Two editions of the ministry and the decrees of 1981 and 1991 it gathers |
+| Sales and excise taxes, D. S. 055-99-EF | D. Leg. 821 | The gazette of April 15, 1999, and the text that SUNAT publishes         |
+
+- **Old numbers.** Some laws cite the decree and not the consolidated text. Ley
+  32387, for one, changes D. Leg. 821.
+- **Telecommunications.** SPIJ misplaces or omits three changes of 2020: numeral
+  18 of article 75 and numerals 10 and 11 of article 87. The archive takes them
+  from the gazette. The gazette of 1993 was not seen.
+- **Mining.** The gazette of 1992 was not seen. About 20 paragraphs of 1992 that
+  were later replaced rest on SPIJ alone. D. Leg. 1010 started on October 11,
+  2008, with its regulation. By then D. Leg. 1054 had replaced three of the
+  articles it changed.
+- **Sales tax, appendices.** The archive leaves out the lists of goods and
+  rates. They change by decree, and `aviso` links to the copy of SUNAT.
+- **Sales tax, rate.** Ley 32387 lowers the rate by half a point a year from
+  2026 to 2029, but prints only the final 14 %. Article 17 shows 16 % until the
+  end of 2028, and `aviso` gives the rate of each year.
+- **Sales tax, changes that wait.** No resolution of SUNAT that starts D. Leg.
+  1669 was found, nor the regulation of article 49-B, added by D. Leg. 1623.
+
+## Notes of SPIJ on tacit repeal
+
+A letter of a ministry that calls a law tacitly repealed is an opinion. The
+archive keeps the law in force, and `aviso` cites the letter. For a decree law
+that approves a treaty, the archive has the decree and not the treaty.
+
 ## Start clauses
 
 On December 28, 2026 the start clause of each amending law was read again in its
