@@ -14,7 +14,7 @@ python -m leyes check
 
 ## State
 
-On January 1, 2027 the archive has 1,390 texts: 1,389 `verificado` and 1
+On January 1, 2027 the archive has 1,393 texts: 1,392 `verificado` and 1
 `en revisión`. Every law in the list of El Peruano is archived and verified.
 
 ## 1. Finish the Código de Comercio
@@ -26,11 +26,12 @@ its publications are at hand.
 
 ## 2. Grow the archive
 
-The index of SPIJ has 858 laws, decree laws and legislative decrees that the
-archive lacks. `python -m leyes indice --estado ausente` prints them, all under
-the subject of territorial demarcation. Most only create or change a district or
-a province and stay out. Leyes 27795, 28920 and 29533 are general rules and go
-in. About 30 have no title in the index, so each one has to be opened.
+The backlog is empty. The index of SPIJ still has laws that the archive lacks,
+which `python -m leyes indice --estado ausente` prints. Each one only creates or
+changes a single district, province or department, and stays out.
+
+The next laws come from El Peruano as they are published. Compare the index of
+SPIJ again from time to time, since it can list laws it lacked before.
 
 ## Waiting for a publication
 

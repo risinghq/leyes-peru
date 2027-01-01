@@ -297,20 +297,23 @@ compared with the subject index of SPIJ, which
 2,181 laws, decree laws and legislative decrees. `python -m leyes indice` prints
 the state of each one, and `--estado ausente` prints those the archive lacks.
 
-Of the absent entries, 858 appear only under territorial demarcation, and most
-of them create a district or a province. The others are the backlog, which
-[the plan](plan.md) counts. The index does not say which ones were repealed, so
-the page of each was read:
+The absent entries all appear under territorial demarcation. The title of each
+one was read, and those without a title were opened. Each one concerns a single
+place: it creates, annexes, renames or redraws its districts or provinces, so it
+stays out. Three general rules were under that subject and are archived: Leyes
+27795, 28920 and 29533. The index does not say which ones were repealed, so the
+page of each was read:
 [`catalogo/indice-descartes.csv`](../catalogo/indice-descartes.csv) keeps those
 that are, with the act that repealed them. A law repealed with exceptions is
 there too, with a note. The Código de Comercio is in the index without a number,
 so these counts leave it out.
 
-The archive took three laws from El Peruano, because SPIJ gives no open text of
-them. It shows Leyes 28126 and 28175 only to its subscribers and links Ley 28110
-to another document. For these the comparison with the publication only proves
-that the reader kept every word, since both sides are the same text. The scan
-that Congress keeps was the second reading of the first two.
+The archive took four laws from El Peruano, because SPIJ gives no open text of
+them. It shows Leyes 28126 and 28175 only to its subscribers and links Leyes
+28110 and 28920 to other documents. For these the comparison with the
+publication only proves that the reader kept every word, since both sides are
+the same text. The scan that Congress keeps was the second reading of the first
+two.
 
 It took 12 more from the scans of Congress, because SPIJ shows only an image of
 them: Leyes 4428, 10395, 12633, 13770, 14084, 14104, 15641, 16447, 16699, 16700
@@ -696,7 +699,7 @@ service on, each row has its regulations too.
 
 These are the 143 absent laws that the index prints under three or more
 subjects, the Código de Comercio and the Código de Justicia Militar Policial.
-Seven of the 145 are not archived. The other 138 are, with 3,325 articles.
+Six of the 145 are not archived. The other 139 are.
 
 No annotation is open and none lacks a date: 15 wait for a regulation and 14
 have no effect on the dated text.
@@ -707,7 +710,7 @@ The state of each depends on a text outside SPIJ:
   `verificado`. Those publications are scans. A program read them, and every
   passage that differed from the archive was then read on the image. A mistake
   that the program and SPIJ share would not show.
-- **Amended, 85 laws.** El Peruano has no compilation of them. Each needs its
+- **Amended, 86 laws.** El Peruano has no compilation of them. Each needs its
   publication and that of every act that gave it text. All but the Código de
   Comercio have them, match them in all their versions and are `verificado`.
 - **Electric concessions.** SPIJ prints definition 17 of D. L. 25844 again, in
