@@ -2,7 +2,7 @@ import re
 from functools import cache, reduce
 from itertools import pairwise
 
-from leyes import carpeta, enmiendas, fuentes, gramatica, notas_al_pie, spij, tablas, titulos
+from leyes import carpeta, enmiendas, fuentes, gramatica, notas_al_pie, procedencias, spij, tablas, titulos
 from leyes.corpus import exigir_https, registros
 
 CONSTITUCION = "constitucion-1993"
@@ -333,6 +333,8 @@ def componer(clave, registro, textos=None):
     lineas = renglones(clave, registro, textos)
     if registro.get("notas_al_pie"):
         lineas = list(notas_al_pie.separar(lineas, registro["desde"], vigencias()))
+    if registro.get("procedencias"):
+        lineas = procedencias.quitar(lineas)
     lineas = titulos.quitar_puntos(lineas, registro)
     lector = spij.Lector(
         registro["desde"], registro.get("acto_base", clave), vigencias(),

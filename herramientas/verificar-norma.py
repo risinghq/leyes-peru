@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Contrasta una norma con la publicación de cada acto que le dio texto, y la da por verificada si nada queda por decidir.
 
-La lista de publicaciones sale de los actos que cita la norma. Si falta archivar una, no escribe nada:
+La lista de publicaciones sale de los actos que cita la norma, más las de `otras_publicaciones`. Si falta archivar una, no escribe nada:
 `reunir-publicaciones.py` la archiva. Lo que queda por decidir se imprime con su unidad.
 """
 
@@ -24,7 +24,10 @@ def verificar(clave):
 
     ficha = compilacion.instrumento(clave)
     fes_de_erratas = filter(None, (publicaciones.archivada(f"fe-de-erratas-{acto}") for acto in archivadas))
-    ficha["contraste"] = {"publicaciones": [*filter(None, archivadas.values()), *fes_de_erratas]}
+    otras = ficha.get("contraste", {}).get("otras_publicaciones", [])
+    ficha["contraste"] = {"publicaciones": [*filter(None, archivadas.values()), *fes_de_erratas, *otras]}
+    if otras:
+        ficha["contraste"]["otras_publicaciones"] = otras
     if sin_publicacion:
         ficha["contraste"]["sin_publicacion"] = sin_publicacion
     decididas = contraste.decisiones(clave)

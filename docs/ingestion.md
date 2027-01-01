@@ -521,12 +521,13 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
 
    `--editor` says who printed the text: `elperuano`, `elperuano-en-congreso`
    for a page of the gazette that Congress keeps, `mtc` for the updated text of
-   the transport ministry, `produce` for a page of the production ministry,
-   `congreso` for a copy that Congress typed, or `tc` for a ruling of the
-   Constitutional Court. `--metodo` says how a scan was read. Read on the image
-   each passage where the scan and the capture differ, and correct the reading,
-   never the capture, unless the image proves the capture wrong. If a program
-   restored misread words by comparing them with SPIJ, say so in `--metodo`.
+   the transport ministry, `minem` for the annotated edition of the mining
+   ministry, `produce` for a page of the production ministry, `congreso` for a
+   copy that Congress typed, or `tc` for a ruling of the Constitutional Court.
+   `--metodo` says how a scan was read. Read on the image each passage where the
+   scan and the capture differ, and correct the reading, never the capture,
+   unless the image proves the capture wrong. If a program restored misread
+   words by comparing them with SPIJ, say so in `--metodo`.
 
    These places have the text of a publication, the best first:
 
@@ -597,6 +598,11 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
    act come from SPIJ alone. The act must have given the law a text and must not
    be archived; the reader rejects the entry otherwise.
 
+   Another printing can hold words that the first one lacks: the decree that a
+   consolidated text orders, or an older official edition. Archive it and add
+   its name to `contraste.otras_publicaciones`. The tool rebuilds
+   `publicaciones` on each run and keeps this list.
+
    Look for the fe de erratas of each act, usually in the sixteen days after it.
    The capture marks what it corrected with "RECTIFICADO POR FE DE ERRATAS".
    Register the notice with the day it came out, and `verificar-norma.py` adds
@@ -626,6 +632,9 @@ Some captures need one more key in `ficha.json`:
 - `incorporaciones`: the capture prints an added heading and leaves its
   annotation somewhere else. The key gives the line of the heading, the line of
   the annotation and the act.
+- `procedencias: true`: a consolidated text prints under each article the old
+  provision it comes from, as in "(Art. 20, inc. a), Dec. Leg. Nº 708)". The
+  reader drops those lines and keeps the mark of an amendment that follows one.
 - `titulos_con_punto`: the capture prints the title of an article on the line
   above it and ends it with a period. `salvo` lists the lines that look like a
   title and are the end of the previous article.
