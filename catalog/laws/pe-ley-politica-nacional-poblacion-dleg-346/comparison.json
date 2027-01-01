@@ -1,0 +1,29 @@
+[
+  {
+    "unit": "reference",
+    "begins": "decreto legisltivo n 346",
+    "kind": "not-of-the-law",
+    "detail": "Encabezado y considerandos."
+  },
+  {
+    "unit": "reference",
+    "begins": "por tanto mardo se publique",
+    "kind": "not-of-the-law",
+    "detail": "Fórmula de promulgación."
+  },
+  {
+    "unit": "15",
+    "begins": "k. Participar en la supervisión",
+    "kind": "publication-erratum",
+    "detail": "El diario oficial imprime «intersectoria».",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00346.pdf"
+    ]
+  },
+  {
+    "unit": "finales-y-transitorias-primera",
+    "begins": "El Pliego Presupuestal",
+    "kind": "extraction",
+    "detail": "El texto del PDF lee «Art,» por «Art.»."
+  }
+]

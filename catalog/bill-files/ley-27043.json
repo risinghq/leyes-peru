@@ -1,0 +1,24 @@
+{
+  "bill": "01972/1996-CR",
+  "joined_bills": [
+    "02269/1996-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/D46FA50CE781867205256CE10069F6A8",
+  "steps": [
+    {
+      "date": "1998-12-11",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó por 71 votos a favor el proyecto sustitutorio que modifica el Código Procesal Civil y la Ley de Organización y Funciones del Indecopi. El Diario de los Debates no informa votos en contra ni abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052566D80007971D",
+      "tally": {
+        "in_favor": 71
+      }
+    },
+    {
+      "date": "1999-01-01",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27043",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27043.pdf"
+    }
+  ]
+}

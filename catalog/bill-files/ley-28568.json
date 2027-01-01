@@ -1,0 +1,26 @@
+{
+  "bill": "12952/2004-CR",
+  "joined_bills": [
+    "12445/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/1282DBFDF83785600525746D005F043B?OpenDocument",
+  "steps": [
+    {
+      "date": "2005-06-08",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el texto sustitutorio por 57 votos a favor, ninguno en contra y 5 abstenciones; la hoja deja constancia de votos orales a favor.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c853dd1b370c3f360525746d0068f1de/$FILE/AV12952080605.pdf#page=2",
+      "tally": {
+        "in_favor": 57,
+        "against": 0,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2005-07-03",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28568",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/2eb8c1e069aed2b30525746d006893ef/$FILE/28568.pdf"
+    }
+  ]
+}

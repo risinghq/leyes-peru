@@ -1,0 +1,94 @@
+[
+  {
+    "unit": "60",
+    "act": "decreto-legislativo-1478",
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          187,
+          194
+        ],
+        "join": true
+      },
+      {
+        "lines": [
+          195,
+          198
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "88",
+    "act": "decreto-legislativo-1479",
+    "passages": [
+      {
+        "lines": [
+          342,
+          351
+        ],
+        "join": true
+      },
+      {
+        "lines": [
+          352,
+          357
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "78-A",
+    "act": "ley-31761",
+    "after": "78",
+    "note": "H758719:887",
+    "passages": [
+      {
+        "lines": [
+          23,
+          24
+        ],
+        "is_title": true,
+        "join": true
+      },
+      {
+        "lines": [
+          25,
+          31
+        ],
+        "join": true
+      },
+      {
+        "lines": [
+          32,
+          36
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "55",
+    "act": "decreto-legislativo-1627",
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          449,
+          456
+        ],
+        "join": true
+      },
+      {
+        "lines": [
+          457,
+          463
+        ],
+        "join": true
+      }
+    ]
+  }
+]

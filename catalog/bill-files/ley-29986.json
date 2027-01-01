@@ -1,0 +1,58 @@
+{
+  "bill": "00945/2011-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00945",
+  "steps": [
+    {
+      "date": "2012-12-06",
+      "state": "EN DEBATE - PLENO",
+      "detail": "Debate del texto en el Diario de los Debates.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29973_DD.pdf#page=22"
+    },
+    {
+      "date": "2012-12-06",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 86 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/5419692f1f46d16f05257afe005c56b7/$FILE/AV0094506122012.pdf#page=2",
+      "tally": {
+        "in_favor": 86,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2012-12-06",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 79 votos a favor, 5 en contra y 0 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/99c430c18adf731f05257afe005c794e/$FILE/ESV0094506122012.pdf#page=2",
+      "tally": {
+        "in_favor": 79,
+        "against": 5,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2012-12-13",
+      "state": "EN DEBATE - PLENO",
+      "detail": "Debate del texto en el Diario de los Debates.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29971_DD.pdf#page=103"
+    },
+    {
+      "date": "2012-12-13",
+      "state": "ACLARACIÓN APROBADA EN EL PLENO",
+      "detail": "El Diario de los Debates registra que el Pleno aprobó una aclaración del texto del Proyecto 00945/2011-PE. La ficha técnica oficial consigna el 13/12/2012 como fecha de aprobación. Votación: 81 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/19331820cb70494e05257b820076a62a/$FILE/AV0094513122012.pdf#page=2",
+      "tally": {
+        "in_favor": 81,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2013-01-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29986.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/29986-FTE.pdf#page=1"
+    }
+  ]
+}

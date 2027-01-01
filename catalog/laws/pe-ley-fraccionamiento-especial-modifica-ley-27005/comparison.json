@@ -1,0 +1,50 @@
+[
+  {
+    "unit": "1",
+    "begins": "Cuando se mencione artículos sin indicar la norma legal correspondiente, se entenderá refe",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «sin», «presente»."
+  },
+  {
+    "unit": "2",
+    "begins": "a) Omisiones en las obligaciones corrientes vencidas hasta el 31 de octubre de 1998, siemp",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «a)»."
+  },
+  {
+    "unit": "2",
+    "begins": "b) Omisiones en el pago de las cuotas del Régimen de Fraccionamiento Especial vencidas has",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «31», «de»."
+  },
+  {
+    "unit": "2",
+    "begins": "2.2. Asimismo, no se considerará que han incurrido en causal de pérdida del Régimen de Fra",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «b)»."
+  },
+  {
+    "unit": "7",
+    "begins": "Para efecto del control de la causal de pérdida por incumplimiento en el pago de las cuota",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «11», «de»."
+  },
+  {
+    "unit": "13",
+    "begins": "13.1. El acto administrativo mediante el cual se declaró la pérdida del Régimen de Fraccio",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «dejado», «del»."
+  },
+  {
+    "unit": "reference",
+    "begins": "articulo 3 facilidades para el cumplimiento de las obligaciones corrientes vencidas y pend",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «al 31.10.98»."
+  },
+  {
+    "unit": "12",
+    "begins": "12.1. La pérdida del Régimen de Fraccionamiento Especial no producirá la extinción de los",
+    "kind": "reference-erratum",
+    "detail": "La edición imprime «normar» por «normas»."
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "bill": "00380/2001-CR",
+  "joined_bills": [
+    "00381/2001-CR",
+    "00605/2001-CR",
+    "00621/2001-CR",
+    "00798/2001-GL",
+    "00835/2001-CR",
+    "00924/2001-PE",
+    "01017/2001-PE",
+    "01069/2001-CR",
+    "01070/2001-CR",
+    "01170/2001-CR",
+    "01580/2001-GL",
+    "01760/2001-CR",
+    "01859/2001-GL",
+    "02247/2001-GL",
+    "02432/2001-GL"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00380",
+  "steps": [
+    {
+      "date": "2002-04-24",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 35 votos a favor, 33 en contra y 16 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/10ef609983e7c1ac05257590006a95b6/$FILE/AV00380240402.pdf#page=2",
+      "tally": {
+        "in_favor": 35,
+        "against": 33,
+        "abstain": 16
+      }
+    },
+    {
+      "date": "2002-07-16",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó el texto por 19 votos a favor, 1 en contra y 1 abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/d7e3a5dd31615cfa052575900079395a/$FILE/DV00380160702.pdf",
+      "tally": {
+        "in_favor": 19,
+        "against": 1,
+        "abstain": 1
+      },
+      "without_list": "La hoja de la Comisión Permanente solo lleva el total, escrito a mano."
+    },
+    {
+      "date": "2002-07-17",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00380/2001-CR imprime «Dispensado 2da Votación - Ac.Junta de Portavoces».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/AA4830636175535205256D24007A85C0"
+    },
+    {
+      "date": "2002-07-26",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27796",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/42382a54ad2fa011052574ac00556155/$FILE/L%2027796.pdf"
+    }
+  ]
+}

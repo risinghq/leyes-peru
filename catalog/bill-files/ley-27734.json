@@ -1,0 +1,50 @@
+{
+  "bill": "00511/2001-CR",
+  "joined_bills": [
+    "00642/2001-CR",
+    "00967/2001-CR",
+    "01053/2001-CR",
+    "01106/2001-CR",
+    "01186/2001-CR",
+    "01217/2001-CR",
+    "01290/2001-CR",
+    "01346/2001-CR",
+    "01701/2001-CR",
+    "01829/2001-CR",
+    "01889/2001-CR",
+    "01923/2001-CR",
+    "02090/2001-CR",
+    "02091/2001-CR",
+    "02097/2001-CR",
+    "02182/2001-CR",
+    "02228/2001-CR",
+    "02286/2001-CR",
+    "02323/2001-CR",
+    "02329/2001-CR",
+    "02333/2001-CR",
+    "02469/2001-CR",
+    "02500/2001-CR",
+    "02510/2001-CR",
+    "02548/2001-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00511",
+  "steps": [
+    {
+      "date": "2002-04-30",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 53 votos a favor, 30 en contra y 10 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/d77b4bf2d646de26052575ac00715ea3/$FILE/AV00511300402.pdf#page=2",
+      "tally": {
+        "in_favor": 53,
+        "against": 30,
+        "abstain": 10
+      }
+    },
+    {
+      "date": "2002-05-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27734",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/2b62f219a89dd179052574ab00714d02/$FILE/L27734.pdf"
+    }
+  ]
+}

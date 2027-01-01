@@ -1,0 +1,22 @@
+{
+  "title": "Nuevo Reglamento de Inspecciones Técnicas de Seguridad en Edificaciones",
+  "state": "verified",
+  "inventory_row": "88",
+  "start": "2018-01-24",
+  "articles": 76,
+  "captures": [
+    {
+      "id": "H1197583",
+      "first_line": "TÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-inspecciones-seguridad-edificaciones-ds-002-2018-pcm",
+    "date": "2018-06-24",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "is_edition": true
+}

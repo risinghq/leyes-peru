@@ -1,0 +1,123 @@
+{
+  "bill": "06823/2023-CR",
+  "joined_bills": [
+    "02915/2022-CR",
+    "03970/2022-CR",
+    "05453/2022-CR",
+    "05827/2023-CR",
+    "05901/2023-CR",
+    "06001/2023-CR",
+    "06278/2023-CR",
+    "06947/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-12-21",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32212 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1278, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE GESTIÓN INTEGRAL DE RESIDUOS SÓLIDOS, Y LA LEY 26793, LEY DE CREACIÓN DEL FONDO NACIONAL DEL AMBIENTE, PARA FORTALECER LA GESTIÓN Y EL MANEJO DE RESIDUOS SÓLIDOS"
+    },
+    {
+      "date": "2024-12-20",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1278, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE GESTIÓN INTEGRAL DE RESIDUOS SÓLIDOS, Y LA LEY 26793, LEY DE CREACIÓN DEL FONDO NACIONAL DEL AMBIENTE, PARA FORTALECER LA GESTIÓN Y EL MANEJO DE RESIDUOS SÓLIDOS"
+    },
+    {
+      "date": "2024-12-19",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 32212"
+    },
+    {
+      "date": "2024-12-12",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA · 88 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg3MjQ4/pdf",
+      "tally": {
+        "in_favor": 88,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-12-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 11 DE DICIEMBRE DE 2024, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DE LOS DICTÁMENES DE LAS COMISIONES DE DESCENTRALIZACIÓN Y DE PUEBLOS ANDINOS, Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-12-11",
+      "state": "CON DICTAMEN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · Pueblos Andinos, Amazónicos y Afroperuanos, Ambiente y Ecología · POR UNANIMIDAD - INSISTENCIA - DICTAMEN CONJUNTO DE LAS COMISIONES DE DESCENTRALIZACIÓN Y DE PUEBLOS ANDINOS - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1278, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE GESTIÓN INTEGRAL DE RESIDUOS SÓLIDOS, Y LA LEY 26793, LEY DE CREACIÓN DEL FONDO NACIONAL DEL AMBIENTE, PARA FORTALECER LA GESTIÓN Y EL MANEJO DE RESIDUOS SÓLIDOS (EN RELATORÍA 11/12/2024)"
+    },
+    {
+      "date": "2024-11-28",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTOGRAFA OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+    },
+    {
+      "date": "2024-11-06",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 61 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1278, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE GESTIÓN INTEGRAL DE RESIDUOS SÓLIDOS, Y LA LEY 26793, LEY DE CREACIÓN DEL FONDO NACIONAL DEL AMBIENTE, PARA FORTALECER LA GESTIÓN Y EL MANEJO DE RESIDUOS SÓLIDOS"
+    },
+    {
+      "date": "2024-10-31",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 89 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM2Nzcy/pdf",
+      "tally": {
+        "in_favor": 89,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-10-31",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 90 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjMxNjM1/pdf",
+      "tally": {
+        "in_favor": 90,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-10-31",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LAS COMISIONES DE DESCENTRALIZACIÓN Y DE PUEBLOS ANDINOS (11:53 HORAS) - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1278, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE GESTIÓN INTEGRAL DE RESIDUOS, Y LA LEY 26793, LEY DE CREACIÓN DEL FONDO NACIONAL DEL AMBIENTE, PARA FORTALECER LA GESTIÓN Y EL MANEJO DE RESIDUOS SÓLIDOS"
+    },
+    {
+      "date": "2024-10-31",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "TEXTO SUSTITUTORIO DE LAS COMISIONES DE DESCENTRALIZACIÓN Y DE PUEBLOS ANDINOS - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1278, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE GESTIÓN INTEGRAL DE RESIDUOS, Y LA LEY 26793, LEY DE CREACIÓN DEL FONDO NACIONAL DEL AMBIENTE, PARA FORTALECER LA GESTIÓN Y EL MANEJO DE RESIDUOS SÓLIDOS"
+    },
+    {
+      "date": "2024-10-09",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "SE INICIÓ EL DEBATE Y PASÓ A UN CUARTO INTERMEDIO"
+    },
+    {
+      "date": "2024-09-09",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 9 DE SETIEMBRE DE 2024, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN RESPECTO DEL PROYECTO DE LEY 5453; LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE SALUD RESPECTO DEL PROYECTO DE LEY 5827, Y LA AMPLIACIÓN DE AGENDA (EN RELATORÍA 10/09/2024)"
+    },
+    {
+      "date": "2024-04-12",
+      "state": "CON DICTAMEN",
+      "detail": "Pueblos Andinos, Amazónicos y Afroperuanos, Ambiente y Ecología · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY PARA EL FORTALECIMIENTO Y OPTIMIZACIÓN DE LA GESTIÓN INTEGRAL DE RESIDUOS SÓLIDOS"
+    },
+    {
+      "date": "2024-03-15",
+      "state": "CON DICTAMEN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1278 —DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE GESTIÓN INTEGRAL DE RESIDUOS—, Y LA LEY 26793 —LEY DE CREACIÓN DEL FONDO NACIONAL DEL AMBIENTE—, PARA FORTALECER LA GESTIÓN Y EL MANEJO DE RESIDUOS SÓLIDOS"
+    },
+    {
+      "date": "2024-01-18",
+      "state": "EN COMISIÓN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · Pueblos Andinos, Amazónicos y Afroperuanos, Ambiente y Ecología"
+    },
+    {
+      "date": "2024-01-17",
+      "state": "PRESENTADO",
+      "detail": "LEY PARA EL FORTALECIMIENTO Y OPTIMIZACIÓN DE LA GESTIÓN INTEGRAL DE RESIDUOS SÓLIDOS"
+    }
+  ]
+}

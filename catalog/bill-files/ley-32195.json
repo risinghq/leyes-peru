@@ -1,0 +1,148 @@
+{
+  "bill": "03962/2022-CR",
+  "joined_bills": [
+    "02132/2021-CR",
+    "03938/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-12-19",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "FE DE ERRATAS"
+    },
+    {
+      "date": "2024-12-15",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32195 - LEY DEL DESARROLLO AGRÍCOLA DEL CÁÑAMO PARA SU USO INDUSTRIAL"
+    },
+    {
+      "date": "2024-12-13",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 32195"
+    },
+    {
+      "date": "2024-12-13",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY DEL DESARROLLO AGRÍCOLA DEL CÁÑAMO PARA SU USO INDUSTRIAL (INSISTENCIA)"
+    },
+    {
+      "date": "2024-12-11",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA APROBADA · 82 votos a favor, 4 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEzOTA0/pdf",
+      "tally": {
+        "in_favor": 82,
+        "against": 4,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2024-11-18",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 18 DE NOVIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-10-25",
+      "state": "CON DICTAMEN",
+      "detail": "Agraria · Producción, Micro y Pequeña Empresa y Cooperativas · EN MAYORÍA - INSISTENCIA - DICTAMEN CONJUNTO DE LAS COMISIONES AGRARIA Y DE PRODUCCIÓN - LEY DEL DESARROLLO AGRÍCOLA DEL CÁÑAMO PARA SU USO INDUSTRIAL (EN RELATORÍA 25/10/2024)"
+    },
+    {
+      "date": "2024-08-13",
+      "state": "EN COMISIÓN",
+      "detail": "Agraria · Producción, Micro y Pequeña Empresa y Cooperativas"
+    },
+    {
+      "date": "2024-08-13",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+    },
+    {
+      "date": "2024-07-19",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 273 - LEY DEL DESARROLLO AGRÍCOLA DEL CÁÑAMO PARA SU USO INDUSTRIAL"
+    },
+    {
+      "date": "2024-07-18",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN (APROBADA) · Comisión Permanente: 28 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEzOTMw/pdf",
+      "tally": {
+        "in_favor": 28,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-06-28",
+      "state": "ACLARACIÓN",
+      "detail": "ACLARACIÓN AL TEXTO SUSTITUTORIO APROBADO EN LA SESIÓN DEL PLENO DEL 5 DE JUNIO DE 2024, PRESENTADA POR LOS PRESIDENTES DE LAS COMISIONES AGRARIA Y DE PRODUCCIÓN (EN RELATORÍA 28/06/2024)"
+    },
+    {
+      "date": "2024-06-05",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 98 votos a favor, 3 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEzOTM0/pdf",
+      "tally": {
+        "in_favor": 98,
+        "against": 3,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2024-06-05",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 98 votos a favor, 6 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTk4Mzg5/pdf",
+      "tally": {
+        "in_favor": 98,
+        "against": 6,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2024-06-05",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO CONJUNTO DE LAS COMISIONES AGRARIA Y DE PRODUCCIÓN (19:26 HORAS)"
+    },
+    {
+      "date": "2024-06-05",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO CONJUNTO DE LAS COMISIONES AGRARIA Y DE PRODUCCIÓN (19:22 HORAS)"
+    },
+    {
+      "date": "2024-06-04",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 4 DE JUNIO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-11-07",
+      "state": "ORDEN DEL DÍA",
+      "detail": "TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES AGRARIA Y PRODUCCIÓN - LEY DEL DESARROLLO AGRÍCOLA DEL CÁÑAMO PARA SU USO INDUSTRIAL (EN RELATORÍA 07/11/2023)"
+    },
+    {
+      "date": "2023-11-06",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 6 DE NOVIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-10-11",
+      "state": "CON DICTAMEN",
+      "detail": "Producción, Micro y Pequeña Empresa y Cooperativas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY DEL DESARROLLO AGRÍCOLA E INDUSTRIAL Y USO DEL CULTIVO DEL CÁÑAMO (EN RELATORÍA 11/10/2023)"
+    },
+    {
+      "date": "2023-06-20",
+      "state": "CON DICTAMEN",
+      "detail": "Agraria · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY DEL DESARROLLO AGRÍCOLA E INDUSTRIAL Y USO DEL CULTIVO DEL CÁÑAMO"
+    },
+    {
+      "date": "2023-01-13",
+      "state": "EN COMISIÓN",
+      "detail": "Agraria · Producción, Micro y Pequeña Empresa y Cooperativas"
+    },
+    {
+      "date": "2023-01-11",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE PROMUEVE LA REACTIVACIÓN ECONÓMICA A TRAVÉS DEL USO DEL CÁÑAMO EN LA AGRICULTURA DEL PERÚ"
+    }
+  ]
+}

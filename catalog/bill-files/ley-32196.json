@@ -1,0 +1,71 @@
+{
+  "bill": "07862/2023-CR",
+  "joined_bills": [
+    "04519/2022-CR",
+    "04670/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-12-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32196 - LEY QUE MODIFICA LA LEY 27829, LEY QUE CREA EL BONO FAMILIAR HABITACIONAL (BFH), A FIN DE FORTALECER LA PROTECCIÓN DE LOS DERECHOS DE SUS BENEFICIARIOS."
+    },
+    {
+      "date": "2024-12-16",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32196"
+    },
+    {
+      "date": "2024-11-21",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 78 - LEY QUE MODIFICA LA LEY 27829, LEY QUE CREA EL BONO FAMILIAR HABITACIONAL (BFH), A FIN DE FORTALECER LA PROTECCIÓN DE LOS DERECHOS DE SUS BENEFICIARIOS"
+    },
+    {
+      "date": "2024-11-07",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 92 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjUwODQ0/pdf",
+      "tally": {
+        "in_favor": 92,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-11-07",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 94 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjUwODQ3/pdf",
+      "tally": {
+        "in_favor": 94,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-11-07",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE VIVIENDA - LEY QUE MODIFICA LA LEY 27829, LEY QUE CREA EL BONO FAMILIAR HABITACIONAL (BFH), A FIN DE FORTALECER LA PROTECCIÓN DE LOS · DERECHOS DE SUS BENEFICIARIOS"
+    },
+    {
+      "date": "2024-10-28",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 28 DE OCTUBRE DE 2024, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE ECONOMÍA RESPECTO DE LOS PROYECTOS DE LEY 4519, 4670 Y 7862, Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-10-14",
+      "state": "CON DICTAMEN",
+      "detail": "Vivienda y Construcción · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27829, LEY QUE CREA EL BONO FAMILIAR HABITACIONAL (BFH), A FIN DE FORTALECER LA PROTECCIÓN DE LOS DERECHOS DE SUS BENEFICIARIOS (EN RELATORÍA 28/10/2024)"
+    },
+    {
+      "date": "2024-05-16",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · Vivienda y Construcción"
+    },
+    {
+      "date": "2024-05-16",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA SEGUNDA DISPOSICIÓN COMPLEMENTARIA DEL D.L 1226, QUE MODIFICA LA LEY N° 27829, LEY QUE CREA EL BONO FAMILIAR HABITACIONAL (BFH)"
+    }
+  ]
+}

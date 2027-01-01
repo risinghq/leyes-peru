@@ -1,4 +1,4 @@
-"""Write in votaciones/leyes the lists that a person read by looking at the sheet.
+"""Write in votes/laws the lists that a person read by looking at the sheet.
 
 Usage: python -m tools.annotate_sheets READING [--certain DIR]
 
@@ -53,7 +53,7 @@ def apply(certain, reading, members):
 
 def adds_up(votes, step):
     counts = Counter(votes.values())
-    return all(counts[direction] == step["votos"].get(direction, 0) for direction in DIRECTIONS)
+    return all(counts[direction] == step["tally"].get(direction, 0) for direction in DIRECTIONS)
 
 
 def certain_votes(key, folder):
@@ -84,7 +84,7 @@ def main():
         if adds_up(votes, step):
             vote_lists.write(step, votes)
         else:
-            print(f"{key}: the reading gives {dict(Counter(votes.values()))} and the sheet prints {step['votos']}")
+            print(f"{key}: the reading gives {dict(Counter(votes.values()))} and the sheet prints {step['tally']}")
             failures += 1
     return 1 if failures else 0
 

@@ -1,0 +1,32 @@
+[
+  {
+    "unit": "165",
+    "annotation": "Extremo modificado por el Artículo Único de la Ley N° 6500, publicada el 25 febrero 1929, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "Las compañías anónimas tendrán"
+    ],
+    "reason": "La ley reemplaza todo el artículo por dos párrafos.",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/06500.pdf"
+  },
+  {
+    "unit": "185",
+    "annotation": "Extremo sustituido por el Artículo Único de la Ley N° 6190, publicada el 31 mayo 1928, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "Los Bancos conservarán en metálico"
+    ],
+    "reason": "La ley sustituye el artículo completo.",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/06190.pdf"
+  },
+  {
+    "unit": "307",
+    "annotation": "Artículo modificado por el Artículo 6 de la Ley N° 23327, publicada el 25 noviembre 1981, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "Consistiendo el préstamo en moneda"
+    ],
+    "reason": "La ley sustituye solo el primer párrafo; los de títulos y especie siguieron hasta 1984.",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/23327.pdf"
+  }
+]

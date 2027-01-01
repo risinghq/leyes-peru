@@ -1,0 +1,41 @@
+[
+  {
+    "unit": "transitorias-segunda",
+    "begins": "a. Las Asignaciones Excepcionales por Variaci",
+    "kind": "variant",
+    "detail": "La publicación abrevia «Nos.»."
+  },
+  {
+    "unit": "transitorias-segunda",
+    "begins": "c. Los Saldos de la Remuneración al Cargo del",
+    "kind": "variant",
+    "detail": "La publicación abrevia «D.S.»."
+  },
+  {
+    "unit": "28",
+    "begins": "b) Directores Generales de Oficinas Centrales",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «Directores Ejecutivo» y «Vice-Rectodos». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/22979.pdf"
+    ]
+  },
+  {
+    "unit": "finales-segunda",
+    "begins": "El presente Decreto Ley tendrá vigencia a par",
+    "kind": "variant",
+    "detail": "La publicación escribe «D.L.»."
+  },
+  {
+    "unit": "3",
+    "begins": "- Propina; y",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "transitorias-primera",
+    "begins": "III",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  }
+]

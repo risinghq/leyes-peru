@@ -1,0 +1,30 @@
+[
+  {
+    "unit": "3",
+    "act": "ley-32016",
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          22,
+          22
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          23,
+          31
+        ],
+        "join": true
+      },
+      {
+        "lines": [
+          33,
+          35
+        ],
+        "join": true
+      }
+    ]
+  }
+]

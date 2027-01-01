@@ -1,0 +1,24 @@
+{
+  "bill": "05427/1999-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/05427",
+  "steps": [
+    {
+      "date": "1999-12-10",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 78 votos a favor, ninguno en contra y 5 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/e01da116b972e1c705257e97004ee012/$FILE/AV05427991210.PDF",
+      "tally": {
+        "in_favor": 78,
+        "against": 0,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "1999-12-14",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27222",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/133e9927fb7de4e605257e97004f28fe/$FILE/27222-LEY.PDF"
+    }
+  ]
+}

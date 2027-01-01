@@ -1,0 +1,30 @@
+{
+  "bill": "00921/2016-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00921",
+  "steps": [
+    {
+      "date": "2017-07-12",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La Comisión Permanente aprobó el texto en primera votación por 22 votos a favor, 3 en contra y ninguna abstención.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0092120170712.PDF#page=2",
+      "tally": {
+        "in_favor": 22,
+        "against": 3,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2017-07-12",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00921/2016-CR imprime «Dispensado 2da Votación - por Acuerdo de la Junta de Portavoces».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/5AE449C664A4BF8D052580B9007B4F60"
+    },
+    {
+      "date": "2017-08-17",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30644",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30644-LEY..pdf"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "bill": "14735/2005-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/14735",
+  "steps": [
+    {
+      "date": "2006-07-21",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La Comisión Permanente aprobó el texto en primera votación por 12 votos a favor, ninguno en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/58538cfed0a590bd05257430006e3303/$FILE/AV14735210706.pdf#page=1",
+      "tally": {
+        "in_favor": 12,
+        "against": 0,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2006-07-21",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 14735/2005-CR imprime «Dispensado 2da Votación - Ac. JUNTA PORTAVOCES».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/655047EF2F29CB4A0525717E005AC59C"
+    },
+    {
+      "date": "2006-08-15",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28872",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/a3820e797301658c0525732500608916/$FILE/28872.pdf"
+    }
+  ]
+}

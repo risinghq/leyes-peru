@@ -1,0 +1,37 @@
+{
+  "date": "2024-05-16",
+  "body": "Pleno del Congreso",
+  "stage": "first-vote",
+  "text": "Texto del Proyecto de Ley 4733 y otros",
+  "result": "approved",
+  "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTg5MDYw/pdf#page=2",
+  "tallies": [
+    {
+      "scope": "Totales impresos en el reporte digital",
+      "in_favor": 86,
+      "against": 1,
+      "abstain": 2,
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTg5MDYw/pdf#page=2"
+    }
+  ],
+  "roll_call": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTg5MDYw/pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 86,
+      "against": 1,
+      "abstain": 2
+    }
+  },
+  "statements": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTg5MDYw/pdf#page=2",
+    "locator": "Al pie del reporte digital",
+    "in_favor": [
+      "Medina Hermosilla",
+      "Camones Soriano",
+      "Chacón Trujillo",
+      "Córdova Lobatón"
+    ]
+  }
+}

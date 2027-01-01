@@ -1,0 +1,38 @@
+{
+  "date": "2018-09-18",
+  "body": "Pleno del Congreso",
+  "session": "PLO-2018-8A",
+  "stage": "vote-before-referendum",
+  "text": "Ley de reforma constitucional sobre la conformación y funciones de la Junta Nacional de Justicia",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2018/sesi%C3%B3n_8a_-_plo_2018_(18-9-2018).pdf#page=122",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 109,
+      "against": 0,
+      "abstain": 0,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2018/sesi%C3%B3n_8a_-_plo_2018_(18-9-2018).pdf#page=122"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0095520180918.pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 109,
+      "against": 0,
+      "abstain": 0
+    }
+  },
+  "statements": {
+    "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2018/sesi%C3%B3n_8a_-_plo_2018_(18-9-2018).pdf#page=122",
+    "locator": "Anuncio del resultado",
+    "in_favor": [
+      "Apaza",
+      "Arana",
+      "Morales"
+    ],
+    "note": "El Diario da un total de 112 votos a favor."
+  }
+}

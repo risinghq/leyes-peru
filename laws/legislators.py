@@ -1,7 +1,7 @@
 from laws.corpus import read_json
 from laws.votes import identity
 
-FILE = "catalogo/congresistas.json"
+FILE = "catalog/legislators.json"
 # The Congress elected in 2016 was dissolved in 2019. The one of 2020 completed its term with other members.
 TERMS = (
     ("2001-2006", "2001-07-27"),
@@ -33,7 +33,7 @@ def list_name(day, chamber=None):
 
 def members(step):
     """The members who could vote in the step and the other ways in which the sheets write their names."""
-    return catalog()[list_name(step["fecha"], step.get("camara"))]
+    return catalog()[list_name(step["date"], step.get("chamber"))]
 
 
 def check():

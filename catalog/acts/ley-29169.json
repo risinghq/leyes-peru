@@ -1,0 +1,27 @@
+{
+  "title": "Ley 29169. Modifica el artículo 57 de la Ley General de Minería",
+  "law": "pe-ley-general-mineria-tuo-ds-014-92-em",
+  "publication": "2007-12-20",
+  "source": "https://busquedas.elperuano.pe/api/archivo/file/F1riwu0AKtLBuOxAOX9zHL/*/NL20071220.pdf",
+  "kind": "amendment",
+  "commencement": {
+    "start": "2007-12-21",
+    "not_before": "2007-12-21",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/F1riwu0AKtLBuOxAOX9zHL/*/NL20071220.pdf",
+    "clause": "Lo dispuesto en el inciso d) del artículo 57º [...] se aplicará a partir de los pagos efectuados desde el siguiente mes de su publicación",
+    "criterion": "Los demás incisos rigen desde el día siguiente al de la publicación.",
+    "separate_starts": [
+      {
+        "start": "2008-01-01",
+        "not_before": "2007-12-21",
+        "units": [
+          "57"
+        ],
+        "paragraph": "d) Los gobiernos regionales",
+        "clause": "Lo dispuesto en el inciso d) del artículo 57º [...] se aplicará a partir de los pagos efectuados desde el siguiente mes de su publicación",
+        "source": "https://busquedas.elperuano.pe/api/archivo/file/F1riwu0AKtLBuOxAOX9zHL/*/NL20071220.pdf",
+        "criterion": "Artículo 3. El mes que sigue al de la publicación, diciembre de 2007, es enero de 2008."
+      }
+    ]
+  }
+}

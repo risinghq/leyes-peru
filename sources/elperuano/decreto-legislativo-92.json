@@ -1,0 +1,10 @@
+{
+  "title": "Decreto Legislativo 92",
+  "publisher": "Diario Oficial El Peruano, publicado por el Congreso de la República",
+  "url": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00092.pdf",
+  "official": true,
+  "publication": "1981-05-27",
+  "capture": "2026-12-31",
+  "method": "Lectura óptica de la imagen del PDF, en cuatro pasadas. Donde difieren vale la que coincide con la edición del SPIJ; una palabra deformada que no existe se lee como la que trae esa edición en su lugar. Los demás pasajes dudosos se leyeron en la imagen.",
+  "sha256": "e623d33082c06732e56fbeffe3b9f184097dd63d74900faded42a697d3e67f22"
+}

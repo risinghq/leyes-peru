@@ -1,0 +1,38 @@
+{
+  "bill": "00799/2001-CR",
+  "joined_bills": [
+    "04145/2002-CR",
+    "05561/2002-CR",
+    "05576/2002-CR",
+    "06290/2002-CR",
+    "06721/2002-CR",
+    "09092/2003-CR",
+    "09642/2003-CR",
+    "09845/2003-CR",
+    "09872/2003-CR",
+    "10893/2003-PE",
+    "10945/2003-CR",
+    "11851/2004-CR",
+    "11856/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00799",
+  "steps": [
+    {
+      "date": "2005-04-28",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 32 votos a favor, ninguno en contra y 25 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c3b7198238020c8405257481004f85f6/$FILE/AV00799280405.pdf#page=2",
+      "tally": {
+        "in_favor": 32,
+        "against": 0,
+        "abstain": 25
+      }
+    },
+    {
+      "date": "2005-05-24",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28518",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/8d4a60b2017aaa5905257481004fcb0f/$FILE/28518.pdf"
+    }
+  ]
+}

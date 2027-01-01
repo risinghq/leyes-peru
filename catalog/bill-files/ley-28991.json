@@ -1,0 +1,38 @@
+{
+  "bill": "00026/2006-PE",
+  "joined_bills": [
+    "00045/2006-CR",
+    "00076/2006-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00026",
+  "steps": [
+    {
+      "date": "2007-03-08",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 52 votos a favor, 33 en contra y ninguna abstención. La Presidencia dejó constancia de otros dos votos: Castro Stagnaro a favor y Anaya Oropeza en contra.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/94a3f01f194bcd38052572e900656309/$FILE/AV00026080307.pdf#page=2",
+      "tally": {
+        "in_favor": 52,
+        "against": 33,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2007-03-22",
+      "state": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en segunda votación por 51 votos a favor, 38 en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/892fde0fc003d669052572e90068e567/$FILE/AVSV00026220307.pdf#page=2",
+      "tally": {
+        "in_favor": 51,
+        "against": 38,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2007-03-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28991",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/28991-LEY.pdf"
+    }
+  ]
+}

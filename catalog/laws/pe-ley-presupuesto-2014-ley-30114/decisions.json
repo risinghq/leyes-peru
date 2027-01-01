@@ -1,0 +1,21 @@
+[
+  {
+    "unit": "6",
+    "annotation": "De conformidad con el literal b) del Numeral 1 del Expediente N° 0003-2013-PI-TC, 0004-2013-PI-TC y 0023-2013-PI-TC, publicado el 18 septiembre 2015, se declara INCONSTITUCIONAL, por conexión, y por reflejar una situación de hecho inconstitucional, la prohibición de negociación colectiva para incrementos salariales contenido en el presente artículo.",
+    "action": "interpret",
+    "paragraph": "Prohíbese en las entidades",
+    "act": "expediente-0003-2013-pi-tc",
+    "reason": "El fallo declara inconstitucional la prohibición de negociar incrementos salariales y no señala qué palabras salen del artículo.",
+    "source": "https://tc.gob.pe/jurisprudencia/2015/00003-2013-AI%2000004-2013-AI%2000023-2013-AI.pdf"
+  },
+  {
+    "unit": "complementarias-finales-septuagesima-segunda",
+    "annotation": "De conformidad con el Resolutivo 1 del Expediente N° 0012-2014-PI-TC, publicado el 15 diciembre 2014, se declara FUNDADA en parte la demanda de inconstitucionalidad presentada contra la presente Disposición; en consecuencia, INCONSTITUCIONAL el siguiente texto “(.) hasta el 31 de agosto de 2014 y que se encuentren (.)”; quedando redactado el primer párrafo de la siguiente manera:",
+    "action": "replace",
+    "paragraphs": [
+      "Dispónese que la devolución"
+    ],
+    "reason": "El fallo redacta de nuevo el primer párrafo.",
+    "source": "https://tc.gob.pe/jurisprudencia/2014/00012-2014-AI.html"
+  }
+]

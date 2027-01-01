@@ -1,0 +1,35 @@
+{
+  "bill": "02638/2008-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/02638",
+  "steps": [
+    {
+      "date": "2009-07-02",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 72 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/e9ba1f2cb4b1e8240525775a0060d2b9/$FILE/AV02638020709.pdf#page=2",
+      "tally": {
+        "in_favor": 72,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2009-07-02",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 72 votos a favor, ninguno en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/1de280a2851e2a8e0525775a00610e72/$FILE/AV02638020709..pdf#page=2",
+      "tally": {
+        "in_favor": 72,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2009-08-01",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29391",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/a63969e0d272b6950525760b007e2c93/$FILE/L29391.pdf"
+    }
+  ]
+}

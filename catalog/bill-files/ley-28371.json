@@ -1,0 +1,40 @@
+{
+  "bill": "04369/2002-CR",
+  "joined_bills": [
+    "05855/2002-PE",
+    "06733/2002-CR",
+    "06826/2002-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/04369",
+  "steps": [
+    {
+      "date": "2004-07-22",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó el proyecto por 16 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/296c4d8c6d8312f90525749f005bdc17/$FILE/DV04369220704.pdf#page=1",
+      "tally": {
+        "in_favor": 16,
+        "against": 0,
+        "abstain": 0
+      },
+      "without_list": "El decreto de votación de la Comisión Permanente solo da el total."
+    },
+    {
+      "date": "2004-10-28",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el allanamiento a las observaciones por 78 votos a favor, ninguno en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/28c5d18e80f39d9c0525749f005b9804/$FILE/AV04369281004.pdf#page=2",
+      "tally": {
+        "in_favor": 78,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2004-10-30",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28371",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/5f4406e075bb50830525749f005b6c30/$FILE/L%2028371.pdf"
+    }
+  ]
+}

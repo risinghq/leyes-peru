@@ -1,0 +1,41 @@
+[
+  {
+    "unit": "complementarias-finales-cuadragesima-primera",
+    "begins": "Autorízase a la Comisión Nacional",
+    "kind": "publication-erratum",
+    "sources": [
+      "https://busquedas.elperuano.pe/api/archivo/file/8_YDjXe1a5CBQYQJzwm03J/*/NL20121214.pdf"
+    ],
+    "detail": "La publicación imprime «TREINTA Y 00/100 NUEVOS SOLES». La fe de erratas del 14 de diciembre de 2012 lo corrige."
+  },
+  {
+    "unit": "complementarias-modificatorias-cuarta",
+    "begins": "Modifíquese el artículo 9",
+    "kind": "publication-erratum",
+    "sources": [
+      "https://busquedas.elperuano.pe/api/archivo/file/8_YDjXe1a5CBQYQJzwm03J/*/NL20121214.pdf"
+    ],
+    "detail": "La publicación imprime «Ley Nº 28293». La fe de erratas del 14 de diciembre de 2012 lo corrige."
+  },
+  {
+    "unit": "reference",
+    "begins": "k instituto luciano castillo",
+    "kind": "publication-erratum",
+    "sources": [
+      "https://busquedas.elperuano.pe/api/archivo/file/8_YDjXe1a5CBQYQJzwm03J/*/NL20121214.pdf"
+    ],
+    "detail": "La publicación imprime el literal k) sin la autorización ni las unidades de Tumbes. La fe de erratas del 14 de diciembre de 2012 lo corrige."
+  },
+  {
+    "unit": "complementarias-finales-cuadragesima-setima",
+    "begins": "Para la aplicación de la excepción",
+    "kind": "extraction",
+    "detail": "El texto del PDF pone una i mayúscula en lugar de la ele de «la»."
+  },
+  {
+    "unit": "reference",
+    "begins": "distribucion del gasto del presupuesto del sector 1",
+    "kind": "extraction",
+    "detail": "El número de cada anexo cae en medio de su descripción."
+  }
+]

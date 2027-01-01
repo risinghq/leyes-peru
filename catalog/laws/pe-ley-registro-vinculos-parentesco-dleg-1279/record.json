@@ -1,0 +1,28 @@
+{
+  "title": "Decreto Legislativo que establece el deber de registrar los vínculos de parentesco y otras vinculaciones derivadas de las inscripciones que lleva a cabo el Registro Nacional de Identificación y Estado Civil orientado a contribuir a la efectividad de la lucha contra la corrupción",
+  "state": "verified",
+  "start": "2017-02-26",
+  "own_starts": [
+    {
+      "start": "2016-12-29",
+      "units": ["complementarias-finales-segunda"],
+      "clause": "El presente Decreto Legislativo entra en vigencia al día siguiente de la publicación del Decreto Supremo que aprueba su Reglamento",
+      "source": "https://busquedas.elperuano.pe/api/archivo/file/1yIkhHQXqVaBBBm9e2k5Qj/*/NL20161228.pdf",
+      "criterion": "Fija la vigencia y manda aprobar el reglamento: rige desde el día siguiente al de la publicación. El Decreto Supremo 003-2017-JUS se publicó el 25 de febrero de 2017 (https://busquedas.elperuano.pe/dispositivo/NL/1490440-1)."
+    }
+  ],
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1279"
+    ]
+  },
+  "articles": 3,
+  "captures": [
+    {
+      "id": "H1170628",
+      "first_line": "Artículo 1.- Registro de parentesco y otras vinculaciones",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ]
+}

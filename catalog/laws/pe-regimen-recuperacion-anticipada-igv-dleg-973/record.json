@@ -1,0 +1,33 @@
+{
+  "title": "Decreto Legislativo que establece el Régimen Especial de Recuperación Anticipada del Impuesto General a las Ventas",
+  "state": "verified",
+  "inventory_row": "90006",
+  "start": "2007-07-01",
+  "articles": 11,
+  "captures": [
+    {
+      "id": "H939151",
+      "first_line": "Artículo 1.- Norma General",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "own_starts": [
+    {
+      "start": "2007-03-11",
+      "units": [
+        "complementarias-modificatorias-primera"
+      ],
+      "clause": "salvo la modificación introducida por la Primera Disposición Complementaria Modificatoria del presente Decreto Legislativo al Decreto Supremo Nº 059-96-PCM, la misma rige a partir del día siguiente de la publicación del presente Decreto Legislativo",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00973.pdf"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-regimen-recuperacion-anticipada-igv-dleg-973",
+    "date": "2022-03-20",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  }
+}

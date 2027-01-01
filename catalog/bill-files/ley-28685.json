@@ -1,0 +1,30 @@
+{
+  "bill": "11172/2004-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/11172",
+  "steps": [
+    {
+      "date": "2006-02-16",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La Comisión Permanente aprobó el texto en primera votación por 12 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/201c5ea29586e13b05257482005d23a2/$FILE/TSCP09160206.pdf#page=80",
+      "tally": {
+        "in_favor": 12,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2006-02-23",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La Junta de Portavoces exoneró el proyecto de la segunda votación. La Comisión Permanente no votó la exoneración.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/11e92481521ebe20052574ce00734551/$FILE/DV11172160206.pdf#page=1"
+    },
+    {
+      "date": "2006-03-14",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28685",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/4443de9e947c622105257a36005e71fc/$FILE/28685.pdf"
+    }
+  ]
+}

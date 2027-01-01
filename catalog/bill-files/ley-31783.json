@@ -1,0 +1,63 @@
+{
+  "bill": "03642/2022-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-06-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31783 - LEY QUE MODIFICA LA LEY 27806, LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA"
+    },
+    {
+      "date": "2023-06-12",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31783"
+    },
+    {
+      "date": "2023-05-23",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 251 - LEY QUE MODIFICA LA LEY 27806, LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA"
+    },
+    {
+      "date": "2023-05-11",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 100 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTE4MjQ3/pdf",
+      "tally": {
+        "in_favor": 100,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-05-11",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 98 votos a favor, 1 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTE4MjQ4/pdf",
+      "tally": {
+        "in_favor": 98,
+        "against": 1,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2023-05-10",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 10 DE MAYO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-04-26",
+      "state": "CON DICTAMEN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27806, LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA (EN RELATORÍA 26/04/2023)"
+    },
+    {
+      "date": "2022-11-25",
+      "state": "EN COMISIÓN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+    },
+    {
+      "date": "2022-11-23",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE FORTALECE LA IMPLEMENTACIÓN, ACTUALIZACIÓN Y SUPERVISIÓN DE LOS PORTALES DE TRANSPARENCIA ESTÁNDAR DE LAS ENTIDADES PÚBLICAS"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Ley que regula la promoción de la inversión privada mediante Asociaciones Público Privadas y Proyectos en Activos",
+  "state": "verified",
+  "start": "2025-12-25",
+  "notice": "La trigésima quinta disposición complementaria final de la Ley 32732, publicada el 19 de julio de 2026, deja sin efecto la opinión previa de los organismos reguladores que exige esta ley. No nombra los artículos que cambia, así que el texto conserva esa exigencia.",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-32441",
+      "elperuano-decreto-legislativo-1712",
+      "elperuano-decreto-legislativo-1754"
+    ]
+  },
+  "articles": 66,
+  "captures": [
+    {
+      "id": "H1416336",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "printed_tables": [
+    "H1416336:54"
+  ],
+  "own_starts": [
+    {
+      "start": "2025-09-17",
+      "units": [
+        "12",
+        "complementarias-finales-primera",
+        "complementarias-finales-segunda",
+        "complementarias-finales-quinta",
+        "complementarias-finales-sexta",
+        "complementarias-finales-decima-setima"
+      ],
+      "clause": "con excepción del artículo 12, la segunda, quinta, sexta, décima sétima y décima octava disposición complementaria final, que entran en vigencia al día siguiente de la publicación de la presente norma",
+      "source": "https://busquedas.elperuano.pe/api/archivo/file/6cP-1x3mKYqAVlVt1hzizK/*/2438846-1.pdf",
+      "criterion": "La primera fija la vigencia y rige desde el mismo día. El reglamento, el Decreto Supremo 316-2025-EF, se publicó el 24 de diciembre de 2025 (https://busquedas.elperuano.pe/dispositivo/NL/2471841-1)."
+    },
+    {
+      "start": "2026-03-12",
+      "units": [
+        "complementarias-finales-decima-octava"
+      ],
+      "clause": "La presente disposición entra en vigencia al día siguiente de la publicación del decreto supremo emitido por el MTC",
+      "source": "https://busquedas.elperuano.pe/api/archivo/file/6cP-1x3mKYqAVlVt1hzizK/*/2438846-1.pdf",
+      "criterion": "El Decreto Supremo 008-2026-MTC se publicó el 11 de marzo de 2026 (https://busquedas.elperuano.pe/dispositivo/NL/2495022-1)."
+    }
+  ]
+}

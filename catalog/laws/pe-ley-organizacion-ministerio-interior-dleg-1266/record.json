@@ -1,0 +1,41 @@
+{
+  "title": "Ley de Organización y Funciones del Ministerio del Interior",
+  "state": "verified",
+  "start": "2017-02-25",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1266",
+      "elperuano-decreto-legislativo-1339",
+      "elperuano-decreto-legislativo-1451",
+      "elperuano-fe-de-erratas-decreto-legislativo-1266",
+      "elperuano-fe-de-erratas-decreto-legislativo-1451"
+    ]
+  },
+  "articles": 22,
+  "captures": [
+    {
+      "id": "H1169943",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "additions": {
+    "H1169943:670": {
+      "annotation": "H1169943:693",
+      "act": "decreto-legislativo-1339"
+    }
+  },
+  "own_starts": [
+    {
+      "start": "2016-12-18",
+      "units": [
+        "complementarias-finales-setima",
+        "complementarias-transitorias-primera"
+      ],
+      "clause": "El presente Decreto Legislativo, entrará en vigencia al día siguiente de la aprobación del Reglamento de Organización y Funciones del Ministerio del Interior.",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/1464781-1",
+      "criterion": "El Decreto Supremo 004-2017-IN, que aprueba ese reglamento, se publicó el 24 de febrero de 2017. Fijan la vigencia y mandan preparar el reglamento: rigen desde el día siguiente al de la publicación de la ley."
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+[
+  {
+    "unit": "1",
+    "act": "ley-31914",
+    "passages": [
+      {
+        "lines": [
+          26,
+          29
+        ],
+        "join": true,
+        "start": "La presente Ley tiene"
+      }
+    ]
+  },
+  {
+    "unit": "2",
+    "act": "ley-31914",
+    "passages": [
+      {
+        "lines": [
+          32,
+          34
+        ],
+        "join": true,
+        "start": "b) Establecimiento",
+        "end": "c) Galería"
+      },
+      {
+        "lines": [
+          51,
+          65
+        ],
+        "join": true,
+        "start": "(Texto según los incisos f)"
+      }
+    ]
+  },
+  {
+    "unit": "9",
+    "act": "ley-31914",
+    "passages": [
+      {
+        "lines": [
+          39,
+          42
+        ],
+        "join": true,
+        "start": "La municipalidad puede disponer"
+      }
+    ]
+  },
+  {
+    "unit": "titulo-iii",
+    "act": "ley-31914",
+    "note": "H1267673:500",
+    "after": "20",
+    "division": [
+      "titulo",
+      "iii"
+    ],
+    "passages": [
+      {
+        "lines": [
+          73,
+          73
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "21",
+    "act": "ley-31914",
+    "note": "H1267673:500",
+    "after": "titulo-iii",
+    "renumber": [
+      "19",
+      "21"
+    ],
+    "passages": [
+      {
+        "lines": [
+          74,
+          75
+        ],
+        "is_title": true,
+        "join": true
+      },
+      {
+        "lines": [
+          76,
+          94
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "22",
+    "act": "ley-31914",
+    "note": "H1267673:500",
+    "after": "21",
+    "passages": [
+      {
+        "lines": [
+          95,
+          96
+        ],
+        "is_title": true,
+        "join": true
+      },
+      {
+        "lines": [
+          97,
+          102
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "23",
+    "act": "ley-31914",
+    "note": "H1267673:500",
+    "after": "22",
+    "renumber": [
+      "21",
+      "23"
+    ],
+    "passages": [
+      {
+        "lines": [
+          103,
+          103
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          104,
+          130
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "24",
+    "act": "ley-31914",
+    "note": "H1267673:500",
+    "after": "23",
+    "passages": [
+      {
+        "lines": [
+          131,
+          131
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          132,
+          134
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "7",
+    "act": "decreto-legislativo-1657",
+    "renumber": [
+      "d.4",
+      "d.3"
+    ],
+    "passages": [
+      {
+        "lines": [
+          30,
+          30
+        ],
+        "start": "d.3)",
+        "end": "Verificados los requisitos"
+      }
+    ]
+  }
+]

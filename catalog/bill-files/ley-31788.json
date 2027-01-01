@@ -1,0 +1,121 @@
+{
+  "bill": "03132/2022-CR",
+  "joined_bills": [
+    "03562/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2023-06-15",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31788 - LEY QUE DECLARA FERIADO NACIONAL EL 7 DE JUNIO EN CONMEMORACIÓN DE LA BATALLA DE ARICA Y DEL DÍA DE LA BANDERA"
+    },
+    {
+      "date": "2023-06-14",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31788"
+    },
+    {
+      "date": "2023-06-14",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE DECLARA FERIADO NACIONAL EL 7 DE JUNIO EN CONMEMORACIÓN DE LA BATALLA DE ARICA Y DEL DÍA DE LA BANDERA (INSISTENCIA)"
+    },
+    {
+      "date": "2023-06-08",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 105 votos a favor, 0 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIxODY4/pdf",
+      "tally": {
+        "in_favor": 105,
+        "against": 0,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2023-06-08",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRABAJO - LEY QUE DECLARA FERIADO NACIONAL EL 7 DE JUNIO EN CONMEMORACIÓN DE LA BATALLA DE ARICA Y DEL DÍA DE LA BANDERA"
+    },
+    {
+      "date": "2023-06-08",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 8 DE JUNIO DE 2023, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LAS COMISIONES DE TRABAJO Y DE EDUCACIÓN RESPECTO DE LOS PROYECTOS DE LEY 3132 Y 3562; LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DE LA AUTÓGRAFA OBSERVADA RESPECTO DE LOS PROYECTOS DE LEY 3132 Y 3562; Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-06-02",
+      "state": "EN COMISIÓN",
+      "detail": "Trabajo y Seguridad Social · Educación, Juventud y Deporte · LEY QUE DECLARA FERIADO NACIONAL EL 7 DE JUNIO EN CONMEMORACIÓN DE LA BATALLA DE ARICA Y DEL DÍA DE LA BANDERA"
+    },
+    {
+      "date": "2023-06-02",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR LA PRESIDENTA DEL PODER EJECUTIVO"
+    },
+    {
+      "date": "2023-05-15",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 214 - LEY QUE DECLARA FERIADO NACIONAL EL 7 DE JUNIO EN CONMEMORACIÓN DE LA BATALLA DE ARICA Y DEL DÍA DE LA BANDERA"
+    },
+    {
+      "date": "2023-04-27",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 75 votos a favor, 1 en contra y 13 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIxODc1/pdf",
+      "tally": {
+        "in_favor": 75,
+        "against": 1,
+        "abstain": 13
+      }
+    },
+    {
+      "date": "2023-04-27",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 87 votos a favor, 2 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIxODc2/pdf",
+      "tally": {
+        "in_favor": 87,
+        "against": 2,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-04-27",
+      "state": "EN DEBATE - PLENO",
+      "detail": "NUEVO TEXTO SUSTITUTORIO PRESENTADO POR LA COMISIÓN DE TRABAJO - LEY QUE DECLARA FERIADO NACIONAL EL 7 DE JUNIO EN CONMEMORACIÓN DE LA BATALLA DE ARICA Y DEL DÍA DE LA BANDERA"
+    },
+    {
+      "date": "2023-04-27",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO PRESENTADO POR LA COMISIÓN DE TRABAJO - LEY QUE DECLARA FERIADO NACIONAL EL 7 DE JUNIO EN CONMEMORACIÓN DE LA BATALLA DE ARICA Y DEL DÍA DE LA · BANDERA"
+    },
+    {
+      "date": "2023-04-27",
+      "state": "EN DEBATE - PLENO",
+      "detail": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 3562 AL TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRABAJO RECAÍDO EN EL PROYECTO DE LEY 3132"
+    },
+    {
+      "date": "2023-04-25",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 24 DE ABRIL DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-04-11",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE DECLARA FERIADO NACIONAL EL 7 DE JUNIO, DÍA DE LA BATALLA DE ARICA Y DÍA DE LA BANDERA DEL PERÚ (EN RELATORÍA 12/04/2023)"
+    },
+    {
+      "date": "2022-10-06",
+      "state": "CON DICTAMEN",
+      "detail": "Trabajo y Seguridad Social · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - · LEY QUE DECLARA FERIADO NACIONAL NO LABORABLE EL DÍA 07 DE JUNIO EN CONMEMORACIÓN DE LA “BATALLA DE ARICA Y DÍA DE LA BANDERA DEL PERÚ"
+    },
+    {
+      "date": "2022-09-23",
+      "state": "EN COMISIÓN",
+      "detail": "Trabajo y Seguridad Social · Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2022-09-21",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE DECLARA FERIADO NACIONAL NO LABORABLE EL DÍA 07 DE JUNIO EN CONMEMORACIÓN DE LA “BATALLA DE ARICA Y DÍA DE LA BANDERA DEL PERÚ\""
+    }
+  ]
+}

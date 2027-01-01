@@ -1,0 +1,26 @@
+{
+  "bill": "10783/2003-CR",
+  "joined_bills": [
+    "10988/2003-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/10783",
+  "steps": [
+    {
+      "date": "2005-05-26",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el proyecto por 66 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/fdf46d224dd2c6270525746a007e0c09/$FILE/AV10783260505.pdf#page=2",
+      "tally": {
+        "in_favor": 66,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2005-06-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28544",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/1ca5808fe4cf59e50525746a007e36e8/$FILE/28544.pdf"
+    }
+  ]
+}

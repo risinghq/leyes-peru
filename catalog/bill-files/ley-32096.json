@@ -1,0 +1,77 @@
+{
+  "bill": "07606/2023-CR",
+  "joined_bills": [
+    "04225/2022-CR",
+    "04451/2022-CR",
+    "06837/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-07-20",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32096 - LEY QUE MODIFICA LA LAEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, Y LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, CON LA FINALIDAD DE AMPLIAR FUNCIONES EN MATERIA PESQUERA"
+    },
+    {
+      "date": "2024-07-19",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32096"
+    },
+    {
+      "date": "2024-07-01",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 248 - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, Y LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, CON LA FINALIDAD DE AMPLIAR FUNCIONES EN MATERIA PESQUERA"
+    },
+    {
+      "date": "2024-06-13",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 89 votos a favor, 2 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjUwMTcz/pdf",
+      "tally": {
+        "in_favor": 89,
+        "against": 2,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2024-06-13",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 93 votos a favor, 2 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTk5NjMy/pdf",
+      "tally": {
+        "in_favor": 93,
+        "against": 2,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2024-06-13",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE PRODUCCIÓN, DE DESCENTRALIZACIÓN Y DE PRESUPUESTO - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, Y LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, CON LA FINALIDAD DE AMPLIAR FUNCIONES EN MATERIA PESQUERA (EN RELATORÍA 13/06/2024)"
+    },
+    {
+      "date": "2024-06-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE JUNIO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-05-28",
+      "state": "CON DICTAMEN",
+      "detail": "Presupuesto y Cuenta General de la República · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, Y LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, CON LA FINALIDAD DE AMPLIAR FUNCIONES EN MATERIA PESQUERA (EN RELATORÍA 29/05/2024)"
+    },
+    {
+      "date": "2024-05-20",
+      "state": "CON DICTAMEN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, PARA AUTORIZAR LA EJECUCIÓN DE INVERSIONES EN MATERIA DE ACUICULTURA Y DESEMBARCADEROS PESQUEROS ARTESANALES"
+    },
+    {
+      "date": "2024-04-19",
+      "state": "EN COMISIÓN",
+      "detail": "Presupuesto y Cuenta General de la República · Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+    },
+    {
+      "date": "2024-04-17",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE FOMENTA LAS INVERSIONES EN PESCA Y ACUICULTURA EN LOS GOBIERNOS REGIONALES Y LOCALES"
+    }
+  ]
+}

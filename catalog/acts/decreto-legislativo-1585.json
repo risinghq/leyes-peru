@@ -1,0 +1,29 @@
+{
+  "title": "Decreto Legislativo 1585. Deshacinamiento de los establecimientos penitenciarios",
+  "publication": "2023-11-22",
+  "capture": "elperuano-decreto-legislativo-1585",
+  "kind": "other-law",
+  "law": "pe-codigo-ejecucion-penal-dl-654",
+  "commencement": {
+    "start": "2023-11-23",
+    "not_before": "2023-11-23",
+    "clause": "El Decreto Legislativo entra en vigencia al día siguiente de su publicación en el Diario Oficial “El Peruano”, con excepción de los artículos 5 y 10",
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/2237339-3",
+    "criterion": "Los artículos 5 y 10 cambian el Decreto Legislativo 1322.",
+    "separate_starts": [
+      {
+        "law": "pe-ley-vigilancia-electronica-personal-dleg-1322",
+        "units": [
+          "4",
+          "5",
+          "5-A"
+        ],
+        "start": "2024-03-21",
+        "not_before": "2023-11-23",
+        "clause": "los mismos que entran en vigencia a los ciento veinte días calendario de la publicación de la presente norma",
+        "source": "https://busquedas.elperuano.pe/dispositivo/NL/2237339-3",
+        "criterion": "El cómputo excluye el día de la publicación, como manda el artículo 183 del Código Civil."
+      }
+    ]
+  }
+}

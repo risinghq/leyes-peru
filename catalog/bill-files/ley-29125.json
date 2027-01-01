@@ -1,0 +1,46 @@
+{
+  "bill": "01187/2006-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/01187",
+  "steps": [
+    {
+      "date": "2007-06-13",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 89 votos a favor, ninguno en contra y una abstención. La última disposición derogatoria se votó aparte: 78 votos a favor, ninguno en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/227b8866a7568f0e05257307005a1be7/$FILE/AVEUD01187130607.pdf#page=2",
+      "tally": {
+        "in_favor": 89,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2007-07-19",
+      "state": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detail": "La Comisión Permanente aprobó el texto en segunda votación por 15 votos a favor, ninguno en contra y ninguna abstención. La ficha de seguimiento anota ese día una dispensa de la segunda votación por la Junta de Portavoces.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/97a3aaf1e033902c052573e90065ede0/$FILE/AV01187190707.pdf#page=1",
+      "tally": {
+        "in_favor": 15,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2007-10-25",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el allanamiento a las observaciones del Poder Ejecutivo por 47 votos a favor, ninguno en contra y 10 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/84a56d5da429698a05257384006c1ad5/$FILE/AV01187251007.pdf#page=2",
+      "tally": {
+        "in_favor": 47,
+        "against": 0,
+        "abstain": 10
+      }
+    },
+    {
+      "date": "2007-10-31",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29125",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29125-LEY.pdf"
+    }
+  ]
+}

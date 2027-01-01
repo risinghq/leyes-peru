@@ -1,0 +1,47 @@
+[
+  {
+    "unit": "82",
+    "begins": "3.- Solicitar al Presidente",
+    "kind": "reference-erratum",
+    "detail": "La referencia imprime «apertura del proceso». El Decreto Legislativo 52 publica «apertura de proceso».",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00052.pdf#page=13"
+    ]
+  },
+  {
+    "unit": "85",
+    "begins": "4.- En los de división",
+    "kind": "publication-erratum",
+    "detail": "El Decreto Legislativo 52 publica «división y participación de bienes». La referencia corrige «partición».",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00052.pdf#page=14"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "articulos 44 45 46",
+    "kind": "not-of-the-law",
+    "detail": "Lista de artículos derogados que la edición imprime en lugar de su texto."
+  },
+  {
+    "unit": "reference",
+    "begins": "articulos 55 56 57",
+    "kind": "not-of-the-law",
+    "detail": "Lista de artículos derogados que la edición imprime en lugar de su texto."
+  },
+  {
+    "unit": "reference",
+    "begins": "los fiscales de la justicia militar",
+    "kind": "other-version",
+    "detail": "La referencia imprime el segundo párrafo del artículo 64, que el Tribunal Constitucional declaró inconstitucional al aclarar la sentencia 0023-2003-AI/TC.",
+    "sources": [
+      "https://www.tc.gob.pe/jurisprudencia/2004/00023-2003-AI%20Aclaracion.html"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "articulos 72 73 74",
+    "kind": "not-of-the-law",
+    "detail": "Lista de artículos derogados que la edición imprime en lugar de su texto."
+  }
+]

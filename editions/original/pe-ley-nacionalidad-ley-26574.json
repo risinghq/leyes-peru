@@ -1,0 +1,14 @@
+{
+  "title": "Ley de Nacionalidad",
+  "instrument": "Ley N.° 26574",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=62",
+    "format": "application/pdf",
+    "cover_date": "2024-05-26",
+    "text_cutoff_date": "2024-05-26",
+    "pdf_sha256": "824ad6c873971b968204f9c91411e4d8081cb43cf8b6b2a1bc2e15e581b5e999"
+  },
+  "sha256": "f2efc7af8174725993100799ec293d9554ec4c9ba1da36d311766c44ebda93ac",
+  "text_method": "Poppler column crops in page order using tools/extract_compilation.py --paginas 2 3. Retains amendment notes."
+}

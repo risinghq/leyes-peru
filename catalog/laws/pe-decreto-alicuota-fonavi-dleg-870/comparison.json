@@ -1,0 +1,20 @@
+[
+  {
+    "unit": "reference",
+    "begins": "articulo 1 sustituyase el articulo 1 del decreto legislativo n",
+    "kind": "not-of-the-law",
+    "detail": "Fórmula, firmas y la norma que la página imprime a continuación."
+  },
+  {
+    "unit": "reference",
+    "begins": "articulo 2 incluyase a partir del 1 articulo 2",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unit": "reference",
+    "begins": "por tanto mando se publique y cumpla dando cuenta al congreso de la republica dado en la casa de gobierno en lima a los treinta dias del mes de octubre de mil novecientos noventa y seis alberto fujimori fujimori presidente",
+    "kind": "not-of-the-law",
+    "detail": "Fórmula, firmas y la norma que la página imprime a continuación."
+  }
+]

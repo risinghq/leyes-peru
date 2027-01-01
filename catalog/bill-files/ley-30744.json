@@ -1,0 +1,30 @@
+{
+  "bill": "01760/2017-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01760",
+  "steps": [
+    {
+      "date": "2018-02-21",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó el texto por 11 votos a favor, 4 en contra y 5 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVCP0176020180221.pdf#page=2",
+      "tally": {
+        "in_favor": 11,
+        "against": 4,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2018-02-28",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 01760/2017-CR imprime «Dispensado 2da Votación - por Acuerdo de la Junta de Portavoces».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/6A6E747E9259BC720525817900572284"
+    },
+    {
+      "date": "2018-04-03",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30744",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30744-LEY.pdf"
+    }
+  ]
+}

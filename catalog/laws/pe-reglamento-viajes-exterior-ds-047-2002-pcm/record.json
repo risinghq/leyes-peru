@@ -1,0 +1,23 @@
+{
+  "title": "Normas reglamentarias sobre autorización de viajes al exterior de servidores y funcionarios públicos",
+  "state": "verified",
+  "inventory_row": "90017",
+  "start": "2002-06-07",
+  "articles": 17,
+  "captures": [
+    {
+      "id": "H826857",
+      "first_line": "Artículo 1.- Ámbito de aplicación.-",
+      "occurrence": 1,
+      "end_line": "Dado en la Casa de Gobierno"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-viajes-exterior-ds-047-2002-pcm",
+    "date": "2013-05-20",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- Ámbito de aplicación)",
+      "^Dado en la Casa de Gobierno[\\s\\S]*\\Z"
+    ]
+  }
+}

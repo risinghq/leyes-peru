@@ -1,0 +1,14 @@
+{
+  "title": "Ley del Sistema Nacional de Evaluación de Impacto Ambiental",
+  "instrument": "Ley N.° 27446",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=89",
+    "format": "application/pdf",
+    "cover_date": "2024-05-03",
+    "text_cutoff_date": "2024-05-03",
+    "pdf_sha256": "0b26d9c9c92f9460e430fb43f77b158bb81fff6a8789590092372a4cee8c0299"
+  },
+  "sha256": "d1a5881e06cb53a35c2c52381ee9e78f9d9b47ad2b4cb3841cb847b44217ddc5",
+  "text_method": "Poppler column crops in page order using tools/extract_compilation.py --paginas 2 7 --sin-pie. Retains amendment notes."
+}

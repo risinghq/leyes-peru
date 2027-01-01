@@ -1,0 +1,22 @@
+{
+  "title": "Reglamento de la Ley de Compensación por Tiempo de Servicios",
+  "state": "verified",
+  "inventory_row": "37",
+  "start": "1997-04-16",
+  "articles": 21,
+  "captures": [
+    {
+      "id": "H774417",
+      "first_line": "Artículo 1.-",
+      "occurrence": 1,
+      "end_line": "Dado en la Casa de Gobierno"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-cts-ds-004-97-tr",
+    "date": "2025-12-18",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- Cuando)"
+    ]
+  }
+}

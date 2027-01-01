@@ -1,0 +1,32 @@
+[
+  {
+    "unit": "7",
+    "begins": "c) Para los empleados tarjadores titulares: m",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "7",
+    "begins": "b) Para los titulares remunerados en base al i",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "10",
+    "begins": "Asimismo dichos trabajadores están comprendid",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "11",
+    "begins": "La compensación por tiempo de servicios de lo",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "reference",
+    "begins": "maritimos decreto ley n 21560 el presidente d",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

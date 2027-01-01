@@ -1,0 +1,95 @@
+[
+  {
+    "unit": "76",
+    "begins": "El Comité de Coordinación Electoral es designado",
+    "kind": "extraction",
+    "detail": "El texto extraído de la referencia se corta en «Identifica» al final de una página."
+  },
+  {
+    "unit": "137",
+    "begins": "Los Partidos, Agrupaciones Independientes y Alianzas",
+    "kind": "publication-erratum",
+    "detail": "La Ley 26859 publica «mínino». La referencia corrige «mínimo».",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26859.pdf#page=10"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "de conformidad con lo dispuesto por el articulo 90",
+    "kind": "other-version",
+    "detail": "La referencia imprime el cuarto párrafo del artículo 21 y anota que aún no rige. El párrafo entra en vigor el 2 de agosto de 2026.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32245-TXM.pdf"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "al proceso electoral fija el numero total",
+    "kind": "other-version",
+    "detail": "La referencia imprime el cuarto párrafo del artículo 21 y anota que aún no rige. El párrafo entra en vigor el 2 de agosto de 2026.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32245-TXM.pdf"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "a razon de un diputado",
+    "kind": "other-version",
+    "detail": "La referencia imprime el cuarto párrafo del artículo 21 y anota que aún no rige. El párrafo entra en vigor el 2 de agosto de 2026.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32245-TXM.pdf"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "f inciso derogado por el articulo 1",
+    "kind": "not-of-the-law",
+    "detail": "Nota que la edición imprime en lugar del inciso derogado."
+  },
+  {
+    "unit": "reference",
+    "begins": "el impedimento resulta aplicable aun cuando",
+    "kind": "substance",
+    "detail": "La referencia conserva la frase que el Tribunal Constitucional declaró inconstitucional en el expediente 00005-2020-PI/TC.",
+    "sources": [
+      "https://www.tc.gob.pe/jurisprudencia/2022/00005-2020-AI.pdf"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "los candidatos al cargo de congresista",
+    "kind": "reference-erratum",
+    "detail": "La referencia imprime el párrafo que la Ley 32245 sustituyó, a continuación del texto nuevo.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32245-TXM.pdf"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "el dia de la eleccion solo se pueden difundir",
+    "kind": "substance",
+    "detail": "La referencia conserva la oración que el Tribunal Constitucional declaró inconstitucional en el expediente 002-2001-AI/TC.",
+    "sources": [
+      "https://www.tc.gob.pe/jurisprudencia/2001/00002-2001-AI.html"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "en lima a los veintinueve dias",
+    "kind": "not-of-the-law",
+    "detail": "Fórmula de promulgación, publicación y cumplimiento."
+  },
+  {
+    "unit": "reference",
+    "begins": "al señor presidente constitucional",
+    "kind": "not-of-the-law",
+    "detail": "Fórmula de promulgación, publicación y cumplimiento."
+  },
+  {
+    "unit": "reference",
+    "begins": "lima 29 de setiembre de 1997",
+    "kind": "not-of-the-law",
+    "detail": "Fórmula de promulgación, publicación y cumplimiento."
+  }
+]

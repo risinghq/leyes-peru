@@ -1,0 +1,32 @@
+[
+  {
+    "unit": "3",
+    "begins": "Son competentes para actuar como funcionarios",
+    "kind": "reference-erratum",
+    "detail": "La edición escribe «fe publicada»."
+  },
+  {
+    "unit": "4",
+    "begins": "Los Fedatarios Públicos y Particulares juramentados",
+    "kind": "reference-erratum",
+    "detail": "La edición escribe «en jurisdicción, en concordancia con lo establecido en el Artículo 6»."
+  },
+  {
+    "unit": "14",
+    "begins": "b) También pueden emplear por sí",
+    "kind": "extraction",
+    "detail": "La lectura óptica no recogió la letra del inciso."
+  },
+  {
+    "unit": "15",
+    "begins": "e) Obtener la autorización de CONASEV",
+    "kind": "extraction",
+    "detail": "La lectura óptica no recogió la letra del inciso."
+  },
+  {
+    "unit": "reference",
+    "begins": "decreto legislativo n 681 el presidente",
+    "kind": "not-of-the-law",
+    "detail": "Exposición de motivos y fórmula de promulgación del decreto legislativo."
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "title": "Ley de los Derechos de Participación y Control Ciudadanos",
+  "state": "verified",
+  "inventory_row": "66",
+  "start": "1994-05-04",
+  "articles": 48,
+  "captures": [
+    {
+      "id": "H762866",
+      "first_line": "TITULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al Presidente"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-participacion-control-ciudadanos-ley-26300",
+    "date": "2022-01-31",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^Comun[íi]qu[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

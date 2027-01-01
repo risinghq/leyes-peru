@@ -1,0 +1,40 @@
+{
+  "title": "Reglamento de la Ley General de Contrataciones Públicas",
+  "state": "verified",
+  "inventory_row": "25",
+  "start": "2025-04-22",
+  "articles": 389,
+  "without_final_stop": [
+    "H1394934:6417"
+  ],
+  "captures": [
+    {
+      "id": "H1394934",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "Enlace Web: Anexos"
+    }
+  ],
+  "printed_tables": [
+    "H1394934:1430",
+    "H1394934:1493",
+    "H1394934:3509",
+    "H1394934:3968",
+    "H1394934:4087",
+    "H1394934:6279",
+    "H1394934:6666",
+    "H1394934:7506"
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-ley-general-contrataciones-publicas-ds-009-2025-ef",
+    "date": "2026-10-22",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^ANEXO I$[\\s\\S]*\\Z",
+      "^Reglamento de la Ley General$",
+      "^de Contrataciones Públicas +Inicio$"
+    ]
+  },
+  "is_edition": true,
+  "notice": "Los anexos, con las definiciones de términos, quedan fuera de este archivo."
+}

@@ -1,0 +1,35 @@
+{
+  "bill": "03222/2018-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/03222",
+  "steps": [
+    {
+      "date": "2018-08-23",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 56 votos a favor, 5 en contra y 12 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0322220180823.pdf#page=2",
+      "tally": {
+        "in_favor": 56,
+        "against": 5,
+        "abstain": 12
+      }
+    },
+    {
+      "date": "2018-08-23",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 55 votos a favor, 5 en contra y 13 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0322220180823.pdf#page=2",
+      "tally": {
+        "in_favor": 55,
+        "against": 5,
+        "abstain": 13
+      }
+    },
+    {
+      "date": "2018-08-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30844",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30844-LEY.pdf"
+    }
+  ]
+}

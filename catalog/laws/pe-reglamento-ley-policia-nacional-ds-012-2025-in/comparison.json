@@ -1,0 +1,41 @@
+[
+  {
+    "unit": "11",
+    "begins": "Al incurrir en infracción muy grave el Comandante General, de ser el caso, se aplican las",
+    "kind": "reference-erratum",
+    "detail": "La edición mezcla otra línea con el comienzo del párrafo («PoliAl incurrir»)."
+  },
+  {
+    "unit": "30",
+    "begins": "30.1 La División de Diagnóstico y Análisis Prospectivo es la subunidad orgánica de carácte",
+    "kind": "reference-erratum",
+    "detail": "La edición mezcla otra línea con el comienzo del numeral («para el cu30.1»)."
+  },
+  {
+    "unit": "76",
+    "begins": "76.1 La Dirección de Planeamiento Institucional es el órgano de asesoramiento responsable",
+    "kind": "publication-erratum",
+    "detail": "El diario oficial imprime «de acuerdo conl Sistema».",
+    "sources": [
+      "https://busquedas.elperuano.pe/dispositivo/SE/2454899-1"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "de la policia nacional del peru las siguientes",
+    "kind": "extraction",
+    "detail": "Es un fragmento de un artículo que el texto recoge completo."
+  },
+  {
+    "unit": "reference",
+    "begins": "que señala la constitucion las leyes y sus reglamentos",
+    "kind": "variant",
+    "detail": "La edición escribe «la Constitución»; el diario oficial, «la Constitución Política del Perú»."
+  },
+  {
+    "unit": "reference",
+    "begins": "la secretaria de la direccion general de la polial",
+    "kind": "reference-erratum",
+    "detail": "Es la línea ajena que la edición mezcla con el artículo 11."
+  }
+]

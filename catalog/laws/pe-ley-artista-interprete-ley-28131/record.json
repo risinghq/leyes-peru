@@ -1,0 +1,29 @@
+{
+  "title": "Ley del Artista Intérprete y Ejecutante",
+  "state": "verified",
+  "inventory_row": "120026",
+  "start": "2003-12-20",
+  "articles": 55,
+  "captures": [
+    {
+      "id": "H856129",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor",
+      "annexes": [
+        {
+          "unit": "anexo",
+          "first_line": "ANEXO"
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-artista-interprete-ley-28131",
+    "date": "2026-02-08",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "is_edition": true
+}

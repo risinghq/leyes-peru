@@ -1,0 +1,36 @@
+{
+  "title": "Reglamento para la Gestión Forestal",
+  "state": "verified",
+  "inventory_row": "100010",
+  "start": "2015-10-01",
+  "articles": 217,
+  "without_final_stop": [
+    "H1137348:3842"
+  ],
+  "captures": [
+    {
+      "id": "H1137348",
+      "first_line": "TÍTULO I",
+      "occurrence": 2,
+      "end_line": "ANEXO Nº 1",
+      "end_occurrence": 2,
+      "annexes": [
+        {
+          "unit": "anexo-1",
+          "first_line": "ANEXO Nº 1"
+        }
+      ]
+    }
+  ],
+  "printed_tables": [
+    "H1137348:3404",
+    "H1137348:8165"
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-gestion-forestal-ds-018-2015-minagri",
+    "date": "2026-06-13",
+    "running_heads": [
+      "\\A[\\s\\S]*(?=^TÍTULO I$)"
+    ]
+  }
+}

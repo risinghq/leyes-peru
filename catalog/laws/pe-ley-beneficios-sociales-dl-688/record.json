@@ -1,0 +1,23 @@
+{
+  "title": "Ley de Consolidación de Beneficios Sociales",
+  "state": "verified",
+  "inventory_row": "90008",
+  "start": "1991-12-05",
+  "articles": 24,
+  "captures": [
+    {
+      "id": "H752355",
+      "first_line": "CAPITULO I",
+      "occurrence": 1,
+      "end_line": "Dado en la Casa de Gobierno"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-beneficios-sociales-dl-688",
+    "date": "2021-04-01",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAP[IÍ]TULO I$)",
+      "^Dado en la Casa de Gobierno[\\s\\S]*\\Z"
+    ]
+  }
+}

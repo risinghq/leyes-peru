@@ -1,0 +1,24 @@
+{
+  "bill": "13911/2005-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/b53c83abac4d7a2105256cdf006c92c9/1ebb742b4d3b2d440525709e007a5316?OpenDocument",
+  "steps": [
+    {
+      "date": "2006-06-22",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el texto sustitutorio del Proyecto 13911/2005-CR por 47 votos a favor, uno en contra y 19 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE90525719600177873/$FILE/SLO-2005-17.pdf#page=114",
+      "tally": {
+        "in_favor": 47,
+        "against": 1,
+        "abstain": 19
+      }
+    },
+    {
+      "date": "2006-07-22",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28807",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28807.pdf"
+    }
+  ]
+}

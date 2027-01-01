@@ -1,0 +1,39 @@
+[
+  {
+    "line": "H823436:433",
+    "says": "ZOFRATACNA,(*) RECTIFICADO POR FE DE ERRATAS, desde",
+    "read_as": "ZOFRATACNA, desde",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27688.pdf",
+    "location": "Artículo 14. La fe de erratas quitó la frase «en lo que se refiere a bienes para la industria de manufactura» y la captura deja dos comas."
+  },
+  {
+    "line": "H823436:454",
+    "says": "puertos de llo",
+    "read_as": "puertos de Ilo",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/D5I_g1QZqs09LLMrNlgr0o/*/NL20050816.pdf",
+    "location": "Artículo 14. La captura escribe una ele en lugar de la i mayúscula."
+  },
+  {
+    "line": "H823436:523",
+    "begins": "CONOCRDANCIAS:",
+    "read_as": "",
+    "whole_line": true,
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/1784895-1",
+    "location": "Artículo 14. Es una concordancia de la captura con el rótulo mal escrito, no texto de la ley."
+  },
+  {
+    "line": "H823436:525",
+    "begins": "D.S. N° 002-2006-MINCETUR",
+    "read_as": "",
+    "whole_line": true,
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/1784895-1",
+    "location": "Artículo 14. Es una concordancia de la captura con el rótulo mal escrito, no texto de la ley."
+  },
+  {
+    "line": "H823436:145",
+    "says": "pueden autorizar",
+    "read_as": "puede autorizar",
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/1784895-1",
+    "location": "Artículo 6. La edición concuerda el verbo con la administración de Zofratacna."
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "title": "Decreto Legislativo 803",
+  "publisher": "Diario Oficial El Peruano, publicado por el Congreso de la República",
+  "url": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00803.pdf",
+  "official": true,
+  "publication": "1996-03-22",
+  "capture": "2026-12-31",
+  "method": "Lectura óptica de la imagen del PDF, en cuatro pasadas. Donde difieren vale la que coincide con la edición del SPIJ; una palabra deformada que no existe se lee como la que trae esa edición en su lugar. Los demás pasajes dudosos se leyeron en la imagen.",
+  "sha256": "aa34f2e23d550bbf2a219b3eed453f89d4255dd48de9ba113e50c8853b8e6d15"
+}

@@ -1,0 +1,43 @@
+[
+  {
+    "unit": "3",
+    "annotation": "DEROGADO el Impuesto Extraordinario de Solidaridad a partir del 01-12-2004, por el Artículo Único de la Ley N° 28378, publicada el 10-11-2004",
+    "action": "close",
+    "reason": "La Ley 28378 deroga el impuesto desde el 1 de diciembre de 2004.",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/8cfRmOKR4449MrbSq-gDdI/*/NL20041110.pdf",
+    "paragraphs": [
+      "3.1.",
+      "3.2.",
+      "3.3.",
+      "3.4.",
+      "3.5 El Impuesto",
+      "3.6"
+    ]
+  },
+  {
+    "unit": "4",
+    "annotation": "DEROGADO el Impuesto Extraordinario de Solidaridad a partir del 01-12-2004, por el Artículo Único de la Ley N° 28378, publicada el 10-11-2004.",
+    "action": "close",
+    "reason": "La Ley 28378 deroga el impuesto desde el 1 de diciembre de 2004.",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/8cfRmOKR4449MrbSq-gDdI/*/NL20041110.pdf",
+    "paragraphs": [
+      "Los ingresos provenientes",
+      "1. Proyectos",
+      "2. Los programas"
+    ]
+  },
+  {
+    "unit": "6",
+    "annotation": "De conformidad con la Sentencia del Tribunal Constitucional recaída en el Expediente Nº 001-1999-I-TC, publicada el 18-01-2002, se declara inconstitucional este artículo en el extremo que permite que el Estado pueda dar un uso libre al saldo que resulte de la liquidación del FONAVI.",
+    "action": "no-effect",
+    "reason": "La sentencia limita cómo se aplica el artículo y no suprime palabras de su texto.",
+    "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H780772"
+  },
+  {
+    "unit": "2",
+    "annotation": "De conformidad con la Sentencia del Tribunal Constitucional recaída en el Expediente Nº 001-1999-I-TC, publicada el 18-01-2002, se declara inconstitucional este artículo en el extremo que permite que el Estado se apropie, por concepto de \"contribuciones reembolsables\" de ingresos superiores al monto prestado por la Unidad Técnica del FONAVI.",
+    "action": "no-effect",
+    "reason": "La sentencia limita cómo se aplica el artículo y no suprime palabras de su texto.",
+    "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H780772"
+  }
+]

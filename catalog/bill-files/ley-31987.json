@@ -1,0 +1,71 @@
+{
+  "bill": "06287/2023-CR",
+  "joined_bills": [
+    "05373/2022-CR",
+    "05728/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-03-20",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31987 - LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, A FIN DE FORTALECER LA MERITOCRACIA EN EL ACCESO AL CARGO DE DIRECTIVO DE LAS INSITITUCIONES EDUCATIVAS"
+    },
+    {
+      "date": "2024-03-19",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31987"
+    },
+    {
+      "date": "2024-03-04",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 141 - LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, A FIN DE FORTALECER LA MERITOCRACIA EN EL ACCESO AL CARGO DE DIRECTIVO DE LAS INSTITUCIONES EDUCATIVAS"
+    },
+    {
+      "date": "2024-02-26",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN · 26 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTY4NDI1/pdf",
+      "tally": {
+        "in_favor": 26,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-02-15",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN · 24 votos a favor, 1 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTY4NDI4/pdf",
+      "tally": {
+        "in_favor": 24,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-02-15",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 15 DE FEBRERO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-12-28",
+      "state": "CON DICTAMEN",
+      "detail": "Presupuesto y Cuenta General de la República · EN MAYORÍA - INHIBICIÓN - LEY QUE ESTABLECE EL CONCURSO EXCEPCIONAL PARA LOS PROFESORES QUE SE DESEMPEÑARON COMO DIRECTOR O SUBDIRECTORES EN INSTITUCIONES EDUCATIVAS QUE CULMINARÓN SU MANDATO EL 30 DE SETIEMBRE DE 2022 (EN RELATORÍA 29/12/2023)"
+    },
+    {
+      "date": "2023-11-30",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, A FIN DE FORTALECER LA MERITOCRACIA EN EL ACCESO AL CARGO DE DIRECTIVOS DE LAS INSTITUCIONES EDUCATIVAS"
+    },
+    {
+      "date": "2023-11-03",
+      "state": "EN COMISIÓN",
+      "detail": "Presupuesto y Cuenta General de la República · Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2023-11-02",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY 29944, LEY DE REFORMA MAGISTERIAL, A FIN DE FORTALECER LA MERITOCRACIA EN EL ACCESO AL CARGO DE LOS DIRECTIVOS DE LAS INSTITUCIONES EDUCATIVAS"
+    }
+  ]
+}

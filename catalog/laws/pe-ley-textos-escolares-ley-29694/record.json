@@ -1,0 +1,32 @@
+{
+  "title": "Ley que protege a los consumidores de las prácticas abusivas en la selección o adquisición de textos escolares",
+  "state": "verified",
+  "start": "2011-09-01",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-29694",
+      "elperuano-ley-29839"
+    ]
+  },
+  "own_starts": [
+    {
+      "start": "2011-06-04",
+      "units": [
+        "complementarias-finales-primera",
+        "complementarias-finales-tercera"
+      ],
+      "clause": "salvo lo dispuesto en la Primera Disposición Complementaria Final",
+      "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1032584",
+      "criterion": "La ley se publicó el 3 de junio de 2011. La disposición tercera fija la vigencia y rige desde el mismo día que la primera."
+    }
+  ],
+  "articles": 7,
+  "captures": [
+    {
+      "id": "H1032584",
+      "first_line": "Artículo 1.- Objeto de la Ley",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su"
+    }
+  ]
+}

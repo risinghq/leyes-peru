@@ -1,0 +1,22 @@
+{
+  "bill": "05650/1999-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568F200148741/$FILE/SLO-1999-6C.pdf#page=1",
+  "steps": [
+    {
+      "date": "2000-06-01",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó por unanimidad, con 65 votos a favor, el texto sustitutorio del Proyecto 5650/99-CR sobre medios electrónicos para manifestar voluntad y firma electrónica.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568F200148741/$FILE/SLO-1999-6C.pdf#page=29",
+      "tally": {
+        "in_favor": 65
+      }
+    },
+    {
+      "date": "2000-06-24",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27291, que modifica el Código Civil para permitir medios electrónicos para la manifestación de voluntad y la firma electrónica.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27291.pdf"
+    }
+  ]
+}

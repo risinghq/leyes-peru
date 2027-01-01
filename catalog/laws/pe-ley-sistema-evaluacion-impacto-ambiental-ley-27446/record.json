@@ -1,0 +1,23 @@
+{
+  "title": "Ley del Sistema Nacional de Evaluación de Impacto Ambiental",
+  "state": "verified",
+  "inventory_row": "89",
+  "start": "2001-04-24",
+  "articles": 18,
+  "captures": [
+    {
+      "id": "H806054",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su promulgación."
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-sistema-evaluacion-impacto-ambiental-ley-27446",
+    "date": "2024-05-04",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+      "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+    ]
+  }
+}

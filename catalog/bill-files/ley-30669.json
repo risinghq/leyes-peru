@@ -1,0 +1,35 @@
+{
+  "bill": "00444/2016-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00444",
+  "steps": [
+    {
+      "date": "2017-08-17",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 101 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0044420170817..pdf#page=2",
+      "tally": {
+        "in_favor": 101,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2017-09-07",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto en segunda votación por 91 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0044420170907..pdf#page=2",
+      "tally": {
+        "in_favor": 91,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2017-10-04",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30669",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30669-LEY.pdf"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "bill": "00656/2016-CR",
+  "joined_bills": [
+    "00965/2016-CR",
+    "01142/2016-CR",
+    "01271/2016-CR",
+    "01537/2016-CR",
+    "02075/2017-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00656",
+  "steps": [
+    {
+      "date": "2018-10-18",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 55 votos a favor, ninguno en contra y 6 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0065620181018.pdf#page=2",
+      "tally": {
+        "in_favor": 55,
+        "against": 0,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2018-10-18",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 51 votos a favor, 7 en contra y una abstención.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0065620181018.pdf#page=2",
+      "tally": {
+        "in_favor": 51,
+        "against": 7,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2018-11-21",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó la aclaración del texto por 53 votos a favor, 11 en contra y 9 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVA0065620181121.pdf#page=2",
+      "tally": {
+        "in_favor": 53,
+        "against": 11,
+        "abstain": 9
+      }
+    },
+    {
+      "date": "2021-04-22",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó la insistencia en la autógrafa observada por 92 votos a favor, uno en contra y 17 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0065620210422.pdf#page=2",
+      "tally": {
+        "in_favor": 92,
+        "against": 1,
+        "abstain": 17
+      }
+    },
+    {
+      "date": "2021-05-02",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31188",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31188-LEY.pdf"
+    }
+  ]
+}

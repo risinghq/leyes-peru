@@ -1,0 +1,50 @@
+{
+  "bill": "00375/2016-CR",
+  "joined_bills": [
+    "00433/2016-CR",
+    "00507/2016-CR",
+    "00834/2016-CR",
+    "01204/2016-CR",
+    "01247/2016-CR",
+    "01330/2016-CR",
+    "01343/2016-CR",
+    "01478/2016-CR",
+    "01595/2016-CR",
+    "02113/2017-CR",
+    "02752/2017-CR",
+    "03538/2018-CR",
+    "04186/2018-PE",
+    "04386/2018-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00375",
+  "steps": [
+    {
+      "date": "2019-07-25",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 100 votos a favor, 3 en contra y 4 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0037520190725.pdf#page=2",
+      "tally": {
+        "in_favor": 100,
+        "against": 3,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2019-07-25",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 88 votos a favor, 11 en contra y 7 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/AVESV0037520190725.pdf#page=2",
+      "tally": {
+        "in_favor": 88,
+        "against": 11,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2019-08-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30996",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30996-LEY.pdf"
+    }
+  ]
+}

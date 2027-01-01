@@ -1,0 +1,24 @@
+{
+  "bill": "02505/1996-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/D0C0BCDAF26C230205256D810053DB27",
+  "steps": [
+    {
+      "date": "2000-05-03",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El acta identifica el Proyecto 2505-96-CR, cuya autógrafa había sido observada por el Ejecutivo. Tras debatir las observaciones y corregir el texto, el Pleno aprobó el proyecto por 52 votos a favor, 3 en contra y 12 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/D0C0BCDAF26C230205256D810053DB27",
+      "tally": {
+        "in_favor": 52,
+        "against": 3,
+        "abstain": 12
+      }
+    },
+    {
+      "date": "2000-05-22",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27265, Ley de protección a los animales domésticos y a los animales silvestres mantenidos en cautiverio.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27265.pdf"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "bill": "04444/2022-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2024-04-02",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31994 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1297, DECRETO LEGISLATIVO PARA LA PROTECCIÓN DE NIÑAS, NIÑOS Y ADOLESCENTES SIN CUIDADOS PARENTALES O EN RIESGO DE PERDERLOS, A FIN DE PROHIBIR EL INGRESO DE NIÑOS Y ADOLESCENTES A CENTROS DE ACOGIDA RESIDENCIAL SIN ACREDITACIÓN VIGENTE"
+    },
+    {
+      "date": "2024-04-01",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31994"
+    },
+    {
+      "date": "2024-03-14",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 145 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1297, DECRETO LEGISLATIVO PARA LA PROTECCIÓN DE NIÑAS, NIÑOS Y ADOLESCENTES SIN CUIDADOS PARENTALES O EN RIESGO DE PERDERLOS, A FIN DE PROHIBIR EL INGRESO DE NIÑOS Y ADOLESCENTES A CENTROS DE ACOGIDA RESIDENCIAL SIN ACREDITACIÓN VIGENTE"
+    },
+    {
+      "date": "2024-03-11",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 103 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTczMDAy/pdf",
+      "tally": {
+        "in_favor": 103,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2024-01-18",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 25 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTYyMDY2/pdf",
+      "tally": {
+        "in_favor": 25,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-01-18",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE MUJER - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1297, DECRETO LEGISLATIVO PARA LA PROTECCIÓN DE NIÑAS, NIÑOS Y ADOLESCENTES SIN CUIDADOS PARENTALES O EN RIESGO DE PERDERLOS, A FIN DE PROHIBIR EL INGRESO DE NIÑOS Y ADOLESCENTES A CENTROS DE ACOGIDA RESIDENCIAL SIN ACREDITACIÓN VIGENTE"
+    },
+    {
+      "date": "2023-12-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE DICIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-12-04",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 4 DE DICIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-11-03",
+      "state": "CON DICTAMEN",
+      "detail": "Mujer y Familia · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1297 —DECRETO LEGISLATIVO PARA LA PROTECCIÓN DE NIÑAS, NIÑOS Y ADOLESCENTES SIN CUIDADOS PARENTALES O EN RIESGO DE PERDERLOS—, A FIN DE PROHIBIR EL INGRESO DE NIÑOS Y ADOLESCENTES A CENTROS DE ACOGIDA RESIDENCIAL SIN ACREDITACIÓN VIGENTE (EN RELATORÍA 03/11/2023)"
+    },
+    {
+      "date": "2023-03-13",
+      "state": "EN COMISIÓN",
+      "detail": "Mujer y Familia"
+    },
+    {
+      "date": "2023-03-09",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE PROHIBE EL INGRESO DE NIÑOS Y ADOLESCENTES A CENTROS DE ACOGIDA RESIDENCIAL QUE NO CUENTEN CON ACREDITACIÓN DEL ESTADO"
+    }
+  ]
+}

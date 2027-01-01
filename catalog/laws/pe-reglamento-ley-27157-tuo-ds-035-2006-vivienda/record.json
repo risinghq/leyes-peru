@@ -1,0 +1,25 @@
+{
+  "title": "Texto Único Ordenado del Reglamento de la Ley de Regularización de Edificaciones y del Régimen de Propiedad Exclusiva y Común",
+  "state": "verified",
+  "inventory_row": "54",
+  "start": "2006-11-09",
+  "articles": 157,
+  "captures": [
+    {
+      "id": "H931323",
+      "first_line": "SECCIÓN PRELIMINAR",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-ley-27157-tuo-ds-035-2006-vivienda",
+    "date": "2023-12-18",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^SECCIÓN PRELIMINAR$)"
+    ]
+  },
+  "is_edition": true,
+  "without_final_stop": [
+    "H931323:2425"
+  ]
+}

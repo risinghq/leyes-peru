@@ -1,0 +1,26 @@
+{
+  "bill": "10383/2003-CR",
+  "joined_bills": [
+    "11787/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/C3F1E2A3E05F6B880525747F007AF02D?OpenDocument",
+  "steps": [
+    {
+      "date": "2005-05-05",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el proyecto por 69 votos a favor, ninguno en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/2b8665a6bd57bfab0525747f007a71f1/$FILE/AV10383050505.pdf#page=2",
+      "tally": {
+        "in_favor": 69,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2005-05-23",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28516",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/69955dbdd085e0910525747f007aaf75/$FILE/28516.pdf"
+    }
+  ]
+}

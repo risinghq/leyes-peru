@@ -1,0 +1,28 @@
+{
+  "title": "Ley General de donación y transplante de órganos y/o tejidos humanos",
+  "state": "verified",
+  "start": "2004-03-19",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-28189",
+      "elperuano-ley-29471",
+      "elperuano-ley-30032",
+      "elperuano-ley-31756"
+    ]
+  },
+  "articles": 21,
+  "captures": [
+    {
+      "id": "H861807",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su"
+    }
+  ],
+  "additions": {
+    "H861807:348": {
+      "annotation": "H861807:386",
+      "act": "ley-30032"
+    }
+  }
+}

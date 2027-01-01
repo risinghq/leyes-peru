@@ -1,0 +1,10 @@
+{
+  "title": "Decreto Ley 22857",
+  "publisher": "Diario Oficial El Peruano, publicado por el Congreso de la República",
+  "url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/22857.pdf",
+  "official": true,
+  "publication": "1980-01-16",
+  "capture": "2026-12-31",
+  "method": "Lectura óptica de la imagen del PDF, en cuatro pasadas. Donde difieren vale la que coincide con la edición del SPIJ; una palabra deformada que no existe se lee como la que trae esa edición en su lugar. Los demás pasajes dudosos se leyeron en la imagen.",
+  "sha256": "ef62320227d58231b53ebb5a23850f134d2608b151188957e742143a2c3917bd"
+}

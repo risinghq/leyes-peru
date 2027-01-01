@@ -1,0 +1,74 @@
+[
+  {
+    "unit": "7",
+    "begins": "Artículo 6.- Están exonerados de este impuest",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "11",
+    "begins": "Sustitúyase el texto del artículo 14 de la Le",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "12",
+    "begins": "Artículo 5.- El carácter de sujeto del impues",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «al que corresponde al tributo».",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00499.pdf"
+    ]
+  },
+  {
+    "unit": "13",
+    "begins": "Sustituyase los artículos 13 modificado por e",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «Decreto Ley No. 21930». La norma que modifica es el Decreto Ley 21980.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00499.pdf"
+    ]
+  },
+  {
+    "unit": "13",
+    "begins": "Artículo 13.- El impuesto se abona en dos arm",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «vence al 30 de setiembre».",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00499.pdf"
+    ]
+  },
+  {
+    "unit": "14",
+    "begins": "Sustituyase los artículos 7 y 8 del Decreto L",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "17",
+    "begins": "Las modificaciones introducidas por los artíc",
+    "kind": "variant",
+    "detail": "La publicación escribe «01 de enero de 1989»."
+  },
+  {
+    "unit": "17",
+    "begins": "Disposición Transitoria: Como norma de excepc",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «están facultadas cobrar».",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00499.pdf"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "mando publiquese y cumplase dando cuenta al c",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unit": "12",
+    "begins": "Artículo 21.- No se inscribirán",
+    "kind": "extraction",
+    "detail": "La lectura óptica deforma el número del artículo. La imagen lo trae igual."
+  }
+]

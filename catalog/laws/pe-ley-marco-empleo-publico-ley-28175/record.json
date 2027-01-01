@@ -1,0 +1,43 @@
+{
+  "title": "Ley Marco del Empleo Público",
+  "state": "verified",
+  "start": "2005-01-01",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-28175",
+      "elperuano-decreto-legislativo-1295",
+      "elperuano-decreto-legislativo-1367"
+    ]
+  },
+  "articles": 33,
+  "captures": [
+    {
+      "id": "elperuano-ley-28175",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su"
+    }
+  ],
+  "own_starts": [
+    {
+      "start": "2004-03-20",
+      "units": [
+        "3"
+      ],
+      "paragraph": "Las únicas excepciones",
+      "clause": "con excepción de lo dispuesto en el segundo párrafo del artículo 3º, referido a la percepción de dietas, que entrará en vigencia a los treinta (30) días de la publicación de la presente Ley y de lo dispuesto en la segunda y cuarta disposiciones transitorias que entrarán en vigencia al día siguiente de la publicación de la presente Ley.",
+      "source": "https://busquedas.elperuano.pe/api/archivo/file/FdThEV2w49D9IzZ5xk_DFK/*/NL20040219.pdf",
+      "criterion": "La ley se publicó el 19 de febrero de 2004."
+    },
+    {
+      "start": "2004-02-20",
+      "units": [
+        "transitorias-complementarias-y-finales-segunda",
+        "transitorias-complementarias-y-finales-cuarta"
+      ],
+      "clause": "con excepción de lo dispuesto en el segundo párrafo del artículo 3º, referido a la percepción de dietas, que entrará en vigencia a los treinta (30) días de la publicación de la presente Ley y de lo dispuesto en la segunda y cuarta disposiciones transitorias que entrarán en vigencia al día siguiente de la publicación de la presente Ley.",
+      "source": "https://busquedas.elperuano.pe/api/archivo/file/FdThEV2w49D9IzZ5xk_DFK/*/NL20040219.pdf"
+    }
+  ],
+  "notice": "La Ley 30057, del Servicio Civil, deroga esta ley recién cuando termine de implementarse, según el literal b) de su única disposición complementaria derogatoria."
+}

@@ -7,9 +7,9 @@ ARTICLE = re.compile(r"^## Artículo ([0-9]+(?:-[A-Z]+)?)\s*$")
 
 
 def text(edition):
-    if edition not in records("ediciones"):
+    if edition not in records("editions"):
         raise ValueError(f"edition outside the coverage: {edition}")
-    return (ROOT / "ediciones" / f"{edition}.md").read_text(encoding="utf-8")
+    return (ROOT / "editions" / f"{edition}.md").read_text(encoding="utf-8")
 
 
 def articles(document):
@@ -50,18 +50,18 @@ def difference(old, new, old_name, new_name):
 
 
 def check():
-    editions = records("ediciones")
+    editions = records("editions")
     if not editions:
         raise ValueError("the corpus has no editions of the Constitution")
     for key, edition in editions.items():
-        require_https(edition["fuente"])
+        require_https(edition["source"])
         document = text(key)
         found = articles(document)
-        expected = {str(i) for i in range(1, 207)} | set(edition["articulos_adicionales"])
+        expected = {str(i) for i in range(1, 207)} | set(edition["additional_articles"])
         if found.keys() != expected or not all(found.values()):
             missing, extra = sorted(expected - found.keys()), sorted(found.keys() - expected)
             raise ValueError(f"incomplete articles in {key}: missing {missing}, extra {extra}")
-        for section in edition["secciones"]:
+        for section in edition["sections"]:
             if section not in document.splitlines():
                 raise ValueError(f"section missing from {key}: {section}")
         yield key, len(found)

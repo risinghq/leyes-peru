@@ -1,0 +1,21 @@
+{
+  "title": "Reglamento de la Ley 28493, que regula el envío de correo electrónico comercial no solicitado (SPAM)",
+  "state": "verified",
+  "inventory_row": "22",
+  "start": "2006-01-05",
+  "articles": 20,
+  "captures": [
+    {
+      "id": "H907285",
+      "first_line": "TÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-correo-electronico-comercial-no-solicitado-ds-031-2005-mtc",
+    "date": "2008-06-25",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Reglamento de la Ley 28806, Ley General de Inspección del Trabajo",
+  "state": "verified",
+  "inventory_row": "47",
+  "start": "2006-10-30",
+  "articles": 55,
+  "captures": [
+    {
+      "id": "H930717",
+      "first_line": "TÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "printed_tables": [
+    "H930717:2495"
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-inspeccion-trabajo-ds-019-2006-tr",
+    "date": "2023-02-27",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  }
+}

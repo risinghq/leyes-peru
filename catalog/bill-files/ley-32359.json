@@ -1,0 +1,63 @@
+{
+  "bill": "08364/2023-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2025-05-31",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32359 - LEY QUE MODIFICA LA LEY 29033, LEY DE CREACIÓN DEL BONO DEL BUEN PAGADOR, A FIN DE INCLUIR COMO BENEFICIARIOS AL PERSONAL POLICIAL Y MILITAR APORTANTES A LOS FONDOS DE VIVIENDA MILITAR Y POLICIAL"
+    },
+    {
+      "date": "2025-05-14",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 294 - LEY QUE MODIFICA LA LEY 29033, LEY DE CREACIÓN DEL BONO DEL BUEN PAGADOR, A FIN DE INCLUIR COMO BENEFICIARIOS AL PERSONAL POLICIAL Y MILITAR APORTANTES A LOS FONDOS DE VIVIENDA MILITAR Y POLICIAL"
+    },
+    {
+      "date": "2025-05-08",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 47 votos a favor, 9 en contra y 13 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIyNTY4/pdf",
+      "tally": {
+        "in_favor": 47,
+        "against": 9,
+        "abstain": 13
+      }
+    },
+    {
+      "date": "2025-04-10",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 54 votos a favor, 9 en contra y 18 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIyNTcx/pdf",
+      "tally": {
+        "in_favor": 54,
+        "against": 9,
+        "abstain": 18
+      }
+    },
+    {
+      "date": "2025-04-10",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE DEFENSA (RECHAZADA)"
+    },
+    {
+      "date": "2025-04-07",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE ABRIL DE 2025, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE ECONOMÍA, LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE DEFENSA NACIONAL, Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-04-02",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29033, LEY DE CREACIÓN DEL BONO DEL BUEN PAGADOR, A FIN DE INCLUIR COMO BENEFICIARIOS AL PERSONAL POLICIAL Y MILITAR APORTANTES A LOS FONDOS DE VIVIENDA MILITAR Y POLICIAL (EN RELATORÍA 08/04/2025)"
+    },
+    {
+      "date": "2024-07-12",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "date": "2024-07-10",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY 29033, LEY DE CREACIÓN DEL BONO DEL BUEN PAGADOR, A FIN DE CREAR EL BONO DEL BUEN PAGADOR PARA EL PERSONAL MILITAR Y POLICIAL DE LAS FUERZAS ARMADAS Y LA POLICÍA NACIONAL"
+    }
+  ]
+}

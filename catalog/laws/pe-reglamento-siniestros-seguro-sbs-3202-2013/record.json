@@ -1,0 +1,26 @@
+{
+  "title": "Reglamento para la Gestión y Pago de Siniestros",
+  "state": "verified",
+  "inventory_row": "90010",
+  "start": "2013-05-27",
+  "printed_tables": [
+    "H1079459:280"
+  ],
+  "articles": 19,
+  "captures": [
+    {
+      "id": "H1079459",
+      "first_line": "Artículo 1.- Alcance",
+      "occurrence": 1,
+      "end_line": "Artículo Segundo. - Modificar los artículos 5 y 34"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-siniestros-seguro-sbs-3202-2013",
+    "date": "2024-07-04",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- Alcance)",
+      "^Artículo Segundo\\.- Modificar los[\\s\\S]*\\Z"
+    ]
+  }
+}

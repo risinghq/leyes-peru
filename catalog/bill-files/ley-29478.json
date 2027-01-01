@@ -1,0 +1,35 @@
+{
+  "bill": "03111/2008-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/03111",
+  "steps": [
+    {
+      "date": "2009-12-10",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 78 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/a8108c30003e26700525768f0050fb1b/$FILE/AV03111101209.pdf#page=2",
+      "tally": {
+        "in_favor": 78,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2009-12-10",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 76 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/c9dfaa72d0ce8abf0525768f00511f50/$FILE/AVSV03111101209.pdf#page=2",
+      "tally": {
+        "in_favor": 76,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2009-12-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29478",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/76a46f6e7d38fa1105257694005b2ac9/$FILE/29478.pdf"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "bill": "00945/2006-CR",
+  "joined_bills": [
+    "00994/2006-CR",
+    "01085/2006-GR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00945",
+  "steps": [
+    {
+      "date": "2007-06-14",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 77 votos a favor, ninguno en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/cce2216c387a957a05257307005b1116/$FILE/AV00945140607.pdf#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2007-06-14",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 52 votos a favor, 25 en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/88465a3597c4a48905257307005bb452/$FILE/AVSV00945140607.pdf#page=2",
+      "tally": {
+        "in_favor": 52,
+        "against": 25,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2007-06-26",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29053",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/8bc4a07b311471130525732f0057a936/$FILE/29053.pdf"
+    }
+  ]
+}

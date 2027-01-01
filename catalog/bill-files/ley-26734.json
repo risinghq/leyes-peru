@@ -1,0 +1,24 @@
+{
+  "bill": "02365/1996-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/02365",
+  "steps": [
+    {
+      "date": "1996-12-13",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto, en nueva consulta, por 70 votos a favor, 21 en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/d4989a5e0eb85ab505258105005c6db4/$FILE/PLO-1996-23B(1).pdf#page=43",
+      "tally": {
+        "in_favor": 70,
+        "against": 21,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "1996-12-31",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26734",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/60846e3a5ab9795b052581ee006d4b7e/$FILE/L%2026734.pdf"
+    }
+  ]
+}

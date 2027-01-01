@@ -1,0 +1,25 @@
+{
+  "bill": "03856/1998-CR",
+  "joined_bills": [
+    "04193/1998-PE",
+    "04233/1998-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256843000526C3/$FILE/PLO-1999-21.pdf#page=31",
+  "steps": [
+    {
+      "date": "1999-12-09",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El dictamen y la rúbrica de votación identifican los Proyectos 3856, 4193 y 4233/98-CR para modificar los artículos 228, 230 y 231 del Código Penal; la intervención de apertura del debate escribe 4233/99-CR. El Pleno aprobó por unanimidad el texto sustitutorio con 93 votos a favor.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256843000526C3/$FILE/PLO-1999-21.pdf#page=31",
+      "tally": {
+        "in_favor": 93
+      }
+    },
+    {
+      "date": "1999-12-26",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27244, que modifica los artículos 228, 230 y 231 del Código Penal sobre delitos contra el patrimonio cultural.",
+      "source": "https://www2.congreso.gob.pe/sicr/cendocbib/con5_uibd.nsf/930F1C21337D6263052586F40028372A/$FILE/CODIGOPENAL.pdf#page=158"
+    }
+  ]
+}

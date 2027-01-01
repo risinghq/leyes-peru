@@ -1,0 +1,23 @@
+{
+  "bill": "00368/1993-CCD",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/F31B7E28AE299C6D05258B870073FA46/$FILE/PLO-1993-24.pdf#page=77",
+  "steps": [
+    {
+      "date": "1993-05-28",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó a mano alzada, por 28 votos a favor y 20 en contra, el Proyecto 368/93-CCD, de Antero Flores-Aráoz.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/F31B7E28AE299C6D05258B870073FA46/$FILE/PLO-1993-24.pdf#page=77",
+      "tally": {
+        "in_favor": 28,
+        "against": 20
+      }
+    },
+    {
+      "date": "1993-06-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26196",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26196.pdf"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Ley que otorga a los usuarios el derecho a recibir una compensación por interrupciones generadas por los servicios públicos de telecomunicaciones",
+  "state": "verified",
+  "start": "2023-06-05",
+  "own_starts": [
+    {
+      "start": "2023-08-04",
+      "units": ["unico"],
+      "clause": "Lo dispuesto en el artículo 78-A, incorporado por la presente ley, se aplica a partir de los sesenta días calendario contados a partir de su entrada en vigor.",
+      "source": "https://busquedas.elperuano.pe/api/archivo/file/0HUxVfcNajM8HT_CXOf_M4/*/NL20230604.pdf",
+      "criterion": "La ley entró en vigor el 5 de junio de 2023. El cómputo excluye el día inicial, como manda el artículo 183 del Código Civil."
+    }
+  ],
+  "comparison": {
+    "publications": [
+      "elperuano-ley-31761"
+    ]
+  },
+  "articles": 0,
+  "quoted_articles": [
+    "H1351103:27"
+  ],
+  "captures": [
+    {
+      "id": "H1351103",
+      "first_line": "Artículo único. Incorporación del artículo 78-A en el",
+      "occurrence": 1,
+      "end_line": "Comuníquese a la señora Presidenta de la República para su"
+    }
+  ]
+}

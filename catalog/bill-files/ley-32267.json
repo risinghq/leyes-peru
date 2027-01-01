@@ -1,0 +1,130 @@
+{
+  "bill": "07871/2023-CR",
+  "joined_bills": [
+    "02368/2021-CR",
+    "02500/2021-CR",
+    "02829/2022-CR",
+    "03333/2022-CR",
+    "03351/2022-CR",
+    "03810/2022-CR",
+    "03885/2022-CR",
+    "04510/2022-CR",
+    "05850/2023-CR",
+    "05927/2023-CR",
+    "07121/2023-CR",
+    "07406/2023-CR",
+    "07479/2023-CR",
+    "07721/2023-CR",
+    "07768/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-03-22",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32267 - LEY QUE AMPLÍA POR ÚLTIMA VEZ LOS PLAZOS DEL PROCESO DE FORMALIZACIÓN DE LA PROPIEDAD INFORMAL EN TERRENOS ESTATALES OCUPADOS POR POSESIONES INFORMALES"
+    },
+    {
+      "date": "2025-03-21",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE AMPLÍA POR ÚLTIMA VEZ LOS PLAZOS DEL PROCESO DE FORMALIZACIÓN DE LA PROPIEDAD INFORMAL EN TERRENOS ESTATALES OCUPADOS POR POSESIONES INFORMALES (INSISTENCIA)"
+    },
+    {
+      "date": "2025-03-19",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA (APROBADA) · 74 votos a favor, 0 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg5NzY0/pdf",
+      "tally": {
+        "in_favor": 74,
+        "against": 0,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2025-03-13",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 13 DE MARZO DE 2025, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE VIVIENDA Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-03-13",
+      "state": "CON DICTAMEN",
+      "detail": "Vivienda y Construcción · POR UNANIMIDAD - INSISTENCIA - LEY QUE AMPLÍA POR ÚLTIMA VEZ LOS PLAZOS DEL PROCESO DE FORMALIZACIÓN DE LA PROPIEDAD INFORMAL EN TERRENOS ESTATALES OCUPADOS POR POSESIONES INFORMALES (EN RELATORÍA 13/3/2025)"
+    },
+    {
+      "date": "2024-12-16",
+      "state": "EN COMISIÓN",
+      "detail": "Vivienda y Construcción"
+    },
+    {
+      "date": "2024-12-16",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTOGRAFA OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+    },
+    {
+      "date": "2024-11-21",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 81 - LEY QUE AMPLÍA POR ÚLTIMA VEZ LOS PLAZOS DEL PROCESO DE FORMALIZACIÓN DE LA PROPIEDAD INFORMAL EN TERRENOS ESTATALES OCUPADOS POR POSESIONES INFORMALES"
+    },
+    {
+      "date": "2024-11-07",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 78 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYzMzEy/pdf",
+      "tally": {
+        "in_favor": 78,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2024-11-07",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 79 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjMzMzk0/pdf",
+      "tally": {
+        "in_favor": 79,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2024-11-07",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE VIVIENDA - (16:01 HORAS) - LEY QUE AMPLÍA POR ÚLTIMA VEZ LOS PLAZOS DEL PROCESO DE FORMALIZACIÓN DE LA PROPIEDAD INFORMAL EN TERRENOS ESTATALES OCUPADOS POR POSESIONES INFORMALES"
+    },
+    {
+      "date": "2024-10-17",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE VIVIENDA (19:13 HORAS) - LEY QUE AMPLÍA POR ÚLTIMA VEZ LOS PLAZOS DEL PROCESO DE FORMALIZACIÓN DE LA PROPIEDAD INFORMAL EN TERRENOS ESTATALES OCUPADOS POR POSESIONES INFORMALES"
+    },
+    {
+      "date": "2024-10-17",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE VIVIENDA - LEY QUE AMPLÍA POR ÚLTIMA VEZ LOS PLAZOS DEL PROCESO DE FORMALIZACIÓN DE LA PROPIEDAD INFORMAL EN TERRENOS ESTATALES · OCUPADOS POR POSESIONES INFORMALES"
+    },
+    {
+      "date": "2024-10-03",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "SE INICIÓ EL DEBATE Y PASÓ A UN CUARTO INTERMEDIO"
+    },
+    {
+      "date": "2024-09-16",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 16 DE SETIEMBRE DE 2024, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE ECONOMÍA RESPECTO DE LOS PROYECTOS DE LEY 7406 Y 7768, LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN RESPECTO DEL PROYECTO DE LEY 7479, Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-06-12",
+      "state": "CON DICTAMEN",
+      "detail": "Vivienda y Construcción · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE PROMUEVE EL DERECHO DE ACCESO A UNA VIVIENDA DIGNA A TRAVÉS DE LA FORMALIZACIÓN DE LA PROPIEDAD INFORMAL EN TERRENOS OCUPADOS POR POSESIONES INFORMALES (EN RELATORÍA 16/09/2024)"
+    },
+    {
+      "date": "2024-05-20",
+      "state": "EN COMISIÓN",
+      "detail": "Vivienda y Construcción"
+    },
+    {
+      "date": "2024-05-16",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE AMPLIA EL PLAZO DE FORMALIZACIÓN DE LAS POSESIONES INFORMALES"
+    }
+  ]
+}

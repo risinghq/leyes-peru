@@ -1,0 +1,29 @@
+{
+  "title": "Ley de Institutos y Escuelas de Educación Superior y de la Carrera Pública de sus Docentes",
+  "state": "verified",
+  "start": "2016-11-03",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-30512",
+      "elperuano-decreto-de-urgencia-017-2020",
+      "elperuano-decreto-legislativo-1495",
+      "elperuano-decreto-legislativo-1676",
+      "elperuano-ley-31088",
+      "elperuano-ley-31653",
+      "elperuano-ley-32008",
+      "elperuano-ley-32086",
+      "elperuano-ley-32304",
+      "elperuano-ley-32498"
+    ]
+  },
+  "articles": 118,
+  "notice": "La Ley 32304 anuncia un cambio de la disposición complementaria transitoria primera, pero no imprime un texto nuevo. El archivo conserva el del Decreto Legislativo 1495.",
+  "captures": [
+    {
+      "id": "H1167042",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ]
+}

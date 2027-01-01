@@ -1,0 +1,22 @@
+{
+  "title": "Ley Orgánica del Poder Ejecutivo",
+  "state": "verified",
+  "inventory_row": "6",
+  "start": "2007-12-21",
+  "articles": 48,
+  "captures": [
+    {
+      "id": "H955918",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su promulgación."
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-organica-poder-ejecutivo-ley-29158",
+    "date": "2023-10-12",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+    ]
+  }
+}

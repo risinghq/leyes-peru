@@ -1,0 +1,21 @@
+{
+  "title": "Reglamento de la Ley General del Voluntariado",
+  "state": "verified",
+  "inventory_row": "60002",
+  "start": "2015-07-03",
+  "articles": 30,
+  "captures": [
+    {
+      "id": "H1131514",
+      "first_line": "TÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-voluntariado-ds-003-2015-mimp",
+    "date": "2026-05-14",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  }
+}

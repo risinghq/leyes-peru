@@ -1,0 +1,30 @@
+{
+  "bill": "00570/2016-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00570",
+  "steps": [
+    {
+      "date": "2018-02-21",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La Comisión Permanente aprobó el texto en primera votación por 18 votos a favor, 4 en contra y 4 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVCP0057020180221.pdf#page=2",
+      "tally": {
+        "in_favor": 18,
+        "against": 4,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2018-02-21",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00570/2016-CR imprime «Dispensado 2da Votación - por Acuerdo de la Junta de Portavoces/ Of. 712-2017-2018-ADP-D/CR OM. al Pdte. Comis. Justicia, le comunica que Junta Portavoces exoneró de segunda votación al proyecto 570/2016-CR».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/FECC88E6734DFE4C052580650064A450"
+    },
+    {
+      "date": "2018-03-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30741",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30741-LEY.pdf"
+    }
+  ]
+}

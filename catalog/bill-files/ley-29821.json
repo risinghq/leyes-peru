@@ -1,0 +1,35 @@
+{
+  "bill": "00158/2011-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00158",
+  "steps": [
+    {
+      "date": "2011-11-30",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 100 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/fe278a1118a7b2550525795e004fb378/$FILE/AV0015830112011.pdf#page=2",
+      "tally": {
+        "in_favor": 100,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2011-11-30",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 91 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/c3a2ca39f58429240525795e004f7309/$FILE/ESV0015830112011.pdf#page=2",
+      "tally": {
+        "in_favor": 91,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2011-12-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29821",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//ExpVirPal/Normas_Legales/29821-LEY.pdf"
+    }
+  ]
+}

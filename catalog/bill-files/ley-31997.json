@@ -1,0 +1,118 @@
+{
+  "bill": "04473/2022-CR",
+  "joined_bills": [
+    "00365/2021-CR",
+    "04018/2022-CR",
+    "05585/2022-CR",
+    "06398/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-04-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31997 - LEY DE CREACIÓN DE LA UNIVERSIDAD NACIONAL AUTÓNOMA DE BELLAS ARTES DEL PERÚ"
+    },
+    {
+      "date": "2024-04-10",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31997"
+    },
+    {
+      "date": "2024-03-18",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 148 - LEY DE CREACIÓN DE LA UNIVERSIDAD NACIONAL AUTÓNOMA DE BELLAS ARTES DEL PERÚ"
+    },
+    {
+      "date": "2024-03-11",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 107 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTY5MTM0/pdf",
+      "tally": {
+        "in_favor": 107,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2024-03-11",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 105 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTY5MTIz/pdf",
+      "tally": {
+        "in_favor": 105,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2024-03-11",
+      "state": "EN DEBATE - PLENO",
+      "detail": "DURANTE LA SESIÓN DEL PLENO DEL 11 DE MARZO DE 2024 SE ACUMULÓ EL PROYECTO DE LEY 6398 AL DICTAMEN DE LA COMISIÓN DE EDUCACIÓN RECAÍDO EN EL PROYECTO DE LEY 365 Y OTROS"
+    },
+    {
+      "date": "2024-03-07",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "NUEVO TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN - LEY DE CREACIÓN DE LA UNIVERSIDAD NACIONAL AUTÓNOMA DE BELLAS ARTES DEL PERÚ"
+    },
+    {
+      "date": "2024-03-06",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN - LEY DE CREACIÓN DE LA UNIVERSIDAD NACIONAL AUTÓNOMA DE BELLAS ARTES DEL PERÚ"
+    },
+    {
+      "date": "2024-03-05",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 5 DE MARZO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-02-27",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 27 DE FEBRERO DE 2024, ACORDÓ QUE EL DICTAMEN PASE AL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-12-05",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY DE CREACIÓN DE LA UNIVERSIDAD NACIONAL AUTÓNOMA DE BELLAS ARTES DEL PERÚ. (A RELATORÍA 03/01/2024)."
+    },
+    {
+      "date": "2023-09-05",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte · EL CONSEJO DIRECTIVO, EN SESIÓN DEL 4 DE SETIEMBRE DE 2023, ATENDIENDO AL ANÁLISIS SOBRE EL CONTENIDO DE LA MATERIA DEL PROYECTO DE LEY PENDIENTE DE DICTAMEN DE LA COMISIÓN DE EDUCACIÓN Y EN ATENCIÓN A LA SOLICITUD DE LA PRESIDENTA DE LA REFERIDA COMISIÓN DEL PERIODO ANUAL DE SESIONES 2022-2023, ACORDÓ QUE PASE A LA COMISIÓN DE EDUCACIÓN"
+    },
+    {
+      "date": "2023-06-28",
+      "state": "PARA CONSEJO DIRECTIVO",
+      "detail": "RETIRO DE FIRMA DEL ACUERDO DE JUNTA DE PORTAVOCES PRESENTADO POR EL GRUPO PARLAMENTARIO FUERZA POPULAR"
+    },
+    {
+      "date": "2023-06-27",
+      "state": "PARA CONSEJO DIRECTIVO",
+      "detail": "OFICIO DE LA PRESIDENTA DE LA COMISIÓN DE EDUCACIÓN MEDIANTE EL CUAL SOLICITA QUE EL CONSEJO DIRECTIVO EVALÚE EL ACUERDO DE JUNTA DE PORTAVOCES, EN EL EXTREMO QUE EXONERA DE DICTAMEN DE LA COMISIÓN DE EDUCACIÓN EL PROYECTO DE LEY, A FIN DE QUE LA CITADA COMISIÓN CONTINÚE CON EL ESTUDIO CORRESPONDIENTE DE LA INICIATIVA LEGISLATIVA"
+    },
+    {
+      "date": "2023-06-22",
+      "state": "PARA CONSEJO DIRECTIVO",
+      "detail": "OFICIO DEL OFICIAL MAYOR MEDIANTE EL CUAL COMUNICA QUE, DE CONFORMIDAD CON LO EXPRESADO POR LA PRESIDENCIA, EL DICTAMEN DE INHIBICIÓN DE LA COMISIÓN DE PRESUPUESTO, RESPECTO DE LOS PROYECTOS DE LEY 2972, 2973, 2974, 3002, 3148, 3410, 3807, 3922, 3939, 4449, 4473, 4581, 4728, 4805, 4828, 4953, 4976 Y 5112, SERÁ PUESTO EN CONSIDERACIÓN DEL CONSEJO DIRECTIVO PARA LA DERIVACIÓN CORRESPONDIENTE"
+    },
+    {
+      "date": "2023-06-21",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 21 DE JUNIO DE 2023, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE EDUCACIÓN RESPECTO DE LOS PROYECTOS DE LEY 2972, 2973, 2974, 3002,3148, 3410, 3807, 3922, 3939, 4449, 4473, 4581, 4728, 4805, 4828, 4953, 4976 Y 5112; LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE PRESUPUESTO Y LA AMPLIACIÓN DE AGENDA."
+    },
+    {
+      "date": "2023-06-16",
+      "state": "CON DICTAMEN",
+      "detail": "Presupuesto y Cuenta General de la República · EN MAYORÍA - INHIBICIÓN - LEY QUE PROPONE LA CREACIÓN DE DIVERSAS UNIVERSIDADES PÚBLICAS"
+    },
+    {
+      "date": "2023-03-16",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte · Presupuesto y Cuenta General de la República"
+    },
+    {
+      "date": "2023-03-14",
+      "state": "PRESENTADO",
+      "detail": "LEY DE CREACIÓN DE LA UNIVERSIDAD NACIONAL AUTÓNOMA DE BELLAS ARTES DEL PERÚ"
+    }
+  ]
+}

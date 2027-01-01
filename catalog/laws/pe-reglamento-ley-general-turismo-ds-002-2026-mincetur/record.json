@@ -1,0 +1,22 @@
+{
+  "title": "Reglamento de la Ley 32392, Nueva Ley General de Turismo",
+  "state": "verified",
+  "inventory_row": "70004",
+  "start": "2026-01-18",
+  "articles": 80,
+  "captures": [
+    {
+      "id": "elperuano-ds-002-2026-mincetur",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "2478073-1"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-ley-general-turismo-ds-002-2026-mincetur",
+    "date": "2026-01-18",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+    ]
+  }
+}

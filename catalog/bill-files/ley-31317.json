@@ -1,0 +1,35 @@
+{
+  "bill": "07582/2020-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/07582",
+  "steps": [
+    {
+      "date": "2021-07-16",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 91 votos a favor, ninguno en contra y 8 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0758220210716.pdf#page=2",
+      "tally": {
+        "in_favor": 91,
+        "against": 0,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2021-07-16",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 93 votos a favor, ninguno en contra y 4 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0758220210716.pdf#page=2",
+      "tally": {
+        "in_favor": 93,
+        "against": 0,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2021-07-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31317",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31317-LEY.pdf"
+    }
+  ]
+}

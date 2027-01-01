@@ -1,0 +1,27 @@
+{
+  "bill": "08570/2003-CR",
+  "joined_bills": [
+    "09807/2003-CR",
+    "12940/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/08570",
+  "steps": [
+    {
+      "date": "2006-04-20",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto sustitutorio por 61 votos a favor, uno en contra y ninguna abstención. La Presidencia dejó constancia de los votos adicionales a favor de Palomino y Solari.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c39c0be9bcacbc6305257442007a21d6/$FILE/AV08570200406.pdf#page=2",
+      "tally": {
+        "in_favor": 61,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2006-05-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28731",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/e02c4bdc3c6cd61305257a3900601d41/$FILE/28731.pdf"
+    }
+  ]
+}

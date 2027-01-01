@@ -1,0 +1,35 @@
+{
+  "bill": "00796/2006-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00796",
+  "steps": [
+    {
+      "date": "2008-11-13",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 80 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/d3fe32b619dc27e305257555006bee9b/$FILE/AV00796131108.pdf#page=2",
+      "tally": {
+        "in_favor": 80,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2008-11-13",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 71 votos a favor, ninguno en contra y 5 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/192ff09cb04bf2b905257555006c0bd8/$FILE/AVSV00796131108.pdf#page=2",
+      "tally": {
+        "in_favor": 71,
+        "against": 0,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2008-12-17",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29298",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29298-LEY.pdf"
+    }
+  ]
+}

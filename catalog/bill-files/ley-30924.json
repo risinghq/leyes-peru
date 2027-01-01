@@ -1,0 +1,45 @@
+{
+  "bill": "00742/2016-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00742",
+  "steps": [
+    {
+      "date": "2019-03-07",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 75 votos a favor, 0 en contra y 4 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0074220190307.pdf#page=2",
+      "tally": {
+        "in_favor": 75,
+        "against": 0,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2019-03-07",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 71 votos a favor, 2 en contra y 4 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0074220190307.pdf#page=2",
+      "tally": {
+        "in_favor": 71,
+        "against": 2,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2019-03-08",
+      "state": "ACLARACIÓN APROBADA EN EL PLENO",
+      "detail": "El Pleno aprobó la aclaración del texto que cambia «ni menos» por «ni mayor de doce años» en el artículo 195 por 75 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0074220190308.pdf#page=2",
+      "tally": {
+        "in_favor": 75,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2019-03-29",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "El índice de leyes del Congreso identifica el Proyecto 00742 para la Ley 30924, que incorpora la pena de multa al delito de trabajo forzoso y modifica los artículos 168-B y 195 del Código Penal."
+    }
+  ]
+}

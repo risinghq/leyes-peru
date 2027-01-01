@@ -1,0 +1,24 @@
+{
+  "title": "Ley de creación del Sistema Nacional de los Registros Públicos y de la Superintendencia Nacional de los Registros Públicos",
+  "state": "verified",
+  "inventory_row": "120017",
+  "start": "1994-10-17",
+  "articles": 30,
+  "captures": [
+    {
+      "id": "H764902",
+      "first_line": "TITULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al Presidente"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-sistema-nacional-registros-publicos-ley-26366",
+    "date": "2025-10-01",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^Comun[íi][qc][\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

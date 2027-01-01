@@ -1,0 +1,14 @@
+{
+  "title": "Texto Único Ordenado del Reglamento de la Ley del Trabajo Portuario",
+  "instrument": "Decreto Supremo N.° 013-2004-TR",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120021",
+    "format": "application/pdf",
+    "cover_date": "2018-06-13",
+    "text_cutoff_date": "2018-06-13",
+    "pdf_sha256": "c5b802ae8672d8ebe06561f728bea210d6996cde97115f75061b0098ee11cb3f"
+  },
+  "sha256": "98a7ccbb8c5918a29d3a59481b57d8aeb5137d7b38e0bc3f2c3e40dd8eb3bbf2",
+  "text_method": "Poppler column crops in page order using tools/extract_compilation.py --paginas 5 10. Retains amendment notes."
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Ley Orgánica de la Defensoría del Pueblo",
+  "instrument": "Ley N.° 26520",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90012",
+    "format": "application/pdf",
+    "cover_date": "2024-05-17",
+    "text_cutoff_date": "2024-05-17",
+    "pdf_sha256": "70169aec4bcf952ae6ab1e9f2c2c67716ea942fffdd45ab10f771c2d433f71bb"
+  },
+  "sha256": "e1ea7258c888dc114ce65c88e5b449bea597bd3d866653c0ce6b545110ec15b0",
+  "text_method": "Poppler column crops in page order using tools/extract_compilation.py --paginas 2 6. Retains amendment notes."
+}

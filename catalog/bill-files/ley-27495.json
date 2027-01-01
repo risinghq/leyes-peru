@@ -1,0 +1,31 @@
+{
+  "bill": "00154/2000-CR",
+  "joined_bills": [
+    "00171/2000-CR",
+    "00278/2000-CR",
+    "00555/2000-CR",
+    "00565/2000-CR",
+    "00655/2000-CR",
+    "00795/2000-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_2000.nsf/LeyesenWeb/353995E140B871C6052576DA0070F32F?OpenDocument",
+  "steps": [
+    {
+      "date": "2001-06-07",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el texto sustitutorio que incorpora la separación de hecho como causal de separación de cuerpos y divorcio, con modificaciones, por 53 votos a favor, 23 en contra y 2 abstenciones; la transcripción coincide.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/b80fae9fd163ffdd052576d2005e22a9/$FILE/TSP25B070601.pdf#page=61",
+      "tally": {
+        "in_favor": 53,
+        "against": 23,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2001-07-07",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27495",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/cbd8d8e4b167350d05257a9a006b6afe/$FILE/27495.pdf"
+    }
+  ]
+}

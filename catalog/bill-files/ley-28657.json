@@ -1,0 +1,32 @@
+{
+  "bill": "13853/2001-CR",
+  "joined_bills": [
+    "13722/2005-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/13853",
+  "steps": [
+    {
+      "date": "2005-12-01",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 36 votos a favor, 4 en contra y 17 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/3fe9b113bf80faad05257466006bae98/$FILE/AV13853011205.pdf#page=2",
+      "tally": {
+        "in_favor": 36,
+        "against": 4,
+        "abstain": 17
+      }
+    },
+    {
+      "date": "2005-12-07",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 13853/2001-CR imprime «Dispensado 2da Votación - Acuerdo N° 70-2005-2006/JUNTA PORTAVOCES».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/D02624E5D5A7CFC30525709600798CA7"
+    },
+    {
+      "date": "2005-12-29",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28657",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/7d2a1c8964e18ed005257466006b1d50/$FILE/28657.pdf"
+    }
+  ]
+}

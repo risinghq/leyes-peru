@@ -1,0 +1,68 @@
+{
+  "bill": "06186/2023-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2025-12-11",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32523 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA TIPIFICAR EL DELITO DE EXPOSICIÓN AL PELIGRO POR ARROJO DE RESIDUOS SÓLIDOS EN CAUCES NATURALES"
+    },
+    {
+      "date": "2025-11-24",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 96 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA TIPIFICAR EL DELITO DE EXPOSICIÓN AL PELIGRO POR ARROJO DE RESIDUOS SÓLIDOS EN CAUCES NATURALES"
+    },
+    {
+      "date": "2025-11-19",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 89 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzUyMTAz/pdf",
+      "tally": {
+        "in_favor": 89,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2025-11-19",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 89 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzUyMTAy/pdf",
+      "tally": {
+        "in_favor": 89,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2025-11-19",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA TIPIFICAR EL DELITO DE EXPOSICIÓN AL PELIGRO POR ARROJO DE · RESIDUOS SÓLIDOS EN CAUCES NATURALES"
+    },
+    {
+      "date": "2025-11-17",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 17 DE NOVIEMBRE DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-08-19",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 19 DE AGOSTO DE 2025, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2025-06-09",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA TIPIFICAR EL DELITO DE EXPOSICIÓN AL PELIGRO POR ARROJO DE RESIDUOS SÓLIDOS EN CAUCES NATURALES (EN RELATORÍA 10/06/2025)"
+    },
+    {
+      "date": "2023-10-20",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2023-10-19",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE INCORPORA EL ARTÍCULO 125°- A AL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, QUE TIPIFICA EL DELITO DE EXPOSICIÓN AL PELIGRO POR DESASTRES NATURALES"
+    }
+  ]
+}

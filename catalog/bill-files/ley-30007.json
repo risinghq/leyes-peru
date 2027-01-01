@@ -1,0 +1,46 @@
+{
+  "bill": "01184/2011-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/idexpvir/862D93A410EC4D7105257A0C007FC76E",
+  "steps": [
+    {
+      "date": "2012-12-12",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 86 votos a favor, 0 en contra y 1 abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/f59da3b40e54ba7105257bac005e41a9/$FILE/AV0118412122012.pdf#page=2",
+      "tally": {
+        "in_favor": 86,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2013-03-07",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 66 votos a favor, 3 en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/15602f4d4eee807605257b39006a62d2/$FILE/AV0118407032013.pdf#page=2",
+      "tally": {
+        "in_favor": 66,
+        "against": 3,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2013-03-07",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 58 votos a favor, 9 en contra y 3 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/b1ec811ccc6f06de05257b39006a8cf6/$FILE/ESV0118407032013.pdf#page=2",
+      "tally": {
+        "in_favor": 58,
+        "against": 9,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2013-04-17",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30007.",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/idexpvir/862D93A410EC4D7105257A0C007FC76E"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "unit": "10",
+    "begins": "El capital del Banco Agropecuario asciende",
+    "kind": "reference-erratum",
+    "detail": "La edición escribe «869 297» acciones. El capital de S/ 238 602 970, a diez soles cada una, da las 23 860 297 del archivo."
+  },
+  {
+    "unit": "transitorias-segunda",
+    "begins": "La adecuación del Estatuto del Banco",
+    "kind": "extraction",
+    "detail": "El lector de la publicación intercala en el párrafo texto de la columna o de la página vecina."
+  },
+  {
+    "unit": "reference",
+    "begins": "el articulo 108 de la constitucion",
+    "kind": "not-of-the-law",
+    "detail": "Título y fórmula de promulgación de la ley."
+  }
+]

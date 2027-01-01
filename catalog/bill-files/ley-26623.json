@@ -1,0 +1,25 @@
+{
+  "bill": "01349/1995-CR",
+  "joined_bills": [
+    "01411/1995-CR",
+    "01422/1995-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/01349",
+  "steps": [
+    {
+      "date": "1996-06-15",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el proyecto, tras reconsiderar una primera votación, por 63 votos a favor. Los votos en contra no son seguros: el acta dice 26 y el Presidente anunció 28.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/3C3510F42CCCB3B3052578160059FBDA/$FILE/SLO-1995-15D.pdf#page=69",
+      "tally": {
+        "in_favor": 63
+      }
+    },
+    {
+      "date": "1996-06-19",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26623",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/db83a8490c4ac9d30525775a00760f54/$FILE/L%2026623.pdf"
+    }
+  ]
+}

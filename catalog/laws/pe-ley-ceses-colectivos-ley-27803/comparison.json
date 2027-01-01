@@ -1,0 +1,92 @@
+[
+  {
+    "unit": "3",
+    "begins": "1. Reincorporación o reubicación laboral.",
+    "kind": "extraction",
+    "detail": "El lector de la publicación separa de su párrafo la letra o el número con que empieza."
+  },
+  {
+    "unit": "5",
+    "begins": "1. Analizar los documentos probatorios que",
+    "kind": "extraction",
+    "detail": "El lector de la publicación separa de su párrafo la letra o el número con que empieza."
+  },
+  {
+    "unit": "6",
+    "begins": "1. Un representante de la CGTP.",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "6",
+    "begins": "2. Un representante de la CUT.",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "6",
+    "begins": "3. Un representante de la CTP.",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "6",
+    "begins": "4. Un representante del Ministro de",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "6",
+    "begins": "5. Un representante del Ministro de",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "6",
+    "begins": "6. Un representante del Ministerio de",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "6",
+    "begins": "7. Un representante de la Presidencia",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "6",
+    "begins": "8. Un representante de la Defensoría",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "9",
+    "begins": "1. Considerar únicamente las solicitudes de",
+    "kind": "extraction",
+    "detail": "El lector de la publicación separa de su párrafo la letra o el número con que empieza."
+  },
+  {
+    "unit": "13",
+    "begins": "Las opciones referidas en los Artículos",
+    "kind": "extraction",
+    "detail": "El lector de la publicación deforma o pierde palabras y desordena los números de los incisos. Las demás palabras coinciden."
+  },
+  {
+    "unit": "19",
+    "begins": "1. Quince (15) días calendarios para",
+    "kind": "extraction",
+    "detail": "El lector de la publicación separa de su párrafo la letra o el número con que empieza."
+  },
+  {
+    "unit": "reference",
+    "begins": "los gastos que irrogue la aplicacion",
+    "kind": "extraction",
+    "detail": "El lector de la publicación deforma o pierde palabras y desordena los números de los incisos. Las demás palabras coinciden."
+  },
+  {
+    "unit": "reference",
+    "begins": "el estado reconoce excepcionalmente los años",
+    "kind": "extraction",
+    "detail": "El lector de la publicación deforma o pierde palabras y desordena los números de los incisos. Las demás palabras coinciden."
+  }
+]

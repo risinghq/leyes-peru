@@ -1,0 +1,38 @@
+[
+  {
+    "unit": "17",
+    "act": "ley-32387",
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          208,
+          208
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          209,
+          209
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "7",
+    "act": "ley-32542",
+    "partly_noted": true,
+    "passages": [
+      {
+        "lines": [
+          22,
+          24
+        ],
+        "join": true,
+        "start": "Las exoneraciones contenidas",
+        "end": "Los contribuyentes que realicen"
+      }
+    ]
+  }
+]

@@ -1,0 +1,106 @@
+{
+  "bill": "06275/2023-CR",
+  "joined_bills": [
+    "05755/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-03-23",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31991 - LEY DEL CUERPO DE GUARDAPARQUES DEL PERÚ"
+    },
+    {
+      "date": "2024-03-21",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31991"
+    },
+    {
+      "date": "2024-03-21",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY DEL CUERPO DE GUARDAPARQUES DEL PERÚ (INSISTENCIA)"
+    },
+    {
+      "date": "2024-03-13",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA · 100 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTczMDE3/pdf",
+      "tally": {
+        "in_favor": 100,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-03-13",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 13 DE MARZO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-02-26",
+      "state": "CON DICTAMEN",
+      "detail": "Trabajo y Seguridad Social · Pueblos Andinos, Amazónicos y Afroperuanos, Ambiente y Ecología · EN MAYORÍA - INSISTENCIA - DICTAMEN CONJUNTO DE LAS COMISIONES DE TRABAJO Y DE PUEBLOS ANDINOS (EN RELATORÍA 26/02/2024)"
+    },
+    {
+      "date": "2024-01-25",
+      "state": "EN COMISIÓN",
+      "detail": "Trabajo y Seguridad Social · Pueblos Andinos, Amazónicos y Afroperuanos, Ambiente y Ecología"
+    },
+    {
+      "date": "2024-01-25",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+    },
+    {
+      "date": "2024-01-10",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 133 - LEY DEL CUERPO DE GUARDAPARQUES DEL PERÚ"
+    },
+    {
+      "date": "2023-12-14",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERADO DE SEGUNDA VOTACIÓN · 111 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU1MDYy/pdf",
+      "tally": {
+        "in_favor": 111,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2023-12-14",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 112 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU1MDU0/pdf",
+      "tally": {
+        "in_favor": 112,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2023-12-14",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO CONJUNTO PRESENTADO POR LAS COMISIONES DE TRABAJO Y DE PUEBLOS ANDINOS - LEY DEL CUERPO DE GUARDAPARQUES DEL PERÚ"
+    },
+    {
+      "date": "2023-12-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE DICIEMBRE DE 2023, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN DEL DICTAMEN CONJUNTO DE LAS COMISIONES DE TRABAJO Y DE PUEBLOS ANDINOS Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-12-06",
+      "state": "CON DICTAMEN",
+      "detail": "Trabajo y Seguridad Social · Pueblos Andinos, Amazónicos y Afroperuanos, Ambiente y Ecología · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - DICTAMEN CONJUNTO DE LAS COMISIONES DE TRABAJO Y DE PUEBLOS ANDINOS - LEY DEL CUERPO DE GUARDAPARQUES DEL PERÚ (EN RELATORÍA 06/12/2023)"
+    },
+    {
+      "date": "2023-11-03",
+      "state": "EN COMISIÓN",
+      "detail": "Pueblos Andinos, Amazónicos y Afroperuanos, Ambiente y Ecología · Trabajo y Seguridad Social"
+    },
+    {
+      "date": "2023-10-31",
+      "state": "PRESENTADO",
+      "detail": "LEY DEL CUERPO DE GUARDAPARQUES DEL PERÚ"
+    }
+  ]
+}

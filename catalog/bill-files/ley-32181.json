@@ -1,0 +1,87 @@
+{
+  "bill": "07965/2023-CR",
+  "joined_bills": [
+    "03999/2022-CR",
+    "07115/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-12-11",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32181 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, A FIN DE GARANTIZAR EL PRINCIPIO DE PRESUNCIÓN DE INOCENCIA Y BRINDAR MAYOR PROTECCIÓN AL PERSONAL DE LA POLICÍA NACIONAL DEL PERÚ"
+    },
+    {
+      "date": "2024-12-05",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32181"
+    },
+    {
+      "date": "2024-11-18",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 71 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, A FIN DE GARANTIZAR EL PRINCIPIO DE PRESUNCIÓN DE INOCENCIA Y BRINDAR MAYOR PROTECCIÓN AL PERSONAL DE LA POLICÍA NACIONAL DEL PERÚ"
+    },
+    {
+      "date": "2024-11-06",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjY2MDQ5/pdf"
+    },
+    {
+      "date": "2024-11-06",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "LA CONGRESISTA LUQUE IBARRA PRESENTÓ RECONSIDERACIÓN A LA EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+    },
+    {
+      "date": "2024-11-06",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 79 votos a favor, 18 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjY2MDUy/pdf",
+      "tally": {
+        "in_favor": 79,
+        "against": 18,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2024-11-06",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 80 votos a favor, 16 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjY2MDY3/pdf",
+      "tally": {
+        "in_favor": 80,
+        "against": 16,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2024-11-06",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A COMISIÓN (RECHAZADA)"
+    },
+    {
+      "date": "2024-11-05",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 5 DE NOVIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-09-03",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 3 DE SETIEMBRE DE 2024, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2024-07-05",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, A FIN DE GARANTIZAR EL PRINCIPIO DE PRESUNCIÓN DE INOCENCIA Y BRINDAR MAYOR PROTECCIÓN AL PERSONAL DE LA POLICÍA NACIONAL DEL PERÚ (EN RELATORÍA 05/07/2024)"
+    },
+    {
+      "date": "2024-05-30",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2024-05-29",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL ARTÍCULO 22 DEL CÓDIGO PENAL Y EL INCISO 1) DEL ARTÍCULO 261 Y 262 DEL NUEVO CÓDIGO PROCESAL PENAL"
+    }
+  ]
+}

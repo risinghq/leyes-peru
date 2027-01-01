@@ -1,0 +1,26 @@
+[
+  {
+    "unit": "2",
+    "begins": "El saldo del valor de indemnización, tanto en",
+    "kind": "variant",
+    "detail": "La publicación abrevia «dispuesto en el D.L. 20614, será aplicado»."
+  },
+  {
+    "unit": "3",
+    "begins": "Los intereses de los préstamos a que se contr",
+    "kind": "variant",
+    "detail": "La publicación abrevia «D. L.» y «D. L.» y «D. L.»."
+  },
+  {
+    "unit": "7",
+    "begins": "Facúltase al Ministerio de Economía y Finanza",
+    "kind": "variant",
+    "detail": "La publicación abrevia «D. L.»."
+  },
+  {
+    "unit": "reference",
+    "begins": "d l por tanto mando se publique y cumpla lima",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

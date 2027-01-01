@@ -1,0 +1,85 @@
+{
+  "bill": "07760/2023-CR",
+  "joined_bills": [
+    "02217/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-11-21",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32169 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, A FIN DE SALVAGUARDAR LA INDEMNIDAD SEXUAL DE LOS MENORES DE EDAD Y AGILIZAR LOS PROCESOS EN CASOS DE VIOLACIÓN SEXUAL"
+    },
+    {
+      "date": "2024-11-20",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32169"
+    },
+    {
+      "date": "2024-10-31",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 58 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, A FIN DE SALVAGUARDAR LA INDEMNIDAD SEXUAL DE LOS MENORES DE EDAD Y AGILIZAR LOS PROCESOS EN CASOS DE VIOLACIÓN SEXUAL"
+    },
+    {
+      "date": "2024-10-17",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 88 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYzODE5/pdf",
+      "tally": {
+        "in_favor": 88,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-10-17",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - ARTÍCULOS 1 Y 3 DEL TEXTO SUSTITUORIO (APROBADO); Y ARTÍCULO 2 DEL TEXTO SUSTITUTORIO (RECHAZADO) · Artículos 1 y 3: 93 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYzODI2/pdf",
+      "tally": {
+        "in_favor": 93,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-10-17",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE EL ARTÍCULO 2 SE VOTE POR SEPARADO (APROBADA)"
+    },
+    {
+      "date": "2024-10-17",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN (RECHAZADA)"
+    },
+    {
+      "date": "2024-10-17",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, A FIN DE · SALVAGUARDAR LA INDEMNIDAD SEXUAL DE LOS MENORES DE EDAD Y AGILIZAR LOS PROCESOS EN CASOS DE VIOLACIÓN SEXUAL"
+    },
+    {
+      "date": "2024-10-14",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE OCTUBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-09-03",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 3 DE SETIEMBRE DE 2024, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2024-07-05",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635 Y EL CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, A FIN DE SALVAGUARDAR LA INDEMNIDAD SEXUAL DE LOS MENORES DE EDAD Y AGILIZAR LOS PROCESOS EN CASOS DE VIOLACION SEXUAL (EN RELATORÍA 05/07/2024)"
+    },
+    {
+      "date": "2024-05-07",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2024-05-06",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE PENALIZA EL ACOSO SEXUAL CONTRA MENORES DE CATORCE (14) AÑOS DE EDAD"
+    }
+  ]
+}

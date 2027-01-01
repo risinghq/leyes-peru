@@ -1,0 +1,78 @@
+{
+  "bill": "00827/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-05-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "31465 - FE DE ERRATAS"
+    },
+    {
+      "date": "2022-05-04",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31465 - LEY QUE MODIFICA LA LEY 27444, LEY DEL PROCEDIMIENTO ADMINISTRATIVO GENERAL, A FIN DE FACILITAR LA RECEPCIÓN DOCUMENTAL DIGITAL"
+    },
+    {
+      "date": "2022-05-03",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31465"
+    },
+    {
+      "date": "2022-04-13",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 131 - LEY QUE MODIFICA LA LEY 27444, LEY DEL PROCEDIMIENTO ADMINISTRATIVO GENERAL, A FIN DE FACILITAR LA RECEPCIÓN DOCUMENTAL DIGITAL"
+    },
+    {
+      "date": "2022-03-31",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 100 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM1Mjk=/pdf",
+      "tally": {
+        "in_favor": 100,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-03-31",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 100 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM1MzA=/pdf",
+      "tally": {
+        "in_favor": 100,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-03-31",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICALA LEY 27444, LEY DEL PROCEDIMIENTO ADMINISTRATIVO GENERAL, A FIN DE FACILITAR LA RECEPCIÓN DOCUMENTAL DIGITAL"
+    },
+    {
+      "date": "2022-02-28",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 28 DE FEBRERO DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-01-19",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27444, LEY DEL PROCEDIMIENTO ADMINISTRATIVO GENERAL, A FIN DE FACILITAR LA RECEPCIÓN DOCUMENTAL DIGITAL"
+    },
+    {
+      "date": "2022-01-11",
+      "state": "CON DICTAMEN",
+      "detail": "Ciencia, Innovación y Tecnología · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27444, LEY DEL PROCEDIMIENTO ADMINISTRATIVO GENERAL, PARA ELIMINAR BARRERAS BUROCRÁTICAS EN LAS MESAS DE PARTES DIGITALES"
+    },
+    {
+      "date": "2021-11-25",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos · Ciencia, Innovación y Tecnología"
+    },
+    {
+      "date": "2021-11-23",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE FACILITA EL PROCEDIMIENTO DE NOTIFICACIÓN ELECTRÓNICA"
+    }
+  ]
+}

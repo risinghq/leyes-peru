@@ -1,0 +1,32 @@
+[
+  {
+    "unit": "5",
+    "begins": "1. Porcentaje de participación",
+    "kind": "extraction",
+    "detail": "La publicación imprime el número del numeral fuera de su párrafo."
+  },
+  {
+    "unit": "5",
+    "begins": "2. Actividades tercerizadas",
+    "kind": "extraction",
+    "detail": "La publicación imprime el número del numeral fuera de su párrafo."
+  },
+  {
+    "unit": "5",
+    "begins": "3. Vinculación",
+    "kind": "extraction",
+    "detail": "La publicación imprime el número del numeral fuera de su párrafo."
+  },
+  {
+    "unit": "5",
+    "begins": "4. Los partícipes no posean más",
+    "kind": "extraction",
+    "detail": "La publicación imprime el número del numeral fuera de su párrafo."
+  },
+  {
+    "unit": "reference",
+    "begins": "el peruano viernes 21 de agosto",
+    "kind": "not-of-the-law",
+    "detail": "Encabezado de la página del diario."
+  }
+]

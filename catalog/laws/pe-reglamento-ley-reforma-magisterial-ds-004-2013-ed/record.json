@@ -1,0 +1,35 @@
+{
+  "title": "Reglamento de la Ley de Reforma Magisterial",
+  "state": "verified",
+  "inventory_row": "50001",
+  "start": "2013-05-04",
+  "articles": 237,
+  "captures": [
+    {
+      "id": "H1077920",
+      "first_line": "TÍTULO I",
+      "occurrence": 2
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-ley-reforma-magisterial-ds-004-2013-ed",
+    "date": "2026-05-31",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "is_edition": true,
+  "without_final_stop": [
+    "H1077920:6816"
+  ],
+  "printed_tables": [
+    "H1077920:669",
+    "H1077920:4510"
+  ],
+  "additions": {
+    "H1077920:6393": {
+      "annotation": "H1077920:6705",
+      "act": "decreto-supremo-008-2014-minedu"
+    }
+  }
+}

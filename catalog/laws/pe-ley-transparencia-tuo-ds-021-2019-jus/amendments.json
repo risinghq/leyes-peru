@@ -1,0 +1,81 @@
+[
+  {
+    "unit": "6-A",
+    "act": "ley-31783",
+    "after": "6",
+    "note": "H1250134:244",
+    "passages": [
+      {
+        "lines": [
+          15,
+          15
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          16,
+          18
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "6-B",
+    "act": "ley-31783",
+    "after": "6-A",
+    "note": "H1250134:244",
+    "passages": [
+      {
+        "lines": [
+          19,
+          19
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          20,
+          22
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "22",
+    "act": "ley-31783",
+    "whole_unit": true,
+    "renumber": [
+      "19",
+      "22"
+    ],
+    "passages": [
+      {
+        "lines": [
+          10,
+          10
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          11,
+          12
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "16",
+    "act": "decreto-legislativo-1688",
+    "passages": [
+      {
+        "lines": [
+          349,
+          349
+        ],
+        "end": "2. Por razones de seguridad nacional"
+      }
+    ]
+  }
+]

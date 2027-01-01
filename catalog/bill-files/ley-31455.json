@@ -1,0 +1,63 @@
+{
+  "bill": "00730/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-04-21",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31455 - LEY QUE MODIFICA EL ARTÍCULO 31 DE LA LEY 30220, LEY UNIVERSITARIA, INCORPORANDO LAS SECCIONES DE FACULTAD O ESCUELAS PROFESIONALES EN EL RÉGIMEN ACADÉMICO DE LAS UNIVERSIDADES PÚBLICAS LICENCIADAS"
+    },
+    {
+      "date": "2022-04-20",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31455"
+    },
+    {
+      "date": "2022-04-06",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 120 - LEY QUE MODIFICA EL ARTÍCULO 31 DE LA LEY 30220, LEY UNIVERSITARIA, INCORPORANDO LAS SECCIONES DE FACULTAD O ESCUELAS PROFESIONALES EN EL RÉGIMEN ACADÉMICO DE LAS UNIVERSIDADES PÚBLICAS LICENCIADAS"
+    },
+    {
+      "date": "2022-03-31",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 97 votos a favor, 5 en contra y 7 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTkyMTc=/pdf",
+      "tally": {
+        "in_favor": 97,
+        "against": 5,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2022-03-31",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 95 votos a favor, 7 en contra y 7 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTkyMTY=/pdf",
+      "tally": {
+        "in_favor": 95,
+        "against": 7,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2022-01-10",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 10 DE ENERO DE 2022, ACORDÓ LA EXONERACIÓN DEL PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE EDUCACIÓN Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-01-10",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL ARTÍCULO 31 DE LA LEY 30220, LEY UNIVERSITARIA, INCORPORANDO LAS SECCIONES DE FACULTAD O ESCUELAS PROFESIONALES, EN EL RÉGIMEN ACADÉMICO DE LAS UNIVERSIDADES PÚBLICAS LICENCIADAS"
+    },
+    {
+      "date": "2021-11-18",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2021-11-16",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL ARTÍCULO 31 DE LA LEY 30220, LEY UNIVERSITARIA, QUE INCORPORA LAS SECCIONES DE FACULTAD O ESCUELAS PROFESIONALES, COMO PARTE DE LA ORGANIZACIÓN DEL RÉGIMEN ACADÉMICO EN LAS UNIVERSIDADES PÚBLICAS LICENCIADAS"
+    }
+  ]
+}

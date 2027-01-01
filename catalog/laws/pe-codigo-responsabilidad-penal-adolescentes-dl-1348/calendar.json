@@ -1,0 +1,292 @@
+{
+  "districts": [
+    {
+      "name": "Lima Norte",
+      "start": "2027-06-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Callao",
+      "start": "2028-08-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Puente Piedra-Ventanilla",
+      "other_names": [
+        "Ventanilla"
+      ],
+      "start": "2028-08-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Lima",
+      "other_names": [
+        "Lima Centro"
+      ],
+      "start": "2029-04-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Lima Sur",
+      "start": "2029-04-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Lima Este",
+      "start": "2029-04-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Cañete",
+      "start": "2029-04-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Huaura",
+      "start": "2029-04-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Ica",
+      "start": "2030-04-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Arequipa",
+      "start": "2030-04-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Ayacucho",
+      "start": "2030-04-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "La Libertad",
+      "start": "2030-04-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Lambayeque",
+      "start": "2030-08-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Cajamarca",
+      "start": "2030-08-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Áncash",
+      "start": "2030-08-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Santa",
+      "start": "2030-08-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Piura",
+      "start": "2031-04-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "San Martín",
+      "start": "2031-04-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Junín",
+      "start": "2031-04-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Huánuco",
+      "start": "2031-04-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Tumbes",
+      "start": "2031-08-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Sullana",
+      "start": "2031-08-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Amazonas",
+      "start": "2031-08-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Pasco",
+      "start": "2031-08-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Huancavelica",
+      "start": "2031-08-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Selva Central",
+      "start": "2031-08-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Ucayali",
+      "start": "2032-04-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Cusco",
+      "start": "2032-04-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Apurímac",
+      "start": "2032-04-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Puno",
+      "start": "2032-04-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Loreto",
+      "start": "2032-08-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Madre de Dios",
+      "start": "2032-08-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Moquegua",
+      "start": "2032-08-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    },
+    {
+      "name": "Tacna",
+      "start": "2032-08-01",
+      "act": "D. S. 007-2026-JUS",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2511513-2"
+    }
+  ],
+  "subjects": [],
+  "early_starts": [
+    {
+      "start": "2018-03-25",
+      "units": [
+        "148",
+        "149",
+        "150",
+        "151",
+        "152",
+        "153",
+        "154",
+        "155",
+        "156",
+        "157",
+        "158",
+        "159",
+        "160",
+        "161",
+        "162",
+        "163",
+        "164",
+        "165",
+        "166",
+        "167",
+        "168",
+        "169",
+        "170",
+        "171",
+        "172",
+        "173",
+        "174",
+        "175",
+        "176",
+        "177",
+        "178",
+        "179"
+      ],
+      "act": "Decreto Legislativo 1348, segunda disposición complementaria final",
+      "line": "H682687:3046",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01348.pdf#page=29"
+    },
+    {
+      "start": "2024-09-29",
+      "units": [
+        "156-A",
+        "166-A",
+        "166-B",
+        "172-A"
+      ],
+      "act": "Decreto Legislativo 1348, segunda disposición complementaria final",
+      "line": "H682687:3046",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01348.pdf#page=29"
+    },
+    {
+      "start": "2026-12-16",
+      "units": [
+        "163-A",
+        "174-A"
+      ],
+      "act": "Decreto Legislativo 1348, segunda disposición complementaria final",
+      "line": "H682687:3046",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01348.pdf#page=29"
+    },
+    {
+      "start": "2026-12-16",
+      "units": [
+        "180",
+        "181",
+        "181-A",
+        "182",
+        "183"
+      ],
+      "act": "Decreto Legislativo 1756, novena disposición complementaria final",
+      "line": "H682687:2952",
+      "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682687"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "unit": "5",
+    "begins": "El cobro del pasaje universitario se realiza",
+    "kind": "extraction",
+    "detail": "El texto del PDF deforma una letra: «Carnt»."
+  },
+  {
+    "unit": "5",
+    "begins": "Tratándose de documento único los organismos",
+    "kind": "extraction",
+    "detail": "El texto del PDF deforma una letra: «linico»."
+  }
+]

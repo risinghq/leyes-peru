@@ -1,0 +1,35 @@
+{
+  "bill": "08537/2003-PJ",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/08537",
+  "steps": [
+    {
+      "date": "2004-09-15",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 96 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/09bb296b3e0dcd610525749d006dc83c/$FILE/AV08537150904.pdf#page=2",
+      "tally": {
+        "in_favor": 96,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2004-10-13",
+      "state": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en segunda votación por 83 votos a favor, uno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/e81edb7414f833610525749d006db832/$FILE/AV08537131004.pdf#page=2",
+      "tally": {
+        "in_favor": 83,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2004-10-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28367",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c12003856f41fdb80525749d006d82e0/$FILE/28367.pdf"
+    }
+  ]
+}

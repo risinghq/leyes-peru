@@ -1,0 +1,32 @@
+{
+  "bill": "07984/2003-CR",
+  "joined_bills": [
+    "08903/2003-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/07984",
+  "steps": [
+    {
+      "date": "2004-06-30",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 71 votos a favor, 3 en contra y 20 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/1b58f5c2de091dcc052574ab00538395/$FILE/AV07984300604.pdf#page=2",
+      "tally": {
+        "in_favor": 71,
+        "against": 3,
+        "abstain": 20
+      }
+    },
+    {
+      "date": "2004-07-01",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 07984/2003-CR imprime «Dispensado 2da Votación - Ac. Junta Portavoces 96-2003-2004».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/CE2DF64D1679E2CC05256D8E00795C86"
+    },
+    {
+      "date": "2004-07-29",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28306",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/6d97fa6d2a77f786052574a20060ca71/$FILE/28306.pdf"
+    }
+  ]
+}

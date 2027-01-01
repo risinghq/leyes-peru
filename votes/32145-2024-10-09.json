@@ -1,0 +1,42 @@
+{
+  "date": "2024-10-09",
+  "body": "Pleno del Congreso",
+  "stage": "second-vote",
+  "text": "Texto del Proyecto de Ley 4733 y otros",
+  "result": "approved",
+  "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU1OTI1/pdf#page=2",
+  "tallies": [
+    {
+      "scope": "Totales impresos en el reporte digital",
+      "in_favor": 103,
+      "against": 1,
+      "abstain": 0,
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU1OTI1/pdf#page=2"
+    }
+  ],
+  "roll_call": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU1OTI1/pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 103,
+      "against": 1,
+      "abstain": 0
+    }
+  },
+  "statements": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU1OTI1/pdf#page=2",
+    "locator": "Al pie del reporte digital",
+    "in_favor": [
+      "Cavero Alva",
+      "Elías Ávalos",
+      "Huamán Coronado",
+      "Dávila Atanacio",
+      "Balcázar Zelada",
+      "Medina Minaya",
+      "Paredes Gonzales",
+      "Limachi Quispe",
+      "Reymundo Mercado"
+    ]
+  }
+}

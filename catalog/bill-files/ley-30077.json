@@ -1,0 +1,72 @@
+{
+  "bill": "01803/2012-CR",
+  "joined_bills": [
+    "01833/2012-PE",
+    "01946/2012-CR",
+    "02167/2012-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01803",
+  "steps": [
+    {
+      "date": "2013-07-16",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 70 votos a favor, 0 en contra y 7 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/2848b4c23de71fce05257bb200608d28/$FILE/AV0180316072013.-.pdf#page=2",
+      "tally": {
+        "in_favor": 70,
+        "against": 0,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2013-07-16",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 61 votos a favor, 3 en contra y 3 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/da943188d4110b9f05257bb20061581b/$FILE/ESV0180316072013.-.pdf#page=2",
+      "tally": {
+        "in_favor": 61,
+        "against": 3,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2013-07-17",
+      "state": "RECONSIDERACIÓN APROBADA EN EL PLENO",
+      "detail": "El Pleno aprobó la reconsideración de la votación anterior por 96 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/fefad9bd523f84f405257bb3005c1868/$FILE/AVRV0180317072013.pdf#page=2",
+      "tally": {
+        "in_favor": 96,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2013-07-17",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 92 votos a favor, 1 en contra y 0 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/63aad809d98b825405257bb3005ca62d/$FILE/AV0180317072013.pdf#page=2",
+      "tally": {
+        "in_favor": 92,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2013-07-17",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 66 votos a favor, 25 en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/c3cb1a5debf7f4cd05257bb3005cc369/$FILE/ESV0180317072013.pdf#page=2",
+      "tally": {
+        "in_favor": 66,
+        "against": 25,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2013-08-20",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30077",
+      "source": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/30077-FTE.pdf#page=1"
+    }
+  ]
+}

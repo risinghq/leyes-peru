@@ -1,0 +1,104 @@
+{
+  "bill": "01271/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-04-05",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31437 - LEY QUE PRECISA DISPOSICIONES DE LA LEY 31357, SOBRE REGLAS PARA EL DESARROLLO DE LAS ELECCIONES REGIONALES Y MUNICIPALES DEL AÑO 2022 EN EL MARCO DE LA LUCHA CONTRA LA COVID-19"
+    },
+    {
+      "date": "2022-04-01",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31437"
+    },
+    {
+      "date": "2022-04-01",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE PRECISA DISPOSICIONES DE LA LEY 31357, SOBRE REGLAS PARA EL DESARROLLO DE LAS ELECCIONES REGIONALES Y MUNICIPALES DEL AÑO 2022 EN EL MARCO DE LA LUCHA CONTRA LA COVID-19 (PROMULGACIÓN)"
+    },
+    {
+      "date": "2022-03-10",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 97 - LEY QUE PRECISA DISPOSICIONES DE LA LEY 31357, SOBRE REGLAS PARA EL DESARROLLO DE LAS ELECCIONES REGIONALES Y MUNICIPALES DEL AÑO 2022 EN EL MARCO DE LA LUCHA CONTRA LA COVID-19"
+    },
+    {
+      "date": "2022-03-10",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN RECHAZADA",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQwNjY=/pdf"
+    },
+    {
+      "date": "2022-03-10",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "PRESENTADA POR LA CONGRESISTA LUQUE IBARRA"
+    },
+    {
+      "date": "2022-03-10",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE 2DA. VOTACIÓN · 81 votos a favor, 31 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQwNjg=/pdf",
+      "tally": {
+        "in_favor": 81,
+        "against": 31,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-03-10",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN · 82 votos a favor, 29 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQwNjk=/pdf",
+      "tally": {
+        "in_favor": 82,
+        "against": 29,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-03-10",
+      "state": "EN DEBATE - PLENO",
+      "detail": "NUEVO TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN (EN RELATORÍA 13:40 H DEL 10/03/22)"
+    },
+    {
+      "date": "2022-03-10",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITURIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE PRECISA DISPOSICIONES DE LA LEY 31357, SOBRE REGLAS PARA EL DESARROLLO DE LAS ELECCIONES REGIONALES Y MUNICIPALES DEL AÑO 2022 EN EL MARCO DE LA LUCHA CONTRA LA COVID-19 (EN RELATORÍA 12:16 H. DEL 10/03/22)"
+    },
+    {
+      "date": "2022-03-10",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN APROBADA"
+    },
+    {
+      "date": "2022-03-01",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN PRESENTADA POR EL CONGRESISTA CERRÓN ROJAS"
+    },
+    {
+      "date": "2022-03-01",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN DE LA VOTACIÓN - CONGRESISTA MUÑANTE BARRIOS"
+    },
+    {
+      "date": "2022-03-01",
+      "state": "RECHAZADO",
+      "detail": "ASISTENCIA Y VOTACIÓN DEL PROYECTO DE LEY"
+    },
+    {
+      "date": "2022-02-15",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE CONSTITUCIÓN, AMPLIACIÓN DE AGENDA Y PRIORIDAD EN EL DEBATE"
+    },
+    {
+      "date": "2022-02-10",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento"
+    },
+    {
+      "date": "2022-02-09",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE INTERPRETA EL NUMERAL 4 DE LA NOVENA DISPOSICIÓN TRANSITORIA DE LA LEY 31357 Y REAFIRMA LA POSICIÓN PREFERENTE DEL DERECHO DE PARTICIPACIÓN POLÍTICA"
+    }
+  ]
+}

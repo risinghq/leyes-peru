@@ -1,0 +1,54 @@
+{
+  "title": "Código de Protección y Defensa del Consumidor",
+  "state": "verified",
+  "inventory_row": "17",
+  "start": "2010-10-02",
+  "own_starts": [
+    {
+      "start": "2010-09-03",
+      "units": [
+        "complementarias-finales-quinta"
+      ],
+      "clause": "La presente disposición entra en vigencia el día siguiente de la publicación del presente Código",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29571.pdf"
+    },
+    {
+      "start": "2010-12-01",
+      "units": [
+        "124",
+        "125",
+        "126",
+        "127"
+      ],
+      "clause": "a los sesenta (60) días calendario contados a partir de la entrada en vigencia del presente Código",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29571.pdf",
+      "criterion": "El cómputo excluye el día inicial, como manda el artículo 183 del Código Civil."
+    },
+    {
+      "start": "2011-03-31",
+      "units": [
+        "36",
+        "37"
+      ],
+      "clause": "a los ciento ochenta (180) días calendario contados a partir de la entrada en vigencia del presente Código",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29571.pdf",
+      "criterion": "El cómputo excluye el día inicial, como manda el artículo 183 del Código Civil."
+    }
+  ],
+  "articles": 160,
+  "captures": [
+    {
+      "id": "H682697",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 2,
+      "end_line": "Comuníquese al señor Presidente de la República para su promulgación."
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-codigo-consumidor-ley-29571",
+    "date": "2026-02-13",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+    ]
+  }
+}

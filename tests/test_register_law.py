@@ -13,7 +13,7 @@ FIRST_LINE, CLOSING_LINE = 22, 258
 
 
 def record_path(key):
-    return f"catalogo/normas/{key}/ficha.json"
+    return f"catalog/laws/{key}/record.json"
 
 
 class WithRecords(WithCopy):
@@ -40,11 +40,11 @@ class RegisterLawTest(WithRecords):
         return run_module("tools.register_law", key, capture, first, closing, "--title", title, root=self.copy)
 
     def test_registering_a_capture_restores_the_record_that_was_removed(self):
-        expected = self.read(record_path(KEY)) | {"estado": "en revisión"}
-        expected.pop("contraste", None)
+        expected = self.read(record_path(KEY)) | {"state": "in-review"}
+        expected.pop("comparison", None)
         (self.copy / record_path(KEY)).unlink()
 
-        result = self.register(KEY, CAPTURE, FIRST_LINE, CLOSING_LINE, expected["titulo"])
+        result = self.register(KEY, CAPTURE, FIRST_LINE, CLOSING_LINE, expected["title"])
 
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(self.read(record_path(KEY)), expected)
@@ -59,18 +59,18 @@ class RegisterLawTest(WithRecords):
 
     def test_a_consolidated_text_is_in_force_since_the_day_after_its_decree(self):
         key = "pe-ley-telecomunicaciones-tuo-ds-013-93-tcc"
-        shutil.rmtree(self.copy / "catalogo/normas" / key)
+        shutil.rmtree(self.copy / "catalog/laws" / key)
 
         result = self.register(key, "H758719", 53, 1244, "Ley de Telecomunicaciones")
 
         self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertEqual(self.read(record_path(key))["desde"], "1993-05-07")
+        self.assertEqual(self.read(record_path(key))["start"], "1993-05-07")
 
 
 class RecordCheckTest(WithRecords):
     def test_a_law_without_a_reference_text_cannot_be_verified(self):
-        record = self.read(record_path(KEY)) | {"estado": "verificado"}
-        record.pop("contraste", None)
+        record = self.read(record_path(KEY)) | {"state": "verified"}
+        record.pop("comparison", None)
         self.write(record_path(KEY), record)
 
         self.assertIn(f"{KEY} is marked as verified and has no reference text", self.check_law(KEY).stderr)
@@ -78,7 +78,7 @@ class RecordCheckTest(WithRecords):
     def test_an_article_with_a_title_and_no_text_is_rejected(self):
         key = "pe-ley-fomento-inversion-construccion-dleg-727"
 
-        _, undeclared = self.check_without(key, "sin_punto_final")
+        _, undeclared = self.check_without(key, "without_final_stop")
 
         self.assertIn(f"units of {key} with a title and no text", undeclared.stderr)
         self.assertIn("finales-tercera", undeclared.stderr)
@@ -86,7 +86,7 @@ class RecordCheckTest(WithRecords):
     def test_a_quoted_article_that_is_not_declared_is_rejected(self):
         key = "pe-ley-apellidos-del-hijo-ley-28720"
 
-        _, undeclared = self.check_without(key, "citados")
+        _, undeclared = self.check_without(key, "quoted_articles")
 
         self.assertIn(f"articles of {key} above its count", undeclared.stderr)
         self.assertIn("['20', '21']", undeclared.stderr)
@@ -94,7 +94,7 @@ class RecordCheckTest(WithRecords):
     def test_a_number_that_the_law_skips_is_declared(self):
         key = "pe-decreto-compensaciones-competitividad-dleg-1077"
 
-        declared, undeclared = self.check_without(key, "articulos_omitidos")
+        declared, undeclared = self.check_without(key, "omitted_articles")
 
         self.assertEqual(declared.returncode, 0, declared.stderr)
         self.assertIn(f"articles missing from {key}: ['2']", undeclared.stderr)
@@ -102,7 +102,7 @@ class RecordCheckTest(WithRecords):
     def test_a_disposition_that_the_law_skips_is_declared(self):
         key = "pe-ley-proteccion-datos-personales-ley-29733"
 
-        declared, undeclared = self.check_without(key, "disposiciones_omitidas")
+        declared, undeclared = self.check_without(key, "omitted_dispositions")
 
         self.assertEqual(declared.returncode, 0, declared.stderr)
         self.assertIn(
@@ -113,7 +113,7 @@ class RecordCheckTest(WithRecords):
 class SourceCheckTest(WithRecords):
     def test_the_daily_that_spij_serves_is_not_a_publication(self):
         daily = "https://spij.minjus.gob.pe/Normas/textos/250606T.pdf"
-        file = min((self.copy / "fuentes/elperuano").glob("*.json")).relative_to(self.copy)
+        file = min((self.copy / "sources/elperuano").glob("*.json")).relative_to(self.copy)
         self.write(file, self.read(file) | {"url": daily})
 
         result = self.run_code("from laws import sources; sources.check()")
@@ -123,8 +123,8 @@ class SourceCheckTest(WithRecords):
     def test_a_law_foreign_to_both_lists_is_rejected(self):
         foreign = "pe-ley-ajena-ley-99999"
         record = self.read(record_path(KEY))
-        record["capturas"][0]["id"] = "elperuano-ley-99999"
-        (self.copy / "catalogo/normas" / foreign).mkdir()
+        record["captures"][0]["id"] = "elperuano-ley-99999"
+        (self.copy / "catalog/laws" / foreign).mkdir()
         self.write(record_path(foreign), record)
 
         self.assertIn(
@@ -133,7 +133,7 @@ class SourceCheckTest(WithRecords):
 
     def test_a_law_archived_from_its_publication_is_recognized_by_its_number(self):
         record = self.read(record_path(KEY))
-        record["capturas"][0]["id"] = "elperuano-ley-32159"
+        record["captures"][0]["id"] = "elperuano-ley-32159"
         self.write(record_path(KEY), record)
 
         result = self.check_index()

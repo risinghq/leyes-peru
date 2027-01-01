@@ -1,0 +1,31 @@
+{
+  "title": "Código Tributario",
+  "state": "verified",
+  "inventory_row": "90009",
+  "start": "2013-06-23",
+  "articles": 194,
+  "footnotes": true,
+  "captures": [
+    {
+      "id": "H682696",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "Enlace Web: Tabla I (PDF). (*)"
+    }
+  ],
+  "is_edition": true,
+  "comparison": {
+    "compilation": "pe-codigo-tributario-dl-816",
+    "date": "2026-06-26",
+    "column": "Numeral \\d+|Artículo(?: \\d+)?",
+    "running_heads": [
+      "(?<=\\S\\n)INFRACCIONES\\s+REFERENCIA\\s+SANCIÓN$",
+      " *\\(2[78]\\d\\)(?:”?$|(?=\\s*\\())",
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "Notas? de llamadas?\\s*\\([^)]*\\)\\s*eli[\\s\\S]{0,40}?ificaci[oó]n\\.",
+      "^\\(\\d{1,3}\\)\\s*[A-ZÁÉÍÓÚ][^.(]{0,90}?\\b(?:sustituid|modificad|incorporad|derogad|agregad|incluid)[oa]s?\\b[\\s\\S]*?(?:\\.\\s*$|(?=^\\(\\d{1,3}\\)\\s*[A-ZÁÉÍÓÚ]))",
+      "^\\(\\d{1,3}\\)\\s*(?=(?:[A-ZÁÉÍÓÚ¿\"“]|\\d+\\.|[a-z]\\))[\\s\\S]*^“TABLA I$)",
+      "^\\(2\\d\\d\\)\\s*(?=\\()"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Reglamento de la Ley 30364, Ley para prevenir, sancionar y erradicar la violencia contra las mujeres y los integrantes del grupo familiar",
+  "state": "verified",
+  "inventory_row": "9",
+  "start": "2016-07-28",
+  "articles": 125,
+  "captures": [
+    {
+      "id": "H1159087",
+      "first_line": "TÍTULO I: DISPOSICIONES GENERALES",
+      "occurrence": 1,
+      "end_line": "Enlace Web: Anexo (PDF)."
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-ley-violencia-mujeres-familia-ds-009-2016-mimp",
+    "date": "2025-05-28",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I: DISPOSICIONES GENERALES\\n+Artículo 1)",
+      "^ANEXOS$[\\s\\S]*\\Z"
+    ]
+  },
+  "notice": "El archivo no incluye los anexos del Reglamento: el índice y las fichas de valoración de riesgo."
+}

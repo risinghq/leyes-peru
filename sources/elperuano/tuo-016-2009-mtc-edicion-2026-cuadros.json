@@ -1,0 +1,10 @@
+{
+  "title": "Texto Único Ordenado del Reglamento Nacional de Tránsito, edición de abril de 2026. Cuadros de infracciones y sanciones",
+  "publisher": "Diario Oficial El Peruano",
+  "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=53",
+  "official": true,
+  "publication": "2026-04-21",
+  "capture": "2026-12-30",
+  "method": "Filas del PDF con tools/extract_penalty_tables.py, con los renglones de cada celda unidos y las celdas entre barras. Cada nota de la edición va en una línea propia, después de su fila.",
+  "sha256": "7ccddc8a74b8bde07280f5f69aa71b4ae494730bf7ec077be325f43b43b2cfaf"
+}

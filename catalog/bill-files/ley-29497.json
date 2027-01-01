@@ -1,0 +1,41 @@
+{
+  "bill": "00117/2006-CR",
+  "joined_bills": [
+    "00982/2006-CR",
+    "01575/2007-CR",
+    "03467/2009-PE",
+    "03483/2009-CR",
+    "03489/2009-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00117",
+  "steps": [
+    {
+      "date": "2009-12-15",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 87 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/4ae6a96dbe4c0c4f0525769c00600950/$FILE/AV00117151209.pdf#page=2",
+      "tally": {
+        "in_favor": 87,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2009-12-15",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 85 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/d817114efab149f40525769c006062da/$FILE/AVSV00117151209.pdf#page=2",
+      "tally": {
+        "in_favor": 85,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2010-01-15",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29497",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29497-LEY.pdf"
+    }
+  ]
+}

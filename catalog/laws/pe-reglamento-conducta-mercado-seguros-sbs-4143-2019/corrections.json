@@ -1,0 +1,25 @@
+[
+  {
+    "line": "H1243538:592",
+    "begins": "(*) Título sustituido por",
+    "read_as": "(*) Denominación sustituida por",
+    "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1243538",
+    "location": "Título IV, capítulo II. La resolución cambia el nombre del capítulo, no sus artículos."
+  },
+  {
+    "line": "H1243538:671",
+    "begins": "\"Artículo 16A. ",
+    "read_as": "\"Artículo 16-A. ",
+    "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1243538",
+    "location": "Artículo incorporado después del 16. La captura une el número y la letra."
+  },
+  {
+    "line": "H1243538:1327",
+    "end": "H1243538:1352",
+    "begins": "SDp =",
+    "read_as": "SDp = (∑ SDi, desde i=1 hasta N) / N",
+    "whole_line": true,
+    "source": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90010",
+    "location": "Disposición complementaria final quinta. La captura parte la fórmula en varias líneas."
+  }
+]

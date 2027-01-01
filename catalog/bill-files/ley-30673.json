@@ -1,0 +1,49 @@
+{
+  "bill": "00497/2016-CR",
+  "joined_bills": [
+    "01242/2016-CR",
+    "01269/2016-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00497",
+  "steps": [
+    {
+      "date": "2017-09-20",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 69 votos a favor, uno en contra y 22 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0049720170920.pdf#page=2",
+      "tally": {
+        "in_favor": 69,
+        "against": 1,
+        "abstain": 22
+      }
+    },
+    {
+      "date": "2017-09-20",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 65 votos a favor, 21 en contra y ninguna abstención.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0049720170920.pdf#page=2",
+      "tally": {
+        "in_favor": 65,
+        "against": 21,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2017-10-19",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el allanamiento a las observaciones por 76 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0049720171019.pdf#page=2",
+      "tally": {
+        "in_favor": 76,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2017-10-20",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30673",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30673-LEY.pdf"
+    }
+  ]
+}

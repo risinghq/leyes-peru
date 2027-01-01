@@ -1,0 +1,67 @@
+{
+  "bill": "02758/2022-CR",
+  "joined_bills": [
+    "00620/2021-CR",
+    "02312/2021-CR",
+    "02623/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2023-06-14",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31787 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, A FIN DE ESTABLECER UN NUEVO CRITERIO PARA LA DETERMINACIÓN DEL UMBRAL DELICTIVO ENTRE DELITO Y FALTA"
+    },
+    {
+      "date": "2023-06-13",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31787"
+    },
+    {
+      "date": "2023-05-25",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 252 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, A FIN DE ESTABLECER UN NUEVO CRITERIO PARA LA DETERMINACIÓN DEL UMBRAL DELICTIVO ENTRE DELITO Y FALTA"
+    },
+    {
+      "date": "2023-05-11",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 83 votos a favor, 9 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTE4NjI0/pdf",
+      "tally": {
+        "in_favor": 83,
+        "against": 9,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2023-05-11",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 80 votos a favor, 10 en contra y 7 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTE4NjI4/pdf",
+      "tally": {
+        "in_favor": 80,
+        "against": 10,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2023-05-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 11 DE MAYO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-04-20",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, A FIN DE ESTABLECER UN NUEVO CRITERIO PARA LA DETERMINACIÓN DEL UMBRAL DELICTIVO ENTRE DELITO Y FALTA (EN RELATORÍA 20/04/2023)"
+    },
+    {
+      "date": "2022-08-23",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2022-08-03",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LOS ARTÍCULOS 444° Y 186° DEL CÓDIGO PENAL, CON LA FINALIDAD DE DISMINUIR LA CUANTÍA EN LAS FALTAS CONTRA EL PATRIMONIO Y SE IMPONGAN PENAS EFECTIVAS PARA LOS DELITOS DE HURTO AGRAVADO"
+    }
+  ]
+}

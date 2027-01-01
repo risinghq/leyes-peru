@@ -1,0 +1,106 @@
+{
+  "bill": "05416/2022-CR",
+  "joined_bills": [
+    "05449/2022-CR",
+    "06196/2023-CR",
+    "06409/2023-CR",
+    "06728/2023-CR",
+    "07335/2023-CR",
+    "07438/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-11-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32507 - LEY QUE MODIFICA LA LEY 31419, LEY QUE ESTABLECE DISPOSICIONES PARA GARANTIZAR LA IDONEIDAD EN EL ACCESO Y EJERCICIO DE LA FUNCIÓN PÚBLICA DE FUNCIONARIOS Y DIRECTIVOS DE LIBRE DESIGNACIÓN Y REMOCIÓN"
+    },
+    {
+      "date": "2025-11-26",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 31419, LEY QUE ESTABLECE DISPOSICIONES PARA GARANTIZAR LA IDONEIDAD EN EL ACCESO Y EJERCICIO DE LA FUNCIÓN PÚBLICA DE FUNCIONARIOS Y DIRECTIVOS DE LIBRE DESIGNACIÓN Y REMOCIÓN (INSISTENCIA)"
+    },
+    {
+      "date": "2025-11-20",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA (APROBADA) · 63 votos a favor, 15 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzUyNzIx/pdf",
+      "tally": {
+        "in_favor": 63,
+        "against": 15,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2025-09-29",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 29 DE SETIEMBRE DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-09-15",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · EN MAYORÍA - INSISTENCIA - LEY QUE MODIFICA LA LEY 31419, LEY QUE ESTABLECE DISPOSICIONES PARA GARANTIZAR LA IDONEIDAD EN EL ACCESO Y EJERCICIO DE LA FUNCIÓN PÚBLICA DE FUNCIONARIOS Y DIRECTIVOS DE LIBRE DESIGNACIÓN Y REMOCIÓN (DERIVADO A RELATORÍA 15/9/2025)"
+    },
+    {
+      "date": "2025-06-20",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento · LEY QUE MODIFICA LA LEY 31419, LEY QUE ESTABLECE DISPOSICIONES PARA GARANTIZAR LA IDONEIDAD EN EL ACCESO Y EJERCICIO DE LA FUNCIÓN PÚBLICA DE FUNCIONARIOS Y DIRECTIVOS DE LIBRE DESIGNACIÓN Y REMOCIÓN"
+    },
+    {
+      "date": "2025-06-20",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+    },
+    {
+      "date": "2025-05-30",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 322 - LEY QUE MODIFICA LA LEY 31419, LEY QUE ESTABLECE DISPOSICIONES PARA GARANTIZAR LA IDONEIDAD EN EL ACCESO Y EJERCICIO DE LA FUNCIÓN PÚBLICA DE FUNCIONARIOS Y DIRECTIVOS DE LIBRE DESIGNACIÓN Y REMOCIÓN"
+    },
+    {
+      "date": "2025-05-21",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 76 votos a favor, 4 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE1MDAz/pdf",
+      "tally": {
+        "in_favor": 76,
+        "against": 4,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2025-05-21",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 79 votos a favor, 6 en contra y 7 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE1MDEw/pdf",
+      "tally": {
+        "in_favor": 79,
+        "against": 6,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2025-05-21",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 31419, LEY QUE ESTABLECE DISPOSICIONES PARA GARANTIZAR LA IDONEIDAD EN EL ACCESO Y EJERCICIO DE LA FUNCIÓN PÚBLICA DE FUNCIONARIOS Y DIRECTIVOS DE LIBRE DESIGNACIÓN Y REMOCIÓN"
+    },
+    {
+      "date": "2024-12-13",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 13 DE DICIEMBRE DE 2024, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN RESPECTO DE LOS PROYECTOS DE LEY 5416, 5449, 6196, 6409, 6728, 7335 Y 7438, Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-11-18",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 31419, LEY QUE ESTABLECE DISPOSICIONES PARA GARANTIZAR LA IDONEIDAD EN EL ACCESO Y EJERCICIO DE LA FUNCIÓN PÚBLICA DE FUNCIONARIOS Y DIRECTIVOS DE LIBRE DESIGNACIÓN Y REMOCIÓN (EN RELATORÍA 13/12/2024)"
+    },
+    {
+      "date": "2023-06-22",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento · Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+    },
+    {
+      "date": "2023-06-21",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE INCORPORA UNA QUINTA DISPOSICIÓN COMPLEMENTARIA FINAL A LA LEY N°31419, LEY QUE ESTABLECE DISPOSICIONES PARA GARANTIZAR LA IDONEIDAD EN EL ACCESO Y EJERCICIO DE LA FUNCIÓN PÚBLICA DE FUNCIONARIOS Y DIRECTIVOS DE LIBRE DESIGNACIÓN Y REMOCIÓN."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Ley de Justicia de Paz",
+  "state": "verified",
+  "inventory_row": "120014",
+  "start": "2012-04-03",
+  "articles": 64,
+  "captures": [
+    {
+      "id": "H1046519",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "ANEXO DE DEFINICIONES",
+      "annexes": [
+        {
+          "unit": "anexo",
+          "first_line": "ANEXO DE DEFINICIONES",
+          "end_line": "Comuníquese al señor"
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-justicia-paz-ley-29824",
+    "date": "2018-10-26",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+    ]
+  },
+  "is_edition": true
+}

@@ -1,0 +1,118 @@
+{
+  "bill": "00129/2021-CR",
+  "joined_bills": [
+    "00337/2021-CR",
+    "00429/2021-CR",
+    "00432/2021-CR",
+    "00443/2021-CR",
+    "00444/2021-CR",
+    "00445/2021-CR",
+    "00446/2021-CR",
+    "00508/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-04-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31451 - LEY QUE REVALORIZA LA CARRERA DOCENTE, MODIFICANDO LOS ARTÍCULOS 53 Y 63 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL, SOBRE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS"
+    },
+    {
+      "date": "2022-04-11",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31451"
+    },
+    {
+      "date": "2022-04-11",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE REVALORIZA LA CARRERA DOCENTE, MODIFICANDO LOS ARTÍCULOS 53 Y 63 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL, SOBRE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS (ALLANAMIENTO)"
+    },
+    {
+      "date": "2022-03-31",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "EXONERACIÓN DE PLAZO DE PUBLICACIÓN DEL DICTAMEN DE LA COMISIÓN DE ECONOMÍA Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-03-31",
+      "state": "CON DICTAMEN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · POR UNANIMIDAD - INHIBICIÓN - INHIBICIÓN DE DICTAMINAR LA AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO SOBRE EL PROYECTO DE LEY 129/2021-CR Y OTROS, QUE PROPONE LA “LEY QUE REVALORIZA LA CARRERA DOCENTE, MODIFICANDO ELARTÍCULO 63 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL\" SOBRE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS (EN RELATORÍA 31/03/2022)"
+    },
+    {
+      "date": "2022-03-31",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ALLANAMIENTO A LAS OBSERVACIONES FORMULADAS A LA AUTÓGRAFA · 106 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTM1OTM=/pdf",
+      "tally": {
+        "in_favor": 106,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-03-21",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE REVALORIZA LA CARRERA DOCENTE, MODIFICANDO LOS ARTÍCULOS 53 Y 63 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL, SOBRE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS"
+    },
+    {
+      "date": "2022-02-25",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte · Economía, Banca, Finanzas e Inteligencia Financiera"
+    },
+    {
+      "date": "2022-02-25",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA DE LEY OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "date": "2022-02-04",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 85 - LEY QUE REVALORIZA LA CARRERA DOCENTE, MODIFICANDO EL ARTÍCULO 63 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL, SOBRE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS"
+    },
+    {
+      "date": "2022-02-02",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE 2DA. VOTACIÓN · 111 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTM2MDc=/pdf",
+      "tally": {
+        "in_favor": 111,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-02-02",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN · 112 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTM2MTY=/pdf",
+      "tally": {
+        "in_favor": 112,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-02-02",
+      "state": "ORDEN DEL DÍA",
+      "detail": "AMPLIACIÓN DE AGENDA (JUNTA DE PORTAVOCES)"
+    },
+    {
+      "date": "2022-01-21",
+      "state": "CON DICTAMEN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · POR UNANIMIDAD - INHIBICIÓN - INHIBICIÓN - LEY QUE MODIFICA EL ARTÍCULO 63, DE LA LEY 29944, LEY DE LA REFORMA MAGISTERIAL SOBRE EL CALCULO DE BENEFICIO SOCIAL DE LA COMPENSACIÓN POR TIEMPO DE SERVICIO EN BASE A LA REMUNERACIÓN INTEGRA MENSUAL - RIM POR AÑO VIGENTE AL MOMENTO DE SU CESE."
+    },
+    {
+      "date": "2021-12-20",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE REVALORIZA LA CARRERA DOCENTE, MODIFICANDO EL ARTÍCULO 63 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL, SOBRE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS - (CON FECHA 01/02/2022, POR ACUERDO DE LA COMISIÓN DE EDUCACIÓN, FUE DESACUMULADO EL PROYECTO 653 DEL DICTAMEN)"
+    },
+    {
+      "date": "2021-09-07",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte · Economía, Banca, Finanzas e Inteligencia Financiera"
+    },
+    {
+      "date": "2021-09-03",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL ARTÍCULO 63, DE LA LEY 29944, LEY DE LA REFORMA MAGISTERIAL SOBRE EL CÁLCULO DE BENEFICIO SOCIAL DE LA COMPENSACIÓN POR TIEMPO DE SERVICIO EN BASE A LA REMUNERACIÓN INTEGRA MENSUAL - RIM POR AÑO VIGENTE AL MOMENTO DE SU CESE."
+    }
+  ]
+}

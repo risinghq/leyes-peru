@@ -1,0 +1,53 @@
+[
+  {
+    "unit": "3",
+    "begins": "Para el caso de las personas naturales o jurí",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «servicios Taxi». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00075.pdf"
+    ]
+  },
+  {
+    "unit": "11",
+    "begins": "Para los efectos de la aplicación del Impuest",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «de Impuesto» y «facultades». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00075.pdf"
+    ]
+  },
+  {
+    "unit": "19",
+    "begins": "La capitalización de las inversiones o reinve",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «Art. 13º, efecutadas». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00075.pdf"
+    ]
+  },
+  {
+    "unit": "5",
+    "begins": "b) Del impuesto a los bienes y servicios.",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "12",
+    "begins": "CAPITULO IIl",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "25",
+    "begins": "La exoneración del Impuesto a la Renta sobre l",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "reference",
+    "begins": "establecen medidas promocionales y de incenti",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "bill": "06452/2023-CR",
+  "joined_bills": [
+    "03413/2022-CR",
+    "03557/2022-CR",
+    "05956/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-01-24",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31982 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL DECRETO LEGISLATIVO 1393, DECRETO LEGISLATIVO QUE REGULA LA INTERDICCIÓN EN LAS ACTIVIDADES ILEGALES EN PESCA, A FIN DE INCORPORAR Y REGULAR EL DELITO DE CONSTUCCIÓN O MODIFICACIÓN ILEGAL DE EMBARCACIÓN PESQUERA"
+    },
+    {
+      "date": "2024-01-23",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31982"
+    },
+    {
+      "date": "2024-01-10",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 134 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL DECRETO LEGISLATIVO 1393, DECRETO LEGISLATIVO QUE REGULA LA INTERDICCIÓN EN LAS ACTIVIDADES ILEGALES EN PESCA, A FIN DE INCORPORAR Y REGULAR EL DELITO DE CONSTRUCCIÓN O MODIFICACIÓN ILEGAL DE EMBARCACIÓN PESQUERA"
+    },
+    {
+      "date": "2023-12-14",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE SEGUNDA VOTACIÓN · 92 votos a favor, 6 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTYwNzAz/pdf",
+      "tally": {
+        "in_favor": 92,
+        "against": 6,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2023-12-14",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUORIO · 94 votos a favor, 7 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTYwNzA3/pdf",
+      "tally": {
+        "in_favor": 94,
+        "against": 7,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2023-12-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE DICIEMBRE DE 2023, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE PRODUCCIÓN RESPECTO DEL PROYECTO DE LEY 5956, LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE JUSTICIA Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-12-06",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL DECRETO LEGISLATIVO 1393, DECRETO LEGISLATIVO QUE REGULA LA INTERDICCIÓN EN LAS ACTIVIDADES ILEGALES EN PESCA, A FIN DE INCORPORAR Y REGULAR EL DELITO DE CONSTRUCCIÓN O MODIFICACIÓN ILEGAL DE EMBARCACIÓN PESQUERA (EN RELATORÍA 11/12/2023)"
+    },
+    {
+      "date": "2023-11-17",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2023-11-17",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO 635, CÓDIGO PENAL, QUE TIPIFICAN COMO DELITO LAS PRÁCTICAS ILÍCITAS ANTICOMPETITIVAS EN LA EXTRACCIÓN COMERCIAL DE RECURSOS HIDROBIOLÓGICOS"
+    }
+  ]
+}

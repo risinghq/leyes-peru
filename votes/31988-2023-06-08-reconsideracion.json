@@ -1,0 +1,39 @@
+{
+  "date": "2023-06-08",
+  "body": "Pleno del Congreso",
+  "session": "SLO-2022-12D",
+  "stage": "reconsideration",
+  "text": "Reconsideración de la votación del 15 de julio de 2022",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/slo-2022-12d(t).pdf#page=123",
+  "tallies": [
+    {
+      "scope": "Totales impresos en el reporte digital",
+      "in_favor": 85,
+      "against": 28,
+      "abstain": 2,
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA5NTk5/pdf#page=2"
+    }
+  ],
+  "roll_call": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA5NTk5/pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 85,
+      "against": 28,
+      "abstain": 2
+    }
+  },
+  "statements": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA5NTk5/pdf#page=2",
+    "locator": "Al pie del reporte digital",
+    "in_favor": [
+      "Lizarzaburu",
+      "López Ureña"
+    ],
+    "against": [
+      "Portalatino"
+    ]
+  }
+}

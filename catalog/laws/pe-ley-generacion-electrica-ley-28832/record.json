@@ -1,0 +1,32 @@
+{
+  "title": "Ley para asegurar el desarrollo eficiente de la Generación Eléctrica",
+  "state": "verified",
+  "start": "2006-07-24",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-28832",
+      "elperuano-decreto-legislativo-1002",
+      "elperuano-decreto-legislativo-1041",
+      "elperuano-ley-28958",
+      "elperuano-ley-29162",
+      "elperuano-ley-32249",
+      "elperuano-fe-de-erratas-ley-28832",
+      "elperuano-fe-de-erratas-decreto-legislativo-1041"
+    ]
+  },
+  "articles": 33,
+  "captures": [
+    {
+      "id": "H921869",
+      "first_line": "Capítulo Primero",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su"
+    }
+  ],
+  "additions": {
+    "H921869:899": {
+      "annotation": "H921869:913",
+      "act": "ley-32249"
+    }
+  }
+}

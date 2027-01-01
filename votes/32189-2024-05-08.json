@@ -1,0 +1,48 @@
+{
+  "date": "2024-05-08",
+  "body": "Pleno del Congreso",
+  "session": "SLO-2023-13",
+  "stage": "first-vote",
+  "text": "Texto sustitutorio del Proyecto de Ley 2280/2021-CR presentado a las 17:34",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/slo-2023-13(m).pdf",
+  "roll_call": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc1NTUy/pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "lectura visual",
+    "tally": {
+      "in_favor": 93,
+      "against": 0,
+      "abstain": 0
+    }
+  },
+  "statements": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc1NTUy/pdf#page=2",
+    "locator": "Al pie del reporte digital",
+    "in_favor": [
+      "Cavero Alva",
+      "Mori Celis",
+      "Elías Ávalos",
+      "Portalatino Ávalos",
+      "Paredes Castro",
+      "Ventura Ángel",
+      "Montalvo Cubas",
+      "Bustamante",
+      "Torres Salinas"
+    ]
+  },
+  "tallies": [
+    {
+      "scope": "Recuento citado por el Área de Redacción de Actas",
+      "in_favor": 93,
+      "against": 0,
+      "abstain": 0,
+      "source": "https://www3.congreso.gob.pe/Docs/legislativo/TemasTratados/files/24_ctt_20.nov.2024.pdf#page=4"
+    },
+    {
+      "scope": "Comunicado del Congreso",
+      "in_favor": 102,
+      "source": "https://comunicaciones.congreso.gob.pe/noticias/congreso-aprobo-reforma-constitucional-para-el-reconocimiento-del-pueblo-afroperuano/"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "bill": "00684/2021-CR",
+  "joined_bills": [
+    "00663/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2021-12-31",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31381 - LEY QUE DECLARA FERIADO NACIONAL EL 9 DE DICIEMBRE EN CONMEMORACIÓN DE LA BATALLA DE AYACUCHO, QUE CONSOLIDÓ LA INDEPENDENCIA DE AMÉRICA"
+    },
+    {
+      "date": "2021-12-30",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31381"
+    },
+    {
+      "date": "2021-12-10",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 28 - LEY QUE DECLARA FERIADO NACIONAL EL 9 DE DICIEMBRE EN CONMEMORACIÓN DE LA BATALLA DE AYACUCHO, QUE CONSOLIDÓ LA INDEPENDENCIA DE AMÉRICA"
+    },
+    {
+      "date": "2021-12-09",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 95 votos a favor, 19 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDc0MjQ=/pdf",
+      "tally": {
+        "in_favor": 95,
+        "against": 19,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2021-11-18",
+      "state": "NO ALCANZÓ Nº DE VOTOS",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+    },
+    {
+      "date": "2021-11-18",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - PROYECTO DE LEY · 60 votos a favor, 15 en contra y 15 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjY0NA==/pdf",
+      "tally": {
+        "in_favor": 60,
+        "against": 15,
+        "abstain": 15
+      }
+    },
+    {
+      "date": "2021-11-18",
+      "state": "EN DEBATE - PLENO",
+      "detail": "SE ACUMULA EL PROYECTO 663 AL PROYECTO 684"
+    },
+    {
+      "date": "2021-11-18",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EXONERACIÓN DE DICTAMEN Y AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2021-11-18",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "JUNTA DE PORTAVOCES - LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE TRABAJO Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2021-11-15",
+      "state": "EN COMISIÓN",
+      "detail": "Trabajo y Seguridad Social"
+    },
+    {
+      "date": "2021-11-10",
+      "state": "EN COMISIÓN",
+      "detail": "Trabajo y Seguridad Social"
+    },
+    {
+      "date": "2021-11-10",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE DECLARA FERIADO NACIONAL EL 9 DE DICIEMBRE EN CONMEMORACIÓN A LA BATALLA DE AYACUCHO QUE CONSOLIDÓ LA INDEPENDENCIA DE AMÉRICA"
+    }
+  ]
+}

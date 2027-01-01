@@ -1,0 +1,10 @@
+{
+  "title": "Decreto Legislativo 2",
+  "publisher": "Diario Oficial El Peruano, publicado por el Congreso de la República",
+  "url": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00002.pdf",
+  "official": true,
+  "publication": "1980-11-25",
+  "capture": "2026-12-31",
+  "method": "Lectura óptica de la imagen del PDF, en cuatro pasadas. Donde difieren vale la que coincide con la edición del SPIJ; una palabra deformada que no existe se lee como la que trae esa edición en su lugar. Los demás pasajes dudosos se leyeron en la imagen.",
+  "sha256": "dde5736ff0ac5c76d1935436e516096b69e9df5d616be7bea9999c7459bce784"
+}

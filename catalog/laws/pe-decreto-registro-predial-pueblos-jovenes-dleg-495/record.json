@@ -1,0 +1,24 @@
+{
+  "title": "Decreto Legislativo que crea el Registro Predial de Pueblos Jóvenes y Urbanizaciones Populares, la Hipoteca Popular y el Seguro de Crédito",
+  "state": "verified",
+  "start": "1988-12-01",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-495",
+      "elperuano-decreto-legislativo-803"
+    ]
+  },
+  "articles": 43,
+  "captures": [
+    {
+      "id": "H742920",
+      "first_line": "TITULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO"
+    }
+  ],
+  "without_final_stop": [
+    "H742920:81",
+    "H742920:556"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Ley que crea el Sistema de Seguridad Energética en Hidrocarburos y el Fondo de Inclusión Social Energético",
+  "state": "verified",
+  "start": "2012-06-10",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-29852",
+      "elperuano-decreto-legislativo-1331",
+      "elperuano-decreto-legislativo-1628",
+      "elperuano-ley-29969",
+      "elperuano-ley-30114",
+      "elperuano-ley-30468",
+      "elperuano-ley-31849",
+      "elperuano-ley-32315"
+    ]
+  },
+  "articles": 13,
+  "captures": [
+    {
+      "id": "H1053036",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente Constitucional de la"
+    }
+  ],
+  "own_starts": [
+    {
+      "start": "2012-04-14",
+      "units": [
+        "10",
+        "11"
+      ],
+      "clause": "La presente norma entrará en vigencia al día siguiente de la publicación de su reglamento",
+      "source": "https://busquedas.elperuano.pe/api/archivo/file/4_6xkvuGKewATKtSR0BVjf/*/NL20120413.pdf",
+      "criterion": "Fijan la vigencia y mandan preparar el reglamento: rigen desde el día siguiente al de la publicación de la ley. El Decreto Supremo 021-2012-EM se publicó el 9 de junio de 2012."
+    }
+  ]
+}

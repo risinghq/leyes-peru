@@ -1,0 +1,24 @@
+{
+  "title": "Ley del Sistema Nacional de Pensiones",
+  "state": "verified",
+  "inventory_row": "45",
+  "start": "1973-05-01",
+  "articles": 91,
+  "captures": [
+    {
+      "id": "H713949",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "Dado en la Casa de Gobierno"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-sistema-nacional-pensiones-dl-19990",
+    "date": "2021-10-17",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^Dado en la Casa[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

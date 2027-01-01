@@ -1,0 +1,22 @@
+{
+  "title": "Reglamento del Régimen Especial para Gobiernos Locales de la Ley del Servicio Civil",
+  "state": "verified",
+  "inventory_row": "78",
+  "start": "2014-06-14",
+  "articles": 46,
+  "captures": [
+    {
+      "id": "H1103690",
+      "first_line": "TÍTULO PRELIMINAR: DISPOSICIONES GENERALES",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-servicio-civil-locales-ds-041-2014-pcm",
+    "date": "2014-06-14",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR: DISPOSICIONES$\\s+GENERALES\\s+Artículo I\\.- Objeto\\s+El presente)",
+      "^REGLAMENTO DE COMPENSACIONES$[\\s\\S]*\\Z"
+    ]
+  }
+}

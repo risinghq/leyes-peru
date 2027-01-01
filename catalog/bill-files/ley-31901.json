@@ -1,0 +1,68 @@
+{
+  "bill": "03635/2022-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-10-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31901 - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA PROMOVER LA PARTICIPACIÓN CIUDADANA EN LAS ENTIDADES ESTATALES EN MATERIA DE DISCAPACIDAD"
+    },
+    {
+      "date": "2023-10-16",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31901"
+    },
+    {
+      "date": "2023-09-28",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 32 - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA PROMOVER LA PARTICIPACIÓN CIUDADANA EN LAS ENTIDADES ESTATALES EN MATERIA DE DISCAPACIDAD"
+    },
+    {
+      "date": "2023-09-14",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 102 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTUzNjkz/pdf",
+      "tally": {
+        "in_favor": 102,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-09-14",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 104 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTUzNjk0/pdf",
+      "tally": {
+        "in_favor": 104,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-09-13",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 13 DE SETIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-09-04",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 4 DE SETIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-06-22",
+      "state": "CON DICTAMEN",
+      "detail": "Inclusión Social y Personas con Discapacidad · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA PROMOVER LA PARTICIPACIÓN CIUDADANA EN LAS ENTIDADES ESTATALES EN MATERIA DE DISCAPACIDAD"
+    },
+    {
+      "date": "2022-11-25",
+      "state": "EN COMISIÓN",
+      "detail": "Inclusión Social y Personas con Discapacidad"
+    },
+    {
+      "date": "2022-11-23",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PRECISA FUNCIONES Y ATRIBUCIONES DEL CONSEJO NACIONAL PARA LA INTEGRACIÓN DE LA PERSONA CON DISCAPACIDAD (CONADIS), SU ENTE RECTOR (SINAPEDIS) Y PROMUEVE LA PARTICIPACIÓN CIUDADANA EN LAS ENTIDADES ESTATALES EN MATERIA DE DISCAPACIDAD\""
+    }
+  ]
+}

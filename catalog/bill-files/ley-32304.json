@@ -1,0 +1,134 @@
+{
+  "bill": "00758/2021-CR",
+  "joined_bills": [
+    "00968/2021-CR",
+    "03305/2022-CR",
+    "04127/2022-CR",
+    "04370/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-04-29",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "FE DE ERRATAS"
+    },
+    {
+      "date": "2025-04-17",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32304 - LEY QUE REGULA LAS ESCUELAS SUPERIORES DE FORMACIÓN ARTÍSTICA Y LA CARRERA PÚBLICA DE SUS DOCENTES, Y DICTA OTRAS DISPOSICIONES"
+    },
+    {
+      "date": "2025-04-16",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE REGULA LAS ESCUELAS SUPERIORES DE FORMACIÓN ARTÍSTICA Y LA CARRERA PÚBLICA DE SUS DOCENTES, Y DICTA OTRAS DISPOSICIONES (INSISTENCIA)"
+    },
+    {
+      "date": "2025-04-10",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA (APROBADA) · 61 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIyNjg2/pdf",
+      "tally": {
+        "in_favor": 61,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2025-04-10",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 10 DE ABRIL DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-03-10",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 10 DE MARZO DE 2025, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2025-01-07",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · POR UNANIMIDAD - INSISTENCIA - LEY QUE REGULA LAS ESCUELAS SUPERIORES DE FORMACIÓN ARTÍSTICA Y LA CARRERA PÚBLICA DE SUS DOCENTES, Y DICTA OTRAS DISPOSICIONES (EN RELATORÍA 7/1/2025)"
+    },
+    {
+      "date": "2024-07-04",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2024-07-04",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "LEY QUE REGULA LAS ESCUELAS SUPERIORES DE FORMACIÓN ARTÍSTICA Y LA CARRERA PÚBLICA DE SUS DOCENTES, Y DICTA OTRAS DISPOSICIONES"
+    },
+    {
+      "date": "2024-06-13",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 231 - LEY QUE REGULA LAS ESCUELAS SUPERIORES DE FORMACIÓN ARTÍSTICA Y LA CARRERA PÚBLICA DE SUS DOCENTES, Y DICTA OTRAS DISPOSICIONES"
+    },
+    {
+      "date": "2024-05-30",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 78 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIyNzI3/pdf",
+      "tally": {
+        "in_favor": 78,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-05-30",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 83 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc2Mjc5/pdf",
+      "tally": {
+        "in_favor": 83,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2024-05-30",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN (19:40 H) - LEY QUE REGULA LAS ESCUELAS SUPERIORES DE FORMACIÓN ARTÍSTICA Y LA CARRERA PÚBLICA DE SUS DOCENTES, Y DICTA OTRAS DISPOSICIONES"
+    },
+    {
+      "date": "2024-05-30",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN - LEY QUE REGULA LAS ESCUELAS SUPERIORES DE FORMACIÓN ARTÍSTICA Y LA CARRERA PÚBLICA DE SUS DOCENTES, Y DICTA OTRAS DISPOSICIONES"
+    },
+    {
+      "date": "2024-05-09",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "SE INICIÓ EL DEBATE Y PASÓ A UN CUARTO INTERMEDIO"
+    },
+    {
+      "date": "2023-12-14",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN - LEY QUE REGULA LAS ESCUELAS SUPERIORES DE FORMACIÓN ARTÍSTICA Y LA CARRERA PÚBLICA DE SUS DOCENTES, Y DICTA · OTRAS DISPOSICIONES"
+    },
+    {
+      "date": "2023-12-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE DICIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-12-04",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 4 DE DICIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-05-08",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE REGULA LAS ESCUELAS SUPERIORES DE FORMACIÓN ARTÍSTICA Y LA CARRERA PÚBLICA DE SUS DOCENTES, Y DICTA OTRAS DISPOSICIONES.- CON FECHA 21 DE NOVIEMBRE DE 2023 LA COMISIÓN DE EDUCACIÓN ACORDÓ LA DESACUMULACIÓN DEL PROYECTO DE LEY 3305 DEL DICTAMEN RECAÍDO EN EL PROYECTO DE LEY 758 Y OTROS (EN RELATORÍA 22/11/2023)"
+    },
+    {
+      "date": "2021-11-19",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2021-11-17",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE REGULA A LAS ESCUELAS DE EDUCACIÓN SUPERIOR PROFESIONAL ARTÍSTICA"
+    }
+  ]
+}

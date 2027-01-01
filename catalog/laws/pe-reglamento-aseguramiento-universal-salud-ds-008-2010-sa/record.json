@@ -1,0 +1,32 @@
+{
+  "title": "Reglamento de la Ley Marco de Aseguramiento Universal en Salud",
+  "state": "verified",
+  "inventory_row": "120043",
+  "start": "2010-04-04",
+  "articles": 154,
+  "without_final_stop": [
+    "H1006222:513"
+  ],
+  "captures": [
+    {
+      "id": "H1006222",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "ANEXO",
+      "annexes": [
+        {
+          "unit": "anexo",
+          "first_line": "ANEXO"
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-aseguramiento-universal-salud-ds-008-2010-sa",
+    "date": "2024-05-10",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "is_edition": true
+}

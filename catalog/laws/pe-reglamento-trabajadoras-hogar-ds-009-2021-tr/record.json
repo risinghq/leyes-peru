@@ -1,0 +1,22 @@
+{
+  "title": "Reglamento de la Ley de las trabajadoras y trabajadores del hogar",
+  "state": "verified",
+  "inventory_row": "43",
+  "start": "2021-04-18",
+  "notice": "Los plazos del artículo 9 rigen desde la puesta en funcionamiento del Registro del Trabajo del Hogar, según la cuarta disposición complementaria transitoria.",
+  "articles": 63,
+  "captures": [
+    {
+      "id": "H1280674",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-trabajadoras-hogar-ds-009-2021-tr",
+    "date": "2021-12-08",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "bill": "01019/2001-CR",
+  "joined_bills": [
+    "01444/2001-CR",
+    "01473/2001-CR",
+    "01493/2001-CR",
+    "01559/2001-CR",
+    "05167/2002-CR",
+    "07642/2002-CR",
+    "07775/2003-CR",
+    "07776/2003-CR",
+    "07810/2003-CR",
+    "07898/2003-CR",
+    "08484/2003-CR",
+    "08586/2003-CR",
+    "08793/2003-CR",
+    "10248/2003-CR",
+    "10528/2003-CR",
+    "10565/2003-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/01019",
+  "steps": [
+    {
+      "date": "2004-11-24",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 80 votos a favor, 2 en contra y 1 abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/e0379218f089b8d50525749000555d77/$FILE/AV01019241104.pdf#page=2",
+      "tally": {
+        "in_favor": 80,
+        "against": 2,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2004-12-17",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28421",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/2d48239606351c7e05257489006269f1/$FILE/L%2028421.pdf"
+    }
+  ]
+}

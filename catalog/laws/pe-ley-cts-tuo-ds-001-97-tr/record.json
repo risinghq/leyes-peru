@@ -1,0 +1,22 @@
+{
+  "title": "Texto Único Ordenado de la Ley de Compensación por Tiempo de Servicios",
+  "state": "verified",
+  "inventory_row": "37",
+  "start": "1997-03-02",
+  "articles": 58,
+  "captures": [
+    {
+      "id": "H773977",
+      "first_line": "NATURALEZA DE LA COMPENSACION POR TIEMPO DE SERVICIOS",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-cts-tuo-ds-001-97-tr",
+    "date": "2025-05-10",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^NATURALEZA DE LA COMPENSACIÓN$)"
+    ]
+  },
+  "is_edition": true
+}

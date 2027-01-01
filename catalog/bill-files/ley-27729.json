@@ -1,0 +1,31 @@
+{
+  "bill": "01259/2001-CR",
+  "joined_bills": [
+    "00417/2001-CR",
+    "01064/2001-CR",
+    "01398/2001-CR",
+    "01612/2001-CR",
+    "02017/2001-CR",
+    "02087/2001-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/0/80746c0d15257c2e05256d24007a8bdf?Click=&OpenDocument=",
+  "steps": [
+    {
+      "date": "2002-04-30",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó por unanimidad, con 93 votos a favor, ninguno en contra y ninguna abstención, el texto sustitutorio sobre delitos contra los derechos intelectuales. La ficha del Proyecto 1259 agrupa seis iniciativas, incluido el 2087. El Diario de Debates menciona además el 1264 al presentar el dictamen, pero su encabezado de votación enumera solo los Proyectos 417, 1064, 1259, 1398, 1612 y 2017. La diferencia entre la ficha y el Diario queda sin conciliar.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/052564B400212FE105256BAB0075E49B/$FILE/SLO-2001-10F.pdf#page=26",
+      "tally": {
+        "in_favor": 93,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2002-05-24",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27729, Ley que modifica diversos artículos del Código Penal.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27729.pdf#page=1"
+    }
+  ]
+}

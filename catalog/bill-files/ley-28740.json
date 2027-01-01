@@ -1,0 +1,61 @@
+{
+  "bill": "07486/2002-CR",
+  "joined_bills": [
+    "09568/2003-CR",
+    "09715/2003-CR",
+    "09754/2003-CR",
+    "10077/2003-CR",
+    "10134/2003-CR",
+    "10183/2003-CR",
+    "10240/2003-CR",
+    "10357/2003-CR",
+    "10617/2003-CR",
+    "10658/2003-CR",
+    "10691/2003-CR",
+    "10753/2003-CR",
+    "10928/2003-CR",
+    "11201/2004-CR",
+    "11525/2004-CR",
+    "11573/2004-CR",
+    "11601/2004-CR",
+    "11803/2004-CR",
+    "12004/2004-CR",
+    "12297/2004-CR",
+    "12435/2004-PE",
+    "12510/2004-CR",
+    "12702/2004-CR",
+    "13128/2004-CR",
+    "13505/2005-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/07486",
+  "steps": [
+    {
+      "date": "2005-12-01",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 62 votos a favor, ninguno en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/cad439c792b0f37905257441007a9b0d/$FILE/AV09715011205.pdf#page=2",
+      "tally": {
+        "in_favor": 62,
+        "against": 0,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2006-05-18",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó la insistencia por 67 votos a favor, ninguno en contra y 2 abstenciones. La votación se rectificó; la primera cuenta dio 53 votos a favor y 8 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/38a5a354b4ff8a8705257441007c02e4/$FILE/RC07486180506.pdf#page=2",
+      "tally": {
+        "in_favor": 67,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2006-05-23",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28740",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/d15ba3249558029c05257441007e6c25/$FILE/L%2028740.pdf"
+    }
+  ]
+}

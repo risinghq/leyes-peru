@@ -1,0 +1,23 @@
+{
+  "title": "Ley de la Persona Adulta Mayor",
+  "state": "verified",
+  "inventory_row": "11",
+  "start": "2016-07-22",
+  "articles": 37,
+  "captures": [
+    {
+      "id": "H1158564",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su promulgación."
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-persona-adulta-mayor-ley-30490",
+    "date": "2021-07-28",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+    ]
+  }
+}

@@ -14,15 +14,15 @@ python -m laws check
 
 ## State
 
-On January 1, 2027 the archive has 1,393 texts, all `verificado`. Every law in
-the list of El Peruano is among them. The Código de Comercio is verified against
-a private edition, because the official one of 1902 is not open to read.
+On January 1, 2027 the archive has 1,393 texts, all `verified`. Every law in the
+list of El Peruano is among them. The Código de Comercio is verified against a
+private edition, because the official one of 1902 is not open to read.
 [The notes](laws.md) say where it is.
 
 ## Grow the archive
 
 The backlog is empty. The index of SPIJ still has laws that the archive lacks,
-which `python -m laws index --state ausente` prints. Each one only creates or
+which `python -m laws index --state absent` prints. Each one only creates or
 changes a single district, province or department, and stays out.
 
 The next laws come from El Peruano as they are published. Compare the index of

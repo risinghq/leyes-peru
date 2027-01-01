@@ -24,8 +24,8 @@ def key_of(path):
 @cache
 def index():
     """The data of each archived text, kept beside it in a file of the same name."""
-    records = sorted((ROOT / "fuentes").glob("*/*.json"))
-    return {key_of(path): {"archivo": str(text_path(path)), **read_json(path.relative_to(ROOT))} for path in records}
+    records = sorted((ROOT / "sources").glob("*/*.json"))
+    return {key_of(path): {"file": str(text_path(path)), **read_json(path.relative_to(ROOT))} for path in records}
 
 
 def text_path(record):
@@ -47,12 +47,12 @@ def source(key):
 
 
 def text(key):
-    return (ROOT / source(key)["archivo"]).read_text(encoding="utf-8")
+    return (ROOT / source(key)["file"]).read_text(encoding="utf-8")
 
 
 def lines(key, content=None):
     printed = number_lines(key, text(key) if content is None else content)
-    if source(key).get("formato") == "pdf":
+    if source(key).get("format") == "pdf":
         return list(pdf_paragraphs(printed))
     return [(locator, line.replace(OPTIONAL_HYPHEN, "-")) for locator, line in printed]
 
@@ -90,15 +90,15 @@ def check():
     registered = set()
     for key, record in index().items():
         require_https(record["url"])
-        date.fromisoformat(record["captura"])
-        if record["publicacion"] is not None:
-            date.fromisoformat(record["publicacion"])
-        path = ROOT / record["archivo"]
+        date.fromisoformat(record["capture"])
+        if record["publication"] is not None:
+            date.fromisoformat(record["publication"])
+        path = ROOT / record["file"]
         if digest(path.read_bytes()) != record["sha256"]:
             raise ValueError(f"the capture does not match its hash: {key}")
         registered |= {path, path.with_suffix(".json")}
 
-    archived = {path for path in (ROOT / "fuentes").rglob("*") if path.is_file()}
+    archived = {path for path in (ROOT / "sources").rglob("*") if path.is_file()}
     if archived != registered:
         loose = sorted(str(path.relative_to(ROOT)) for path in archived ^ registered)
         raise ValueError(f"texts without their data in fuentes: {loose}")

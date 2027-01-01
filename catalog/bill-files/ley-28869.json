@@ -1,0 +1,33 @@
+{
+  "bill": "00003/2006-PE",
+  "joined_bills": [
+    "00004/2006-CR",
+    "00008/2006-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00003",
+  "steps": [
+    {
+      "date": "2006-08-10",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 102 votos a favor, uno en contra y 6 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/10b1c685c31b7f1705257218005c96e6/$FILE/AV00003100806.pdf#page=2",
+      "tally": {
+        "in_favor": 102,
+        "against": 1,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2006-08-10",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/f18b9634fa3b8ad2052571d80058c3a2/$FILE/TSP04100806.pdf#page=91"
+    },
+    {
+      "date": "2006-08-12",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28869",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/28869-LEY.pdf"
+    }
+  ]
+}

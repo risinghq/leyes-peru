@@ -1,0 +1,24 @@
+{
+  "bill": "03087/1997-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03087",
+  "steps": [
+    {
+      "date": "1998-12-11",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el proyecto por 68 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/e84e6d81349a6f730525805f0069b978/$FILE/AV03087111298.pdf#page=2",
+      "tally": {
+        "in_favor": 68,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "1998-12-23",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27020",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/0800e93f10100de40525805e0007a3a9/$FILE/L27020.pdf"
+    }
+  ]
+}

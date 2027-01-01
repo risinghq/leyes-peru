@@ -1,0 +1,68 @@
+{
+  "bill": "13122/2025-CR",
+  "joined_bills": [
+    "12275/2025-CR",
+    "12911/2025-CR",
+    "12966/2025-CR",
+    "13055/2025-CR"
+  ],
+  "steps": [
+    {
+      "date": "2026-01-09",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32551 - LEY QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA, PARA GARANTIZAR LA CONTINUIDAD ACADÉMICA DE LOS DOCENTES UNIVERSITARIOS NOMBRADOS EN EL MARCO DE LA DEROGADA LEY 23733, LEY UNIVERSITARIA"
+    },
+    {
+      "date": "2026-01-08",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA, PARA GARANTIZAR LA CONTINUIDAD ACADÉMICA DE LOS DOCENTES UNIVERSITARIOS NOMBRADOS EN EL MARCO DE LA DEROGADA LEY 23733, LEY UNIVERSITARIA (PROMULGACIÓN)"
+    },
+    {
+      "date": "2025-12-05",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 107 - LEY QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA, PARA GARANTIZAR LA CONTINUIDAD ACADÉMICA DE LOS DOCENTES UNIVERSITARIOS NOMBRADOS EN EL MARCO DE LA DEROGADA LEY 23733, LEY UNIVERSITARIA"
+    },
+    {
+      "date": "2025-12-03",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 70 votos a favor, 4 en contra y 10 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzU5Mjcy/pdf",
+      "tally": {
+        "in_favor": 70,
+        "against": 4,
+        "abstain": 10
+      }
+    },
+    {
+      "date": "2025-12-03",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 74 votos a favor, 4 en contra y 10 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzU5MjY2/pdf",
+      "tally": {
+        "in_favor": 74,
+        "against": 4,
+        "abstain": 10
+      }
+    },
+    {
+      "date": "2025-12-01",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 1 DE DICIEMBRE DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-11-19",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA, PARA GARANTIZAR LA CONTINUIDAD ACADÉMICA DE LOS DOCENTES UNIVERSITARIOS NOMBRADOS EN EL MARCO DE LA DEROGADA LEY · 23733, LEY UNIVERSITARIA (DERIVADO A RELATORÍA 19/11/2025)"
+    },
+    {
+      "date": "2025-11-10",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte · PROYECTO DE LEY QUE GARANTIZA LOS DERECHOS ADQUIRIDOS Y LA ESTABILIDAD LABORAL DE LOS DOCENTES UNIVERSITARIOS NOMBRADOS BAJO LA LEY 23733 Y MODIFICA LA TERCERA DISPOSICIÓN COMPLEMENTARIA TRANSITORIA DE LA LEY 30220, LEY UNIVERSITARIA"
+    },
+    {
+      "date": "2025-11-07",
+      "state": "PRESENTADO",
+      "detail": "PROYECTO DE LEY QUE GARANTIZA LOS DERECHOS ADQUIRIDOS Y LA ESTABILIDAD LABORAL DE LOS DOCENTES UNIVERSITARIOS NOMBRADOS BAJO LA LEY 23733 Y MODIFICA LA TERCERA DISPOSICIÓN COMPLEMENTARIA TRANSITORIA DE LA LEY 30220, LEY UNIVERSITARIA"
+    }
+  ]
+}

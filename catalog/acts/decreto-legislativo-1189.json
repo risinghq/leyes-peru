@@ -1,0 +1,25 @@
+{
+  "title": "Decreto Legislativo 1189. Modifica la Ley General del Sistema Concursal",
+  "law": "pe-ley-general-sistema-concursal-ley-27809",
+  "publication": "2015-08-21",
+  "source": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01189.pdf",
+  "kind": "amendment",
+  "commencement": {
+    "start": "2015-10-20",
+    "not_before": "2015-08-22",
+    "clause": "Las disposiciones de la presente Ley entrarán en vigencia a los sesenta (60) días calendarios siguientes de su publicación en el Diario Oficial El Peruano",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01189.pdf",
+    "separate_starts": [
+      {
+        "units": [
+          "74"
+        ],
+        "start": "2015-08-22",
+        "not_before": "2015-08-22",
+        "clause": "con excepción de la disposición modificatoria contenida en el artículo 22 de la presente Ley, la misma que entra en vigencia al día siguiente de su publicación",
+        "source": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01189.pdf",
+        "criterion": "El artículo 22 del decreto modifica los numerales del artículo 74."
+      }
+    ]
+  }
+}

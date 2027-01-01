@@ -1,0 +1,27 @@
+{
+  "title": "TUO de la Ley de Represión de Conductas Anticompetitivas, Decreto Supremo 030-2019-PCM",
+  "state": "verified",
+  "inventory_row": "90016",
+  "start": "2019-02-20",
+  "end": {
+    "start": "2024-11-07",
+    "act": "decreto-supremo-111-2024-pcm",
+    "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1388506",
+    "note": "Un nuevo texto único ordenado reemplazó esta edición. Su anexo se publicó el 6 de noviembre de 2024. Consulte la nueva numeración con «ver ARTÍCULO --norma pe-ley-libre-competencia-tuo-2024»."
+  },
+  "articles": 52,
+  "captures": [
+    {
+      "id": "H1228943",
+      "first_line": "TÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "source": "elperuano-ds-030-2019-pcm",
+    "date": "2019-02-20",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  }
+}

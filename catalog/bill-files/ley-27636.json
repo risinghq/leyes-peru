@@ -1,0 +1,27 @@
+{
+  "bill": "00264/2001-CR",
+  "joined_bills": [
+    "00615/2001-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00264?opendocument=",
+  "steps": [
+    {
+      "date": "2001-12-18",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó por 56 votos a favor, 7 en contra y 12 abstenciones el texto sustitutorio de los Proyectos 264 y 615/2001-CR, que incorpora el capítulo de manipulación genética al Código Penal. La ficha del expediente también lista el Proyecto 203/2001-CR, pero el Diario de Debates solo identifica los Proyectos 264 y 615; queda sin conciliar si el 203 fue acumulado al texto votado.",
+      "source": "https://www2.congreso.gob.pe/Sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256B3B006D917A",
+      "without_list": "El acta nombra a los congresistas, pero solo a 11 de los 12 que se abstuvieron.",
+      "tally": {
+        "in_favor": 56,
+        "against": 7,
+        "abstain": 12
+      }
+    },
+    {
+      "date": "2002-01-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27636, que incorpora al Código Penal el capítulo V, referido a los delitos de manipulación genética.",
+      "source": "https://www2.congreso.gob.pe/sicr/cendocbib/con4_uibd.nsf/EA0B79E75E168F2505257C0100042B59/$FILE/Ley_27363.pdf#page=1"
+    }
+  ]
+}

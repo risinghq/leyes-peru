@@ -1,0 +1,24 @@
+{
+  "bill": "02760/1996-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/02760",
+  "steps": [
+    {
+      "date": "1997-06-11",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto sustitutorio por 77 votos a favor, ninguno en contra y 10 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/052C0F47B58E6AEE05257816005973CB/$FILE/SLO-1996-22B.pdf#page=47",
+      "tally": {
+        "in_favor": 77,
+        "against": 0,
+        "abstain": 10
+      }
+    },
+    {
+      "date": "1997-06-24",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26817",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/0a13c7a3f2acea4b052577740074cb17/$FILE/26817.pdf"
+    }
+  ]
+}

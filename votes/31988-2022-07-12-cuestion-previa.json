@@ -1,0 +1,27 @@
+{
+  "date": "2022-07-12",
+  "body": "Pleno del Congreso",
+  "stage": "preliminary-motion",
+  "text": "Cuestión previa sobre el dictamen que restablece la bicameralidad",
+  "result": "short-of-the-required-votes",
+  "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDA3NTQ=/pdf#page=2",
+  "tallies": [
+    {
+      "scope": "Totales impresos en el reporte digital",
+      "in_favor": 44,
+      "against": 59,
+      "abstain": 6,
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDA3NTQ=/pdf#page=2"
+    }
+  ],
+  "roll_call": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDA3NTQ=/pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 44,
+      "against": 59,
+      "abstain": 6
+    }
+  }
+}

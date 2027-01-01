@@ -1,0 +1,22 @@
+{
+  "title": "Reglamento de Inscripciones del Registro de Derechos Mineros",
+  "state": "verified",
+  "inventory_row": "120010",
+  "start": "2004-04-01",
+  "articles": 47,
+  "captures": [
+    {
+      "id": "H859402",
+      "first_line": "TÍTULO I",
+      "occurrence": 2
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-registro-derechos-mineros-res-052-2004-sunarp",
+    "date": "2026-05-20",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "is_edition": true
+}

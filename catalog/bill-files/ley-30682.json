@@ -1,0 +1,46 @@
+{
+  "bill": "00242/2016-JNE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00242",
+  "steps": [
+    {
+      "date": "2017-09-13",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 83 votos a favor, 4 en contra y 9 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0024220170913..pdf#page=2",
+      "tally": {
+        "in_favor": 83,
+        "against": 4,
+        "abstain": 9
+      }
+    },
+    {
+      "date": "2017-09-20",
+      "state": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en segunda votación por 80 votos a favor, ninguno en contra y 8 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/ASV0024220170920..pdf#page=2",
+      "tally": {
+        "in_favor": 80,
+        "against": 0,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2017-11-15",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó la insistencia por 70 votos a favor, 9 en contra y 20 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0024220171115..pdf#page=2",
+      "tally": {
+        "in_favor": 70,
+        "against": 9,
+        "abstain": 20
+      }
+    },
+    {
+      "date": "2017-11-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30682",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30682-LEY.pdf"
+    }
+  ]
+}

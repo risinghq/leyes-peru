@@ -1,0 +1,77 @@
+[
+  {
+    "line": "H969081:567",
+    "whole_line": true,
+    "begins": "* Identificador de la política de certificación bajo la cual fue emitido el certificado.\"",
+    "read_as": "* Identificador de la política de certificación bajo la cual fue emitido el certificado\n\nLa Entidad de Certificación podrá incluir indistintamente, a pedido del solicitante del certificado, la dirección oficial de correo electrónico del suscriptor, la dirección oficial de correo electrónico de la persona jurídica o el domicilio electrónico del solicitante. Asimismo, podrá incluir información adicional siempre y cuando la Entidad de Registro o Verificación compruebe de manera fehaciente la veracidad de ésta.\n\nEl período de vigencia de los certificados digitales comienza y finaliza en las fechas indicadas en él, salvo en los supuestos de cancelación conforme a lo establecido en el artículo 17 del presente Reglamento.\"",
+    "source": "https://diariooficial.elperuano.pe/normas/obtenerDocumento?idNorma=21",
+    "location": "Artículo 16: el Decreto Supremo 029-2021-PCM cierra el artículo con puntos suspensivos, así que los dos párrafos finales siguen vigentes"
+  },
+  {
+    "line": "H969081:794",
+    "whole_line": true,
+    "begins": "\" o) Cumplir lo dispuesto en las normas que regulan la protección de datos personales.",
+    "read_as": "\" o) Cumplir lo dispuesto en las normas que regulan la protección de datos personales.”(*)",
+    "source": "https://diariooficial.elperuano.pe/normas/obtenerDocumento?idNorma=21",
+    "location": "Artículo 26, inciso o)"
+  },
+  {
+    "line": "H969081:796",
+    "whole_line": true,
+    "begins": "Estas obligaciones podrán",
+    "read_as": "",
+    "source": "https://diariooficial.elperuano.pe/normas/obtenerDocumento?idNorma=21",
+    "location": "Artículo 26: el párrafo final repite el que sigue a la anotación, que no cambia"
+  },
+  {
+    "line": "H969081:1652",
+    "begins": "-Artículo 58.-",
+    "read_as": "Artículo 58.-",
+    "source": "https://diariooficial.elperuano.pe/normas/obtenerDocumento?idNorma=21",
+    "location": "Artículo 58. La captura antepone un guion."
+  },
+  {
+    "line": "H969081:2230",
+    "begins": "(*) Término modificado",
+    "read_as": "(*) Párrafo modificado",
+    "source": "https://diariooficial.elperuano.pe/normas/obtenerDocumento?idNorma=21",
+    "location": "Décima cuarta disposición: cada término es un párrafo del glosario"
+  },
+  {
+    "line": "H969081:2258",
+    "end": "H969081:2267",
+    "whole_line": true,
+    "begins": "Código de verificación o resumen (hash).- Es la secuencia de bits de longitud fija obtenida como resultado de procesar un documento electrónico con un algoritmo, de tal manera que:",
+    "read_as": "Código de verificación o resumen (hash).- Es la secuencia de bits de longitud fija obtenida como resultado de procesar un documento electrónico con un algoritmo, de tal manera que: (1) El documento electrónico produzca siempre el mismo código de verificación (resumen) cada vez que se le aplique dicho algoritmo. (2) Sea improbable a través de medios técnicos, que el documento electrónico pueda ser derivado o reconstruido a partir del código de verificación (resumen) producido por el algoritmo. (3) Sea improbable por medios técnicos, se pueda encontrar dos documentos electrónicos que produzcan el mismo código de verificación (resumen) al usar el mismo algoritmo.",
+    "source": "https://diariooficial.elperuano.pe/normas/obtenerDocumento?idNorma=21",
+    "location": "Décima cuarta disposición: los números entre paréntesis son parte de la definición, no llamadas a notas"
+  },
+  {
+    "line": "H969081:444",
+    "says": "suscriptor",
+    "read_as": "suscriptor,",
+    "source": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=21",
+    "location": "Artículo 16. Errata de la captura."
+  },
+  {
+    "line": "H969081:446",
+    "says": "suscriptor",
+    "read_as": "suscriptor,",
+    "source": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=21",
+    "location": "Artículo 16. Errata de la captura."
+  },
+  {
+    "line": "H969081:1278",
+    "says": "laLey",
+    "read_as": "la Ley",
+    "source": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=21",
+    "location": "Artículo 45. Errata de la captura."
+  },
+  {
+    "line": "H969081:2011",
+    "says": "elDecreto",
+    "read_as": "el Decreto",
+    "source": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=21",
+    "location": "Artículo 75. Errata de la captura."
+  }
+]

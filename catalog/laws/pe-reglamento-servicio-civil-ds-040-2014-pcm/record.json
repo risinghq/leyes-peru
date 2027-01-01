@@ -1,0 +1,70 @@
+{
+  "title": "Reglamento General de la Ley del Servicio Civil",
+  "state": "verified",
+  "inventory_row": "78",
+  "start": "2014-06-14",
+  "articles": 270,
+  "own_starts": [
+    {
+      "start": "2014-09-14",
+      "units": [
+        "90",
+        "91",
+        "92",
+        "93",
+        "94",
+        "95",
+        "96",
+        "97",
+        "98",
+        "99",
+        "100",
+        "101",
+        "102",
+        "103",
+        "104",
+        "105",
+        "106",
+        "107",
+        "108",
+        "109",
+        "110",
+        "111",
+        "112",
+        "113",
+        "114",
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125",
+        "126",
+        "127"
+      ],
+      "clause": "a los tres (3) meses de publicado el presente reglamento",
+      "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1103689"
+    }
+  ],
+  "captures": [
+    {
+      "id": "H1103689",
+      "first_line": "TÍTULO PRELIMINAR: DISPOSICIONES GENERALES",
+      "occurrence": 2
+    }
+  ],
+  "notice": "SPIJ publica los anexos 1, 2 y 3 de este reglamento como archivos PDF. Este texto no los contiene.",
+  "comparison": {
+    "compilation": "pe-reglamento-servicio-civil-ds-040-2014-pcm",
+    "date": "2026-06-06",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR:$)",
+      "^ANEXO 1\\. ÁMBITO DE ACCIÓN[\\s\\S]*\\Z"
+    ]
+  }
+}

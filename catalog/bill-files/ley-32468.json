@@ -1,0 +1,66 @@
+{
+  "bill": "09149/2024-CR",
+  "joined_bills": [
+    "09110/2024-CR",
+    "09129/2024-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-10-17",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32468 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA FORTALECER LA LUCHA CONTRA LOS DELITOS DE SICARIATO Y DE CONSPIRACIÓN Y OFRECIMIENTO PARA EL DELITO DE SICARIATO"
+    },
+    {
+      "date": "2025-09-25",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 43 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA FORTALECER LA LUCHA CONTRA LOS DELITOS DE SICARIATO Y DE CONSPIRACIÓN Y OFRECIMIENTO PARA EL DELITO DE SICARIATO"
+    },
+    {
+      "date": "2025-09-10",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 85 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzUxMzE3/pdf",
+      "tally": {
+        "in_favor": 85,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2025-09-10",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 95 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzI0NTIz/pdf",
+      "tally": {
+        "in_favor": 95,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2025-09-08",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 8 DE SETIEMBRE DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-08-19",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 19 DE AGOSTO DE 2025, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2025-05-20",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA FORTALECER LA LUCHA CONTRA LOS DELITOS DE SICARIATO Y DE CONSPIRACIÓN Y OFRECIMIENTO PARA EL DELITO DE SICARIATO (EN RELATORÍA 20/05/2025)"
+    },
+    {
+      "date": "2024-10-10",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2024-10-09",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO N° 635, CÓDIGO PENAL, ASÍ COMO LA MODIFICACIÓN DEL ARTÍCULO 46 DEL CÓDIGO DE EJECUCIÓN PENAL, MODIFICADO ARTÍCULO 2 DEL DECRETO LEGISLATIVO N° 1576, A FIN DE FORTALECER LAS ACCIONES DE LUCHA CONTRA LA INSEGURIDAD CIUDADANA."
+    }
+  ]
+}

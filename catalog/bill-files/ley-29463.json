@@ -1,0 +1,37 @@
+{
+  "bill": "01474/2006-CR",
+  "joined_bills": [
+    "02167/2007-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/01474",
+  "steps": [
+    {
+      "date": "2009-11-19",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 51 votos a favor, 0 en contra y 1 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/73c9f229d64069b40525767a00582af2/$FILE/AV01474191109.pdf#page=2",
+      "tally": {
+        "in_favor": 51,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2009-11-19",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 52 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/0fe737c0bf24446e0525767a00584798/$FILE/AVSV01474191109.pdf#page=2",
+      "tally": {
+        "in_favor": 52,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2009-11-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29463",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/b74d566e8b5426920525767e00613ac2/$FILE/L29463.pdf"
+    }
+  ]
+}

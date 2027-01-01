@@ -1,0 +1,33 @@
+{
+  "title": "Texto Único Ordenado de la Ley Orgánica del Poder Judicial",
+  "state": "verified",
+  "inventory_row": "71",
+  "start": "1993-07-21",
+  "articles": 304,
+  "titles_with_stop": {
+    "except": [
+      "H759647:2763",
+      "H759647:3479"
+    ]
+  },
+  "titles_on_their_line": {
+    "only": [
+      "H759647:3481"
+    ]
+  },
+  "captures": [
+    {
+      "id": "H759647",
+      "first_line": "SECCION PRIMERA",
+      "occurrence": 1,
+      "end_line": "CUADRO DE MODIFICACIONES DEL TEXTO UNICO ORDENADO DE LA LEY ORGANICA DEL PODER JUDICIAL"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-organica-poder-judicial-tuo-ds-017-93-jus",
+    "date": "2022-10-27",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^SECCIÓN PRIMERA$)"
+    ]
+  }
+}

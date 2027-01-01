@@ -1,0 +1,74 @@
+[
+  {
+    "unit": "8",
+    "begins": "El IPSS, las Entidades Prestadoras",
+    "kind": "variant",
+    "detail": "La edición inserta una nota del SPIJ dentro del párrafo."
+  },
+  {
+    "unit": "transitorias-tercera",
+    "begins": "Entiéndase prorrogado el plazo",
+    "kind": "variant",
+    "detail": "La edición inserta una nota del SPIJ dentro del párrafo."
+  },
+  {
+    "unit": "finales-cuarta",
+    "begins": "920 SERVICIOS DE SANEAMIENTO",
+    "kind": "extraction",
+    "detail": "El PDF mezcla las columnas del anexo 5."
+  },
+  {
+    "unit": "finales-cuarta",
+    "begins": "7493 1 9200 01",
+    "kind": "extraction",
+    "detail": "El PDF mezcla las columnas del anexo 5."
+  },
+  {
+    "unit": "finales-cuarta",
+    "begins": "933 SERVICIOS MEDICOS",
+    "kind": "extraction",
+    "detail": "El PDF mezcla las columnas del anexo 5."
+  },
+  {
+    "unit": "finales-cuarta",
+    "begins": "OTROS SERVICIOS DE SANIDAD",
+    "kind": "extraction",
+    "detail": "El PDF mezcla las columnas del anexo 5."
+  },
+  {
+    "unit": "finales-cuarta",
+    "begins": "8512 0 9331 03",
+    "kind": "extraction",
+    "detail": "El PDF mezcla las columnas del anexo 5."
+  },
+  {
+    "unit": "finales-cuarta",
+    "begins": "Nota : La lista original",
+    "kind": "extraction",
+    "detail": "El PDF mezcla las columnas del anexo 5."
+  },
+  {
+    "unit": "reference",
+    "begins": "18 1 7 de no existir",
+    "kind": "extraction",
+    "detail": "El artículo 18.1.7 está en el texto; la edición lo parte con sus notas."
+  },
+  {
+    "unit": "reference",
+    "begins": "que no hubieren impugnado",
+    "kind": "extraction",
+    "detail": "El artículo 25.6.5 está en el texto; el PDF separa «LA ASEGURADORA» de su párrafo."
+  },
+  {
+    "unit": "reference",
+    "begins": "procedera al pago de la pension",
+    "kind": "extraction",
+    "detail": "El artículo 25.6.5 está en el texto; el PDF separa «LA ASEGURADORA» de su párrafo."
+  },
+  {
+    "unit": "reference",
+    "begins": "publicidad web para negocios",
+    "kind": "not-of-the-law",
+    "detail": "Pie comercial de la edición."
+  }
+]

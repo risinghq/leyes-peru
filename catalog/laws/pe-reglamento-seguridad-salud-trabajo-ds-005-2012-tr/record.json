@@ -1,0 +1,23 @@
+{
+  "title": "Reglamento de la Ley 29783, Ley de Seguridad y Salud en el Trabajo",
+  "state": "verified",
+  "inventory_row": "38",
+  "start": "2012-04-26",
+  "articles": 123,
+  "captures": [
+    {
+      "id": "H1053881",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "Enlace Web: Formularios"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-seguridad-salud-trabajo-ds-005-2012-tr",
+    "date": "2022-05-29",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "notice": "Faltan los formularios de notificación de accidentes, incidentes y enfermedades, con sus tablas."
+}

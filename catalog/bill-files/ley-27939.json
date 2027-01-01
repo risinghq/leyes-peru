@@ -1,0 +1,23 @@
+{
+  "bill": "04400/2002-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256CB800508124",
+  "steps": [
+    {
+      "date": "2003-01-27",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó por unanimidad, con 17 votos a favor, el texto sustitutorio del Proyecto 4400/2002-CR, del Poder Ejecutivo, que establece el procedimiento en casos de faltas y modifica los artículos 440, 441 y 444 del Código Penal.",
+      "source": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256CB800508124",
+      "without_list": "El acta de la Comisión Permanente solo da el total.",
+      "tally": {
+        "in_favor": 17
+      }
+    },
+    {
+      "date": "2003-02-12",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27939, que establece el procedimiento en casos de faltas y modifica los artículos 440, 441 y 444 del Código Penal.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27939.pdf#page=1"
+    }
+  ]
+}

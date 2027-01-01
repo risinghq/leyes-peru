@@ -1,0 +1,24 @@
+{
+  "bill": "14683/2005-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/14683",
+  "steps": [
+    {
+      "date": "2006-05-18",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 49 votos a favor, 2 en contra y 17 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/e646694b7148257b052577ed0054059a/$FILE/AV14683180506.pdf#page=2",
+      "tally": {
+        "in_favor": 49,
+        "against": 2,
+        "abstain": 17
+      }
+    },
+    {
+      "date": "2006-06-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28756",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/d81959ee9c5754c105257a39006f1c48/$FILE/28756.pdf"
+    }
+  ]
+}

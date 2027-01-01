@@ -1,0 +1,14 @@
+[
+  {
+    "unit": "transitorias-y-finales-tercera",
+    "begins": "Las prohibiciones contenidas",
+    "kind": "variant",
+    "detail": "El diario oficial dice «Decreto Ley 26126», sin «Nº»."
+  },
+  {
+    "unit": "18",
+    "begins": "Para la solución de conflictos",
+    "kind": "extraction",
+    "detail": "El número de página cae dentro del párrafo."
+  }
+]

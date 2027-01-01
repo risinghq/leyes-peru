@@ -1,0 +1,27 @@
+{
+  "bill": "05151/2002-CR",
+  "joined_bills": [
+    "05271/2002-CR",
+    "07466/2002-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/05151",
+  "steps": [
+    {
+      "date": "2003-11-20",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el proyecto por 67 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/5c9412105214db6e052574d40061085b/$FILE/AV05151201103.pdf#page=2",
+      "tally": {
+        "in_favor": 67,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2003-12-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28125",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/a8103040b1109c24052574ad0059ccba/$FILE/L%2028125.pdf"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "date": "2015-03-05",
+  "body": "Pleno del Congreso",
+  "session": "SLO-2014-2",
+  "stage": "second-vote",
+  "text": "Ley de reforma de los artículos 191, 194 y 203 de la Constitución Política del Perú sobre denominación y no relección inmediata de autoridades de los gobiernos regionales y de los alcaldes",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2015/sesi%C3%B3n_2_-_slo_2014_(5-3-2015).pdf#page=55",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 91,
+      "against": 5,
+      "abstain": 9,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2015/sesi%C3%B3n_2_-_slo_2014_(5-3-2015).pdf#page=55"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/32015d0196d41e6405257e6f0078a021/$FILE/AV0029220150305.pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 91,
+      "against": 5,
+      "abstain": 9
+    }
+  },
+  "statements": {
+    "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2015/sesi%C3%B3n_2_-_slo_2014_(5-3-2015).pdf#page=55",
+    "locator": "Anuncio del resultado",
+    "in_favor": [
+      "Wong"
+    ],
+    "against": [
+      "Eguren",
+      "Abugattás",
+      "Uribe",
+      "Martín Belaunde"
+    ],
+    "abstain": [
+      "Coari"
+    ],
+    "note": "El Diario suma además el voto a favor de la Presidenta y da un total de 93 a favor, 9 en contra y 10 abstenciones."
+  }
+}

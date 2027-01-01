@@ -1,0 +1,23 @@
+{
+  "title": "Ley General del Ambiente",
+  "state": "verified",
+  "inventory_row": "74",
+  "start": "2005-10-16",
+  "articles": 154,
+  "captures": [
+    {
+      "id": "H901891",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-general-ambiente-ley-28611",
+    "date": "2013-04-27",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^POR TANTO:?$[\\s\\S]*\\Z"
+    ]
+  }
+}

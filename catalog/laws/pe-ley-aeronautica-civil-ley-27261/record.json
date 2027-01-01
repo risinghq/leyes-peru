@@ -1,0 +1,25 @@
+{
+  "title": "Ley de Aeronáutica Civil del Perú",
+  "state": "verified",
+  "inventory_row": "70007",
+  "start": "2000-05-11",
+  "notice": "La quinta disposición complementaria, sobre el material para uso aeronáutico, rige desde la vigencia de su reglamento.",
+  "articles": 167,
+  "captures": [
+    {
+      "id": "H790663",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-aeronautica-civil-ley-27261",
+    "date": "2026-03-06",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

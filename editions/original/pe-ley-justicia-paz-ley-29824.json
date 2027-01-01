@@ -1,0 +1,14 @@
+{
+  "title": "Ley de Justicia de Paz",
+  "instrument": "Ley N.° 29824",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120014",
+    "format": "application/pdf",
+    "cover_date": "2018-10-25",
+    "text_cutoff_date": "2018-10-25",
+    "pdf_sha256": "5a877d18d255eaf1688e82ac6f6c766902047d506c84365a2d015cb9e80a9908"
+  },
+  "sha256": "67c45d614c0b10494ae43318cb8bca8974376fa24fd8c8f1c245c21551c9bbad",
+  "text_method": "Poppler column crops in page order using tools/extract_compilation.py --paginas 3 14. Retains amendment notes."
+}

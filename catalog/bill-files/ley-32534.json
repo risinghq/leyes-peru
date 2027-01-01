@@ -1,0 +1,68 @@
+{
+  "bill": "11339/2024-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2025-12-24",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32534 - LEY QUE MODIFICA LA LEY 32190, LEY QUE CREA EL REGISTRO ÚNICO CONSOLIDADO DE PERSONAS AFECTADAS POR DERRAMES O FUGAS DE HIDROCARBUROS, PARA ESTABLECER EL ÁMBITO DE APLICACIÓN DEL REGISTRO"
+    },
+    {
+      "date": "2025-12-16",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 123 - LEY QUE MODIFICA LA LEY 32190, LEY QUE CREA EL REGISTRO ÚNICO CONSOLIDADO DE PERSONAS AFECTADAS POR DERRAMES O FUGAS DE HIDROCARBUROS, PARA ESTABLECER EL ÁMBITO DE APLICACIÓN DEL REGISTRO"
+    },
+    {
+      "date": "2025-12-04",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA) · 79 votos a favor, 3 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzYwMjIy/pdf",
+      "tally": {
+        "in_favor": 79,
+        "against": 3,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2025-11-20",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 56 votos a favor, 5 en contra y 10 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzUyNDAy/pdf",
+      "tally": {
+        "in_favor": 56,
+        "against": 5,
+        "abstain": 10
+      }
+    },
+    {
+      "date": "2025-11-20",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO - LEY QUE MODIFICA LA LEY 32190, LEY QUE CREA EL REGISTRO ÚNICO CONSOLIDADO DE PERSONAS AFECTADAS POR DERRAMES O FUGAS DE HIDROCARBUROS, PARA ESTABLECER EL ÁMBITO DE APLICACIÓN DEL REGISTRO"
+    },
+    {
+      "date": "2025-11-17",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 17 DE NOVIEMBRE DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-11-07",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 7 DE NOVIEMBRE DE 2025, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2025-10-07",
+      "state": "CON DICTAMEN",
+      "detail": "Energía y Minas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 32190, LEY QUE CREA EL REGISTRO ÚNICO CONSOLIDADO DE PERSONAS AFECTADAS POR DERRAMES O FUGAS DE HIDROCARBUROS, RESPECTO AL ÁMBITO DE APLICACIÓN DEL REGISTRO (DERIVADO A RELATORÍA 07/10/2025)"
+    },
+    {
+      "date": "2025-05-28",
+      "state": "EN COMISIÓN",
+      "detail": "Energía y Minas"
+    },
+    {
+      "date": "2025-05-27",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY N° 32190, LEY QUE CREA EL REGISTRO ÚNICO CONSOLIDADO DE PERSONAS AFECTADAS POR DERRAMES O FUGAS DE HIDROCARBUROS RESPECTO AL AMBITO DE APLICACIÓN DEL REGISTRO."
+    }
+  ]
+}

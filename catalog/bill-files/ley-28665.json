@@ -1,0 +1,37 @@
+{
+  "bill": "00163/2001-CR",
+  "joined_bills": [
+    "01107/2001-PE",
+    "01203/2001-CR",
+    "04799/2002-CR",
+    "11035/2004-CR",
+    "13482/2005-CR",
+    "13623/2005-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00163",
+  "steps": [
+    {
+      "date": "2005-12-15",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 62 votos a favor, 8 en contra y 12 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/e3e166fa62acdeee05257a370001a0c9/$FILE/AV00163151205..pdf#page=2",
+      "tally": {
+        "in_favor": 62,
+        "against": 8,
+        "abstain": 12
+      }
+    },
+    {
+      "date": "2005-12-15",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración.",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/7BC9B9AF6E6CF5E605256D24007A844F"
+    },
+    {
+      "date": "2006-01-07",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28665",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/f96b6457defb231405257af4007633fa/$FILE/28665.pdf"
+    }
+  ]
+}

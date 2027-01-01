@@ -1,0 +1,112 @@
+{
+  "bill": "04301/2022-CR",
+  "joined_bills": [
+    "01760/2021-CR",
+    "03971/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2023-10-26",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31909 - LEY QUE CONDONA Y REDUCE LAS MULTAS DERIVADAS DE LAS ELECCIONES LLEVADAS A CABO DURANTE LA EMERGENCIA SANITARIA POR LA PANDEMIA DE LA COVID-19 Y DICTA DISPOSICIONES SOBRE LA ELIMINACIÓN DE LA CONSTANCIA DE SUFRAGIO"
+    },
+    {
+      "date": "2023-10-25",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31909"
+    },
+    {
+      "date": "2023-10-25",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE CONDONA Y REDUCE LAS MULTAS DERIVADAS DE LAS ELECCIONES LLEVADAS A CABO DURANTE LA EMERGENCIA SANITARIA POR LA PANDEMIA DE LA COVID-19 Y DICTA DISPOSICIONES SOBRE LA ELIMINACIÓN DE LA CONSTANCIA DE SUFRAGIO (ALLANAMIENTO)"
+    },
+    {
+      "date": "2023-10-18",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN – AUTÓGRAFA OBSERVADA (ALLANAMIENTO) · 95 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc1ODkx/pdf",
+      "tally": {
+        "in_favor": 95,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-10-17",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 17 DE OCTUBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-10-10",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 10 DE OCTUBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-09-20",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · POR UNANIMIDAD - ALLANAMIENTO - LEY QUE CONDONA Y REDUCE LAS MULTAS DERIVADAS DE LAS ELECCIONES LLEVADAS A CABO DURANTE LA EMERGENCIA SANITARIA POR LA PANDEMIA DE LA COVID-19 Y DICTA DISPOSICIONES SOBRE LA ELIMINACIÓN DE LA CONSTANCIA DE SUFRAGIO"
+    },
+    {
+      "date": "2023-07-31",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento"
+    },
+    {
+      "date": "2023-07-31",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTE DE LA REPÚBLICA"
+    },
+    {
+      "date": "2023-07-07",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 319 - LEY QUE CONDONA Y REDUCE LAS MULTAS DERIVADAS DE LAS ELECCIONES LLEVADAS A CABO DURANTE LA EMERGENCIA SANITARIA POR LA PANDEMIA DE LA COVID-19 Y DICTA DISPOSICIONES SOBRE LA ELIMINACIÓN DE LA CONSTANCIA DE SUFRAGIO"
+    },
+    {
+      "date": "2023-06-20",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 112 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI1OTk1/pdf",
+      "tally": {
+        "in_favor": 112,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-06-20",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 111 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI1OTk4/pdf",
+      "tally": {
+        "in_favor": 111,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-06-20",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE CONDONA Y REDUCE LAS MULTAS DERIVADAS DE LAS ELECCIONES LLEVADAS A CABO DURANTE LA EMERGENCIA SANITARIA POR LA PANDEMIA DE LA COVID-19 Y DICTA DISPOSICIONES SOBRE LA ELIMINACIÓN DE LA CONSTANCIA DE SUFRAGIO"
+    },
+    {
+      "date": "2023-05-24",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 23 DE MAYO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-04-21",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE CONDONA Y REDUCE LAS MULTAS DERIVADAS DE LAS ELECCIONES LLEVADAS A CABO DURANTE LA EMERGENCIA SANITARIA POR LA PANDEMIA DE LA COVID-19 Y DICTA DISPOSICIONES SOBRE LA ELIMINACIÓN DE LA CONSTANCIA DE SUFRAGIO (EN RELATORÍA 24/04/2023)"
+    },
+    {
+      "date": "2023-02-22",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento"
+    },
+    {
+      "date": "2023-02-20",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE CONDONA LAS MULTAS POR OMISIÓN AL SUFRAGIO EN LAS ELECCIONES GENERALES-2021, REGIONALES Y MUNICIPALES-2022"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "unit": "12",
+    "begins": "a.1) Tienen derecho al subsidio por incapacid",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "18",
+    "begins": "El IPSS o la Entidad Prestadora de Salud que o",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "reference",
+    "begins": "b 1 tienen derecho a subsidios por maternidad",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unit": "reference",
+    "begins": "comuniquese al señor presidente de la republi",
+    "kind": "not-of-the-law",
+    "detail": "Encabezado, fórmula, firma o texto de otra norma de la misma página."
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "unit": "12",
+    "begins": "EJERCICIOS GRAVABLES",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "12",
+    "begins": "2026 - 2035",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "12",
+    "begins": "2036 en adelante",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "reference",
+    "begins": "24 1 la cofide puede encargarse",
+    "kind": "other-version",
+    "detail": "Es la redacción publicada, que la fe de erratas corrigió.",
+    "sources": [
+      "https://busquedas.elperuano.pe/api/archivo/file/BPqq5qmo4KQ8qdJ4gwQ8Cv/*/NL20250918.pdf"
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "bill": "01063/2000-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso/119695914F5269E905256CE1006D592E",
+  "steps": [
+    {
+      "date": "2000-12-28",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 62 votos a favor, ninguno en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/052564B400212FE1052569C40081084A/$FILE/SLO-2000-13C.pdf#page=41",
+      "tally": {
+        "in_favor": 62,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2000-12-30",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27391",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27391.pdf"
+    }
+  ]
+}

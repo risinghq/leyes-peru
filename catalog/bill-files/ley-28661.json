@@ -1,0 +1,32 @@
+{
+  "bill": "13926/2005-JNE",
+  "joined_bills": [
+    "13998/2005-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/13926",
+  "steps": [
+    {
+      "date": "2005-11-10",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 82 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/923c349d1313eb880525746500503bff/$FILE/AV13926101105.pdf#page=2",
+      "tally": {
+        "in_favor": 82,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2005-12-01",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración.",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/654C37041A07B7D9052570A10000A786"
+    },
+    {
+      "date": "2005-12-29",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28661",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/7522045ff888d5460525746500508100/$FILE/28661.pdf"
+    }
+  ]
+}

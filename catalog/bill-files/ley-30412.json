@@ -1,0 +1,35 @@
+{
+  "bill": "03915/2014-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/03915",
+  "steps": [
+    {
+      "date": "2015-12-10",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 68 votos a favor, ninguno en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/b82f485780ecfaa50525804200531f84/$FILE/AV0391520151210.PDF#page=2",
+      "tally": {
+        "in_favor": 68,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2015-12-10",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 69 votos a favor, ninguno en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/4681cfd60a50b87b052580420053457a/$FILE/ESV0391520151210.PDF#page=2",
+      "tally": {
+        "in_favor": 69,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2016-01-14",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30412",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30412-LEY.pdf"
+    }
+  ]
+}

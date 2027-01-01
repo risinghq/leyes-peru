@@ -1,0 +1,36 @@
+{
+  "bill": "09215/2003-CR",
+  "joined_bills": [
+    "13016/2004-CR",
+    "13526/2005-CR",
+    "13550/2005-CR",
+    "13566/2005-CR",
+    "13584/2005-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/09215",
+  "steps": [
+    {
+      "date": "2005-09-29",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 63 votos a favor, 23 en contra y 12 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/62ccd6ff9578b07a05257460004daef6/$FILE/AV09215290905.pdf#page=2",
+      "tally": {
+        "in_favor": 63,
+        "against": 23,
+        "abstain": 12
+      }
+    },
+    {
+      "date": "2005-10-06",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración.",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/923EE348B172EC9105256DF00071BE91"
+    },
+    {
+      "date": "2005-10-29",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28617",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/106b2d65c9ef840605257460004e459d/$FILE/28617.pdf"
+    }
+  ]
+}

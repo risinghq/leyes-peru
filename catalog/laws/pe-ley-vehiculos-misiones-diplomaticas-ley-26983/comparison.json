@@ -1,0 +1,80 @@
+[
+  {
+    "unit": "1",
+    "begins": "Las Misiones Diplomáticas, Oficinas Consulares, Representaciones y Oficinas de los Organis",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «de»."
+  },
+  {
+    "unit": "2",
+    "begins": "Los funcionarios extranjeros de las Misiones Diplomáticas, Oficinas Consulares, Representa",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «Finanzas»."
+  },
+  {
+    "unit": "6",
+    "begins": "En caso que el funcionario transfiera la propiedad de su vehículo a otro titular de privil",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «el»."
+  },
+  {
+    "unit": "10",
+    "begins": "Los vehículos internados en el país, con franquicia aduanera diplomática, sólo podrán ser",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «deberán»."
+  },
+  {
+    "unit": "13",
+    "begins": "El Ministerio de Relaciones Exteriores velará por la aplicación del régimen que establece",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «o»."
+  },
+  {
+    "unit": "transitoria-unica",
+    "begins": "El Ministerio de Relaciones Exteriores gestionará la terminación de los regímenes bilatera",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «correspondiente»."
+  },
+  {
+    "unit": "finales-segunda",
+    "begins": "De conformidad con lo dispuesto en el Artículo 8 del Decreto Legislativo Nº 821 -Ley del I",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «I»."
+  },
+  {
+    "unit": "finales-cuarta",
+    "begins": "La presente ley entrará en vigencia al día siguiente de su publicación en el Diario Oficia",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «vigencia», «ley»."
+  },
+  {
+    "unit": "reference",
+    "begins": "articulo 9 destruccion o perdida de vehiculos con franquicia aduanera diplomatica",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «9»."
+  },
+  {
+    "unit": "reference",
+    "begins": "segunda exoneracion del impuesto general a las venta",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «ventas»."
+  },
+  {
+    "unit": "reference",
+    "begins": "tercera derogacion expresa del decreto legislativo w 551",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «N°»."
+  },
+  {
+    "unit": "reference",
+    "begins": "cuarta vi encia la presente k ey entrara en",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «vigencia», «ley»."
+  },
+  {
+    "unit": "reference",
+    "begins": "ley n 26983 el presidente de la republica por cuanto el congreso de la republica ha dado l",
+    "kind": "not-of-the-law",
+    "detail": "Fórmula de promulgación y título de la ley."
+  }
+]

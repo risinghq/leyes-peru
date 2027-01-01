@@ -1,0 +1,80 @@
+[
+  {
+    "unit": "40",
+    "begins": "48.1.6 Recabar",
+    "kind": "publication-erratum",
+    "detail": "El diario oficial numera 48.1.6 donde corresponde 40.1.6. La fe de erratas no lo corrige; la referencia sí.",
+    "sources": [
+      "https://busquedas.elperuano.pe/dispositivo/SE/2511263-1"
+    ]
+  },
+  {
+    "unit": "116",
+    "begins": "116.1 En caso",
+    "kind": "reference-erratum",
+    "detail": "La referencia numera 116.1.1. El corpus sigue la fe de erratas.",
+    "sources": [
+      "https://busquedas.elperuano.pe/dispositivo/EX/2515226-1"
+    ]
+  },
+  {
+    "unit": "116",
+    "begins": "116.2 Pueden",
+    "kind": "reference-erratum",
+    "detail": "La referencia numera 116.2.2. El corpus sigue la fe de erratas.",
+    "sources": [
+      "https://busquedas.elperuano.pe/dispositivo/EX/2515226-1"
+    ]
+  },
+  {
+    "unit": "117",
+    "begins": "117.4 También",
+    "kind": "reference-erratum",
+    "detail": "La referencia numera 117.4.3. El corpus sigue la fe de erratas.",
+    "sources": [
+      "https://busquedas.elperuano.pe/dispositivo/EX/2515226-1"
+    ]
+  },
+  {
+    "unit": "143",
+    "begins": "143.1 El incumplimiento",
+    "kind": "reference-erratum",
+    "detail": "La referencia numera 143.1.4. El corpus sigue la fe de erratas.",
+    "sources": [
+      "https://busquedas.elperuano.pe/dispositivo/EX/2515226-1"
+    ]
+  },
+  {
+    "unit": "143",
+    "begins": "143.2 También",
+    "kind": "reference-erratum",
+    "detail": "La referencia numera 143.2.5. El corpus sigue la fe de erratas.",
+    "sources": [
+      "https://busquedas.elperuano.pe/dispositivo/EX/2515226-1"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "1 fe de erratas",
+    "kind": "not-of-the-law",
+    "detail": "Nota al pie de la edición."
+  },
+  {
+    "unit": "reference",
+    "begins": "3 fe de erratas",
+    "kind": "not-of-the-law",
+    "detail": "Nota al pie de la edición."
+  },
+  {
+    "unit": "reference",
+    "begins": "4 fe de erratas",
+    "kind": "not-of-the-law",
+    "detail": "Nota al pie de la edición."
+  },
+  {
+    "unit": "reference",
+    "begins": "6 nota spij",
+    "kind": "not-of-the-law",
+    "detail": "Nota al pie de la edición."
+  }
+]

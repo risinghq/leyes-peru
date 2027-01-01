@@ -7,7 +7,7 @@ from laws import calendar, comparison, compilation, grammar, publications, resid
 from laws.law_texts import unit_of
 
 REVIEW_STATES = (units.TO_REVIEW, units.UNDATED, units.AWAITING_REGULATION, units.NO_EFFECT)
-REVIEW_FIELDS = {"unidad": "unit", "estado": "state", "linea": "line", "motivo": "reason", "anotacion": "annotation"}
+REVIEW_FIELDS = ("unit", "state", "line", "reason", "annotation")
 
 
 def review_count(key):
@@ -18,21 +18,21 @@ def review_count(key):
 def queue(key):
     rows = ["\t".join(REVIEW_FIELDS)]
     for issue in compilation.reading(key).issues:
-        fields = (getattr(issue, field) for field in REVIEW_FIELDS.values())
+        fields = (getattr(issue, field) for field in REVIEW_FIELDS)
         rows.append("\t".join(" ".join(field.split()) for field in fields))
     return "\n".join(rows) + "\n"
 
 
 def derived(key):
-    files = {f"revision/{key}.tsv": queue(key)}
+    files = {f"review/{key}.tsv": queue(key)}
     if comparison.has_reference(key):
-        files[f"revision/{key}-contraste.tsv"] = comparison.table(key)
+        files[f"review/{key}-comparison.tsv"] = comparison.table(key)
     return files
 
 
 def lacks_text(unit):
     """An article that another law adds can have no text yet. The rest always have it."""
-    return unit.kind in ("articulo", "disposicion") and not unit.paragraphs and not unit.pending_addition
+    return unit.kind in ("article", "disposition") and not unit.paragraphs and not unit.pending_addition
 
 
 def born_with(unit, key):
@@ -42,8 +42,8 @@ def born_with(unit, key):
 def check_numbering(key, articles):
     """The law has the articles from 1 to its count, except the omitted ones. A higher one is of the law that it quotes."""
     record = compilation.instrument(key)
-    numbers = [str(number) for number in range(1, record["articulos"] + 1)]
-    omitted = set(compilation.expand(record.get("articulos_omitidos", ())))
+    numbers = [str(number) for number in range(1, record["articles"] + 1)]
+    omitted = set(compilation.expand(record.get("omitted_articles", ())))
     read = {unit.id for unit in articles}
 
     if missing := [number for number in numbers if number not in read | omitted]:
@@ -73,7 +73,7 @@ def next_ordinal(number, omitted):
 
 def check_dispositions(key, dispositions):
     """In each section the ordinals rise one by one. A jump hides a disposition, or shows one of the law that this one quotes."""
-    omitted = compilation.instrument(key).get("disposiciones_omitidas", {})
+    omitted = compilation.instrument(key).get("omitted_dispositions", {})
     last_numbers = {}
 
     for unit in filter(disposition_number, dispositions):
@@ -95,16 +95,16 @@ def check_acts_without_publication(key):
 
 def check_law(key):
     record = compilation.instrument(key)
-    articles = [unit for unit in compilation.reading(key).units if unit.kind == "articulo"]
+    articles = [unit for unit in compilation.reading(key).units if unit.kind == "article"]
     check_numbering(key, articles)
-    check_dispositions(key, [unit for unit in compilation.reading(key).units if unit.kind == "disposicion"])
+    check_dispositions(key, [unit for unit in compilation.reading(key).units if unit.kind == "disposition"])
     if empty := [unit.id for unit in compilation.reading(key).units if lacks_text(unit)]:
         raise ValueError(f"units of {key} with a title and no text, because a paragraph has no final stop: {empty[:5]}")
-    if record["estado"] == "verificado" and compilation.reading(key).to_review:
+    if record["state"] == "verified" and compilation.reading(key).to_review:
         raise ValueError(f"{key} is marked as verified and keeps unresolved annotations")
-    if record["estado"] == "verificado" and not comparison.has_reference(key):
+    if record["state"] == "verified" and not comparison.has_reference(key):
         raise ValueError(f"{key} is marked as verified and has no reference text")
-    if record["estado"] == "verificado" and comparison.undecided(key):
+    if record["state"] == "verified" and comparison.undecided(key):
         raise ValueError(f"{key} is marked as verified and keeps undecided differences")
     check_acts_without_publication(key)
     calendar.check(key, {unit.id for unit in articles})

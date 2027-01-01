@@ -1,0 +1,49 @@
+{
+  "bill": "03295/2001-CR",
+  "joined_bills": [
+    "03355/2001-CR",
+    "03847/2002-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/03295",
+  "steps": [
+    {
+      "date": "2002-10-23",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el texto en primera votación por 84 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/ebf9710dd5ebc1a8052574da0057513b/$FILE/AV03295231002.pdf#page=2",
+      "tally": {
+        "in_favor": 84,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2002-11-19",
+      "state": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en segunda votación por 77 votos a favor, ninguno en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/7b3fa95f1ea7f5a5052574da0056f5b6/$FILE/AV03295191102.pdf#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2003-12-04",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el texto por 71 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/8169f8c7472849b0052574da0056283c/$FILE/AV03295041203.pdf#page=2",
+      "tally": {
+        "in_favor": 71,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2004-01-06",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28151",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/b2d54cde0b987fd6052574a200510e77/$FILE/L%2028151.pdf"
+    }
+  ]
+}

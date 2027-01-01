@@ -1,0 +1,38 @@
+[
+  {
+    "unit": "1",
+    "begins": "Los pensionistas de jubilación, invalidez y s",
+    "kind": "reference-erratum",
+    "detail": "La copia que tecleó el Congreso dice «senalados». La captura lo escribe bien."
+  },
+  {
+    "unit": "1",
+    "begins": "La AFP o empresa de seguros que pague la pens",
+    "kind": "reference-erratum",
+    "detail": "La copia que tecleó el Congreso dice «del» y «acompanar». La captura lo escribe bien."
+  },
+  {
+    "unit": "transitorias-tercera",
+    "begins": "Los trabajadores que ingresen por primera vez",
+    "kind": "reference-erratum",
+    "detail": "La copia que tecleó el Congreso dice «los». La captura lo escribe bien."
+  },
+  {
+    "unit": "transitorias-cuarta",
+    "begins": "A solicitud de la Oficina de Normalización Pr",
+    "kind": "reference-erratum",
+    "detail": "La copia que tecleó el Congreso dice «Previsonal». La captura lo escribe bien."
+  },
+  {
+    "unit": "11",
+    "begins": "El trabajador, al ingresar a laborar a un cen",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "reference",
+    "begins": "comuniquese al presidente de la republica par",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

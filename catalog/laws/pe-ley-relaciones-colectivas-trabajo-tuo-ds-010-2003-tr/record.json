@@ -1,0 +1,23 @@
+{
+  "title": "Texto Único Ordenado de la Ley de Relaciones Colectivas de Trabajo",
+  "state": "verified",
+  "inventory_row": "46",
+  "start": "2003-10-06",
+  "articles": 86,
+  "captures": [
+    {
+      "id": "H852062",
+      "first_line": "TÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-relaciones-colectivas-trabajo-tuo-ds-010-2003-tr",
+    "date": "2022-07-25",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^REGLAMENTO DE LA LEY DE\\nRELACIONES COLECTIVAS DE TRABAJO[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

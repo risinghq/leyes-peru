@@ -1,0 +1,68 @@
+{
+  "bill": "02848/2022-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-04-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31732 - LEY QUE OTORGA AMNISTÍA DE MULTAS A LAS PERSONAS EXTRANJERAS"
+    },
+    {
+      "date": "2023-04-26",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31732"
+    },
+    {
+      "date": "2023-04-10",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 177 - LEY QUE OTORGA AMNISTÍA DE MULTA A LAS PERSONAS EXTRANJERAS"
+    },
+    {
+      "date": "2023-03-23",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 78 votos a favor, 16 en contra y 11 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA1MjA5/pdf",
+      "tally": {
+        "in_favor": 78,
+        "against": 16,
+        "abstain": 11
+      }
+    },
+    {
+      "date": "2023-03-23",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 82 votos a favor, 17 en contra y 7 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA1MjEw/pdf",
+      "tally": {
+        "in_favor": 82,
+        "against": 17,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2023-03-23",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO - LEY QUE OTORGA AMNISTÍA DE MULTA A LAS PERSONAS EXTRANJERAS"
+    },
+    {
+      "date": "2023-01-24",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 24 DE ENERO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-01-10",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE OTORGA AMNISTÍA DE MULTA A LAS PERSONAS EXTRANJERAS (EN RELATORÍA 10/01/2023)"
+    },
+    {
+      "date": "2022-08-23",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "date": "2022-08-18",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE REGULA LA CALIDAD MIGRATORIA DE CIUDADANOS EXTRANJEROS EN EL MARCO DE LA SEGURIDAD CIUDADANA Y LUCHA CONTRA LA VIOLENCIA HACIA LA MUJER"
+    }
+  ]
+}

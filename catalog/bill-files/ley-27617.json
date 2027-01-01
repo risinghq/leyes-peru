@@ -1,0 +1,33 @@
+{
+  "bill": "00010/2001-CR",
+  "joined_bills": [
+    "00278/2001-CR",
+    "00398/2001-CR",
+    "00435/2001-CR",
+    "00517/2001-CR",
+    "00697/2001-CR",
+    "01095/2001-CR",
+    "01098/2001-CR",
+    "01405/2001-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00010",
+  "steps": [
+    {
+      "date": "2001-12-12",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 53 votos a favor, 10 en contra y 30 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/7590b6d43c2ec67b052575c5007b01a1/$FILE/AV00010121201.pdf#page=2",
+      "tally": {
+        "in_favor": 53,
+        "against": 10,
+        "abstain": 30
+      }
+    },
+    {
+      "date": "2002-01-01",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27617",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/0f3622c62dcf47eb052574ab005cdf52/$FILE/L27617.pdf"
+    }
+  ]
+}

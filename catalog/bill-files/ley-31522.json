@@ -1,0 +1,99 @@
+{
+  "bill": "01076/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-07-23",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31522 - LEY QUE MODIFICA LOS ARTÍCULOS 4, 5 Y 21 DEL DECRETO LEGISLATIVO 1095, DECRETO LEGISLATIVO QUE ESTABLECE REGLAS DE EMPLEO Y USO DE LA FUERZA POR PARTE DE LAS FUERZAS ARMADAS EN EL TERRITORIO NACIONAL"
+    },
+    {
+      "date": "2022-07-21",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31522"
+    },
+    {
+      "date": "2022-07-21",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LOS ARTÍCULOS 4, 5 Y 21 DEL DECRETO LEGISLATIVO 1095, DECRETO LEGISLATIVO QUE ESTABLECE REGLAS DE EMPLEO Y USO DE LA FUERZA POR PARTE DE LAS FUERZAS ARMADAS EN EL TERRITORIO NACIONAL (INSISTENCIA)"
+    },
+    {
+      "date": "2022-07-14",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 85 votos a favor, 13 en contra y 10 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDA4MTc=/pdf",
+      "tally": {
+        "in_favor": 85,
+        "against": 13,
+        "abstain": 10
+      }
+    },
+    {
+      "date": "2022-07-13",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE DEFENSA NACIONAL Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-07-06",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · EN MAYORÍA - INSISTENCIA - INSISTENCIA PARCIAL (EN RELATORÍA 06/07/22)"
+    },
+    {
+      "date": "2022-06-21",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "date": "2022-06-21",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA DE LEY OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "date": "2022-06-01",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 166 - LEY QUE MODIFICA LOS ARTÍCULOS 4, 5 Y 21 DEL DECRETO LEGISLATIVO 1095, DECRETO LEGISLATIVO QUE ESTABLECE REGLAS DE EMPLEO Y USO DE LA FUERZA POR PARTE DE LAS FUERZAS ARMADAS EN EL TERRITORIO NACIONAL"
+    },
+    {
+      "date": "2022-05-26",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 79 votos a favor, 32 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTUyNzc=/pdf",
+      "tally": {
+        "in_favor": 79,
+        "against": 32,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-05-26",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 76 votos a favor, 33 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTUyNzk=/pdf",
+      "tally": {
+        "in_favor": 76,
+        "against": 33,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2022-05-23",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 23 DE MAYO DE 2022, LO INCLUYÓ EN LA AGENDA DEL PLENO"
+    },
+    {
+      "date": "2022-03-15",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LOS ARTÍCULOS 4, 5 Y 21 DEL DECRETO LEGISLATIVO 1095, DECRETO LEGISLATIVO QUE ESTABLECE REGLAS DE EMPLEO Y USO DE LA FUERZA POR PARTE DE LAS FUERZAS ARMADAS EN EL TERRITORIO NACIONAL (EN RELATORÍA 15/03/22)"
+    },
+    {
+      "date": "2022-01-04",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "date": "2021-12-28",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL ARTÍCULO 4º, NUMERAL 4.3, DEL DECRETO LEGISLATIVO N° 1095, “QUE ESTABLECE REGLAS DE EMPLEO Y USO DE LA FUERZA POR PARTE DE LAS FUERZAS ARMADAS EN EL TERRITORIO NACIONAL”"
+    }
+  ]
+}

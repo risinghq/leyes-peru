@@ -1,0 +1,37 @@
+{
+  "bill": "02996/2013-PE",
+  "joined_bills": [
+    "03029/2013-CR",
+    "03257/2013-CR",
+    "03350/2013-CR",
+    "03365/2013-CR",
+    "03848/2014-CR",
+    "03849/2014-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/0/5677a191658f150f052583850063ae74?Click=&OpenDocument=",
+  "steps": [
+    {
+      "date": "2015-02-24",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó el texto por 22 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/dff31fef3f6852be05257e22000b22a3/b7ec4c609c01e2f605257eba00784662/$FILE/AVCP0299620150224.pdf#page=2",
+      "tally": {
+        "in_favor": 22,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2015-03-05",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "Dispensa de la segunda votación registrada en el expediente.",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/0/5677a191658f150f052583850063ae74?Click=&OpenDocument="
+    },
+    {
+      "date": "2015-03-26",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30313",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/0/5677a191658f150f052583850063ae74?Click=&OpenDocument="
+    }
+  ]
+}

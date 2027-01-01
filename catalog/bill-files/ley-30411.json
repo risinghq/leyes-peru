@@ -1,0 +1,35 @@
+{
+  "bill": "04755/2015-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/04755",
+  "steps": [
+    {
+      "date": "2015-12-15",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 80 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/2bc433e368004bad05257f9200702a17/$FILE/AV0475520151215.PDF#page=2",
+      "tally": {
+        "in_favor": 80,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2015-12-15",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 75 votos a favor, ninguno en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/532cdef283da79a705257f92007004c9/$FILE/ESV0475520151215.PDF#page=2",
+      "tally": {
+        "in_favor": 75,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2016-01-12",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30411",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30411-LEY.pdf"
+    }
+  ]
+}

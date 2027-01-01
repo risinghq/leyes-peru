@@ -1,0 +1,29 @@
+{
+  "title": "Texto Único Ordenado de la Ley de Procedimiento de Ejecución Coactiva",
+  "state": "verified",
+  "inventory_row": "19",
+  "start": "2008-12-07",
+  "is_edition": true,
+  "articles": 40,
+  "titles_on_their_line": {
+    "except": []
+  },
+  "captures": [
+    {
+      "id": "H977102",
+      "first_line": "CAPITULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-tuo-ley-ejecucion-coactiva-ds-018-2008-jus",
+    "date": "2026-06-26",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+      "^REGLAMENTO DE LA LEY DE$[\\s\\S]*\\Z"
+    ]
+  },
+  "without_final_stop": [
+    "H977102:880"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "bill": "04187/2010-PJ",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/66E70D88A24BF86205257774005C90B7?OpenDocument",
+  "steps": [
+    {
+      "date": "2011-05-19",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el proyecto en primera votación por 64 votos a favor, ninguno en contra y ninguna abstención; la hoja deja constancia manuscrita de otros votos a favor.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/419078d82712b8380525789d005b15ac/$FILE/AV0418719052011.pdf#page=2",
+      "tally": {
+        "in_favor": 64,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2011-05-19",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno aprobó la exoneración de segunda votación por 63 votos a favor, ninguno en contra y ninguna abstención; la hoja deja constancia manuscrita de otros votos a favor.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/9de7c73cbc2ae09205257964006cbd3c/$FILE/AV0418719052011.pdf#page=2",
+      "tally": {
+        "in_favor": 63,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2011-06-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29703",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/54d172182b480a0e05257a060070adae/$FILE/29703.pdf"
+    }
+  ]
+}

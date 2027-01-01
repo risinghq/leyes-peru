@@ -1,0 +1,35 @@
+{
+  "bill": "01098/2006-CP",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/01098",
+  "steps": [
+    {
+      "date": "2010-06-17",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 75 votos a favor, ninguno en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/a9b62e297a4564530525775e005a4148/$FILE/AV0109817062010.pdf#page=2",
+      "tally": {
+        "in_favor": 75,
+        "against": 0,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2010-06-17",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 75 votos a favor, ninguno en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/d3697e308a71cc8f0525775e005a7440/$FILE/AV0109817062010..pdf#page=2",
+      "tally": {
+        "in_favor": 75,
+        "against": 0,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2010-07-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29560",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/8035e603e1ac39bb0525776500757864/$FILE/L29560.pdf"
+    }
+  ]
+}

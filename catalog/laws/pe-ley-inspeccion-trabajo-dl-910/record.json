@@ -1,0 +1,38 @@
+{
+  "title": "Ley General de Inspección del Trabajo y Defensa del Trabajador",
+  "state": "verified",
+  "inventory_row": "120011",
+  "start": "2001-07-01",
+  "own_starts": [
+    {
+      "start": "2001-03-18",
+      "units": [
+        "complementarias-tercera",
+        "complementarias-quinta",
+        "complementarias-sexta",
+        "complementarias-setima",
+        "complementarias-octava",
+        "transitorias-y-finales-tercera"
+      ],
+      "clause": "excepto lo previsto en la Tercera, Quinta, Sexta, Sétima y Octava Disposición Complementaria y Tercera Disposición Transitoria y Final, que rigen a partir del día siguiente de la publicación en el Diario Oficial El Peruano",
+      "source": "https://busquedas.elperuano.pe/api/archivo/file/8NAIgWYL43I8MTkokLeFi6/*/NL20010317.pdf"
+    }
+  ],
+  "articles": 35,
+  "captures": [
+    {
+      "id": "H804108",
+      "first_line": "TITULO I (*)",
+      "occurrence": 1,
+      "end_line": "POR TANTO"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-inspeccion-trabajo-dl-910",
+    "date": "2009-06-17",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO III$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  }
+}

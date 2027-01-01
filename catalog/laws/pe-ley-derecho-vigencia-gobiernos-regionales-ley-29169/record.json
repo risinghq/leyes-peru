@@ -1,0 +1,32 @@
+{
+  "title": "Ley que incluye a los Gobiernos Regionales en la Distribución del Derecho de Vigencia y Penalidad, dispuesta en el Artículo 57 del Texto Único Ordenado de la Ley General de Minería, respecto a los pagos efectuados por los Pequeños Productores Mineros y los Productores Mineros Artesanales",
+  "state": "verified",
+  "start": "2007-12-21",
+  "own_starts": [
+    {
+      "start": "2008-01-01",
+      "units": ["2"],
+      "paragraph": "d) Los gobiernos regionales",
+      "clause": "Lo dispuesto en el inciso d) del artículo 57º [...] se aplicará a partir de los pagos efectuados desde el siguiente mes de su publicación",
+      "source": "https://busquedas.elperuano.pe/api/archivo/file/F1riwu0AKtLBuOxAOX9zHL/*/NL20071220.pdf",
+      "criterion": "Artículo 3. El mes que sigue al de la publicación, diciembre de 2007, es enero de 2008."
+    }
+  ],
+  "comparison": {
+    "publications": [
+      "elperuano-ley-29169"
+    ]
+  },
+  "articles": 3,
+  "quoted_articles": [
+    "H955929:44"
+  ],
+  "captures": [
+    {
+      "id": "H955929",
+      "first_line": "Artículo 1.- Objeto de la Ley",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su"
+    }
+  ]
+}

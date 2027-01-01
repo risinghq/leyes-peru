@@ -1,0 +1,107 @@
+{
+  "bill": "10032/2024-CR",
+  "joined_bills": [
+    "10690/2024-CR"
+  ],
+  "steps": [
+    {
+      "date": "2026-07-04",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32707 - LEY MARCO PARA EL DESARROLLO SOSTENIBLE DEL TURISMO Y DEL DEPORTE NÁUTICO NACIONAL"
+    },
+    {
+      "date": "2026-06-26",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 281 - LEY MARCO PARA EL DESARROLLO SOSTENIBLE DEL TURISMO Y EL DEPORTE NÁUTICO NACIONAL (RECONSIDERACIÓN Y TEXTO SUTITUTORIO APROBADO EL 11/6/26)"
+    },
+    {
+      "date": "2026-06-11",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 83 votos a favor, 10 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDA2NzA2/pdf",
+      "tally": {
+        "in_favor": 83,
+        "against": 10,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2026-06-11",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 78 votos a favor, 11 en contra y 9 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDA2NzAw/pdf",
+      "tally": {
+        "in_favor": 78,
+        "against": 11,
+        "abstain": 9
+      }
+    },
+    {
+      "date": "2026-06-11",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (APROBADA)"
+    },
+    {
+      "date": "2026-06-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE COMERCIO EXTERIOR - LEY MARCO PARA EL DESARROLLO SOSTENIBLE DEL TURISMO Y DEL DEPORTE NÁUTICO NACIONAL"
+    },
+    {
+      "date": "2026-06-02",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "CONGRESISTA ZEBALLOS APONTE, SOLICITA RECONSIDERACIÓN A LA VOTACIÓN"
+    },
+    {
+      "date": "2026-05-21",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 73 votos a favor, 15 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk4NzYz/pdf",
+      "tally": {
+        "in_favor": 73,
+        "against": 15,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2026-05-21",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 81 votos a favor, 4 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk4NzYx/pdf",
+      "tally": {
+        "in_favor": 81,
+        "against": 4,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2026-05-21",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMSIIÓN DE COMERCIO EXTERIOR - LEY MARCO PARA EL DESARROLLO SOSTENIBLE DEL TURISMO Y EL DEPORTE NÁUTICO NACIONAL"
+    },
+    {
+      "date": "2026-05-14",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "SE INICIÓ EL DEBATE Y PASÓ A UN CUARTO INTERMEDIO"
+    },
+    {
+      "date": "2026-05-14",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 14 DE MAYO DE 2026, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DEFENSA NACIONAL RESPECTO DEL PROYECTO DE LEY 10032, LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE COMERCIO EXTERIOR Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-05-14",
+      "state": "CON DICTAMEN",
+      "detail": "Comercio Exterior y Turismo · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY DE PROMOCIÓN DEL TURISMO Y DEPORTE NÁUTICO PARA LA GENERACIÓN DE OPORTUNIDADES Y EL FORTALECIMIENTO DE LAS ECONOMÍAS LOCALES"
+    },
+    {
+      "date": "2025-01-27",
+      "state": "EN COMISIÓN",
+      "detail": "Comercio Exterior y Turismo · Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "date": "2025-01-23",
+      "state": "PRESENTADO",
+      "detail": "LEY DEL TURISMO NÁUTICO"
+    }
+  ]
+}

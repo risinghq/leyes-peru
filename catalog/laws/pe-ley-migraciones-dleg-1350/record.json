@@ -1,0 +1,69 @@
+{
+  "title": "Decreto Legislativo de Migraciones",
+  "state": "verified",
+  "inventory_row": "73",
+  "start": "2017-03-01",
+  "articles": 78,
+  "own_starts": [
+    {
+      "start": "2017-01-08",
+      "units": [
+        "TP-I",
+        "TP-II",
+        "TP-III",
+        "TP-IV",
+        "TP-V",
+        "TP-VI",
+        "TP-VII",
+        "TP-VIII",
+        "TP-IX",
+        "TP-X",
+        "TP-XI",
+        "TP-XII",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "clause": "excepto el Título Preliminar y el Título I del Decreto Legislativo que entran en vigencia al día siguiente de su publicación",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Decretos/Legislativos/2017/01350.pdf"
+    }
+  ],
+  "captures": [
+    {
+      "id": "H1171669",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "POR TANTO"
+    }
+  ],
+  "printed_tables": [
+    "H1171669:854"
+  ],
+  "additions": {
+    "H1171669:2807": {
+      "annotation": "H1171669:2899",
+      "act": "decreto-legislativo-1582"
+    },
+    "H1171669:2901": {
+      "annotation": "H1171669:2953",
+      "act": "decreto-legislativo-1582"
+    }
+  },
+  "comparison": {
+    "compilation": "pe-ley-migraciones-dleg-1350",
+    "date": "2025-10-01",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

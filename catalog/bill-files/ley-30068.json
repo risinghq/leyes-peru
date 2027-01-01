@@ -1,0 +1,40 @@
+{
+  "bill": "00287/2011-CR",
+  "joined_bills": [
+    "01323/2011-CR",
+    "01561/2012-CR",
+    "01616/2012-PE",
+    "02307/2012-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00287",
+  "steps": [
+    {
+      "date": "2013-05-30",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 89 votos a favor, 3 en contra y 6 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/e2b339c498398d6105257b8800579e46/$FILE/AV0028730052013.pdf#page=2",
+      "tally": {
+        "in_favor": 89,
+        "against": 3,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2013-06-20",
+      "state": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en segunda votación por 71 votos a favor, 3 en contra y 1 abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/dca53bea579d2ab405257ba200710548/$FILE/ESV0028720062013.pdf#page=2",
+      "tally": {
+        "in_favor": 71,
+        "against": 3,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2013-07-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30068. El expediente enlaza la ley promulgada y registra la fe de erratas publicada el 19/07/2013.",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00287"
+    }
+  ]
+}

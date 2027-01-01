@@ -1,0 +1,79 @@
+{
+  "bill": "03694/2022-CR",
+  "joined_bills": [
+    "03652/2022-CR",
+    "03653/2022-CR",
+    "03663/2022-CR",
+    "03666/2022-CR",
+    "03791/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2023-01-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "31673- FE DE ERRATAS"
+    },
+    {
+      "date": "2023-01-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31673 - LEY QUE MODIFICA LA LEY 31622, CON LA FINALIDAD DE DESPENALIZAR LA PESCA ARTESANAL Y CAPTURAS INCIDENTALES"
+    },
+    {
+      "date": "2023-01-18",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31673"
+    },
+    {
+      "date": "2022-12-27",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 102 - LEY QUE MODIFICA LA LEY 31622, CON LA FINALIDAD DE DESPENALIZAR LA PESCA ARTESANAL Y CAPTURAS INCIDENTALES"
+    },
+    {
+      "date": "2022-12-21",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 98 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzE3MjE=/pdf",
+      "tally": {
+        "in_favor": 98,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2022-12-21",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 103 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzQ0NDM=/pdf",
+      "tally": {
+        "in_favor": 103,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2022-12-21",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA Y DERECHOS HUMANOS"
+    },
+    {
+      "date": "2022-12-21",
+      "state": "EN DEBATE - PLENO",
+      "detail": "SE ACUMULA LOS PROYECTOS DE LEY 3652, 3653, 3663, 3694 Y 3791 AL TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA Y DERECHOS HUMANOS RECAÍDO EN EL PROYECTO DE LEY 3666"
+    },
+    {
+      "date": "2022-11-30",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos · Producción, Micro y Pequeña Empresa y Cooperativas"
+    },
+    {
+      "date": "2022-11-29",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE SUSPENDE LA APLICACIÓN DE LA LEY N° 31622, LEY QUE MODIFICA LOS ARTÍCULOS 308-B, 308-D Y 309 DEL CÓDIGO PENAL, CON LA FINALIDAD DE FORTALECER LA PERSECUCIÓN DE LOS DELITOS CONTRA · LOS RECURSOS NATURALES"
+    },
+    {
+      "date": "2022-11-24",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 24 DE NOVIEMBRE DE 2022, ACORDÓ LA EXONERACIÓN DEL TRÁMITE DE ENVÍO A COMISIÓN Y LA AMPLIACIÓN DE AGENDA"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Texto Único Ordenado de la Ley N.° 29344, Ley Marco de Aseguramiento Universal en Salud",
+  "state": "verified",
+  "inventory_row": "120043",
+  "start": "2014-07-14",
+  "articles": 32,
+  "captures": [
+    {
+      "id": "H1105967",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-aseguramiento-universal-salud-tuo-ds-020-2014-sa",
+    "date": "2024-05-10",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+    ]
+  },
+  "is_edition": true
+}

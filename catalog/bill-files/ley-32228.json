@@ -1,0 +1,68 @@
+{
+  "bill": "07491/2023-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2025-01-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32228 - LEY QUE MODIFICA EL CÓDIGO CIVIL, DECRETO LEGISLATIVO 295, PARA INCORPORAR LOS PRINCIPIOS GENERALES DE LOS PROCESOS EN MATERIA DE FAMILIA"
+    },
+    {
+      "date": "2025-01-07",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32228"
+    },
+    {
+      "date": "2024-12-11",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 116 - LEY QUE MODIFICA EL CÓDIGO CIVIL, DECRETO LEGISLATIVO 295, PARA INCORPORAR LOS PRINCIPIOS GENERALES DE LOS PROCESOS EN MATERIA DE FAMILIA"
+    },
+    {
+      "date": "2024-12-04",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 87 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjY2NDc5/pdf",
+      "tally": {
+        "in_favor": 87,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-12-04",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 91 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjY2NDgz/pdf",
+      "tally": {
+        "in_favor": 91,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-12-02",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 2 DE DICIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-09-03",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 3 DE SETIEMBRE DE 2024, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2024-07-05",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO CIVIL, DECRETO LEGISLATIVO 295, PARA INCORPORAR LOS PRINCIPIOS GENERALES DE LOS PROCESOS EN MATERIA DE FAMILIA (EN RELATORÍA 05/07/2024)"
+    },
+    {
+      "date": "2024-04-09",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2024-04-08",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE AÑADE EL ARTÍCULO 233-A EN EL CÓDIGO CIVIL ESTABLECIENDO LOS PRINCIPIOS GENERALES DE LOS PROCESOS DE FAMILIA"
+    }
+  ]
+}

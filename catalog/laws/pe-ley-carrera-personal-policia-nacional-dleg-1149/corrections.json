@@ -1,0 +1,39 @@
+[
+  {
+    "line": "H1068982:178",
+    "says": "\" 31)\" Tiempo",
+    "read_as": "\" 31) Tiempo",
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/1292138-9",
+    "location": "Artículo 3. La captura cierra las comillas después del número del inciso."
+  },
+  {
+    "line": "H1068982:2506",
+    "end": "H1068982:2514",
+    "begins": "5)",
+    "read_as": "5) Antigüedad: Coeficiente uno (1)” (*)",
+    "whole_line": true,
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/1292138-9",
+    "location": "Artículo 51. La captura parte el numeral en tres celdas."
+  },
+  {
+    "line": "H1068982:1656",
+    "says": "inintirrumpidos",
+    "read_as": "ininterrumpidos",
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/1292138-9",
+    "location": "Artículo 44. Errata de la captura."
+  },
+  {
+    "line": "H1068982:178",
+    "says": "para Oficiales Servicios y",
+    "read_as": "para Oficiales de Servicios y",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/Ah3bbT_xKlQBRQ4sTwMwEq/*/NL20151007.pdf",
+    "location": "Artículo 3, numeral 31. La captura anota la fe de erratas y no la aplica."
+  },
+  {
+    "line": "H1068982:1699",
+    "says": "en su respectivos grados y contar con un tiempo mínimo de años de servicios efectivos y reales como oficial, considerados",
+    "read_as": "en sus respectivos grados y contar con un tiempo mínimo de años de servicios efectivos y reales, considerados",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/Ah3bbT_xKlQBRQ4sTwMwEq/*/NL20151007.pdf",
+    "location": "Artículo 44. La captura no aplica la fe de erratas."
+  }
+]

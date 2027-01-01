@@ -1,0 +1,76 @@
+{
+  "bill": "02267/2021-CR",
+  "joined_bills": [
+    "00952/2021-CR",
+    "02098/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2023-06-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31807 - LEY QUE MODIFICA LA LEY 30407, LEY DE PROTECCIÓN Y BIENESTAR ANIMAL, PARA INCORPORAR LA ADOPCIÓN Y LA IDENTIFICACIÓN DE ANIMALES DE COMPAÑIA"
+    },
+    {
+      "date": "2023-06-28",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31807"
+    },
+    {
+      "date": "2023-06-07",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 275 - LEY QUE MODIFICA LA LEY 30407, LEY DE PROTECCIÓN Y BIENESTAR ANIMAL, PARA INCORPORAR LA ADOPCIÓN Y LA IDENTIFICACIÓN DE ANIMALES DE COMPAÑÍA"
+    },
+    {
+      "date": "2023-05-24",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 93 votos a favor, 0 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIzMjg5/pdf",
+      "tally": {
+        "in_favor": 93,
+        "against": 0,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2023-05-24",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 96 votos a favor, 0 en contra y 8 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIzMjk0/pdf",
+      "tally": {
+        "in_favor": 96,
+        "against": 0,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2023-05-24",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN AGRARIA - LEY QUE MODIFICA LA LEY 30407, LEY DE PROTECCIÓN Y BIENESTAR ANIMAL, PARA INCORPORAR LA ADOPCIÓN Y LA IDENTIFICACIÓN DE · ANIMALES DE COMPAÑÍA"
+    },
+    {
+      "date": "2023-05-24",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 23 DE MAYO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-03-28",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 24 DE MARZO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-01-25",
+      "state": "CON DICTAMEN",
+      "detail": "Agraria · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 30407, LEY DE PROTECCIÓN Y BIENESTAR ANIMAL, PARA INCORPORAR LA ADOPCIÓN Y LA IDENTIFICACION DE ANIMALES DE COMPAÑÍA (EN RELATORÍA 25/01/2023)"
+    },
+    {
+      "date": "2022-06-06",
+      "state": "EN COMISIÓN",
+      "detail": "Agraria"
+    },
+    {
+      "date": "2022-06-03",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE PROMUEVE LA ADOPCIÓN DE ANIMALES DE CAMPAÑIA EN ESTADO DE ABANDONO"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "bill": "04173/1998-CR",
+  "joined_bills": [
+    "04184/1998-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568D6001517A0/$FILE/SLO-1999-3C.pdf#page=1",
+  "steps": [
+    {
+      "date": "2000-05-04",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó por unanimidad, con 65 votos a favor, el texto sustitutorio de los Proyectos 4173 y 4184/98-CR sobre delitos de discriminación; el texto incorporó al Código Penal el artículo 323.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568D6001517A0/$FILE/SLO-1999-3C.pdf#page=1",
+      "tally": {
+        "in_favor": 65
+      }
+    },
+    {
+      "date": "2000-05-10",
+      "state": "RECONSIDERACIÓN APROBADA EN EL PLENO",
+      "detail": "El Pleno aprobó por 69 votos a favor, 2 en contra y 4 abstenciones la reconsideración del artículo 323, para retirar la frase redundante «por su identidad sexual»; el texto publicado no contiene esa frase.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052568DB007649D1/$FILE/SLO-1999-4.pdf#page=3",
+      "tally": {
+        "in_favor": 69,
+        "against": 2,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2000-05-29",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27270, Ley contra actos de discriminación.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27270.pdf#page=1"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Decreto Legislativo de promoción de la inversión para la generación de electricidad con el uso de energías renovables",
+  "state": "verified",
+  "inventory_row": "84",
+  "start": "2008-05-03",
+  "articles": 12,
+  "captures": [
+    {
+      "id": "H964403",
+      "first_line": "Artículo 1.- Objeto",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-electricidad-energias-renovables-dleg-1002",
+    "date": "2013-07-07",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  }
+}

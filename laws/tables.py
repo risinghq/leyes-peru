@@ -1,6 +1,6 @@
 """The annexed tables that the capture only links to: their original text and the changes of each act, row by row.
 
-`tablas.json` names the publications that print them, which `printed_tables` reads.
+`tables.json` names the publications that print them, which `printed_tables` reads.
 """
 
 import re
@@ -19,17 +19,17 @@ CODE = re.compile(r"([A-Z])\.(\d+)")
 def add(law, declared, acts, base, lines):
     """Add to LAW one annex for each table. LINES are those of the capture, already corrected."""
     capture = dict(lines)
-    noted = {table["unidad"]: notes_of(table, declared["captura"], capture) for table in declared["tablas"]}
+    noted = {table["unit"]: notes_of(table, declared["capture"], capture) for table in declared["tables"]}
     attended = check_notes(declared, noted)
 
-    for table in declared["tablas"]:
-        key = table["unidad"]
+    for table in declared["tables"]:
+        key = table["unit"]
         own = original_rows(table, declared, base)
-        for change in declared["cambios"]:
-            if key in change["unidades"]:
+        for change in declared["changes"]:
+            if key in change["units"]:
                 law.changes += apply(own, table, change, acts, noted[key], declared)
 
-        unit = units.Unit(key, "anexo", own[0][1].line, heading=table["encabezado"])
+        unit = units.Unit(key, "annex", own[0][1].line, heading=table["heading"])
         unit.paragraphs = [paragraph for _, paragraph in own]
         unit.notes = [
             units.Note(line, text, act.id if act else None)
@@ -43,25 +43,25 @@ def add(law, declared, acts, base, lines):
 
 
 def read(source, declared):
-    reader = printed_tables.READERS[declared.get("filas_por", "numerales")]
+    reader = printed_tables.READERS[declared.get("rows_by", "items")]
     return reader(sources.lines(source))
 
 
 def original_rows(table, declared, base):
     """The rows of the original text. A table without a source is born with the act that adds it."""
-    source = table.get("fuente", declared.get("fuente"))
+    source = table.get("source", declared.get("source"))
     if source is None:
         return []
     return [
         (key, units.Paragraph(text, base.start, base.id, line=line))
-        for key, line, text in read(source, declared)[table["rotulo"]]
+        for key, line, text in read(source, declared)[table["caption"]]
     ]
 
 
 def notes_of(table, capture, lines):
     """The annotations of the capture under the link of the table, by line, with the act that each one cites."""
     notes = {}
-    for number in range(table["enlace"] + 1, table["fin"] + 1):
+    for number in range(table["link_line"] + 1, table["end_line"] + 1):
         line = f"{capture}:{number}"
         text = grammar.compact(lines[line])
         if not text:
@@ -79,22 +79,22 @@ def check_notes(declared, noted):
     Each annotation of the capture has its declared change, or the notice of why it changes no row.
     Each change has its annotation, or the reason why there is none.
     """
-    capture = declared["captura"]
+    capture = declared["capture"]
     attended = {unit: set() for unit in noted}
-    for change in declared["cambios"]:
-        for unit, detail in change["unidades"].items():
-            if ("notas" in detail) == ("sin_nota" in detail):
-                raise ValueError(f"the change requires its notes or the reason why there are none: {change['acto']}, {unit}")
-            for number in detail.get("notas", ()):
+    for change in declared["changes"]:
+        for unit, detail in change["units"].items():
+            if ("notes" in detail) == ("without_note" in detail):
+                raise ValueError(f"the change requires its notes or the reason why there are none: {change['act']}, {unit}")
+            for number in detail.get("notes", ()):
                 line = f"{capture}:{number}"
                 _, act = noted[unit].get(line, (None, None))
-                if act is None or act.id != change["acto"]:
-                    raise ValueError(f"the capture does not annotate the act on the given line: {change['acto']}, {line}")
+                if act is None or act.id != change["act"]:
+                    raise ValueError(f"the capture does not annotate the act on the given line: {change['act']}, {line}")
                 attended[unit].add(line)
 
-    for notice in declared.get("avisos", ()):
-        lines = {f"{capture}:{number}" for number in notice["notas"]}
-        for unit in notice["unidades"]:
+    for notice in declared.get("notices", ()):
+        lines = {f"{capture}:{number}" for number in notice["notes"]}
+        for unit in notice["units"]:
             if foreign := lines - noted[unit].keys():
                 raise ValueError(f"the notice points to lines without an annotation: {unit}, {sorted(foreign)}")
             attended[unit] |= lines
@@ -106,32 +106,32 @@ def check_notes(declared, noted):
 
 def apply(own, table, change, acts, notes, declared):
     """Change the rows of a table and return the changes with the line that proves each one."""
-    detail, record = change["unidades"][table["unidad"]], acts[change["acto"]]
+    detail, record = change["units"][table["unit"]], acts[change["act"]]
     act = date(change, record, notes)
     printed = {}
-    if "filas" in detail or "puntos" in detail:
-        for key, line, text in read(source_of(change), declared)[table["rotulo"]]:
+    if "rows" in detail or "dotted_rows" in detail:
+        for key, line, text in read(source_of(change), declared)[table["caption"]]:
             printed.setdefault(key, []).append((line, text))
 
-    copies = [(row, False) for row in detail.get("filas", ())]
-    copies += [(row, True) for row in detail.get("puntos", ())]
+    copies = [(row, False) for row in detail.get("rows", ())]
+    copies += [(row, True) for row in detail.get("dotted_rows", ())]
     changes = []
     for row, only_points in copies:
         target, origin = row if isinstance(row, list) else (row, row)
         if origin not in printed:
-            raise ValueError(f"the publication does not print the row: {act.id}, {table['unidad']}, {origin}")
+            raise ValueError(f"the publication does not print the row: {act.id}, {table['unit']}, {origin}")
         # A topic that the publication repeats in two articles is the same text.
         lines = printed[origin][:1] if origin.startswith("rubro") else printed[origin]
         if only_points:
             lines = [(line, with_its_points(own, target, text, act)) for line, text in lines]
         new = [units.Paragraph(text, act.start, act.id, line=line) for line, text in lines]
-        changes.append(units.Change(table["unidad"], new[0].line, put(own, target, new, act), act))
+        changes.append(units.Change(table["unit"], new[0].line, put(own, target, new, act), act))
 
-    for key in detail.get("retirar", ()):
+    for key in detail.get("remove", ()):
         close(live_rows(own, key), key, act)
-    if "retirar" in detail:
-        lines = evidence(change, detail, declared["captura"])
-        changes += [units.Change(table["unidad"], line, "derogado", act) for line in lines]
+    if "remove" in detail:
+        lines = evidence(change, detail, declared["capture"])
+        changes += [units.Change(table["unit"], line, "derogado", act) for line in lines]
     return changes
 
 
@@ -148,30 +148,30 @@ def with_its_points(own, key, printed, act):
 
 
 def source_of(change):
-    return f"elperuano-{change['acto'].replace('decreto-supremo-', 'ds-')}-tablas"
+    return f"elperuano-{change['act'].replace('decreto-supremo-', 'ds-')}-tablas"
 
 
 def date(change, record, notes):
-    """The day on which the change takes effect: that of the act, or the one in «rige» if its clause separates some rows."""
-    key, commencement = change["acto"], record.get("vigencia", {})
-    general = None if "unidades" in commencement else commencement.get("desde")
-    act = a.registered_act(key, record["publicacion"], general)
+    """The day on which the change takes effect: that of the act, or the one in `start` if its clause separates some rows."""
+    key, commencement = change["act"], record.get("commencement", {})
+    general = None if "units" in commencement else commencement.get("start")
+    act = a.registered_act(key, record["publication"], general)
     if any(note.publication != act.publication for _, note in notes.values() if note and note.id == key):
         raise ValueError(f"the capture and the catalog disagree on the publication: {key}")
-    if "rige" not in change:
+    if "start" not in change:
         return act
 
-    days = {act.start, commencement.get("desde"), *(clause["desde"] for clause in commencement.get("aparte", ()))}
-    if change["rige"] not in days:
-        raise ValueError(f"the date is not that of a clause of the act: {key}, {change['rige']}")
-    return a.registered_act(key, record["publicacion"], change["rige"])
+    days = {act.start, commencement.get("start"), *(clause["start"] for clause in commencement.get("separate_starts", ()))}
+    if change["start"] not in days:
+        raise ValueError(f"the date is not that of a clause of the act: {key}, {change['start']}")
+    return a.registered_act(key, record["publication"], change["start"])
 
 
 def evidence(change, detail, capture):
-    """The lines that repeal rows: those of the publication that «prueba» gives, or the last annotation of the act."""
-    if "prueba" in change:
-        return [f"{source_of(change)}:{number}" for number in change["prueba"]]
-    return [f"{capture}:{detail['notas'][-1]}"]
+    """The lines that repeal rows: those of the publication that `proof` gives, or the last annotation of the act."""
+    if "proof" in change:
+        return [f"{source_of(change)}:{number}" for number in change["proof"]]
+    return [f"{capture}:{detail['notes'][-1]}"]
 
 
 def live_rows(own, key):
@@ -219,14 +219,14 @@ def place_of(row, keys):
 def check_rows(declared):
     """Each row that the publication of an act prints appears in the declared changes."""
     copied = {}
-    for change in declared["cambios"]:
-        for unit, detail in change["unidades"].items():
-            rows = [*detail.get("filas", ()), *detail.get("puntos", ())]
+    for change in declared["changes"]:
+        for unit, detail in change["units"].items():
+            rows = [*detail.get("rows", ()), *detail.get("dotted_rows", ())]
             origins = {row[1] if isinstance(row, list) else row for row in rows}
             if origins:
                 copied.setdefault((source_of(change), unit), set()).update(origins)
 
-    labels = {table["unidad"]: table["rotulo"] for table in declared["tablas"]}
+    labels = {table["unit"]: table["caption"] for table in declared["tables"]}
     for source in {source for source, _ in copied}:
         printings = read(source, declared)
         for unit, label in labels.items():

@@ -1,0 +1,37 @@
+{
+  "bill": "00650/2011-CR",
+  "joined_bills": [
+    "01219/2011-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00650",
+  "steps": [
+    {
+      "date": "2012-06-14",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 86 votos a favor, 1 en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/b815ebfff9afaa8505257ae70054a95e/$FILE/AV0065014062012.pdf#page=2",
+      "tally": {
+        "in_favor": 86,
+        "against": 1,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2012-06-14",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 93 votos a favor, 2 en contra y 6 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/4ecd5934952b1e2705257ae70054ddd1/$FILE/ESV0065014062012.pdf#page=2",
+      "tally": {
+        "in_favor": 93,
+        "against": 2,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2012-07-20",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29907",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/5236620ee9d819ce05257a410060fe11/$FILE/L29907.pdf"
+    }
+  ]
+}

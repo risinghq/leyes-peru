@@ -1,0 +1,24 @@
+{
+  "title": "Ley que regula el Procedimiento No Contencioso de la Separación Convencional y Divorcio Ulterior en las Municipalidades y Notarías",
+  "state": "verified",
+  "inventory_row": "10",
+  "start": "2008-05-17",
+  "articles": 8,
+  "captures": [
+    {
+      "id": "H965101",
+      "first_line": "Artículo 1.- Objeto de la Ley",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-separacion-divorcio-notarial-ley-29227",
+    "date": "2008-05-17",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto de la Ley)",
+      "^Comun[íi]qu[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

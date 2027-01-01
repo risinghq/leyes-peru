@@ -1,0 +1,33 @@
+{
+  "title": "TUO de la Ley del Procedimiento Administrativo General, Decreto Supremo 004-2019-JUS",
+  "state": "verified",
+  "inventory_row": "12",
+  "start": "2019-01-26",
+  "end": {
+    "start": "2026-05-01",
+    "act": "decreto-supremo-006-2026-jus",
+    "source": "https://busquedas.elperuano.pe/dispositivo/SE/2511263-1",
+    "note": "Esta edición fue derogada el 1 de mayo de 2026. Consulte la nueva numeración con «ver ARTÍCULO --norma pe-ley-27444-tuo-2026»."
+  },
+  "cutoff": "2024-11-08",
+  "articles": 265,
+  "captures": [
+    {
+      "id": "sat-tuo-ley-27444",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "FE DE ERRATAS"
+    }
+  ],
+  "comparison": {
+    "source": "minjus-ds-004-2019-jus",
+    "date": "2019-01-26",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^\\f?(?:El Peruano / )?Viernes 25 de enero de 2019(?: /)?$",
+      "^El Peruano$",
+      "^NORMAS LEGALES$",
+      "^\\f?\\d{1,2}$"
+    ]
+  }
+}

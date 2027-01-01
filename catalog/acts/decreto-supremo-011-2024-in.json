@@ -1,0 +1,29 @@
+{
+  "title": "Decreto Supremo 011-2024-IN. Modifica el Reglamento del Decreto Legislativo de Migraciones sobre la identificación de extranjeros y las obligaciones de los hospedajes",
+  "law": "pe-reglamento-migraciones-ds-007-2017-in",
+  "publication": "2024-10-22",
+  "source": "https://busquedas.elperuano.pe/dispositivo/NL/2337115-1",
+  "kind": "amendment",
+  "commencement": {
+    "start": "2025-09-21",
+    "not_before": "2024-10-23",
+    "clause": "Los artículos 21-D y 21-E entran en vigencia al día siguiente de publicada la modificación al Texto Único de Procedimientos Administrativos de la Superintendencia Nacional de Migraciones – MIGRACIONES",
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/2440724-1",
+    "criterion": "Artículo 6, numeral 6.1. El Decreto Supremo 008-2025-IN, publicado el 20 de septiembre de 2025, incorpora los dos servicios de esos artículos en el texto único.",
+    "units": [
+      "21-D",
+      "21-E"
+    ],
+    "separate_starts": [
+      {
+        "start": "2024-12-04",
+        "clause": "Las disposiciones sobre las obligaciones de los hospedajes y arrendadores entran en vigencia a los treinta (30) días hábiles de publicado el presente decreto supremo",
+        "source": "https://busquedas.elperuano.pe/dispositivo/NL/2337115-1",
+        "criterion": "Artículo 6, numeral 6.2. Fecha calculada: treinta días hábiles desde la publicación, sin contar el feriado del 1 de noviembre. No se descuentan el 14 y el 15 de noviembre, que el Decreto Supremo 110-2024-PCM declaró no laborables solo en Lima y Callao.",
+        "units": [
+          "182"
+        ]
+      }
+    ]
+  }
+}

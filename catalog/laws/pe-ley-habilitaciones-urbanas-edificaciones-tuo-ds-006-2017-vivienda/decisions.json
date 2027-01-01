@@ -1,0 +1,55 @@
+[
+  {
+    "unit": "4",
+    "annotation": "Extremo modificado por el Artículo 2 del Decreto Legislativo N° 1426, publicado el 16 de septiembre 2018, cuyo texto es el siguiente",
+    "action": "replace",
+    "start": "Para el caso del procedimiento de otorgamiento de licencia para habilitaciones urbanas",
+    "reason": "El decreto cambia la lista de miembros de la comisión de habilitaciones urbanas y deja la de edificaciones.",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Boletin_de_Normas_Legales/NL20180916.pdf"
+  },
+  {
+    "unit": "4",
+    "annotation": "Extremo modificado por el Artículo 2 del Decreto Legislativo N° 1426, publicado el 16 de septiembre 2018, cuyo texto es el siguiente:",
+    "action": "replace",
+    "start": "Son delegados Ad hoc los designados",
+    "reason": "El decreto reescribe el numeral 7: la definición, los casos de designación y sus literales.",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Boletin_de_Normas_Legales/NL20180916.pdf"
+  },
+  {
+    "unit": "10",
+    "annotation": "Extremo modificado por el Artículo 2 del Decreto Legislativo N° 1426, publicado el 16 de septiembre 2018, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "a. Las habilitaciones urbanas de unidades prediales no mayores de cinco (5) ha., que constituyan islas rústicas y que conformen un lote único, siempre y cuando no esté afecto al Plan Vial Provincial o Metropolitano.",
+      "b. Las habilitaciones urbanas de predios que cuenten con un planeamiento integral aprobado con anterioridad.",
+      "c. Las edificaciones para fines de vivienda unifamiliar, multifamiliar o condominios de vivienda unifamiliar y/o multifamiliar no mayores a cinco (5) pisos y que no superen los 3 000 m² de área construida.",
+      "d. Las obras de ampliación o remodelación de una edificación existente, con modificación estructural, aumento de área techada o cambio de uso. Asimismo, las demoliciones parciales."
+    ],
+    "reason": "El decreto cambia los literales a, b, c y d de la modalidad B. Tras el literal d imprime puntos suspensivos: los literales e y f siguen.",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Boletin_de_Normas_Legales/NL20180916.pdf"
+  },
+  {
+    "unit": "29",
+    "annotation": "Numeral 29.1 derogado por la Única Disposición Complementaria Derogatoria del Decreto Legislativo Nº 1568, publicado el 28 mayo 2023, a partir de la vigencia del citado Decreto Legislativo.",
+    "action": "awaiting-regulation",
+    "reason": "El Decreto Legislativo 1568 rige 180 días calendario después de que se publique su reglamento. No se halló un reglamento aprobado.",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/Decretos/Legislativos/2023/DL-1568.pdf"
+  },
+  {
+    "unit": "30",
+    "annotation": "Artículo derogado por la Única Disposición Complementaria Derogatoria del Decreto Legislativo Nº 1595, publicado el 17 diciembre 2023.",
+    "action": "awaiting-regulation",
+    "reason": "El Decreto Legislativo 1595 rige 120 días hábiles después de que se publique su reglamento. No se halló un reglamento aprobado.",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/Decretos/Legislativos/2023/DL-1595.pdf"
+  },
+  {
+    "unit": "36",
+    "annotation": "Extremo modificado por el Artículo 2 del Decreto Legislativo N° 1469, publicado el 24 abril 2020, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "El Reglamento Nacional de Edificaciones y el Código de Estandarización"
+    ],
+    "reason": "El decreto cambia el primer párrafo, que nombra las normas técnicas nacionales.",
+    "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1175245"
+  }
+]

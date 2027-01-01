@@ -1,0 +1,141 @@
+{
+  "bill": "05257/2022-CR",
+  "joined_bills": [
+    "01526/2021-CR",
+    "01733/2021-CR",
+    "05334/2022-CR",
+    "05431/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-05-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32026 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, SOBRE LOS ALCANCES DE LA LEGÍTIMA DEFENSA"
+    },
+    {
+      "date": "2024-05-15",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 32026"
+    },
+    {
+      "date": "2024-05-15",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, SOBRE LOS ALCANCES DE LA LEGÍTIMA DEFENSA (ALLANAMIENTO)"
+    },
+    {
+      "date": "2024-05-09",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ALLANAMIENTO · 76 votos a favor, 18 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ4MjA3/pdf",
+      "tally": {
+        "in_favor": 76,
+        "against": 18,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2024-05-07",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE MAYO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-04-17",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - ALLANAMIENTO - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, SOBRE LOS ALCANCES DE LA LEGÍTIMA DEFENSA (EN RELATORÍA 17/04/2024)"
+    },
+    {
+      "date": "2023-11-14",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2023-11-13",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+    },
+    {
+      "date": "2023-10-20",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 57 - LEY QUE MODIFICA EL CÓDIGO PENAL Y EL CÓDIGO PROCESAL PENAL SOBRE LOS ALCANCES DE LA RESPONSABILIDAD PENAL EN CASO DE LEGÍTIMA DEFENSA"
+    },
+    {
+      "date": "2023-10-18",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN – TEXTO SUSTITUTORIO (ACLARACIÓN) · 81 votos a favor, 11 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3OTc3/pdf",
+      "tally": {
+        "in_favor": 81,
+        "against": 11,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2023-10-16",
+      "state": "ACLARACIÓN",
+      "detail": "ACLARACIÓN PRESENTADA POR LA PRESIDENTA DE LA COMISIÓN DE JUSTICIA, CONGRESISTA RIVAS CHACARA"
+    },
+    {
+      "date": "2023-09-21",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA EXONERACIÓN DE LA SEGUNDA VOTACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3OTM3/pdf"
+    },
+    {
+      "date": "2023-09-21",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN DE LA EXONERACIÓN DE SEGUNDA VOTACIÓN, PRESENTADA POR LA CONGRESISTA LUQUE IBARRA"
+    },
+    {
+      "date": "2023-09-21",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 78 votos a favor, 19 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ4MTYx/pdf",
+      "tally": {
+        "in_favor": 78,
+        "against": 19,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2023-09-21",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 79 votos a favor, 19 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ4MTIx/pdf",
+      "tally": {
+        "in_favor": 79,
+        "against": 19,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2023-09-21",
+      "state": "EN DEBATE - PLENO",
+      "detail": "DURANTE LA SESIÓN DEL PLENO SE ACUMULARON LOS PROYECTOS DE LEY 5334 Y 5431 AL DICTAMEN DE LA COMISIÓN DE JUSTICIA RECAÍDO EN EL PROYECTO DE LEY 621 Y OTROS"
+    },
+    {
+      "date": "2023-09-19",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 19 DE SETIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-09-04",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 4 DE SETIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-07-04",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PENAL Y EL CÓDIGO PROCESAL PENAL SOBRE LOS ALCANCES DE LA RESPONSABILIDAD PENAL EN CASO DE LEGÍTIMA DEFENSA (EN RELATORÍA 05/07/2023)"
+    },
+    {
+      "date": "2023-06-08",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2023-06-06",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL CÓDIGO PENAL Y EXIME DE RESPONSABILIDAD PENAL EN CASO DE LEGÍTIMA DEFENSA"
+    }
+  ]
+}

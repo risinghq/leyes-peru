@@ -1,0 +1,23 @@
+{
+  "bill": "01419/1995-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/1258ACB04668C37D0525775E00785EE0?OpenDocument",
+  "steps": [
+    {
+      "date": "1996-06-15",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el Proyecto de Ley Nº 1419/95-CR; rectificada la votación, ratificó el resultado por 63 votos a favor y 18 en contra. La transcripción no informa abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/3C3510F42CCCB3B3052578160059FBDA/$FILE/SLO-1995-15D.pdf#page=56",
+      "tally": {
+        "in_favor": 63,
+        "against": 18
+      }
+    },
+    {
+      "date": "1996-06-21",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26630",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/156df790c586d9f50525775e00782acc/$FILE/26630-LEY.pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "bill": "00243/2001-CR",
+  "joined_bills": [
+    "01089/2001-CR",
+    "01242/2001-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00243",
+  "steps": [
+    {
+      "date": "2002-05-23",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el texto sustitutorio sobre el ejercicio ilegal de la medicina y de la profesión por 52 votos a favor, 25 en contra y 4 abstenciones. La ficha del expediente agrupa los Proyectos 243, 1089 y 1242/2001-CR; el acta del Pleno nombra los Proyectos 243, 1089 y 1272. La diferencia entre 1242 y 1272 queda sin conciliar.",
+      "source": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/EB9C536BA9BAD72005256D810053DBC0",
+      "tally": {
+        "in_favor": 52,
+        "against": 25,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2002-06-14",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27754, que modifica los artículos 290 y 363 del Código Penal.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27754.pdf"
+    }
+  ]
+}

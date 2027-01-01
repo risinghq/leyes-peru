@@ -1,0 +1,114 @@
+{
+  "bill": "01157/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-05-03",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31733 - LEY DEL INSTITUTO GEOFÍSICO DEL PERÚ"
+    },
+    {
+      "date": "2023-05-02",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31733"
+    },
+    {
+      "date": "2023-05-02",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY DEL INSTITUTO GEOFÍSICO DEL PERÚ (INSISTENCIA)"
+    },
+    {
+      "date": "2023-04-13",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 95 votos a favor, 1 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA2MTM0/pdf",
+      "tally": {
+        "in_favor": 95,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-04-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE ABRIL DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-03-28",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 24 DE MARZO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2022-12-19",
+      "state": "CON DICTAMEN",
+      "detail": "Ciencia, Innovación y Tecnología · POR UNANIMIDAD - INSISTENCIA - LEY DEL INSTITUTO GEOFÍSICO DEL PERÚ"
+    },
+    {
+      "date": "2022-08-17",
+      "state": "EN COMISIÓN",
+      "detail": "Ciencia, Innovación y Tecnología"
+    },
+    {
+      "date": "2022-08-17",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "date": "2022-07-25",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 254 - LEY DEL INSTITUTO GEOFÍSICO DEL PERÚ"
+    },
+    {
+      "date": "2022-07-14",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 106 votos a favor, 1 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDA2MzE=/pdf",
+      "tally": {
+        "in_favor": 106,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-07-14",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 106 votos a favor, 1 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDA2MzA=/pdf",
+      "tally": {
+        "in_favor": 106,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-07-13",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CIENCIA"
+    },
+    {
+      "date": "2022-07-06",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-05-23",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 23 DE MAYO DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2022-05-03",
+      "state": "CON DICTAMEN",
+      "detail": "Ciencia, Innovación y Tecnología · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY DEL INSTITUTO GEOFÍSICO DEL PERÚ"
+    },
+    {
+      "date": "2022-01-21",
+      "state": "EN COMISIÓN",
+      "detail": "Ciencia, Innovación y Tecnología"
+    },
+    {
+      "date": "2022-01-18",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE PROMUEVE EL FORTALECIMIENTO DEL INSTITUTO GEOFÍSICO DEL PERÚ - IGP"
+    }
+  ]
+}

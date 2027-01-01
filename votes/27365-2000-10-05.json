@@ -1,0 +1,28 @@
+{
+  "date": "2000-10-05",
+  "body": "Pleno del Congreso",
+  "session": "PLO-2000-13",
+  "stage": "first-vote",
+  "text": "Ley de reforma constitucional que elimina la reelección presidencial inmediata y modifica la duración del mandato del presidente, vicepresidentes y congresistas de la República elegidos en las elecciones generales de 2000",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2000/sesi%C3%B3n_13_-_plo_2000_(5-10-2000).pdf#page=28",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 102,
+      "against": 1,
+      "abstain": 6,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2000/sesi%C3%B3n_13_-_plo_2000_(5-10-2000).pdf#page=28"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2000/sesi%C3%B3n_13_-_plo_2000_(5-10-2000).pdf#page=28",
+    "locator": "Lista impresa tras el anuncio del resultado",
+    "method": "texto del Diario",
+    "tally": {
+      "in_favor": 102,
+      "against": 1,
+      "abstain": 6
+    }
+  }
+}

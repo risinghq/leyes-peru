@@ -1,0 +1,81 @@
+{
+  "bill": "04185/2022-CR",
+  "joined_bills": [
+    "00500/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2023-05-30",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31755 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1256, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE PREVENCIÓN Y ELIMINACIÓN DE BARRERAS BUROCRÁTICAS"
+    },
+    {
+      "date": "2023-05-27",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31755"
+    },
+    {
+      "date": "2023-05-09",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 213 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1256, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE PREVENCIÓN Y ELIMINACIÓN DE BARRERAS BUROCRÁTICAS"
+    },
+    {
+      "date": "2023-04-27",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA SEGUNDA VOTACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTkyMTU=/pdf"
+    },
+    {
+      "date": "2023-04-27",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN PRESENTADA POR EL CONGRESISTA MARTICORENA MENDOZA"
+    },
+    {
+      "date": "2023-04-27",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 70 votos a favor, 19 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA2NzM3/pdf",
+      "tally": {
+        "in_favor": 70,
+        "against": 19,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2023-04-12",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 73 votos a favor, 20 en contra y 12 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA2NzQx/pdf",
+      "tally": {
+        "in_favor": 73,
+        "against": 20,
+        "abstain": 12
+      }
+    },
+    {
+      "date": "2023-04-12",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE ECONOMÍA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1256, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE PREVENCIÓN Y ELIMINACIÓN DE BARRERAS BUROCRÁTICAS"
+    },
+    {
+      "date": "2023-03-22",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 22 DE MARZO DE 2023, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DEFENSA DEL CONSUMIDOR RESPECTO DEL PROYECTO DE LEY 4185; LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE ECONOMÍA, Y LA AMPLIACIÓN DE AGENDA."
+    },
+    {
+      "date": "2023-03-16",
+      "state": "CON DICTAMEN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LOS ARTÍCULOS 3, 4, 7, 8, 9, 14, 15, 16, 18, 19, 23, 24, 27, 46 Y 49 DEL DECRETO LEGISLATIVO 1256, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE PREVENCIÓN Y ELIMINACIÓN DE BARRERAS BUROCRÁTICAS (EN RELATORÍA 23/03/2023)"
+    },
+    {
+      "date": "2023-02-08",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
+    },
+    {
+      "date": "2023-02-07",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1256, LEY DE PREVENCIÓN Y ELIMINACIÓN DE BARRERAS BUROCRÁTICAS, A FIN DE IMPLEMENTAR EL ANÁLISIS DE IMPACTO REGULATORIO COMO METODOLOGÍA QUE PERMITA IDENTIFICAR Y ELIMINAR BARRERAS BUROCRÁTICAS ILEGALES DESDE SU GÉNESIS"
+    }
+  ]
+}

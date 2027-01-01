@@ -1,0 +1,35 @@
+{
+  "bill": "01372/2012-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01372",
+  "steps": [
+    {
+      "date": "2013-05-16",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 67 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/0964ac8d858cc53505257b88007501ff/$FILE/AV0137216052013.pdf#page=2",
+      "tally": {
+        "in_favor": 67,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2013-05-16",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 50 votos a favor, 21 en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/8bf45fba5f586eeb05257b880077150b/$FILE/ESV0137216052013.pdf#page=2",
+      "tally": {
+        "in_favor": 50,
+        "against": 21,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2013-06-20",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30047",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/bfd231d18e49d97805257b90004a6662/$FILE/30047.pdf"
+    }
+  ]
+}

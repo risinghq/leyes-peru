@@ -1,0 +1,20 @@
+[
+  {
+    "unit": "2",
+    "begins": "El Sistema Nacional de Evaluación, Acreditación",
+    "kind": "extraction",
+    "detail": "El lector de la publicación deforma o pierde palabras y desordena los números de los incisos. Las demás palabras coinciden."
+  },
+  {
+    "unit": "8",
+    "begins": "8.2 El Presidente es elegido, por",
+    "kind": "extraction",
+    "detail": "El lector de la publicación lee «per riodo» por «periodo»."
+  },
+  {
+    "unit": "16",
+    "begins": "a. Autónomos, administrativa y funcionalmente, como",
+    "kind": "extraction",
+    "detail": "El lector de la publicación deforma o pierde palabras y desordena los números de los incisos. Las demás palabras coinciden."
+  }
+]

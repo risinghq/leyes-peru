@@ -1,0 +1,40 @@
+{
+  "date": "2018-09-26",
+  "body": "Pleno del Congreso",
+  "session": "PLO-2018-8C",
+  "stage": "vote-before-referendum",
+  "text": "Ley que modifica el artículo 35 de la Constitución Política del Perú para regular el financiamiento de organizaciones políticas",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2018/sesi%C3%B3n_8c_-_plo_2018_(26-9-2018).pdf#page=118",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 89,
+      "against": 9,
+      "abstain": 1,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2018/sesi%C3%B3n_8c_-_plo_2018_(26-9-2018).pdf#page=118"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0318620180926.pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 89,
+      "against": 9,
+      "abstain": 1
+    }
+  },
+  "statements": {
+    "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2018/sesi%C3%B3n_8c_-_plo_2018_(26-9-2018).pdf#page=118",
+    "locator": "Anuncio del resultado",
+    "in_favor": [
+      "Zeballos Patrón",
+      "Donayre Pasquel"
+    ],
+    "against": [
+      "Vieira"
+    ],
+    "note": "El Diario suma además el voto a favor de la Presidencia y da un total de 92 a favor, 10 en contra y una abstención."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Ley General del Sistema Concursal",
+  "state": "verified",
+  "inventory_row": "16",
+  "start": "2002-10-07",
+  "articles": 142,
+  "titles_on_their_line": {
+    "except": [
+      "H830198:3743",
+      "H830198:3755",
+      "H830198:3764"
+    ]
+  },
+  "captures": [
+    {
+      "id": "H830198",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-general-sistema-concursal-ley-27809",
+    "date": "2020-06-08",
+    "running_heads": [
+      "\\A[\\s\\S]*?^TÍTULO PRELIMINAR$[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^POR TANTO:[\\s\\S]*\\Z",
+      "^(?:Ley General del|Sistema Concursal)$"
+    ]
+  },
+  "is_edition": true
+}

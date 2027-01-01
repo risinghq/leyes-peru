@@ -1,0 +1,50 @@
+{
+  "bill": "00176/2016-CR",
+  "joined_bills": [
+    "00178/2016-CR",
+    "00877/2016-CR",
+    "01026/2016-CR",
+    "00347/2016-CR"
+  ],
+  "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/00176PL20190530.pdf#page=4",
+  "steps": [
+    {
+      "date": "2018-05-10",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 91 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0017620180510.pdf#page=2",
+      "tally": {
+        "in_favor": 91,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2018-05-10",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 91 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0017620180510.pdf#page=2",
+      "tally": {
+        "in_favor": 91,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2018-06-07",
+      "state": "ACLARACIÓN APROBADA EN EL PLENO",
+      "detail": "El Pleno aprobó la aclaración del texto por 71 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVAC0017620180607.pdf#page=2",
+      "tally": {
+        "in_favor": 71,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2018-07-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "El seguimiento de 00176 agrupa 00178, 00877, 01026 y 00347. La ley modifica artículos del Código Penal y del Código de los Niños y Adolescentes para ampliar la protección frente a violencia contra mujeres e integrantes del grupo familiar."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Decreto Legislativo que crea el Programa de Compensaciones para la Competitividad",
+  "state": "verified",
+  "start": "2008-06-29",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1077",
+      "elperuano-ley-30049",
+      "elperuano-ley-30975",
+      "elperuano-ley-31922",
+      "elperuano-fe-de-erratas-decreto-legislativo-1077"
+    ]
+  },
+  "articles": 7,
+  "omitted_articles": [
+    "2"
+  ],
+  "captures": [
+    {
+      "id": "H967719",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "repeated_numbers": [
+    "H967719:64"
+  ]
+}

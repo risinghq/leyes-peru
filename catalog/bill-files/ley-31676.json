@@ -1,0 +1,80 @@
+{
+  "bill": "00839/2021-CR",
+  "joined_bills": [
+    "03625/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2023-01-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31676 - LEY QUE MODIFICA EL CÓDIGO PENAL, CON LA FINALIDAD DE REPRIMIR LAS CONDUCTAS QUE AFECTAN LOS PRINCIPIOS DE MÉRITO, IDONEIDAD Y LEGALIDAD PARA EL ACCESO A LA FUNCIÓN PÚBLICA"
+    },
+    {
+      "date": "2023-01-26",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31676"
+    },
+    {
+      "date": "2023-01-12",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 127 - LEY QUE MODIFICA EL CÓDIGO PENAL, CON LA FINALIDAD DE REPRIMIR LAS CONDUCTAS QUE AFECTAN LOS PRINCIPIOS DE MÉRITO, IDONEIDAD Y LEGALIDAD PARA EL ACCESO A LA FUNCIÓN PÚBLICA"
+    },
+    {
+      "date": "2022-12-29",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 94 votos a favor, 3 en contra y 9 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjgyNzc=/pdf",
+      "tally": {
+        "in_favor": 94,
+        "against": 3,
+        "abstain": 9
+      }
+    },
+    {
+      "date": "2022-12-28",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 92 votos a favor, 3 en contra y 8 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjgyNzY=/pdf",
+      "tally": {
+        "in_favor": 92,
+        "against": 3,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2022-12-28",
+      "state": "EN DEBATE - PLENO",
+      "detail": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 3625 AL DICTAMEN DE LA COMISIÓN DE JUSTICIA RECAÍDO EN EL PROYECTO DE LEY 839"
+    },
+    {
+      "date": "2022-11-24",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "TEXTO SUSTITUTORIO PRESENTADO POR LA COMISIÓN DE JUSTICIA Y DERECHOS HUMANOS"
+    },
+    {
+      "date": "2022-10-19",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 19 DE OCTUBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-05-23",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 23 DE MAYO DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2022-04-11",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL ARTÍCULO 381 DEL CÓDIGO PENAL, CON LA FINALIDAD DE REPRIMIR LAS CONDUCTAS QUE AFECTAN LOS PRINCIPIOS DE MÉRITO, IDONEIDAD Y LEGALIDAD PARA EL ACCESO A LA FUNCIÓN PÚBLICA (EN RELATORÍA 11/04/22)"
+    },
+    {
+      "date": "2021-11-29",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2021-11-25",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL ARTÍCULO 381 DEL CÓDIGO PENAL, INCREMENTO DE PENA A QUIENES COMETEN DELITO DE NOMBRAMIENTO O ACEPTACIÓN ILEGAL DE CARGO PÚBLICO"
+    }
+  ]
+}

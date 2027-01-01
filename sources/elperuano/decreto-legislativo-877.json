@@ -1,0 +1,10 @@
+{
+  "title": "Decreto Legislativo 877",
+  "publisher": "Diario Oficial El Peruano, publicado por el Congreso de la República",
+  "url": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00877.pdf",
+  "official": true,
+  "publication": "1996-11-07",
+  "capture": "2026-12-31",
+  "method": "Lectura óptica de la imagen del PDF, en cuatro pasadas. Donde difieren vale la que coincide con la edición del SPIJ; una palabra deformada que no existe se lee como la que trae esa edición en su lugar. Los demás pasajes dudosos se leyeron en la imagen.",
+  "sha256": "4d13bb892590773a9635a5e83a94f2340b0cf6123ad718f3b5ac0332fd735cad"
+}

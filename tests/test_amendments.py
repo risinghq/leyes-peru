@@ -200,8 +200,8 @@ class AdditionTest(LawTest):
         lines = self.history("pe-ley-igv-isc-tuo-ds-055-99-ef", "titulo-iv").splitlines()
 
         added, repealed = (line.split("\t") for line in lines)
-        self.assertEqual(added[:2] + added[-1:], ["2000-11-01", "ley-27350", "incorporado"])
-        self.assertEqual(repealed[:2] + repealed[-1:], ["2001-05-01", "decreto-legislativo-918", "derogado"])
+        self.assertEqual(added[:2] + added[-1:], ["2000-11-01", "ley-27350", "added"])
+        self.assertEqual(repealed[:2] + repealed[-1:], ["2001-05-01", "decreto-legislativo-918", "repealed"])
 
     def test_the_added_articles_follow_the_numbering_of_the_consolidated_text(self):
         self.check_texts(ENFORCEMENT, [
@@ -291,7 +291,7 @@ class RepealTest(LawTest):
     def test_a_resolution_of_the_registry_repeals_the_article(self):
         last = self.history(VEHICLES, "18").splitlines()[-1]
 
-        self.assertRegex(last, r"\A2014-09-19\tresolucion-226-2014-sunarp-sn\t.*derogado\Z")
+        self.assertRegex(last, r"\A2014-09-19\tresolucion-226-2014-sunarp-sn\t.*repealed\Z")
 
     def test_a_subitem_repealed_before_it_starts_does_not_close_its_item(self):
         self.check_texts(RECEIPTS, [(
@@ -304,7 +304,7 @@ class RepealTest(LawTest):
         diplomats = "pe-ley-servicio-diplomatico-ley-28091"
 
         self.check_texts(diplomats, [("transitorias-segunda", "2009-01-20", "a partir del quinto proceso anual de ascensos", "(*)")])
-        self.assertRegex(self.history(diplomats, "transitorias-segunda"), r"2009-01-21\tley-29318\t.*derogado")
+        self.assertRegex(self.history(diplomats, "transitorias-segunda"), r"2009-01-21\tley-29318\t.*repealed")
 
     def test_a_double_repeal_restores_article_404_and_closes_article_296_a(self):
         self.check_texts(CRIMINAL, [
@@ -520,12 +520,12 @@ class PartOfCaptureTest(WithCopy):
         history = ask("history", "111", "--law", CUSTOMS)
 
         self.assertEqual(history.returncode, 0, history.stderr)
-        self.assertRegex(history.stdout, r"2016-06-23\tdecreto-legislativo-1235\t\S+\tderogado\n")
+        self.assertRegex(history.stdout, r"2016-06-23\tdecreto-legislativo-1235\t\S+\trepealed\n")
 
     def test_a_correction_outside_the_parts_that_are_read_is_rejected(self):
-        file = f"catalogo/normas/{CUSTOMS}/correcciones.json"
+        file = f"catalog/laws/{CUSTOMS}/corrections.json"
         corrections = self.read(file)
-        self.write(file, [*corrections, {**corrections[0], "linea": "H967619:1"}])
+        self.write(file, [*corrections, {**corrections[0], "line": "H967619:1"}])
 
         result = ask("show", "1", "--law", CUSTOMS, root=self.copy)
 

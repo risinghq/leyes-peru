@@ -1,0 +1,30 @@
+{
+  "title": "Ley 32245. Adecúa la normativa electoral al proceso de elecciones del Congreso bicameral",
+  "publication": "2025-01-15",
+  "kind": "reform",
+  "law": "pe-ley-organica-elecciones-ley-26859",
+  "source": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32245-TXM.pdf",
+  "commencement": {
+    "units": [
+      "21"
+    ],
+    "start": "2025-01-16",
+    "not_before": "2025-01-16",
+    "clause": "La presente ley entra en vigor al día siguiente de su publicación",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32245-TXM.pdf",
+    "criterion": "Disposición complementaria final única. El párrafo cuarto del artículo 21 tiene su propia fecha.",
+    "separate_starts": [
+      {
+        "units": [
+          "21"
+        ],
+        "paragraph": "De conformidad con lo dispuesto por el artículo 90",
+        "start": "2026-08-02",
+        "not_before": "2025-01-16",
+        "clause": "con excepción de lo dispuesto en el párrafo cuarto del artículo 21 de la Ley 26859, Ley Orgánica de Elecciones, disposición que entra en vigor luego de culminado el proceso de Elecciones Generales 2026",
+        "source": "https://busquedas.elperuano.pe/dispositivo/NL/2538887-1",
+        "criterion": "Día siguiente de la publicación de la Resolución 2181-2026-JNE, que declaró concluido el proceso. Cada inciso pertenece al párrafo que lo introduce, así que el cuarto párrafo es el último."
+      }
+    ]
+  }
+}

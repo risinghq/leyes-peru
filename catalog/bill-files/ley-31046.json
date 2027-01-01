@@ -1,0 +1,40 @@
+{
+  "bill": "02513/2017-CR",
+  "joined_bills": [
+    "05284/2020-CR",
+    "05371/2020-CR",
+    "05793/2020-CR",
+    "06050/2020-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/02513",
+  "steps": [
+    {
+      "date": "2020-09-18",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 89 votos a favor, 35 en contra y 2 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNTS02513-20200918.pdf",
+      "tally": {
+        "in_favor": 89,
+        "against": 35,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2020-09-18",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 88 votos a favor, 36 en contra y ninguna abstención.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNESVTS02513-20200918.pdf",
+      "tally": {
+        "in_favor": 88,
+        "against": 36,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2020-09-26",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31046",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31046-LEY.pdf"
+    }
+  ]
+}

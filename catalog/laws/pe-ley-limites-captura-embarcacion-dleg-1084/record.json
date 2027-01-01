@@ -1,0 +1,32 @@
+{
+  "title": "Ley sobre límites máximos de captura por embarcación",
+  "state": "verified",
+  "start": "2008-06-29",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1084",
+      "elperuano-decreto-de-urgencia-019-2011",
+      "elperuano-decreto-de-urgencia-019-2011",
+      "elperuano-fe-de-erratas-decreto-legislativo-1084"
+    ]
+  },
+  "articles": 34,
+  "captures": [
+    {
+      "id": "H967726",
+      "first_line": "Artículo 1. Objetivos de la Ley",
+      "occurrence": 1,
+      "end_line": "POR TANTO:",
+      "annexes": [
+        {
+          "unit": "anexo",
+          "first_line": "ANEXO"
+        }
+      ]
+    }
+  ],
+  "quoted_articles": [
+    "H967726:701",
+    "H967726:712"
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "unit": "3",
+    "begins": "Consejo Nacional de Residentado",
+    "kind": "extraction",
+    "detail": "Las siglas van en un cuadro de dos columnas, y el PDF parte los nombres largos en dos líneas."
+  },
+  {
+    "unit": "3",
+    "begins": "Centro Nacional de Epidemiología",
+    "kind": "extraction",
+    "detail": "Las siglas van en un cuadro de dos columnas, y el PDF parte los nombres largos en dos líneas."
+  },
+  {
+    "unit": "3",
+    "begins": "Dirección General de Personal",
+    "kind": "extraction",
+    "detail": "Las siglas van en un cuadro de dos columnas, y el PDF parte los nombres largos en dos líneas."
+  },
+  {
+    "unit": "3",
+    "begins": "Dirección Regional de Educación",
+    "kind": "extraction",
+    "detail": "Las siglas van en un cuadro de dos columnas, y el PDF parte los nombres largos en dos líneas."
+  },
+  {
+    "unit": "3",
+    "begins": "Ministerio de Trabajo",
+    "kind": "extraction",
+    "detail": "Las siglas van en un cuadro de dos columnas, y el PDF parte los nombres largos en dos líneas."
+  },
+  {
+    "unit": "3",
+    "begins": "Plan Esencial",
+    "kind": "extraction",
+    "detail": "Las siglas van en un cuadro de dos columnas, y el PDF parte los nombres largos en dos líneas."
+  },
+  {
+    "unit": "3",
+    "begins": "Superintendencia de Banca",
+    "kind": "extraction",
+    "detail": "Las siglas van en un cuadro de dos columnas, y el PDF parte los nombres largos en dos líneas."
+  },
+  {
+    "unit": "3",
+    "begins": "Sistema Electrónico",
+    "kind": "extraction",
+    "detail": "Las siglas van en un cuadro de dos columnas, y el PDF parte los nombres largos en dos líneas."
+  },
+  {
+    "unit": "38",
+    "begins": "38.7.",
+    "kind": "variant",
+    "detail": "Cambia «georeferenciado» por «georreferenciado» y una coma por punto y coma."
+  },
+  {
+    "unit": "complementaria-transitoria-unica",
+    "begins": "Para el caso de la adquisición de los productos",
+    "kind": "variant",
+    "detail": "La edición corrige «Tecnologías Sanitaria» por «Tecnologías Sanitarias»."
+  }
+]

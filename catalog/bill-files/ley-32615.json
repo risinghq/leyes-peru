@@ -1,0 +1,129 @@
+{
+  "bill": "06265/2023-CR",
+  "joined_bills": [
+    "08185/2023-CR",
+    "08224/2023-CR",
+    "10219/2024-CR"
+  ],
+  "steps": [
+    {
+      "date": "2026-05-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32615 - LEY QUE ESTABLECE EL USO DE LA INTELIGENCIA ARTIFICIAL (IA) PARA LA PROTECCIÓN DE LA VICUÑA Y LA PREVENCIÓN DE SU CAZA FURTIVA"
+    },
+    {
+      "date": "2026-05-26",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE ESTABLECE EL USO DE LA INTELIGENCIA ARTIFICIAL (IA) PARA LA PROTECCIÓN DE LA VICUÑA Y LA PREVENCIÓN DE SU CAZA FURTIVA (INSISTENCIA)"
+    },
+    {
+      "date": "2026-05-14",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA (APROBADA) · 81 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk2NDI5/pdf",
+      "tally": {
+        "in_favor": 81,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2026-05-07",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 7 DE MAYO DE 2026, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2026-04-28",
+      "state": "CON DICTAMEN",
+      "detail": "Agraria · POR UNANIMIDAD - INSISTENCIA - LEY QUE ESTABLECE EL USO DE LA INTELIGENCIA ARTIFICIAL (IA) PARA LA PROTECCIÓN DE LA VICUÑA Y LA PREVENCIÓN DE SU CAZA FURTIVA (DERIVADO A RELATORÍA 28/04/2026)"
+    },
+    {
+      "date": "2025-12-10",
+      "state": "EN COMISIÓN",
+      "detail": "Agraria · LEY QUE ESTABLECE EL USO DE LA INTELIGENCIA ARTIFICIAL (IA) PARA LA PROTECCIÓN DE LA VICUÑA Y LA PREVENCIÓN DE SU CAZA FURTIVA"
+    },
+    {
+      "date": "2025-12-10",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTOGRAFA OBSERVADA POR EL EJECUTIVO"
+    },
+    {
+      "date": "2025-11-17",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 86 - LEY QUE ESTABLECE EL USO DE LA INTELIGENCIA ARTIFICIAL (IA) PARA LA PROTECCIÓN DE LA VICUÑA Y LA PREVENCIÓN DE SU CAZA FURTIVA"
+    },
+    {
+      "date": "2025-11-06",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA) · 61 votos a favor, 0 en contra y 14 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzQ5NTM1/pdf",
+      "tally": {
+        "in_favor": 61,
+        "against": 0,
+        "abstain": 14
+      }
+    },
+    {
+      "date": "2025-10-23",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (NO ALCANZÓ EL NÚMERO DE VOTOS)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzQ1MjE4/pdf"
+    },
+    {
+      "date": "2025-10-23",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 75 votos a favor, 0 en contra y 10 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzQ1MjE0/pdf",
+      "tally": {
+        "in_favor": 75,
+        "against": 0,
+        "abstain": 10
+      }
+    },
+    {
+      "date": "2025-10-23",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN AGRARIA - LEY QUE ESTABLECE EL USO DE LA INTELIGENCIA ARTIFICIAL (LA) PARA LA PROTECCIÓN DE LA VICUÑA Y LA PREVENCIÓN DE SU CAZA FURTIVA"
+    },
+    {
+      "date": "2025-10-09",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN AGRARIA - LEY QUE ESTABLECE EL USO DE LA INTELIGENCIA ARTIFICIAL (IA) PARA LA PROTECCIÓN DE LA VICUÑA Y LA PREVENCIÓN DE SU CAZA FURTIVA"
+    },
+    {
+      "date": "2025-09-08",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN AGRARIA - LEY QUE ESTABLECE EL USO DE LA INTELIGENCIA ARTIFICIAL (IA) PARA LA PROTECCIÓN DE LA VICUÑA Y LA PREVENCIÓN DE SU CAZA FURTIVA"
+    },
+    {
+      "date": "2025-08-18",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 18 DE AGOSTO DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-05-19",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 19 DE MAYO DE 2025, TOMÓ CONOCIMIENTO DE LOS DICTÁMENES Y LOS INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2025-04-02",
+      "state": "CON DICTAMEN",
+      "detail": "Agraria · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE ESTABLECE EL USO DE LA INTELIGENCIA ARTIFICIAL (IA) PARA LA PROTECCIÓN DE LA VICUÑA Y LA PREVENCIÓN DE SU CAZA FURTIVA (EN RELATORÍA 2/4/2025)"
+    },
+    {
+      "date": "2025-03-10",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 26496, QUE APRUEBA EL RÉGIMEN DE PROPIEDAD DE LOS CAMÉLIDOS SUDAMERICANOS, ASÍ COMO LAS SANCIONES POR CAZARLOS, CAPTURARLOS, SUSTRAERLOS O · COMERCIALIZARLOS, A FIN DE GARANTIZAR LA PROTECCIÓN DE LAS VICUÑAS FRENTE A LA CAZA FURTIVA"
+    },
+    {
+      "date": "2023-11-02",
+      "state": "EN COMISIÓN",
+      "detail": "Agraria · Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2023-10-30",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE GARANTIZA LA PROTECCIÓN DE LAS VICUÑAS FRENTE A LA CAZA FURTIVA"
+    }
+  ]
+}

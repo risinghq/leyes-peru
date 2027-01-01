@@ -1,0 +1,28 @@
+{
+  "date": "2020-07-03",
+  "body": "Pleno del Congreso",
+  "session": "PLO-2020-14",
+  "stage": "first-vote",
+  "text": "Eliminación de la inmunidad parlamentaria, texto sustitutorio",
+  "result": "short-of-the-required-votes",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2020/sesion_14_-_plo_2020_(3-7-2020).pdf#page=382",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 82,
+      "against": 14,
+      "abstain": 25,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2020/sesion_14_-_plo_2020_(3-7-2020).pdf#page=382"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VN04855-20200703.pdf#page=1",
+    "locator": "Votación nominal (artículo 27-A del Reglamento)",
+    "method": "lectura visual",
+    "tally": {
+      "in_favor": 82,
+      "against": 14,
+      "abstain": 25
+    }
+  }
+}

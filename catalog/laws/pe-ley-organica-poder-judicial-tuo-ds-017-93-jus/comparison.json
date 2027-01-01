@@ -1,0 +1,62 @@
+[
+  {
+    "unit": "53",
+    "begins": "b) Las pretensiones concernientes",
+    "kind": "reference-erratum",
+    "detail": "La referencia imprime «VIIl». La Ley 28457 cita el capítulo VIII.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28457.pdf"
+    ]
+  },
+  {
+    "unit": "108",
+    "begins": "La gestión administativa",
+    "kind": "unpublished-erratum",
+    "detail": "El SPIJ imprime «administativa» y la referencia «administrativa»."
+  },
+  {
+    "unit": "243",
+    "begins": "El que no se reincorpora",
+    "kind": "reference-erratum",
+    "detail": "La referencia corta la frase después de «hay obligación»."
+  },
+  {
+    "unit": "288",
+    "begins": "12.- Ejercer obligatoriamente",
+    "kind": "unpublished-erratum",
+    "detail": "El SPIJ imprime «realizace», como el Decreto Legislativo 767, y la referencia «realizase»."
+  },
+  {
+    "unit": "finales-y-transitorias-trigesima-segunda",
+    "begins": "El Decreto Legislativo Nº 767",
+    "kind": "variant",
+    "detail": "El SPIJ escribe «04 de Diciembre» y la referencia «4 de diciembre»."
+  },
+  {
+    "unit": "reference",
+    "begins": "cuya conformacion y presidencia se regulan",
+    "kind": "other-version",
+    "detail": "La referencia conserva la remisión del artículo 30 que retira la sentencia 00004-2006-PI/TC.",
+    "sources": [
+      "https://www.tc.gob.pe/jurisprudencia/2006/00004-2006-AI.pdf"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "articulos 63 64 65",
+    "kind": "not-of-the-law",
+    "detail": "Lista de artículos derogados que la edición imprime en lugar de su texto."
+  },
+  {
+    "unit": "reference",
+    "begins": "articulos 178 179 180",
+    "kind": "not-of-the-law",
+    "detail": "Lista de artículos derogados que la edición imprime en lugar de su texto."
+  },
+  {
+    "unit": "reference",
+    "begins": "articulos 203 204 205",
+    "kind": "not-of-the-law",
+    "detail": "Lista de artículos derogados que la edición imprime en lugar de su texto."
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "title": "Ley de Protección y Bienestar Animal",
+  "state": "verified",
+  "inventory_row": "58",
+  "start": "2016-01-09",
+  "articles": 34,
+  "captures": [
+    {
+      "id": "H1144263",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "ANEXO",
+      "annexes": [
+        {
+          "unit": "anexo",
+          "first_line": "ANEXO",
+          "end_line": "Comuníquese al señor"
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-proteccion-bienestar-animal-ley-30407",
+    "date": "2023-06-29",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+    ]
+  }
+}

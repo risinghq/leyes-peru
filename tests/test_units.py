@@ -248,7 +248,7 @@ class CommandTest(LawTest):
         for arguments in [
             ("show", "1", *code),
             ("search", "pena", *code),
-            ("ingest", "H682678", "fuentes/spij/H682678.txt", "--reviewed"),
+            ("ingest", "H682678", "sources/spij/H682678.txt", "--reviewed"),
         ]:
             with self.subTest(arguments[0]):
                 self.assertNotEqual(ask(*arguments).returncode, 0)
@@ -257,7 +257,7 @@ class CommandTest(LawTest):
         result = ask("bill", "02662")
 
         self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertIn("favor 69, contra 35", result.stdout)
+        self.assertIn("in favor 69, against 35", result.stdout)
 
     def test_the_votes_of_a_legislator_cover_several_votes(self):
         result = ask("votes", "--legislator", "Limachi")

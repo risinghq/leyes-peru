@@ -1,0 +1,23 @@
+{
+  "title": "Ley que regula la Participación del Poder Ejecutivo en el Nombramiento y Designación de Funcionarios Públicos",
+  "state": "verified",
+  "inventory_row": "120020",
+  "start": "2001-12-15",
+  "articles": 8,
+  "captures": [
+    {
+      "id": "H818077",
+      "first_line": "Artículo 1.- Forma de nombramiento",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-nombramiento-funcionarios-ley-27594",
+    "date": "2025-12-25",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.)",
+      "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+    ]
+  }
+}

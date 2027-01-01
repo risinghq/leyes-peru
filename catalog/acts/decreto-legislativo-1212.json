@@ -1,0 +1,30 @@
+{
+  "title": "Decreto Legislativo 1212. Refuerza las facultades sobre eliminación de barreras burocráticas",
+  "law": "pe-disposiciones-propiedad-industrial-dleg-1075",
+  "publication": "2015-09-24",
+  "kind": "amendment",
+  "source": "https://busquedas.elperuano.pe/dispositivo/NL/1291565-2",
+  "commencement": {
+    "start": "2015-10-24",
+    "not_before": "2015-09-25",
+    "clause": "El presente Decreto Legislativo entrará en vigencia a los treinta (30) días calendario de su publicación en el diario oficial El Peruano",
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/1291565-2",
+    "criterion": "El cómputo excluye el día inicial, como manda el artículo 183 del Código Civil.",
+    "separate_starts": [
+      {
+        "law": "pe-disposiciones-propiedad-industrial-dleg-1075",
+        "units": [
+          "30",
+          "53",
+          "85",
+          "90"
+        ],
+        "start": "2017-06-29",
+        "not_before": "2015-09-25",
+        "clause": "salvo lo dispuesto en el artículo 6 el cual entrará en vigencia con la publicación del Decreto Supremo",
+        "source": "https://busquedas.elperuano.pe/dispositivo/NL/1291565-2",
+        "criterion": "La disposición derogatoria quita los artículos 30, 53, 85 y 90 del Decreto Legislativo 1075 cuando empieza a regir el artículo 6. El Decreto Supremo 071-2017-PCM se publicó el 29 de junio de 2017 (https://busquedas.elperuano.pe/dispositivo/NL/1538903-4)."
+      }
+    ]
+  }
+}

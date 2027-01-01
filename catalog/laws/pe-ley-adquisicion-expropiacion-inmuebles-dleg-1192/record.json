@@ -1,0 +1,35 @@
+{
+  "title": "Decreto Legislativo que aprueba la Ley Marco de Adquisición y Expropiación de inmuebles, transferencia de inmuebles de propiedad del Estado, liberación de Interferencias y dicta otras medidas para la ejecución de obras de infraestructura",
+  "state": "verified",
+  "start": "2015-08-24",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1192",
+      "elperuano-decreto-de-urgencia-003-2020",
+      "elperuano-decreto-legislativo-1210",
+      "elperuano-decreto-legislativo-1330",
+      "elperuano-decreto-legislativo-1366",
+      "elperuano-decreto-legislativo-1486",
+      "elperuano-decreto-legislativo-1559",
+      "elperuano-decreto-legislativo-1668",
+      "elperuano-decreto-legislativo-1726",
+      "elperuano-decreto-legislativo-1759",
+      "elperuano-fe-de-erratas-decreto-legislativo-1192"
+    ]
+  },
+  "articles": 65,
+  "captures": [
+    {
+      "id": "H1134883",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "Dado en la Casa de Gobierno, Lima, a los veintitrés días"
+    }
+  ],
+  "additions": {
+    "H1134883:2144": {
+      "annotation": "H1134883:2454",
+      "act": "decreto-legislativo-1726"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "bill": "00619/2016-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00619",
+  "steps": [
+    {
+      "date": "2017-11-02",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00619/2016-CR imprime «Aprobado 1ra. votación». · 100 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0061920171102..pdf",
+      "tally": {
+        "in_favor": 100,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2017-11-02",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00619/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 96 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0061920171102..pdf",
+      "tally": {
+        "in_favor": 96,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2017-12-05",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30690",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30690-LEY.pdf"
+    }
+  ]
+}

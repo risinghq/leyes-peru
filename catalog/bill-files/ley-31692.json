@@ -1,0 +1,63 @@
+{
+  "bill": "02552/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-02-22",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31692 - LEY QUE GARANTIZA LA PUBLICACIÓN DE LAS RESOLUCIONES DEL INSTITUTO NACIONAL DE DEFENSA DE LA COMPETENCIA Y DE LA PROTECCIÓN DE LA PROPIEDAD INTELECTUAL (INDECOPI)"
+    },
+    {
+      "date": "2023-02-21",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31692"
+    },
+    {
+      "date": "2023-02-07",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 148 - LEY QUE GARANTIZA LA PUBLICACIÓN DE LAS RESOLUCIONES DEL INSTITUTO NACIONAL DE DEFENSA DE LA COMPETENCIA Y DE LA PROTECCIÓN DE LA PROPIEDAD INTELECTUAL (INDECOPI)"
+    },
+    {
+      "date": "2023-01-26",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 110 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzQyOTE=/pdf",
+      "tally": {
+        "in_favor": 110,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-01-26",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 109 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzQyOTA=/pdf",
+      "tally": {
+        "in_favor": 109,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-01-16",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 16 DE ENERO DE 2023, ACORDÓ LA EXONERACIÓN DEL PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE DEFENSA DEL CONSUMIDOR Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-01-12",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE GARANTIZA LA PUBLICACIÓN DE LAS RESOLUCIONES DEL INSTITUTO NACIONAL DE DEFENSA DE LA COMPETENCIA Y DE LA PROTECCIÓN DE LA PROPIEDAD INTELECTUAL (INDECOPI) (EN RELATORÍA 12/01/2023)"
+    },
+    {
+      "date": "2022-07-13",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
+    },
+    {
+      "date": "2022-07-11",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE GARANTIZA LA PUBLICACIÓN DE LAS RESOLUCIONES DEL INDECOPI EN BENEFICIOS DEL CONSUMIDOR"
+    }
+  ]
+}

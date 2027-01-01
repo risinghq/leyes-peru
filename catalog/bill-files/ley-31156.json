@@ -1,0 +1,35 @@
+{
+  "bill": "05870/2020-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05870",
+  "steps": [
+    {
+      "date": "2021-03-08",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 05870/2020-CR imprime «Aprobado 1ra. votación». · 79 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0587020210308.pdf",
+      "tally": {
+        "in_favor": 79,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2021-03-08",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 05870/2020-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno virtual». · 77 votos a favor, 1 en contra y 0 abstenciones",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0587020210308.pdf#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2021-04-07",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31156",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31156-LEY.pdf"
+    }
+  ]
+}

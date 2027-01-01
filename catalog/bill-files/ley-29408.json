@@ -1,0 +1,38 @@
+{
+  "bill": "02257/2007-CR",
+  "joined_bills": [
+    "02366/2007-GL",
+    "02422/2007-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/C66E8C211C5398890525741E00699720?OpenDocument",
+  "steps": [
+    {
+      "date": "2009-09-10",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el proyecto en primera votación por 61 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/c539e0d0de501fed05257634004ef2e9/$FILE/AV02257100909.pdf#page=2",
+      "tally": {
+        "in_favor": 61,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2009-09-10",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno aprobó la exoneración de segunda votación por 60 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/8bc9d2b535edb0a405257634004f0f12/$FILE/AVSV02257100909.pdf#page=2",
+      "tally": {
+        "in_favor": 60,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2009-09-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29408",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/8c93d880a616df7205257639005ceca7/$FILE/29408.pdf"
+    }
+  ]
+}

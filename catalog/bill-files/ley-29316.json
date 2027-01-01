@@ -1,0 +1,35 @@
+{
+  "bill": "02959/2008-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/74268A9BCF63D0F505257538006B1834?OpenDocument",
+  "steps": [
+    {
+      "date": "2009-01-13",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el proyecto por 61 votos a favor, 29 en contra y 6 abstenciones; la hoja consigna votos orales manuscritos.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/947a3f228f667c62052575550059d416/$FILE/AV02959130109.pdf#page=2",
+      "tally": {
+        "in_favor": 61,
+        "against": 29,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2009-01-13",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno aprobó la exoneración por 60 votos a favor, 32 en contra y 3 abstenciones; la hoja consigna votos orales manuscritos.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/94890bb23aec6a57052575550059f4cd/$FILE/AVSV02959130109.pdf#page=2",
+      "tally": {
+        "in_favor": 60,
+        "against": 32,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2009-01-14",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29316",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/7159f515c4fe783005257554006e25e8/$FILE/29316.pdf"
+    }
+  ]
+}

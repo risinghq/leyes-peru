@@ -1,0 +1,73 @@
+{
+  "bill": "00154/2021-PJ",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-10-26",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31591 - LEY QUE MODIFICA EL TEXTO ÚNICO ORDENADO DEL CÓDIGO PROCESAL CIVIL, APROBADO POR EL DECRETO LEGISLATIVO 768, Y SUS MODIFICATORIAS, A FIN DE OPTIMIZAR EL RECURSO DE CASACIÓN PARA FORTALECER LAS FUNCIONES DE LA CORTE SUPREMA DE JUSTICIA DE LA REPÚBLICA Y DICTA OTRAS DISPOSICIONES"
+    },
+    {
+      "date": "2022-10-26",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31591"
+    },
+    {
+      "date": "2022-10-04",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 23 - LEY QUE MODIFICA EL TEXTO ÚNICO ORDENADO DEL CÓDIGO PROCESAL CIVIL, APROBADO POR EL DECRETO LEGISLATIVO 768, Y SUS MODIFICATORIAS, A FIN DE OPTIMIZAR EL RECURSO DE CASACIÓN PARA FORTALECER LAS FUNCIONES DE LA CORTE SUPREMA DE JUSTICIA DE LA REPÚBLICA Y DICTA OTRAS DISPOSICIONES."
+    },
+    {
+      "date": "2022-09-22",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 102 votos a favor, 2 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTUzMjg=/pdf",
+      "tally": {
+        "in_favor": 102,
+        "against": 2,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2022-09-22",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 102 votos a favor, 3 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTUzMjk=/pdf",
+      "tally": {
+        "in_favor": 102,
+        "against": 3,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2022-09-22",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA"
+    },
+    {
+      "date": "2022-09-22",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO PRESENTADO POR LA COMISIÓN DE JUSTICIA Y DERECHOS HUMANOS"
+    },
+    {
+      "date": "2022-09-14",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE SETIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-06-07",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PROCESAL CIVIL A FIN DE OPTIMIZAR EL RECURSO DE CASACIÓN PARA FORTALECER LAS FUNCIONES DE LA CORTE SUPREMA DE JUSTICIA DE LA REPÚBLICA Y DICTA OTRAS DISPOSICIONES (EN RELATORÍA 07/06/22)"
+    },
+    {
+      "date": "2021-09-13",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2021-09-08",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LOS ARTÍCULOS 367, 370, 373, 376, 377, 387, 391 392, 392-A, 393, 401, 403 DEL CÓDIGO PROCESAL CIVIL, ARTÍCULOS 23, 33B.2 DE LA LEY 26979"
+    }
+  ]
+}

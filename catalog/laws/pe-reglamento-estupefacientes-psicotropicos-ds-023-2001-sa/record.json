@@ -1,0 +1,75 @@
+{
+  "title": "Reglamento de Estupefacientes, Psicotrópicos y Otras Sustancias Sujetas a Fiscalización Sanitaria",
+  "state": "verified",
+  "inventory_row": "30001",
+  "start": "2001-07-23",
+  "articles": 67,
+  "captures": [
+    {
+      "id": "H810725",
+      "first_line": "TITULO PRIMERO",
+      "occurrence": 1,
+      "end_line": "ANEXO Nº 1",
+      "annexes": [
+        {
+          "unit": "anexo-1",
+          "first_line": "ANEXO Nº 1",
+          "end_line": "ANEXO Nº 2"
+        },
+        {
+          "unit": "anexo-2-lista-i-a",
+          "first_line": "LISTA I A *"
+        },
+        {
+          "unit": "anexo-2-lista-i-b",
+          "first_line": "LISTA I B *"
+        },
+        {
+          "unit": "anexo-2-lista-ii-a",
+          "first_line": "LISTA II A"
+        },
+        {
+          "unit": "anexo-2-lista-ii-b",
+          "first_line": "LISTA II B"
+        },
+        {
+          "unit": "anexo-2-lista-iii-a",
+          "first_line": "LISTA III A"
+        },
+        {
+          "unit": "anexo-2-lista-iii-b",
+          "first_line": "LISTA III B"
+        },
+        {
+          "unit": "anexo-2-lista-iii-c",
+          "first_line": "LISTA III C"
+        },
+        {
+          "unit": "anexo-2-lista-iv-a",
+          "first_line": "LISTA IV A"
+        },
+        {
+          "unit": "anexo-2-lista-iv-b",
+          "first_line": "LISTA IV B"
+        },
+        {
+          "unit": "anexo-2-lista-v",
+          "first_line": "LISTA V"
+        },
+        {
+          "unit": "anexo-2-lista-vi",
+          "first_line": "LISTA VI"
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-estupefacientes-psicotropicos-ds-023-2001-sa",
+    "date": "2026-05-17",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRIMERO$)",
+      "^ANEXO N° 2\\s+DE LAS SUSTANCIAS SOMETIDAS\\s+A FISCALIZACIÓN$"
+    ]
+  },
+  "is_edition": true
+}

@@ -1,0 +1,41 @@
+{
+  "bill": "00737/2016-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00737",
+  "steps": [
+    {
+      "date": "2017-01-13",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La Comisión Permanente aprobó el texto por 16 votos a favor, 4 en contra y ninguna abstención.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVCP0073720170113.pdf#page=2",
+      "tally": {
+        "in_favor": 16,
+        "against": 4,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2017-01-13",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00737/2016-PE imprime «Dispensado 2da Votación - por Acuerdo de la Junta de Portavoces».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/7583BDFFAA7F8BEB052580820080615C"
+    },
+    {
+      "date": "2017-01-31",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó una aclaración del texto por 21 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVCP0073720170131.pdf#page=2",
+      "tally": {
+        "in_favor": 21,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2017-02-23",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30541",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30541-LEY.pdf"
+    }
+  ]
+}

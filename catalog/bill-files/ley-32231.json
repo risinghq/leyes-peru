@@ -1,0 +1,90 @@
+{
+  "bill": "04567/2022-CR",
+  "joined_bills": [
+    "04248/2022-JNE"
+  ],
+  "steps": [
+    {
+      "date": "2025-01-09",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32231 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, A FIN DE OTORGAR INCENTIVOS PARA EL CUMPLIMIENTO DE LA LABOR DE MIEMBRO DE MESA"
+    },
+    {
+      "date": "2025-01-08",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32231"
+    },
+    {
+      "date": "2024-12-12",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 121 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, A FIN DE OTORGAR INCENTIVOS PARA EL CUMPLIMIENTO DE LA LABOR DE MIEMBRO DE MESA"
+    },
+    {
+      "date": "2024-12-04",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 90 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjcwODIz/pdf",
+      "tally": {
+        "in_favor": 90,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2024-12-04",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 88 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ2ODcy/pdf",
+      "tally": {
+        "in_favor": 88,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2024-12-04",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN (11:29 HORAS) - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, A FIN DE OTORGAR INCENTIVOS PARA EL CUMPLIMIENTO DE LA LABOR DE MIEMBRO DE MESA"
+    },
+    {
+      "date": "2024-12-04",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, A FIN DE OTORGAR INCENTIVOS PARA EL CUMPLIMIENTO DE LA LABOR DE MIEMBRO DE MESA"
+    },
+    {
+      "date": "2024-12-02",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 2 DE DICIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-08-29",
+      "state": "ORDEN DEL DÍA",
+      "detail": "POR CULMINACIÓN DE LEGISLATURA 2022-2023"
+    },
+    {
+      "date": "2023-06-21",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 21 DE JUNIO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-06-06",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 6 DE JUNIO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-05-26",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, PARA OTORGAR INCENTIVOS PARA EL CUMPLIMIENTO DE LA LABOR DE MIEMBRO DE MESA (EN RELATORÍA 26/05/2023)"
+    },
+    {
+      "date": "2023-03-28",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento"
+    },
+    {
+      "date": "2023-03-24",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, OTORGANDO INCENTIVOS A LOS MIEMBROS DE MESA"
+    }
+  ]
+}

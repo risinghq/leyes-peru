@@ -1,0 +1,70 @@
+{
+  "bill": "05266/2022-CR",
+  "joined_bills": [
+    "03843/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-03-22",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32266 - LEY QUE MODIFICA EL CÓDIGO PROCESAL CIVIL, A FIN DE AMPLIAR LA REPRESENTACIÓN PROCESAL EN LOS PROCESOS DE ALIMENTOS"
+    },
+    {
+      "date": "2025-03-11",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 191 - LEY QUE MODIFICA EL CÓDIGO PROCESAL CIVIL, A FIN DE AMPLIAR LA REPRESENTACIÓN PROCESAL EN LOS PROCESOS DE ALIMENTOS"
+    },
+    {
+      "date": "2025-03-06",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 86 votos a favor, 0 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzA4MTU3/pdf",
+      "tally": {
+        "in_favor": 86,
+        "against": 0,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2025-03-06",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 91 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjY1MzY4/pdf",
+      "tally": {
+        "in_favor": 91,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2025-03-06",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PROCESAL CIVIL, A FIN DE AMPLIAR LA REPRESENTACIÓN PROCESAL EN LOS PROCESOS DE ALIMENTOS"
+    },
+    {
+      "date": "2025-03-04",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 4 DE MARZO DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-09-04",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 4 DE SETIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-06-27",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL TEXTO ÚNICO ORDENADO DEL CÓDIGO PROCESAL CIVIL, RESOLUCIÓN MINISTERIAL 010-93-JUS, A FIN DE AMPLIAR LA REPRESENTACIÓN PROCESAL EN LOS PROCESOS DE ALIMENTOS (EN RELATORÍA 27/06/2023)"
+    },
+    {
+      "date": "2023-06-08",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2023-06-07",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE INCORPORA EL NUMERAL 9 AL ARTICULO 561 DEL CÓDIGO PROCESAL CIVIL, A FIN DE GARANTIZAR LA DEBIDA REPRESENTACIÓN Y EL PRINCIPIO DEL INTERÉS SUPERIOR DEL NIÑO"
+    }
+  ]
+}

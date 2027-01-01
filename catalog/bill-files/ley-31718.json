@@ -1,0 +1,132 @@
+{
+  "bill": "00836/2021-MP",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-03-24",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31718 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 52, LEY ORGÁNICA DEL MINISTERIO PÚBLICO, PARA ASEGURAR EL FUNCIONAMIENTO PERMANENTE DE LA JUNTA DE FISCALES SUPREMOS"
+    },
+    {
+      "date": "2023-03-23",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31718"
+    },
+    {
+      "date": "2023-03-09",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 168 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 52, LEY ORGÁNICA DEL MINISTERIO PÚBLICO, PARA ASEGURAR EL FUNCIONAMIENTO PERMANENTE DE LA JUNTA DE FISCALES SUPREMOS"
+    },
+    {
+      "date": "2023-03-03",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN AL TEXTO SUSTITUTORIO APROBADO · 94 votos a favor, 4 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA1NzY4/pdf",
+      "tally": {
+        "in_favor": 94,
+        "against": 4,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2023-03-03",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN RESPECTO DE LA ACLARACIÓN AL TEXTO SUSTITUTORIO APROBADO · 86 votos a favor, 10 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/ODMwNDY=/pdf",
+      "tally": {
+        "in_favor": 86,
+        "against": 10,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2023-02-17",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACÍON A LA VOTACIÓN DE LA ACLARACIÓN, PRESENTADA POR EL CONGRESISTA GONZA CASTILLO"
+    },
+    {
+      "date": "2023-02-17",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN AL TEXTO SUSTITUTORIO APROBADO · 87 votos a favor, 3 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA1Nzgx/pdf",
+      "tally": {
+        "in_favor": 87,
+        "against": 3,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2023-01-26",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN AL TEXTO SUSTITUTORIO APROBADO · 107 votos a favor, 1 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA1Nzc2/pdf",
+      "tally": {
+        "in_favor": 107,
+        "against": 1,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2023-01-19",
+      "state": "ACLARACIÓN",
+      "detail": "ACLARACIÓN PRESENTADA POR EL PRESIDENTE DE LA COMISIÓN DE JUSTICIA, CONGRESISTA GONZA CASTILLO"
+    },
+    {
+      "date": "2023-01-12",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 91 votos a favor, 6 en contra y 16 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA1Nzg4/pdf",
+      "tally": {
+        "in_favor": 91,
+        "against": 6,
+        "abstain": 16
+      }
+    },
+    {
+      "date": "2023-01-12",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 92 votos a favor, 5 en contra y 16 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA1Nzg5/pdf",
+      "tally": {
+        "in_favor": 92,
+        "against": 5,
+        "abstain": 16
+      }
+    },
+    {
+      "date": "2023-01-12",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA- LEY QUE MODIFICA EL DECRETO LEGISLATIVO 52, LEY ORGÁNICA DEL MINISTERIO PÚBLICO, PARA ASEGURAR EL FUNCIONAMIENTO PERMANENTE DE LA JUNTA DE FISCALES SUPREMOS"
+    },
+    {
+      "date": "2022-11-03",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 3 DE NOVIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-10-11",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 11 DE OCTUBRE DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2022-05-26",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · POR UNANIMIDAD - INHIBICIÓN - INHIBICIÓN (EN RELATORÍA 26/05/22)"
+    },
+    {
+      "date": "2022-04-11",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LOS ARTÍCULOS 29, 37, 62, 65 Y 97 DEL DECRETO LEGISLATIVO 52, LEY ORGÁNICA DEL MINISTERIO PÚBLICO, Y LOS ARTÍCULOS 64 Y 65 DE LA LEY 30483, LEY DE LA CARRERA FISCAL, CON LA FINALIDAD DE MANTENER EL FUNCIONAMIENTO DE LA JUNTA DE FISCALES SUPREMOS"
+    },
+    {
+      "date": "2021-11-29",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos · Constitución y Reglamento"
+    },
+    {
+      "date": "2021-11-24",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE HABILITA EL RÉGIMEN DE SUPLENCIA PARA RESOLVER LOS CASOS DE PROCEDIMIENTOS ADMINISTRATIVOS DISCIPLINARIOS QUE RESUELVE LA JUNTA DE FISCALES SUPREMOS CON LA FINALIDAD DE EVITAR LA IMPUNIDAD"
+    }
+  ]
+}

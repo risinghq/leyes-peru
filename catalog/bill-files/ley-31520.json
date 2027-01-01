@@ -1,0 +1,166 @@
+{
+  "bill": "00908/2021-CR",
+  "joined_bills": [
+    "00697/2021-CR",
+    "00862/2021-CR",
+    "00943/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-07-21",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31520 - LEY QUE RESTABLECE LA AUTONOMÍA Y LA INSTITUCIONALIDAD DE LAS UNIVERSIDADES PERUANAS"
+    },
+    {
+      "date": "2022-07-20",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE RESTABLECE LA AUTONOMÍA Y LA INSTITUCIONALIDAD DE LAS UNIVERSIDADES PERUANAS (INSISTENCIA)"
+    },
+    {
+      "date": "2022-07-19",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31520"
+    },
+    {
+      "date": "2022-07-14",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN SOBRE LA INSISTENCIA (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTUxOTg=/pdf"
+    },
+    {
+      "date": "2022-07-14",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN PRESENTADA POR LA CONGRESISTA JUÁREZ CALLE"
+    },
+    {
+      "date": "2022-07-13",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 72 votos a favor, 39 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDIzNjE=/pdf",
+      "tally": {
+        "in_favor": 72,
+        "against": 39,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2022-07-06",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-06-15",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · EN MAYORÍA - INSISTENCIA - INSISTENCIA (EN RELATORÍA 15/06/22)"
+    },
+    {
+      "date": "2022-05-30",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2022-05-30",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA DE LEY OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "date": "2022-05-09",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 146 - LEY QUE RESTABLECE LA AUTONOMÍA Y LA INSTITUCIONALIDAD DE LAS UNIVERSIDADES PERUANAS"
+    },
+    {
+      "date": "2022-05-04",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA SEGUNDA VOTACIÓN",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTUyMDk=/pdf"
+    },
+    {
+      "date": "2022-05-04",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA SEGUNDA VOTACIÓN"
+    },
+    {
+      "date": "2022-05-04",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 68 votos a favor, 39 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzA2NjI=/pdf",
+      "tally": {
+        "in_favor": 68,
+        "against": 39,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2022-05-04",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN SOBRE LA VOTACIÓN DE LA CUESTIÓN PREVIA"
+    },
+    {
+      "date": "2022-05-04",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN SOBRE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE EDUCACIÓN (RECHAZADA)"
+    },
+    {
+      "date": "2022-05-04",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE PASE A LA COMISIÓN DE CONSTITUCIÓN (RECHAZADA)"
+    },
+    {
+      "date": "2022-05-04",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE EDUCACIÓN (RECHAZADA)"
+    },
+    {
+      "date": "2022-05-03",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 3 DE MAYO DE 2022, ACORDÓ LA PRIORIDAD EN EL DEBATE"
+    },
+    {
+      "date": "2022-02-02",
+      "state": "ORDEN DEL DÍA",
+      "detail": "SE ACUMULÓ EL PROYECTO 943, DURANTE LA SESIÓN DEL PLENO DEL 01/02/2022, AL DICTAMEN DE LA COMISIÓN DE EDUCACIÓN"
+    },
+    {
+      "date": "2022-02-01",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN – RECONSIDERACIÓN RECHAZADA",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTUyMTU=/pdf"
+    },
+    {
+      "date": "2022-02-01",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "PRESENTADA POR LA CONGRESISTA PABLO MEDINA"
+    },
+    {
+      "date": "2022-02-01",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN · 69 votos a favor, 39 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzA3MjI=/pdf",
+      "tally": {
+        "in_favor": 69,
+        "against": 39,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2022-02-01",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE EDUCACIÓN Y PASE A LA COMISIÓN DE CONSTITUCIÓN (RECHAZADA)"
+    },
+    {
+      "date": "2021-12-21",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE RESTABLECE LA AUTONOMÍA Y LA INSTITUCIONALIDAD DE LAS UNIVERSIDADES PERUANAS"
+    },
+    {
+      "date": "2021-12-10",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2021-12-07",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE FORTALECE LA AUTONOMÍA E INSTITUCIONALIDAD DE LA UNIVERSIDAD PERUANA"
+    }
+  ]
+}

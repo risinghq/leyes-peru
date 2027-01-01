@@ -1,0 +1,28 @@
+{
+  "date": "2017-06-08",
+  "body": "Pleno del Congreso",
+  "session": "SLO-2016-15",
+  "stage": "second-vote",
+  "text": "Ley de reforma constitucional que reconoce el acceso al agua como derecho constitucional",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2017/sesi%C3%B3n_15_-_slo_2016_(8-6-2017).pdf#page=102",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 99,
+      "against": 0,
+      "abstain": 0,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2017/sesi%C3%B3n_15_-_slo_2016_(8-6-2017).pdf#page=102"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2017/sesi%C3%B3n_15_-_slo_2016_(8-6-2017).pdf#page=102",
+    "locator": "Lista impresa tras el anuncio del resultado",
+    "method": "texto del Diario",
+    "tally": {
+      "in_favor": 99,
+      "against": 0,
+      "abstain": 0
+    }
+  }
+}

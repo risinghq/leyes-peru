@@ -1,0 +1,24 @@
+{
+  "bill": "11853/2004-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/11853",
+  "steps": [
+    {
+      "date": "2005-10-06",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 63 votos a favor, ninguno en contra y 12 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/0a23a288a5dedd2105257460005dcb51/$FILE/AV11853061005.pdf#page=2",
+      "tally": {
+        "in_favor": 63,
+        "against": 0,
+        "abstain": 12
+      }
+    },
+    {
+      "date": "2005-10-29",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28618",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/6e8b9baf3b233bb705257460005dfbe4/$FILE/28618.pdf"
+    }
+  ]
+}

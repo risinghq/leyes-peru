@@ -1,0 +1,22 @@
+{
+  "title": "Reglamento de la Ley de Justicia de Paz",
+  "state": "verified",
+  "inventory_row": "120014",
+  "start": "2013-06-27",
+  "articles": 75,
+  "captures": [
+    {
+      "id": "H1081384",
+      "first_line": "TÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-justicia-paz-ds-007-2013-jus",
+    "date": "2018-10-26",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "is_edition": true
+}

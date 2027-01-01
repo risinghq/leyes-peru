@@ -1,0 +1,34 @@
+{
+  "title": "Ley que modifica la Ley Nº 28015, Ley de Promoción y Formalización de la Micro y Pequeña Empresa",
+  "state": "verified",
+  "start": "2006-07-28",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-28851"
+    ]
+  },
+  "articles": 2,
+  "quoted_articles": [
+    "H922202:34",
+    "H922202:71"
+  ],
+  "captures": [
+    {
+      "id": "H922202",
+      "first_line": "Artículo 1.- Modificación del artículo 21 de la Ley Nº 28015",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su"
+    }
+  ],
+  "own_starts": [
+    {
+      "start": "2006-10-25",
+      "units": [
+        "1"
+      ],
+      "clause": "La modificación del artículo 1 de la presente Ley entrará en vigencia a los noventa (90) días posteriores a su publicación",
+      "source": "https://busquedas.elperuano.pe/api/archivo/file/1uY-jk2T4wqA12_tu62NkU/*/NL20060727.pdf",
+      "criterion": "El cómputo excluye el día inicial, como manda el artículo 183 del Código Civil."
+    }
+  ]
+}

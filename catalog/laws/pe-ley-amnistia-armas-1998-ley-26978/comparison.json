@@ -1,0 +1,26 @@
+[
+  {
+    "unit": "1",
+    "begins": "Declárase la amnistía para todas aquellas personas naturales",
+    "kind": "extraction",
+    "detail": "El lector de la publicación deforma o pierde palabras y desordena los números de los incisos. Las demás palabras coinciden."
+  },
+  {
+    "unit": "2",
+    "begins": "2.2 Vencido el plazo a que se refiere",
+    "kind": "extraction",
+    "detail": "El lector de la publicación deforma o pierde palabras y desordena los números de los incisos. Las demás palabras coinciden."
+  },
+  {
+    "unit": "4",
+    "begins": "Deróganse, modifícanse o déjanse en suspenso las normas",
+    "kind": "extraction",
+    "detail": "El lector de la publicación deforma o pierde palabras y desordena los números de los incisos. Las demás palabras coinciden."
+  },
+  {
+    "unit": "reference",
+    "begins": "ey comuniquese al señor presidente de la republica",
+    "kind": "not-of-the-law",
+    "detail": "Fórmula de promulgación y firmas, que el lector de la publicación deforma."
+  }
+]

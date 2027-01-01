@@ -1,0 +1,41 @@
+[
+  {
+    "unit": "2",
+    "begins": "f) La sustitución de los actuales patrones de",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «sustición». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00696.pdf"
+    ]
+  },
+  {
+    "unit": "3",
+    "begins": "a) El Ministerio de Vivienda y Construcción e",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «en el ente». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00696.pdf"
+    ]
+  },
+  {
+    "unit": "10",
+    "begins": "La formulación y ejecución de proyectos de re",
+    "kind": "variant",
+    "detail": "La publicación abrevia «Nros.»."
+  },
+  {
+    "unit": "finales-segunda",
+    "begins": "La presente Ley entrará en vigencia de confor",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «los». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00696.pdf"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "decreto legislativo n 696 el presidente de la republica por",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

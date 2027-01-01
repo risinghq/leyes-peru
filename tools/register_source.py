@@ -49,13 +49,13 @@ def archive(location, content, record):
 def register_capture(args):
     key = args.file.stem
     content = args.file.read_bytes()
-    archive(f"fuentes/spij/{key}.txt", content, {
-        "titulo": args.title,
-        "editor": "SPIJ, Ministerio de Justicia y Derechos Humanos",
+    archive(f"sources/spij/{key}.txt", content, {
+        "title": args.title,
+        "publisher": "SPIJ, Ministerio de Justicia y Derechos Humanos",
         "url": PORTAL + key,
-        "oficial": True,
-        "publicacion": publication_date(content.decode("utf-8")),
-        "captura": args.captured.isoformat(),
+        "official": True,
+        "publication": publication_date(content.decode("utf-8")),
+        "capture": args.captured.isoformat(),
     })
 
 
@@ -65,16 +65,16 @@ def register_publication(args):
         text = html_text.extract(text)
     folder, publisher = PUBLISHERS[args.publisher]
     record = {
-        "titulo": args.title,
-        "editor": publisher,
+        "title": args.title,
+        "publisher": publisher,
         "url": args.url,
-        "oficial": args.publisher not in PRIVATE,
-        "publicacion": args.date.isoformat(),
-        "captura": args.captured.isoformat(),
+        "official": args.publisher not in PRIVATE,
+        "publication": args.date.isoformat(),
+        "capture": args.captured.isoformat(),
     }
     if args.method:
-        record["metodo"] = args.method
-    archive(f"fuentes/{folder}/{args.file.stem}.txt", text.encode(), record)
+        record["method"] = args.method
+    archive(f"sources/{folder}/{args.file.stem}.txt", text.encode(), record)
 
 
 def register_edition(args):

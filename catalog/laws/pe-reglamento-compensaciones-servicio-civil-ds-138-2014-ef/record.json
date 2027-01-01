@@ -1,0 +1,28 @@
+{
+  "title": "Reglamento de Compensaciones de la Ley del Servicio Civil",
+  "state": "verified",
+  "inventory_row": "78",
+  "start": "2014-06-14",
+  "articles": 24,
+  "captures": [
+    {
+      "id": "H1103718",
+      "first_line": "TÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "printed_tables": [
+    "H1103718:304",
+    "H1103718:678",
+    "H1103718:1159"
+  ],
+  "notice": "SPIJ publica los anexos de este reglamento, con los montos de cada puesto, como un archivo PDF. Este texto no los contiene.",
+  "comparison": {
+    "compilation": "pe-reglamento-compensaciones-servicio-civil-ds-138-2014-ef",
+    "date": "2018-12-31",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^ANEXO Nº 01$[\\s\\S]*\\Z"
+    ]
+  }
+}

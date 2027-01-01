@@ -1,0 +1,51 @@
+{
+  "bill": "00325/2011-CR",
+  "joined_bills": [
+    "00914/2011-CR",
+    "01225/2011-CR",
+    "01690/2012-CR",
+    "02035/2012-CR",
+    "02079/2012-CR",
+    "02087/2012-CR",
+    "02094/2012-CR",
+    "02096/2012-CR",
+    "02160/2012-CR",
+    "02197/2012-CR",
+    "02201/2012-CR",
+    "02218/2012-CR",
+    "02274/2012-JNE",
+    "02337/2012-CR",
+    "03921/2014-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00325",
+  "steps": [
+    {
+      "date": "2015-03-05",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 75 votos a favor, 7 en contra y 6 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/5327c9705f48722f05257e8b005f5090/$FILE/AV032520150305.-.pdf#page=2",
+      "tally": {
+        "in_favor": 75,
+        "against": 7,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2015-03-05",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 42 votos a favor, 38 en contra y 1 abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/ba75101a33765c2c05257e5400552213/e7e3ec7f9d203fcb05257e8b005f6fb4/$FILE/ESV0032520150305.pdf#page=2",
+      "tally": {
+        "in_favor": 42,
+        "against": 38,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2015-04-07",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30315",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/c4c7e09dd314a61105257e20005302a8/$FILE/30315.pdf"
+    }
+  ]
+}

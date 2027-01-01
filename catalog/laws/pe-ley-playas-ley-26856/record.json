@@ -1,0 +1,23 @@
+{
+  "title": "Ley que declara que las playas del litoral son bienes de uso público, inalienables e imprescriptibles y establece la zona de dominio restringido",
+  "state": "verified",
+  "inventory_row": "57",
+  "start": "1997-09-09",
+  "articles": 18,
+  "captures": [
+    {
+      "id": "H775991",
+      "first_line": "Artículo 1.- Las playas del litoral",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su promulgación."
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-playas-ley-26856",
+    "date": "1997-11-28",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- Las playas)",
+      "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+    ]
+  }
+}

@@ -7,7 +7,7 @@ from urllib.parse import urlsplit
 from laws import bills, links, results, votes
 from laws.corpus import records, require_https
 
-DIRECTORY = "catalogo/expedientes"
+DIRECTORY = "catalog/bill-files"
 START_OF_PERIOD = "2021-07-27"
 PUBLISHED = "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO"
 APPROVAL = re.compile(r"\bAPROBAD[OA]\b|^EXONERADO DE SEGUNDA VOTACIÓN")
@@ -25,10 +25,10 @@ def bill_file(law):
 
 def link(law):
     record = bill_file(law)
-    if "fuente" in record:
-        return record["fuente"]
-    if "proyecto" in record:
-        return bills.link(bills.period_of(record["proyecto"]), record["proyecto"])
+    if "source" in record:
+        return record["source"]
+    if "bill" in record:
+        return bills.link(bills.period_of(record["bill"]), record["bill"])
     return None
 
 
@@ -62,7 +62,7 @@ def units(law):
 
 
 def approvals(law):
-    return [step for step in bill_file(law).get("seguimientos", ()) if APPROVAL.search(step["estado"])]
+    return [step for step in bill_file(law).get("steps", ()) if APPROVAL.search(step["state"])]
 
 
 def linked_and_missing(key):
@@ -75,7 +75,7 @@ def linked_and_missing(key):
 
 
 def publications(record):
-    return {step["fecha"] for step in record["seguimientos"] if step["estado"] == PUBLISHED}
+    return {step["date"] for step in record["steps"] if step["state"] == PUBLISHED}
 
 
 def verify_source(url):
@@ -87,23 +87,23 @@ def verify_source(url):
 def verify_votes(law, step):
     """Require possible counts, and that the last one approve what the step gives as approved.
 
-    The last one is `votos_finales`, which adds the oral votes. It appears only if the electronic count is not enough.
+    The last one is `final_tally`, which adds the oral votes. It appears only if the electronic count is not enough.
     """
-    if not APPROVAL.search(step["estado"]):
-        raise ValueError(f"count in a step that is not an approval in {law}, {step['fecha']}: {step['estado']}")
-    verify_count(law, step, step["votos"])
-    if "votos_finales" not in step:
-        if not approves(step["votos"]):
-            raise ValueError(f"count contrary to the approval in {law}, {step['fecha']}: {step['votos']}")
+    if not APPROVAL.search(step["state"]):
+        raise ValueError(f"count in a step that is not an approval in {law}, {step['date']}: {step['state']}")
+    verify_count(law, step, step["tally"])
+    if "final_tally" not in step:
+        if not approves(step["tally"]):
+            raise ValueError(f"count contrary to the approval in {law}, {step['date']}: {step['tally']}")
         return
 
-    verify_count(law, step, step["votos_finales"])
-    if approves(step["votos"]) or not approves(step["votos_finales"]):
-        raise ValueError(f"final votes that do not decide the approval in {law}, {step['fecha']}: {step['votos_finales']}")
+    verify_count(law, step, step["final_tally"])
+    if approves(step["tally"]) or not approves(step["final_tally"]):
+        raise ValueError(f"final votes that do not decide the approval in {law}, {step['date']}: {step['final_tally']}")
 
 
 def approves(count):
-    return count["favor"] > count.get("contra", 0)
+    return count["in_favor"] > count.get("against", 0)
 
 
 def verify_count(law, step, count):
@@ -112,50 +112,50 @@ def verify_count(law, step, count):
     If the source does not print the votes against or the abstentions, the count omits that figure.
     """
     foreign = count.keys() - set(votes.DIRECTIONS)
-    if "favor" not in count or foreign or any(type(total) is not int or total < 0 for total in count.values()):
-        raise ValueError(f"malformed count in {law}, {step['fecha']}: {count}")
-    if sum(count.values()) > votes.legal_number(law, step["fecha"], step.get("camara")):
-        raise ValueError(f"count greater than the legal number of members in {law}, {step['fecha']}: {count}")
-    if not {total for total in count.values() if total > 1} <= {int(figure) for figure in re.findall(r"\d+", step["detalle"])}:
-        raise ValueError(f"count different from its detail in {law}, {step['fecha']}: {count}")
+    if "in_favor" not in count or foreign or any(type(total) is not int or total < 0 for total in count.values()):
+        raise ValueError(f"malformed count in {law}, {step['date']}: {count}")
+    if sum(count.values()) > votes.legal_number(law, step["date"], step.get("chamber")):
+        raise ValueError(f"count greater than the legal number of members in {law}, {step['date']}: {count}")
+    if not {total for total in count.values() if total > 1} <= {int(figure) for figure in re.findall(r"\d+", step["detail"])}:
+        raise ValueError(f"count different from its detail in {law}, {step['date']}: {count}")
 
 
 def verify_gap(law, record):
     """Require an explanation of why the bill is missing, and that each known step cite its own source."""
-    gap = record.get("brecha")
-    if not gap or not gap.get("detalle") or not gap.get("fuentes"):
+    gap = record.get("gap")
+    if not gap or not gap.get("detail") or not gap.get("sources"):
         raise ValueError(f"law without a bill or a documented gap: {law}")
-    for url in gap["fuentes"]:
+    for url in gap["sources"]:
         verify_source(url)
-    if any("fuente" not in step for step in record["seguimientos"]):
+    if any("source" not in step for step in record["steps"]):
         raise ValueError(f"step without a source in a law without a bill: {law}")
 
 
 def verify_bills(record):
-    if "fuente" in record:
-        verify_source(record["fuente"])
+    if "source" in record:
+        verify_source(record["source"])
     for bill in bills_of(record):
         bills.verify(bill)
 
 
 def verify_steps(law, record, publication):
-    for step in record["seguimientos"]:
-        date.fromisoformat(step["fecha"])
-        if "fuente" in step:
-            verify_source(step["fuente"])
-        if "votos" in step:
+    for step in record["steps"]:
+        date.fromisoformat(step["date"])
+        if "source" in step:
+            verify_source(step["source"])
+        if "tally" in step:
             verify_votes(law, step)
-        elif "sin_lista" in step:
-            raise ValueError(f"reason for a missing list in a step without a count in {law}, {step['fecha']}")
+        elif "without_list" in step:
+            raise ValueError(f"reason for a missing list in a step without a count in {law}, {step['date']}")
     if publication not in publications(record):
         raise ValueError(f"publication date not reconciled between SPIJ and Congress: {law}")
 
 
 def bills_of(record):
-    if "proyecto" not in record:
+    if "bill" not in record:
         return ()
-    revision = [record["revision"]] if "revision" in record else []
-    return (record["proyecto"], *record["acumulados"], *revision)
+    revision = [record["review"]] if "review" in record else []
+    return (record["bill"], *record["joined_bills"], *revision)
 
 
 def check(files):
@@ -164,11 +164,11 @@ def check(files):
         if law not in laws:
             raise ValueError(f"bill file of a law that changes no code: {law}")
 
-        if "proyecto" in record:
+        if "bill" in record:
             verify_bills(record)
         else:
             verify_gap(law, record)
         links.verify(law, bills_of(record))
-        if "proyecto" in record or record["seguimientos"]:
+        if "bill" in record or record["steps"]:
             verify_steps(law, record, laws[law])
     return len(files)

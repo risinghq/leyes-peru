@@ -17,19 +17,19 @@ def apply(law, amendments, acts):
     by_id = {unit.id: unit for unit in law.units}
     attended, rulings_read = set(), set()
     for amendment in amendments:
-        key = amendment["acto"]
-        if "tras" in amendment:
+        key = amendment["act"]
+        if "after" in amendment:
             unit = create_unit(law, by_id, amendment)
         else:
-            unit = by_id[amendment["unidad"]]
+            unit = by_id[amendment["unit"]]
 
-        if "suprimir" in amendment:
+        if "strike" in amendment:
             act = registered(key, acts[key])
-            rulings_read.add(amendment["nota"])
-        elif amendment.get("sin_nota"):
+            rulings_read.add(amendment["note"])
+        elif amendment.get("without_note"):
             act = later_act(law, key, acts[key])
-        elif amendment.get("nota_parcial"):
-            act = noted_act(law, unit, key, acts[key], amendment.get("nota"))
+        elif amendment.get("partly_noted"):
+            act = noted_act(law, unit, key, acts[key], amendment.get("note"))
         else:
             announcements, act = announced_act(law, unit, amendment, acts[key])
             attended.update(announcement.annotation for announcement in announcements)
@@ -45,42 +45,42 @@ def apply(law, amendments, acts):
 
 def carry_out(law, unit, amendment, act, record):
     """Apply the amendment and return the line that proves each change, with its verb."""
-    if "suprimir" in amendment:
-        removal = amendment["suprimir"]
+    if "strike" in amendment:
+        removal = amendment["strike"]
         current = units.paragraphs_on(unit, act.start)
-        paragraph = current[position_of(current, removal["parrafo"])]
-        if "expresiones" in removal:
-            units.strike_phrases(unit, paragraph, removal["expresiones"], act, removal.get("aviso", ""))
+        paragraph = current[position_of(current, removal["paragraph"])]
+        if "phrases" in removal:
+            units.strike_phrases(unit, paragraph, removal["phrases"], act, removal.get("notice", ""))
         else:
             close([paragraph], act)
-        return [(note_line(law, amendment["nota"], act.id), UNCONSTITUTIONAL)]
-    if "restituir" in amendment:
-        return [(line, "modificado") for line in restore(unit, amendment["restituir"], act)]
+        return [(note_line(law, amendment["note"], act.id), UNCONSTITUTIONAL)]
+    if "restore" in amendment:
+        return [(line, "modificado") for line in restore(unit, amendment["restore"], act)]
 
-    printing = publication(record["captura"])
-    if "por_reglamentar" in amendment:
-        line, text = printing[amendment["linea"] - 1]
+    printing = publication(record["capture"])
+    if "awaiting_regulation" in amendment:
+        line, text = printing[amendment["line"] - 1]
         law.issues.append(
-            units.Issue(unit.id, line, amendment["por_reglamentar"], grammar.compact(text), units.AWAITING_REGULATION)
+            units.Issue(unit.id, line, amendment["awaiting_regulation"], grammar.compact(text), units.AWAITING_REGULATION)
         )
         return []
-    if amendment.get("derogar"):
+    if amendment.get("repeal"):
         close(units.paragraphs_on(unit, act.start), act)
-        return [(printing[amendment["linea"] - 1][0], "derogado")]
+        return [(printing[amendment["line"] - 1][0], "derogado")]
     return rewrite(unit, amendment, act, printing)
 
 
 def rewrite(unit, amendment, act, printing):
-    if amendment.get("entero"):
+    if amendment.get("whole_unit"):
         close(units.paragraphs_on(unit, act.start), act)
 
     changes = []
-    for stretch in amendment["tramos"]:
-        corrected = publication(stretch["rectificado"]) if "rectificado" in stretch else printing
-        new = transcribe(corrected, stretch, act, amendment.get("renumerar"))
+    for stretch in amendment["passages"]:
+        corrected = publication(stretch["corrected"]) if "corrected" in stretch else printing
+        new = transcribe(corrected, stretch, act, amendment.get("renumber"))
         substitute(unit, act, stretch, new)
-        modifies = amendment.get("entero") or "desde" in stretch or stretch.get("sumilla")
-        changes.append((new[0].line, "modificado" if modifies and "tras" not in amendment else "incorporado"))
+        modifies = amendment.get("whole_unit") or "start" in stretch or stretch.get("is_title")
+        changes.append((new[0].line, "modificado" if modifies and "after" not in amendment else "incorporado"))
     return changes
 
 
@@ -103,27 +103,27 @@ def restore(unit, annulled, act):
 
 
 def publication(capture):
-    if not sources.source(capture)["oficial"]:
+    if not sources.source(capture)["official"]:
         raise ValueError(f"the amendment requires an official publication: {capture}")
     return sources.lines(capture)
 
 
 def create_unit(law, by_id, amendment):
-    """Open an article, a division or a disposition after the unit that «tras» names."""
-    key, previous = amendment["unidad"], by_id[amendment["tras"]]
+    """Open an article, a division or a disposition after the unit that `after` names."""
+    key, previous = amendment["unit"], by_id[amendment["after"]]
     if key in by_id:
         raise ValueError(f"the amendment adds a unit that already exists: {key}")
 
-    line = f'{amendment["acto"]}:{amendment["tramos"][0]["lineas"][0]}'
-    if "nivel" in amendment:
-        kind, number = amendment["nivel"]
+    line = f'{amendment["act"]}:{amendment["passages"][0]["lines"][0]}'
+    if "division" in amendment:
+        kind, number = amendment["division"]
         path = (*(division for division in previous.path if division[0] != kind), (kind, number))
-        unit = units.Unit(key, "nivel", line, path, previous.section, f"{kind} {number}".upper())
-    elif previous.kind == "disposicion":
+        unit = units.Unit(key, "division", line, path, previous.section, f"{kind} {number}".upper())
+    elif previous.kind == "disposition":
         ordinal = key.removeprefix(f"{previous.section}-").replace("-", " ").capitalize()
-        unit = units.Unit(key, "disposicion", line, previous.path, previous.section, ordinal)
+        unit = units.Unit(key, "disposition", line, previous.path, previous.section, ordinal)
     else:
-        unit = units.Unit(key, "articulo", line, previous.path, previous.section, f"Artículo {key}")
+        unit = units.Unit(key, "article", line, previous.path, previous.section, f"Artículo {key}")
     by_id[key] = unit
     law.units.insert(law.units.index(previous) + 1, unit)
     return unit
@@ -137,23 +137,23 @@ def later_act(law, key, record):
 
 
 def noted_act(law, unit, key, record, note=None):
-    """The act that the capture already annotates, in the unit or on the line «nota», even if it omits part of the change."""
+    """The act that the capture already annotates, in the unit or on the line `note`, even if it omits part of the change."""
     for change in law.changes:
         is_noted = change.line == note if note else change.unit == unit.id
         if is_noted and change.act.id == key:
             return change.act
 
     # A note without a verb of change, such as «se reajustará de la siguiente manera», still gives the act and its day.
-    commencements = {key: record["vigencia"]["desde"]} if "vigencia" in record else {}
+    commencements = {key: record["commencement"]["start"]} if "commencement" in record else {}
     for mention in unit.notes:
         act = a.read_act(mention.text, commencements) if mention.act == key else None
-        if act and act.publication.isoformat() == record["publicacion"]:
+        if act and act.publication.isoformat() == record["publication"]:
             return act
     raise ValueError(f"the capture does not annotate the act of the amendment in the unit: {key}, {unit.id}")
 
 
 def registered(key, record):
-    return a.registered_act(key, record["publicacion"], record.get("vigencia", {}).get("desde"))
+    return a.registered_act(key, record["publication"], record.get("commencement", {}).get("start"))
 
 
 def note_line(law, line, key):
@@ -163,33 +163,33 @@ def note_line(law, line, key):
 
 
 def announced_act(law, unit, amendment, record):
-    """The annotation that announces the change, in the unit itself or on the line that «nota» gives."""
-    key = amendment["acto"]
-    if "nota" in amendment:
-        notes = {note.line: note for other in law.units for note in other.notes if note.line == amendment["nota"]}
+    """The annotation that announces the change, in the unit itself or on the line that `note` gives."""
+    key = amendment["act"]
+    if "note" in amendment:
+        notes = {note.line: note for other in law.units for note in other.notes if note.line == amendment["note"]}
     else:
         notes = {note.line: note for note in unit.notes if note.act == key}
     announcements = [p for p in law.issues if p.line in notes and p.reason == WITHOUT_TEXT]
 
-    commencements = {key: record["vigencia"]["desde"]} if "vigencia" in record else {}
+    commencements = {key: record["commencement"]["start"]} if "commencement" in record else {}
     read = {a.read_act(notes[p.line].text, commencements) for p in announcements}
     if len(read) != 1:
         raise ValueError(f"the amendment has no single date in the capture: {key}, {unit.id}")
     act = read.pop()
-    if not act or act.id != key or not act.dated or act.publication.isoformat() != record["publicacion"]:
+    if not act or act.id != key or not act.dated or act.publication.isoformat() != record["publication"]:
         raise ValueError(f"the amendment does not match the published act: {key}, {unit.id}")
     return announcements, act
 
 
 def transcribe(printing, stretch, act, renumbering):
-    first, last = stretch["lineas"]
+    first, last = stretch["lines"]
     if not 1 <= first <= last <= len(printing):
         raise ValueError(f"range outside the publication: {act.id}, {first}-{last}")
     lines = [(line, LIGATURE.sub("", grammar.compact(text))) for line, text in printing[first - 1:last] if text.strip()]
-    if stretch.get("unir"):
+    if stretch.get("join"):
         lines = join(lines)
 
-    is_title = stretch.get("sumilla", False)
+    is_title = stretch.get("is_title", False)
     new = []
     for line, text in lines:
         body = clean_title(line, text) if is_title else clean_paragraph(text)
@@ -201,8 +201,8 @@ def transcribe(printing, stretch, act, renumbering):
 
     if not new:
         raise ValueError(f"empty range in the publication: {act.id}, {first}-{last}")
-    if "numerales" in stretch:
-        number_paragraphs(new, stretch["numerales"])
+    if "numbered_items" in stretch:
+        number_paragraphs(new, stretch["numbered_items"])
     return new
 
 
@@ -256,13 +256,13 @@ def position_of(current, prefix):
 
 def substitute(unit, act, stretch, new):
     current = units.paragraphs_on(unit, act.start)
-    if stretch.get("sumilla"):
+    if stretch.get("is_title"):
         close([paragraph for paragraph in current if paragraph.is_title], act)
         unit.paragraphs[0:0] = new
         return
 
-    end = position_of(current, stretch["hasta"]) if "hasta" in stretch else len(current)
-    start = position_of(current, stretch["desde"]) if "desde" in stretch else end
+    end = position_of(current, stretch["end"]) if "end" in stretch else len(current)
+    start = position_of(current, stretch["start"]) if "start" in stretch else end
     if start > end:
         raise ValueError(f"limits out of order in the amendment: {act.id}, {unit.id}")
     close(current[start:end], act)

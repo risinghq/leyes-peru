@@ -1,0 +1,26 @@
+[
+  {
+    "unit": "10",
+    "begins": "La Carrera comprende catorce",
+    "kind": "reference-erratum",
+    "detail": "La edición imprime «le corresponde»; la publicación oficial dice «le corresponden» (página 3)."
+  },
+  {
+    "unit": "11",
+    "begins": "b) Méritos individuales",
+    "kind": "reference-erratum",
+    "detail": "La edición omite la «y» que enlaza el inciso b) con el c)."
+  },
+  {
+    "unit": "titulo-ii",
+    "begins": "DEL SISTEMA UNICO",
+    "kind": "variant",
+    "detail": "La edición tilda «ÚNICO»."
+  },
+  {
+    "unit": "reference",
+    "begins": "inciso adicionado por la unica",
+    "kind": "not-of-the-law",
+    "detail": "Nota de la edición sobre el origen del inciso."
+  }
+]

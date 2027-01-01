@@ -1,0 +1,24 @@
+{
+  "bill": "00907/2000-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2000.nsf/ProyectosExpDigital/00907",
+  "steps": [
+    {
+      "date": "2000-12-01",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el proyecto por 77 votos a favor, 10 en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/028ea9d47a800a56052576c1005efbdf/$FILE/AV0090701122000.pdf#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 10,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2000-12-07",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27376",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/7464473655f300d9052576c1005f83fe/$FILE/L27376.pdf"
+    }
+  ]
+}

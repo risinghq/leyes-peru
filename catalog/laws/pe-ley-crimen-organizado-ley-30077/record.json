@@ -1,0 +1,44 @@
+{
+  "title": "Ley Contra el Crimen Organizado",
+  "state": "verified",
+  "start": "2014-07-01",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-30077",
+      "elperuano-decreto-legislativo-1244",
+      "elperuano-decreto-legislativo-1342",
+      "elperuano-decreto-legislativo-1607",
+      "elperuano-decreto-legislativo-1695",
+      "elperuano-decreto-legislativo-1731",
+      "elperuano-decreto-legislativo-1746",
+      "elperuano-ley-30096",
+      "elperuano-ley-30133",
+      "elperuano-ley-30262",
+      "elperuano-ley-30963",
+      "elperuano-ley-31166",
+      "elperuano-ley-32108",
+      "congreso-ley-32138"
+    ]
+  },
+  "articles": 39,
+  "captures": [
+    {
+      "id": "H1084545",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente Constitucional de la"
+    }
+  ],
+  "additions": {
+    "H1084545:796": {
+      "annotation": "H1084545:860",
+      "act": "decreto-legislativo-1746"
+    }
+  },
+  "quoted_articles": [
+    "H1084545:1242",
+    "H1084545:1249",
+    "H1084545:1260",
+    "H1084545:1331"
+  ]
+}

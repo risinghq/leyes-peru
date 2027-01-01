@@ -1,0 +1,24 @@
+{
+  "title": "Ley de Competencia Notarial en Asuntos No Contenciosos",
+  "state": "verified",
+  "inventory_row": "120008",
+  "start": "1996-11-21",
+  "articles": 57,
+  "captures": [
+    {
+      "id": "H772236",
+      "first_line": "TITULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-competencia-notarial-ley-26662",
+    "date": "2025-06-08",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^Comun[íi]qu[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

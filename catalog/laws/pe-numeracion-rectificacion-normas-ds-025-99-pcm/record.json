@@ -1,0 +1,23 @@
+{
+  "title": "Disposiciones Referidas a la Numeración y Rectificación de Normas Legales",
+  "state": "verified",
+  "inventory_row": "100012",
+  "start": "1999-07-02",
+  "articles": 4,
+  "captures": [
+    {
+      "id": "H785490",
+      "first_line": "Artículo 1.-",
+      "occurrence": 1,
+      "end_line": "Dado en la Casa de Gobierno, en Lima, a los veinticinco días del mes de junio de mil novecientos noventa y nueve."
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-numeracion-rectificacion-normas-ds-025-99-pcm",
+    "date": "2026-11-26",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.-)",
+      "^Dado en la Casa de Gobierno[\\s\\S]*\\Z"
+    ]
+  }
+}

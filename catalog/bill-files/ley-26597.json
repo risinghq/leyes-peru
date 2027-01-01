@@ -1,0 +1,26 @@
+{
+  "bill": "01100/1995-CR",
+  "joined_bills": [
+    "01076/1995-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/01076",
+  "steps": [
+    {
+      "date": "1996-04-03",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 69 votos a favor, 5 en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/EB190B4C9DB9EE40052578160059FBC0/$FILE/SLO-1995-4C.pdf#page=148",
+      "tally": {
+        "in_favor": 69,
+        "against": 5,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "1996-04-24",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26597",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/de79cdb71594b3ee052577460078a5e4/$FILE/L26597.pdf"
+    }
+  ]
+}

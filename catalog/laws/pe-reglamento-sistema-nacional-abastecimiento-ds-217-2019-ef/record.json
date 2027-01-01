@@ -1,0 +1,23 @@
+{
+  "title": "Reglamento del Sistema Nacional de Abastecimiento",
+  "state": "verified",
+  "inventory_row": "87",
+  "start": "2019-10-13",
+  "articles": 29,
+  "captures": [
+    {
+      "id": "H1239703",
+      "first_line": "TÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-sistema-nacional-abastecimiento-ds-217-2019-ef",
+    "date": "2025-03-23",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "notice": "La primera disposición complementaria final no fija fecha para el numeral 6 del artículo 5, el numeral 7 del párrafo 6.2, los numerales 1 y 3 del artículo 8 ni los artículos 9 a 13, 15, 18, 19, 21, 22, 26 y 28: cada uno rige desde que la Dirección General de Abastecimiento aprueba la directiva correspondiente. El archivo los muestra desde el 13 de octubre de 2019, porque la norma no dice qué directiva corresponde a cada uno.",
+  "is_edition": true
+}

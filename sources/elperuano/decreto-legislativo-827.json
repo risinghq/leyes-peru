@@ -1,0 +1,10 @@
+{
+  "title": "Decreto Legislativo 827",
+  "publisher": "Diario Oficial El Peruano, publicado por el Congreso de la República",
+  "url": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00827.pdf",
+  "official": true,
+  "publication": "1996-06-05",
+  "capture": "2026-12-31",
+  "method": "Lectura óptica de la imagen del PDF, en cuatro pasadas. Donde difieren vale la que coincide con la edición del SPIJ; una palabra deformada que no existe se lee como la que trae esa edición en su lugar. Los demás pasajes dudosos se leyeron en la imagen.",
+  "sha256": "f926239b6e80140d9f590116616bb11f686b110bdd39b85ee0b678d6a7ff8a1d"
+}

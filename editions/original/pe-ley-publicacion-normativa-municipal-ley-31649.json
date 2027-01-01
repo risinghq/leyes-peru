@@ -1,0 +1,14 @@
+{
+  "title": "Ley que Dispone la Publicación de Normativa Municipal en el Diario Oficial El Peruano Electrónico",
+  "instrument": "Ley N.° 31649",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100012",
+    "format": "application/pdf",
+    "cover_date": "2026-11-25",
+    "text_cutoff_date": "2026-11-25",
+    "pdf_sha256": "e0368ce3bf4bb829e75789c1bcbc815eb49ba4dd386d904993c54f53d1537854"
+  },
+  "sha256": "0160398943406b02a4871d2437273d24d9de6256478b31aa443da38c0fcc95c3",
+  "text_method": "Poppler column crops in page order using tools/extract_compilation.py --paginas 29 29. Retains amendment notes."
+}

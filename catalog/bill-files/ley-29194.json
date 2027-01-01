@@ -1,0 +1,24 @@
+{
+  "bill": "01070/2006-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/3166AA060CE8A70B052572A4004976BE?OpenDocument",
+  "steps": [
+    {
+      "date": "2008-01-23",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó el proyecto en primera votación por 15 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/867dc4d79d8187b8052573de005084b4/$FILE/AV01070230108.pdf#page=1",
+      "tally": {
+        "in_favor": 15,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2008-01-25",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29194",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/009f58625b68f4ba0525742800505fac/$FILE/29194.pdf"
+    }
+  ]
+}

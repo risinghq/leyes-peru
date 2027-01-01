@@ -1,0 +1,144 @@
+{
+  "bill": "00520-2026-2031-CD",
+  "joined_bills": [
+    "00608-2026-2031-CD",
+    "00929-2026-2031-CD",
+    "00933-2026-2031-CD"
+  ],
+  "steps": [
+    {
+      "date": "2026-12-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32757 - LEY DE LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL",
+      "chamber": "S"
+    },
+    {
+      "date": "2026-12-12",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 12 - LEY DE LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL",
+      "chamber": "S"
+    },
+    {
+      "date": "2026-12-12",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN · 32 votos a favor, 12 en contra y 2 abstenciones",
+      "chamber": "S",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE4Mzg5/pdf",
+      "tally": {
+        "in_favor": 32,
+        "against": 12,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO - LEY DE LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL",
+      "chamber": "S"
+    },
+    {
+      "date": "2026-12-10",
+      "state": "EN AGENDA DEL PLENO DEL SENADO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 10 DE DICIEMBRE DE 2026, ACORDÓ INCORPORAR EL DICTAMEN EN LA AGENDA DEL PLENO DEL SENADO Y EL TIEMPO DE DEBATE.",
+      "chamber": "S"
+    },
+    {
+      "date": "2026-12-10",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa Nacional y Orden Interno · EN MAYORÍA - APROBACIÓN EN SUS TÉRMINOS - LEY DE LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL",
+      "chamber": "S"
+    },
+    {
+      "date": "2026-12-07",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa Nacional y Orden Interno · PROPUESTA LEGISLATIVA REMITIDA POR LA CÁMARA DE DIPUTADOS - PROYECTO DE LEY DE LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL",
+      "chamber": "S"
+    },
+    {
+      "date": "2026-12-07",
+      "state": "PRESENTADO",
+      "detail": "PROPUESTA LEGISLATIVA REMITIDA POR LA CÁMARA DE DIPUTADOS - PROYECTO DE LEY DE LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL",
+      "chamber": "S"
+    },
+    {
+      "date": "2026-12-07",
+      "state": "EXPEDIENTE DE PROPUESTA LEGISLATIVA REMITIDA AL SENADO DE LA REPÚBLICA",
+      "detail": "EXPEDIENTE REMITIDO POR EL SISTEMA DE TRÁMITE DOCUMENTARIO MEDIANTE RU 85451-CD",
+      "chamber": "D"
+    },
+    {
+      "date": "2026-12-07",
+      "state": "PROPUESTA LEGISLATIVA APROBADA",
+      "detail": "OFICIO 066-2026-2027-ADP-P/CD, SE REMITE, EN TEXTO ADJUNTO, LA PROPUESTA LEGISLATIVA APROBADA EN EL PLENO DE LA CÁMARA DE DIPUTADOS EN SU SESIÓN DEL 4 DE DICIEMBRE DE 2026, POR LA CUAL SE PROPONE LA LEY DE LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL",
+      "chamber": "D",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3NDQ5/pdf"
+    },
+    {
+      "date": "2026-12-04",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - PRIMER DICTAMEN EN MINORÍA - APROBADO · 75 votos a favor, 16 en contra y 6 abstenciones",
+      "chamber": "D",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3NDc4/pdf",
+      "tally": {
+        "in_favor": 75,
+        "against": 16,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - DICTAMEN EN MAYORÍA NO APROBADO",
+      "chamber": "D"
+    },
+    {
+      "date": "2026-12-04",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE CULMINE DEBATE - APROBADO",
+      "chamber": "D"
+    },
+    {
+      "date": "2026-12-04",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN - RECHAZADA",
+      "chamber": "D"
+    },
+    {
+      "date": "2026-12-04",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "EN MINORÍA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1293, DECRETO LEGISLATIVO QUE DECLARA DE INTERÉS NACIONAL LA FORMALIZACIÓN DE LAS ACTIVIDADES DE LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL, AMPLIAR LA VIGENCIA DEL PROCESO DE FORMALIZACIÓN MINERA INTEGRAL HASTA LA APROBACION DE LA LEY MAPE - PROPUESTO POR PÉREZ ALCCAHUAMÁN - (DERIVADO A RELATORÍA 4/12/2026 CON RU 83492-CD)",
+      "chamber": "D"
+    },
+    {
+      "date": "2026-12-03",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 3 DE DICIEMBRE DE 2026, ACORDÓ LA EXONERACIÓN DEL DICTAMEN DE LA COMISIÓN DE ECONOMÍA, RESPECTO DE LA PROPOSICIÓN LEGISLATIVA 520; LA EXONERACIÓN DE PLAZO DE UN DÍA DE PUBLICACIÓN EN EL PORTAL DE LA CÁMARA DE DIPUTADOS DEL DICTAMEN DE LA COMISIÓN DE ENERGÍA Y MINAS Y LA AMPLIACIÓN DE AGENDA.",
+      "chamber": "D"
+    },
+    {
+      "date": "2026-12-03",
+      "state": "CON DICTAMEN",
+      "detail": "Energía y Minas · EN MINORÍA - FÓRMULA SUSTITUTORIA - LEY DE LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL - PROPUESTO POR LOS DIPUTADOS ABENSUR PINASCO, KRKLEC TORRES Y ALAYZA MACERA.",
+      "chamber": "D"
+    },
+    {
+      "date": "2026-12-03",
+      "state": "CON DICTAMEN",
+      "detail": "Energía y Minas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY DE LA MINERÍA ARTESANAL, PEQUEÑA MINERÍA Y MINERÍA ANCESTRAL (MAPEA) (DERIVADO A RELATORÍA 3/12/2026 CON RU 83208-CD)",
+      "chamber": "D"
+    },
+    {
+      "date": "2026-10-09",
+      "state": "EN COMISIÓN",
+      "detail": "Energía y Minas · Economía, Banca, Finanzas e Inteligencia Financiera · PROPOSICIÓN LEGISLATIVA DE PROMOCIÓN, FORMALIZACIÓN Y DESARROLLO INTEGRAL DE LA PEQUEÑA MINERÍA Y LA MINERÍA ARTESANAL.",
+      "chamber": "D"
+    },
+    {
+      "date": "2026-10-06",
+      "state": "PRESENTADO",
+      "detail": "PROPOSICIÓN LEGISLATIVA DE PROMOCIÓN, FORMALIZACIÓN Y DESARROLLO INTEGRAL DE LA PEQUEÑA MINERÍA Y LA MINERÍA ARTESANAL.",
+      "chamber": "D"
+    }
+  ],
+  "review": "00040-2026-2031-S"
+}

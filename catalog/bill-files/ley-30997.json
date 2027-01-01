@@ -1,0 +1,65 @@
+{
+  "bill": "01866/2017-CR",
+  "joined_bills": [
+    "02653/2017-CR",
+    "02750/2017-CR",
+    "02792/2017-CR",
+    "03641/2018-CR",
+    "03963/2018-CR",
+    "04189/2018-PE",
+    "04199/2018-CR",
+    "04468/2018-CR"
+  ],
+  "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/01866PL20191210.pdf#page=17",
+  "steps": [
+    {
+      "date": "2018-12-05",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 66 votos a favor, 28 en contra y 6 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0265320181205.pdf#page=2",
+      "tally": {
+        "in_favor": 66,
+        "against": 28,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2019-07-11",
+      "state": "RECONSIDERACIÓN APROBADA EN EL PLENO",
+      "detail": "El Pleno aprobó la reconsideración de la votación anterior por 93 votos a favor, 0 en contra y 3 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVR0265320190711.pdf#page=2",
+      "tally": {
+        "in_favor": 93,
+        "against": 0,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2019-07-23",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 80 votos a favor, 11 en contra y 12 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0186620190723.pdf#page=2",
+      "tally": {
+        "in_favor": 80,
+        "against": 11,
+        "abstain": 12
+      }
+    },
+    {
+      "date": "2019-07-23",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 81 votos a favor, 11 en contra y 12 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0186620190723.pdf#page=2",
+      "tally": {
+        "in_favor": 81,
+        "against": 11,
+        "abstain": 12
+      }
+    },
+    {
+      "date": "2019-08-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30997"
+    }
+  ]
+}

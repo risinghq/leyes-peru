@@ -1,4 +1,4 @@
-"""Remove from contraste.json the decisions that are no longer needed.
+"""Remove from comparison.json the decisions that are no longer needed.
 
 They are left over when the reader improves and the difference disappears, or
 when a rule decides it. The command prints each one that it removes: if the
@@ -12,7 +12,7 @@ from laws.corpus import ROOT, to_json
 
 
 def is_needed(decision, pending):
-    return any(unit == decision["unidad"] and text.startswith(decision["empieza"]) for unit, text in pending)
+    return any(unit == decision["unit"] and text.startswith(decision["begins"]) for unit, text in pending)
 
 
 def pending_differences(key):
@@ -24,7 +24,7 @@ def pending_differences(key):
 
 def prune(key):
     """Save the decisions that are needed and return the others."""
-    decisions = law_folder.entries(key, "contraste")
+    decisions = law_folder.entries(key, "comparison")
     if not decisions:
         return []
     pending = pending_differences(key)
@@ -33,7 +33,7 @@ def prune(key):
     if not leftover:
         return []
 
-    file = ROOT / law_folder.path(key, "contraste")
+    file = ROOT / law_folder.path(key, "comparison")
     if useful:
         file.write_text(to_json(useful), encoding="utf-8")
     else:
@@ -47,7 +47,7 @@ def main():
 
     for key in parser.parse_args().keys:
         for decision in prune(key):
-            print(f"{key}: {decision['unidad']}, {decision['clase']}, «{decision['empieza']}»")
+            print(f"{key}: {decision['unit']}, {decision['kind']}, «{decision['begins']}»")
 
 
 if __name__ == "__main__":

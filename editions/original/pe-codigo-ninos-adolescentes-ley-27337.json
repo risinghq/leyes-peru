@@ -1,0 +1,14 @@
+{
+  "title": "Código de los Niños y Adolescentes",
+  "instrument": "Ley N.° 27337",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=8",
+    "format": "application/pdf",
+    "cover_date": "2026-05-29",
+    "text_cutoff_date": "2026-05-29",
+    "pdf_sha256": "c2457a86ac611bbd0c246af26871488f137b37757f003e60d35315f3e5893a24"
+  },
+  "sha256": "0730a2a7bf7e3307140c8696a68ca0ac313304becc1d620a887eaac68b6c158a",
+  "text_method": "Poppler column crops in page order using tools/extract_compilation.py --paginas 5 26. Retains amendment notes."
+}

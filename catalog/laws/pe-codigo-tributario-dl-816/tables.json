@@ -1,0 +1,571 @@
+{
+  "source": "elperuano-ds-133-2013-ef-tablas",
+  "capture": "H682696",
+  "tables": [
+    {
+      "unit": "tabla-1",
+      "caption": "TABLA I",
+      "heading": "Tabla I de infracciones y sanciones",
+      "link_line": 9537,
+      "end_line": 9581
+    },
+    {
+      "unit": "tabla-2",
+      "caption": "TABLA II",
+      "heading": "Tabla II de infracciones y sanciones",
+      "link_line": 9582,
+      "end_line": 9616
+    },
+    {
+      "unit": "tabla-3",
+      "caption": "TABLA III",
+      "heading": "Tabla III de infracciones y sanciones",
+      "link_line": 9617,
+      "end_line": 9657
+    }
+  ],
+  "corrections": [
+    {
+      "line": "H682696:9577",
+      "begins": "(*) De conformidad con el Artículo 4 del Decreto Legislativo N° 15244",
+      "read_as": "(*) De conformidad con el Artículo 4 del Decreto Legislativo N° 1524",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/2040462-2",
+      "location": "Decreto Legislativo 1524, artículo 4"
+    },
+    {
+      "line": "H682696:9620",
+      "begins": "(*) De conformidad con el Artículo 5 de la Ley N° 30296",
+      "read_as": "(*) De conformidad con el Artículo 15 de la Ley N° 30264",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30264.pdf",
+      "location": "Ley 30264, artículo 15"
+    }
+  ],
+  "changes": [
+    {
+      "act": "ley-30264",
+      "units": {
+        "tabla-1": {
+          "notes": [
+            9540
+          ],
+          "rows": [
+            "nota 5"
+          ]
+        },
+        "tabla-2": {
+          "without_note": "La captura solo anota esta ley en las tablas I y III.",
+          "rows": [
+            "nota 5"
+          ]
+        },
+        "tabla-3": {
+          "notes": [
+            9620
+          ],
+          "rows": [
+            "nota 6"
+          ]
+        }
+      }
+    },
+    {
+      "act": "ley-30296",
+      "units": {
+        "tabla-1": {
+          "notes": [
+            9542
+          ],
+          "rows": [
+            "rubro 2",
+            "174/4",
+            "174/5",
+            "174/8",
+            "174/9",
+            "nota 5",
+            "nota 6"
+          ]
+        },
+        "tabla-2": {
+          "notes": [
+            9584
+          ],
+          "rows": [
+            "rubro 2",
+            "174/4",
+            "174/5",
+            "174/8",
+            "174/9",
+            "nota 5",
+            "nota 6"
+          ]
+        },
+        "tabla-3": {
+          "notes": [
+            9623
+          ],
+          "rows": [
+            "rubro 2",
+            "174/4",
+            "174/5",
+            "174/8",
+            "174/9",
+            "nota 6",
+            "nota 7"
+          ]
+        }
+      }
+    },
+    {
+      "act": "decreto-legislativo-1263",
+      "proof": [
+        3,
+        5
+      ],
+      "units": {
+        "tabla-1": {
+          "notes": [
+            9544,
+            9546
+          ],
+          "remove": [
+            "173/3",
+            "173/4",
+            "173/6",
+            "174/6",
+            "174/7",
+            "176/3",
+            "176/5",
+            "176/6",
+            "176/7",
+            "178/5",
+            "nota 15"
+          ]
+        },
+        "tabla-2": {
+          "notes": [
+            9586
+          ],
+          "remove": [
+            "173/3",
+            "173/4",
+            "173/6",
+            "174/6",
+            "174/7",
+            "176/3",
+            "176/5",
+            "176/6",
+            "176/7",
+            "178/5",
+            "nota 15"
+          ]
+        },
+        "tabla-3": {
+          "notes": [
+            9626
+          ],
+          "remove": [
+            "173/3",
+            "173/4",
+            "173/6",
+            "174/6",
+            "174/7",
+            "176/3",
+            "176/5",
+            "176/6",
+            "176/7",
+            "178/5",
+            "nota 11"
+          ]
+        }
+      }
+    },
+    {
+      "act": "decreto-legislativo-1311",
+      "units": {
+        "tabla-1": {
+          "notes": [
+            9550,
+            9552
+          ],
+          "rows": [
+            "177/27",
+            "178/1",
+            [
+              "guion 4",
+              "guion 1"
+            ],
+            "nota 14",
+            "nota 21"
+          ],
+          "remove": [
+            "177/25"
+          ]
+        },
+        "tabla-2": {
+          "notes": [
+            9588,
+            9591
+          ],
+          "rows": [
+            "177/27",
+            "178/1",
+            [
+              "guion 4",
+              "guion 1"
+            ],
+            "nota 14",
+            "nota 21"
+          ],
+          "remove": [
+            "177/25"
+          ]
+        },
+        "tabla-3": {
+          "notes": [
+            9628,
+            9630
+          ],
+          "rows": [
+            "177/27",
+            "178/1",
+            "nota 13"
+          ],
+          "remove": [
+            "177/25"
+          ]
+        }
+      }
+    },
+    {
+      "act": "decreto-legislativo-1270",
+      "units": {
+        "tabla-1": {
+          "notes": [
+            9548
+          ],
+          "rows": [
+            "nombre"
+          ]
+        }
+      }
+    },
+    {
+      "act": "decreto-legislativo-1315",
+      "units": {
+        "tabla-1": {
+          "notes": [
+            9554
+          ],
+          "rows": [
+            "175/7",
+            "175/8",
+            "177/2",
+            "177/15"
+          ]
+        },
+        "tabla-2": {
+          "notes": [
+            9593
+          ],
+          "rows": [
+            "175/7",
+            "175/8",
+            "177/2",
+            "177/15"
+          ]
+        },
+        "tabla-3": {
+          "notes": [
+            9632
+          ],
+          "rows": [
+            "175/7",
+            "175/8",
+            "177/2",
+            "177/15"
+          ]
+        }
+      }
+    },
+    {
+      "act": "decreto-legislativo-1372",
+      "units": {
+        "tabla-1": {
+          "notes": [
+            9557,
+            9560
+          ],
+          "rows": [
+            "175/7",
+            "175/8",
+            "177/2",
+            "177/3",
+            "177/27",
+            "177/28",
+            "176/4",
+            "nota 10",
+            "nota 11",
+            "nota 14",
+            "nota 20"
+          ]
+        },
+        "tabla-2": {
+          "notes": [
+            9595,
+            9597
+          ],
+          "rows": [
+            "175/7",
+            "175/8",
+            "177/2",
+            "177/3",
+            "177/27",
+            "177/28",
+            "176/4",
+            "nota 10",
+            "nota 11",
+            "nota 14",
+            "nota 20"
+          ]
+        },
+        "tabla-3": {
+          "notes": [
+            9635,
+            9645
+          ],
+          "rows": [
+            "175/7",
+            "175/8",
+            "177/2",
+            "177/3",
+            "177/27",
+            "177/28"
+          ]
+        }
+      }
+    },
+    {
+      "act": "decreto-legislativo-1420",
+      "start": "2018-09-14",
+      "units": {
+        "tabla-1": {
+          "notes": [
+            9563,
+            9568
+          ],
+          "rows": [
+            "175/10",
+            [
+              "nota 4 párrafo 1",
+              "nota 4"
+            ]
+          ]
+        },
+        "tabla-2": {
+          "notes": [
+            9599,
+            9605
+          ],
+          "rows": [
+            "175/10",
+            [
+              "nota 4 párrafo 1",
+              "nota 4"
+            ]
+          ]
+        },
+        "tabla-3": {
+          "notes": [
+            9638,
+            9642
+          ],
+          "rows": [
+            "175/10",
+            [
+              "nota 5 párrafo 1",
+              "nota 5"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "act": "decreto-legislativo-1422",
+      "units": {
+        "tabla-1": {
+          "notes": [
+            9566,
+            9571
+          ],
+          "rows": [
+            "177/5",
+            "178/9",
+            "nota 23"
+          ]
+        },
+        "tabla-2": {
+          "notes": [
+            9601,
+            9603
+          ],
+          "rows": [
+            "177/5",
+            "178/9",
+            "nota 23"
+          ]
+        },
+        "tabla-3": {
+          "notes": [
+            9640
+          ],
+          "rows": [
+            "177/5",
+            "178/9",
+            "nota 15"
+          ]
+        }
+      }
+    },
+    {
+      "act": "decreto-legislativo-1420",
+      "start": "2020-01-03",
+      "units": {
+        "tabla-1": {
+          "notes": [
+            9563
+          ],
+          "rows": [
+            "174/1",
+            "174/2",
+            "174/3"
+          ]
+        },
+        "tabla-2": {
+          "notes": [
+            9599
+          ],
+          "rows": [
+            "174/1",
+            "174/2",
+            "174/3"
+          ]
+        },
+        "tabla-3": {
+          "notes": [
+            9638
+          ],
+          "rows": [
+            "174/1",
+            "174/2",
+            "174/3"
+          ]
+        }
+      }
+    },
+    {
+      "act": "decreto-legislativo-1523",
+      "units": {
+        "tabla-1": {
+          "notes": [
+            9573
+          ],
+          "rows": [
+            "177/11"
+          ]
+        },
+        "tabla-2": {
+          "notes": [
+            9608
+          ],
+          "rows": [
+            "177/11"
+          ]
+        },
+        "tabla-3": {
+          "notes": [
+            9647
+          ],
+          "rows": [
+            "177/11"
+          ]
+        }
+      }
+    },
+    {
+      "act": "decreto-legislativo-1524",
+      "units": {
+        "tabla-1": {
+          "notes": [
+            9575,
+            9577
+          ],
+          "rows": [
+            "rubro 1",
+            "173/8",
+            "173/9"
+          ]
+        },
+        "tabla-2": {
+          "notes": [
+            9610,
+            9612
+          ],
+          "rows": [
+            "rubro 1",
+            "173/8",
+            "173/9"
+          ]
+        },
+        "tabla-3": {
+          "notes": [
+            9650,
+            9652
+          ],
+          "rows": [
+            "rubro 1",
+            "173/8",
+            "173/9"
+          ]
+        }
+      }
+    },
+    {
+      "act": "ley-32080",
+      "units": {
+        "tabla-1": {
+          "notes": [
+            9579
+          ],
+          "rows": [
+            "rubro 1"
+          ],
+          "remove": [
+            "173/9"
+          ]
+        },
+        "tabla-2": {
+          "notes": [
+            9614
+          ],
+          "rows": [
+            "rubro 1"
+          ],
+          "remove": [
+            "173/9"
+          ]
+        },
+        "tabla-3": {
+          "notes": [
+            9654
+          ],
+          "rows": [
+            "rubro 1"
+          ],
+          "remove": [
+            "173/9"
+          ]
+        }
+      }
+    }
+  ]
+}

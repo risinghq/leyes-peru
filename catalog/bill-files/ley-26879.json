@@ -1,0 +1,28 @@
+{
+  "bill": "02988/1997-CR",
+  "joined_bills": [
+    "03181/1997-CR",
+    "03182/1997-CR",
+    "03191/1997-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/02988",
+  "steps": [
+    {
+      "date": "1997-11-26",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto sustitutorio, en votación rectificada, por 73 votos a favor, ninguno en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256568005BB61B/$FILE/PLO-1997-25.pdf#page=39",
+      "tally": {
+        "in_favor": 73,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "1997-11-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26879",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/4c4359b05faf16f905257ad200769ab6/$FILE/26879.pdf"
+    }
+  ]
+}

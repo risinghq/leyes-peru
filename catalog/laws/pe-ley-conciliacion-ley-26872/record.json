@@ -1,0 +1,30 @@
+{
+  "title": "Ley de Conciliación",
+  "state": "verified",
+  "inventory_row": "13",
+  "start": "1998-01-12",
+  "notice": "La conciliación fue facultativa durante los primeros veinticuatro meses de vigencia de la ley. El carácter obligatorio del artículo 6 rige después de ese plazo, según la tercera disposición complementaria, transitoria y final.",
+  "articles": 38,
+  "titles_on_their_line": {
+    "only": [
+      "H776930:194"
+    ]
+  },
+  "captures": [
+    {
+      "id": "H776930",
+      "first_line": "CAPITULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-conciliacion-ley-26872",
+    "date": "2021-11-18",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

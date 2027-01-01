@@ -1,0 +1,32 @@
+[
+  {
+    "unit": "5",
+    "begins": "4. Tarjeta de embarque/desembarque con la que acredita el ingreso del menor al territorio",
+    "kind": "unpublished-erratum",
+    "detail": "La captura dice «lo mismos». La edición lo escribe bien; no se halló la publicación original."
+  },
+  {
+    "unit": "6",
+    "begins": "e. Desgloce y entrega del Registro al interesado previa firma del cargo correspondiente.",
+    "kind": "unpublished-erratum",
+    "detail": "La captura dice «Desgloce». La edición lo escribe bien; no se halló la publicación original."
+  },
+  {
+    "unit": "reference",
+    "begins": "la naturalizacion sera cancelada por las causales siguientes a por delitos contra el estad",
+    "kind": "other-version",
+    "detail": "La edición conserva el texto, que la Ley 27532 dejó sin efecto desde el 18 de octubre de 2001.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27532.pdf"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "la nacionalidad peruana adquirida con arreglo al presente reglamento se pierde por renunci",
+    "kind": "other-version",
+    "detail": "La edición conserva el texto, que la Ley 27532 dejó sin efecto desde el 18 de octubre de 2001.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27532.pdf"
+    ]
+  }
+]

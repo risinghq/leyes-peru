@@ -1,0 +1,29 @@
+{
+  "title": "Ley Universitaria",
+  "state": "verified",
+  "inventory_row": "50",
+  "start": "2014-07-10",
+  "articles": 133,
+  "titles_on_their_line": {
+    "except": [
+      "H1105565:3038"
+    ]
+  },
+  "captures": [
+    {
+      "id": "H1105565",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-universitaria-ley-30220",
+    "date": "2026-07-03",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+      "^Comun[íi][qc][\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

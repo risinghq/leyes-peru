@@ -1,0 +1,37 @@
+{
+  "title": "Ley de promoción y desarrollo del deporte",
+  "state": "verified",
+  "start": "2003-07-25",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-28036",
+      "elperuano-decreto-legislativo-1681",
+      "elperuano-ley-28523",
+      "elperuano-ley-28910",
+      "elperuano-ley-29544",
+      "elperuano-ley-29665",
+      "elperuano-ley-29825",
+      "elperuano-ley-30037",
+      "elperuano-ley-30474",
+      "elperuano-ley-30832",
+      "elperuano-ley-31224",
+      "elperuano-ley-31958",
+      "elperuano-ley-31978"
+    ]
+  },
+  "articles": 100,
+  "captures": [
+    {
+      "id": "H848640",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su"
+    }
+  ],
+  "additions": {
+    "H848640:3211": {
+      "annotation": "H848640:3394",
+      "act": "ley-29544"
+    }
+  }
+}

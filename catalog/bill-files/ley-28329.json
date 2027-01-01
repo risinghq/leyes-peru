@@ -1,0 +1,31 @@
+{
+  "bill": "08550/2003-CR",
+  "joined_bills": [
+    "08551/2003-CR",
+    "08553/2003-CR",
+    "08576/2003-CR",
+    "08893/2003-GR",
+    "08934/2003-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/08550",
+  "steps": [
+    {
+      "date": "2004-07-22",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó el texto por 18 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/1d28e0a4f036a5ae052574b10057f854/$FILE/DV08550220704.pdf#page=1",
+      "tally": {
+        "in_favor": 18,
+        "against": 0,
+        "abstain": 0
+      },
+      "without_list": "El decreto de votación de la Comisión Permanente solo da el total."
+    },
+    {
+      "date": "2004-08-14",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28329",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/1fadbd8b35293ab8052574a200625650/$FILE/L%2028329.pdf"
+    }
+  ]
+}

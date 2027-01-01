@@ -1,0 +1,32 @@
+{
+  "title": "Resolución 00065-2026-SUNARP/SN. Modificación del Reglamento de Inscripciones del Registro de Derechos Mineros",
+  "law": "pe-reglamento-registro-derechos-mineros-res-052-2004-sunarp",
+  "publication": "2026-05-19",
+  "source": "https://busquedas.elperuano.pe/dispositivo/NL/2516149-1",
+  "kind": "amendment",
+  "commencement": {
+    "start": "2026-05-19",
+    "not_before": "2026-05-20",
+    "clause": "Las modificaciones al Reglamento de Inscripciones del Registro de Derechos Mineros entran en vigencia a partir del 19 de mayo de 2026, con excepción de las disposiciones sujetas a aplicación progresiva conforme al artículo 3",
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/2516149-1",
+    "criterion": "La resolución se publicó el mismo día que fija para su comienzo.",
+    "separate_starts": [
+      {
+        "units": [
+          "10",
+          "39",
+          "39-A",
+          "44-B",
+          "46-A"
+        ],
+        "start": "2026-05-19",
+        "not_before": "2026-05-20",
+        "territory": "la Oficina Registral de Trujillo",
+        "rest": "Los numerales 10.5, 39.2 y 39-A.2 y los artículos 44-B y 46-A rigen en las demás oficinas registrales desde el 27 de junio de 2026.",
+        "clause": "Aplicación progresiva conforme al artículo 3",
+        "source": "https://busquedas.elperuano.pe/dispositivo/NL/2516149-1",
+        "criterion": "El archivo usa la primera fecha en que cada numeral rige en alguna oficina registral."
+      }
+    ]
+  }
+}

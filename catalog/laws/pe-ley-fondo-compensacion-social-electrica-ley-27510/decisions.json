@@ -1,0 +1,24 @@
+[
+  {
+    "unit": "3",
+    "annotation": "Tabla sustituida por el Artículo 1 de la Ley N° 28307, publicada el 29-07-2004, cuyo texto es el siguiente:",
+    "action": "replace",
+    "start": "Usuarios | Reducción",
+    "reason": "La Ley 28307 sustituye la tabla y deja el párrafo que la presenta.",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/6fyo-PnrK2KA5mjWI2EqQC/*/NL20040729.pdf"
+  },
+  {
+    "unit": "3",
+    "annotation": "Parámetros modificados por la Segunda Disposición Complementaria Modificatoria del Decreto Supremo N° 027-2016-EM, publicado el 05 agosto 2016, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "Usuarios | Sector* | Reducción",
+      "Sistemas Interconectados | Urbano |",
+      "Sistemas Interconectados | Urbano-Rural",
+      "Sistemas Aislados | Urbano |",
+      "Sistemas Aislados | Urbano-Rural"
+    ],
+    "reason": "El decreto cambia los parámetros de la tabla y no toca el resto del artículo.",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/CdY-Ga1GqtlA8RC77q_yqm/*/NL20160805.pdf"
+  }
+]

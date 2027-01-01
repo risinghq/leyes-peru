@@ -1,0 +1,22 @@
+{
+  "title": "Código de Responsabilidad Penal de Adolescentes",
+  "state": "verified",
+  "inventory_row": "83",
+  "start": "2018-03-25",
+  "articles": 183,
+  "captures": [
+    {
+      "id": "H682687",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "CUADRO DE MODIFICACIONES DEL CODIGO DE DE RESPONSABILIDAD PENAL DE ADOLESCENTES"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-codigo-responsabilidad-penal-adolescentes-dl-1348",
+    "date": "2026-02-05",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+    ]
+  }
+}

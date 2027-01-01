@@ -1,0 +1,23 @@
+{
+  "title": "Ley que crea el Registro de Deudores Alimentarios Morosos",
+  "state": "verified",
+  "inventory_row": "120027",
+  "start": "2007-03-13",
+  "articles": 9,
+  "captures": [
+    {
+      "id": "H936495",
+      "first_line": "Artículo 1.- Registro de Deudores Alimentarios Morosos",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su promulgación."
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-registro-deudores-alimentarios-ley-28970",
+    "date": "2023-11-15",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo +1\\.- +Registro)",
+      "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+    ]
+  }
+}

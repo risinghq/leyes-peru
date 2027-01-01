@@ -1,0 +1,32 @@
+[
+  {
+    "unit": "31",
+    "begins": "Los tenedores de bonos de la deuda agraria, o sus",
+    "kind": "extraction",
+    "detail": "El Decreto Legislativo 45 quita la mención de las acciones COFIDE Tipo «D» sin imprimir de nuevo el artículo."
+  },
+  {
+    "unit": "57",
+    "begins": "Actividad | %",
+    "kind": "extraction",
+    "detail": "La publicación no titula la primera columna y reparte los títulos en varias líneas."
+  },
+  {
+    "unit": "64",
+    "begins": "Artículo 65.- En los casos de solicitud",
+    "kind": "publication-erratum",
+    "detail": "La publicación corta la frase y pone «ciones pertinentes», el final del artículo 71, donde la referencia trae «reunir el referido plan».",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00002.pdf"
+    ]
+  },
+  {
+    "unit": "finales-segunda",
+    "begins": "Quedan derogadas las Leyes",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «artículo 47° y 49°».",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00002.pdf"
+    ]
+  }
+]

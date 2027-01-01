@@ -1,0 +1,23 @@
+{
+  "title": "Decreto de Urgencia que establece incentivos para el fomento del chatarreo",
+  "state": "verified",
+  "inventory_row": "59",
+  "start": "2019-12-21",
+  "articles": 16,
+  "captures": [
+    {
+      "id": "H1250801",
+      "first_line": "Artículo 1.- Objeto",
+      "occurrence": 1,
+      "end_line": "Dado en la Casa de Gobierno, en Lima, a los diecinueve días del mes de diciembre del año dos mil diecinueve."
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-incentivos-chatarreo-du-029-2019",
+    "date": "2024-06-23",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto$)",
+      "^Dado en la Casa de Gobierno[\\s\\S]*\\Z"
+    ]
+  }
+}

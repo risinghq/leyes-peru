@@ -1,0 +1,30 @@
+{
+  "bill": "04859/2010-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/04859",
+  "steps": [
+    {
+      "date": "2011-06-30",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó el texto por 22 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/2eff20916180f5580525791f00548882/$FILE/AVCP0485930062011.pdf#page=2",
+      "tally": {
+        "in_favor": 22,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2011-06-30",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 04859/2010-CR imprime «Dispensado 2da Votación - Ac. JUNTA DE PORTAVOCES».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/99EE86C8251B37E40525789C0007C666"
+    },
+    {
+      "date": "2011-07-26",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29769",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29769-LEY.pdf"
+    }
+  ]
+}

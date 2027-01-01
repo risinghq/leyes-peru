@@ -1,0 +1,28 @@
+{
+  "title": "Reglamento de Comprobantes de Pago",
+  "state": "verified",
+  "inventory_row": "100008",
+  "start": "1999-02-01",
+  "articles": 23,
+  "captures": [
+    {
+      "id": "H782999",
+      "first_line": "CAPITULO I",
+      "occurrence": 1,
+      "end_line": "EXPOSICION DE MOTIVOS R.S. Nº 007-99/SUNAT"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-comprobantes-pago-rs-007-99-sunat",
+    "date": "2026-06-01",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^DISPOSICIONES GENERALES$)"
+    ]
+  },
+  "printed_tables": [
+    "H782999:4193",
+    "H782999:4350",
+    "H782999:5295"
+  ],
+  "is_edition": true
+}

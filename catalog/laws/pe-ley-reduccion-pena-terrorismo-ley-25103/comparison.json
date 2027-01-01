@@ -1,0 +1,26 @@
+[
+  {
+    "unit": "1",
+    "begins": "En las zonas declaradas en estado de excepció",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «la Zonas». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00748.pdf"
+    ]
+  },
+  {
+    "unit": "4",
+    "begins": "Los Magistrados y Funcionarios del Ministerio",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «informado». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25103.pdf"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "establece reduccion exencion o remision de la pena a la",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

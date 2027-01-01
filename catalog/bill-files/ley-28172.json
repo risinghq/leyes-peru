@@ -1,0 +1,39 @@
+{
+  "bill": "03442/2002-CR",
+  "joined_bills": [
+    "03501/2002-CR",
+    "05995/2002-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/03442",
+  "steps": [
+    {
+      "date": "2003-06-24",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó el texto por 12 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/f0d18d4020bcf105052574d70050e10b/$FILE/DV03442240603.pdf",
+      "tally": {
+        "in_favor": 12,
+        "against": 0,
+        "abstain": 0
+      },
+      "without_list": "El decreto de votación de la Comisión Permanente solo da el total."
+    },
+    {
+      "date": "2004-01-22",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el texto por 80 votos a favor, ninguno en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/96fa943424ca7ea6052574d70051d827/$FILE/AV03442220104.pdf#page=2",
+      "tally": {
+        "in_favor": 80,
+        "against": 0,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2004-02-17",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28172",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/06a01cca7fbe1a99052574a200546445/$FILE/L%2028172.pdf"
+    }
+  ]
+}

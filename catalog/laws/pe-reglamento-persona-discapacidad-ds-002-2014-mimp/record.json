@@ -1,0 +1,21 @@
+{
+  "title": "Reglamento de la Ley General de la Persona con Discapacidad",
+  "state": "verified",
+  "inventory_row": "90011",
+  "start": "2014-04-09",
+  "articles": 117,
+  "captures": [
+    {
+      "id": "H1099592",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-persona-discapacidad-ds-002-2014-mimp",
+    "date": "2026-07-10",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+    ]
+  }
+}

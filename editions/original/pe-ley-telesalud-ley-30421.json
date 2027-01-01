@@ -1,0 +1,14 @@
+{
+  "title": "Ley Marco de Telesalud",
+  "instrument": "Ley N.° 30421",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=69",
+    "format": "application/pdf",
+    "cover_date": "2021-01-23",
+    "text_cutoff_date": "2021-01-23",
+    "pdf_sha256": "a24cd6b2fc844971e2691a316ca764e3d8987d95b7b42186f1b36ea88762b95d"
+  },
+  "sha256": "aec6653be8641267d4deff149ba886006234a90a701e3c500f4d94c78e5c32ef",
+  "text_method": "Poppler column crops in page order using tools/extract_compilation.py --paginas 2 4 --sin-pie. Retains amendment notes."
+}

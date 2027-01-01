@@ -1,0 +1,35 @@
+{
+  "bill": "01209/2006-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/01209",
+  "steps": [
+    {
+      "date": "2007-12-06",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 54 votos a favor, 13 en contra y 4 abstenciones. El mismo día el Pleno rechazó exonerarlo de la segunda votación, por 39 votos a favor, 40 en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/e3a79f911bac667b0525740a006af50e/$FILE/SP9X061207.pdf#page=71",
+      "tally": {
+        "in_favor": 54,
+        "against": 13,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2007-12-13",
+      "state": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en segunda votación por 58 votos a favor, 22 en contra y 10 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/4228982ab54c87f1052573e00063e4a6/$FILE/AVSV01209131207.pdf#page=2",
+      "tally": {
+        "in_favor": 58,
+        "against": 22,
+        "abstain": 10
+      }
+    },
+    {
+      "date": "2008-01-03",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29178",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/69a8fde52c1ca22205257a1d00765870/$FILE/29178.pdf"
+    }
+  ]
+}

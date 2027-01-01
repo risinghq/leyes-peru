@@ -1,0 +1,17 @@
+[
+  {
+    "unit": "3",
+    "begins": "Cualquier acción que pudiera interponerse ant",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «resrestitución». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/22747.pdf"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "dado en la casa de gobierno en lima e los",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

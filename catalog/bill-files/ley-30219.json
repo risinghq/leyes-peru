@@ -1,0 +1,43 @@
+{
+  "bill": "01568/2012-CR",
+  "joined_bills": [
+    "01830/2012-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/D_v07?Count=1000&Expand=3&OpenForm=&Seq=9&Start=1",
+  "steps": [
+    {
+      "date": "2013-06-12",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 51 votos a favor, 23 en contra y 8 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/ff4c70319d89d01f05257b8e0061fa18/$FILE/AV0156812062013.pdf#page=2",
+      "tally": {
+        "in_favor": 51,
+        "against": 23,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2013-06-20",
+      "state": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en segunda votación por 54 votos a favor, 23 en contra y 8 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/661f88a37fbff46c05257ba20072d977/$FILE/ESV0156820062013.pdf#page=2",
+      "tally": {
+        "in_favor": 54,
+        "against": 23,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2014-06-11",
+      "state": "RECONSIDERACIÓN RECHAZADA EN EL PLENO",
+      "detail": "El Pleno rechazó la reconsideración de la votación por 12 votos a favor, 59 en contra y 13 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/ab6f9d5281c4966805257d11006ad99f/$FILE/AVR0156811062014.pdf#page=2"
+    },
+    {
+      "date": "2014-07-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30219",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/D_v07?Count=1000&Expand=3&OpenForm=&Seq=9&Start=1"
+    }
+  ]
+}

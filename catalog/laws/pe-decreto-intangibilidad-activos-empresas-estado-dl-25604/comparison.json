@@ -1,0 +1,32 @@
+[
+  {
+    "unit": "1",
+    "begins": "a) declaradas en liquidación,",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "1",
+    "begins": "b) comprendidas en el proceso de promoción de",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "1",
+    "begins": "c) comprendidas en este último proceso bajo o",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "4",
+    "begins": "Quedan derogadas o modificadas las normas que",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "reference",
+    "begins": "presante docreto loy articu o 8 este decreto l",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

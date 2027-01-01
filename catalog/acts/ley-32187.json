@@ -1,0 +1,26 @@
+{
+  "title": "Ley 32187. Ley de Endeudamiento del Sector Público para el Año Fiscal 2025",
+  "law": "pe-ley-general-contrataciones-publicas-ley-32069",
+  "publication": "2024-12-11",
+  "source": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32187-TXM.pdf",
+  "kind": "amendment",
+  "commencement": {
+    "start": "2025-04-22",
+    "not_before": "2024-12-12",
+    "clause": "La presente ley entra en vigor desde el 1 de enero de 2025",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32187-TXM.pdf",
+    "criterion": "La ley cambia artículos de la Ley 32069, que aún no regía. Sus cambios rigen junto con esa ley.",
+    "separate_starts": [
+      {
+        "units": [
+          "complementarias-finales-decima-tercera"
+        ],
+        "start": "2025-01-23",
+        "not_before": "2024-12-12",
+        "clause": "El numeral 3 de la décima tercera disposición complementaria final entra en vigor a partir del día siguiente de la publicación del reglamento de la presente ley en el diario oficial El Peruano.",
+        "source": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32187-TXM.pdf",
+        "criterion": "El reglamento, el Decreto Supremo 009-2025-EF, se publicó el 22 de enero de 2025."
+      }
+    ]
+  }
+}

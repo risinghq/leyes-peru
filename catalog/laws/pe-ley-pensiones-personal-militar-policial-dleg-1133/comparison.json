@@ -1,0 +1,74 @@
+[
+  {
+    "unit": "25",
+    "begins": "d. Unión de hecho, que cumpla",
+    "kind": "reference-erratum",
+    "detail": "La edición escribe «395»."
+  },
+  {
+    "unit": "complementarias-finales-tercera",
+    "begins": "Ejército | Marina de Guerra |",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "complementarias-finales-tercera",
+    "begins": "General de División | Vicealmirante |",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "complementarias-finales-tercera",
+    "begins": "General de Brigada | Contraalmirante |",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "complementarias-finales-tercera",
+    "begins": "Teniente Coronel | Capitán de Fragata",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "complementarias-finales-tercera",
+    "begins": "Mayor | Capitán de Corbeta |",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "complementarias-finales-tercera",
+    "begins": "Técnico Jefe Superior | Técnico Superior",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "complementarias-finales-tercera",
+    "begins": "Técnico Jefe | Técnico Superior Segundo",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "complementarias-finales-tercera",
+    "begins": "Técnico Primera | Técnico Primero |",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "reference",
+    "begins": "aerea nacional pension general de vicealmirante",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "reference",
+    "begins": "porcentaje marina de fuerza policia de",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "reference",
+    "begins": "tecnico sub oficial 17 superior primero",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "title": "Decreto Legislativo para la protección de niñas, niños y adolescentes sin cuidados parentales o en riesgo de perderlos",
+  "state": "verified",
+  "inventory_row": "100013",
+  "start": "2018-02-11",
+  "articles": 153,
+  "captures": [
+    {
+      "id": "H1170899",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-ninos-sin-cuidados-parentales-dleg-1297",
+    "date": "2024-10-04",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Reglamento de la Ley 31572, Ley del Teletrabajo",
+  "state": "verified",
+  "inventory_row": "90007",
+  "start": "2023-02-27",
+  "articles": 42,
+  "captures": [
+    {
+      "id": "H1342061",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "Enlace Web: Anexos 1 al 4"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-teletrabajo-ds-002-2023-tr",
+    "date": "2026-07-23",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+    ]
+  },
+  "notice": "Faltan los anexos 1 a 4: valores de compensación por internet y electricidad, formulario de autoevaluación de riesgos y lineamientos de seguridad y salud."
+}

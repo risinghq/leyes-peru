@@ -1,0 +1,38 @@
+{
+  "title": "Decreto Legislativo 1238. Modifica la Ley 29230, que impulsa la inversión pública regional y local con participación del sector privado",
+  "law": "pe-ley-obras-por-impuestos-ley-29230",
+  "publication": "2015-09-26",
+  "source": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01238.pdf",
+  "kind": "amendment",
+  "commencement": {
+    "units": [
+      "2",
+      "9",
+      "13",
+      "14",
+      "complementarias-y-finales-cuarta",
+      "complementarias-y-finales-quinta",
+      "complementarias-y-finales-decimo-cuarta",
+      "complementarias-y-finales-decimo-quinta",
+      "complementarias-y-finales-decimo-sexta",
+      "complementarias-y-finales-decimo-septima"
+    ],
+    "start": "2015-12-28",
+    "not_before": "2015-09-27",
+    "clause": "entrará en vigencia al día siguiente de la publicación de las modificaciones a los reglamentos a que hace referencia la Primera Disposición Complementaria Final",
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/1327531-2",
+    "criterion": "El Decreto Supremo 409-2015-EF, publicado el 27 de diciembre de 2015, aprobó el reglamento en cumplimiento de esa disposición.",
+    "separate_starts": [
+      {
+        "units": [
+          "4"
+        ],
+        "start": "2016-01-01",
+        "not_before": "2015-09-27",
+        "clause": "la modificación del artículo 4 de la Ley Nº 29230 que entra en vigencia para los convenios de inversión que se suscriban a partir del 1 de enero de 2016",
+        "source": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01238.pdf",
+        "criterion": "La segunda disposición complementaria final fija el día."
+      }
+    ]
+  }
+}

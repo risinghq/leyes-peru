@@ -1,0 +1,24 @@
+{
+  "bill": "03563/1997-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03563",
+  "steps": [
+    {
+      "date": "1998-09-24",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 80 votos a favor, ninguno en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/215cfc9bb6664c01052580060061159c/$FILE/AV0356319980924.pdf#page=2",
+      "tally": {
+        "in_favor": 80,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "1998-09-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26980",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/2eddd0692764be19052580060060763f/$FILE/L26980.pdf"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "bill": "00045/2001-CR",
+  "joined_bills": [
+    "00275/2001-CR",
+    "00695/2001-CR",
+    "00916/2001-CR",
+    "01169/2001-CR",
+    "01315/2001-CR",
+    "01417/2001-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00045",
+  "steps": [
+    {
+      "date": "2001-12-06",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 99 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/e85b62c07d98f342052575c8006f7d0b/$FILE/AV00045061201.pdf#page=2",
+      "tally": {
+        "in_favor": 99,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2001-12-21",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27603",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/8e663fa35bc53ae0052574ab005be51c/$FILE/L27603.pdf"
+    }
+  ]
+}

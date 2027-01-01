@@ -1,0 +1,30 @@
+{
+  "bill": "04661/2010-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/04661",
+  "steps": [
+    {
+      "date": "2011-02-10",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó el texto en primera votación por 21 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/dcc831450b201e9305257869006bb434/$FILE/AVP0466110022011.pdf#page=2",
+      "tally": {
+        "in_favor": 21,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2011-02-10",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 04661/2010-PE imprime «Dispensado 2da Votación - Ac. JUNTA PORTAVOCES.-».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/FE7B7F9C3C905C680525783200791A42"
+    },
+    {
+      "date": "2011-02-20",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29667",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29667-LEY.pdf"
+    }
+  ]
+}

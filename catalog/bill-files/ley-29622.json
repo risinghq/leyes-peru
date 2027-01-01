@@ -1,0 +1,37 @@
+{
+  "bill": "04210/2010-CGR",
+  "joined_bills": [
+    "03047/2008-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/04210",
+  "steps": [
+    {
+      "date": "2010-11-18",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 58 votos a favor, uno en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/b400500a22c69ba3052577ed0060e376/$FILE/AV04210181110.pdf#page=2",
+      "tally": {
+        "in_favor": 58,
+        "against": 1,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2010-11-18",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 49 votos a favor, ninguno en contra y 5 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/4d4c600879a95821052577ed00611737/$FILE/AVE04210181110.pdf#page=2",
+      "tally": {
+        "in_favor": 49,
+        "against": 0,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2010-12-07",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29622",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29622-LEY.pdf"
+    }
+  ]
+}

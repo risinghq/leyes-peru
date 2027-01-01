@@ -1,0 +1,50 @@
+{
+  "bill": "08039/2003-CR",
+  "joined_bills": [
+    "08465/2003-CR",
+    "09536/2003-CR",
+    "09779/2003-CR",
+    "09813/2003-CR",
+    "09905/2003-CR",
+    "10004/2003-CR",
+    "10035/2003-CR",
+    "10056/2003-CR",
+    "10065/2003-CR",
+    "10112/2003-CR",
+    "10121/2003-CR",
+    "10191/2003-CR",
+    "10212/2003-CR",
+    "10244/2003-CR",
+    "10271/2003-CR",
+    "10346/2003-CR",
+    "10385/2003-CR",
+    "10427/2003-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/08039",
+  "steps": [
+    {
+      "date": "2004-07-08",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La Comisión Permanente aprobó el texto en primera votación por 17 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/40bb57360a076e5505257483005695ea/$FILE/TSCP29080704.pdf#page=40",
+      "tally": {
+        "in_favor": 17,
+        "against": 0,
+        "abstain": 0
+      },
+      "without_list": "La Comisión Permanente votó a mano alzada y la transcripción solo da el total."
+    },
+    {
+      "date": "2004-07-15",
+      "state": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detail": "La Comisión Permanente aprobó el texto en segunda votación, por unanimidad. El Diario de los Debates no imprime cifras.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256ED2007C2954"
+    },
+    {
+      "date": "2004-08-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28322",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/5f4f0a22141fa3e2052574a20061dfee/$FILE/L%2028322.pdf"
+    }
+  ]
+}

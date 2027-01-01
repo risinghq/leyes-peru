@@ -1,0 +1,81 @@
+{
+  "bill": "09597/2024-CR",
+  "joined_bills": [
+    "07462/2023-CR",
+    "08899/2024-CR",
+    "09259/2024-CR",
+    "09294/2024-CR",
+    "09393/2024-CR",
+    "09554/2024-CR",
+    "09579/2024-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-12-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32213 - LEY QUE ESTABLECE LA RECTORÍA Y LA AMPLIACIÓN DEL PLAZO DEL PROCESO DE FORMALIZACIÓN MINERA INTEGRAL DE LA ACTIVIDAD EN LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL"
+    },
+    {
+      "date": "2024-12-26",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32213"
+    },
+    {
+      "date": "2024-12-04",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 110 - LEY QUE ESTABLECE LA RECTORÍA Y LA AMPLIACIÓN DEL PLAZO DEL PROCESO DE FORMALIZACIÓN MINERA INTEGRAL DE LA ACTIVIDAD EN LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL"
+    },
+    {
+      "date": "2024-11-29",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 79 votos a favor, 17 en contra y 12 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjcyNjQ5/pdf",
+      "tally": {
+        "in_favor": 79,
+        "against": 17,
+        "abstain": 12
+      }
+    },
+    {
+      "date": "2024-11-29",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 84 votos a favor, 18 en contra y 12 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQwOTg3/pdf",
+      "tally": {
+        "in_favor": 84,
+        "against": 18,
+        "abstain": 12
+      }
+    },
+    {
+      "date": "2024-11-29",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A COMISIÓN (RECHAZADA)"
+    },
+    {
+      "date": "2024-11-29",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RATIFICACIÓN DEL ACUERDO DE JUNTA DE PORTAVOCES (APROBADA)"
+    },
+    {
+      "date": "2024-11-29",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 29 DE NOVIEMBRE DE 2024, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE ENERGÍA Y MINAS Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-11-29",
+      "state": "CON DICTAMEN",
+      "detail": "Energía y Minas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE ESTABLECE LA RECTORÍA Y LA AMPLIACIÓN DEL PLAZO DEL PROCESO DE FORMALIZACIÓN MINERA INTEGRAL DE LA ACTIVIDAD EN LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL (EN RELATORÍA 29/11/2024)"
+    },
+    {
+      "date": "2024-11-26",
+      "state": "EN COMISIÓN",
+      "detail": "Energía y Minas"
+    },
+    {
+      "date": "2024-11-25",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL ARTÍCULO 6° DEL DECRETO LEGISLATIVO N° 1293, CON LA FINALIDAD DE AMPLIAR EL PLAZO DE VIGENCIA DEL PROCESO DE FORMALIZACIÓN MINERA INTEGRAL DE LAS ACTIVIDADES DE LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL PARA REESTRUCTURAR Y SINCERAR EL REGISTRO INTEGRAL DE FORMALIZACIÓN MINERA - REINFO"
+    }
+  ]
+}

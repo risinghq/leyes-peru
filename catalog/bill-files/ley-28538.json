@@ -1,0 +1,41 @@
+{
+  "bill": "04001/2002-CR",
+  "joined_bills": [
+    "05369/2002-CR",
+    "05471/2002-CR",
+    "05490/2002-CR",
+    "05642/2002-CR",
+    "08242/2003-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/8BE80BE488BDD62B0525748F005E5396?OpenDocument",
+  "steps": [
+    {
+      "date": "2004-05-20",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto sustitutorio por 72 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/9e58839e4cb77f8a0525748f005cfbe7/$FILE/AV04001200504.pdf#page=2",
+      "tally": {
+        "in_favor": 72,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2005-06-02",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el allanamiento a las observaciones del Poder Ejecutivo por 68 votos a favor, ninguno en contra y ninguna abstención; la transcripción deja constancia de un voto oral adicional a favor de Rodrich Ackerman.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/f1da650ce1843cde0525748f005c9545/$FILE/AVA04001020605.pdf#page=2",
+      "tally": {
+        "in_favor": 68,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2005-06-07",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28538",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/dd1c2d862a8f61bd052574890065b047/$FILE/28538.pdf"
+    }
+  ]
+}

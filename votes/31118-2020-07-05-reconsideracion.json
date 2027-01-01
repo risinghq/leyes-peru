@@ -1,0 +1,28 @@
+{
+  "date": "2020-07-05",
+  "body": "Pleno del Congreso",
+  "session": "PLO-2020-15",
+  "stage": "reconsideration",
+  "text": "Reconsideración de la votación del 3 de julio de 2020",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2020/sesion_15_-_plo_2020_(5-7-2020).pdf#page=22",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 110,
+      "against": 14,
+      "abstain": 0,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2020/sesion_15_-_plo_2020_(5-7-2020).pdf#page=22"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNRVTS04855-20200705.pdf#page=1",
+    "locator": "Votación nominal (artículo 27-A del Reglamento)",
+    "method": "lectura visual",
+    "tally": {
+      "in_favor": 110,
+      "against": 14,
+      "abstain": 0
+    }
+  }
+}

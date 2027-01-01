@@ -1,0 +1,101 @@
+[
+  {
+    "line": "H1073588:2233",
+    "begins": "-",
+    "end": "H1073588:2537",
+    "read_as": "- Placa actual\n- Placa anterior\n- Si se encuentra en circulación\n- Tipo de uso\n- Oficina registral donde se ha inmatriculado\n- Número de partida\n- Categoría\n- Color\n- Número de asientos\n- Carrocería\n- Numero de motor\n- Número de ejes\n- Marca\n- Tipo de combustible\n- Número de puertas(*)\n(*) Párrafo derogado por el inciso s) del Artículo Primero de la Resolución N° 355-2013-SUNARP-SN , publicada el 24 diciembre 2013.\n- Modelo\n- Potencia de motor\n- Número de ruedas\n- Año de modelo\n- Número de cilindros\n- Longitud\n- Año de Fabricación\n- Cilindrada\n- Ancho\n- Número de versión\n- Peso seco\n- Altura\n- Número de serie\n- Peso neto\n- Formula rodante\n- Número de VIN\n- Carga útil\n- Fecha de Inmatriculación\n- Peso bruto\n- Fecha de titularidad\n- Número de pasajeros\n- Condición",
+    "whole_line": true,
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/D8ctIodW4WoBLeZHY31xiT/*/NL20131224.pdf",
+    "location": "Artículo 106. La captura separa cada guion de su texto y deja al final la anotación del «Número de puertas»."
+  },
+  {
+    "line": "H1073588:2539",
+    "begins": "(*) Característica eliminada por el inciso s) del Artículo P",
+    "read_as": "",
+    "whole_line": true,
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/D8ctIodW4WoBLeZHY31xiT/*/NL20131224.pdf",
+    "location": "Artículo 106. La anotación pasa junto al «Número de puertas»."
+  },
+  {
+    "line": "H1073588:2740",
+    "begins": "Excepcionalmente, para la reconstrucción del título archivad",
+    "read_as": "Excepcionalmente, para la reconstrucción del título archivado que se refiera a una inmatriculación cuya información no existe en el índice del Registro de Propiedad Vehicular, y además, el vehículo tiene año de fabricación o de inscripción mayor a diez (10) años de antigüedad contados a la fecha de solicitud de reconstrucción; no será necesario adjuntar los documentos indicados en los incisos a), b) y c) que anteceden.(*)",
+    "whole_line": true,
+    "source": "https://diariooficial.elperuano.pe/normas/obtenerDocumento?idNorma=120016",
+    "location": "Artículo 123, párrafo final. La captura intercala una nota y pierde los espacios."
+  },
+  {
+    "line": "H1073588:2743",
+    "begins": "(*) Referencias sustituidas por el inciso x) del Artículo Pr",
+    "read_as": "(*) Párrafo modificado por el inciso x) del Artículo Primero de la Resolución N° 355-2013-SUNARP-SN , publicado el 24 diciembre 2013, cuyo texto es el siguiente:",
+    "whole_line": true,
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/D8ctIodW4WoBLeZHY31xiT/*/NL20131224.pdf",
+    "location": "Artículo 123, párrafo final."
+  },
+  {
+    "line": "H1073588:2746",
+    "begins": "“ . los documentos indicados en los incisos i), ii) y iii) q",
+    "read_as": "“Excepcionalmente, para la reconstrucción del título archivado que se refiera a una inmatriculación cuya información no existe en el índice del Registro de Propiedad Vehicular, y además, el vehículo tiene año de fabricación o de inscripción mayor a diez (10) años de antigüedad contados a la fecha de solicitud de reconstrucción; no será necesario adjuntar los documentos indicados en los incisos i), ii) y iii) que anteceden”.",
+    "whole_line": true,
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/D8ctIodW4WoBLeZHY31xiT/*/NL20131224.pdf",
+    "location": "Artículo 123, párrafo final. El inciso x) sustituye solo la referencia a los incisos; el resto del párrafo no cambia."
+  },
+  {
+    "line": "H1073588:2984",
+    "begins": "(*) Artículo incorporado por el Artículo 3 de la Resolución ",
+    "read_as": "(*) Artículo incorporado por el Artículo 3 de la Resolución N° 00094-2025-SUNARP/SN, publicada el 14 julio 2025.",
+    "whole_line": true,
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/4Z-ByLi44zMBx9vWQMDHRZ/*/NL20250714.pdf",
+    "location": "Artículo 136-A. El texto incorporado está antes de la anotación."
+  },
+  {
+    "line": "H1073588:3220",
+    "begins": "(*) Dispocisión incorporada por el inciso ff) del Artículo P",
+    "read_as": "(*) Disposición incorporada por el inciso ff) del Artículo Primero de la Resolución N° 355-2013-SUNARP-SN , publicado el 24 diciembre 2013.",
+    "whole_line": true,
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/D8ctIodW4WoBLeZHY31xiT/*/NL20131224.pdf",
+    "location": "Quinta disposición transitoria."
+  },
+  {
+    "line": "H1073588:636",
+    "says": "delcertificado",
+    "read_as": "del certificado",
+    "source": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120016",
+    "location": "Artículo 26. Errata de la captura."
+  },
+  {
+    "line": "H1073588:743",
+    "says": "delcertificado",
+    "read_as": "del certificado",
+    "source": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120016",
+    "location": "Artículo 27. Errata de la captura."
+  },
+  {
+    "line": "H1073588:1452",
+    "says": "certificadode",
+    "read_as": "certificado de",
+    "source": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120016",
+    "location": "Artículo 55. Errata de la captura."
+  },
+  {
+    "line": "H1073588:1452",
+    "says": "electricistaexpedida",
+    "read_as": "electricista expedida",
+    "source": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120016",
+    "location": "Artículo 55. Errata de la captura."
+  },
+  {
+    "line": "H1073588:1452",
+    "says": "registraldel",
+    "read_as": "registral del",
+    "source": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120016",
+    "location": "Artículo 55. Errata de la captura."
+  },
+  {
+    "line": "H1073588:3300",
+    "says": "usuario",
+    "read_as": "usuario.",
+    "source": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120016",
+    "location": "Disposiciones complementarias y finales. Novena. Errata de la captura."
+  }
+]

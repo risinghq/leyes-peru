@@ -1,0 +1,27 @@
+{
+  "bill": "12034/2004-CR",
+  "joined_bills": [
+    "11968/2004-CR",
+    "12120/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/12034",
+  "steps": [
+    {
+      "date": "2004-12-16",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 80 votos a favor, 0 en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/9ad2c632abf41ecd05257498005464b1/$FILE/AV12034161204.pdf#page=2",
+      "tally": {
+        "in_favor": 80,
+        "against": 0,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2005-01-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28464",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/0a814005648a9a310525748900646e53/$FILE/L28464.pdf"
+    }
+  ]
+}

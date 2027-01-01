@@ -1,0 +1,74 @@
+[
+  {
+    "unit": "6",
+    "begins": "Sin perjuicio de lo dispuesto en el literal a",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «el literal del». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/22534.pdf"
+    ]
+  },
+  {
+    "unit": "8",
+    "begins": "v) Tipo de visa o autorización de permanencia",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «el». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/22534.pdf"
+    ]
+  },
+  {
+    "unit": "8",
+    "begins": "b) Las oficinas requeridas, dentro de un plaz",
+    "kind": "variant",
+    "detail": "La publicación escribe en cifras «30»."
+  },
+  {
+    "unit": "8",
+    "begins": "d) La oficina solicitante, dentro de un plazo",
+    "kind": "variant",
+    "detail": "La publicación escribe en cifras «30»."
+  },
+  {
+    "unit": "33",
+    "begins": "Los Gobiernos de los Países Miembros se compr",
+    "kind": "variant",
+    "detail": "La publicación abrevia «los 12»."
+  },
+  {
+    "unit": "capitulo-i",
+    "begins": "De las Definiciones",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "capitulo-iv",
+    "begins": "De las Disposiciones Comunes a todos los Trab",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "capitulo-v",
+    "begins": "De las Disposiciones Aplicables a los Trabaja",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "19",
+    "begins": "b) Las rentas provenientes de su trabajo sólo",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "capitulo-vii",
+    "begins": "De las Disposiciones Aplicables a los Trabaja",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "24",
+    "begins": "c) Las rentas provenientes de su trabajo, sól",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  }
+]

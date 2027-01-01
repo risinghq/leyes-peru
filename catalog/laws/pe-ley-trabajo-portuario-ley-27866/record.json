@@ -1,0 +1,24 @@
+{
+  "title": "Ley del Trabajo Portuario",
+  "state": "verified",
+  "inventory_row": "120021",
+  "start": "2002-11-17",
+  "articles": 20,
+  "captures": [
+    {
+      "id": "H835646",
+      "first_line": "Título I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-trabajo-portuario-ley-27866",
+    "date": "2018-06-14",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^Comun[íi]qu[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

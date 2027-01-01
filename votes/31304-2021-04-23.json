@@ -1,0 +1,35 @@
+{
+  "date": "2021-04-23",
+  "body": "Pleno del Congreso",
+  "session": "TLO-2020-22A",
+  "stage": "first-vote",
+  "text": "Ley de reforma constitucional que refuerza la protección del patrimonio cultural de la nación",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2021/sesion_22a_-_tlo_2020_(23-4-2021).pdf#page=141",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 89,
+      "against": 2,
+      "abstain": 2,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2021/sesion_22a_-_tlo_2020_(23-4-2021).pdf#page=141"
+    },
+    {
+      "scope": "Totales impresos en el reporte digital",
+      "in_favor": 89,
+      "against": 12,
+      "abstain": 2,
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0585820210423.pdf#page=2"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0585820210423.pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 89,
+      "against": 12,
+      "abstain": 2
+    }
+  }
+}

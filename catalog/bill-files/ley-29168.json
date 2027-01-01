@@ -1,0 +1,39 @@
+{
+  "bill": "01309/2006-CR",
+  "joined_bills": [
+    "01325/2006-CR",
+    "01382/2006-CR",
+    "01918/2007-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/01309",
+  "steps": [
+    {
+      "date": "2007-12-13",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 72 votos a favor, 2 en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/9b514efba75b9c90052573e00066c2e1/$FILE/AV01309131207.pdf#page=2",
+      "tally": {
+        "in_favor": 72,
+        "against": 2,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2007-12-13",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 60 votos a favor, 6 en contra y 5 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/efaeb81967952d61052573e00067333a/$FILE/AVSV01309131207.pdf#page=2",
+      "tally": {
+        "in_favor": 60,
+        "against": 6,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2007-12-20",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29168",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/9cc230a6bf48d4d605257433004ed7ee/$FILE/29168.pdf"
+    }
+  ]
+}

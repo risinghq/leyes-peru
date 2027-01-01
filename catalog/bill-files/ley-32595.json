@@ -1,0 +1,80 @@
+{
+  "bill": "10504/2024-CR",
+  "joined_bills": [
+    "07631/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2026-05-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32595 - LEY QUE CREA EL BANCO NACIONAL DE DATOS DE PERFILES GENÉTICOS (BNDPG) PARA LA INVESTIGACIÓN CRIMINAL Y LA BÚSQUEDA DE PERSONAS DESAPARECIDAS"
+    },
+    {
+      "date": "2026-05-06",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 161 - LEY QUE CREA EL BANCO NACIONAL DE DATOS DE PERFILES GENÉTICOS (BNDPG) PARA LA INVESTIGACIÓN CRIMINAL Y LA BÚSQUEDA DE PERSONAS DESAPARECIDAS"
+    },
+    {
+      "date": "2026-04-30",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 68 votos a favor, 17 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzkyMzQ5/pdf",
+      "tally": {
+        "in_favor": 68,
+        "against": 17,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2026-04-30",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO CONSENSUADO · 68 votos a favor, 16 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzkyMzQ3/pdf",
+      "tally": {
+        "in_favor": 68,
+        "against": 16,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2026-04-30",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LAS COMISIONES DE JUSTICIA Y DE CONSTITUCIÓN (RECHAZADA)"
+    },
+    {
+      "date": "2026-04-30",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO CONSENSUADO - LEY QUE CREA EL BANCO NACIONAL DE DATOS DE PERFILES GENÉTICOS (BNDPG) PARA LA INVESTIGACIÓN CRIMINAL Y LA BÚSQUEDA DE PERSONAS DESAPARECIDAS"
+    },
+    {
+      "date": "2026-03-19",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 19 DE MARZO DE 2026, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DEFENSA NACIONAL RESPECTO DEL PROYECTO DE LEY 10504 Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2026-01-06",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE CREA EL SISTEMA NACIONAL DE PERFILES GENÉTICOS (SINAPERGEN) PARA LA INVESTIGACIÓN CRIMINAL Y LA BÚSQUEDA DE PERSONAS DESAPARECIDAS"
+    },
+    {
+      "date": "2025-10-17",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE CREA EL BANCO NACIONAL DE DATOS DE PERFILES GENÉTICOS, PARA LA LUCHA CONTRA LA CRIMINALIDAD"
+    },
+    {
+      "date": "2025-04-07",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento · EL CONSEJO DIRECTIVO, CON FECHA 7 DE ABRIL DE 2025, ACORDÓ PASE A ESTUDIO DE LA COMISIÓN DE CONSTITUCIÓN, COMO TERCERA COMISIÓN, POR EXCEPCIÓN"
+    },
+    {
+      "date": "2025-03-13",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2025-03-13",
+      "state": "PRESENTADO",
+      "detail": "LEY PARA EL REGISTRO DE PERFILES GENÉTICOS DEL SISTEMA CRIMINALÍSTICO POLICIAL"
+    }
+  ]
+}

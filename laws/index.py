@@ -9,10 +9,10 @@ from itertools import groupby
 from laws import compilation, inventory
 from laws.corpus import ROOT, plain, read_json, require_https
 
-FIELDS = ("identificador", "norma", "titulo", "materias")
-DISCARD_FIELDS = ("identificador", "estado", "nota")
-DISCARDS = ("derogada", "enlace errado")
-STATES = ("con texto", "solo como acto", "ausente", *DISCARDS)
+FIELDS = ("identifier", "law", "title", "subjects")
+DISCARD_FIELDS = ("identifier", "state", "note")
+DISCARDS = ("repealed", "wrong-link")
+STATES = ("with-text", "act-only", "absent", *DISCARDS)
 
 LAW = re.compile(
     r"\b(decreto legislativo|d\. ?leg(?:islativo)?\.?|decreto ley|d\. ?ley|d\. ?l\.?|ley),? ?"
@@ -26,7 +26,7 @@ LAW_IN_KEY = re.compile(r"-(ley|dl|dleg)-(\d+)\b")
 
 
 def catalog():
-    return read_json("catalogo/indice-spij.json")
+    return read_json("catalog/spij-index.json")
 
 
 def read_table(file, fields):
@@ -38,12 +38,12 @@ def read_table(file, fields):
 
 
 def rows():
-    return read_table(catalog()["archivo"], FIELDS)
+    return read_table(catalog()["file"], FIELDS)
 
 
 def discards():
     """The laws that were read and are not archived: the repealed ones and those that the index links wrongly."""
-    return read_table(catalog()["descartes"], DISCARD_FIELDS)
+    return read_table(catalog()["discards"], DISCARD_FIELDS)
 
 
 def is_number_of_act(text):
@@ -94,7 +94,7 @@ def cited_laws(text):
 
 
 def law_of(row):
-    found = LAW.match(plain(row["norma"]))
+    found = LAW.match(plain(row["law"]))
     return law_id(*found.groups()) if found else None
 
 
@@ -103,8 +103,8 @@ def laws_with_text():
     archived = inventory.covered()
     laws = {key: record for key, record in compilation.instruments().items() if "reglamento" not in key}
 
-    names = [f"{row['titulo']} {row['norma']}" for row in inventory.rows() if row["id"] in archived]
-    names += [record["titulo"] for record in laws.values()]
+    names = [f"{row['title']} {row['law']}" for row in inventory.rows() if row["id"] in archived]
+    names += [record["title"] for record in laws.values()]
     return set().union(*map(laws_in_key, laws), *map(cited_laws, names))
 
 
@@ -113,31 +113,31 @@ def laws_as_act():
 
 
 def states():
-    captures = {capture["id"] for record in compilation.instruments().values() for capture in record["capturas"]}
+    captures = {capture["id"] for record in compilation.instruments().values() for capture in record["captures"]}
     with_text, as_act = laws_with_text(), laws_as_act()
-    discarded = {discard["identificador"]: discard["estado"] for discard in discards()}
+    discarded = {discard["identifier"]: discard["state"] for discard in discards()}
 
     for row in rows():
         key = law_of(row)
         if not key:
             continue
-        if row["identificador"] in captures or key in with_text:
-            yield row, "con texto"
-        elif row["identificador"] in discarded:
-            yield row, discarded[row["identificador"]]
+        if row["identifier"] in captures or key in with_text:
+            yield row, "with-text"
+        elif row["identifier"] in discarded:
+            yield row, discarded[row["identifier"]]
         else:
-            yield row, "solo como acto" if key in as_act else "ausente"
+            yield row, "act-only" if key in as_act else "absent"
 
 
 def outside_the_lists(registered):
     """A law without text in SPIJ is archived from its publication: the number in its key links it to the index."""
-    identifiers = {row["identificador"] for row in registered}
+    identifiers = {row["identifier"] for row in registered}
     laws = {law_of(row) for row in registered}
     return [
         key
         for key, record in compilation.instruments().items()
-        if "inventario" not in record
-        and identifiers.isdisjoint(capture["id"] for capture in record["capturas"])
+        if "inventory_row" not in record
+        and identifiers.isdisjoint(capture["id"] for capture in record["captures"])
         and laws.isdisjoint(laws_in_key(key))
     ]
 
@@ -145,26 +145,26 @@ def outside_the_lists(registered):
 def check_discards(identifiers):
     seen = set()
     for discard in discards():
-        identifier = discard["identificador"]
+        identifier = discard["identifier"]
         if identifier not in identifiers or identifier in seen:
             raise ValueError(f"discard repeated or foreign to the SPIJ index: {identifier}")
-        if discard["estado"] not in DISCARDS or not discard["nota"]:
+        if discard["state"] not in DISCARDS or not discard["note"]:
             raise ValueError(f"discard without a state or without a note: {identifier}")
         seen.add(identifier)
 
 
 def check():
-    require_https(catalog()["fuente"])
-    date.fromisoformat(catalog()["captura"])
+    require_https(catalog()["source"])
+    date.fromisoformat(catalog()["capture"])
     registered = rows()
-    if len({row["identificador"] for row in registered}) != len(registered):
+    if len({row["identifier"] for row in registered}) != len(registered):
         raise ValueError("the SPIJ index repeats an identifier")
-    if len(registered) != catalog()["registros"]:
+    if len(registered) != catalog()["record_count"]:
         raise ValueError("the SPIJ index does not have the rows that it declares")
-    if foreign := {subject for row in registered for subject in row["materias"].split()} - catalog()["materias"].keys():
+    if foreign := {subject for row in registered for subject in row["subjects"].split()} - catalog()["subjects"].keys():
         raise ValueError(f"subjects without a name in the SPIJ index: {sorted(foreign)}")
 
-    identifiers = {row["identificador"] for row in registered}
+    identifiers = {row["identifier"] for row in registered}
     check_discards(identifiers)
     if loose := outside_the_lists(registered):
         raise ValueError(f"instruments without a row in the inventory or in the SPIJ index: {loose}")

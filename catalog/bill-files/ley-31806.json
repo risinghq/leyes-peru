@@ -1,0 +1,63 @@
+{
+  "bill": "03595/2022-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-06-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31806 - LEY QUE MODIFICA LA LEY 31557, LEY QUE REGULA LA EXPLOTACIÓN DE LOS JUEGOS A DISTANCIA Y APUESTAS DEPORTIVAS A DISTANCIA, PARA PRECISAR CONCEPTOS Y SUS ALCANCES"
+    },
+    {
+      "date": "2023-06-28",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31806"
+    },
+    {
+      "date": "2023-06-07",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 273 - LEY QUE MODIFICA LA LEY 31557, LEY QUE REGULA LA EXPLOTACIÓN DE LOS JUEGOS A DISTANCIA Y APUESTAS DEPORTIVAS A DISTANCIA, PARA PRECISAR CONCEPTOS Y SUS ALCANCES"
+    },
+    {
+      "date": "2023-05-25",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 100 votos a favor, 0 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIxODA3/pdf",
+      "tally": {
+        "in_favor": 100,
+        "against": 0,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2023-05-25",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 102 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIxODA4/pdf",
+      "tally": {
+        "in_favor": 102,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2023-05-24",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 23 DE MAYO DE 2023, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE COMERCIO EXTERIOR Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-05-08",
+      "state": "CON DICTAMEN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 31557, LEY QUE REGULA LA EXPLOTACIÓN DE LOS JUEGOS A DISTANCIA Y APUESTAS DEPORTIVAS A DISTANCIA, PARA PRECISAR CONCEPTOS Y SUS ALCANCES (EN RELATORÍA 23/05/2023)"
+    },
+    {
+      "date": "2022-11-23",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · Comercio Exterior y Turismo"
+    },
+    {
+      "date": "2022-11-21",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY 31557, LEY QUE REGULA LA EXPLOTACIÓN DE LOS JUEGOS A DISTANCIA Y APUESTAS DEPORTIVAS A DISTANCIA, PARA ASEGURAR LA RECAUDACIÓN TRIBUTARIA"
+    }
+  ]
+}

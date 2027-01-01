@@ -16,10 +16,10 @@ LIMA_TIME = timezone(timedelta(hours=-5))
 def changes():
     for unit in constitution.order():
         record = constitution.history(unit)
-        path = f'constitucion/{constitution.FOLDERS[record["clase"]]}/{unit}.md'
-        for entry in record["versiones"]:
-            _, text = constitution.text_on(unit, entry["desde"])
-            yield entry["desde"], frozenset(entry["actos"]), path, text, entry["evidencia"]
+        path = f'constitution/{constitution.FOLDERS[record["kind"]]}/{unit}.md'
+        for entry in record["versions"]:
+            _, text = constitution.text_on(unit, entry["start"])
+            yield entry["start"], frozenset(entry["acts"]), path, text, entry["evidence"]
 
 
 def revisions():
@@ -40,50 +40,50 @@ def revisions():
 
 
 def in_order_of_publication(keys):
-    return sorted((compilation.acts()[key]["publicacion"], key) for key in keys)
+    return sorted((compilation.acts()[key]["publication"], key) for key in keys)
 
 
 def act_data(key):
     act = compilation.acts()[key]
-    yield "Norma", key
-    yield "Publicacion", act["publicacion"]
-    yield "Fuente", compilation.act_source(key, compilation.CONSTITUTION)
-    if "vigencia" in act:
-        yield "Vigencia-fuente", act["vigencia"]["fuente"]
+    yield "Act", key
+    yield "Publication", act["publication"]
+    yield "Source", compilation.act_source(key, compilation.CONSTITUTION)
+    if "commencement" in act:
+        yield "Start-source", act["commencement"]["source"]
     if key in reforms.proceedings():
         yield from proceeding_data(reforms.proceeding(key))
 
 
 def proceeding_data(proceeding):
-    for bill in proceeding["proyectos"]:
-        yield "Proyecto", f'{bill} ({proceeding["periodo"]})'
-    for vote in proceeding["votaciones"]:
+    for bill in proceeding["bills"]:
+        yield "Bill", f'{bill} ({proceeding["period"]})'
+    for vote in proceeding["votes"]:
         record = votes.vote(vote)
-        yield "Votacion", f'{vote} · {record["etapa"]} · {record["resultado"]}'
-        if "nominal" in record:
-            yield "Registro-nominal", f'votaciones/{vote}.csv {record["nominal"]["fuente"]}'
-    if "referendo" in proceeding:
-        referendum = proceeding["referendo"]
-        yield "Referendum", f'{referendum["fecha"]} · sí {referendum["si"]}, no {referendum["no"]} · {referendum["fuente"]}'
+        yield "Vote", f'{vote} · {record["stage"]} · {record["result"]}'
+        if "roll_call" in record:
+            yield "Roll-call", f'votes/{vote}.csv {record["roll_call"]["source"]}'
+    if "referendum" in proceeding:
+        referendum = proceeding["referendum"]
+        yield "Referendum", f'{referendum["date"]} · yes {referendum["yes"]}, no {referendum["no"]} · {referendum["source"]}'
 
 
 def message(revision):
     keys = [key for _, key in in_order_of_publication(revision["acts"])]
-    subject = " y ".join(keys) + f': texto vigente desde {revision["start"]}'
-    titles = "\n".join(compilation.acts()[key]["titulo"] for key in keys)
+    subject = " and ".join(keys) + f': text in force since {revision["start"]}'
+    titles = "\n".join(compilation.acts()[key]["title"] for key in keys)
 
     lines = [f"{field}: {value}" for key in keys for field, value in act_data(key)]
-    lines.append(f'Vigencia: {revision["start"]}')
+    lines.append(f'Start: {revision["start"]}')
     for locator in sorted(set(revision["evidence"]), key=line_order):
-        lines.append(f"Evidencia: {locator}")
+        lines.append(f"Evidence: {locator}")
     for capture in sorted(captures(revision)):
-        lines.append(f'Captura: {capture} sha256:{sources.source(capture)["sha256"]}')
+        lines.append(f'Capture: {capture} sha256:{sources.source(capture)["sha256"]}')
     return f"{subject}\n\n{titles}\n\n" + "\n".join(lines) + "\n"
 
 
 def captures(revision):
     cited = {locator.partition(":")[0] for locator in revision["evidence"]}
-    own = {compilation.acts()[key].get("captura") for key in revision["acts"]}
+    own = {compilation.acts()[key].get("capture") for key in revision["acts"]}
     return cited | (own - {None})
 
 

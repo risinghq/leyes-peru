@@ -1,0 +1,26 @@
+{
+  "bill": "14787/2005-CR",
+  "joined_bills": [
+    "14724/2005-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/14787",
+  "steps": [
+    {
+      "date": "2006-07-11",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 47 votos a favor, ninguno en contra y 6 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/3d8225a960f0cf0b05257434007ea2cc/$FILE/AV14787110706.pdf#page=2",
+      "tally": {
+        "in_favor": 47,
+        "against": 0,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2006-07-26",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28845",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/4384e2ed0aff689905257a3a006c0a89/$FILE/28845.pdf"
+    }
+  ]
+}

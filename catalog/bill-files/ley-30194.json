@@ -1,0 +1,57 @@
+{
+  "bill": "02422/2012-JNE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/02422",
+  "steps": [
+    {
+      "date": "2014-01-06",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 88 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/030c7eecbbd3502a05257c74005d0f4b/$FILE/AV0242206012014.pdf#page=2",
+      "tally": {
+        "in_favor": 88,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2014-01-06",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 86 votos a favor, uno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/d83ebca0bff41e4605257c74005d3cde/$FILE/ESV0242206012014.pdf#page=2",
+      "tally": {
+        "in_favor": 86,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2014-05-14",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el nuevo texto en primera votación por 76 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/04ead5e8e1a9caf505257d08006e8ec5/$FILE/AV0242214052014.pdf#page=2",
+      "tally": {
+        "in_favor": 76,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2014-05-14",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 73 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/030d37a7d4d365fe05257d08006eafcc/$FILE/ESV0242214052014.pdf#page=2",
+      "tally": {
+        "in_favor": 73,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2014-05-15",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30194",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/d99575da99ebfbe305256f2e006d1cf0/e7436c8af0066b0f05257cd90048bb25/$FILE/30194.pdf"
+    }
+  ]
+}

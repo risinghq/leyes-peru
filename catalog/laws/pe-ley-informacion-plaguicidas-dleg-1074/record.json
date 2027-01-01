@@ -1,0 +1,24 @@
+{
+  "title": "Decreto Legislativo que aprueba la Norma de protección de información de seguridad y eficacia en el procedimiento de autorización de comercialización de plaguicidas químicos de uso agrícola",
+  "state": "verified",
+  "start": "2009-02-01",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1074",
+      "elperuano-ley-29316"
+    ]
+  },
+  "notice": "Este decreto esperaba la entrada en vigor del Acuerdo de Promoción Comercial con Estados Unidos. El Decreto Supremo 009-2009-MINCETUR la fijó en el 1 de febrero de 2009.",
+  "articles": 6,
+  "without_final_stop": [
+    "H967716:60"
+  ],
+  "captures": [
+    {
+      "id": "H967716",
+      "first_line": "Artículo 1.- Protección de información de seguridad y",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ]
+}

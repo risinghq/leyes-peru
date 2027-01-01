@@ -1,0 +1,24 @@
+{
+  "bill": "00839/2001-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/052564B400212FE105256B9900649CFC/$FILE/SLO-2001-9A.pdf#page=35",
+  "steps": [
+    {
+      "date": "2002-04-11",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó por 52 votos a favor, 11 en contra y 3 abstenciones el texto sustitutorio del Proyecto 839/2001-CR, que incorpora el artículo 124-A al Código Penal. El Diario de Debates identifica este proyecto y no enumera iniciativas acumuladas.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/052564B400212FE105256B9900649CFC/$FILE/SLO-2001-9A.pdf#page=58",
+      "tally": {
+        "in_favor": 52,
+        "against": 11,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2002-05-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27716, que incorpora el artículo 124-A al Código Penal.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27716.pdf#page=1"
+    }
+  ]
+}

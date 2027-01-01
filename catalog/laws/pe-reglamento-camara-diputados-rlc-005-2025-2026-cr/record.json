@@ -1,0 +1,22 @@
+{
+  "title": "Reglamento de la Cámara de Diputados",
+  "state": "verified",
+  "inventory_row": "120045",
+  "start": "2026-06-25",
+  "articles": 197,
+  "captures": [
+    {
+      "id": "H1422062",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "Publíquese, comuníquese y cúmplase."
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-camara-diputados-rlc-005-2025-2026-cr",
+    "date": "2026-06-25",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  }
+}

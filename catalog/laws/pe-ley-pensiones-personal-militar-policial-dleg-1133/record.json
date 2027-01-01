@@ -1,0 +1,27 @@
+{
+  "title": "Decreto Legislativo para el ordenamiento definitivo del Régimen de Pensiones del personal militar y policial",
+  "state": "verified",
+  "start": "2012-12-10",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1133",
+      "tc-exp-00009-2015",
+      "elperuano-ley-30683",
+      "elperuano-ley-30907",
+      "elperuano-ley-32561",
+      "elperuano-fe-de-erratas-decreto-legislativo-1133"
+    ]
+  },
+  "articles": 42,
+  "captures": [
+    {
+      "id": "H1068885",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "printed_tables": [
+    "H1068885:756"
+  ]
+}

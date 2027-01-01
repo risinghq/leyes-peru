@@ -1,0 +1,37 @@
+{
+  "title": "Ley contra la Trata de Personas y el Tráfico Ilícito de Migrantes",
+  "state": "verified",
+  "inventory_row": "67",
+  "start": "2007-01-17",
+  "articles": 8,
+  "captures": [
+    {
+      "id": "H935711",
+      "first_line": "Artículo 1.- Modificación de los artículos 153 y 153-A del Código Penal",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-trata-personas-28950",
+    "date": "2026-05-07",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- Modificación de los artículos 153$)",
+      "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+    ]
+  },
+  "quoted_articles": [
+    "H935711:45",
+    "H935711:51",
+    "H935711:57",
+    "H935711:68",
+    "H935711:108",
+    "H935711:114",
+    "H935711:120",
+    "H935711:125",
+    "H935711:168",
+    "H935711:187",
+    "H935711:207",
+    "H935711:233"
+  ]
+}

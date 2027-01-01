@@ -1,0 +1,35 @@
+{
+  "bill": "05098/2020-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05098",
+  "steps": [
+    {
+      "date": "2020-05-21",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 128 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV05098-20200521.pdf#page=1",
+      "tally": {
+        "in_favor": 128,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2020-05-21",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 118 votos a favor, ninguno en contra y 10 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/AVESV05098-20200521.pdf#page=1",
+      "tally": {
+        "in_favor": 118,
+        "against": 0,
+        "abstain": 10
+      }
+    },
+    {
+      "date": "2020-06-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31025",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31025-LEY.pdf"
+    }
+  ]
+}

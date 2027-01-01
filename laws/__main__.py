@@ -75,8 +75,8 @@ def edition(args):
     if args.identifier:
         yield editions.text(args.identifier).removesuffix("\n")
         return
-    for key, record in records("ediciones").items():
-        yield f'{key}\t{record["titulo"]}\t{require_https(record["fuente"])}'
+    for key, record in records("editions").items():
+        yield f'{key}\t{record["title"]}\t{require_https(record["source"])}'
 
 
 def compiled(args):
@@ -118,15 +118,15 @@ def archive_coverage(args):
 def national_inventory(args):
     for row, state, key in inventory.states():
         if args.state in (None, state):
-            yield "\t".join((row["id"], state, row["materia"], row["titulo"], row["norma"], key))
+            yield "\t".join((row["id"], state, row["subject"], row["title"], row["law"], key))
 
 
 def spij_index(args):
-    subjects = index.catalog()["materias"]
+    subjects = index.catalog()["subjects"]
     for row, state in index.states():
         if args.state in (None, state):
-            names = "; ".join(subjects[key] for key in row["materias"].split())
-            yield "\t".join((row["identificador"], state, row["norma"], row["titulo"], names))
+            names = "; ".join(subjects[key] for key in row["subjects"].split())
+            yield "\t".join((row["identifier"], state, row["law"], row["title"], names))
 
 
 def review(args):

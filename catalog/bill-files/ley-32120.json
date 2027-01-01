@@ -1,0 +1,78 @@
+{
+  "bill": "05098/2022-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2024-09-19",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32120 - LEY QUE MODIFICA LA LEY 31577, LEY QUE REGULA LA NUMERACIÓN Y PUBLICACIÓN DE LAS LEYES, RESOLUCIONES LEGISLATIVAS Y RESOLUCIONES LEGISLATIVAS DEL CONGRESO, PARA DISPONER LA PUBLICACIÓN DE ANEXOS EN EL DIARIO OFICIAL EL PERUANO"
+    },
+    {
+      "date": "2024-09-18",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32120"
+    },
+    {
+      "date": "2024-09-02",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 006 - LEY QUE MODIFICA LA LEY 31577, LEY QUE REGULA LA NUMERACIÓN Y PUBLICACIÓN DE LAS LEYES, RESOLUCIONES LEGISLATIVAS Y RESOLUCIONES LEGISLATIVAS DEL CONGRESO, PARA DISPONER LA PUBLICACIÓN DE ANEXOS EN EL DIARIO OFICIAL EL PERUANO"
+    },
+    {
+      "date": "2024-08-22",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 89 votos a favor, 1 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjUyNTAz/pdf",
+      "tally": {
+        "in_favor": 89,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-08-22",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 90 votos a favor, 1 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjEwNzQ0/pdf",
+      "tally": {
+        "in_favor": 90,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-08-22",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 31577, LEY QUE REGULA LA NUMERACIÓN Y PUBLICACIÓN DE LAS LEYES, RESOLUCIONES LEGISLATIVAS Y RESOLUCIONES LEGISLATIVAS DEL CONGRESO, PARA DISPONER LA PUBLICACIÓN DE ANEXOS EN EL DIARIO OFICIAL EL PERUANO (15:38 HORAS)"
+    },
+    {
+      "date": "2024-08-22",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 31577, LEY QUE REGULA LA NUMERACIÓN Y PUBLICACIÓN DE LAS LEYES, RESOLUCIONES LEGISLATIVAS Y RESOLUCIONES LEGISLATIVAS DEL CONGRESO, PARA DISPONER LA PUBLICACIÓN DE ANEXOS EN EL DIARIO OFICIAL EL PERUANO"
+    },
+    {
+      "date": "2024-08-20",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 20 DE AGOSTO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-05-14",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 14 DE MAYO DE 2024, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2024-05-02",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 31577, LEY QUE REGULA LA NUMERACIÓN Y PUBLICACIÓN DE LAS LEYES, RESOLUCIONES LEGISLATIVAS Y RESOLUCIONES LEGISLATIVAS DEL CONGRESO, PARA DISPONER LA PUBLICACIÓN DE ANEXOS EN EL DIARIO OFICIAL EL PERUANO (EN RELATORÍA 02/05/2024)"
+    },
+    {
+      "date": "2023-05-23",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento"
+    },
+    {
+      "date": "2023-05-18",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE DISPONE LA PUBLICACIÓN DE ANEXOS EN EL DIARIO OFICIAL EL PERUANO."
+    }
+  ]
+}

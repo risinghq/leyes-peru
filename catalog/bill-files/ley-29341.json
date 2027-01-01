@@ -1,0 +1,35 @@
+{
+  "bill": "02578/2007-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/02578",
+  "steps": [
+    {
+      "date": "2009-03-26",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 72 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/642db56e75b841fa0525758c0052ad6a/$FILE/AV02578260309.pdf#page=2",
+      "tally": {
+        "in_favor": 72,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2009-03-26",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 67 votos a favor, ninguno en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/ebcc04b09a9010ee0525758c0052cada/$FILE/AVSV02578260309.pdf#page=2",
+      "tally": {
+        "in_favor": 67,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2009-04-04",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29341",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/7ada6c2373486cfb05257598006768d7/$FILE/L29341.-.pdf"
+    }
+  ]
+}

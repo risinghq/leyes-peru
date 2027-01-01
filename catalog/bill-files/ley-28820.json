@@ -1,0 +1,26 @@
+{
+  "bill": "14780/2005-CR",
+  "joined_bills": [
+    "14781/2005-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/3015ECA391E54C4605257434007B0D79?OpenDocument",
+  "steps": [
+    {
+      "date": "2006-07-05",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el proyecto por 50 votos a favor, 14 en contra y 5 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/2e1495411c786e3805257434007a9255/$FILE/AV1480050706.pdf#page=2",
+      "tally": {
+        "in_favor": 50,
+        "against": 14,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2006-07-22",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28820",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/c78cc3a994f698ed05257a3a005a89d1/$FILE/28820.pdf"
+    }
+  ]
+}

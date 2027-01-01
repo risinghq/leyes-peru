@@ -1,0 +1,20 @@
+[
+  {
+    "unit": "9",
+    "begins": "Siempre que el Día del Trabajo",
+    "kind": "variant",
+    "detail": "La edición escribe «Día de Trabajo (1° de Mayo)»."
+  },
+  {
+    "unit": "11",
+    "begins": "Tienen derecho a descanso vacacional",
+    "kind": "variant",
+    "detail": "La captura escribe «cuatro (04)» y pone un punto tras el número del artículo citado."
+  },
+  {
+    "unit": "12",
+    "begins": "De conformidad con el inciso d)",
+    "kind": "unpublished-erratum",
+    "detail": "La captura dice «con considerados» por «son considerados»."
+  }
+]

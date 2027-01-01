@@ -15,16 +15,16 @@ La primera orden lista los distritos con su fecha y su norma. La segunda muestra
 el texto y avisa que el código todavía no regía en el Callao.
 
 Los datos están en
-[`calendario.json`](../catalogo/normas/pe-codigo-procesal-penal-dl-957/calendario.json),
+[`calendar.json`](../catalog/laws/pe-codigo-procesal-penal-dl-957/calendar.json),
 en la carpeta de la norma:
 
-- `distritos`: la fecha de cada distrito. Hasta 2019 proceden del cuadro 16 del
+- `districts`: la fecha de cada distrito. Hasta 2019 proceden del cuadro 16 del
   anuario del MINJUSDH. El dato del Callao y los posteriores proceden de El
   Peruano.
-- `materias`: los delitos de corrupción de funcionarios, que se juzgaron con el
+- `subjects`: los delitos de corrupción de funcionarios, que se juzgaron con el
   código desde 2011 en los distritos pendientes.
-- `adelantos`: los artículos que una ley puso en vigor en todo el país antes que
-  el resto. Cada uno cita la línea de la captura del SPIJ. Si `alcance` limita
+- `early_starts`: los artículos que una ley puso en vigor en todo el país antes
+  que el resto. Cada uno cita la línea de la captura del SPIJ. Si `scope` limita
   el adelanto a un numeral o a una clase de proceso, la consulta lo dice.
 
 ### Distritos que cambiaron
@@ -75,7 +75,7 @@ hasta cuándo se aplica en el distrito que se indique:
 python -m laws show 200 --law pe-codigo-ninos-adolescentes-ley-27337 --district Tumbes
 ```
 
-[`ultractividad.json`](../catalogo/normas/pe-codigo-ninos-adolescentes-ley-27337/ultractividad.json),
+[`residual-force.json`](../catalog/laws/pe-codigo-ninos-adolescentes-ley-27337/residual-force.json),
 en la carpeta del código, guarda la regla: los artículos, la cláusula que los
 mantiene y la norma cuyo calendario los reemplaza. Los artículos 193 a 199 no
 figuran, porque el Decreto Legislativo 1204 los derogó en 2015.

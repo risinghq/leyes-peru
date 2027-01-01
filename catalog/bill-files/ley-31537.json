@@ -1,0 +1,63 @@
+{
+  "bill": "01312/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-07-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31537 - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, A FIN DE MEJORAR LA PROTECCIÓN MÍNIMA DEL CONTRATO DE CONSUMO"
+    },
+    {
+      "date": "2022-07-27",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31537"
+    },
+    {
+      "date": "2022-07-15",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 219 - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, A FIN DE MEJORAR LA PROTECCIÓN MÍNIMA DEL CONTRATO DE CONSUMO"
+    },
+    {
+      "date": "2022-07-13",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 107 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE1MjA=/pdf",
+      "tally": {
+        "in_favor": 107,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-07-13",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 106 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE1MjE=/pdf",
+      "tally": {
+        "in_favor": 106,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2022-06-16",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-06-06",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, A FIN DE MEJORAR LA PROTECCIÓN MÍNIMA DEL CONTRATO DE CONSUMO (EN RELATORÍA 06/06/2022)"
+    },
+    {
+      "date": "2022-02-21",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
+    },
+    {
+      "date": "2022-02-16",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY N° 29571 – CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR"
+    }
+  ]
+}

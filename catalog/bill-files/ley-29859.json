@@ -1,0 +1,35 @@
+{
+  "bill": "00103/2011-CR",
+  "joined_bills": [],
+  "source": "https://www.leyes.congreso.gob.pe/Documentos/InformesGestion/ALBERTO_ISMAEL_BEINGOLEA_DELGADO.pdf#page=47",
+  "steps": [
+    {
+      "date": "2012-04-11",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó en primera votación el texto sustitutorio del Proyecto 00103/2011-CR, con 86 votos a favor, ninguno en contra y 9 abstenciones; con los 10 votos orales a favor que constan en el Diario, el resultado final fue 96-0-9. El informe de gestión registra el título de la propuesta como incorporación del artículo 137-A sobre marcaje o reglaje; el texto sustitutorio aprobado incorporó el artículo 317-A.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29859-TDD.pdf#page=15",
+      "tally": {
+        "in_favor": 86,
+        "against": 0,
+        "abstain": 9
+      }
+    },
+    {
+      "date": "2012-04-11",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno acordó la exoneración por 89 votos a favor, ninguno en contra y 8 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29859-TDD.pdf#page=16",
+      "tally": {
+        "in_favor": 89,
+        "against": 0,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2012-05-03",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29859. La ficha técnica registra vigencia desde el 4 de mayo de 2012.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/29859-FTE.pdf#page=1"
+    }
+  ]
+}

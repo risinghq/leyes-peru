@@ -1,0 +1,34 @@
+{
+  "bill": "01669/1996-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/01669",
+  "steps": [
+    {
+      "date": "1996-12-14",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó por 85 votos a favor y ninguno en contra el texto sustitutorio sobre el pago de tasas judiciales. El Diario de los Debates no informa abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/C95663DECA86D562052578160059BD38/$FILE/PLO-1996-23E.pdf#page=39",
+      "tally": {
+        "in_favor": 85,
+        "against": 0
+      }
+    },
+    {
+      "date": "1997-07-02",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto sustitutorio sobre el pago de tasas judiciales. La votación rectificada fue de 68 votos a favor, 4 en contra y 7 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/1B0E6C405E75E9B905257816005973D9/$FILE/SLO-1996-26A.pdf#page=17",
+      "tally": {
+        "in_favor": 68,
+        "against": 4,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "1997-07-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26846",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/035390fd1154252c052580c2006778ed/$FILE/26846-LEY.PDF"
+    }
+  ]
+}

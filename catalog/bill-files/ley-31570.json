@@ -1,0 +1,97 @@
+{
+  "bill": "01036/2021-CR",
+  "joined_bills": [
+    "00614/2021-CR",
+    "00946/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-09-09",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31570 - LEY QUE MODIFICA LOS ARTÍCULOS 8 Y 18 DEL DECRETO LEGISLATIVO 1267, LEY DE LA POLICÍA NACIONAL DEL PERÚ"
+    },
+    {
+      "date": "2022-09-05",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31570"
+    },
+    {
+      "date": "2022-09-05",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LOS ARTÍCULOS 8 Y 18 DEL DECRETO LEGISLATIVO 1267, LEY DE LA POLICÍA NACIONAL DEL PERÚ (INSISTENCIA)"
+    },
+    {
+      "date": "2022-09-01",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 82 votos a favor, 25 en contra y 7 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTczOTk=/pdf",
+      "tally": {
+        "in_favor": 82,
+        "against": 25,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2022-08-31",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 31 DE AGOSTO DE 2022, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DEFENSA NACIONAL Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-07-11",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "date": "2022-07-08",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO (EN RELATORÍA 31/08/22)"
+    },
+    {
+      "date": "2022-06-15",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 176 - LEY QUE MODIFICA LOS ARTÍCULOS 8 Y 18 DEL DECRETO LEGISLATIVO 1267, LEY DE LA POLICÍA NACIONAL DEL PERÚ"
+    },
+    {
+      "date": "2022-06-02",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 82 votos a favor, 16 en contra y 8 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTc0MDI=/pdf",
+      "tally": {
+        "in_favor": 82,
+        "against": 16,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2022-06-02",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 85 votos a favor, 16 en contra y 7 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzQ2MDk=/pdf",
+      "tally": {
+        "in_favor": 85,
+        "against": 16,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2022-05-31",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 31 DE MAYO DE 2022, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE ECONOMÍA RESPECTO DEL PROYECTO DE LEY 946 Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-04-05",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LOS ARTÍCULOS 8 Y 18 DEL DECRETO LEGISLATIVO Nº 1267, LEY DE LA POLICÍA NACIONAL DEL PERÚ (EN RELATORÍA 31/05/22)"
+    },
+    {
+      "date": "2021-12-22",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "date": "2021-12-20",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL ARTÍCULO 8 DEL DECRETO LEGISLATIVO 1267 - LEY DE LA POLICÍA NACIONAL DEL PERÚ"
+    }
+  ]
+}

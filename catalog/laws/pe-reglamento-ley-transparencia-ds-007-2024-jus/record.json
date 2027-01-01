@@ -1,0 +1,39 @@
+{
+  "title": "Reglamento de la Ley de Transparencia y Acceso a la Información Pública",
+  "state": "verified",
+  "inventory_row": "20",
+  "start": "2024-05-17",
+  "articles": 67,
+  "own_starts": [
+    {
+      "start": "2025-02-16",
+      "units": [
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67"
+      ],
+      "clause": "con excepción de los artículos 62, 63, 64, 65, 66 y 67, comprendidos en el Capítulo III del Título IX, que entran en vigencia a los nueve meses posteriores a su publicación",
+      "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1376291"
+    }
+  ],
+  "notice": "El anexo queda fuera de este archivo.",
+  "captures": [
+    {
+      "id": "H1376291",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "Enlace Web: Anexo (PDF)."
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-ley-transparencia-ds-007-2024-jus",
+    "date": "2024-10-03",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+    ]
+  },
+  "is_edition": true
+}

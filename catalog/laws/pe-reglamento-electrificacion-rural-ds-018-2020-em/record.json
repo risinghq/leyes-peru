@@ -1,0 +1,27 @@
+{
+  "title": "Reglamento de la Ley General de Electrificación Rural",
+  "state": "verified",
+  "inventory_row": "90015",
+  "start": "2020-07-15",
+  "articles": 70,
+  "without_final_stop": [
+    "H1262395:1909"
+  ],
+  "captures": [
+    {
+      "id": "H1262395",
+      "first_line": "TÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "printed_tables": [
+    "H1262395:1864"
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-electrificacion-rural-ds-018-2020-em",
+    "date": "2026-04-26",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  }
+}

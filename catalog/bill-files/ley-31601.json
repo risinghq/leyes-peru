@@ -1,0 +1,76 @@
+{
+  "bill": "01221/2021-CR",
+  "joined_bills": [
+    "01217/2021-CR",
+    "03029/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-11-05",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31601 - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, GARANTIZANDO LA ATENCIÓN PERSONAL DEL PROVEEDOR AL OFRECER SISTEMAS DE ATENCIÓN AUTOMATIZADA"
+    },
+    {
+      "date": "2022-11-04",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31601"
+    },
+    {
+      "date": "2022-10-14",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 30 - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, GARANTIZANDO LA ATENCIÓN PERSONAL DEL PROVEEDOR AL OFRECER SISTEMAS DE ATENCIÓN AUTOMATIZADA"
+    },
+    {
+      "date": "2022-10-06",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 104 votos a favor, 1 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTgyNTY=/pdf",
+      "tally": {
+        "in_favor": 104,
+        "against": 1,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2022-10-06",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 92 votos a favor, 1 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTgyNTk=/pdf",
+      "tally": {
+        "in_favor": 92,
+        "against": 1,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2022-10-06",
+      "state": "EN DEBATE - PLENO",
+      "detail": "SE ACUMULÓ EL PL 3029 AL DICTAMEN DE LA COMISIÓN DE DEFENSA DEL CONSUMIDOR RECAÍDO EN LOS PL 1217 Y 1221"
+    },
+    {
+      "date": "2022-09-07",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE SETIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-05-23",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 23 DE MAYO DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2022-05-06",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, GARANTIZANDO LA ATENCIÓN PERSONAL DEL PROVEEDOR AL OFRECER SISTEMAS DE ATENCIÓN AUTOMATIZADA (EN RELATORÍA 06/05/22)"
+    },
+    {
+      "date": "2022-02-01",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
+    },
+    {
+      "date": "2022-01-31",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE RECONOCE EL DERECHO DEL CONSUMIDOR A UNA ATENCIÓN PERSONALIZADA CUANDO SE EMPLEAN HERRAMIENTAS VIRTUALES ASISTENTES DIGITAL"
+    }
+  ]
+}

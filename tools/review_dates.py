@@ -1,11 +1,11 @@
 """List the clauses with which a law sets its own start or end and that its record does not answer.
 
 The comparison with the publication does not see these errors: the text agrees even if the date is wrong. What the
-command prints is a hint, decided by reading the law. A start is registered with `desde` or `comienzos`, an end in
-`suspensiones.json`, and what has no certain date in `aviso`.
+command prints is a hint, decided by reading the law. A start is registered with `start` or `own_starts`, an end in
+`suspensions.json`, and what has no certain date in `notice`.
 
 A "mismatch" is a law that changes another on a day when no part of it starts. The date of the change is
-registered in the `vigencia` of the act.
+registered in the `commencement` of the act.
 
 An "ignored clause" belongs to an act that says it starts the day after its publication and whose change is placed
 on another day. Between 1980 and 1993 a law without a clause started on the sixteenth day, which is what applies
@@ -47,16 +47,16 @@ ACT_IN_A_KEY = re.compile(r"-(ley|dleg|dl|du)-(\d[\d-]*)$")
 
 def starts_another_day(record):
     """If the law is in force since a day other than the one after its publication, its start was already read."""
-    printings = record.get("contraste", {}).get("publicaciones")
+    printings = record.get("comparison", {}).get("publications")
     if not printings:
         return False
-    published = date.fromisoformat(sources.index()[printings[0]]["publicacion"])
-    return date.fromisoformat(record["desde"]) != published + timedelta(days=1)
+    published = date.fromisoformat(sources.index()[printings[0]]["publication"])
+    return date.fromisoformat(record["start"]) != published + timedelta(days=1)
 
 
 def awaits_its_start(record, suspensions):
     """A law that still waits for another act is registered as suspended since its first day."""
-    return any(period["desde"] == record["desde"] and not period.get("vencimiento") for period in suspensions)
+    return any(period["start"] == record["start"] and not period.get("expiry") for period in suspensions)
 
 
 def act_of(key):
@@ -73,7 +73,7 @@ def changes_by_others(key):
 
 
 def starting_days(record):
-    return {record["desde"], *(start["desde"] for start in record.get("comienzos", ()))}
+    return {record["start"], *(start["start"] for start in record.get("own_starts", ()))}
 
 
 def mismatches(changes):
@@ -86,7 +86,7 @@ def mismatches(changes):
         own_starts = starting_days(record)
         for changed, day in sorted(changes.get(act_of(key), ())):
             if changed != key and day not in own_starts | starting_days(records[changed]):
-                yield key, record["desde"], changed, day
+                yield key, record["start"], changed, day
 
 
 def orders_the_following_day(act):
@@ -102,10 +102,10 @@ def ignored_clauses(changes):
     for act, placed in sorted(changes.items()):
         archived = publications.archived(act)
         is_its_printing = archived and archived.endswith(act)
-        if not is_its_printing or "vigencia" in compilation.acts().get(act, {}):
+        if not is_its_printing or "commencement" in compilation.acts().get(act, {}):
             continue
 
-        published = date.fromisoformat(sources.index()[archived]["publicacion"])
+        published = date.fromisoformat(sources.index()[archived]["publication"])
         following = (published + timedelta(days=1)).isoformat()
         others = [(key, day) for key, day in sorted(placed) if day != following and day not in starting_days(records[key])]
         if others and orders_the_following_day(act):
@@ -115,10 +115,10 @@ def ignored_clauses(changes):
 def clauses(key):
     """The clauses without an answer in the record, with the kind and the unit of each one."""
     record = compilation.instrument(key)
-    own_act = record.get("acto_base", key)
-    has_notice = "aviso" in record
-    suspensions = law_folder.entries(key, "suspensiones")
-    start_is_read = has_notice or "comienzos" in record or starts_another_day(record) or awaits_its_start(record, suspensions)
+    own_act = record.get("base_act", key)
+    has_notice = "notice" in record
+    suspensions = law_folder.entries(key, "suspensions")
+    start_is_read = has_notice or "own_starts" in record or starts_another_day(record) or awaits_its_start(record, suspensions)
     end_is_read = has_notice or bool(suspensions)
 
     for unit in compilation.reading(key).units:
@@ -145,7 +145,7 @@ def is_only_ordinary(clause):
 
 
 def review(key):
-    return key, compilation.instrument(key)["desde"], list(clauses(key)), changes_by_others(key)
+    return key, compilation.instrument(key)["start"], list(clauses(key)), changes_by_others(key)
 
 
 def main():

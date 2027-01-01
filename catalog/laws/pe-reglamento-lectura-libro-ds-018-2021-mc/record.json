@@ -1,0 +1,22 @@
+{
+  "title": "Reglamento de la Ley que reconoce y fomenta el derecho a la lectura y promueve el libro",
+  "state": "verified",
+  "inventory_row": "120042",
+  "start": "2021-07-27",
+  "articles": 21,
+  "captures": [
+    {
+      "id": "H1288765",
+      "first_line": "TÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-lectura-libro-ds-018-2021-mc",
+    "date": "2026-02-15",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "is_edition": true
+}

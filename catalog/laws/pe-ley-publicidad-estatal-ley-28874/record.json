@@ -1,0 +1,23 @@
+{
+  "title": "Ley que regula la publicidad estatal",
+  "state": "verified",
+  "inventory_row": "120034",
+  "start": "2006-08-16",
+  "articles": 10,
+  "captures": [
+    {
+      "id": "H923448",
+      "first_line": "Artículo 1.- Objetivos de la Ley",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-publicidad-estatal-ley-28874",
+    "date": "2022-07-17",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- Objetivos de la Ley)",
+      "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+    ]
+  }
+}

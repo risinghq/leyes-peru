@@ -1,0 +1,55 @@
+{
+  "bill": "01123/2001-CR",
+  "joined_bills": [
+    "06517/2002-CR",
+    "07841/2003-CR",
+    "08257/2003-CR",
+    "08280/2003-CR",
+    "10163/2003-CR",
+    "10180/2003-CR",
+    "10201/2003-CR",
+    "10252/2003-CR",
+    "10354/2003-CR",
+    "11881/2004-PE",
+    "12223/2004-CR",
+    "12265/2004-CR",
+    "12462/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/01123",
+  "steps": [
+    {
+      "date": "2005-06-23",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 65 votos a favor, 5 en contra y 10 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/5da66e9a65d748500525744f0082d65a/$FILE/AV01123230605.pdf#page=2",
+      "tally": {
+        "in_favor": 65,
+        "against": 5,
+        "abstain": 10
+      }
+    },
+    {
+      "date": "2005-06-23",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración.",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/F7212A75588A787D05256D24007A8AEB"
+    },
+    {
+      "date": "2005-12-14",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el proyecto por 71 votos a favor, uno en contra y 8 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/06033bdf6550ee40052574500000f493/$FILE/AV01123141205.pdf#page=2",
+      "tally": {
+        "in_favor": 71,
+        "against": 1,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2006-01-04",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28664",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/320ebd36e517b09105257af40075b7db/$FILE/28664.pdf"
+    }
+  ]
+}

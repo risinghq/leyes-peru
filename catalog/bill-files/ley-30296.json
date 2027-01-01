@@ -1,0 +1,48 @@
+{
+  "bill": "04007/2014-PE",
+  "joined_bills": [
+    "03922/2014-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/03922",
+  "steps": [
+    {
+      "date": "2014-11-26",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 53 votos a favor, 10 en contra y 36 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/b31bfed8527b7ab405257daa004dc81c/$FILE/AV0400726112014.pdf#page=2",
+      "tally": {
+        "in_favor": 53,
+        "against": 10,
+        "abstain": 36
+      }
+    },
+    {
+      "date": "2014-12-04",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el nuevo texto en primera votación por 26 votos a favor, 11 en contra y 22 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/a3152d2c3d0f9af505257eed00686363/$FILE/AV0392220141204.pdf#page=2",
+      "tally": {
+        "in_favor": 26,
+        "against": 11,
+        "abstain": 22
+      }
+    },
+    {
+      "date": "2014-12-11",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto en segunda votación por 51 votos a favor, 9 en contra y 31 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/806c801425f583b305257eed0067782f/$FILE/AV0392220141211.pdf#page=2",
+      "tally": {
+        "in_favor": 51,
+        "against": 9,
+        "abstain": 31
+      }
+    },
+    {
+      "date": "2014-12-31",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30296",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//ExpVirPal/Normas_Legales/30296.pdf"
+    }
+  ]
+}

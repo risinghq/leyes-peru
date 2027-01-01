@@ -1,0 +1,35 @@
+{
+  "bill": "00900/2001-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00900",
+  "steps": [
+    {
+      "date": "2001-12-13",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 77 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2001.nsf/0/c3f9d0fe3f4a5eb5052575ba00719eb9/$FILE/AV00900131201.pdf#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2002-04-11",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó la insistencia por 67 votos a favor, uno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2001.nsf/0/2a3fe8e559a007d8052575ba0071343d/$FILE/AV00900110402.pdf#page=2",
+      "tally": {
+        "in_favor": 67,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2002-04-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27699",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/f1c14bf2163cc9cc052574ab006bb955/$FILE/L27699.pdf"
+    }
+  ]
+}

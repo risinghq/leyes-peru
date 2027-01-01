@@ -1,0 +1,10 @@
+{
+  "title": "Decreto Legislativo 780",
+  "publisher": "Diario Oficial El Peruano, publicado por el Congreso de la República",
+  "url": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00780.pdf",
+  "official": true,
+  "publication": "1993-12-31",
+  "capture": "2026-12-31",
+  "method": "Lectura óptica de la imagen del PDF, en cuatro pasadas. Donde difieren vale la que coincide con la edición del SPIJ; una palabra deformada que no existe se lee como la que trae esa edición en su lugar. Los demás pasajes dudosos se leyeron en la imagen.",
+  "sha256": "f84360148a37e5b19011c29cf3d93976e67454e4dd1f16369f76e40fcf613777"
+}

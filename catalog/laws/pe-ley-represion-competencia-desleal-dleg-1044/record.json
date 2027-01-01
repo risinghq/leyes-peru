@@ -1,0 +1,24 @@
+{
+  "title": "Ley de Represión de la Competencia Desleal",
+  "state": "verified",
+  "inventory_row": "90014",
+  "start": "2008-07-26",
+  "articles": 59,
+  "captures": [
+    {
+      "id": "H967537",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-represion-competencia-desleal-dleg-1044",
+    "date": "2026-05-09",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

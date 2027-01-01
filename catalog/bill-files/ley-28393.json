@@ -1,0 +1,24 @@
+{
+  "bill": "11312/2004-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/11312",
+  "steps": [
+    {
+      "date": "2004-10-21",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 52 votos a favor, 7 en contra y 21 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/cebd550bbf11b6ca052574a20076b3b2/$FILE/AV11312211004.pdf#page=2",
+      "tally": {
+        "in_favor": 52,
+        "against": 7,
+        "abstain": 21
+      }
+    },
+    {
+      "date": "2004-11-23",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28393",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/3bf8096e59abb8bf0525749c007c8d2b/$FILE/L%2028393.pdf"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-"""Write in votaciones/leyes the lists of the sheets that `tools.recognize_sheets` read.
+"""Write in votes/laws the lists of the sheets that `tools.recognize_sheets` read.
 
 A list is only written when each name belongs to a legislator of the period and the votes add up to the count.
 The other readings stay in DRAFTS, to compare them with the image.
@@ -23,7 +23,7 @@ def adds_up(rows, votes):
 
 def readings(folders, step):
     for folder in folders:
-        for path in sorted(folder.glob(f'{vote_sheets.document(step["fuente"])}-*.tsv')):
+        for path in sorted(folder.glob(f'{vote_sheets.document(step["source"])}-*.tsv')):
             with path.open(encoding="utf-8", newline="") as stream:
                 if rows := sheet_reading.read(stream):
                     names = recognize([row.name for row in rows], legislators.members(step))
@@ -36,7 +36,7 @@ def voters(rows, names):
 
 def choose(step, read):
     """The list where every reading that adds up to the count agrees, or None if there is none or they differ."""
-    exact = [voters(rows, names) for _, rows, names in read if adds_up(rows, step["votos"])]
+    exact = [voters(rows, names) for _, rows, names in read if adds_up(rows, step["tally"])]
     clean = [votes for votes in exact if not any(name.startswith("¿") for name in votes)]
     return clean[0] if clean and all(votes == clean[0] for votes in clean) else None
 
@@ -69,7 +69,7 @@ def main():
     results = {}
     for law, step in vote_sheets.steps_with_count():
         key = vote_sheets.key_of(step)
-        if step["fecha"] < legislators.FIRST_DATE or key in results:
+        if step["date"] < legislators.FIRST_DATE or key in results:
             continue
         results[key] = "already there" if vote_sheets.has_list(step) else settle(law, step, args)
     for result, total in sorted(Counter(results.values()).items()):

@@ -1,0 +1,46 @@
+{
+  "bill": "13223/2004-CR",
+  "joined_bills": [
+    "13231/2004-CR",
+    "13238/2004-CR",
+    "13274/2004-CR",
+    "13300/2004-CR",
+    "13303/2004-CR",
+    "13307/2004-CR",
+    "13314/2004-CR",
+    "13315/2004-CR",
+    "13316/2004-CR",
+    "13317/2004-CR",
+    "13320/2004-CR",
+    "13321/2004-CR",
+    "13322/2004-CR",
+    "13324/2004-CR",
+    "13326/2004-CR",
+    "13328/2004-CR",
+    "13329/2004-CR",
+    "13331/2004-CR",
+    "13335/2004-CR",
+    "13343/2004-CR",
+    "13348/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/13223",
+  "steps": [
+    {
+      "date": "2005-07-07",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto sustitutorio por 49 votos a favor, ninguno en contra y 20 abstenciones. La Presidencia dejó constancia del voto a favor de Chávez Sibina y de la abstención de Valdivia Romero.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/939c70e30722084405257474006f7ea7/$FILE/AV13223070705.pdf#page=2",
+      "tally": {
+        "in_favor": 49,
+        "against": 0,
+        "abstain": 20
+      }
+    },
+    {
+      "date": "2005-07-09",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28577",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/61bbe09217cfd4b605257474006fa4cb/$FILE/28577.pdf"
+    }
+  ]
+}

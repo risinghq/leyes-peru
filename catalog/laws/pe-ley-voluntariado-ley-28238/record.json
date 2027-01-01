@@ -1,0 +1,23 @@
+{
+  "title": "Ley General del Voluntariado",
+  "state": "verified",
+  "inventory_row": "60002",
+  "start": "2004-06-02",
+  "articles": 23,
+  "captures": [
+    {
+      "id": "H867145",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-voluntariado-ley-28238",
+    "date": "2026-05-14",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  }
+}

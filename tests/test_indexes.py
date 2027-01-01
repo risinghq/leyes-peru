@@ -56,18 +56,18 @@ class SpijIndexTest(unittest.TestCase):
         rows = [line.split("\t") for line in ask("index").stdout.splitlines()]
         states = {row[2]: row[1] for row in rows}
 
-        self.assertEqual(states["LEY Nº 27444"], "con texto")
-        self.assertEqual(states["DECRETO LEGISLATIVO Nº 654"], "con texto")
-        self.assertEqual(states["LEY N° 9024"], "derogada")
+        self.assertEqual(states["LEY Nº 27444"], "with-text")
+        self.assertEqual(states["DECRETO LEGISLATIVO Nº 654"], "with-text")
+        self.assertEqual(states["LEY N° 9024"], "repealed")
 
     def test_a_law_under_two_subjects_gives_one_row_with_its_number_and_title(self):
         links = [["H9", "Ley que modifica la Ley N° 100"], ["H9", "DECRETO LEY N° 19990, art. 3"], ["H1", "Volver"]]
 
         [row] = index.gather({"H1": links, "H2": links[:2]})
 
-        self.assertEqual(row["norma"], "DECRETO LEY N° 19990")
-        self.assertEqual(row["titulo"], "Ley que modifica la Ley N° 100")
-        self.assertEqual(row["materias"], "H1 H2")
+        self.assertEqual(row["law"], "DECRETO LEY N° 19990")
+        self.assertEqual(row["title"], "Ley que modifica la Ley N° 100")
+        self.assertEqual(row["subjects"], "H1 H2")
         self.assertEqual(index.law_of(row), ("ley", 19990))
 
 

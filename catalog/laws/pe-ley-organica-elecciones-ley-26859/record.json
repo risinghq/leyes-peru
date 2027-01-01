@@ -1,0 +1,20 @@
+{
+  "title": "Ley Orgánica de Elecciones",
+  "state": "verified",
+  "inventory_row": "5",
+  "start": "1997-10-02",
+  "articles": 394,
+  "captures": [
+    {
+      "id": "H776259",
+      "first_line": "“TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su promulgación.",
+      "end_occurrence": 2
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-organica-elecciones-ley-26859",
+    "date": "2026-05-16"
+  }
+}

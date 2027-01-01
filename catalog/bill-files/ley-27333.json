@@ -1,0 +1,27 @@
+{
+  "bill": "05322/1999-CR",
+  "joined_bills": [
+    "05347/1999-CR",
+    "05355/1999-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/05322",
+  "steps": [
+    {
+      "date": "2000-07-13",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 64 votos a favor, 1 en contra y 8 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/88b59bd40a69ad6405257eb6006568cf/$FILE/AV05322000713.PDF#page=2",
+      "tally": {
+        "in_favor": 64,
+        "against": 1,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2000-07-30",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27333",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/b067c96d43ff8d4605257eb600663842/$FILE/27333LEY.PDF"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "bill": "02103/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-06-04",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31763 - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, UNIFORMIZANDO EL PLAZO DE ATENCIÓN DE RECLAMOS DE PRODUCTOS O SERVICIOS FINANCIEROS Y DE SEGUROS"
+    },
+    {
+      "date": "2023-06-02",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31763"
+    },
+    {
+      "date": "2023-05-18",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 233 - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, UNIFORMIZANDO EL PLAZO DE ATENCIÓN DE RECLAMOS DE PRODUCTOS O SERVICIOS FINANCIEROS Y DE SEGUROS"
+    },
+    {
+      "date": "2023-05-04",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 96 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTAwNDQ2/pdf",
+      "tally": {
+        "in_favor": 96,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2023-05-04",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 97 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTAwNDQ1/pdf",
+      "tally": {
+        "in_favor": 97,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2023-04-27",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO PRESENTADO POR LA COMISIÓN DE DEFENSA DEL CONSUMIDOR - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, UNIFORMIZANDO EL PLAZO DE ATENCIÓN DE RECLAMOS DE PRODUCTOS O SERVICIOS FINANCIEROS Y DE SEGUROS"
+    },
+    {
+      "date": "2023-01-24",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 24 DE ENERO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-10-11",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 11 DE OCTUBRE DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2022-07-07",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, UNIFORMIZANDO EL PLAZO DE ATENCIÓN DE RECLAMOS DE PRODUCTOS O SERVICIOS FINANCIEROS Y DE SEGUROS (EN RELATORÍA 07/07/22)"
+    },
+    {
+      "date": "2022-05-27",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
+    },
+    {
+      "date": "2022-05-24",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE UNIFORMIZA EL PLAZO DE ATENCIÓN DE RECLAMOS PARA LOS SERVICIOS FINANCIEROS Y DE SEGUROS, EN LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR"
+    }
+  ]
+}

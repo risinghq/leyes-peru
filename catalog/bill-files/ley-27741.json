@@ -1,0 +1,41 @@
+{
+  "bill": "00212/2001-CR",
+  "joined_bills": [
+    "00253/2001-CR",
+    "00718/2001-CR",
+    "01182/2001-CR",
+    "01344/2001-CR",
+    "01765/2001-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00212",
+  "steps": [
+    {
+      "date": "2002-04-18",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 67 votos a favor, ninguno en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/b1fa4d494ebddfa2052575a500568fde/$FILE/AV00212180402.pdf#page=2",
+      "tally": {
+        "in_favor": 67,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2002-05-07",
+      "state": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en segunda votación por 81 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/4b91a2e3cd24b883052575a50056b764/$FILE/AV00212070502.pdf#page=2",
+      "tally": {
+        "in_favor": 81,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2002-05-29",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27741",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/0c249fc37c8bfd85052574ab0071d2ec/$FILE/L27741.pdf"
+    }
+  ]
+}

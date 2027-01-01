@@ -1,0 +1,45 @@
+{
+  "title": "Ley de Promoción de la Inversión en la Educación",
+  "state": "verified",
+  "start": "1996-11-10",
+  "own_starts": [
+    {
+      "start": "1997-01-01",
+      "units": [
+        "11..23"
+      ],
+      "clause": "con excepción de lo previsto en el Capítulo II y el segundo párrafo de la Primera Disposición Final, los cuales entrarán en vigencia a partir del 1 de enero de 1997",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00882.pdf"
+    },
+    {
+      "start": "1997-01-01",
+      "units": [
+        "finales-primera"
+      ],
+      "paragraph": "Quedan sin efecto todas las inafectaciones",
+      "clause": "con excepción de lo previsto en el Capítulo II y el segundo párrafo de la Primera Disposición Final, los cuales entrarán en vigencia a partir del 1 de enero de 1997",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00882.pdf"
+    }
+  ],
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-882",
+      "elperuano-ley-27278",
+      "elperuano-ley-30220"
+    ]
+  },
+  "articles": 23,
+  "captures": [
+    {
+      "id": "H772745",
+      "first_line": "CAPITULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "quoted_articles": [
+    "H772745:204",
+    "H772745:215",
+    "H772745:264"
+  ]
+}

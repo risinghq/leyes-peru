@@ -20,18 +20,18 @@ class StartTest(unittest.TestCase):
                 self.assertEqual(review_dates.starts(clause), [clause])
 
     def test_a_law_suspended_since_its_first_day_already_has_an_answer(self):
-        record = {"desde": "2025-08-16"}
+        record = {"start": "2025-08-16"}
 
-        self.assertTrue(review_dates.awaits_its_start(record, [{"desde": "2025-08-16", "indefinida": True}]))
-        self.assertFalse(review_dates.awaits_its_start(record, [{"desde": "2025-08-16", "vencimiento": True}]))
-        self.assertFalse(review_dates.awaits_its_start(record, [{"desde": "2026-01-01"}]))
+        self.assertTrue(review_dates.awaits_its_start(record, [{"start": "2025-08-16", "indefinite": True}]))
+        self.assertFalse(review_dates.awaits_its_start(record, [{"start": "2025-08-16", "expiry": True}]))
+        self.assertFalse(review_dates.awaits_its_start(record, [{"start": "2026-01-01"}]))
 
 
 class MismatchTest(unittest.TestCase):
     RECORDS = {
-        "pe-ley-conciliacion-ley-26872": {"desde": "1998-01-12"},
-        "pe-codigo-procesal-civil-dl-768": {"desde": "1993-07-28"},
-        "pe-ley-posterior-ley-99999": {"desde": "2030-01-01", "comienzos": [{"desde": "2030-06-01"}]},
+        "pe-ley-conciliacion-ley-26872": {"start": "1998-01-12"},
+        "pe-codigo-procesal-civil-dl-768": {"start": "1993-07-28"},
+        "pe-ley-posterior-ley-99999": {"start": "2030-01-01", "own_starts": [{"start": "2030-06-01"}]},
     }
 
     def mismatches(self, *changes):
@@ -66,7 +66,7 @@ class IgnoredClauseTest(unittest.TestCase):
         self.assertEqual(found, [("decreto-legislativo-122", "1981-06-16", self.DRUGS, "1981-07-01")])
 
     def test_the_day_that_the_act_orders_and_a_registered_day_are_right(self):
-        registered = {"decreto-legislativo-122": {"vigencia": {"desde": "1981-07-01"}}}
+        registered = {"decreto-legislativo-122": {"commencement": {"start": "1981-07-01"}}}
 
         self.assertEqual(self.ignored("1981-06-16", {}), [])
         self.assertEqual(self.ignored("1981-07-01", registered), [])

@@ -1,0 +1,28 @@
+{
+  "date": "2018-10-03",
+  "body": "Pleno del Congreso",
+  "session": "PLO-2018-8D",
+  "stage": "vote-before-referendum",
+  "text": "Restablecimiento de la bicameralidad",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2018/sesi%C3%B3n_8d_-_plo_2018_(3-10-2018).pdf#page=140",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 91,
+      "against": 16,
+      "abstain": 1,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2018/sesi%C3%B3n_8d_-_plo_2018_(3-10-2018).pdf#page=140"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0089920181003.pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 91,
+      "against": 16,
+      "abstain": 1
+    }
+  }
+}

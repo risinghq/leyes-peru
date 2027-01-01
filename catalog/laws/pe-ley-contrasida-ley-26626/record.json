@@ -1,0 +1,33 @@
+{
+  "title": "Ley que encarga al Ministerio de Salud el Plan Nacional de Lucha contra el VIH, el SIDA y las enfermedades de transmisión sexual",
+  "state": "verified",
+  "start": "1996-06-21",
+  "own_starts": [
+    {
+      "start": "1997-01-01",
+      "units": [
+        "8"
+      ],
+      "clause": "El Articulo 8 de la presente Ley entrará en vigencia con el presupuesto de 1997",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26626.pdf"
+    }
+  ],
+  "comparison": {
+    "publications": [
+      "elperuano-ley-26626",
+      "elperuano-ley-28243"
+    ]
+  },
+  "articles": 8,
+  "captures": [
+    {
+      "id": "H771331",
+      "first_line": "“Artículo 1.- Objeto de la Ley",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su"
+    }
+  ],
+  "without_final_stop": [
+    "H771331:38"
+  ]
+}

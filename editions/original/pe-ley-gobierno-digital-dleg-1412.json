@@ -1,0 +1,14 @@
+{
+  "title": "Ley de Gobierno Digital",
+  "instrument": "Decreto Legislativo N.° 1412",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=120013",
+    "format": "application/pdf",
+    "cover_date": "2025-07-31",
+    "text_cutoff_date": "2025-07-31",
+    "pdf_sha256": "7cccae4061a89ff7c8575106e10e3aa448935a63bbf4c66cccec98e19ce34e8f"
+  },
+  "sha256": "d3fd631079e7c34f0753d09df54d5c52c628425c42954241b57160995194fafb",
+  "text_method": "Poppler column crops in page order using tools/extract_compilation.py --paginas 3 9. Retains amendment notes."
+}

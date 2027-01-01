@@ -1,0 +1,63 @@
+{
+  "bill": "00984/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-01-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31395 - LEY QUE MODIFICA EL ARTÍCULO 19 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL"
+    },
+    {
+      "date": "2022-01-18",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31395"
+    },
+    {
+      "date": "2021-12-22",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 53 - LEY QUE MODIFICA EL ARTÍCULO 19 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL"
+    },
+    {
+      "date": "2021-12-17",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 89 votos a favor, 4 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTY2Mg==/pdf",
+      "tally": {
+        "in_favor": 89,
+        "against": 4,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2021-12-17",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 89 votos a favor, 4 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTY2MQ==/pdf",
+      "tally": {
+        "in_favor": 89,
+        "against": 4,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2021-12-17",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN"
+    },
+    {
+      "date": "2021-12-17",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE PASE A LA COMISIÓN DE EDUCACIÓN (RECHAZADA)"
+    },
+    {
+      "date": "2021-12-16",
+      "state": "ORDEN DEL DÍA",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA EXONERACIÓN DE ENVÍO A COMISIÓN Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2021-12-13",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE INCORPORA UNA DISPOSICIÓN COMPLEMENTARIA, TRANSITORIA Y FINAL A LA LEY 29944, LEY DE LA REFORMA MAGISTERIAL"
+    }
+  ]
+}

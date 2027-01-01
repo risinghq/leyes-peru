@@ -10,9 +10,9 @@ from laws.compilation import CONSTITUTION
 
 ROUTINE = ("new version", "new unit")
 VERSION_CHANGES = {
-    "texto": "registered text that changes",
-    "sumilla": "registered title that changes",
-    "actos": "registered act that changes",
+    "text": "registered text that changes",
+    "heading": "registered title that changes",
+    "acts": "registered act that changes",
 }
 
 
@@ -27,13 +27,13 @@ class Examination:
 
 def instrument_of(capture):
     for key, record in compilation.instruments().items():
-        if capture in {part["id"] for part in record["capturas"]}:
+        if capture in {part["id"] for part in record["captures"]}:
             return key
     raise ValueError(f"no instrument uses the capture {capture}")
 
 
 def versions(law):
-    return {unit.id: {v["desde"]: v for v in units.versions(unit)} for unit in law.units}
+    return {unit.id: {v["start"]: v for v in units.versions(unit)} for unit in law.units}
 
 
 def compare_versions(old, new):
@@ -93,7 +93,7 @@ def routine_acts(changes, new):
             continue
         for day, version in new[unit].items():
             if kind == "new unit" or day == start:
-                for act in version["actos"]:
+                for act in version["acts"]:
                     yield unit, act
 
 
@@ -152,17 +152,17 @@ def examine(capture, content):
 
 def require_resolved(key, law):
     record = compilation.instrument(key)
-    if record["estado"] == "verificado" and law.to_review:
+    if record["state"] == "verified" and law.to_review:
         raise ValueError(
-            f"{record['titulo']} is marked as verified text and accepts no unresolved annotations: "
-            f"register the decision on {law.to_review[0].unit} in {law_folder.path(key, 'resoluciones')}"
+            f"{record['title']} is marked as verified text and accepts no unresolved annotations: "
+            f"register the decision on {law.to_review[0].unit} in {law_folder.path(key, 'decisions')}"
         )
 
 
 def require_registered_acts(law):
     unknown = {p.act for unit in law.units for p in unit.paragraphs} - compilation.acts().keys()
     if unknown:
-        raise ValueError(f"register first in catalogo/actos: {', '.join(sorted(unknown))}")
+        raise ValueError(f"register first in catalog/acts: {', '.join(sorted(unknown))}")
 
 
 def ingest(capture, file, apply=False, reviewed=False):
@@ -181,11 +181,11 @@ def ingest(capture, file, apply=False, reviewed=False):
 
 def save(capture, content):
     record = dict(sources.source(capture))
-    file = record.pop("archivo")
+    file = record.pop("file")
     if sources.digest(content.encode("utf-8")) == record["sha256"]:
         return 0
 
-    sources.save(file, content.encode("utf-8"), record | {"captura": date.today().isoformat()})
+    sources.save(file, content.encode("utf-8"), record | {"capture": date.today().isoformat()})
     forget_readings()
     return constitution.build()[1] + results.build()[1]
 

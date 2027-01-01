@@ -1,0 +1,36 @@
+{
+  "bill": "00072/2016-CR",
+  "joined_bills": [
+    "02009/2017-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/02009",
+  "steps": [
+    {
+      "date": "2017-11-15",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 84 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0007220171115.pdf#page=2",
+      "tally": {
+        "in_favor": 84,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2017-11-15",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 82 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0007220171115..pdf#page=2",
+      "tally": {
+        "in_favor": 82,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2017-12-29",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "El expediente registra la publicación de la Ley 30710."
+    }
+  ]
+}

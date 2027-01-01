@@ -1,0 +1,24 @@
+{
+  "title": "Reglas de Empleo y Uso de la Fuerza por parte de las Fuerzas Armadas en el Territorio Nacional",
+  "state": "verified",
+  "inventory_row": "100007",
+  "start": "2010-09-02",
+  "articles": 31,
+  "captures": [
+    {
+      "id": "H1014959",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-uso-fuerza-ffaa-dleg-1095",
+    "date": "2026-04-03",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

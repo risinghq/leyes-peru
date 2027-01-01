@@ -1,0 +1,38 @@
+[
+  {
+    "unit": "4",
+    "begins": "d) Asesorar y brindar el apoyo",
+    "kind": "reference-erratum",
+    "detail": "La edición escribe «Información y Meteorológica»."
+  },
+  {
+    "unit": "4",
+    "begins": "g) Organizar y administrar el Archivo",
+    "kind": "reference-erratum",
+    "detail": "La edición escribe «Información y Meteorológica»."
+  },
+  {
+    "unit": "5",
+    "begins": "Consejo Directivo",
+    "kind": "other-version",
+    "detail": "Es la estructura que dispuso el artículo 1 del Decreto Supremo 026-2006-DE-SG.",
+    "sources": [
+      "https://busquedas.elperuano.pe/api/archivo/file/0YHVIxMr447AWR1gV-WWAQ/*/NL20061109.pdf"
+    ]
+  },
+  {
+    "unit": "5",
+    "begins": "Presidente Ejecutivo",
+    "kind": "other-version",
+    "detail": "Es la estructura que dispuso el artículo 1 del Decreto Supremo 026-2006-DE-SG.",
+    "sources": [
+      "https://busquedas.elperuano.pe/api/archivo/file/0YHVIxMr447AWR1gV-WWAQ/*/NL20061109.pdf"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "ley n 24031 ley organica del",
+    "kind": "not-of-the-law",
+    "detail": "Fórmula de promulgación, considerandos y título de la ley."
+  }
+]

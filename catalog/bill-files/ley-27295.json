@@ -1,0 +1,24 @@
+{
+  "bill": "05763/1999-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256906006FC9C6/$FILE/SLO-1999-9B.pdf#page=20",
+  "steps": [
+    {
+      "date": "2000-06-22",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó por 53 votos a favor, 4 en contra y 12 abstenciones el texto sustitutorio del Proyecto 5763/99-CR, Ley modificatoria y complementaria de la Ley de Reestructuración Patrimonial.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256906006FC9C6/$FILE/SLO-1999-9B.pdf#page=20",
+      "tally": {
+        "in_favor": 53,
+        "against": 4,
+        "abstain": 12
+      }
+    },
+    {
+      "date": "2000-06-29",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27295, Ley modificatoria y complementaria del Texto Único Ordenado de la Ley de Reestructuración Patrimonial.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27295.pdf"
+    }
+  ]
+}

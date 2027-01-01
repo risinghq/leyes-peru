@@ -1,0 +1,63 @@
+{
+  "bill": "09029/2024-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2025-01-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32230 - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, CON EL FIN DE FORTALECER EL SISTEMA DE ALERTAS DE PRODUCTOS Y SERVICIOS PELIGROSOS (SISTEMA DE ALERTAS DE CONSUMO)"
+    },
+    {
+      "date": "2025-01-07",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32230"
+    },
+    {
+      "date": "2024-12-11",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 118 - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, CON EL FIN DE FORTALECER EL SISTEMA DE ALERTAS DE PRODUCTOS Y SERVICIOS PELIGROSOS (SISTEMA DE ALERTAS DE CONSUMO)"
+    },
+    {
+      "date": "2024-12-04",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 86 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjY2NTM1/pdf",
+      "tally": {
+        "in_favor": 86,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-12-04",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 92 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjY2NTM2/pdf",
+      "tally": {
+        "in_favor": 92,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-12-02",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 2 DE DICIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-11-12",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, CON EL FIN DE FORTALECER EL SISTEMA DE ALERTAS DE PRODUCTOS Y SERVICIOS PELIGROSOS (SISTEMA DE ALERTAS DE CONSUMO). (EN RELATORÍA 12/11/2024)."
+    },
+    {
+      "date": "2024-09-30",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
+    },
+    {
+      "date": "2024-09-27",
+      "state": "PRESENTADO",
+      "detail": "\"LEY QUE FORTALECE EL SISTEMA DE ALERTAS DE CONSUMO\"."
+    }
+  ]
+}

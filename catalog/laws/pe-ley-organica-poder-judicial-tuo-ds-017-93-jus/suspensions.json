@@ -1,0 +1,153 @@
+[
+  {
+    "act": "ley-26546",
+    "start": "1995-11-22",
+    "end": "1996-12-04",
+    "clause": "quedan en suspenso la competencia y atribuciones de los órganos de gobierno previstos en los Artículos 81o., 82o. 83o., 84o., 85o., 86o. y 87o.",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26546.pdf",
+    "ending": {
+      "act": "ley-26695",
+      "clause": "Suspéndase hasta el 31 de diciembre de 1998, la vigencia de los Artículos 17º, 81º al 87º, 190º y 221º",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26695.pdf"
+    },
+    "note": "La Ley 26546 fijó 360 días. La Ley 26623 amplió el plazo de la Comisión Ejecutiva antes de que vencieran.",
+    "units": [
+      "81",
+      "82",
+      "83",
+      "84",
+      "85",
+      "86",
+      "87"
+    ]
+  },
+  {
+    "act": "ley-26623",
+    "start": "1996-06-20",
+    "end": "1998-12-06",
+    "clause": "déjanse en suspenso por el plazo antes señalado los Artículos",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26623.pdf",
+    "ending": {
+      "act": "ley-27009",
+      "clause": "Quedan suspendidos los Artículos […] durante la vigencia de la Comisión Ejecutiva del Poder Judicial",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27009.pdf"
+    },
+    "note": "El SPIJ anota que una sentencia del Tribunal Constitucional derogó esta disposición. El fallo sólo quitó la iniciativa legislativa y la destitución de jueces, y mantuvo la suspensión: https://www.tc.gob.pe/jurisprudencia/1996/00001-1996-AI.html",
+    "units": [
+      "72",
+      "74",
+      "93",
+      "94",
+      "95",
+      "96",
+      "97",
+      "98",
+      "99",
+      "100",
+      "101",
+      "113",
+      "114",
+      "115",
+      "117",
+      "118",
+      "120",
+      "128",
+      "255",
+      "271",
+      "272"
+    ]
+  },
+  {
+    "act": "ley-26695",
+    "start": "1996-12-04",
+    "end": "1998-12-06",
+    "clause": "Suspéndase hasta el 31 de diciembre de 1998, la vigencia de los Artículos 17º, 81º al 87º, 190º y 221º",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26695.pdf",
+    "ending": {
+      "act": "ley-27009",
+      "clause": "Quedan suspendidos los Artículos […] durante la vigencia de la Comisión Ejecutiva del Poder Judicial",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27009.pdf"
+    },
+    "units": [
+      "17",
+      "81",
+      "82",
+      "83",
+      "84",
+      "85",
+      "86",
+      "87",
+      "190",
+      "221"
+    ]
+  },
+  {
+    "act": "ley-26735",
+    "start": "1997-01-02",
+    "end": "1998-12-06",
+    "clause": "Déjese en suspenso el Artículo 122º, Artículo 88º y Artículo 246º",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26735.pdf",
+    "ending": {
+      "act": "ley-27009",
+      "clause": "Quedan suspendidos los Artículos […] durante la vigencia de la Comisión Ejecutiva del Poder Judicial",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27009.pdf"
+    },
+    "units": [
+      "88",
+      "122",
+      "246"
+    ]
+  },
+  {
+    "act": "ley-27009",
+    "start": "1998-12-06",
+    "end": "2000-11-07",
+    "clause": "Quedan suspendidos los Artículos […] durante la vigencia de la Comisión Ejecutiva del Poder Judicial",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27009.pdf",
+    "ending": {
+      "act": "ley-27367",
+      "clause": "Dispóngase la desactivación de las Comisiones Ejecutivas del Poder Judicial y del Ministerio Público",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27367.pdf"
+    },
+    "units": [
+      "17",
+      "72",
+      "74",
+      "81",
+      "82",
+      "83",
+      "84",
+      "85",
+      "86",
+      "87",
+      "88",
+      "93",
+      "94",
+      "95",
+      "96",
+      "97",
+      "98",
+      "99",
+      "100",
+      "101",
+      "113",
+      "114",
+      "115",
+      "117",
+      "118",
+      "120",
+      "122",
+      "128",
+      "190",
+      "221",
+      "236",
+      "237",
+      "238",
+      "239",
+      "246",
+      "255",
+      "271",
+      "272"
+    ]
+  }
+]

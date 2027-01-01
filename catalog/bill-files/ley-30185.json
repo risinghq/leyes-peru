@@ -1,0 +1,43 @@
+{
+  "bill": "00336/2011-CR",
+  "joined_bills": [
+    "01039/2011-GL",
+    "01525/2012-PJ",
+    "01586/2012-CR",
+    "02356/2012-CR",
+    "02497/2012-CR",
+    "02577/2013-CR",
+    "02986/2013-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00336",
+  "steps": [
+    {
+      "date": "2014-04-03",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 85 votos a favor, ninguno en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/a5c5f118be65df7105257cd7006facd3/$FILE/AV0033603042014.pdf#page=2",
+      "tally": {
+        "in_favor": 85,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2014-04-03",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 60 votos a favor, 22 en contra y 3 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/da98d6b40956014f05257cd7006fe178/$FILE/ESV0033603042014.pdf#page=2",
+      "tally": {
+        "in_favor": 60,
+        "against": 22,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2014-05-06",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30185",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//ExpVirPal/Normas_Legales/30185-LEY.pdf"
+    }
+  ]
+}

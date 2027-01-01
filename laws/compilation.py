@@ -35,39 +35,39 @@ def instrument(key):
 
 
 def acts():
-    return records("catalogo/actos")
+    return records("catalog/acts")
 
 
 def acts_for(law):
     """The acts, without the commencement clauses that name units of another law."""
     own = dict(acts())
     for key, act in own.items():
-        commencement = act.get("vigencia", {})
-        if any("norma" in clause for clause in commencement.get("aparte", ())):
-            separate = [clause for clause in commencement["aparte"] if clause.get("norma", law) == law]
-            own[key] = act | {"vigencia": commencement | {"aparte": separate}}
+        commencement = act.get("commencement", {})
+        if any("law" in clause for clause in commencement.get("separate_starts", ())):
+            separate = [clause for clause in commencement["separate_starts"] if clause.get("law", law) == law]
+            own[key] = act | {"commencement": commencement | {"separate_starts": separate}}
     return own
 
 
 def provenance(key, law, evidence):
     capture = sources.source(evidence[0].partition(":")[0])
-    if not capture["oficial"]:
-        return {"fuente": capture["url"], "oficial": False}
-    return {"fuente": act_source(key, law)}
+    if not capture["official"]:
+        return {"source": capture["url"], "official": False}
+    return {"source": act_source(key, law)}
 
 
 def act_source(key, law):
     act = acts().get(key)
     if act is None:
-        return sources.source(instrument(law)["capturas"][0]["id"])["url"]
-    return act.get("fuente") or sources.source(act["captura"])["url"]
+        return sources.source(instrument(law)["captures"][0]["id"])["url"]
+    return act.get("source") or sources.source(act["capture"])["url"]
 
 
 def commencements():
     return {
-        key: commencement["desde"]
+        key: commencement["start"]
         for key, act in acts().items()
-        if (commencement := act.get("vigencia")) and "unidades" not in commencement
+        if (commencement := act.get("commencement")) and "units" not in commencement
     }
 
 
@@ -81,93 +81,93 @@ def locate(lines, text, occurrence):
 
 def correct_phrase(lines, correction):
     """Change some words of a line, which must have them exactly once."""
-    line, misprint = correction["linea"], correction["dice"]
+    line, misprint = correction["line"], correction["says"]
     positions = [i for i, (number, text) in enumerate(lines) if number == line and misprint in grammar.compact(text)]
     times = sum(grammar.compact(lines[position][1]).count(misprint) for position in positions)
     if times != 1:
         raise ValueError(f"the line {line} must say «{misprint}» once and says it {times} times")
     position = positions[0]
-    reading = grammar.compact(lines[position][1]).replace(misprint, correction["leer"])
+    reading = grammar.compact(lines[position][1]).replace(misprint, correction["read_as"])
     lines[position:position + 1] = [(line, part) for part in reading.split("\n")]
 
 
 def corrections_of_part(bounded, capture, record, corrections):
     """The corrections of a capture. If the record reads it in several parts, only those that fall in this one."""
     own = [c for c in corrections if law_folder.capture_of(c) == capture]
-    if sum(part["id"] == capture for part in record["capturas"]) == 1:
+    if sum(part["id"] == capture for part in record["captures"]) == 1:
         return own
     lines = {line for line, _ in bounded}
-    return [c for c in own if c.get("linea") in lines]
+    return [c for c in own if c.get("line") in lines]
 
 
 def require_applied(key, corrections, applied):
     """A correction whose line falls in no part that the record reads would correct nothing."""
-    if lost := [c.get("linea", c["leer"]) for c in corrections if c not in applied]:
+    if lost := [c.get("line", c["read_as"]) for c in corrections if c not in applied]:
         raise ValueError(f"corrections of {key} outside the text that the record reads: {lost}")
 
 
 def correct_reading(lines, corrections):
     for correction in corrections:
-        require_https(correction["fuente"])
-        if "dice" in correction:
+        require_https(correction["source"])
+        if "says" in correction:
             correct_phrase(lines, correction)
             continue
-        expected = correction["empieza"]
+        expected = correction["begins"]
         positions = [
             i for i, (line, text) in enumerate(lines)
-            if correction.get("linea", line) == line and grammar.compact(text).startswith(expected)
+            if correction.get("line", line) == line and grammar.compact(text).startswith(expected)
         ]
-        if len(positions) != correction.get("apariciones", 1):
+        if len(positions) != correction.get("appearances", 1):
             raise ValueError(f"the number of lines of the correction for {expected} changed: {len(positions)}")
 
         for position in reversed(positions):
             number, text = lines[position]
             body = grammar.compact(text)
-            rest = "" if correction.get("linea_completa") else body[len(expected):]
-            reading = correction["leer"] + rest
-            last = [line for line, _ in lines].index(correction.get("hasta", number), position)
+            rest = "" if correction.get("whole_line") else body[len(expected):]
+            reading = correction["read_as"] + rest
+            last = [line for line, _ in lines].index(correction.get("end", number), position)
             lines[position:last + 1] = [(number, part) for part in reading.split("\n")]
 
 
 def replace_references(lines, substitutions):
     for substitution in substitutions:
-        require_https(substitution["fuente"])
-        reference = substitution["referencia"]
+        require_https(substitution["source"])
+        reference = substitution["reference"]
         occurrences = sum(text.count(reference) for _, text in lines)
-        if occurrences != substitution["apariciones"]:
+        if occurrences != substitution["appearances"]:
             raise ValueError(f"the number of occurrences of {reference} changed: {occurrences}")
-        lines = [(number, text.replace(reference, substitution["leer"])) for number, text in lines]
+        lines = [(number, text.replace(reference, substitution["read_as"])) for number, text in lines]
     return lines
 
 
 def lines_of(key, record, texts=None):
     """The corrected lines that the record reads, in order. TEXTS replaces the archived text of some captures."""
-    corrections = law_folder.entries(key, "correcciones")
+    corrections = law_folder.entries(key, "corrections")
     gathered, applied = [], []
 
-    for part in record["capturas"]:
+    for part in record["captures"]:
         own = sources.lines(part["id"], (texts or {}).get(part["id"]))
-        end = locate(own, part["fin"], part.get("ocurrencia_fin", 1)) if "fin" in part else len(own)
-        start = locate(own, part["inicio"], part["ocurrencia"])
+        end = locate(own, part["end_line"], part.get("end_occurrence", 1)) if "end_line" in part else len(own)
+        start = locate(own, part["first_line"], part["occurrence"])
         bounded = own[start:end]
 
-        printed = part.get("anexos", ())
+        printed = part.get("annexes", ())
         for annex, (first, last) in zip(printed, annex_ranges(own, end, printed)):
-            bounded += join_indented(own[first:last], annex["sangria"]) if "sangria" in annex else own[first:last]
-        if glossary := part.get("glosario"):
-            first, last = (locate(bounded, glossary[edge], 1) for edge in ("inicio", "fin"))
-            bounded[first:last] = join_indented(bounded[first:last], glossary["sangria"])
+            bounded += join_indented(own[first:last], annex["indent"]) if "indent" in annex else own[first:last]
+        if glossary := part.get("glossary"):
+            first, last = (locate(bounded, glossary[edge], 1) for edge in ("first_line", "end_line"))
+            bounded[first:last] = join_indented(bounded[first:last], glossary["indent"])
 
         for_part = corrections_of_part(bounded, part["id"], record, corrections)
         correct_reading(bounded, for_part)
         applied += for_part
-        gathered += replace_references(join_definitions(bounded), part.get("sustituciones", ()))
+        gathered += replace_references(join_definitions(bounded), part.get("substitutions", ()))
     require_applied(key, corrections, applied)
 
-    for insert in record.get("insertos", ()):
-        position = locate(gathered, insert["antes_de"], insert.get("ocurrencia", 1))
+    for insert in record.get("inserts", ()):
+        position = locate(gathered, insert["before"], insert.get("occurrence", 1))
         foreign = sources.lines(insert["id"])
-        gathered[position:position] = foreign[locate(foreign, insert["inicio"], 1):locate(foreign, insert["fin"], 1)]
+        gathered[position:position] = foreign[locate(foreign, insert["first_line"], 1):locate(foreign, insert["end_line"], 1)]
     return gathered
 
 
@@ -176,10 +176,10 @@ def annex_ranges(own, closing, annexes):
 
     Without an ending line of its own, an annex ends where the next one starts.
     """
-    endings = [annex["inicio"] for annex in annexes[1:]] + [None]
+    endings = [annex["first_line"] for annex in annexes[1:]] + [None]
     for annex, following in zip(annexes, endings):
-        start = closing + locate(own[closing:], annex["inicio"], 1)
-        end = annex.get("fin", following)
+        start = closing + locate(own[closing:], annex["first_line"], 1)
+        end = annex.get("end_line", following)
         closing = start + 1 + locate(own[start + 1:], end, 1) if end else len(own)
         yield start, closing
 
@@ -256,18 +256,18 @@ def join_definitions(lines):
 def annexes(record, texts=None):
     """The identifier of each annex, by the line of its heading."""
     identified = {}
-    for part in record["capturas"]:
-        if "anexos" not in part:
+    for part in record["captures"]:
+        if "annexes" not in part:
             continue
         own = sources.lines(part["id"], (texts or {}).get(part["id"]))
-        closing = locate(own, part["fin"], part.get("ocurrencia_fin", 1))
-        for annex, (start, _) in zip(part["anexos"], annex_ranges(own, closing, part["anexos"])):
-            identified[own[start][0]] = annex["unidad"]
+        closing = locate(own, part["end_line"], part.get("end_occurrence", 1))
+        for annex, (start, _) in zip(part["annexes"], annex_ranges(own, closing, part["annexes"])):
+            identified[own[start][0]] = annex["unit"]
     return identified
 
 
 def additions(record, lines):
-    blocks = record.get("incorporaciones", {})
+    blocks = record.get("additions", {})
     if not blocks:
         return
 
@@ -276,7 +276,7 @@ def additions(record, lines):
         for position, (line, text) in enumerate(lines)
     }
     for start, block in blocks.items():
-        end, key = block["anotacion"], block["acto"]
+        end, key = block["annotation"], block["act"]
         first, heading = by_line[start]
         last, text = by_line[end]
         division = grammar.DIVISION.match(heading) or grammar.LOOSE_DIVISION.match(heading)
@@ -286,10 +286,10 @@ def additions(record, lines):
         if (
             first >= last or not division or not note or not re.search("incorporad|adicionad|incluid", note[2].lower())
             or not act or act.id != key or not act.dated
-            or acts()[key]["publicacion"] != act.publication.isoformat()
+            or acts()[key]["publication"] != act.publication.isoformat()
         ):
             raise ValueError(f"addition without a verified heading or annotation: {start}, {end}")
-        require_https(acts()[key]["fuente"])
+        require_https(acts()[key]["source"])
         yield start, reader.Addition(end, act)
 
 
@@ -308,14 +308,14 @@ def expand(units):
 def own_starts(record):
     """The units that the law itself puts in force on a date different from the general one."""
     starts = {}
-    for entry in record.get("comienzos", ()):
-        require_https(entry["fuente"])
-        if "parrafo" in entry:
+    for entry in record.get("own_starts", ()):
+        require_https(entry["source"])
+        if "paragraph" in entry:
             continue
-        for unit in expand(entry["unidades"]):
+        for unit in expand(entry["units"]):
             if unit in starts:
                 raise ValueError(f"unit with two start dates: {unit}")
-            starts[unit] = entry["desde"]
+            starts[unit] = entry["start"]
     return starts
 
 
@@ -323,17 +323,17 @@ def date_paragraphs(law, record):
     """The commencement clause can delay a single paragraph of an article that is already in force."""
     units = {unit.id: unit for unit in law.units}
     starts = own_starts(record)
-    for entry in record.get("comienzos", ()):
-        if "parrafo" not in entry:
+    for entry in record.get("own_starts", ()):
+        if "paragraph" not in entry:
             continue
-        for unit in entry["unidades"]:
+        for unit in entry["units"]:
             found = [
                 paragraph for paragraph in units[unit].paragraphs
-                if paragraph.start == starts.get(unit, record["desde"]) and paragraph.text.startswith(entry["parrafo"])
+                if paragraph.start == starts.get(unit, record["start"]) and paragraph.text.startswith(entry["paragraph"])
             ]
             if len(found) != 1:
-                raise ValueError(f"the start date does not point to a single paragraph: {unit}, {entry['parrafo']}")
-            found[0].start = entry["desde"]
+                raise ValueError(f"the start date does not point to a single paragraph: {unit}, {entry['paragraph']}")
+            found[0].start = entry["start"]
 
 
 def read(key, texts=None):
@@ -342,41 +342,41 @@ def read(key, texts=None):
 
 def compose(key, record, texts=None):
     lines = lines_of(key, record, texts)
-    if record.get("notas_al_pie"):
-        lines = list(footnotes.remove(lines, record["desde"], commencements()))
-    if record.get("procedencias"):
+    if record.get("footnotes"):
+        lines = list(footnotes.remove(lines, record["start"], commencements()))
+    if record.get("origins"):
         lines = origins.remove(lines)
     lines = titles.remove_stops(lines, record)
 
     law = reader.Reader(
-        record["desde"],
-        record.get("acto_base", key),
+        record["start"],
+        record.get("base_act", key),
         commencements(),
-        record.get("secciones", ()),
-        law_folder.entries(key, "resoluciones"),
-        edition=record.get("edicion", False),
+        record.get("sections", ()),
+        law_folder.entries(key, "decisions"),
+        edition=record.get("is_edition", False),
         acts=acts_for(key),
         additions=dict(additions(record, lines)),
         starts=own_starts(record),
-        repeated=record.get("numeros_repetidos", ()),
-        tables=record.get("cuadros", ()),
-        quoted=record.get("citados", ()),
-        without_final_stop=record.get("sin_punto_final", ()),
-        labels=record.get("rotulos", ()),
+        repeated=record.get("repeated_numbers", ()),
+        tables=record.get("printed_tables", ()),
+        quoted=record.get("quoted_articles", ()),
+        without_final_stop=record.get("without_final_stop", ()),
+        labels=record.get("labels", ()),
         annexes=annexes(record, texts),
     ).read(lines)
 
     date_paragraphs(law, record)
-    amendments.apply(law, law_folder.entries(key, "enmiendas"), acts())
-    if declared := law_folder.read(key, "tablas"):
+    amendments.apply(law, law_folder.entries(key, "amendments"), acts())
+    if declared := law_folder.read(key, "tables"):
         add_tables(law, key, record, declared, texts)
     return law
 
 
 def add_tables(law, key, record, declared, texts):
-    capture = sources.lines(declared["captura"], (texts or {}).get(declared["captura"]))
-    correct_reading(capture, declared["correcciones"])
-    base = a.Act(record.get("acto_base", key), None, record["desde"])
+    capture = sources.lines(declared["capture"], (texts or {}).get(declared["capture"]))
+    correct_reading(capture, declared["corrections"])
+    base = a.Act(record.get("base_act", key), None, record["start"])
     tables.add(law, declared, acts(), base, capture)
 
 
@@ -386,47 +386,47 @@ def reading(key):
 
 
 def version_on(versions, day):
-    return next((version for version in reversed(versions) if version["desde"] <= day), None)
+    return next((version for version in reversed(versions) if version["start"] <= day), None)
 
 
 def commencement_notice(versions, day):
     for version in versions:
-        for key in version["actos"]:
+        for key in version["acts"]:
             for commencement in commencement_clauses(key):
-                if commencement["no_antes"] <= day < commencement["desde"] == version["desde"]:
+                if commencement["not_before"] <= day < commencement["start"] == version["start"]:
                     return (
-                        f"{key} was published before this date and is in force since {commencement['desde']}: "
-                        f"«{commencement['clausula']}». The last text in force is shown."
+                        f"{key} was published before this date and is in force since {commencement['start']}: "
+                        f"«{commencement['clause']}». The last text in force is shown."
                     )
     return None
 
 
 def commencement_clauses(key):
     """The general clause of an act and those that set another date for some of its units."""
-    commencement = acts().get(key, {}).get("vigencia")
-    return (commencement, *commencement.get("aparte", ())) if commencement else ()
+    commencement = acts().get(key, {}).get("commencement")
+    return (commencement, *commencement.get("separate_starts", ())) if commencement else ()
 
 
 def territorial_notices(keys, unit):
     """The acts whose date for the unit holds only in a part of the territory."""
     for key in keys:
         for commencement in commencement_clauses(key):
-            governs_unit = "unidades" not in commencement or unit in commencement["unidades"]
-            if "territorio" in commencement and governs_unit:
+            governs_unit = "units" not in commencement or unit in commencement["units"]
+            if "territory" in commencement and governs_unit:
                 yield (
-                    f"{key} is in force since {commencement['desde']} only in {commencement['territorio']}. "
-                    f"{commencement['resto']} Source: {commencement['fuente']}"
+                    f"{key} is in force since {commencement['start']} only in {commencement['territory']}. "
+                    f"{commencement['rest']} Source: {commencement['source']}"
                 )
 
 
 def title(unit):
-    if unit.kind == "articulo" and unit.id.startswith("TP-"):
+    if unit.kind == "article" and unit.id.startswith("TP-"):
         return f"{unit.heading} del Título Preliminar"
-    if unit.kind == "anexo" or unit.kind == "articulo" and unit.section is None:
+    if unit.kind == "annex" or unit.kind == "article" and unit.section is None:
         return unit.heading
-    if unit.kind == "nivel":
+    if unit.kind == "division":
         return ", ".join(f"{LABELS[kind]} {number.upper()}" for kind, number in unit.path)
-    if unit.kind == "seccion":
+    if unit.kind == "section":
         return {"PREAMBULO": "Preámbulo", "DECLARACION": "Declaración"}.get(unit.heading, unit.heading)
     section = unit.section.replace("-", " ")
     label = "Disposiciones" if section.partition(" ")[0].endswith("s") else "Disposición"
@@ -437,16 +437,16 @@ def title(unit):
 def evidence(law, unit, version):
     by_act = [
         change for change in law.changes
-        if change.unit in {unit.id, "bloque"} and change.act.id in version["actos"]
+        if change.unit in {unit.id, "block"} and change.act.id in version["acts"]
     ]
     # An act can change the same unit on two dates: each version cites only its own.
-    changes = [change.line for change in by_act if change.act.start == version["desde"]] or [change.line for change in by_act]
+    changes = [change.line for change in by_act if change.act.start == version["start"]] or [change.line for change in by_act]
     texts = [
         paragraph.line
         for paragraph in unit.paragraphs
-        if paragraph.start == version["desde"] and paragraph.act in version["actos"] and not paragraph.is_title
+        if paragraph.start == version["start"] and paragraph.act in version["acts"] and not paragraph.is_title
     ]
     found = list(dict.fromkeys(changes + texts[:1]))
     if not found:
-        raise ValueError(f"version without evidence: {unit.id} since {version['desde']}")
+        raise ValueError(f"version without evidence: {unit.id} since {version['start']}")
     return found

@@ -1,0 +1,30 @@
+{
+  "bill": "00976/2016-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00976",
+  "steps": [
+    {
+      "date": "2017-02-28",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó el texto por 13 votos a favor, uno en contra y 3 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0097620170228.pdf#page=2",
+      "tally": {
+        "in_favor": 13,
+        "against": 1,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2017-02-28",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La Junta de Portavoces exoneró el proyecto de la segunda votación. La Comisión Permanente no votó la exoneración.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052580D600053FAA/$FILE/PER-2016-10.pdf#page=53"
+    },
+    {
+      "date": "2017-04-07",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30552",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30552-LEY.pdf"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "bill": "12257/2025-PE",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2025-12-04",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32515 - LEY DE ENDEUDAMIENTO DEL SECTOR PÚBLICO PARA EL AÑO FISCAL 2026"
+    },
+    {
+      "date": "2025-11-29",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 101 - LEY DE ENDEUDAMIENTO DEL SECTOR PÚBLICO PARA EL AÑO FISCAL 2026"
+    },
+    {
+      "date": "2025-11-28",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 88 votos a favor, 12 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzU1MzQw/pdf",
+      "tally": {
+        "in_favor": 88,
+        "against": 12,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2025-11-28",
+      "state": "EN DEBATE - PLENO",
+      "detail": "CONTINÚA EL DEBATE PRESUPUESTAL"
+    },
+    {
+      "date": "2025-11-28",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE PRESUPUESTO - LEY DE ENDEUDAMIENTO DEL SECTOR PÚBLICO PARA EL AÑO FISCAL 2026"
+    },
+    {
+      "date": "2025-11-26",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "CONTINUÓ EL DEBATE Y SE PASÓ A UN CUARTO INTERMEDIO"
+    },
+    {
+      "date": "2025-11-25",
+      "state": "EN DEBATE - PLENO",
+      "detail": "SE INICIÓ EL DEBATE"
+    },
+    {
+      "date": "2025-11-25",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 25 DE NOVIEMBRE DE 2025, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE PRESUPUESTO Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-11-20",
+      "state": "CON DICTAMEN",
+      "detail": "Presupuesto y Cuenta General de la República · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY DE ENDEUDAMIENTO DEL SECTOR PÚBLICO PARA EL AÑO FISCAL 2026 (DERIVADO A RELATORÍA 20/11/2025)"
+    },
+    {
+      "date": "2025-09-04",
+      "state": "EN COMISIÓN",
+      "detail": "Presupuesto y Cuenta General de la República · PROYECTO DE LEY DE ENDEUDAMIENTO DEL SECTOR PÚBLICO PARA EL AÑO FISCAL 2026"
+    },
+    {
+      "date": "2025-08-30",
+      "state": "PRESENTADO",
+      "detail": "PROYECTO DE LEY DE ENDEUDAMIENTO DEL SECTOR PÚBLICO PARA EL AÑO FISCAL 2026"
+    }
+  ]
+}

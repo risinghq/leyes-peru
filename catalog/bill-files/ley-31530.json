@@ -1,0 +1,80 @@
+{
+  "bill": "01384/2021-CR",
+  "joined_bills": [
+    "02345/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-07-26",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31530 - LEY QUE DECLARA FERIADO NACIONAL EL 6 DE AGOSTO, DÍA DE LA CONMEMORACIÓN DE LA BATALLA DE JUNÍN"
+    },
+    {
+      "date": "2022-07-25",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31530"
+    },
+    {
+      "date": "2022-07-13",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 209 - LEY QUE DECLARA FERIADO NACIONAL EL 6 DE AGOSTO, DÍA DE LA CONMEMORACIÓN DE LA BATALLA DE JUNÍN"
+    },
+    {
+      "date": "2022-07-07",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 94 votos a favor, 8 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE1MDY=/pdf",
+      "tally": {
+        "in_favor": 94,
+        "against": 8,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2022-07-07",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 94 votos a favor, 9 en contra y 9 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE1MDg=/pdf",
+      "tally": {
+        "in_favor": 94,
+        "against": 9,
+        "abstain": 9
+      }
+    },
+    {
+      "date": "2022-07-07",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRABAJO"
+    },
+    {
+      "date": "2022-07-07",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO 2345 AL DICTAMEN DE LA COMISIÓN DE TRABAJO RECAÍDO EN EL PROYECTO 1384"
+    },
+    {
+      "date": "2022-06-09",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA EXONERACIÓN DEL PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE DEFENSA NACIONAL Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-06-02",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · POR UNANIMIDAD - INHIBICIÓN - INHIBICIÓN (EN RELATORÍA 02/06/22)"
+    },
+    {
+      "date": "2022-05-26",
+      "state": "CON DICTAMEN",
+      "detail": "Trabajo y Seguridad Social · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE DECLARA FERIADO NACIONAL EL 6 DE AGOSTO, DÍA DE LA CONMEMORACIÓN DE LA BATALLA DE JUNÍN"
+    },
+    {
+      "date": "2022-03-04",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · Trabajo y Seguridad Social"
+    },
+    {
+      "date": "2022-03-01",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE DECLARA FERIADO NACIONAL EL 06 DE AGOSTO, DÍA DE LA EVOCACIÓN DE LA BATALLA DE JUNÍN"
+    }
+  ]
+}

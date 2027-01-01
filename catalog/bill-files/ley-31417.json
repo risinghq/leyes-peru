@@ -1,0 +1,65 @@
+{
+  "bill": "00626/2021-CR",
+  "joined_bills": [
+    "00039/2021-CR",
+    "00192/2021-CR",
+    "00207/2021-CR",
+    "00280/2021-CR",
+    "00386/2021-CR",
+    "00481/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-02-15",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31417 - LEY QUE MODIFICA LOS ARTÍCULOS 5, 8, 9 Y 26 DEL DECRETO LEGISLATIVO 1260, DECRETO LEGISLATIVO QUE FORTALECE EL CUERPO GENERAL DE BOMBERO VOLUNTARIOS DEL PERÚ COMO PARTE DE SISTEMA NACIONAL DE SEGURIDAD CIUDADANA Y REGULA LA INTENDENCIA NACIONAL DE BOMBEROS DEL PERÚ"
+    },
+    {
+      "date": "2022-02-14",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31417"
+    },
+    {
+      "date": "2022-01-24",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 72 - LEY QUE MODIFICA LOS ARTÍCULOS 5, 8, 9 Y 26 DEL DECRETO LEGISLATIVO 1260, DECRETO LEGISLATIVO QUE FORTALECE EL CUERPO GENERAL DE BOMBEROS VOLUNTARIOS DEL PERÚ COMO PARTE DE SISTEMA NACIONAL DE SEGURIDAD CIUDADANA Y REGULA LA INTENDENCIA NACIONAL DE BOMBEROS DEL PERÚ"
+    },
+    {
+      "date": "2022-01-13",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE 2DA. VOTACIÓN · 112 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDg0NTg=/pdf",
+      "tally": {
+        "in_favor": 112,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-01-13",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN · 116 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDg0NzQ=/pdf",
+      "tally": {
+        "in_favor": 116,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2021-12-09",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LOS ARTÍCULOS 5, 8, 9 Y 26 DEL DECRETO LEGISLATIVO 1260, DECRETO LEGISLATIVO QUE FORTALECE EL CUERPO GENERAL DE BOMBEROS VOLUNTARIOS DEL PERÚ COMO PARTE DEL SISTEMA NACIONAL DE SEGURIDAD CIUDADANA Y REGULA LA INTENDENCIA NACIONAL DE BOMBEROS DEL PERÚ (EN RELATORÍA 09/12/21)"
+    },
+    {
+      "date": "2021-11-08",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "date": "2021-11-04",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1260, QUE FORTALECE EL CUERPO GENERAL DE BOMBEROS VOLUNTARIOS DEL PERÚ COMO PARTE DE SISTEMA NACIONAL DE SEGURIDAD CIUDADANOS Y REGULA LA INTENDENCIA NACIONAL DE BOMBEROS DEL PERÚ"
+    }
+  ]
+}

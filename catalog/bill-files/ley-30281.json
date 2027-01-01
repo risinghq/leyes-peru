@@ -1,0 +1,24 @@
+{
+  "bill": "03760/2014-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/03760",
+  "steps": [
+    {
+      "date": "2014-11-29",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 47 votos a favor, 34 en contra y 10 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/d99575da99ebfbe305256f2e006d1cf0/0541327a00c740d705257daa004bc6ec/$FILE/AV0376028112014.PDF#page=2",
+      "tally": {
+        "in_favor": 47,
+        "against": 34,
+        "abstain": 10
+      }
+    },
+    {
+      "date": "2014-12-04",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30281",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/d99575da99ebfbe305256f2e006d1cf0/8729a0b3ca3d42a405257db000523f72/$FILE/FE30281.pdf"
+    }
+  ]
+}

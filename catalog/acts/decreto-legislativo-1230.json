@@ -1,0 +1,38 @@
+{
+  "title": "Decreto Legislativo 1230. Modifica las leyes de la Policía Nacional del Perú y de su carrera",
+  "publication": "2015-09-25",
+  "kind": "reform",
+  "law": "pe-ley-carrera-personal-policia-nacional-dleg-1149",
+  "source": "https://busquedas.elperuano.pe/dispositivo/NL/1292138-9",
+  "commencement": {
+    "start": "2016-01-01",
+    "not_before": "2016-01-01",
+    "clause": "El presente decreto legislativo entrará en vigencia en el año 2016, con excepción del numeral 31 del artículo 3 del Decreto Legislativo Nº 1149 (…), que entrarán en vigencia a partir del día siguiente de la publicación del presente decreto legislativo.",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/Ah3bbT_xKlQBRQ4sTwMwEq/*/NL20151007.pdf",
+    "criterion": "La fe de erratas del 7 de octubre de 2015 reescribe la cláusula de vigencia, que antes solo aplazaba dos artículos del Decreto Legislativo 1148.",
+    "separate_starts": [
+      {
+        "units": [
+          "3"
+        ],
+        "paragraph": "31) Tiempo",
+        "start": "2015-09-26",
+        "not_before": "2015-09-26",
+        "clause": "El presente decreto legislativo entrará en vigencia en el año 2016, con excepción del numeral 31 del artículo 3 del Decreto Legislativo Nº 1149 (…), que entrarán en vigencia a partir del día siguiente de la publicación del presente decreto legislativo.",
+        "source": "https://busquedas.elperuano.pe/api/archivo/file/Ah3bbT_xKlQBRQ4sTwMwEq/*/NL20151007.pdf",
+        "criterion": "Es la excepción de la cláusula."
+      },
+      {
+        "units": [
+          "3"
+        ],
+        "repealed": "31) Tiempo",
+        "start": "2015-09-26",
+        "not_before": "2015-09-26",
+        "clause": "El presente decreto legislativo entrará en vigencia en el año 2016, con excepción del numeral 31 del artículo 3 del Decreto Legislativo Nº 1149 (…), que entrarán en vigencia a partir del día siguiente de la publicación del presente decreto legislativo.",
+        "source": "https://busquedas.elperuano.pe/api/archivo/file/Ah3bbT_xKlQBRQ4sTwMwEq/*/NL20151007.pdf",
+        "criterion": "El texto anterior del numeral rige hasta que empieza el nuevo."
+      }
+    ]
+  }
+}

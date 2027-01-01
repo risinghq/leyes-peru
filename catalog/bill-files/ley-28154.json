@@ -1,0 +1,26 @@
+{
+  "bill": "06510/2002-CR",
+  "joined_bills": [
+    "02391/2001-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256DF90016F690/$FILE/PLO-2003-36.pdf#page=36",
+  "steps": [
+    {
+      "date": "2003-12-10",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó por 79 votos a favor, ninguno en contra y ninguna abstención el texto sustitutorio de los Proyectos 2391/2001-CR y 6510/2002-CR, que modifica el artículo 309 del Código Penal. La agenda plenaria también listó el Proyecto 6580; el Diario de Debates identifica para la votación los proyectos 2391 y 6510.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256DF90016F690/$FILE/PLO-2003-36.pdf#page=36",
+      "tally": {
+        "in_favor": 79,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2004-01-07",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28154, que modifica el artículo 309 del Código Penal.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28154.pdf#page=1"
+    }
+  ]
+}

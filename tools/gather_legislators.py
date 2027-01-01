@@ -1,4 +1,4 @@
-"""Propose in catalogo/congresistas.json the members of each term that lacks them, from the sheets read."""
+"""Propose in catalog/legislators.json the members of each term that lacks them, from the sheets read."""
 
 import argparse
 import re
@@ -21,13 +21,13 @@ INITIAL = re.compile(r", \w\.?$")
 
 def readings(folder):
     """The names of each page that has a complete table, by term."""
-    steps = {vote_sheets.document(step["fuente"]): step for _, step in vote_sheets.steps_with_count()}
+    steps = {vote_sheets.document(step["source"]): step for _, step in vote_sheets.steps_with_count()}
     for path in sorted(folder.glob("*.tsv")):
         step = steps.get(path.stem.rsplit("-", 1)[0])
         with path.open(encoding="utf-8", newline="") as stream:
             names = {row.name for row in sheet_reading.read(stream)}
         if step and len(names) >= NAMES_OF_A_COMPLETE_TABLE:
-            yield legislators.list_name(step["fecha"], step.get("camara")), names
+            yield legislators.list_name(step["date"], step.get("chamber")), names
 
 
 def gather(pages):

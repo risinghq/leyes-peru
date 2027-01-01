@@ -1,0 +1,50 @@
+{
+  "bill": "05398/2020-CR",
+  "joined_bills": [
+    "05942/2020-CR",
+    "06283/2020-CR",
+    "06445/2020-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05398",
+  "steps": [
+    {
+      "date": "2021-01-22",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La Comisión Permanente aprobó el texto en primera votación por 22 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVCP0539820210122.pdf#page=2",
+      "tally": {
+        "in_favor": 22,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2021-03-19",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto en segunda votación por 97 votos a favor, ninguno en contra y una abstención.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVSV0539820210319.pdf#page=2",
+      "tally": {
+        "in_favor": 97,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2021-05-20",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó la insistencia por 111 votos a favor, ninguno en contra y una abstención.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVI0539820210520.pdf#page=2",
+      "tally": {
+        "in_favor": 111,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2021-06-02",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31207",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31207-LEY.pdf"
+    }
+  ]
+}

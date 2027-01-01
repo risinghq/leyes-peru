@@ -1,0 +1,41 @@
+{
+  "title": "Decreto Legislativo que norma el Arbitraje",
+  "state": "verified",
+  "inventory_row": "40001",
+  "start": "2008-09-01",
+  "articles": 78,
+  "titles_on_their_line": {
+    "except": []
+  },
+  "captures": [
+    {
+      "id": "H967713",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-arbitraje-dleg-1071",
+    "date": "2024-09-22",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true,
+  "quoted_articles": [
+    "H967713:1501",
+    "H967713:1532"
+  ],
+  "own_starts": [
+    {
+      "start": "2008-06-29",
+      "units": [
+        "finales-segunda"
+      ],
+      "clause": "salvo lo dispuesto en la Segunda Disposición Final, la que entrará en vigencia al día siguiente de la publicación de la presente norma",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01071.pdf"
+    }
+  ]
+}

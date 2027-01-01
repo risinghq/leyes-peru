@@ -1,0 +1,33 @@
+{
+  "title": "Ley del Programa Especial de Incentivos para la Sustitución de los Omnibuses Ensamblados sobre Chasis de Camión del Servicio de Transporte Terrestre Interprovincial de Pasajeros",
+  "state": "verified",
+  "start": "2008-01-04",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-29177"
+    ]
+  },
+  "articles": 8,
+  "quoted_articles": [
+    "H956790:122"
+  ],
+  "captures": [
+    {
+      "id": "H956790",
+      "first_line": "Artículo 1.- Objeto de la Ley",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su"
+    }
+  ],
+  "own_starts": [
+    {
+      "start": "2008-03-03",
+      "units": [
+        "8"
+      ],
+      "clause": "El artículo 279-E, incorporado al Código Penal por esta Ley, entra en vigencia a los sesenta (60) días de la fecha de publicación",
+      "source": "https://busquedas.elperuano.pe/api/archivo/file/5rxGgEfvaY99QkvaXK7ikI/*/NL20080103.pdf",
+      "criterion": "El cómputo excluye el día inicial, como manda el artículo 183 del Código Civil."
+    }
+  ]
+}

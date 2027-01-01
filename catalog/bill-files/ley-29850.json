@@ -1,0 +1,35 @@
+{
+  "bill": "00479/2011-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00479",
+  "steps": [
+    {
+      "date": "2012-03-15",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 84 votos a favor, ninguno en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/946f1384a5aa1e4605257ef10067c1e7/$FILE/AV0047920120315.PDF#page=2",
+      "tally": {
+        "in_favor": 84,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2012-03-15",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 77 votos a favor, ninguno en contra y 5 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/953f05eec332b71405257ef10067f10c/$FILE/ESV0047920120315.PDF#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 0,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2012-04-06",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29850",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//ExpVirPal/Normas_Legales/29850-LEY.pdf"
+    }
+  ]
+}

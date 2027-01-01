@@ -1,0 +1,26 @@
+[
+  {
+    "unit": "3",
+    "begins": "a. El Alcalde electo o su representante, quien la presidirá.",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición mezcla renglones de las dos columnas."
+  },
+  {
+    "unit": "reference",
+    "begins": "4 1 la comision de transferencia verificara la existencia fisica de los bienes recursos y",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «señalados»."
+  },
+  {
+    "unit": "reference",
+    "begins": "ley n 26997 el presidente de la republica por cuanto el congreso de la republica ha dado l",
+    "kind": "not-of-the-law",
+    "detail": "Fórmula de promulgación y título de la ley."
+  },
+  {
+    "unit": "reference",
+    "begins": "comuniquese al seriar presidente de la republica para su promulgacion en lima a los veinte",
+    "kind": "not-of-the-law",
+    "detail": "Fórmula de promulgación y firmas."
+  }
+]

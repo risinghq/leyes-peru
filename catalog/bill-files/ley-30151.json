@@ -1,0 +1,43 @@
+{
+  "bill": "00196/2011-CR",
+  "joined_bills": [
+    "00842/2011-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00196",
+  "steps": [
+    {
+      "date": "2013-06-12",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 69 votos a favor, 1 en contra y 0 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/82c7e0763b344d3905257b8e00612ee7/$FILE/AV0019612062013.pdf#page=2",
+      "tally": {
+        "in_favor": 69,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2013-06-12",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 68 votos a favor, 4 en contra y 0 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/111abad3421d53b105257b8e00615da1/$FILE/ESV0019612062013.pdf#page=2",
+      "tally": {
+        "in_favor": 68,
+        "against": 4,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2013-12-12",
+      "state": "RECONSIDERACIÓN RECHAZADA EN EL PLENO",
+      "detail": "El Pleno rechazó la reconsideración de la votación por 7 votos a favor, 68 en contra y 9 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/784c8c55bd973aad05257c5a00591ff0/$FILE/AV0019612122013.pdf#page=2"
+    },
+    {
+      "date": "2014-01-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30151",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00196"
+    }
+  ]
+}

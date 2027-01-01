@@ -1,0 +1,32 @@
+{
+  "title": "Decreto Legislativo que ordena, sistematiza y optimiza la eficiencia de la actividad empresarial del Estado y fortalece la estructura y gestión del FONAFE",
+  "state": "verified",
+  "start": "2025-03-29",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1693"
+    ]
+  },
+  "articles": 51,
+  "captures": [
+    {
+      "id": "H1386215",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "own_starts": [
+    {
+      "start": "2024-10-03",
+      "units": [
+        "complementarias-finales-primera",
+        "complementarias-finales-segunda",
+        "complementarias-transitorias-segunda"
+      ],
+      "clause": "a los noventa (90) días calendario contados a partir del día siguiente de la publicación de su Reglamento, con excepción de la Segunda Disposición Complementaria Final y la Segunda Disposición Complementaria Transitoria, que entran en vigencia a partir del día siguiente de publicado el presente Decreto Legislativo",
+      "source": "https://busquedas.elperuano.pe/dispositivo/EX/2331246-1",
+      "criterion": "El reglamento, el Decreto Supremo 292-2024-EF, se publicó el 29 de diciembre de 2024. La disposición primera fija la vigencia y rige desde el mismo día que la segunda."
+    }
+  ]
+}

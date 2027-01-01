@@ -1,0 +1,24 @@
+{
+  "bill": "08029/2003-PJ",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256DE100733450",
+  "steps": [
+    {
+      "date": "2003-11-13",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el Proyecto 8029/2003-CR por 93 votos a favor, ninguno en contra y una abstención. La propuesta modifica, entre otras disposiciones, el artículo 80 del Código Penal.",
+      "source": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256DE100733450",
+      "tally": {
+        "in_favor": 93,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2003-12-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28117, Ley de Celeridad y Eficacia Procesal Penal; modifica el artículo 80 del Código Penal.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28117.pdf#page=1"
+    }
+  ]
+}

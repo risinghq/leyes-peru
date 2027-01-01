@@ -1,0 +1,82 @@
+{
+  "bill": "01073/2021-CR",
+  "joined_bills": [
+    "00668/2021-PE",
+    "01321/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-04-07",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31439 - LEY QUE MODIFICA LA LEY 30364, LEY PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES Y LOS INTEGRANTES DEL GRUPO FAMILIAR, CON LA FINALIDAD DE FORTALECER LAS INSTANCIAS DE CONCERTACIÓN, SEAN ESTAS REGIONALES, PROVINCIALES O DISTRITALES"
+    },
+    {
+      "date": "2022-04-06",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31439"
+    },
+    {
+      "date": "2022-03-21",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 105 - LEY QUE MODIFICA LA LEY 30364, LEY PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES Y LOS INTEGRANTES DEL GRUPO FAMILIAR, CON LA FINALIDAD DE FORTALECER LAS INSTANCIAS DE CONCERTACIÓN, SEAN ESTAS REGIONALES, PROVINCIALES O DISTRITALES"
+    },
+    {
+      "date": "2022-03-08",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN PRESENTADA POR LOS CONGRESISTAS ELERA GARCÍA Y ALCARRAZ AGÜERO"
+    },
+    {
+      "date": "2022-03-08",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN RECHAZADA",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ2ODM=/pdf"
+    },
+    {
+      "date": "2022-03-08",
+      "state": "EN DEBATE - PLENO",
+      "detail": "SE ACUMULÓ EL PROYECTO 1321 AL DICTAMEN DE LA COMISIÓN DE MUJER RECAÍDO EN LOS PROYECTOS 668 Y 1073"
+    },
+    {
+      "date": "2022-03-08",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE 2DA. VOTACIÓN · 110 votos a favor, 3 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ2OTA=/pdf",
+      "tally": {
+        "in_favor": 110,
+        "against": 3,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-03-08",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN · 114 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ2ODc=/pdf",
+      "tally": {
+        "in_favor": 114,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-03-07",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE MARZO DE 2022, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE LA MUJER Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-03-02",
+      "state": "CON DICTAMEN",
+      "detail": "Mujer y Familia · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 30364, LEY PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES Y LOS INTEGRANTES DEL GRUPO FAMILIAR, CON LA FINALIDAD DE FORTALECER LAS INSTANCIAS DE CONCERTACIÓN, SEAN ESTAS REGIONALES, PROVINCIALES O DISTRITALES (EN RELATORÍA 02/03/22)"
+    },
+    {
+      "date": "2022-01-04",
+      "state": "EN COMISIÓN",
+      "detail": "Mujer y Familia"
+    },
+    {
+      "date": "2021-12-28",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY N° 30364, LEY PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES Y LOS INTEGRANTES DEL GRUPO FAMILIAR, PARA ESTABLECER LA OBLIGACIÓN A GOBERNADORES REGIONALES Y ALCALDES DE CREAR, INSTALAR, CONVOCAR Y DIRIGIR LAS INSTANCIAS DE CONCERTACIÓN"
+    }
+  ]
+}

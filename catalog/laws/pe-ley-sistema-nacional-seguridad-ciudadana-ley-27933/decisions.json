@@ -1,0 +1,48 @@
+[
+  {
+    "unit": "3-A",
+    "annotation": "Extremo modificado por el Artículo 2 del Decreto Legislativo Nº 1618, publicado el 21 diciembre 2023, cuyo texto es el siguiente:",
+    "action": "replace",
+    "reason": "El decreto reescribe la frase que abre la lista de funciones.",
+    "source": "https://busquedas.elperuano.pe/dispositivo/EX/2247004-1",
+    "paragraphs": [
+      "Son funciones del ente rector las siguientes:"
+    ]
+  },
+  {
+    "unit": "7",
+    "annotation": "Posteriormente, mediante Resolutivo Nº 1 de la Sentencia del Tribunal Constitucional Expediente Nº 00007-2022-PI/TC publicada el 19 diciembre 2024, se declara INCONSTITUCIONAL la Ley N° 31494.",
+    "action": "no-effect",
+    "reason": "El Decreto Legislativo 1618 ya había reescrito el artículo cuando se publicó el fallo.",
+    "source": "https://www.tc.gob.pe/jurisprudencia/2024/00007-2022-AI.pdf"
+  },
+  {
+    "unit": "16",
+    "annotation": "Posteriormente, mediante Resolutivo Nº 1 de la Sentencia del Tribunal Constitucional Expediente Nº 00007-2022-PI/TC publicada el 19 diciembre 2024, se declara INCONSTITUCIONAL la Ley N° 31494.",
+    "action": "no-effect",
+    "reason": "El Decreto Legislativo 1618 ya había reescrito el literal g), el único que venía de la Ley 31494.",
+    "source": "https://www.tc.gob.pe/jurisprudencia/2024/00007-2022-AI.pdf"
+  },
+  {
+    "unit": "14",
+    "annotation": "Posteriormente, mediante Resolutivo Nº 1 de la Sentencia del Tribunal Constitucional Expediente Nº 00007-2022-PI/TC publicada el 19 diciembre 2024, se declara INCONSTITUCIONAL la Ley N° 31494.",
+    "action": "close",
+    "reason": "El fallo anula la Ley 31494, que agregó este literal. El Decreto Legislativo 1618 no lo tocó.",
+    "source": "https://www.tc.gob.pe/jurisprudencia/2024/00007-2022-AI.pdf",
+    "act": "expediente-00007-2022-pi-tc",
+    "paragraphs": [
+      "j) Un representante regional de los comités"
+    ]
+  },
+  {
+    "unit": "15",
+    "annotation": "Posteriormente, mediante Resolutivo Nº 1 de la Sentencia del Tribunal Constitucional Expediente Nº 00007-2022-PI/TC publicada el 19 diciembre 2024, se declara INCONSTITUCIONAL la Ley N° 31494.",
+    "action": "close",
+    "reason": "El fallo anula la Ley 31494, que agregó este literal. El Decreto Legislativo 1618 no lo tocó.",
+    "source": "https://www.tc.gob.pe/jurisprudencia/2024/00007-2022-AI.pdf",
+    "act": "expediente-00007-2022-pi-tc",
+    "paragraphs": [
+      "k) Un representante provincial de los comités"
+    ]
+  }
+]

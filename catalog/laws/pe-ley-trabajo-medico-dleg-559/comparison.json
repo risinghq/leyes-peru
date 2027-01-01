@@ -1,0 +1,65 @@
+[
+  {
+    "unit": "complementarias-primera",
+    "begins": "El Colegio Médico del Perú, para el cumplimie",
+    "kind": "variant",
+    "detail": "La publicación abrevia «Art. 5º» y «Art.»."
+  },
+  {
+    "unit": "2",
+    "begins": "El ejercicio de la profesión de Médico Ciruja",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «en». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00559.pdf"
+    ]
+  },
+  {
+    "unit": "4",
+    "begins": "El acto médico es lo fundamental del trabajo d",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "17",
+    "begins": "El ascenso se produce de un nivel a otro teni",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "17",
+    "begins": "b) Calificación profesional",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "17",
+    "begins": "c) Tiempo de servicios",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "transitorias-primera",
+    "begins": "1er. Nivel hasta 05 años",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "transitorias-primera",
+    "begins": "3er. Nivel de 10 a 15 años",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "reference",
+    "begins": "su complejidad y su especial responsabilidad e",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unit": "reference",
+    "begins": "tel del trabajo del madio eo o me",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

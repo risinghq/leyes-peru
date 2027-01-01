@@ -1,0 +1,48 @@
+{
+  "title": "Decreto Legislativo que regula los servicios de seguridad privada",
+  "state": "verified",
+  "start": "2023-01-14",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1213",
+      "elperuano-ley-31615"
+    ]
+  },
+  "articles": 52,
+  "captures": [
+    {
+      "id": "H1136939",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "quoted_articles": [
+    "H1136939:967",
+    "H1136939:972",
+    "H1136939:980",
+    "H1136939:985"
+  ],
+  "own_starts": [
+    {
+      "start": "2015-09-25",
+      "units": [
+        "1",
+        "2",
+        "3",
+        "23",
+        "35",
+        "36",
+        "39",
+        "complementarias-finales-segunda",
+        "complementarias-finales-tercera",
+        "complementarias-transitorias-primera",
+        "complementarias-modificatorias-primera",
+        "complementarias-modificatorias-segunda"
+      ],
+      "clause": "con excepción de los siguientes artículos: 1, 2, 3, 23, 35, 36 y 39 del presente decreto legislativo, así como la Primera Disposición Complementaria Transitoria; y, la Primera, Segunda Disposición Complementaria Modificatoria; que entran en vigencia a partir del día siguiente de la publicación del presente decreto legislativo",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/1291565-3",
+      "criterion": "El decreto esperaba su reglamento. La Ley 31615, publicada el 15 de noviembre de 2022, lo puso en vigencia a los sesenta días calendario de su publicación. Las disposiciones finales segunda y tercera fijan la vigencia y mandan preparar el reglamento: rigen desde el mismo día que los artículos exceptuados."
+    }
+  ]
+}

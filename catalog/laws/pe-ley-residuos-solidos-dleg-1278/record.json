@@ -1,0 +1,49 @@
+{
+  "title": "Ley de Gestión Integral de Residuos Sólidos",
+  "state": "verified",
+  "start": "2017-12-22",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1278",
+      "elperuano-decreto-legislativo-1389",
+      "elperuano-decreto-legislativo-1451",
+      "elperuano-fe-de-erratas-decreto-legislativo-1451",
+      "elperuano-decreto-legislativo-1501",
+      "elperuano-fe-de-erratas-decreto-legislativo-1501",
+      "elperuano-ley-30552",
+      "elperuano-ley-31896",
+      "elperuano-ley-32212"
+    ]
+  },
+  "articles": 86,
+  "own_starts": [
+    {
+      "start": "2016-12-24",
+      "units": [
+        "complementarias-finales-quinta",
+        "complementarias-finales-sexta",
+        "complementarias-finales-septima",
+        "complementarias-transitorias-cuarta",
+        "complementarias-modificatorias-primera",
+        "complementarias-modificatorias-segunda"
+      ],
+      "clause": "salvo la Quinta, Sexta y Séptima Disposición Complementaria Final, la Cuarta Disposición Complementaria Transitoria, y la Primera y Segunda Disposición Complementaria Modificatoria",
+      "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1170361",
+      "criterion": "La ley exceptúa estas disposiciones sin darles otro día, así que rigen desde el siguiente al de su publicación (Constitución, artículo 109)."
+    }
+  ],
+  "captures": [
+    {
+      "id": "H1170361",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:",
+      "annexes": [
+        {
+          "unit": "anexo",
+          "first_line": "ANEXO"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Ley del Sistema Nacional de Pensiones",
+  "instrument": "Decreto Ley N.° 19990",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=45",
+    "format": "application/pdf",
+    "cover_date": "2021-10-16",
+    "text_cutoff_date": "2021-10-16",
+    "pdf_sha256": "3e39df5b1942e3924bc4fec0af2955d50f776a999160a4db456b72eda29dc800"
+  },
+  "sha256": "43911c84e8b45bfa0fc8cc3a4cb311b65c6c12c4e5f6ce8c320426e1c26c945f",
+  "text_method": "Poppler column crops in page order using tools/extract_compilation.py --paginas 2 15 --sin-pie. Retains amendment notes."
+}

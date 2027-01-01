@@ -1,0 +1,128 @@
+{
+  "bill": "09240/2024-CR",
+  "joined_bills": [
+    "09136/2024-CR",
+    "09656/2024-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-09-30",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32451 - LEY QUE MODIFICA LA LEY 30096, LEY DE DELITOS INFORMÁTICOS, Y EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, RESPECTO A LA ACTIVACIÓN ILEGAL DE LÍNEAS DE SERVICIOS MÓVILES Y A LA POSESIÓN ILEGAL DE SIM CARD"
+    },
+    {
+      "date": "2025-09-09",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 27 - LEY QUE MODIFICA LA LEY 30096, LEY DE DELITOS INFORMÁTICOS, Y EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, RESPECTO A LA ACTIVACIÓN ILEGAL DE LÍNEAS DE SERVICIOS MÓVILES Y A LA POSESIÓN ILEGAL DE SIM CARD (NUEVO TEXTO)"
+    },
+    {
+      "date": "2025-08-20",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 87 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzUzMjE2/pdf",
+      "tally": {
+        "in_favor": 87,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2025-08-20",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO (COMISIÓN DE JUSTICIA) · 96 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIwNjQx/pdf",
+      "tally": {
+        "in_favor": 96,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2025-08-20",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - (20:17 HORAS) LEY QUE MODIFICA LA LEY 30096, LEY DE DELITOS INFORMÁTICOS, Y EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, RESPECTO A LA ACTIVACIÓN ILEGAL DE LÍNEAS DE SERVICIOS MÓVILES Y A LA POSESIÓN ILEGAL DE SIM CARD"
+    },
+    {
+      "date": "2025-08-20",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA LA LEY 30096, LEY DE DELITOS INFORMÁTICOS, Y EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, RESPECTO A LA ACTIVACIÓN ILEGAL DE LÍNEAS DE SERVICIOS MÓVILES Y A LA POSESIÓN ILEGAL DE SIM CARD"
+    },
+    {
+      "date": "2025-08-18",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 18 DE AGOSTO DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-07-07",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · POR UNANIMIDAD - NUEVO TEXTO - LEY QUE MODIFICA LA LEY 30096, LEY DE DELITOS INFORMÁTICOS, Y EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, RESPECTO A LA ACTIVACIÓN ILEGAL DE LÍNEAS DE SERVICIOS MÓVILES Y A LA POSESIÓN ILEGAL DE SIM CARD (EN RELATORÍA 7/7/2025)"
+    },
+    {
+      "date": "2025-06-18",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · POR UNANIMIDAD - NUEVO TEXTO - LEY QUE MODIFICA LA LEY 30096, LEY DE DELITOS INFORMÁTICOS, Y EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, RESPECTO A LA ACTIVACIÓN ILEGAL DE LÍNEAS DE SERVICIOS MÓVILES Y A LA POSESIÓN ILEGAL DE SIM CARD"
+    },
+    {
+      "date": "2025-05-13",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos · Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
+    },
+    {
+      "date": "2025-05-13",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "LEY QUE MODIFICA LA LEY 30096, LEY DE DELITOS INFORMÁTICOS, Y EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, RESPECTO A LA ACTIVACIÓN ILEGAL DE LÍNEAS DE SERVICIOS MÓVILES Y A LA POSESIÓN ILEGAL DE SIM CARD"
+    },
+    {
+      "date": "2025-04-16",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 260 - LEY QUE MODIFICA LA LEY 30096, LEY DE DELITOS INFORMÁTICOS, Y EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, RESPECTO A LA ACTIVACIÓN ILEGAL DE LÍNEAS DE SERVICIOS MÓVILES Y A LA POSESIÓN ILEGAL DE SIM CARD"
+    },
+    {
+      "date": "2025-04-10",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 84 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzA4ODQ0/pdf",
+      "tally": {
+        "in_favor": 84,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2025-04-10",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 87 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjgxNzQ4/pdf",
+      "tally": {
+        "in_favor": 87,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2025-04-10",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE JUSTICIA Y DE DEFENSA DEL CONSUMIDOR - LEY QUE MODIFICA LA LEY 30096, LEY DE DELITOS INFORMÁTICOS, Y EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, RESPECTO A LA ACTIVACIÓN ILEGAL DE LÍNEAS DE SERVICIOS MÓVILES Y A LA POSESIÓN ILEGAL DE SIM CARD"
+    },
+    {
+      "date": "2025-04-07",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE ABRIL DE 2025, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DEFENSA DEL CONSUMIDOR RESPECTO DEL PROYECTO DE LEY 9656, Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-12-26",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 30096, LEY DE DELITOS INFORMÁTICOS, Y EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, RESPECTO A LA ACTIVACIÓN ILEGAL DE LINEAS DE SERVICIOS MOVILES Y A LA POSESIÓN ILEGAL DE SIM CARD (EN RELATORÍA 08/04/2025)"
+    },
+    {
+      "date": "2024-10-17",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2024-10-17",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE SANCIONA LA TENENCIA ILEGAL DE DISPOSITIVOS MÓVILES DE COMUNICACIÓN Y TARJETA SIM"
+    }
+  ]
+}

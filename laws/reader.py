@@ -36,7 +36,7 @@ STRIKES_DOWN = frozenset({UNCONSTITUTIONAL, "declarad"})
 
 UNDELIMITED_RULING = "sentencia que declara inconstitucional un texto que la anotación no delimita"
 
-STATE_OF_ACTION = {"sin-fecha": UNDATED, "por-reglamentar": AWAITING_REGULATION, "sin-efecto": NO_EFFECT}
+STATE_OF_ACTION = {"undated": UNDATED, "awaiting-regulation": AWAITING_REGULATION, "no-effect": NO_EFFECT}
 
 
 @dataclass
@@ -78,7 +78,7 @@ class Reader:
 
         self.decisions = {}
         for decision in decisions:
-            self.decisions.setdefault((decision["unidad"], decision["anotacion"]), []).append(decision)
+            self.decisions.setdefault((decision["unit"], decision["annotation"]), []).append(decision)
 
         self.additions = additions or {}
         self.addition = None
@@ -242,25 +242,25 @@ class Reader:
         return text
 
     def division_lacks_name(self):
-        return self.current is not None and self.current.kind == "nivel" and not self.live()
+        return self.current is not None and self.current.kind == "division" and not self.live()
 
     def article_lacks_text(self):
         """After the title of an article without paragraphs comes its text, even if the publication leaves out the full stop."""
-        return self.current is not None and self.current.kind in ("articulo", "disposicion") and not self.current.paragraphs
+        return self.current is not None and self.current.kind in ("article", "disposition") and not self.current.paragraphs
 
     def read_heading(self, number, text):
         without_marks, _ = g.split_marks(g.without_correction_notice(text))
         if number in self.annexes:
             self.flush_previous()
             self.path, self.section = {}, None
-            self.open(self.annexes[number], "anexo", number, g.split_quotes(without_marks)[0], quoted=g.OPENING_QUOTE.match(text))
+            self.open(self.annexes[number], "annex", number, g.split_quotes(without_marks)[0], quoted=g.OPENING_QUOTE.match(text))
             return True
-        if self.current is not None and self.current.kind == "anexo":
+        if self.current is not None and self.current.kind == "annex":
             return self.replace_annex(number, without_marks) or self.title_annex(without_marks)
         if without_marks in self.sections and self.awaited is None:
             self.flush_previous()
             self.section = None
-            self.open(self.sections[without_marks], "seccion", number, without_marks)
+            self.open(self.sections[without_marks], "section", number, without_marks)
             return True
         if number in self.quoted:
             return False
@@ -303,7 +303,7 @@ class Reader:
             key = f"{self.section}-{g.slug(disposition[1])}"
             if number in self.repeated:
                 key += "-repetido"
-            self.open(key, "disposicion", number, disposition[0].strip(' "“'), title, g.OPENING_QUOTE.match(text))
+            self.open(key, "disposition", number, disposition[0].strip(' "“'), title, g.OPENING_QUOTE.match(text))
             self.add_rest(number, text, disposition.end())
             return True
         if disposition and self.replaces_disposition(disposition[1]):
@@ -342,7 +342,7 @@ class Reader:
         """«CAPÍTULO VII, DISPOSICIONES TRANSITORIAS» can hold articles. Only its first disposition opens the section."""
         if self.previous is not None:
             name = self.previous[1]
-        elif self.current is not None and self.current.kind == "nivel" and self.live():
+        elif self.current is not None and self.current.kind == "division" and self.live():
             name = self.live()[-1].text
         else:
             return
@@ -363,18 +363,18 @@ class Reader:
 
         title = self.take_title()
         self.section = "-".join(g.DISPOSITION_PLURALS.get(kind, kind) for kind in named[2].lower().split())
-        self.open(f"{self.section}-{ordinal}", "disposicion", number, named[1], title, g.OPENING_QUOTE.match(text))
+        self.open(f"{self.section}-{ordinal}", "disposition", number, named[1], title, g.OPENING_QUOTE.match(text))
         self.add_rest(number, text, named.end())
 
     def open_single_disposition(self, number):
         """«DISPOSICIÓN FINAL» names the section and also its only unit, when the unit has no number."""
         key = self.section
         self.section = key.removesuffix("-unica")
-        self.open(key, "disposicion", number, "Única")
+        self.open(key, "disposition", number, "Única")
 
     def open_unnumbered_dispositions(self, number):
         """Under «DISPOSICIONES FINALES», loose paragraphs or ones with Arabic numerals make a single unit."""
-        self.open(self.section, "disposicion", number, "")
+        self.open(self.section, "disposition", number, "")
 
     def replace_block(self, division):
         awaited, self.awaited = self.awaited, None
@@ -398,22 +398,22 @@ class Reader:
 
     def act_for_unit(self, act, unit):
         """The act with the date that its law sets for that unit alone, if it sets one."""
-        commencement = self.acts.get(act.id, {}).get("vigencia", {})
-        for clause in (commencement, *commencement.get("aparte", ())):
-            if unit in clause.get("unidades", ()) and not clause.keys() & {"parrafo", "derogado"}:
-                return replace(act, start=clause["desde"], dated=True)
+        commencement = self.acts.get(act.id, {}).get("commencement", {})
+        for clause in (commencement, *commencement.get("separate_starts", ())):
+            if unit in clause.get("units", ()) and not clause.keys() & {"paragraph", "repealed"}:
+                return replace(act, start=clause["start"], dated=True)
         return act
 
     def date_paragraphs(self):
         """Date the paragraphs that their act brings into force or repeals on another day than the rest of the article."""
         for unit in self.units.values():
             for key in {act for paragraph in unit.paragraphs for act in (paragraph.act, paragraph.end_act)}:
-                for clause in self.acts.get(key, {}).get("vigencia", {}).get("aparte", ()):
-                    if unit.id not in clause.get("unidades", ()):
+                for clause in self.acts.get(key, {}).get("commencement", {}).get("separate_starts", ()):
+                    if unit.id not in clause.get("units", ()):
                         continue
-                    if "parrafo" in clause:
+                    if "paragraph" in clause:
                         defer(unit, key, clause)
-                    if "derogado" in clause:
+                    if "repealed" in clause:
                         date_repeal(unit, key, clause)
 
     def division_kind(self, division):
@@ -437,7 +437,7 @@ class Reader:
             self.path[self.division_kind(division)] += "-repetido"
         self.section = None
         key = "-".join(f"{k}-{v}" for k, v in self.path.items())
-        self.open(key, "nivel", number, f"{division[1]} {division[2]}", quoted=g.OPENING_QUOTE.match(text))
+        self.open(key, "division", number, f"{division[1]} {division[2]}", quoted=g.OPENING_QUOTE.match(text))
         if division[3]:
             self.add(number, division[3] + text[len(g.split_marks(text)[0]):])
 
@@ -469,7 +469,7 @@ class Reader:
             act = self.act_for_unit(restoration[1], key)
         else:
             act = self.renumber_single_article(key) if quoted else None
-        self.open(key, "articulo", number, f"{g.article_word(text)} {article}", title, quoted, act)
+        self.open(key, "article", number, f"{g.article_word(text)} {article}", title, quoted, act)
         if restoration:
             self.restorations_read.add(restoration[0])
         self.add_rest(number, text, body_start)
@@ -491,7 +491,7 @@ class Reader:
             last.is_title = True
 
     def is_unit_title(self, text):
-        return g.is_title(text, maximum=300 if self.current.kind == "articulo" else 220)
+        return g.is_title(text, maximum=300 if self.current.kind == "article" else 220)
 
     def article_key(self, article):
         article = article.translate(g.WITHOUT_ACCENTS)
@@ -589,18 +589,18 @@ class Reader:
             for version in versions(unit):
                 reason = self.inconsistency(unit, version)
                 if reason:
-                    detail = f"{unit.heading}, texto vigente desde {version['desde']}"
+                    detail = f"{unit.heading}, texto vigente desde {version['start']}"
                     self.issues.append(Issue(unit.id, unit.line, reason, detail))
                     break
 
     def inconsistency(self, unit, version):
-        paragraphs = [p for p in paragraphs_on(unit, version["desde"]) if not p.is_title and not g.CREDIT.match(p.text)]
+        paragraphs = [p for p in paragraphs_on(unit, version["start"]) if not p.is_title and not g.CREDIT.match(p.text)]
         if unit.line not in self.tables:
             if self.repeats_paragraph(paragraphs):
                 return "versión con un párrafo repetido"
             if self.repeats_item([p.text for p in paragraphs if not p.inside_item]):
                 return "versión con un numeral repetido"
-        if not paragraphs and any(p.start > version["desde"] for p in unit.paragraphs) and not self.has_recorded_repeal(unit, version):
+        if not paragraphs and any(p.start > version["start"] for p in unit.paragraphs) and not self.has_recorded_repeal(unit, version):
             return "intervalo sin texto vigente"
         return None
 
@@ -648,7 +648,7 @@ class Reader:
 
     def has_recorded_repeal(self, unit, version):
         return any(
-            change.unit == unit.id and change.act.start == version["desde"]
+            change.unit == unit.id and change.act.start == version["start"]
             and (change.verb in {REPLACED_BLOCK, *STRIKES_DOWN} or self.repeals(change) or self.is_restored(change))
             for change in self.changes
         )
@@ -660,7 +660,7 @@ class Reader:
         )
 
     def repeals(self, change):
-        return change.verb == "derogad" and self.acts.get(change.act.id, {}).get("clase") == "derogación"
+        return change.verb == "derogad" and self.acts.get(change.act.id, {}).get("kind") == "repeal"
 
     def discard_undated(self, line):
         if self.current is None:
@@ -687,7 +687,7 @@ class Reader:
             self.open_quotation(None)
 
     def issue(self, line, reason, annotation, state=TO_REVIEW):
-        unit = self.current.id if self.current else "encabezado"
+        unit = self.current.id if self.current else "heading"
         self.issues.append(Issue(unit, line, reason, annotation[:500], state))
 
     def origin(self):
@@ -724,7 +724,7 @@ class Reader:
         inside_item = bool(self.quotations and self.quotations[-1].scope == "quoted-item")
         if self.awaited is not None:
             body = self.start_replacement(body, opens)
-        elif self.current.kind == "disposicion" and g.ITEM_WITH_QUOTATION.match(text):
+        elif self.current.kind == "disposition" and g.ITEM_WITH_QUOTATION.match(text):
             self.open_quotation(None, "quoted-item")
         elif opens:
             self.open_quotes(text, closes)
@@ -784,7 +784,7 @@ class Reader:
             self.open_quotation(awaited.act, "block", has_quotes=opens)
             return body
         self.open_quotation(awaited.act, awaited.scope, has_quotes=opens)
-        division = g.DIVISION.match(body.upper()) if self.current.kind == "nivel" else None
+        division = g.DIVISION.match(body.upper()) if self.current.kind == "division" else None
         return g.compact(body[division.start(3):]) if division else body
 
     def repeats_live_item(self, body):
@@ -825,10 +825,10 @@ class Reader:
             self.change(number, mark, text, act, change)
 
     def with_leading_unit(self, text):
-        in_article = self.current is not None and self.current.kind == "articulo"
+        in_article = self.current is not None and self.current.kind == "article"
         if in_article and g.REPEAL_WITHOUT_UNIT.match(text):
             return f"Artículo {text}"
-        if self.current is not None and self.current.kind == "anexo":
+        if self.current is not None and self.current.kind == "annex":
             return g.WHOLE_ANNEX.sub(r"\1Texto", text)
         text = g.CHANGE_AFTER_COMMENCEMENT.sub(r"\2 \1 ", text)
         return g.LEADING_PARTICIPLE.sub(r"\2 \1 ", text)
@@ -836,9 +836,9 @@ class Reader:
     def open_current_block(self, number, text, act):
         self.close_unit(number)
         self.close_block(g.DIVISION.match(text), number, act)
-        self.current = Unit("bloque", "nivel", number)
+        self.current = Unit("block", "division", number)
         self.open_quotation(act, "block")
-        self.changes.append(Change("bloque", number, REPLACED_BLOCK, act))
+        self.changes.append(Change("block", number, REPLACED_BLOCK, act))
 
     def record_note(self, number, mark, text, act):
         if self.current is not None:
@@ -860,7 +860,7 @@ class Reader:
             self.issue(number, UNDELIMITED_RULING, text)
             return
 
-        if act and self.current and self.current.kind == "nivel" and g.DIVISION_REPEAL.match(text):
+        if act and self.current and self.current.kind == "division" and g.DIVISION_REPEAL.match(text):
             self.announced_repeals[tuple(self.path.items())] = (self.current.id, number, text)
             return
         if act and g.ANNOUNCES_TEXT.search(text):
@@ -885,25 +885,25 @@ class Reader:
         return decision
 
     def decide_mention(self, decision, number, mark, text, act):
-        if decision["accion"] == "sin-efecto":
-            self.issue(number, decision["motivo"], text, NO_EFFECT)
+        if decision["action"] == "no-effect":
+            self.issue(number, decision["reason"], text, NO_EFFECT)
             return
-        if decision["accion"] not in {"cerrar", "suprimir", "sustituir", "interpretar"}:
-            raise ValueError(f"invalid action for a mention: {decision['unidad']}")
+        if decision["action"] not in {"close", "strike", "replace", "interpret"}:
+            raise ValueError(f"invalid action for a mention: {decision['unit']}")
 
-        ruling = self.registered_act(decision["acto"]) if "acto" in decision else act
-        if decision["accion"] == "interpretar":
-            read = self.live_paragraph(decision, decision["parrafo"])
+        ruling = self.registered_act(decision["act"]) if "act" in decision else act
+        if decision["action"] == "interpret":
+            read = self.live_paragraph(decision, decision["paragraph"])
             self.current.interpretations.append(Interpretation(read, ruling.start, text))
             return
 
         self.changes.append(Change(self.current.id, number, UNCONSTITUTIONAL, ruling, text))
-        if decision["accion"] == "suprimir":
+        if decision["action"] == "strike":
             self.strike(decision, ruling)
-        elif decision["accion"] == "sustituir":
+        elif decision["action"] == "replace":
             self.apply_decision(decision, Awaited(ruling, "unit", mark, text, number, True))
         else:
-            self.close_paragraphs(decision, decision["parrafos"], ruling)
+            self.close_paragraphs(decision, decision["paragraphs"], ruling)
 
     def with_own_start(self, act):
         if act is None or self.current is None:
@@ -918,11 +918,11 @@ class Reader:
         return replace(act, start=start)
 
     def registered_act(self, key):
-        return a.registered_act(key, self.acts[key]["publicacion"], self.commencements.get(key))
+        return a.registered_act(key, self.acts[key]["publication"], self.commencements.get(key))
 
     def strike(self, decision, ruling):
-        paragraph = self.live_paragraph(decision, decision["parrafo"])
-        strike_phrases(self.current, paragraph, decision["expresiones"], ruling)
+        paragraph = self.live_paragraph(decision, decision["paragraph"])
+        strike_phrases(self.current, paragraph, decision["phrases"], ruling)
 
     def date_move(self, line, act):
         day = act.start
@@ -939,7 +939,7 @@ class Reader:
     def change(self, number, mark, text, act, change):
         verb = g.verb(change)
         scope = g.scope(change[1])
-        if scope == "title" and self.current.kind == "nivel":
+        if scope == "title" and self.current.kind == "division":
             # A title or chapter has no text beyond its name.
             scope = "unit"
         if scope == "title" and self.current.paragraphs:
@@ -976,7 +976,7 @@ class Reader:
             self.issue(number, "entrada en vigor sin fecha calculable: se cuenta desde el día siguiente a la publicación", text)
 
         # Under the heading, the annotation comes before the articles it closes. «repeal_block» applies it at the end.
-        after_articles = self.current.kind != "nivel"
+        after_articles = self.current.kind != "division"
         if verb == "derogad" and scope == "block" and after_articles and act.dated and act.id in self.acts:
             division = g.DIVISION.match((change[1] + change[2]).upper())
             cited = tuple(self.division_path(division).items()) if division else None
@@ -1026,16 +1026,16 @@ class Reader:
         if not cited or path[: len(cited)] != cited:
             return False
         remaining = self.decisions.get((self.current.id, text))
-        if remaining and remaining[0]["accion"] == "cerrar":
+        if remaining and remaining[0]["action"] == "close":
             return False  # The act repeals only the heading and leaves its articles in force.
 
         decision = self.take_decision(text)
         if decision:
-            if decision["accion"] not in {"sin-efecto", "por-reglamentar"}:
-                raise ValueError(f"invalid action for the repeal of a block: {decision['unidad']}")
+            if decision["action"] not in {"no-effect", "awaiting-regulation"}:
+                raise ValueError(f"invalid action for the repeal of a block: {decision['unit']}")
             self.record_unapplied(decision, line, text)
         elif not act.dated or act.id not in self.acts:
-            self.issue(line, "derogación de un bloque por una norma sin registrar en catalogo/actos", text)
+            self.issue(line, "derogación de un bloque por una norma sin registrar en catalog/acts", text)
         else:
             self.repealed_blocks.append((cited, line, act, "derogad"))
         return True
@@ -1059,7 +1059,7 @@ class Reader:
         path = tuple(self.division_path(division).items()) if division else None
         if " " not in heading and next(reversed(self.path), None) == g.slug(heading):
             path = tuple(self.path.items())
-        if path == self.current.path and self.current.kind == "nivel":
+        if path == self.current.path and self.current.kind == "division":
             if self.quotations and self.quotations[-1].act is None:
                 quotation = self.quotations[-1]
                 quotation.act, quotation.scope = awaited.act, "block"
@@ -1073,29 +1073,29 @@ class Reader:
             self.issue(awaited.line, "incorporación de un bloque sin delimitar", awaited.annotation)
 
     def apply_decision(self, decision, awaited):
-        if decision["accion"] in STATE_OF_ACTION:
+        if decision["action"] in STATE_OF_ACTION:
             self.leave_unapplied(decision, awaited)
             return
-        if decision["accion"] == "suprimir":
+        if decision["action"] == "strike":
             self.strike(decision, awaited.act)
             return
-        if decision["accion"] not in {"cerrar", "sustituir"}:
-            raise ValueError(f"unknown review action: {decision['accion']}")
+        if decision["action"] not in {"close", "replace"}:
+            raise ValueError(f"unknown review action: {decision['action']}")
 
-        if decision["accion"] == "cerrar" and "parrafo" in decision:
-            self.close_or_withdraw([self.live_paragraph(decision, decision["parrafo"])], awaited)
+        if decision["action"] == "close" and "paragraph" in decision:
+            self.close_or_withdraw([self.live_paragraph(decision, decision["paragraph"])], awaited)
             return
-        if "desde" in decision:
+        if "start" in decision:
             last = self.close_range(decision, awaited.act)
         else:
-            last = self.close_paragraphs(decision, decision["parrafos"], awaited.act)
-        if decision["accion"] == "sustituir":
+            last = self.close_paragraphs(decision, decision["paragraphs"], awaited.act)
+        if decision["action"] == "replace":
             self.move_aside(last)
             self.awaited = replace(awaited, replaces=False)
 
     def close_range(self, decision, act):
         """Close from the given paragraph to the annotation and return the last one. It serves tables with equal cells."""
-        first = self.live_paragraph(decision, decision["desde"])
+        first = self.live_paragraph(decision, decision["start"])
         paragraphs = self.current.paragraphs
         affected = [p for p in paragraphs[paragraphs.index(first):] if p.end is None]
         for paragraph in affected:
@@ -1123,19 +1123,19 @@ class Reader:
     def live_paragraph(self, decision, prefix):
         found = [p for p in self.live() if p.text.startswith(prefix)]
         if len(found) != 1:
-            raise ValueError(f"the decision does not point to a single paragraph in force: {decision['unidad']}, {prefix}")
+            raise ValueError(f"the decision does not point to a single paragraph in force: {decision['unit']}, {prefix}")
         return found[0]
 
     def record_unapplied(self, decision, line, annotation):
         """The reason of the decision replaces the issues that the same annotation already left."""
         self.issues[:] = [p for p in self.issues if (p.unit, p.line) != (self.current.id, line)]
-        self.issue(line, decision["motivo"], annotation, STATE_OF_ACTION[decision["accion"]])
+        self.issue(line, decision["reason"], annotation, STATE_OF_ACTION[decision["action"]])
 
     def leave_unapplied(self, decision, awaited):
         self.record_unapplied(decision, awaited.line, awaited.annotation)
         if g.ANNOUNCES_TEXT.search(awaited.annotation):
             self.awaited = replace(awaited, scope="awaiting-commencement")
-        elif decision["accion"] != "sin-efecto" and not awaited.replaces:
+        elif decision["action"] != "no-effect" and not awaited.replaces:
             self.postpone_addition(awaited)
 
     def live(self):

@@ -1,0 +1,14 @@
+{
+  "title": "Ley General del Sistema Concursal",
+  "instrument": "Ley N.° 27809",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=16",
+    "format": "application/pdf",
+    "cover_date": "2020-05-11",
+    "text_cutoff_date": "2020-05-11",
+    "pdf_sha256": "ceadd55202152a84eee707c6cf0871ab2f78408f728bdc01c14eb5bf8d8a387f"
+  },
+  "sha256": "fa4493e13ca073c856408f5985690c167671eda9f0424873a553c5c638c07ee5",
+  "text_method": "Poppler column crops in page order using tools/extract_compilation.py --paginas 2 38 --sin-pie. Retains amendment notes."
+}

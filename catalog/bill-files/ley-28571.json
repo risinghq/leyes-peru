@@ -1,0 +1,24 @@
+{
+  "bill": "06625/2002-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/06625",
+  "steps": [
+    {
+      "date": "2005-06-09",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 55 votos a favor, ninguno en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/429b4594e576e67e05257472005395c9/$FILE/AV06625090605.pdf#page=2",
+      "tally": {
+        "in_favor": 55,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2005-07-06",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28571",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/1c122d48f8ee7e17052574720053b558/$FILE/28571.pdf"
+    }
+  ]
+}

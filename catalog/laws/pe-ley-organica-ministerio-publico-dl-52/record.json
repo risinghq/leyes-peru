@@ -1,0 +1,28 @@
+{
+  "title": "Ley Orgánica del Ministerio Público",
+  "state": "verified",
+  "inventory_row": "72",
+  "start": "1981-04-03",
+  "articles": 107,
+  "titles_with_stop": {
+    "except": [
+      "H722615:1188",
+      "H722615:1499"
+    ]
+  },
+  "captures": [
+    {
+      "id": "H722615",
+      "first_line": "TITULO I",
+      "occurrence": 1,
+      "end_line": "Por tanto:"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-organica-ministerio-publico-dl-52",
+    "date": "2023-03-25",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  }
+}

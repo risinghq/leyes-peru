@@ -1,0 +1,39 @@
+{
+  "title": "Texto del Nuevo Régimen Único Simplificado",
+  "state": "verified",
+  "start": "2004-01-01",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-937",
+      "elperuano-decreto-legislativo-1270",
+      "elperuano-decreto-legislativo-941",
+      "elperuano-decreto-legislativo-967",
+      "elperuano-decreto-supremo-003-2007-ef",
+      "elperuano-decreto-supremo-077-2007-ef",
+      "elperuano-decreto-supremo-097-2004-ef",
+      "elperuano-ley-28205",
+      "elperuano-ley-28319",
+      "elperuano-ley-28659",
+      "elperuano-ley-29173",
+      "elperuano-ley-30056"
+    ]
+  },
+  "articles": 23,
+  "captures": [
+    {
+      "id": "H854203",
+      "first_line": "Artículo 1.- Definiciones",
+      "occurrence": 1,
+      "end_line": "POR TANTO:",
+      "glossary": {
+        "first_line": "Artículo 1.- Definiciones",
+        "end_line": "Artículo 2.- Creación",
+        "indent": 20
+      }
+    }
+  ],
+  "printed_tables": [
+    "H854203:694",
+    "H854203:2102"
+  ]
+}

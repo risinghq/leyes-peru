@@ -1,0 +1,33 @@
+{
+  "bill": "03227/2001-CR",
+  "joined_bills": [
+    "03701/2002-CR",
+    "05629/2002-CR",
+    "07136/2002-CR",
+    "07933/2003-CR",
+    "07952/2003-CR",
+    "11362/2004-CR",
+    "11571/2004-CR",
+    "12575/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/1FA588F7D915F3EF0525747B006FB752?OpenDocument",
+  "steps": [
+    {
+      "date": "2005-03-17",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el texto sustitutorio sobre el delito de prevaricato por 40 votos a favor, 16 en contra y 8 abstenciones. La hoja deja constancia de una abstención adicional de Flores-Aráoz; el debate consultado no registra una cifra para esta aprobación.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/463068745d6611e70525747b006f6698/$FILE/AV03227170305.pdf#page=2",
+      "tally": {
+        "in_favor": 40,
+        "against": 16,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2005-04-12",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28492",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/0a9887c808d5f1580525747b006f95ff/$FILE/28492.pdf"
+    }
+  ]
+}

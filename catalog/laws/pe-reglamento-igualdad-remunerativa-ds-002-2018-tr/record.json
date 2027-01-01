@@ -1,0 +1,26 @@
+{
+  "title": "Reglamento de la Ley 30709, que prohíbe la discriminación remunerativa entre varones y mujeres",
+  "state": "verified",
+  "inventory_row": "120025",
+  "start": "2018-03-09",
+  "articles": 13,
+  "titles_on_their_line": {
+    "except": [
+      "H1202147:269"
+    ]
+  },
+  "captures": [
+    {
+      "id": "H1202147",
+      "first_line": "TÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-igualdad-remunerativa-ds-002-2018-tr",
+    "date": "2018-03-09",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  }
+}

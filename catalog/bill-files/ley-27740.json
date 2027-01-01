@@ -1,0 +1,24 @@
+{
+  "bill": "02057/2001-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/02057",
+  "steps": [
+    {
+      "date": "2002-05-07",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el proyecto por 69 votos a favor, 8 en contra y 11 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/3ffa677f13a66898052575ae0052ed1b/$FILE/AV02057070502.pdf#page=2",
+      "tally": {
+        "in_favor": 69,
+        "against": 8,
+        "abstain": 11
+      }
+    },
+    {
+      "date": "2002-05-29",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27740",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/276d38450c8d8c8d052574ab0071c490/$FILE/L27740.pdf"
+    }
+  ]
+}

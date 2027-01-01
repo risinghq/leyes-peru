@@ -1,0 +1,65 @@
+{
+  "bill": "00176/2006-CR",
+  "joined_bills": [
+    "00229/2006-PE",
+    "00268/2006-CR",
+    "00287/2006-CR",
+    "00304/2006-PE",
+    "00469/2006-CR",
+    "00549/2006-CR",
+    "01169/2006-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00176",
+  "steps": [
+    {
+      "date": "2007-04-03",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 64 votos a favor, 18 en contra y 3 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/9eab5f033982498e052572d1007d6bf8/$FILE/AV00176030407.pdf#page=2",
+      "tally": {
+        "in_favor": 64,
+        "against": 18,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2007-04-03",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 61 votos a favor, 20 en contra y 5 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/e8827259ebb01f90052572d1007c0bdd/$FILE/AVSV00176030407.pdf#page=2",
+      "tally": {
+        "in_favor": 61,
+        "against": 20,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2008-09-25",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 83 votos a favor, uno en contra y 3 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/55e4cc5a8e5a99cc052574d500515829/$FILE/AV00176250908.pdf#page=2",
+      "tally": {
+        "in_favor": 83,
+        "against": 1,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2008-09-25",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 63 votos a favor, 6 en contra y 19 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/1814915800b5571f052574d500517332/$FILE/AVSV00176250908.pdf#page=2",
+      "tally": {
+        "in_favor": 63,
+        "against": 6,
+        "abstain": 19
+      }
+    },
+    {
+      "date": "2008-11-07",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29277",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29277-LEY.pdf"
+    }
+  ]
+}

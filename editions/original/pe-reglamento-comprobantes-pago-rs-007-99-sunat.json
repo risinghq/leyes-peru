@@ -1,0 +1,14 @@
+{
+  "title": "Reglamento de Comprobantes de Pago",
+  "instrument": "Resolución de Superintendencia N.° 007-99/SUNAT",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100008",
+    "format": "application/pdf",
+    "cover_date": "2026-05-31",
+    "text_cutoff_date": "2026-05-31",
+    "pdf_sha256": "7314968a71741fe1db9432ad687267bfbca4baac26b5750d600ac14d2983d06a"
+  },
+  "sha256": "5b16d9376ea8b7684c62214cd132ff3d96e6e1f123f020c050974ab962fb6d86",
+  "text_method": "Poppler column crops in page order using tools/extract_compilation.py --paginas 4 46. Retains amendment notes."
+}

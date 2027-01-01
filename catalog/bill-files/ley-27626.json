@@ -1,0 +1,46 @@
+{
+  "bill": "00017/2001-CR",
+  "joined_bills": [
+    "00355/2001-CR",
+    "00448/2001-CR",
+    "00500/2001-CR",
+    "00601/2001-CR",
+    "00636/2001-CR",
+    "00665/2001-CR",
+    "00769/2001-CR",
+    "00801/2001-CR",
+    "01462/2001-CR",
+    "02186/2001-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00017",
+  "steps": [
+    {
+      "date": "2001-12-13",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto, salvo el artículo 6, por 74 votos a favor, 10 en contra y 15 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/6f1c64bc7d93b80c052575be0076df3d/$FILE/AV00017131201.pdf#page=2",
+      "tally": {
+        "in_favor": 74,
+        "against": 10,
+        "abstain": 15
+      }
+    },
+    {
+      "date": "2001-12-13",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el artículo 6, votado aparte, por 90 votos a favor, 8 en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/97db64cb1b60c43e052575be0077015f/$FILE/AV00017131201-.pdf#page=2",
+      "tally": {
+        "in_favor": 90,
+        "against": 8,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2002-01-09",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27626",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/bb6238b552e7a135052574ab005e54e7/$FILE/L%2027626.pdf"
+    }
+  ]
+}

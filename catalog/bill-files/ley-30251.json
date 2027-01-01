@@ -1,0 +1,39 @@
+{
+  "bill": "03716/2014-PE",
+  "joined_bills": [
+    "01750/2012-CR",
+    "01839/2012-CR",
+    "02982/2013-CR"
+  ],
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/indicadores/produccionlegislativa-2014-2015.pdf#page=9",
+  "steps": [
+    {
+      "date": "2014-09-25",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 80 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/201440224a671e9e05257d71005d30b4/$FILE/AV0175025092014.pdf#page=2",
+      "tally": {
+        "in_favor": 80,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2014-09-25",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 80 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/12362ef4219e765405257d71005d5ab2/$FILE/ESV0175025092014.pdf#page=2",
+      "tally": {
+        "in_favor": 80,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2014-10-21",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30251",
+      "source": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/30251-FTE.pdf#page=1"
+    }
+  ]
+}

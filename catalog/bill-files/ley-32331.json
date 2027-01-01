@@ -1,0 +1,60 @@
+{
+  "bill": "08457/2023-CR",
+  "joined_bills": [
+    "06505/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-05-12",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32331 - LEY QUE FORTALECE EL DERECHO A LA INDEMNIDAD SEXUAL DE LOS NIÑOS Y LOS ADOLESCENTES"
+    },
+    {
+      "date": "2025-04-16",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 257 - LEY QUE FORTALECE EL DERECHO A LA INDEMNIDAD SEXUAL DE LOS NIÑOS Y LOS ADOLESCENTES"
+    },
+    {
+      "date": "2025-04-02",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 89 votos a favor, 4 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzA5MjIw/pdf",
+      "tally": {
+        "in_favor": 89,
+        "against": 4,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2025-04-02",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 92 votos a favor, 5 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzA5MjI0/pdf",
+      "tally": {
+        "in_favor": 92,
+        "against": 5,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2025-04-01",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 1 DE ABRIL DE 2025, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE JUSTICIA RESPECTO DEL PROYECTO DE LEY 8457, Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-02-21",
+      "state": "CON DICTAMEN",
+      "detail": "Mujer y Familia · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE FORTALECE EL DERECHO A LA INDEMNIDAD SEXUAL DE LOS NIÑOS Y LOS ADOLESCENTES (EN RELATORÍA 01/04/2025)"
+    },
+    {
+      "date": "2024-07-25",
+      "state": "EN COMISIÓN",
+      "detail": "Mujer y Familia · Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2024-07-22",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE FORTALECE LOS DERECHOS A LA LIBERTAD E INDEMNIDAD SEXUAL DE LOS NIÑOS Y ADOLESCENTES"
+    }
+  ]
+}

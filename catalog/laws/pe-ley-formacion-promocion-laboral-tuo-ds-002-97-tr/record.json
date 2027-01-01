@@ -1,0 +1,22 @@
+{
+  "title": "Texto Único Ordenado del Decreto Legislativo N.° 728, Ley de Formación y Promoción Laboral",
+  "state": "verified",
+  "inventory_row": "35",
+  "start": "1997-03-28",
+  "articles": 62,
+  "captures": [
+    {
+      "id": "H774214",
+      "first_line": "TITULO PRELIMINAR",
+      "occurrence": 2
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-formacion-promocion-laboral-tuo-ds-002-97-tr",
+    "date": "2010-07-15",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$(?=\\s*^CAPÍTULO I$\\s*^Principios Fundamentales$\\s*^Artículo 1))"
+    ]
+  },
+  "is_edition": true
+}

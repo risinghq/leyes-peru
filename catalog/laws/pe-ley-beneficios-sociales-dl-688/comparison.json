@@ -1,0 +1,20 @@
+[
+  {
+    "unit": "7",
+    "begins": "En los casos de suspensión de la relación laboral",
+    "kind": "extraction",
+    "detail": "La edición corta la línea en «Artículo 45» y el resto del párrafo se lee como otro artículo. El texto coincide."
+  },
+  {
+    "unit": "reference",
+    "begins": "en caso que el empleador no cumpliera esta obligacion",
+    "kind": "extraction",
+    "detail": "La edición corta la línea en «Artículo 12». El texto coincide."
+  },
+  {
+    "unit": "reference",
+    "begins": "el juzgado de paz letrado ordenara bajo responsabilidad",
+    "kind": "extraction",
+    "detail": "La edición corta la línea en «Artículo 3». El texto coincide."
+  }
+]

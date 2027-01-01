@@ -1,0 +1,23 @@
+{
+  "title": "Ley del Teletrabajo",
+  "state": "verified",
+  "inventory_row": "90007",
+  "start": "2022-09-12",
+  "articles": 28,
+  "captures": [
+    {
+      "id": "H1324583",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-teletrabajo-ley-31572",
+    "date": "2024-07-23",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+      "^POR TANTO[\\s\\S]*\\Z"
+    ]
+  }
+}

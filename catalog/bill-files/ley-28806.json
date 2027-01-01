@@ -1,0 +1,41 @@
+{
+  "bill": "10692/2003-CR",
+  "joined_bills": [
+    "12565/2004-CR",
+    "12723/2004-CR",
+    "13538/2005-CR",
+    "14135/2005-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/10692",
+  "steps": [
+    {
+      "date": "2006-02-09",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó el texto por unanimidad, a mano alzada. Ni el decreto de votación ni la transcripción dan el total.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/dcdc30ba1d2daa0b05257487005792e2/$FILE/DV10692.pdf#page=1"
+    },
+    {
+      "date": "2006-07-05",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó la insistencia por 61 votos a favor, 4 en contra y 7 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/7b99e95cae296644052574450001b2e0/$FILE/AV10692050706.pdf#page=2",
+      "tally": {
+        "in_favor": 61,
+        "against": 4,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2006-07-13",
+      "state": "RECONSIDERACIÓN RECHAZADA EN EL PLENO",
+      "detail": "El Pleno rechazó la reconsideración que pidió el congresista Rodrich. La primera votación dio 40 votos a favor, 24 en contra y 14 abstenciones; el Pleno la repitió porque varios congresistas no habían votado en el tablero, y la segunda dio 17 votos a favor, 46 en contra y 18 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/ef50bfb9471b45080525744500023730/$FILE/AVR10692130706.pdf#page=1"
+    },
+    {
+      "date": "2006-07-22",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28806",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/b9b2b08ad4bd945a05257a3a005248f3/$FILE/28806.pdf"
+    }
+  ]
+}

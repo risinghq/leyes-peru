@@ -1,0 +1,26 @@
+[
+  {
+    "unit": "56",
+    "begins": "En el curso del procedimiento",
+    "kind": "reference-erratum",
+    "detail": "La edición conserva «Ministerio de Trabajo y Promoción del Empleo, a través de una oficina especializada», que el literal a) del artículo 5 del Decreto Legislativo 1451 cambió por «Autoridad Administrativa de Trabajo».",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01451.pdf"
+    ]
+  },
+  {
+    "unit": "56",
+    "begins": "La Autoridad Administrativa de Trabajo podrá",
+    "kind": "extraction",
+    "detail": "La edición une este párrafo con el anterior y le añade una comilla."
+  },
+  {
+    "unit": "reference",
+    "begins": "el ministerio de trabajo y promocion del empleo a traves",
+    "kind": "reference-erratum",
+    "detail": "Palabras del primer párrafo del artículo 56 que la edición conserva y el Decreto Legislativo 1451 cambió.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01451.pdf"
+    ]
+  }
+]

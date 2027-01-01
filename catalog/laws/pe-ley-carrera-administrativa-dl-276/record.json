@@ -1,0 +1,23 @@
+{
+  "title": "Ley de Bases de la Carrera Administrativa y de Remuneraciones del Sector Público",
+  "state": "verified",
+  "inventory_row": "120047",
+  "start": "1984-03-25",
+  "articles": 56,
+  "captures": [
+    {
+      "id": "H730389",
+      "first_line": "TITULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "POR TANTO"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-carrera-administrativa-dl-276",
+    "date": "2025-01-01",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  }
+}

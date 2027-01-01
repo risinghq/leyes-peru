@@ -1,0 +1,112 @@
+{
+  "bill": "00993/2021-CR",
+  "joined_bills": [
+    "00196/2021-CR",
+    "00463/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-11-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31622 - LEY QUE MODIFICA LOS ARTÍCULOS 308-B, 308-D Y 309 DEL CÓDIGO PENAL, CON LA FINALIDAD DE FORTALECER LA PERSECUCIÓN PENAL DE LOS DELITOS CONTRA LOS RECURSOS NATURALES"
+    },
+    {
+      "date": "2022-11-15",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31622"
+    },
+    {
+      "date": "2022-11-15",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LOS ARTÍCULOS 308-B, 308-D Y 309 DEL CÓDIGO PENAL, CON LA FINALIDAD DE FORTALECER LA PERSECUCIÓN PENAL DE LOS DELITOS CONTRA LOS RECURSOS NATURALES (ALLANAMIENTO)"
+    },
+    {
+      "date": "2022-11-03",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ALLANAMIENTO A LAS OBSERVACIONES FORMULADAS POR EL PRESIDENTE DE LA REPÚBLICA A LA AUTÓGRAFA · 93 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Njc1NDk=/pdf",
+      "tally": {
+        "in_favor": 93,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2022-11-02",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 2 DE NOVIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-10-11",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - ALLANAMIENTO - ALLANAMIENTO (EN RELATORÍA 11/10/2022)"
+    },
+    {
+      "date": "2022-09-27",
+      "state": "CON DICTAMEN",
+      "detail": "Agraria · POR UNANIMIDAD - ALLANAMIENTO - ALLANAMIENTO"
+    },
+    {
+      "date": "2022-07-22",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos · Agraria"
+    },
+    {
+      "date": "2022-07-22",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR EL SEÑOR PRESIDENTE DE LA REPÚBLICA"
+    },
+    {
+      "date": "2022-07-01",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 201 - LEY QUE MODIFICA LOS ARTÍCULOS 308-B, 308-D Y 309 DEL CÓDIGO PENAL, CON LA FINALIDAD DE FORTALECER LA PERSECUCIÓN PENAL DE LOS DELITOS CONTRA LOS RECURSOS NATURALES"
+    },
+    {
+      "date": "2022-06-16",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 111 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE3Nzc=/pdf",
+      "tally": {
+        "in_favor": 111,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-06-16",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 111 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE3NzQ=/pdf",
+      "tally": {
+        "in_favor": 111,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-06-15",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-05-19",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LOS ARTÍCULOS 308-B, 308-D Y 309 DEL CÓDIGO PENAL, CON LA FINALIDAD DE FORTALECER LA PERSECUCIÓN PENAL DE LOS DELITOS CONTRA LOS RECURSOS NATURALES (EN RELATORÍA 19/05/22)"
+    },
+    {
+      "date": "2022-04-07",
+      "state": "CON DICTAMEN",
+      "detail": "Agraria · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LOS ARTÍCULOS 308 Y 309 DEL DECRETO LEGISLATIVO 635, CÓDIGO PENAL REFERIDOS AL TRÁFICO ILEGAL DE FLORA Y FAUNA Y LOS INCORPORA EN EL NUMERAL 15 DEL ARTÍCULO 3 DE LA LEY 30077, LEY CONTRA EL CRIMEN ORGANIZADO"
+    },
+    {
+      "date": "2021-12-17",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos · Agraria"
+    },
+    {
+      "date": "2021-12-14",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL TRATAMIENTO PENAL DE LOS DELITOS SOBRE TRÁFICO ILEGAL DE FLORA Y FAUNA SILVESTRE"
+    }
+  ]
+}

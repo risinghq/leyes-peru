@@ -1,0 +1,45 @@
+{
+  "date": "2023-06-15",
+  "body": "Pleno del Congreso",
+  "session": "SLO-2022-13A",
+  "stage": "first-vote",
+  "text": "Ley de reforma constitucional que promueve el uso de las tecnologías de la información y la comunicación, y reconoce el derecho de acceso a internet libre en todo el país",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/slo-2022-13a(t).pdf#page=185",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 102,
+      "against": 0,
+      "abstain": 2,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/slo-2022-13a(t).pdf#page=185"
+    },
+    {
+      "scope": "Totales impresos en el reporte digital",
+      "in_favor": 102,
+      "against": 0,
+      "abstain": 2,
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM3Mzg3/pdf#page=2"
+    }
+  ],
+  "roll_call": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM3Mzg3/pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 102,
+      "against": 0,
+      "abstain": 2
+    }
+  },
+  "statements": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM3Mzg3/pdf#page=2",
+    "locator": "Al pie del reporte digital",
+    "in_favor": [
+      "Cutipa Ccama",
+      "Moyano Delgado",
+      "Ugarte Mamani",
+      "Gutiérrez Ticona"
+    ]
+  }
+}

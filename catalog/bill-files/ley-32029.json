@@ -1,0 +1,80 @@
+{
+  "bill": "04900/2022-CR",
+  "joined_bills": [
+    "04394/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-05-17",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32029 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, A FIN DE CONSIDERAR LA DUPLICACIÓN DEL PLAZO DE PRESCRIPCIÓN DE LA ACCIÓN PENAL EN EL DELITO DE OMISIÓN DE ASISTENCIA FAMILIAR"
+    },
+    {
+      "date": "2024-05-16",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32029"
+    },
+    {
+      "date": "2024-05-07",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 181 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, A FIN DE CONSIDERAR LA DUPLICACIÓN DEL PLAZO DE PRESCRIPCIÓN DE LA ACCIÓN PENAL EN EL DELITO DE OMISIÓN DE ASISTENCIA FAMILIAR"
+    },
+    {
+      "date": "2024-05-02",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 80 votos a favor, 0 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTgyODIz/pdf",
+      "tally": {
+        "in_favor": 80,
+        "against": 0,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2024-05-02",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 76 votos a favor, 1 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTgyODIw/pdf",
+      "tally": {
+        "in_favor": 76,
+        "against": 1,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2024-05-02",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, A FIN DE CONSIDERAR LA DUPLICACIÓN DEL PLAZO DE · PRESCRIPCIÓN DE LA ACCIÓN PENAL EN EL DELITO DE OMISIÓN DE ASISTENCIA FAMILIAR"
+    },
+    {
+      "date": "2024-04-30",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 30 DE ABRIL DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA."
+    },
+    {
+      "date": "2024-02-27",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 27 DE FEBRERO DE 2024, ACORDÓ QUE LOS DICTÁMENES PASEN AL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-12-06",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, A FIN DE CONSIDERAR EN LA DUPLICACIÓN DEL PLAZO DE PRESCRIPCIÓN DE LA ACCIÓN PENAL EL DELITO DE OMISIÓN DE ASISTENCIA FAMILIAR (EN RELATORÍA 06/12/2023)"
+    },
+    {
+      "date": "2023-11-13",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 635 —CODIGO PENAL, POR EL QUE SE AMPLÍA EL PLAZO DE PRESCRIPCIÓN DEL DELITO DE OMISIÓN DE PRESTACIÓN DE ALIMENTOS"
+    },
+    {
+      "date": "2023-05-09",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento · Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2023-05-04",
+      "state": "PRESENTADO",
+      "detail": "\"LEY QUE DECLARA LA IMPRESCRIPTIBILIDAD DEL DELITO DE OMISIÓN DE ASISTENCIA FAMILIAR\""
+    }
+  ]
+}

@@ -207,7 +207,7 @@ class AwaitingTest(LawTest):
     def test_a_conditional_amendment_keeps_the_text_in_force(self):
         for article in ("296-A", "299"):
             with self.subTest(article=article):
-                self.assertIn("por reglamentar", self.notices(CRIMINAL, article))
+                self.assertIn("awaiting-regulation", self.notices(CRIMINAL, article))
                 self.assertNotIn("ley-32195", self.history(CRIMINAL, article))
 
         self.assertIn(f"{CRIMINAL} · 296-A, 299", ask("bill-file", "ley-32195").stdout)

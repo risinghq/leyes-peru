@@ -1,0 +1,26 @@
+{
+  "bill": "04622/2002-PE",
+  "joined_bills": [
+    "09465/2003-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/67EF13E95866E2200525744300577163?OpenDocument",
+  "steps": [
+    {
+      "date": "2006-05-18",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto sustitutorio por 71 votos a favor, uno en contra y ninguna abstención; la hoja deja constancia manuscrita del voto oral a favor de Mufarech.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/d90d6d6ba183caa505257443005c4fad/$FILE/AV04622180506.pdf#page=2",
+      "tally": {
+        "in_favor": 71,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2006-06-06",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28755",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/c7563570761616d805257a39006efa1f/$FILE/28755.pdf"
+    }
+  ]
+}

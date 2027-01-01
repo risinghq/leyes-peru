@@ -1,0 +1,31 @@
+{
+  "title": "Decreto Legislativo que aprueba medidas en frontera para proteger los derechos de autor y las marcas",
+  "state": "verified",
+  "start": "2009-02-01",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1092",
+      "elperuano-ley-29316"
+    ]
+  },
+  "articles": 10,
+  "own_starts": [
+    {
+      "start": "2010-02-01",
+      "units": [
+        "9",
+        "10"
+      ],
+      "clause": "con excepción del Título III del presente Decreto Legislativo que entrará en vigencia un año después de la entrada en vigor del mencionado Acuerdo",
+      "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H967814"
+    }
+  ],
+  "captures": [
+    {
+      "id": "H967814",
+      "first_line": "TITULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ]
+}

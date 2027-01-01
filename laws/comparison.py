@@ -9,24 +9,24 @@ from laws.columns import as_rows
 from laws.corpus import ROOT, records, require_https
 from laws.printing import RunningText, uncovered_stretches
 
-COMPILATIONS = "ediciones/fundacionales"
+COMPILATIONS = "editions/original"
 IDENTIFIER = re.compile(r"[a-z0-9-]+")
-FIELDS = ("unidad", "clase", "detalle", "parrafo")
-UNDECIDED = "por decidir"
-ONLY_IN_REFERENCE = "referencia"
-FOREIGN = "ajeno a la ley"
+FIELDS = ("unit", "kind", "detail", "paragraph")
+UNDECIDED = "undecided"
+ONLY_IN_REFERENCE = "reference"
+FOREIGN = "not-of-the-law"
 # The classes of difference. The value says whether the decision requires a source.
 # A misprint of the capture that the publication disproves is not decided here:
-# once `correcciones.json` corrects it, the difference disappears.
+# once `corrections.json` corrects it, the difference disappears.
 CLASSES = {
     FOREIGN: False,
-    "errata de la publicación": True,
-    "errata de la referencia": False,
-    "errata sin publicación": False,
-    "extracción": False,
-    "variante": False,
-    "otra versión": True,
-    "fondo": True,
+    "publication-erratum": True,
+    "reference-erratum": False,
+    "unpublished-erratum": False,
+    "extraction": False,
+    "variant": False,
+    "other-version": True,
+    "substance": True,
 }
 
 
@@ -52,7 +52,7 @@ def without_running_heads(printed, patterns):
 
 
 def has_reference(key):
-    return "contraste" in compilation.instrument(key)
+    return "comparison" in compilation.instrument(key)
 
 
 def printings(key):
@@ -60,21 +60,21 @@ def printings(key):
 
     They are a single edition, or the publication of the law and those of the acts that gave it text.
     """
-    reference = compilation.instrument(key)["contraste"]
-    if "compilacion" in reference:
-        tables = [sources.text(reference["cuadros"])] if "cuadros" in reference else []
-        texts = ["\n\n".join([compiled_text(reference["compilacion"]), *tables])]
+    reference = compilation.instrument(key)["comparison"]
+    if "compilation" in reference:
+        tables = [sources.text(reference["printed_tables"])] if "printed_tables" in reference else []
+        texts = ["\n\n".join([compiled_text(reference["compilation"]), *tables])]
     else:
-        texts = map(sources.text, reference.get("publicaciones") or [reference["fuente"]])
-    texts = [without_running_heads(text, reference.get("cabeceras", ())) for text in texts]
-    if "columna" in reference:
-        texts = [as_rows(text, reference["columna"]) for text in texts]
+        texts = map(sources.text, reference.get("publications") or [reference["source"]])
+    texts = [without_running_heads(text, reference.get("running_heads", ())) for text in texts]
+    if "column" in reference:
+        texts = [as_rows(text, reference["column"]) for text in texts]
     return texts
 
 
 def acts_without_publication(key):
     """The acts whose publication was sought and not found, with what was sought. Their text is SPIJ's and is not compared."""
-    return compilation.instrument(key).get("contraste", {}).get("sin_publicacion", {})
+    return compilation.instrument(key).get("comparison", {}).get("without_publication", {})
 
 
 def paragraphs_without_publication(key, unit):
@@ -84,16 +84,16 @@ def paragraphs_without_publication(key, unit):
 
 def compared_versions(key, unit):
     """The version on the day of the edition. Publications do not have one day: they answer for every version."""
-    reference = compilation.instrument(key)["contraste"]
+    reference = compilation.instrument(key)["comparison"]
     versions = units.versions(unit)
-    if "publicaciones" in reference:
+    if "publications" in reference:
         return versions + units.never_in_force(unit)
-    version = compilation.version_on(versions, reference["fecha"])
+    version = compilation.version_on(versions, reference["date"])
     return [version] if version else []
 
 
 def compared_paragraphs(key, unit):
-    versions = [version["texto"].split("\n\n") for version in compared_versions(key, unit) if version["texto"]]
+    versions = [version["text"].split("\n\n") for version in compared_versions(key, unit) if version["text"]]
     if len(versions) == 1:
         paragraphs = versions[0]
     else:
@@ -124,9 +124,9 @@ def compared_pieces(key):
     """
     for unit in compilation.reading(key).units:
         for version in compared_versions(key, unit):
-            title, paragraphs = version["sumilla"] or "", version["texto"].split("\n\n")
+            title, paragraphs = version["heading"] or "", version["text"].split("\n\n")
             yield from (title, *paragraphs, f"{title} {paragraphs[0]}")
-            if unit.kind == "anexo":
+            if unit.kind == "annex":
                 yield f"{unit.heading} {title}"
 
 
@@ -147,23 +147,23 @@ def differences(key):
 
 
 def check_decision(key, decision):
-    place = f"{key}, {decision['unidad']}"
-    if decision["clase"] not in CLASSES:
-        raise ValueError(f"unknown class of difference in {place}: {decision['clase']}")
-    if not decision["detalle"].strip():
+    place = f"{key}, {decision['unit']}"
+    if decision["kind"] not in CLASSES:
+        raise ValueError(f"unknown class of difference in {place}: {decision['kind']}")
+    if not decision["detail"].strip():
         raise ValueError(f"decision without detail in {place}")
-    if CLASSES[decision["clase"]] and not decision.get("fuentes"):
+    if CLASSES[decision["kind"]] and not decision.get("sources"):
         raise ValueError(f"decision without a source in {place}")
-    for source in decision.get("fuentes", ()):
+    for source in decision.get("sources", ()):
         require_https(source)
 
 
 def decided_by_rule(key, different):
     """The decision of each promulgation formula, by its place among the differences."""
-    decision = {"clase": FOREIGN, "detalle": formulas.DETAIL}
+    decision = {"kind": FOREIGN, "detail": formulas.DETAIL}
     instrument = compilation.instrument(key)
-    title = " ".join(wording.words(instrument["titulo"]))
-    is_published = "publicaciones" in instrument["contraste"]
+    title = " ".join(wording.words(instrument["title"]))
+    is_published = "publications" in instrument["comparison"]
     preamble = formulas.preamble_of(" ".join(wording.words(printings(key)[0]))) if is_published else ""
     return {
         place: decision
@@ -176,7 +176,7 @@ def decide(key, different, decisions):
     """The decision of each difference.
 
     A decision on a paragraph matches a single difference, or those of a
-    paragraph that the article repeats with the same text. If `empieza` is a
+    paragraph that the article repeats with the same text. If `begins` is a
     whole paragraph, it wins over those that only begin the same. One on the
     reference can cover several, because the edition repeats its own notes.
     Deciding by hand what the rule already decides is an error:
@@ -188,23 +188,23 @@ def decide(key, different, decisions):
         places = [
             place
             for place, (unit, paragraph) in enumerate(different)
-            if unit == decision["unidad"] and paragraph.startswith(decision["empieza"])
+            if unit == decision["unit"] and paragraph.startswith(decision["begins"])
         ]
-        if decision["unidad"] != ONLY_IN_REFERENCE:
-            exact = [place for place in places if different[place][1] == decision["empieza"]]
+        if decision["unit"] != ONLY_IN_REFERENCE:
+            exact = [place for place in places if different[place][1] == decision["begins"]]
             places = exact or places
         texts = {different[place][1] for place in places}
-        is_ambiguous = len(texts) > 1 and decision["unidad"] != ONLY_IN_REFERENCE
+        is_ambiguous = len(texts) > 1 and decision["unit"] != ONLY_IN_REFERENCE
         if not places or is_ambiguous or found.keys() & set(places):
             raise ValueError(
-                f"the decision does not match a single difference of {key}: {decision['unidad']} «{decision['empieza']}»"
+                f"the decision does not match a single difference of {key}: {decision['unit']} «{decision['begins']}»"
             )
         found |= dict.fromkeys(places, decision)
     return [found.get(place) for place in range(len(different))]
 
 
 def decisions(key):
-    return decide(key, differences(key), law_folder.entries(key, "contraste"))
+    return decide(key, differences(key), law_folder.entries(key, "comparison"))
 
 
 def undecided(key):
@@ -214,7 +214,7 @@ def undecided(key):
 def table(key):
     rows = ["\t".join(FIELDS)]
     for (unit, paragraph), decision in zip(differences(key), decisions(key)):
-        kind, detail = (decision["clase"], decision["detalle"]) if decision else (UNDECIDED, "")
+        kind, detail = (decision["kind"], decision["detail"]) if decision else (UNDECIDED, "")
         rows.append("\t".join((unit, kind, detail, paragraph)))
     return "\n".join(rows) + "\n"
 

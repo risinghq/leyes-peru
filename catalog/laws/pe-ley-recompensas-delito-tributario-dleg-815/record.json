@@ -1,0 +1,23 @@
+{
+  "title": "Ley de exclusión o reducción de pena, denuncias y recompensas en los casos de delito e infracción tributaria",
+  "state": "verified",
+  "start": "1996-04-21",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-815",
+      "elperuano-ley-27038"
+    ]
+  },
+  "articles": 20,
+  "captures": [
+    {
+      "id": "H770774",
+      "first_line": "TITULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "without_final_stop": [
+    "H770774:180"
+  ]
+}

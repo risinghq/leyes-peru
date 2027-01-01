@@ -1,0 +1,119 @@
+[
+  {
+    "unit": "4",
+    "begins": "El Consejo Nacional es el más",
+    "kind": "reference-erratum",
+    "detail": "La edición escribe «Consejo Zonal»."
+  },
+  {
+    "unit": "6",
+    "begins": "- Un trabajador egresado de los",
+    "kind": "reference-erratum",
+    "detail": "La edición escribe «mecanismo de la votación»."
+  },
+  {
+    "unit": "6",
+    "begins": "El Consejo Nacional elige en su",
+    "kind": "reference-erratum",
+    "detail": "La edición escribe «elige en su seno a un Presidente»."
+  },
+  {
+    "unit": "10",
+    "begins": "c. El producto de la venta",
+    "kind": "reference-erratum",
+    "detail": "La edición omite «inmuebles que efectúe de acuerdo a ley. El ingreso obtenido de la venta de bienes»."
+  },
+  {
+    "unit": "11",
+    "begins": "Las personas naturales o jurídicas que",
+    "kind": "reference-erratum",
+    "detail": "La edición escribe «CIUU»."
+  },
+  {
+    "unit": "11",
+    "begins": "Durante el año 1994 1.5%",
+    "kind": "extraction",
+    "detail": "La edición imprime los años y los porcentajes en dos columnas."
+  },
+  {
+    "unit": "11",
+    "begins": "Durante el año 1995 1.25%",
+    "kind": "extraction",
+    "detail": "La edición imprime los años y los porcentajes en dos columnas."
+  },
+  {
+    "unit": "11",
+    "begins": "Durante el año 1996 1.00%",
+    "kind": "extraction",
+    "detail": "La edición imprime los años y los porcentajes en dos columnas."
+  },
+  {
+    "unit": "11",
+    "begins": "A partir de 1997 0.75%",
+    "kind": "extraction",
+    "detail": "La edición imprime los años y los porcentajes en dos columnas."
+  },
+  {
+    "unit": "12",
+    "begins": "Las empresas que no desarrollan actividades",
+    "kind": "reference-erratum",
+    "detail": "La edición escribe «CIUU»."
+  },
+  {
+    "unit": "14",
+    "begins": "La forma y plazos para presentar",
+    "kind": "reference-erratum",
+    "detail": "La edición escribe «la forma y plazo»."
+  },
+  {
+    "unit": "17",
+    "begins": "a. Los recursos que recaude la",
+    "kind": "reference-erratum",
+    "detail": "La edición escribe «en aplicación de los dispuesto»."
+  },
+  {
+    "unit": "finales-segunda",
+    "begins": "a. El terreno de 40,000 m2",
+    "kind": "reference-erratum",
+    "detail": "La edición escribe «MMMMDCXXXIL»."
+  },
+  {
+    "unit": "finales-segunda",
+    "begins": "b. El terreno de 70,400 m2",
+    "kind": "reference-erratum",
+    "detail": "La edición escribe «del Registro de la Propiedad Inmueble»."
+  },
+  {
+    "unit": "finales-segunda",
+    "begins": "Dichos inmuebles pasarán a constituir patrimonio",
+    "kind": "reference-erratum",
+    "detail": "La edición escribe «Autoavalúo»."
+  },
+  {
+    "unit": "finales-segunda",
+    "begins": "c) El terreno de 8,251.87 m2",
+    "kind": "other-version",
+    "detail": "La edición trae el área que la Ley 26667 precisó.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26667.pdf"
+    ]
+  },
+  {
+    "unit": "finales-cuarta",
+    "begins": "La presente Ley entrará en vigencia",
+    "kind": "reference-erratum",
+    "detail": "La edición escribe «01 de enero»."
+  },
+  {
+    "unit": "reference",
+    "begins": "1 5 1 25 1 00",
+    "kind": "extraction",
+    "detail": "La edición imprime los años y los porcentajes en dos columnas."
+  },
+  {
+    "unit": "reference",
+    "begins": "a los veintiocho dias del mes",
+    "kind": "not-of-the-law",
+    "detail": "Fórmula de promulgación, considerandos y título de la ley."
+  }
+]

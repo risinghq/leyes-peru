@@ -1,0 +1,32 @@
+{
+  "bill": "02806/2001-CR",
+  "joined_bills": [
+    "02458/2001-CR",
+    "02481/2001-CR",
+    "02515/2001-CR",
+    "02568/2001-CR",
+    "02616/2001-CR",
+    "02625/2001-CR",
+    "02693/2001-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/02806",
+  "steps": [
+    {
+      "date": "2002-09-26",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 53 votos a favor, ninguno en contra y 1 abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/4113fc4abfada0fb05257527005184a4/$FILE/AV02806260902.pdf#page=2",
+      "tally": {
+        "in_favor": 53,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2002-10-22",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27851",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/a176312c7791bb57052574ac005d3747/$FILE/L%2027851.pdf"
+    }
+  ]
+}

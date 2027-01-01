@@ -24,37 +24,37 @@ def history(key, identifier):
     law, unit = compilation.reading(key), unit_of(key, identifier)
     entries = []
     for position, version in enumerate(law_units.versions(unit)):
-        entry = {"desde": version["desde"], "actos": version["actos"], "sumilla": version["sumilla"], "texto": version["texto"]}
-        if not version["texto"]:
-            entry["estado"] = "derogado"
-        elif position == 0 and not unit.pending_addition and version["desde"] > compilation.instrument(key)["desde"]:
-            entry["estado"] = "incorporado"
+        entry = {"start": version["start"], "acts": version["acts"], "heading": version["heading"], "text": version["text"]}
+        if not version["text"]:
+            entry["state"] = "repealed"
+        elif position == 0 and not unit.pending_addition and version["start"] > compilation.instrument(key)["start"]:
+            entry["state"] = "added"
         evidence = compilation.evidence(law, unit, version)
-        entries.append(entry | compilation.provenance(version["actos"][-1], key, evidence) | {"evidencia": evidence})
-    record = {"titulo": compilation.title(unit), "clase": unit.kind, "versiones": entries}
+        entries.append(entry | compilation.provenance(version["acts"][-1], key, evidence) | {"evidence": evidence})
+    record = {"title": compilation.title(unit), "kind": unit.kind, "versions": entries}
     if unit.pending_addition:
-        record["incorporacion_pendiente"] = unit.pending_addition
+        record["pending_addition"] = unit.pending_addition
     return record
 
 
 def text_of(record, entry):
-    act = entry["actos"][-1]
+    act = entry["acts"][-1]
     ending = "Declarado inconstitucional, sin efecto" if act.startswith("expediente-") else "Derogado"
-    body = entry["texto"] or f'{ending} desde {entry["desde"]} por [{act}]({entry["fuente"]}).'
-    title = f'*{entry["sumilla"]}*\n\n' if entry["sumilla"] else ""
-    return f'# {record["titulo"]}\n\n{title}{body}\n'
+    body = entry["text"] or f'{ending} desde {entry["start"]} por [{act}]({entry["source"]}).'
+    title = f'*{entry["heading"]}*\n\n' if entry["heading"] else ""
+    return f'# {record["title"]}\n\n{title}{body}\n'
 
 
 def notices(key, identifier, day):
     record = compilation.instrument(key)
-    if record["estado"] != "verificado":
-        yield f'{record["titulo"]}: text {record["estado"]}, not verified against each publication.'
-    if "aviso" in record:
-        yield record["aviso"]
-    if "hasta" in record and day >= record["hasta"]["desde"]:
-        yield record["hasta"]["nota"]
-    elif "corte" in record and day > record["corte"]:
-        yield f'The capture reaches {record["corte"]}. It does not include later changes.'
+    if record["state"] != "verified":
+        yield f'{record["title"]}: text {record["state"]}, not verified against each publication.'
+    if "notice" in record:
+        yield record["notice"]
+    if "end" in record and day >= record["end"]["start"]:
+        yield record["end"]["note"]
+    elif "cutoff" in record and day > record["cutoff"]:
+        yield f'The capture reaches {record["cutoff"]}. It does not include later changes.'
 
     yield from private_edition_notices(key)
 
@@ -70,9 +70,9 @@ def notices(key, identifier, day):
 
 
 def private_edition_notices(key):
-    for capture in compilation.instrument(key).get("contraste", {}).get("publicaciones", ()):
-        if not sources.source(capture)["oficial"]:
-            yield f"Text compared with a private edition, not with the official publication: {sources.source(capture)['titulo']}."
+    for capture in compilation.instrument(key).get("comparison", {}).get("publications", ()):
+        if not sources.source(capture)["official"]:
+            yield f"Text compared with a private edition, not with the official publication: {sources.source(capture)['title']}."
 
 
 def unpublished_act_notices(key, unit, day):
@@ -86,4 +86,4 @@ def acts_on(unit, day):
     """The acts that gave the text in force that day, or the one that left the unit without text."""
     applicable = compilation.version_on(law_units.versions(unit), day)
     own = [paragraph.act for paragraph in law_units.paragraphs_on(unit, day)]
-    return sorted({*own, *(applicable["actos"] if applicable else ())})
+    return sorted({*own, *(applicable["acts"] if applicable else ())})

@@ -1,0 +1,35 @@
+{
+  "bill": "00865/2001-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00865",
+  "steps": [
+    {
+      "date": "2001-12-19",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 57 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/2f959debf409782c052575bd0055b26f/$FILE/AV00865191201.pdf#page=2",
+      "tally": {
+        "in_favor": 57,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2002-03-06",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó la insistencia por 102 votos a favor, ninguno en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/ec264fa82c704238052575bd00561b77/$FILE/AV00865060302.pdf#page=2",
+      "tally": {
+        "in_favor": 102,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2002-03-09",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27682",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/ce7edbd12a5e470f052574ab006a157e/$FILE/L27682.pdf"
+    }
+  ]
+}

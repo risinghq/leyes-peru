@@ -1,0 +1,24 @@
+{
+  "bill": "01111/2001-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256B3B006D917A",
+  "steps": [
+    {
+      "date": "2001-12-18",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó por 53 votos a favor, ninguno en contra y una abstención la fórmula sustitutoria del Proyecto 1111-2001-CR, que modifica el Decreto Legislativo 861, Ley del Mercado de Valores. El acta reproduce el texto aprobado, incluida la disposición que incorpora el artículo 243-B al Código Penal; no identifica proyectos acumulados.",
+      "source": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256B3B006D917A",
+      "tally": {
+        "in_favor": 53,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2002-01-23",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27649, que modifica el Decreto Legislativo 861, Ley del Mercado de Valores.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27649.pdf#page=15"
+    }
+  ]
+}

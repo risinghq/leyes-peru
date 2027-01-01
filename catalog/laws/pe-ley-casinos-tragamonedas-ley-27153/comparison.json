@@ -1,0 +1,38 @@
+[
+  {
+    "unit": "22",
+    "begins": "Si la garantía no reúne las formalidades legales o no cubre las obligaciones que exija la",
+    "kind": "reference-erratum",
+    "detail": "La edición trae otra redacción del plazo; la Ley 27796 publicada en el diario oficial dice lo que recoge este texto."
+  },
+  {
+    "unit": "41",
+    "begins": "41.2 En caso de omisión o atraso en el pago, dicho monto estará sujeto a los intereses est",
+    "kind": "publication-erratum",
+    "detail": "La Ley 27616 numera dos veces 41.2; la edición escribe 41.3 en el segundo.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27616.pdf"
+    ]
+  },
+  {
+    "unit": "transitorias-primera",
+    "begins": "Para adecuarse a lo establecido en la presente Ley, las empresas que vienen explotando jue",
+    "kind": "other-version",
+    "detail": "La edición conserva el plazo que anuló la sentencia del expediente 009-2001-AI/TC.",
+    "sources": [
+      "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H785638"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "anteriormente habia sido incorporado por el articulo 6 de la ley n 27796 publicada el 26 d",
+    "kind": "not-of-the-law",
+    "detail": "Es una nota de la edición."
+  },
+  {
+    "unit": "reference",
+    "begins": "formulara las observaciones correspondientes concediendo al interesado un plazo similar pa",
+    "kind": "reference-erratum",
+    "detail": "Es la redacción del artículo 22 que da la edición y que la Ley 27796 no trae."
+  }
+]

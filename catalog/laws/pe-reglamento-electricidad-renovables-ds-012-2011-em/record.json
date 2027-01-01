@@ -1,0 +1,21 @@
+{
+  "title": "Reglamento de la Generación de Electricidad con Energías Renovables",
+  "state": "verified",
+  "inventory_row": "84",
+  "start": "2011-03-24",
+  "articles": 26,
+  "captures": [
+    {
+      "id": "H1027897",
+      "first_line": "TÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-electricidad-renovables-ds-012-2011-em",
+    "date": "2013-07-07",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "bill": "00462/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-12-02",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31637 - LEY QUE MODIFICA EL ARTÍCULO 33 DE LA LEY 28044, LEY GENERAL DE EDUCACIÓN, A FIN DE ESTABLECER LA INCLUSIÓN DE CONTENIDOS EN EL CURRÍCULO NACIONAL DE LA EDUCACIÓN BÁSICA E INCORPORAR EL PROCESO PARTICIPATIVO DE ELABORACIÓN DE LOS CURRÍCULOS REGIONALES"
+    },
+    {
+      "date": "2022-12-01",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31637"
+    },
+    {
+      "date": "2022-11-14",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 73 - LEY QUE MODIFICA EL ARTÍCULO 33 DE LA LEY 28044, LEY GENERAL DE EDUCACIÓN, A FIN DE ESTABLECER LA INCLUSIÓN DE CONTENIDOS EN EL CURRÍCULO NACIONAL DE LA EDUCACIÓN BÁSICA E INCORPORAR EL PROCESO PARTICIPATIVO DE ELABORACIÓN DE LOS CURRÍCULOS REGIONALES"
+    },
+    {
+      "date": "2022-11-03",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 96 votos a favor, 0 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjQ2NTU=/pdf",
+      "tally": {
+        "in_favor": 96,
+        "against": 0,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2022-11-03",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 101 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjQ2NTc=/pdf",
+      "tally": {
+        "in_favor": 101,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2022-11-03",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO PRESENTADO POR LA COMISIÓN DE EDUCACIÓN, JUVENTUD Y DEPORTE"
+    },
+    {
+      "date": "2022-06-16",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-06-06",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28044, LEY GENERAL DE EDUCACIÓN, INCORPORANDO EL CURRÍCULO REGIONAL CON LA PARTICIPACIÓN DE LOS GOBIERNOS REGIONALES (EN RELATORÍA 06/06/22)"
+    },
+    {
+      "date": "2021-10-18",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2021-10-15",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY N° 28044, LEY GENERAL DE EDUCACIÓN, ESTABLECIENDO LOS CURRÍCULOS REGIONALES"
+    }
+  ]
+}

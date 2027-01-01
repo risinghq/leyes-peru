@@ -1,0 +1,94 @@
+{
+  "bill": "00157/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-03-22",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31435 - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, REDUCIENDO EL PLAZO DE ATENCIÓN DE RECLAMOS DE LOS CONSUMIDORES"
+    },
+    {
+      "date": "2022-03-18",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, REDUCIENDO EL PLAZO DE ATENCIÓN DE RECLAMOS DE LOS CONSUMIDORES (INSISTENCIA)"
+    },
+    {
+      "date": "2022-03-17",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31435"
+    },
+    {
+      "date": "2022-03-10",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA · 97 votos a favor, 5 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ2MTQ=/pdf",
+      "tally": {
+        "in_favor": 97,
+        "against": 5,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2022-02-28",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 28 DE FEBRERO DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-02-11",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · POR UNANIMIDAD - ALLANAMIENTO - DICTAMEN DE ALLANAMIENTO RECAÍDO EN LAS OBSERVACIONES FORMULADAS POR EL PRESIDENTE DE LA REPÚBLICA (EN RELATORÍA 11/02/22)"
+    },
+    {
+      "date": "2022-01-10",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
+    },
+    {
+      "date": "2022-01-10",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "date": "2021-12-14",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 33 - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, REDUCIENDO EL PLAZO DE ATENCIÓN DE RECLAMOS DE LOS CONSUMIDORES"
+    },
+    {
+      "date": "2021-12-09",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 111 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTM1NTU=/pdf",
+      "tally": {
+        "in_favor": 111,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2021-12-09",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 112 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTM1NTY=/pdf",
+      "tally": {
+        "in_favor": 112,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2021-11-15",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, REDUCIENDO EL PLAZO DE ATENCIÓN DE RECLAMOS DE LOS CONSUMIDORES (EN RELATORÍA 15/11/21)"
+    },
+    {
+      "date": "2021-09-13",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
+    },
+    {
+      "date": "2021-09-08",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE REDUCE EL PLAZO DE RESPUESTA A LOS RECLAMOS QUE PRESENTAN LOS CONSUMIDORES"
+    }
+  ]
+}

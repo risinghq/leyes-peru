@@ -1,0 +1,83 @@
+{
+  "bill": "00397/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-10-11",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31894 - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, CON LA FINALIDAD ACTUALIZAR LA DENOMINACIÓN DE LOS MINISTERIOS"
+    },
+    {
+      "date": "2023-10-10",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31894"
+    },
+    {
+      "date": "2023-09-25",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 27 - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, CON LA FINALIDAD DE ACTUALIZAR LA DENOMINACIÓN DE LOS MINISTERIOS"
+    },
+    {
+      "date": "2023-09-07",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 105 votos a favor, 2 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTUzNjI1/pdf",
+      "tally": {
+        "in_favor": 105,
+        "against": 2,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2023-09-07",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 102 votos a favor, 2 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTUzNjI2/pdf",
+      "tally": {
+        "in_favor": 102,
+        "against": 2,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2023-08-31",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DESCENTRALIZACIÓN - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, CON LA FINALIDAD DE ACTUALIZAR LA DENOMINACIÓN DE LOS MINISTERIOS"
+    },
+    {
+      "date": "2023-08-29",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 29 DE AGOSTO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-09-14",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE SETIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-07-14",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-05-23",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 23 DE MAYO DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2022-04-07",
+      "state": "CON DICTAMEN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO (EN RELATORÍA 07/04/22)"
+    },
+    {
+      "date": "2021-10-18",
+      "state": "EN COMISIÓN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+    },
+    {
+      "date": "2021-10-06",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA PRIMERA DISPOSICIÓN FINAL DE LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO"
+    }
+  ]
+}

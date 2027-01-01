@@ -1,0 +1,54 @@
+[
+  {
+    "unit": "TP-I",
+    "annotation": "Frase declarado INCONSTITUCIONAL por el literal iii del Resolutivo 1 del Expediente N° 00008-2025-PI/TC, 00012-2025-PI/TC, 00014-2025-PI/TC y 00023-2025-PI/TC (Acumulados), publicado el 23 de enero 2026.",
+    "action": "strike",
+    "paragraph": "1. El adolescente entre catorce",
+    "phrases": [
+      " Si el adolescente tiene entre dieciséis (16) y menos de dieciocho (18) años y comete los delitos señalados en el numeral 2 del artículo 20 del Código Penal, se le aplicará responsabilidad penal ordinaria."
+    ],
+    "reason": "El literal iii del fallo declara inconstitucional esta oración. El resto del numeral sigue vigente.",
+    "source": "https://tc.gob.pe/jurisprudencia/2026/00008-2025-AI.pdf"
+  },
+  {
+    "unit": "11",
+    "annotation": "Extremo modificado por el Artículo 3 del Decreto Legislativo Nº 1673, publicado el 28 setiembre 2024, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "Compete a las Salas Penales de las Cortes Superiores"
+    ],
+    "reason": "El decreto cambia el párrafo inicial y conserva los literales.",
+    "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682687"
+  },
+  {
+    "unit": "172-A",
+    "annotation": "Numeral modificado por la Primera Disposición Complementaria Modificatoria del Decreto Legislativo Nº 1756, publicado el 15 diciembre 2026. La citada disposición entra en vigencia al día siguiente de la publicación de la Resolución de Dirección Ejecutiva del Programa Nacional de Centros Juveniles al que se refiere la Segunda Disposición Complementaria Final, cuyo texto es el siguiente:",
+    "action": "awaiting-regulation",
+    "reason": "El cambio rige al día siguiente de una resolución del Programa Nacional de Centros Juveniles. No se halló esa resolución al 26 de diciembre de 2026.",
+    "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682687"
+  },
+  {
+    "unit": "175-A",
+    "annotation": "Artículo incorporado por el Artículo 4 del Decreto Legislativo Nº 1756, publicado el 15 diciembre 2026.",
+    "action": "awaiting-regulation",
+    "reason": "Según la quinta disposición complementaria final del Decreto Legislativo 1756, el artículo rige en cada distrito judicial cuando una resolución declare el inicio del Programa de Intervención Reforzada. No se halló ninguna al 26 de diciembre de 2026.",
+    "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682687"
+  },
+  {
+    "unit": "complementarias-finales-tercera",
+    "annotation": "Extremo modificado por el Artículo 3 del Decreto Legislativo Nº 1673, publicado el 28 setiembre 2024, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "Créase la Comisión",
+      "1) Un representante",
+      "2) Un representante",
+      "3) Un representante",
+      "4) Un representante",
+      "Asimismo, pueden ser invitados",
+      "La Comisión Multisectorial ejerce",
+      "1. Formular las políticas"
+    ],
+    "reason": "El decreto vuelve a publicar la disposición desde su inicio hasta la primera función. Las demás funciones siguen igual.",
+    "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682687"
+  }
+]

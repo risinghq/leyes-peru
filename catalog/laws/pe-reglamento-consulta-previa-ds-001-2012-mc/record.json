@@ -1,0 +1,22 @@
+{
+  "title": "Reglamento de la Ley del Derecho a la Consulta Previa",
+  "state": "verified",
+  "inventory_row": "120036",
+  "start": "2012-04-03",
+  "articles": 30,
+  "captures": [
+    {
+      "id": "H1052522",
+      "first_line": "TÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-consulta-previa-ds-001-2012-mc",
+    "date": "2022-01-15",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "is_edition": true
+}

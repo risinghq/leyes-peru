@@ -1,0 +1,21 @@
+{
+  "title": "Reglamento de la Ley 28950, Ley contra la Trata de Personas y el Tráfico Ilícito de Migrantes",
+  "state": "verified",
+  "inventory_row": "67",
+  "start": "2016-02-10",
+  "articles": 57,
+  "captures": [
+    {
+      "id": "H1146494",
+      "first_line": "TÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-ley-trata-personas-ds-001-2016-in",
+    "date": "2026-05-07",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  }
+}

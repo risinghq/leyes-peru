@@ -1,0 +1,24 @@
+{
+  "title": "Ley de Organizaciones Políticas",
+  "state": "verified",
+  "inventory_row": "4",
+  "start": "2003-11-02",
+  "articles": 42,
+  "captures": [
+    {
+      "id": "H853479",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-organizaciones-politicas-ley-28094",
+    "date": "2026-06-16",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^Comun[íi][qc][\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

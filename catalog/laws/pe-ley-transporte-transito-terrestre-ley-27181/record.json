@@ -1,0 +1,24 @@
+{
+  "title": "Ley General de Transporte y Tránsito Terrestre",
+  "state": "verified",
+  "inventory_row": "52",
+  "start": "1999-10-09",
+  "articles": 36,
+  "captures": [
+    {
+      "id": "H786969",
+      "first_line": "TITULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-transporte-transito-terrestre-ley-27181",
+    "date": "2026-05-30",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^Comun[íi]qu[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

@@ -1,0 +1,35 @@
+{
+  "bill": "05180/2020-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05180",
+  "steps": [
+    {
+      "date": "2021-03-18",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 94 votos a favor, 0 en contra y 4 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0518020210318.pdf#page=2",
+      "tally": {
+        "in_favor": 94,
+        "against": 0,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2021-03-18",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 95 votos a favor, 0 en contra y 4 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/AVES0518020210318.pdf#page=2",
+      "tally": {
+        "in_favor": 95,
+        "against": 0,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2021-05-02",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31182. El informe de gestión de la Comisión de Salud identifica 05180/2020-CR, con la sumilla sobre plomo en pinturas y materiales de revestimiento, como la iniciativa publicada. No se atribuyen otros proyectos sin evidencia de acumulación.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Informesgestion2011.nsf/Docpub/E05627AEB0247388052588D80075DF04/$FILE/Salud-Informe-Gestion-2020-2021.pdf#page=25"
+    }
+  ]
+}

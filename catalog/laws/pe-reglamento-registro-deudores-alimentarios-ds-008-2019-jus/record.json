@@ -1,0 +1,24 @@
+{
+  "title": "Reglamento de la Ley 28970, Ley que crea el Registro de Deudores Alimentarios Morosos",
+  "state": "verified",
+  "inventory_row": "120027",
+  "start": "2019-02-03",
+  "articles": 17,
+  "captures": [
+    {
+      "id": "H1227704",
+      "first_line": "Artículo 1.- Objeto y ámbito de aplicación",
+      "occurrence": 1,
+      "end_line": "Enlace Web: Anexos I y II (PDF)."
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-registro-deudores-alimentarios-ds-008-2019-jus",
+    "date": "2023-11-15",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto y)",
+      "^ANEXO I$[\\s\\S]*\\Z"
+    ]
+  },
+  "notice": "Faltan los anexos I y II."
+}

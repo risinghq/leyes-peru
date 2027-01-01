@@ -1,0 +1,76 @@
+{
+  "bill": "01062/2021-CR",
+  "joined_bills": [
+    "00584/2021-CR",
+    "00787/2021-PE",
+    "01011/2021-CR",
+    "01134/2021-CR",
+    "01355/2021-CR",
+    "01425/2021-CR",
+    "01451/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-05-04",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31464 - LEY QUE MODIFICA LAS NORMAS QUE REGULAN LOS PROCESOS DE ALIMENTOS, A FIN DE GARANTIZAR LA DEBIDA APLICACIÓN DEL PRINCIPIO DEL INTERÉS SUPERIOR DEL NIÑO Y LA OBTENCIÓN DE UNA PENSIÓN DE ALIMENTOS ADECUADA"
+    },
+    {
+      "date": "2022-05-03",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31464"
+    },
+    {
+      "date": "2022-04-13",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 130 - LEY QUE MODIFICA LAS NORMAS QUE REGULAN LOS PROCESOS DE ALIMENTOS, A FIN DE GARANTIZAR LA DEBIDA APLICACIÓN DEL PRINCIPIO DEL INTERÉS SUPERIOR DEL NIÑO Y LA OBTENCIÓN DE UNA PENSIÓN DE ALIMENTOS ADECUADA"
+    },
+    {
+      "date": "2022-03-31",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 106 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTEzNzgz/pdf",
+      "tally": {
+        "in_favor": 106,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-03-31",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 107 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTEzNzY4/pdf",
+      "tally": {
+        "in_favor": 107,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-03-31",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA LAS NORMAS QUE REGULAN LOS PROCESOS DE ALIMENTOS, A FIN DE GARANTIZAR LA DEBIDA APLICACIÓN DEL PRINCIPIO DEL INTERÉS SUPERIOR DEL NIÑO Y LA OBTENCIÓN DE UNA PENSIÓN DE ALIMENTOS ADECUADA"
+    },
+    {
+      "date": "2022-03-07",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO DE LOS NIÑOS Y ADOLESCENTES Y EL CÓDIGO PROCESAL CIVIL A FIN DE GARANTIZAR EL INTERÉS SUPERIOR DEL NIÑO Y LA CELERIDAD EN LOS PROCESOS DE ALIMENTOS"
+    },
+    {
+      "date": "2022-03-07",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE MARZO DE 2022, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN QUE PRESENTE LA COMISIÓN DE JUSTICIA Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-01-04",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2021-12-22",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE ELEVA A RANGO DE LEY LA DIRECTIVA 007-2020-CE-PJ \"PROCESO SIMPLIFICADO Y VIRTUAL DE PENSIÓN DE ALIMENTOS PARA NIÑA, NIÑO Y ADOLESCENTE\""
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Ley General del Patrimonio Cultural de la Nación",
+  "state": "verified",
+  "inventory_row": "80006",
+  "start": "2004-07-23",
+  "articles": 54,
+  "captures": [
+    {
+      "id": "H870717",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "POR TANTO"
+    }
+  ],
+  "additions": {
+    "H870717:1175": {
+      "annotation": "H870717:1191",
+      "act": "ley-31770"
+    },
+    "H870717:1212": {
+      "annotation": "H870717:1224",
+      "act": "ley-31770"
+    }
+  },
+  "comparison": {
+    "compilation": "pe-ley-patrimonio-cultural-ley-28296",
+    "date": "2026-01-25",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^POR TANTO:?[\\s\\S]*"
+    ]
+  }
+}

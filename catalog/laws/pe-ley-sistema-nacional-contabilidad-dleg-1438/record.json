@@ -1,0 +1,23 @@
+{
+  "title": "Decreto Legislativo del Sistema Nacional de Contabilidad",
+  "state": "verified",
+  "start": "2018-09-17",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1438",
+      "elperuano-decreto-legislativo-1525"
+    ]
+  },
+  "articles": 35,
+  "captures": [
+    {
+      "id": "H1216406",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "printed_tables": [
+    "H1216406:301"
+  ]
+}

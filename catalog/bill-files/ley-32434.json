@@ -1,0 +1,155 @@
+{
+  "bill": "08924/2024-CR",
+  "joined_bills": [
+    "03785/2022-CR",
+    "03954/2022-CR",
+    "05861/2023-CR",
+    "07149/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-09-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "FE DE ERRATAS"
+    },
+    {
+      "date": "2025-09-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32434 - LEY QUE PROMUEVE LA TRANSFORMACIÓN PRODUCTIVA, COMPETITIVA Y SOSTENIBLE DEL SECTOR AGRARIO CON PROTECCIÓN SOCIAL HACIA LA AGRICULTURA MODERNA"
+    },
+    {
+      "date": "2025-08-20",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 006 - LEY QUE PROMUEVE LA TRANSFORMACIÓN PRODUCTIVA, COMPETITIVA Y SOSTENIBLE DEL SECTOR AGRARIO CON PROTECCIÓN SOCIAL HACIA LA AGRICULTURA MODERNA"
+    },
+    {
+      "date": "2025-08-14",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzQ4NTE1/pdf"
+    },
+    {
+      "date": "2025-08-14",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "LOS CONGRESISTAS LUQUE IBARRA Y VARAS MELÉNDEZ SOLICITAN RECONSIDERACIÓN A LA SEGUNDA VOTACIÓN"
+    },
+    {
+      "date": "2025-08-14",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA) · 42 votos a favor, 32 en contra y 16 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzQ4NTMy/pdf",
+      "tally": {
+        "in_favor": 42,
+        "against": 32,
+        "abstain": 16
+      }
+    },
+    {
+      "date": "2025-08-13",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 13 DE AGOSTO DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-07-26",
+      "state": "ORDEN DEL DÍA",
+      "detail": "POR CULMINACIÓN DE LEGISLATURA 2024 -2025"
+    },
+    {
+      "date": "2025-06-04",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzQ4NTUy/pdf"
+    },
+    {
+      "date": "2025-06-04",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "LA CONGRESISTA LUQUE IBARRA, PRESENTÓ RECONSIDERACIÓN A LA VOTACIÓN"
+    },
+    {
+      "date": "2025-06-04",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 35 votos a favor, 35 en contra y 15 abstenciones; con los votos orales, 43 a favor, 37 en contra y 17 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzQ4NTU4/pdf",
+      "tally": {
+        "in_favor": 35,
+        "against": 35,
+        "abstain": 15
+      },
+      "final_tally": {
+        "in_favor": 43,
+        "against": 37,
+        "abstain": 17
+      }
+    },
+    {
+      "date": "2025-06-04",
+      "state": "EN DEBATE - PLENO",
+      "detail": "DURANTE LA SESIÓN DEL PLENO, A SOLICITUD DEL CONGRESISTA ZEBALLOS MADARIAGA, SE PROCEDIÓ A DESACUMULAR EL PROYECTO DE LEY 2421 DEL TEXTO SUSTITUTORIO DE LA COMISIÓN AGRARIA RECAÍDO EN EL PROYECTO DE LEY 3785 Y OTROS"
+    },
+    {
+      "date": "2025-06-04",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN AGRARIA - LEY QUE PROMUEVE LA TRANSFORMACIÓN PRODUCTIVA, COMPETITIVA Y SOSTENIBLE DEL SECTOR AGRARIO CON PROTECCIÓN SOCIAL HACIA LA AGRICULTURA MODERNA"
+    },
+    {
+      "date": "2025-05-21",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "INGRESÓ A CUARTO INTERMEDIO"
+    },
+    {
+      "date": "2025-05-21",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (APROBADA)"
+    },
+    {
+      "date": "2025-04-15",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "LOS CONGRESISTAS REVILLA VILLANUEVA Y PAREDES GONZALES SOLICITARON RECONSIDERACIÓN A LA VOTACIÓN DE LA CUESTIÓN PREVIA"
+    },
+    {
+      "date": "2025-04-15",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE PASE A LA COMISIÓN DE ECONOMÍA (APROBADO)"
+    },
+    {
+      "date": "2025-04-15",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "DURANTE LA SESIÓN DEL PLENO SE DESACUMULÓ EL PROYECTO DE LEY 5500 DEL DICTAMEN DE LA COMISIÓN AGRARIA RECAÍDO EN EL PROYECTO DE LEY 2421 Y OTROS"
+    },
+    {
+      "date": "2025-04-15",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "NUEVO TEXTO SUSTITUTORIO DE LA COMISIÓN AGRARIA - LEY QUE PROMUEVE LA TRANSFORMACIÓN PRODUCTIVA, COMPETITIVA Y SOSTENIBLE DEL SECTOR AGRARIO CON PROTECCIÓN SOCIAL HACIA LA AGRICULTURA MODERNA (EN RELATORÍA 15/10/2025)"
+    },
+    {
+      "date": "2024-12-13",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN AGRARIA - LEY QUE PROMUEVE LA TRANSFORMACIÓN PRODUCTIVA, COMPETITIVA Y SOSTENIBLE DEL SECTOR AGRARIO CON PROTECCIÓN · SOCIAL HACIA LA AGRICULTURA MODERNA"
+    },
+    {
+      "date": "2024-12-13",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 13 DE DICIEMBRE DE 2024, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN RESPECTO DEL PROYECTO DE LEY 2421, LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE ECONOMÍA RESPECTO DE LOS PROYECTOS DE LEY 3785, 3954, 5500, 5861, 7149 Y 8924, Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-12-04",
+      "state": "CON DICTAMEN",
+      "detail": "Agraria · EN MINORÍA - NO APROBACIÓN Y SU ENVÍO AL ARCHIVO - LEY QUE PROMUEVE LA TRANSFORMACIÓN PRODUCTIVA, COMPETITIVA Y SOSTENIBLE DEL SECTOR AGRARIO CON PROTECCIÓN SOCIAL HACIA LA AGRICULTURA MODERNA (EN RELATORÍA 13/12/2024)"
+    },
+    {
+      "date": "2024-11-28",
+      "state": "CON DICTAMEN",
+      "detail": "Agraria · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE PROMUEVE LA TRANSFORMACIÓN PRODUCTIVA, COMPETITIVA Y SOSTENIBLE DEL SECTOR AGRARIO CON PROTECCIÓN SOCIAL HACIA LA AGRICULTURA MODERNA (EN RELATORÍA 13/12/2024)"
+    },
+    {
+      "date": "2024-09-16",
+      "state": "EN COMISIÓN",
+      "detail": "Agraria · Economía, Banca, Finanzas e Inteligencia Financiera"
+    },
+    {
+      "date": "2024-09-16",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE PROMUEVE LA TRANSFORMACIÓN PRODUCTIVA, COMPETITIVA Y SOSTENIBLE DEL SECTOR AGRARIO HACIA LA AGRICULTURA MODERNA."
+    }
+  ]
+}

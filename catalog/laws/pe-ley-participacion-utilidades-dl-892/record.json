@@ -1,0 +1,23 @@
+{
+  "title": "Ley de participación de los trabajadores en las utilidades de las empresas",
+  "state": "verified",
+  "inventory_row": "39",
+  "start": "1997-01-01",
+  "articles": 11,
+  "captures": [
+    {
+      "id": "H772779",
+      "first_line": "Artículo 1.-",
+      "occurrence": 1,
+      "end_line": "POR TANTO"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-participacion-utilidades-dl-892",
+    "date": "2018-08-20",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.-)",
+      "^REGLAMENTO PARA LAAPLICACIÓN DEL$[\\s\\S]*\\Z"
+    ]
+  }
+}

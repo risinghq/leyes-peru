@@ -1,0 +1,14 @@
+[
+  {
+    "unit": "21",
+    "begins": "MONTO O PORCENTAJE",
+    "kind": "extraction",
+    "detail": "Es la cabecera de una columna del cuadro. El PDF la parte en dos líneas."
+  },
+  {
+    "unit": "complementarias-finales-quinta",
+    "begins": "SDp = (∑ SDi",
+    "kind": "extraction",
+    "detail": "Es la fórmula del promedio de los saldos, que la edición imprime como imagen."
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "bill": "03742/2009-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/03742",
+  "steps": [
+    {
+      "date": "2010-06-17",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 76 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/ecc0a38e1ba6c0840525775e0058fe56/$FILE/AV0374217062010.pdf#page=2",
+      "tally": {
+        "in_favor": 76,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2010-06-17",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 77 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/bfac33635598be630525775e00592a32/$FILE/AV0374217062010..pdf#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2010-07-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29566",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2006_2011/ADLP/Normas_Legales/29566-LEY.pdf"
+    }
+  ]
+}

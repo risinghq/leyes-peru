@@ -1,0 +1,137 @@
+[
+  {
+    "unit": "4",
+    "annotation": "Declarado Inconstitucional por el extremo d) de la Sentencia del Tribunal Constitucional recaída en el Expediente N° 008-96-I-TC, publicada el 26-04-1997",
+    "action": "strike",
+    "reason": "La sentencia declara inconstitucionales solo esas palabras.",
+    "paragraph": "Corresponde a la Oficina",
+    "phrases": [
+      "La ONP es la única entidad competente para reconocer y otorgar tales derechos."
+    ],
+    "source": "https://www.tc.gob.pe/jurisprudencia/1997/00008-1996-AI%2000009-1996-AI%2000010-1996-AI%2000015-1996-AI%2000016-1996-AI.html",
+    "act": "expediente-008-96-i-tc"
+  },
+  {
+    "unit": "5",
+    "annotation": "Término declarado inconstitucional por el extremo e) de la Sentencia del Tribunal Constitucional recaída en el Expediente N° 008-96-I-TC, publicada el 26-04-1997",
+    "action": "strike",
+    "reason": "La sentencia declara inconstitucionales solo esas palabras.",
+    "paragraph": "Para efectos del",
+    "phrases": [
+      "otorgamiento"
+    ],
+    "source": "https://www.tc.gob.pe/jurisprudencia/1997/00008-1996-AI%2000009-1996-AI%2000010-1996-AI%2000015-1996-AI%2000016-1996-AI.html",
+    "act": "expediente-008-96-i-tc"
+  },
+  {
+    "unit": "5",
+    "annotation": "Declarado inconstitucional por el extremo b) de la Sentencia del Tribunal Constitucional recaída en el Expediente N° 008-96-I-TC, publicada el 26-04-1997",
+    "action": "close",
+    "reason": "La sentencia declara inconstitucional el texto completo.",
+    "source": "https://www.tc.gob.pe/jurisprudencia/1997/00008-1996-AI%2000009-1996-AI%2000010-1996-AI%2000015-1996-AI%2000016-1996-AI.html",
+    "act": "expediente-008-96-i-tc",
+    "paragraphs": [
+      "Son nulas de pleno"
+    ]
+  },
+  {
+    "unit": "5",
+    "annotation": "Artículo derogado por la Décimo Sétima Disposición Complementaria, Transitoria y Final del Decreto Supremo N° 070-98-EF, publicado el 10-07-98.",
+    "action": "no-effect",
+    "reason": "La Ley 26835 ya había derogado el artículo desde el 5 de julio de 1997.",
+    "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H770814"
+  },
+  {
+    "unit": "10",
+    "annotation": "Declarado Inconstitucional por el extremo g) de la Sentencia del Tribunal Constitucional recaída en el Expediente N° 008-96-I-TC, publicada el 26-04-1997",
+    "action": "strike",
+    "paragraph": "Los trabajadores que, previo",
+    "reason": "La sentencia declara inconstitucional la prohibición de reingresar.",
+    "phrases": [
+      "Dichos trabajadores estarán impedidos de reingresar al servicio activo del Estado, salvo los casos de cargos políticos o de designación directa en cargos de confianza."
+    ],
+    "source": "https://www.tc.gob.pe/jurisprudencia/1997/00008-1996-AI%2000009-1996-AI%2000010-1996-AI%2000015-1996-AI%2000016-1996-AI.html",
+    "act": "expediente-008-96-i-tc"
+  },
+  {
+    "unit": "12",
+    "annotation": "Declarado Inconstitucional por el extremo f) de la Sentencia del Tribunal Constitucional recaída en el Expediente N° 008-96-I-TC, publicada el 26-04-1997",
+    "action": "close",
+    "reason": "La sentencia declara inconstitucional el texto completo.",
+    "source": "https://www.tc.gob.pe/jurisprudencia/1997/00008-1996-AI%2000009-1996-AI%2000010-1996-AI%2000015-1996-AI%2000016-1996-AI.html",
+    "act": "expediente-008-96-i-tc",
+    "paragraphs": [
+      "Vencido el plazo"
+    ]
+  },
+  {
+    "unit": "20",
+    "annotation": "Declarado inconstitucional por el extremo a) de la Sentencia del Tribunal Constitucional recaída en el Expediente N° 008-96-I-TC, publicada el 26-04-1997",
+    "action": "strike",
+    "paragraph": "Créase el Tribunal",
+    "reason": "La sentencia anula la competencia del tribunal en materia laboral.",
+    "phrases": [
+      "laborales y "
+    ],
+    "source": "https://www.tc.gob.pe/jurisprudencia/1997/00008-1996-AI%2000009-1996-AI%2000010-1996-AI%2000015-1996-AI%2000016-1996-AI.html",
+    "act": "expediente-008-96-i-tc"
+  },
+  {
+    "unit": "20",
+    "annotation": "Artículo derogado por la Décimo Sétima Disposición Complementaria, Transitoria y Final del Decreto Supremo N° 070-98-EF, publicado el 10-07-98.",
+    "action": "no-effect",
+    "reason": "La Ley 26835 ya había derogado el artículo desde el 5 de julio de 1997.",
+    "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H770814"
+  },
+  {
+    "unit": "21",
+    "annotation": "Artículo derogado por la Décimo Sétima Disposición Complementaria, Transitoria y Final del Decreto Supremo N° 070-98-EF, publicado el 10-07-98.",
+    "action": "no-effect",
+    "reason": "La Ley 26835 ya había derogado el artículo desde el 5 de julio de 1997.",
+    "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H770814"
+  },
+  {
+    "unit": "22",
+    "annotation": "Artículo derogado por la Décimo Sétima Disposición Complementaria, Transitoria y Final del Decreto Supremo N° 070-98-EF, publicado el 10-07-98.",
+    "action": "no-effect",
+    "reason": "La Ley 26835 ya había derogado el artículo desde el 5 de julio de 1997.",
+    "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H770814"
+  },
+  {
+    "unit": "23",
+    "annotation": "Artículo derogado por la Décimo Sétima Disposición Complementaria, Transitoria y Final del Decreto Supremo N° 070-98-EF, publicado el 10-07-98.",
+    "action": "no-effect",
+    "reason": "La Ley 26835 ya había derogado el artículo desde el 5 de julio de 1997.",
+    "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H770814"
+  },
+  {
+    "unit": "24",
+    "annotation": "Declarado inconstitucional la segunda parte de este inciso por el extremo a) de la Sentencia del Tribunal Constitucional del Expediente N° 008-96-I/TC, publicada el 26-04-97.",
+    "action": "strike",
+    "reason": "La sentencia anula la segunda parte del inciso.",
+    "paragraph": "a) Las peticiones",
+    "phrases": [
+      "En materia laboral, el recurso de reconsideración se plantea ante la autoridad de mayor jerarquía de la entidad."
+    ],
+    "source": "https://www.tc.gob.pe/jurisprudencia/1997/00008-1996-AI%2000009-1996-AI%2000010-1996-AI%2000015-1996-AI%2000016-1996-AI.html",
+    "act": "expediente-008-96-i-tc"
+  },
+  {
+    "unit": "24",
+    "annotation": "Artículo derogado por la Décimo Sétima Disposición Complementaria, Transitoria y Final del Decreto Supremo N° 070-98-EF, publicado el 10-07-98.",
+    "action": "no-effect",
+    "reason": "La Ley 26835 ya había derogado el artículo desde el 5 de julio de 1997.",
+    "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H770814"
+  },
+  {
+    "unit": "complementarias-novena",
+    "annotation": "Parágrafo declarado inconstitucional por el extremo h) de la Sentencia del Tribunal Constitucional recaída en el Expediente N° 008-96-I-TC, publicada el 26-04-1997",
+    "action": "close",
+    "reason": "La sentencia declara inconstitucional el texto completo.",
+    "source": "https://www.tc.gob.pe/jurisprudencia/1997/00008-1996-AI%2000009-1996-AI%2000010-1996-AI%2000015-1996-AI%2000016-1996-AI.html",
+    "act": "expediente-008-96-i-tc",
+    "paragraphs": [
+      "Declárese nulos"
+    ]
+  }
+]

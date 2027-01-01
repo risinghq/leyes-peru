@@ -1,0 +1,24 @@
+{
+  "bill": "12500/2004-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/C1709E738E0CC3AF0525746D0053DA98?OpenDocument",
+  "steps": [
+    {
+      "date": "2005-06-09",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó la fórmula sustitutoria por 59 votos a favor, ninguno en contra y 2 abstenciones; se dejó constancia de 2 votos orales a favor.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/95fd972ee87fb4b40525746d00548c18/$FILE/AV12500090605.pdf#page=2",
+      "tally": {
+        "in_favor": 59,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2005-07-02",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28567",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/6865bc683b8d55b30525746d0054a3a6/$FILE/28567.pdf"
+    }
+  ]
+}

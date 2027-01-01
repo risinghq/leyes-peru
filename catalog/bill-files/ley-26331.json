@@ -1,0 +1,24 @@
+{
+  "bill": "00760/1993-CCD",
+  "joined_bills": [
+    "00746/1993-CCD",
+    "00753/1993-CCD",
+    "01215/1993-CCD",
+    "01220/1993-CCD"
+  ],
+  "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/A15B73F27F1A3D2E05257816005AC928/$FILE/SLO-SC-1993-1.pdf#page=25",
+  "steps": [
+    {
+      "date": "1994-06-23",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26331",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26331.pdf"
+    },
+    {
+      "date": "1994-06-15",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el texto sustitutorio del artículo 7 del Decreto Legislativo 713. El Diario de los Debates no imprime cifras.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/E831FBC9706A27DA05257816005AC929/$FILE/SLO-SC-1993-1A.pdf#page=8"
+    }
+  ]
+}

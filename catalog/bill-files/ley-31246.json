@@ -1,0 +1,46 @@
+{
+  "bill": "05474/2020-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05474",
+  "steps": [
+    {
+      "date": "2021-03-04",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto sustitutorio en primera votación por 89 votos a favor, 3 en contra y 6 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0547420210304.pdf#page=2",
+      "tally": {
+        "in_favor": 89,
+        "against": 3,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2021-03-04",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 86 votos a favor, 2 en contra y 6 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0547420210304.pdf#page=2",
+      "tally": {
+        "in_favor": 86,
+        "against": 2,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2021-06-09",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó la insistencia en la autógrafa observada por 96 votos a favor, ninguno en contra y 9 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVI0547420210609.pdf#page=2",
+      "tally": {
+        "in_favor": 96,
+        "against": 0,
+        "abstain": 9
+      }
+    },
+    {
+      "date": "2021-06-25",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31246",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31246-LEY.pdf"
+    }
+  ]
+}

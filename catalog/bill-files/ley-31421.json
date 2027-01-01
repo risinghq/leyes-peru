@@ -1,0 +1,58 @@
+{
+  "bill": "00115/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-02-15",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31421 - LEY QUE MODIFICA LA LEY 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, A FIN DE AMPLIAR LA INFORMACIÓN PERSONAL QUE DEBE CONTENER EL DOCUMENTO NACIONAL DE IDENTIDAD"
+    },
+    {
+      "date": "2022-02-14",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31421"
+    },
+    {
+      "date": "2022-01-25",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 76 - LEY QUE MODIFICA LA LEY 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, A FIN DE AMPLIAR LA INFORMACIÓN PERSONAL QUE DEBE CONTENER EL DOCUMENTO NACIONAL DE IDENTIDAD"
+    },
+    {
+      "date": "2022-01-21",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 108 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIyOTE=/pdf",
+      "tally": {
+        "in_favor": 108,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-01-21",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 109 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIyOTA=/pdf",
+      "tally": {
+        "in_favor": 109,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2021-12-13",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, A FIN DE AMPLIAR LA INFORMACIÓN PERSONAL QUE DEBE CONTENER EL DOCUMENTO NACIONAL DE IDENTIDAD"
+    },
+    {
+      "date": "2021-09-06",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2021-09-02",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE ESTABLECE LA INCORPORACIÓN DE LOS DATOS SANGUÍNEOS EN EL DOCUMENTO NACIONAL DE IDENTIDAD"
+    }
+  ]
+}

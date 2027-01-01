@@ -1,0 +1,14 @@
+{
+  "title": "Ley Orgánica del Ministerio Público",
+  "instrument": "Decreto Legislativo N.° 52",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=72",
+    "format": "application/pdf",
+    "cover_date": "2023-03-24",
+    "text_cutoff_date": "2023-03-24",
+    "pdf_sha256": "8dd020b8eb1d0f92cffbeacdbaa3f53aef2021f412cef2b05a938bcc8edb1d50"
+  },
+  "sha256": "03bd8b6f6b335a9a0110c968b5f1043e8dc9009006d22bd17a17a12c78820412",
+  "text_method": "Poppler column crops in page order using tools/extract_compilation.py --paginas 2 14 --sin-pie. Retains amendment notes."
+}

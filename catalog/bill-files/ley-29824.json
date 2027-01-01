@@ -1,0 +1,66 @@
+{
+  "bill": "00032/2011-CR",
+  "joined_bills": [
+    "00312/2011-PJ"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00032",
+  "steps": [
+    {
+      "date": "2011-11-10",
+      "state": "EN DEBATE - PLENO",
+      "detail": "Debate del texto en el Diario de los Debates.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/4-2011-RLG.pdf#page=74"
+    },
+    {
+      "date": "2011-11-10",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 87 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/6d7addc90a279e45052579b3007329a7/$FILE/AV0003210112011.pdf#page=2",
+      "tally": {
+        "in_favor": 87,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2011-11-10",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 77 votos a favor, 0 en contra y 1 abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/4af0491006a7e36b052579b300734d10/$FILE/ESV0003210112011.pdf#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2011-11-30",
+      "state": "EN DEBATE - PLENO",
+      "detail": "Debate del texto en el Diario de los Debates.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Diario_Debates/29824-TDD.pdf#page=2"
+    },
+    {
+      "date": "2011-11-30",
+      "state": "ACLARACIÓN APROBADA EN EL PLENO",
+      "detail": "El Pleno aprobó la aclaración que asignó al Poder Ejecutivo la aprobación del reglamento de la ley, en lugar del Consejo Ejecutivo del Poder Judicial. Votación: 90 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/748b7de64ddcfad20525795e004cd06e/$FILE/AV0003230112011.pdf#page=2",
+      "tally": {
+        "in_favor": 90,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2012-01-03",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29824, Ley de Justicia de Paz.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29824.pdf#page=1"
+    },
+    {
+      "date": "2012-01-10",
+      "state": "FE DE ERRATAS PUBLICADA",
+      "detail": "El Peruano publicó la fe de erratas de la Ley 29824, incluida en el documento oficial de la ley.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29824.pdf#page=10"
+    }
+  ]
+}

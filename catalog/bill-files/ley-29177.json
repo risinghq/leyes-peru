@@ -1,0 +1,38 @@
+{
+  "bill": "00813/2006-PE",
+  "joined_bills": [
+    "00832/2006-CR",
+    "01057/2006-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/59F5D907108947B50525727B004E435A?OpenDocument",
+  "steps": [
+    {
+      "date": "2007-12-13",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el proyecto en primera votación por 71 votos a favor, 10 en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/2ecaabd13dffe5c9052573e00056cf87/$FILE/AV00813131207.pdf#page=2",
+      "tally": {
+        "in_favor": 71,
+        "against": 10,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2007-12-13",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno aprobó la exoneración de segunda votación por 48 votos a favor, 23 en contra y 3 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/5e87aa920bd81fad052573e000572a5c/$FILE/AVSV00813131207.pdf#page=2",
+      "tally": {
+        "in_favor": 48,
+        "against": 23,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2008-01-03",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29177",
+      "source": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29177-LEY.pdf"
+    }
+  ]
+}

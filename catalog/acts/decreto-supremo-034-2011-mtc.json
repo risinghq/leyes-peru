@@ -1,0 +1,24 @@
+{
+  "title": "Decreto Supremo 034-2011-MTC. Modificación del Reglamento del Fondo de Compensación del SOAT",
+  "law": "pe-reglamento-fondo-compensacion-soat-ds-024-2004-mtc",
+  "publication": "2011-07-20",
+  "source": "https://cdn.www.gob.pe/uploads/document/file/404176/344866-publicacion-del-decreto-supremo-n-034-2011-mtc-en-el-diario-oficial-el-peruano.pdf",
+  "kind": "amendment",
+  "commencement": {
+    "start": "2011-07-21",
+    "not_before": "2011-07-21",
+    "clause": "El presente Decreto Supremo entrará en vigencia a partir del día siguiente de su publicación en el Diario Oficial El Peruano, con excepción de la Sétima Disposición Final y Transitoria",
+    "source": "https://cdn.www.gob.pe/uploads/document/file/404176/344866-publicacion-del-decreto-supremo-n-034-2011-mtc-en-el-diario-oficial-el-peruano.pdf",
+    "separate_starts": [
+      {
+        "units": [
+          "finales-y-transitorias-setima"
+        ],
+        "start": "2011-09-18",
+        "not_before": "2011-07-21",
+        "clause": "con excepción de la Sétima Disposición Final y Transitoria la cual entrará en vigencia a los sesenta (60) días calendario, contados a partir del día siguiente de su publicación en el Diario Oficial El Peruano",
+        "source": "https://cdn.www.gob.pe/uploads/document/file/404176/344866-publicacion-del-decreto-supremo-n-034-2011-mtc-en-el-diario-oficial-el-peruano.pdf"
+      }
+    ]
+  }
+}

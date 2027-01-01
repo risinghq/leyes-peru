@@ -1,0 +1,26 @@
+[
+  {
+    "unit": "11",
+    "begins": "El contenido de las bases de que tratan los A",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "finales-y-transitorias-segunda",
+    "begins": "Para este efecto resultan de aplicación los m",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "reference",
+    "begins": "ley de promocion de la inversion privada en o",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unit": "reference",
+    "begins": "por tanto mando se publique y cumpla dando cu",
+    "kind": "not-of-the-law",
+    "detail": "Encabezado, fórmula, firma o texto de otra norma de la misma página."
+  }
+]

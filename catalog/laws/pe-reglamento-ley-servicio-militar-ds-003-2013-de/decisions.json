@@ -1,0 +1,22 @@
+[
+  {
+    "unit": "88",
+    "annotation": "Extremo modificado por el Artículo 3 del Decreto Supremo N° 018-2025-DE, publicado el 01 enero 2026, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "El personal del Servicio Militar Acuartelado, al momento de licenciarse"
+    ],
+    "reason": "El decreto reemplaza el párrafo que abre la lista de beneficios.",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/61QxLD8b4SZAPfA9Y144cs/*/NL20260101_19027.pdf"
+  },
+  {
+    "unit": "88",
+    "annotation": "Último párrafo modificado y numeral 15 incorporado por el Artículo 3 del Decreto Supremo N° 018-2025-DE, publicado el 01 enero 2026, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "Los beneficios del personal Licenciado del Servicio Militar No Acuartelado"
+    ],
+    "reason": "El decreto agrega el numeral 15 y reemplaza el párrafo final, que ahora remite al numeral 15.",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/61QxLD8b4SZAPfA9Y144cs/*/NL20260101_19027.pdf"
+  }
+]

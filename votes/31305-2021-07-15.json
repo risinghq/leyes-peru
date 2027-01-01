@@ -1,0 +1,35 @@
+{
+  "date": "2021-07-15",
+  "body": "Pleno del Congreso",
+  "session": "CLO-2020-4A",
+  "stage": "second-vote",
+  "text": "Ley de reforma constitucional que fortalece la lucha anticorrupción en el marco del levantamiento del secreto bancario y la reserva tributaria",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2021/sesi%C3%B3n_4a_-_clo_2020_(15-7-2021).pdf#page=43",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 93,
+      "against": 0,
+      "abstain": 14,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2021/sesi%C3%B3n_4a_-_clo_2020_(15-7-2021).pdf#page=43"
+    },
+    {
+      "scope": "Totales impresos en el reporte digital",
+      "in_favor": 92,
+      "against": 0,
+      "abstain": 14,
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ASV0564320210715.pdf#page=2"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ASV0564320210715.pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 92,
+      "against": 0,
+      "abstain": 14
+    }
+  }
+}

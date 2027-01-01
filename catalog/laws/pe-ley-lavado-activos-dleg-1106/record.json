@@ -1,0 +1,48 @@
+{
+  "title": "Decreto Legislativo de lucha eficaz contra el lavado de activos y otros delitos relacionados a la minería ilegal y crimen organizado",
+  "state": "verified",
+  "inventory_row": "20001",
+  "start": "2012-04-20",
+  "own_starts": [
+    {
+      "start": "2012-06-18",
+      "units": [
+        "complementarias-modificatorias-cuarta"
+      ],
+      "clause": "con excepción de la Cuarta Disposición Complementaria Modificatoria que entrará en vigencia a los 60 días naturales",
+      "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1053470"
+    }
+  ],
+  "articles": 17,
+  "captures": [
+    {
+      "id": "H1053470",
+      "first_line": "Artículo 1.- Actos de conversión y transferencia",
+      "occurrence": 1,
+      "end_line": "Dado en la Casa de Gobierno"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-lavado-activos-dleg-1106",
+    "date": "2021-04-29",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^“Artículo 1\\. Actos de conversión)",
+      "^(POR TANTO|Dado en la Casa de Gobierno)[\\s\\S]*\\Z"
+    ]
+  },
+  "quoted_articles": [
+    "H1053470:436",
+    "H1053470:479",
+    "H1053470:584",
+    "H1053470:597",
+    "H1053470:605",
+    "H1053470:625",
+    "H1053470:645",
+    "H1053470:661",
+    "H1053470:676",
+    "H1053470:703",
+    "H1053470:752",
+    "H1053470:844",
+    "H1053470:863"
+  ]
+}

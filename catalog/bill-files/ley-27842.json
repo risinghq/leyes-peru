@@ -1,0 +1,24 @@
+{
+  "bill": "02735/2001-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/02735",
+  "steps": [
+    {
+      "date": "2002-09-18",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 63 votos a favor, 5 en contra y 8 abstenciones. La hoja deja constancia del voto oral a favor de Jurado Adriazola.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/189911209712b18d0525752300750f96/$FILE/AV02735180902.pdf#page=2",
+      "tally": {
+        "in_favor": 63,
+        "against": 5,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2002-10-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27842",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/4722c6d0c447e06b052574ac005c0d09/$FILE/L%2027842.pdf"
+    }
+  ]
+}

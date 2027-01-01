@@ -1,0 +1,47 @@
+{
+  "title": "Ley Forestal y de Fauna Silvestre",
+  "state": "verified",
+  "inventory_row": "100010",
+  "start": "2015-10-01",
+  "articles": 157,
+  "captures": [
+    {
+      "id": "H1035931",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su promulgación."
+    }
+  ],
+  "own_starts": [
+    {
+      "start": "2011-07-23",
+      "units": [
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "135",
+        "complementarias-transitorias-sexta",
+        "complementarias-transitorias-setima",
+        "complementarias-transitorias-octava"
+      ],
+      "clause": "La presente Ley entra en vigencia al día siguiente de la publicación de su reglamento (…) con excepción de lo dispuesto en los artículos 12, 13, 14, 15, 16, 17 y 135; la sexta, sétima y octava disposiciones complementarias transitorias de la presente Ley.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29763.pdf"
+    }
+  ],
+  "without_final_stop": [
+    "H1035931:1129",
+    "H1035931:1526",
+    "H1035931:2665"
+  ],
+  "comparison": {
+    "compilation": "pe-ley-forestal-fauna-silvestre-ley-29763",
+    "date": "2026-06-13",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+    ]
+  }
+}

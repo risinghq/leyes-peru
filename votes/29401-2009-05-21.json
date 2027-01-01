@@ -1,0 +1,36 @@
+{
+  "date": "2009-05-21",
+  "body": "Pleno del Congreso",
+  "session": "SLO-2008-13A",
+  "stage": "first-vote",
+  "text": "Ley de reforma de los artículos 80 y 81 de la Constitución Política del Perú",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_13a_-_slo-2008_(21-5-2009).pdf#page=19",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 104,
+      "against": 0,
+      "abstain": 1,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_13a_-_slo-2008_(21-5-2009).pdf#page=19"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_13a_-_slo-2008_(21-5-2009).pdf#page=19",
+    "locator": "Lista impresa tras el anuncio del resultado",
+    "method": "texto del Diario",
+    "tally": {
+      "in_favor": 104,
+      "against": 0,
+      "abstain": 1
+    }
+  },
+  "statements": {
+    "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_13a_-_slo-2008_(21-5-2009).pdf#page=19",
+    "locator": "Anuncio del resultado y constancia escrita al pie de la votación",
+    "in_favor": [
+      "Huancahuari Páucar",
+      "Ordóñez Salazar"
+    ]
+  }
+}

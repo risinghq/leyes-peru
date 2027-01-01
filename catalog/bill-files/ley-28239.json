@@ -1,0 +1,35 @@
+{
+  "bill": "04247/2002-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/04247",
+  "steps": [
+    {
+      "date": "2003-08-28",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el texto por 62 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c94417654b3bc422052574d000730712/$FILE/AV04247280803.pdf#page=2",
+      "tally": {
+        "in_favor": 62,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2004-05-26",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó la insistencia por 98 votos a favor, ninguno en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/e01417686a43af2c052574d000745f31/$FILE/AV04247260504.pdf#page=2",
+      "tally": {
+        "in_favor": 98,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2004-06-01",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28239",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/4500434eb43da952052574a20059e152/$FILE/L%2028239.pdf"
+    }
+  ]
+}

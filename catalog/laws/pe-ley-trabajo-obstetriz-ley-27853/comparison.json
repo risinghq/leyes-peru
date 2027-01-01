@@ -1,0 +1,32 @@
+[
+  {
+    "unit": "6",
+    "begins": "c. Participar en la formulación, evaluación",
+    "kind": "extraction",
+    "detail": "El lector de la publicación separa de su párrafo la letra o el número con que empieza."
+  },
+  {
+    "unit": "8",
+    "begins": "c) Desarrollar el trabajo profesional dentro",
+    "kind": "extraction",
+    "detail": "El lector de la publicación separa de su párrafo la letra o el número con que empieza."
+  },
+  {
+    "unit": "8",
+    "begins": "d) Cumplir las obligaciones y prohibiciones",
+    "kind": "extraction",
+    "detail": "El lector de la publicación separa de su párrafo la letra o el número con que empieza."
+  },
+  {
+    "unit": "18",
+    "begins": "Nivel I : hasta 5 años",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "18",
+    "begins": "Nivel II : de 5 a",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  }
+]

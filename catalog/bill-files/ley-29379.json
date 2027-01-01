@@ -1,0 +1,62 @@
+{
+  "bill": "01227/2006-CR",
+  "joined_bills": [
+    "01549/2007-CR",
+    "02447/2007-CR",
+    "02619/2008-CR",
+    "02708/2008-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/01227",
+  "steps": [
+    {
+      "date": "2008-11-13",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 70 votos a favor, uno en contra y 18 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/59761b25e6c059f30525755500735951/$FILE/AV01227131108.pdf#page=2",
+      "tally": {
+        "in_favor": 70,
+        "against": 1,
+        "abstain": 18
+      }
+    },
+    {
+      "date": "2008-11-13",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 45 votos a favor, 32 en contra y 6 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/0bdbcff756d8daa205257555007375fc/$FILE/AVSV01227131108.pdf#page=2",
+      "tally": {
+        "in_favor": 45,
+        "against": 32,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2009-05-07",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 74 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/9c2430bc3b995c60052575ba00596588/$FILE/AV01227070509.pdf#page=2",
+      "tally": {
+        "in_favor": 74,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2009-05-07",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 62 votos a favor, ninguno en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/eb8b1ec8e5291a1f052575ba005986d7/$FILE/AVSV01227070509.pdf#page=2",
+      "tally": {
+        "in_favor": 62,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2009-06-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29379",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/b25db50dad325c3a052575e5005df6d6/$FILE/L29379.-.pdf"
+    }
+  ]
+}

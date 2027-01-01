@@ -1,0 +1,14 @@
+[
+  {
+    "unit": "1",
+    "begins": "1.2 Para efectos",
+    "kind": "extraction",
+    "detail": "Un comunicado del diario sobre las fes de erratas cae en medio del numeral."
+  },
+  {
+    "unit": "reference",
+    "begins": "fe de erratas se comunica",
+    "kind": "not-of-the-law",
+    "detail": "Comunicado del diario sobre cómo pedir una fe de erratas."
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "title": "Ley de Delitos Informáticos",
+  "state": "verified",
+  "inventory_row": "120030",
+  "start": "2013-10-23",
+  "articles": 12,
+  "captures": [
+    {
+      "id": "H1088463",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente Constitucional"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-delitos-informaticos-30096",
+    "date": "2026-11-09",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+      "^Comuníquese al señor Presidente Constitucional[\\s\\S]*\\Z"
+    ]
+  },
+  "quoted_articles": [
+    "H1088463:524",
+    "H1088463:568",
+    "H1088463:585",
+    "H1088463:597",
+    "H1088463:604",
+    "H1088463:621",
+    "H1088463:638",
+    "H1088463:656"
+  ]
+}

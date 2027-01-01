@@ -1,0 +1,148 @@
+{
+  "bill": "00973/2021-CR",
+  "joined_bills": [
+    "00043/2021-CR",
+    "00761/2021-CR",
+    "01361/2021-CR",
+    "02367/2021-CR",
+    "02542/2021-CR",
+    "04464/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-04-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31996 - LEY QUE PROMUEVE EL INGRESO A LA CARRERA PÚBLICA MAGISTERIAL DE LOS PROFESORES NOMBRADOS INTERINAMENTE QUE FUERON RETIRADOS POR APLICACIÓN DE LA RESOLUCIÓN DE SECRETARÍA GENERAL 2078-2014-MINEDU"
+    },
+    {
+      "date": "2024-04-09",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31996"
+    },
+    {
+      "date": "2024-04-09",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE PROMUEVE EL INGRESO A LA CARRERA PÚBLICA MAGISTERIAL DE LOS PROFESORES NOMBRADOS INTERINAMENTE QUE FUERON RETIRADOS POR APLICACIÓN DE LA RESOLUCIÓN DE SECRETARÍA GENERAL 2078-2014-MINEDU (INSISTENCIA)"
+    },
+    {
+      "date": "2024-04-04",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN – RECONSIDERACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc4MjA1/pdf"
+    },
+    {
+      "date": "2024-04-04",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN PRESENTADA POR LA CONGRESISTA PABLO MEDINA A LA VOTACIÓN SOBRE EL DICTAMEN DE INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "date": "2024-04-04",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN – INSISTENCIA · 90 votos a favor, 6 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM4OTk0/pdf",
+      "tally": {
+        "in_favor": 90,
+        "against": 6,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-03-25",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 25 DE MARZO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-02-28",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · EN MAYORÍA - INSISTENCIA - LEY QUE PROMUEVE EL INGRESO A LA CARRERA PÚBLICA MAGISTERIAL DE LOS PROFESORES NOMBRADOS INTERINAMENTE QUE FUERON RETIRADOS POR APLICACIÓN DE LA RESOLUCIÓN DE SECRETARÍA GENERAL 2078-2014-MINEDU (EN RELATORÍA 29/02/2024)"
+    },
+    {
+      "date": "2023-12-22",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte · LEY QUE PROMUEVE EL INGRESO A LA CARRERA PÚBLICA MAGISTERIAL DE LOS PROFESORES NOMBRADOS INTERINAMENTE QUE FUERON RETIRADOS POR APLICACIÓN DE LA RESOLUCIÓN DE SECRETARÍA GENERAL 2078-2014-MINEDU"
+    },
+    {
+      "date": "2023-12-21",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR LA PRESIDENTA DEL PODER EJECUTIVO"
+    },
+    {
+      "date": "2023-12-05",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 108 - · LEY QUE PROMUEVE EL INGRESO A LA CARRERA PÚBLICA MAGISTERIAL DE LOS PROFESORES NOMBRADOS INTERINAMENTE QUE FUERON RETIRADOS POR APLICACIÓN DE LA RESOLUCIÓN DE SECRETARÍA GENERAL 2078-2014-MINEDU"
+    },
+    {
+      "date": "2023-11-30",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN – RECONSIDERACIÓN RECHAZADA",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3MTcz/pdf"
+    },
+    {
+      "date": "2023-09-11",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN, PRESENTADA POR EL CONGRESISTA MEDINA MINAYA"
+    },
+    {
+      "date": "2023-09-07",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN, PRESENTADA POR LA CONGRESISTA PAREDES PIQUÉ"
+    },
+    {
+      "date": "2023-09-07",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN PRESENTADA POR LA CONGRESISTA PABLO MEDINA"
+    },
+    {
+      "date": "2023-08-31",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 95 votos a favor, 7 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3MTgy/pdf",
+      "tally": {
+        "in_favor": 95,
+        "against": 7,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-08-31",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 93 votos a favor, 10 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3MTkw/pdf",
+      "tally": {
+        "in_favor": 93,
+        "against": 10,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-08-29",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 29 DE AGOSTO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-06-21",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 21 DE JUNIO DE 2023, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE PRESUPUESTO RESPECTO DE LOS PROYECTOS DE LEY 2367, 2542 Y 4464, LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE PRESUPUESTO, Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-04-11",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE PROMUEVE EL INGRESO A LA CARRERA PÚBLICA MAGISTERIAL DE LOS PROFESORES NOMBRADOS INTERINAMENTE QUE FUERON RETIRADOS POR APLICACIÓN DE LA RESOLUCIÓN DE · SECRETARÍA GENERAL 2078-2014-MINEDU (EN RELATORÍA 28/06/2023)"
+    },
+    {
+      "date": "2022-06-14",
+      "state": "CON DICTAMEN",
+      "detail": "Presupuesto y Cuenta General de la República · EN MAYORÍA - INHIBICIÓN - INHIBICIÓN"
+    },
+    {
+      "date": "2021-12-17",
+      "state": "EN COMISIÓN",
+      "detail": "Presupuesto y Cuenta General de la República · Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2021-12-13",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE DISPONE LA REINCORPORACIÓN EXCEPCIONAL DE LOS DOCENTES INTERINOS QUE FUERON CESADOS A RAÍZ DE LA DACIÓN DE LA LEY 29062-LEY DE LA CARRERA PÚBLICA MAGISTERIAL DE LA LEY 29944-LEY DE REFORMA MAGISTERIAL, Y NORMAS COMPLEMENTARIAS, QUE A LA FECHA CUENTEN CON TÍTULO PROFESIONAL EMITIDO POR INSTITUTOS SUPERIOR PEDAGÓGICO Y UNIVERSIDAD"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Reglamento de la Ley sobre modalidades formativas laborales",
+  "state": "verified",
+  "inventory_row": "36",
+  "start": "2005-09-20",
+  "articles": 60,
+  "captures": [
+    {
+      "id": "H900244",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "ANEXO"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-modalidades-formativas-laborales-ds-007-2005-tr",
+    "date": "2012-11-09",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^ANEXO$[\\s\\S]*\\Z"
+    ]
+  },
+  "notice": "Falta el anexo, con el listado de ocupaciones básicas y operativas."
+}

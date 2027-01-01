@@ -1,0 +1,38 @@
+{
+  "bill": "00108/2006-CR",
+  "joined_bills": [
+    "00314/2006-MP",
+    "00513/2006-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/20841568E1A938100525722F0057AB54?OpenDocument",
+  "steps": [
+    {
+      "date": "2007-01-11",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto sustitutorio por 64 votos a favor, ninguno en contra y ninguna abstención; se dejó constancia de 4 votos orales a favor.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/d72be764ce73afb40525729200558805/$FILE/AV00108110107.pdf#page=2",
+      "tally": {
+        "in_favor": 64,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2007-01-11",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno aprobó la dispensa de segunda votación por 68 votos a favor, ninguno en contra y ninguna abstención; se dejó constancia de un voto oral a favor.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/a88b9d8142b1bbfa05257296005121a1/$FILE/AVDSV00108110107.pdf#page=2",
+      "tally": {
+        "in_favor": 68,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2007-01-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28950",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/53e0cb4e6d3d7b40052573290062d915/$FILE/28950.pdf"
+    }
+  ]
+}

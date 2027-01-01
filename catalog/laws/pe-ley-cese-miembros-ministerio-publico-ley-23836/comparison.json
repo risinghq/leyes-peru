@@ -1,0 +1,14 @@
+[
+  {
+    "unit": "reference",
+    "begins": "ley n 23836 el presidente de la republica por cuanto",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unit": "reference",
+    "begins": "de la comuniquese al presidente de la republica para su",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

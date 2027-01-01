@@ -1,0 +1,24 @@
+{
+  "bill": "04305/1998-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/04305",
+  "steps": [
+    {
+      "date": "1998-12-03",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 63 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/c5f529a1d5a31cde052580090078a406/$FILE/AV0430519981203.pdf#page=2",
+      "tally": {
+        "in_favor": 63,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "1998-12-05",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27008",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/b010e868504f4f61052580090079d52f/$FILE/L27008.pdf"
+    }
+  ]
+}

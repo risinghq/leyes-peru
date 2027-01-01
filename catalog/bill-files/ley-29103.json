@@ -1,0 +1,35 @@
+{
+  "bill": "00093/2006-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00093",
+  "steps": [
+    {
+      "date": "2007-10-11",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 73 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/923498ec0a4140fc05257384006ee857/$FILE/AV00093111007.pdf#page=2",
+      "tally": {
+        "in_favor": 73,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2007-10-11",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 70 votos a favor, 3 en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/fb5f667730bf039805257384006ef651/$FILE/AVSV00093111007.pdf#page=2",
+      "tally": {
+        "in_favor": 70,
+        "against": 3,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2007-10-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29103",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29103-LEY.pdf"
+    }
+  ]
+}

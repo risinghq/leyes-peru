@@ -1,0 +1,30 @@
+{
+  "title": "Reglamento de la Ley General del Patrimonio Cultural de la Nación",
+  "state": "verified",
+  "inventory_row": "80006",
+  "start": "2006-06-03",
+  "articles": 105,
+  "captures": [
+    {
+      "id": "H918351",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "additions": {
+    "H918351:2053": {
+      "annotation": "H918351:2243",
+      "act": "decreto-supremo-007-2017-mc"
+    }
+  },
+  "printed_tables": [
+    "H918351:1401"
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-patrimonio-cultural-ds-011-2006-ed",
+    "date": "2026-01-24",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO 1$)"
+    ]
+  }
+}

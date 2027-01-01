@@ -1,0 +1,100 @@
+{
+  "bill": "03650/2022-CR",
+  "joined_bills": [
+    "00828/2021-CR",
+    "02236/2021-CR",
+    "02413/2021-CR",
+    "02887/2022-CR",
+    "03065/2022-CR",
+    "03232/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2023-05-20",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31749 - LEY QUE RECONOCE LA PESCA TRADICIONAL ANCESTRAL Y LA PESCA TRADICIONAL ARTESANAL E IMPULSA SU PRESERVACIÓN DENTRO DE LAS CINCO MILLAS MARÍTIMAS PERUANAS"
+    },
+    {
+      "date": "2023-05-19",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31749"
+    },
+    {
+      "date": "2023-04-27",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 199 - LEY QUE RECONOCE LA PESCA TRADICIONAL ANCESTRAL Y LA PESCA TRADICIONAL ARTESANAL E IMPULSA SU PRESERVACIÓN DENTRO DE LAS CINCO MILLAS MARÍTIMAS PERUANAS"
+    },
+    {
+      "date": "2023-04-12",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 93 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA2OTg0/pdf",
+      "tally": {
+        "in_favor": 93,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-03-29",
+      "state": "PENDIENTE 2DA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (NO APROBADA)"
+    },
+    {
+      "date": "2023-03-29",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 74 votos a favor, 3 en contra y 27 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA3MDAx/pdf",
+      "tally": {
+        "in_favor": 74,
+        "against": 3,
+        "abstain": 27
+      }
+    },
+    {
+      "date": "2023-03-29",
+      "state": "EN DEBATE - PLENO",
+      "detail": "EL PROYECTO DE LEY 828 SE ACUMULÓ AL TEXTO SUSTITUTORIO DE LA COMISIÓN DE PRODUCCIÓN RECAÍDO EN EL PROYECTO DE LEY 2236 Y OTROS"
+    },
+    {
+      "date": "2023-03-29",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE PRODUCCIÓN (RECHAZADA)"
+    },
+    {
+      "date": "2023-03-23",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE PRODUCCIÓN - LEY QUE RECONOCE LA PESCA TRADICIONAL ANCESTRAL Y LA PESCA TRADICIONAL ARTESANAL E IMPULSA SU PRESERVACIÓN DENTRO DE LAS CINCO MILLAS MARÍTIMAS PERUANAS"
+    },
+    {
+      "date": "2023-03-23",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "EN LA SESIÓN DEL PLENO DEL 3 DE MARZO DE 2023 SE INICIÓ EL DEBATE Y SE PASÓ A UN CUARTO INTERMEDIO."
+    },
+    {
+      "date": "2023-03-09",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE PRODUCCIÓN"
+    },
+    {
+      "date": "2023-03-03",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 3 DE MARZO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-02-08",
+      "state": "CON DICTAMEN",
+      "detail": "Producción, Micro y Pequeña Empresa y Cooperativas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE RECONOCE LA LABOR DE LOS PESCADORES TRADICIONALES ANCESTRALES Y ARTESANALES E IMPULSA SU PRESERVACIÓN DENTRO DE LAS CINCO MILLAS MARÍTIMAS PERUANAS (EN RELATORÍA 08/02/2023)"
+    },
+    {
+      "date": "2022-11-28",
+      "state": "EN COMISIÓN",
+      "detail": "Producción, Micro y Pequeña Empresa y Cooperativas"
+    },
+    {
+      "date": "2022-11-23",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE REGULA LA PESCA ARTESANAL Y ANCESTRAL"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "bill": "05838/2023-CR",
+  "joined_bills": [
+    "05525/2022-CR",
+    "05969/2023-CR",
+    "05972/2023-CR",
+    "06014/2023-GL",
+    "06051/2023-GL",
+    "06206/2023-CR",
+    "06842/2023-GL",
+    "06912/2023-CR",
+    "06972/2023-GL",
+    "07179/2023-CR",
+    "07761/2023-CR",
+    "07774/2023-CR",
+    "08029/2023-CR",
+    "08043/2023-CR",
+    "08051/2023-CR",
+    "08061/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-09-22",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32446 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA INCORPORAR EL DELITO DE CRIMINALIDAD SISTEMÁTICA"
+    },
+    {
+      "date": "2025-09-08",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 17 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA INCORPORAR EL DELITO DE CRIMINALIDAD SISTEMÁTICA"
+    },
+    {
+      "date": "2025-09-03",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 75 votos a favor, 26 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzYzNjAx/pdf",
+      "tally": {
+        "in_favor": 75,
+        "against": 26,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2025-08-18",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 18 DE AGOSTO DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-07-26",
+      "state": "ORDEN DEL DÍA",
+      "detail": "POR CULMINACIÓN DE LEGISLATURA 2024 -2025"
+    },
+    {
+      "date": "2024-10-16",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 65 votos a favor, 15 en contra y 15 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzYzNjM5/pdf",
+      "tally": {
+        "in_favor": 65,
+        "against": 15,
+        "abstain": 15
+      }
+    },
+    {
+      "date": "2024-10-16",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA (15:16 HORAS) - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA INCORPORAR EL DELITO DE CRIMINALIDAD SISTEMÁTICA"
+    },
+    {
+      "date": "2024-10-16",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "EN SESIÓN DEL PLENO DEL 16 DE OCTUBRE DE 2024, SE INICIÓ EL DEBATE Y PASÓ A UN CUARTO INTERMEDIO"
+    },
+    {
+      "date": "2024-10-16",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA (9:09 HORAS) - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA INCORPORAR EL DELITO DE CRIMINALIDAD SISTEMÁTICA"
+    },
+    {
+      "date": "2024-10-14",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA INCORPORAR EL DELITO DE CRIMINALIDAD SISTEMÁTICA (EN RELATORÍA 14/10/2024)"
+    },
+    {
+      "date": "2024-10-11",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA (22:58 HORAS) - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA INCORPORAR EL DELITO DE CRIMINALIDAD SISTEMÁTICA"
+    },
+    {
+      "date": "2024-10-11",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "PASÓ A UN CUARTO INTERMEDIO"
+    },
+    {
+      "date": "2024-10-11",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA (RECHAZADA)"
+    },
+    {
+      "date": "2024-10-10",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA (19:22 HORAS) - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA ELEVAR LAS PENAS DE LOS DELITOS DE ALTA INCIDENCIA COMO MEDIDA FRONTAL CONTRA LA INSEGURIDAD CIUDADANA"
+    },
+    {
+      "date": "2024-10-10",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA (18:42 HORAS) - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA ELEVAR LAS PENAS DE LOS DELITOS DE ALTA INCIDENCIA COMO MEDIDA FRONTAL CONTRA LA INSEGURIDAD CIUDADANA"
+    },
+    {
+      "date": "2024-10-10",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA ELEVAR LAS PENAS DE LOS DELITOS DE ALTA INCIDENCIA COMO MEDIDA FRONTAL CONTRA LA INSEGURIDAD"
+    },
+    {
+      "date": "2024-10-03",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "PASÓ A UN CUARTO INTERMEDIO"
+    },
+    {
+      "date": "2024-10-03",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA (RECHAZADA)"
+    },
+    {
+      "date": "2024-10-03",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN DE ORDEN PARA QUE SE DEBATA EL TEXTO SUSTITUTORIO CONTENIDO EN EL DICTAMEN DE LA COMISIÓN DE JUSTICIA (APROBADA)"
+    },
+    {
+      "date": "2024-10-03",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA INCORPORAR EL DELITO DE CRIMINALIDAD SISTEMÁTICA"
+    },
+    {
+      "date": "2024-09-30",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 30 DE SETIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-06-18",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EN EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA INCORPORAR EL DELITO DE TERRORISMO URBANO (EN RELATORÍA 26/09/2024)"
+    },
+    {
+      "date": "2023-12-14",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · POR UNANIMIDAD - INHIBICIÓN - LEY PARA COMBATIR EL TERRORISMO DE LA CRIMINALIDAD ORGANIZADA"
+    },
+    {
+      "date": "2023-09-07",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos · Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "date": "2023-09-05",
+      "state": "PRESENTADO",
+      "detail": "LEY PARA COMBATIR EL TERRORISMO DE LA CRIMINALIDAD ORGANIZADA"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "bill": "01020/2011-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01020",
+  "steps": [
+    {
+      "date": "2012-08-23",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 55 votos a favor, 26 en contra y 2 abstenciones. Votó aparte el artículo 2: 41 a favor, 39 en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/dbce6e099af699d305257a77004f33b2/$FILE/AV0102023082012.pdf#page=2",
+      "tally": {
+        "in_favor": 55,
+        "against": 26,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2012-09-20",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 52 votos a favor, 27 en contra y 4 abstenciones. Es un texto nuevo, que reemplazó al aprobado el 23 de agosto.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/a8a77157b9a6019805257a9a005f9afe/$FILE/AV0102020092012.pdf#page=2",
+      "tally": {
+        "in_favor": 52,
+        "against": 27,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2012-09-20",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 51 votos a favor, 20 en contra y 3 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/ea00c290a798edbe05257a9a005fbaaa/$FILE/ESV0102020092012.pdf#page=2",
+      "tally": {
+        "in_favor": 51,
+        "against": 20,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2012-10-18",
+      "state": "RECONSIDERACIÓN RECHAZADA EN EL PLENO",
+      "detail": "El Pleno rechazó la reconsideración de la votación: 23 votos a favor, 47 en contra y 6 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/2113eae9ddd4b1ee05257abc0056a5bc/$FILE/RV0102018102012.pdf#page=2"
+    },
+    {
+      "date": "2012-11-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29933",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/f191e6297ce755df05257ab5005ddb62/$FILE/L29933.pdf"
+    }
+  ]
+}

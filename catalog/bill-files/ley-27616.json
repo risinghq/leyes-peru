@@ -1,0 +1,39 @@
+{
+  "bill": "00024/2001-CR",
+  "joined_bills": [
+    "00343/2001-CR",
+    "00344/2001-CR",
+    "00571/2001-CR",
+    "00675/2001-CR",
+    "00771/2001-CR",
+    "00774/2001-CR",
+    "00892/2001-GL",
+    "00893/2001-GL",
+    "00929/2001-CR",
+    "00934/2001-GL",
+    "01048/2001-CR",
+    "01049/2001-CR",
+    "01074/2001-GL",
+    "01096/2001-CR",
+    "01119/2001-CR",
+    "01130/2001-GL",
+    "01131/2001-GL",
+    "01138/2001-CR",
+    "01181/2001-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00024",
+  "steps": [
+    {
+      "date": "2001-12-27",
+      "state": "APROBADO",
+      "detail": "La Comisión Permanente aprobó el texto por 19 votos a favor, salvo las partes que votó por separado. La transcripción no dice cuántos votaron en contra ni cuántos se abstuvieron.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/74e69f2f410dc5e305257479005f1fbb/$FILE/TSCP01-H271201.pdf#page=191"
+    },
+    {
+      "date": "2001-12-29",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27616",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/b4ddace4c3425c3a052574ab005cd275/$FILE/L27616.pdf"
+    }
+  ]
+}

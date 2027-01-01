@@ -1,0 +1,38 @@
+{
+  "bill": "01329/2001-PE",
+  "joined_bills": [
+    "03532/2002-CR",
+    "04170/2002-CR",
+    "04283/2002-CR",
+    "04781/2002-CR",
+    "05085/2002-CR",
+    "05213/2002-CR",
+    "05640/2002-CR",
+    "05646/2002-CR",
+    "05647/2002-CR",
+    "05779/2002-CR",
+    "05917/2002-CR",
+    "06492/2002-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/9DA2F5F0430D37BB052574C80066C104?OpenDocument",
+  "steps": [
+    {
+      "date": "2004-02-18",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó por unanimidad, con 22 votos a favor, el texto de consenso, excepto el inciso 1 del artículo 10; ese inciso se aprobó con 15 votos a favor.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/fed128272327c3f2052574c80073420d/$FILE/DV01329180204.pdf#page=1",
+      "without_list": "La hoja de la Comisión Permanente solo imprime el total.",
+      "tally": {
+        "in_favor": 22,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2004-03-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28189",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/421a4c65be5631ee052574a200551cc9/$FILE/28189.pdf"
+    }
+  ]
+}

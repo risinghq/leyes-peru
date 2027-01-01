@@ -1,0 +1,24 @@
+{
+  "bill": "01114/2001-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/01114",
+  "steps": [
+    {
+      "date": "2001-12-18",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 56 votos a favor, ninguno en contra y 1 abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/030d64f160e84dab052575ae007283ac/$FILE/AV01114181201.pdf#page=2",
+      "tally": {
+        "in_favor": 56,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2002-01-19",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27640",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/015163ad2029043d052574ab005febd9/$FILE/L%2027640.pdf"
+    }
+  ]
+}

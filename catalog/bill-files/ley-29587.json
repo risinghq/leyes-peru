@@ -1,0 +1,49 @@
+{
+  "bill": "02183/2007-CR",
+  "joined_bills": [
+    "03477/2009-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/02183",
+  "steps": [
+    {
+      "date": "2010-03-17",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 73 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/84431d2dcd9f7c97052576f3006aca90/$FILE/AV0218317032010.pdf#page=2",
+      "tally": {
+        "in_favor": 73,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2010-03-17",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 71 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/90548e39494f4c1d052576f3006b0b5a/$FILE/AV0218317032010..pdf#page=2",
+      "tally": {
+        "in_favor": 71,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2010-09-23",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó la insistencia por 61 votos a favor, 9 en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/81a49cf3efd0a5f7052579f30061895e/$FILE/AV02183230910.pdf#page=4",
+      "tally": {
+        "in_favor": 61,
+        "against": 9,
+        "abstain": 0
+      },
+      "without_list": "La fuente es el Diario de los Debates, que solo da el total."
+    },
+    {
+      "date": "2010-09-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29587",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/8a61548038e3c142052577ac006fd37a/$FILE/29587.pdf"
+    }
+  ]
+}

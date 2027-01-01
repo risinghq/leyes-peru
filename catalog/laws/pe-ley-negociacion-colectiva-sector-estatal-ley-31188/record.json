@@ -1,0 +1,23 @@
+{
+  "title": "Ley de Negociación Colectiva en el Sector Estatal",
+  "state": "verified",
+  "inventory_row": "65",
+  "start": "2021-05-03",
+  "articles": 21,
+  "captures": [
+    {
+      "id": "H1281606",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-negociacion-colectiva-sector-estatal-ley-31188",
+    "date": "2021-05-03",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  }
+}

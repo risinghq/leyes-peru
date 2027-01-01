@@ -1,0 +1,24 @@
+{
+  "bill": "07755/2003-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/F0C23D266C826F10052574A300599A2B?OpenDocument",
+  "steps": [
+    {
+      "date": "2004-10-14",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto sustitutorio por 76 votos a favor, uno en contra y ninguna abstención; la hoja deja constancia de un voto oral adicional a favor de Iberico Núñez.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/9829cb211c68af12052574a3005becc6/$FILE/AV07755141004.pdf#page=2",
+      "tally": {
+        "in_favor": 76,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2004-11-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28376",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/334ddffbe5bc4bc2052574a20065da13/$FILE/28376.pdf"
+    }
+  ]
+}

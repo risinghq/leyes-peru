@@ -1,0 +1,25 @@
+{
+  "bill": "04403/2002-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/Sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256CB800508124",
+  "steps": [
+    {
+      "date": "2003-01-27",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó con una modificación el proyecto de Ley de condiciones del ejercicio de la legítima defensa por 19 votos a favor, uno en contra y una abstención. El texto modifica el artículo 20, inciso 3, literal b), e incluye disposiciones sobre evaluación de la legítima defensa y medida cautelar.",
+      "source": "https://www2.congreso.gob.pe/Sicr/RedacActas/Actas.nsf/actas/05256D7B0075044305256CB800508124",
+      "without_list": "El acta de la Comisión Permanente solo da el total.",
+      "tally": {
+        "in_favor": 19,
+        "against": 1,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2003-02-12",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27936, Ley de condiciones del ejercicio de la legítima defensa.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27936.pdf#page=1"
+    }
+  ]
+}

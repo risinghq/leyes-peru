@@ -1,0 +1,31 @@
+{
+  "title": "Decreto Supremo 015-2016-MTC. Modifica el Reglamento Nacional de Tránsito",
+  "law": "pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc",
+  "publication": "2016-07-28",
+  "source": "https://busquedas.elperuano.pe/api/archivo/file/CsWn2Vzy4F0BijNBmZ4evW/*/NL20160728.pdf",
+  "kind": "amendment",
+  "commencement": {
+    "start": "2017-07-29",
+    "not_before": "2016-07-29",
+    "clause": "disposiciones que entrarán en vigencia en el plazo de un (1) año contado a partir del día siguiente de la publicación de la presente norma",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/CsWn2Vzy4F0BijNBmZ4evW/*/NL20160728.pdf",
+    "criterion": "Artículo 11. Los demás artículos rigen desde el día siguiente de la publicación.",
+    "units": [
+      "91",
+      "285",
+      "anexo-1-conductores"
+    ],
+    "separate_starts": [
+      {
+        "units": [
+          "anexo-1-conductores"
+        ],
+        "start": "2016-10-26",
+        "not_before": "2016-07-29",
+        "clause": "La incorporación del Código G.72 al Anexo I - Cuadro de Tipificación, Sanciones y Medidas Preventivas aplicables a las Infracciones al Tránsito Terrestre del Texto Único Ordenado del Reglamento Nacional de Tránsito - Código de Tránsito, aprobado por Decreto Supremo Nº 016-2009-MTC; disposición que entrará en vigencia en el plazo de noventa (90) días calendario contados a partir del día siguiente de la publicación de la presente norma.",
+        "source": "https://busquedas.elperuano.pe/api/archivo/file/9WkKOnDT46CB_X1mfsSV2i/*/NL20160811.pdf",
+        "criterion": "Artículo 11, según la fe de erratas del 11 de agosto de 2016. Fecha calculada: el 29 de julio de 2016 es el primero de los noventa días."
+      }
+    ]
+  }
+}

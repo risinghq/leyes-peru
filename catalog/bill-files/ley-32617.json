@@ -1,0 +1,92 @@
+{
+  "bill": "02748/2022-CR",
+  "joined_bills": [
+    "08187/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2026-05-29",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32617 - LEY QUE MODIFICA LA LEY 27337, LEY QUE APRUEBA EL NUEVO CÓDIGO DE LOS NIÑOS Y ADOLESCENTES, PARA ACTUALIZAR EL TÉRMINO DISCAPACITADO POR PERSONA CON DISCAPACIDAD"
+    },
+    {
+      "date": "2026-05-15",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 188 - LEY QUE MODIFICA LA LEY 27337, LEY QUE APRUEBA EL NUEVO CÓDIGO DE LOS NIÑOS Y ADOLESCENTES, PARA ACTUALIZAR EL TÉRMINO DISCAPACITADO POR PERSONA CON DISCAPACIDAD"
+    },
+    {
+      "date": "2026-05-14",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN (APROBADA) · 85 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk2NDE5/pdf",
+      "tally": {
+        "in_favor": 85,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2026-05-14",
+      "state": "APROBADO",
+      "detail": "EL PRESIDENTE DE LA COMISIÓN DE JUSTICIA, CONGRESISTA CRUZ MAMANI, SOLICITA SE CONSULTE AL PLENO DEL CONGRESO, VÍA ACLARACIÓN, LA RECTIFICACIÓN DE ERRORES MATERIALES EN EL TEXTO APROBADO",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk0NjY5/pdf"
+    },
+    {
+      "date": "2026-05-07",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 92 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk0MTcz/pdf",
+      "tally": {
+        "in_favor": 92,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2026-05-07",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 90 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk0MTcw/pdf",
+      "tally": {
+        "in_favor": 90,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2026-05-07",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA LA LEY 27337, LEY QUE APRUEBA EL NUEVO CÓDIGO DE LOS NIÑOS Y ADOLESCENTES, PARA ACTUALIZAR EL TÉRMINO · DISCAPACITADO POR PERSONA CON DISCAPACIDAD"
+    },
+    {
+      "date": "2026-05-05",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 5 DE MAYO DE 2026, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-11-07",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 7 DE NOVIEMBRE DE 2025, TOMÓ CONOCIMIENTO DE LOS DICTÁMENES Y LOS INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2025-10-20",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27337, LEY QUE APRUEBA EL NUEVO CÓDIGO DE LOS NIÑOS Y ADOLESCENTES, PARA ACTUALIZAR EL TÉRMINO DISCAPACITADO POR “PERSONA CON DISCAPACIDAD” (DERIVADO A RELATORÍA 20/10/2025)"
+    },
+    {
+      "date": "2024-09-12",
+      "state": "CON DICTAMEN",
+      "detail": "Mujer y Familia · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27337, LEY QUE APRUEBA EL NUEVO CÓDIGO DE LOS NIÑOS Y ADOLESCENTES, PARA ACTUALIZAR EL TÉRMINO DISCAPACITADO POR PERSONA CON DISCAPACIDAD"
+    },
+    {
+      "date": "2022-08-23",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos · Mujer y Familia"
+    },
+    {
+      "date": "2022-08-02",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY 27337, NUEVO CÓDIGO DE NIÑOS Y ADOLESCENTE, A EFECTO DE GARANTIZAR LOS DERECHOS DE PARTICIPACIÓN Y LIBERTAD DE EXPRESIÓN DE LOS MENORES"
+    }
+  ]
+}

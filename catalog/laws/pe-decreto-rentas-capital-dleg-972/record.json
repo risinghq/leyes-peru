@@ -1,0 +1,89 @@
+{
+  "title": "Decreto Legislativo sobre tratamiento de las Rentas de Capital",
+  "state": "verified",
+  "start": "2009-01-01",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-972",
+      "elperuano-ley-29168",
+      "elperuano-ley-29308",
+      "elperuano-ley-29492"
+    ]
+  },
+  "articles": 23,
+  "captures": [
+    {
+      "id": "H939150",
+      "first_line": "Artículo 1.- NORMA GENERAL",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "quoted_articles": [
+    "H939150:56",
+    "H939150:66",
+    "H939150:95",
+    "H939150:109",
+    "H939150:135",
+    "H939150:146",
+    "H939150:157",
+    "H939150:174",
+    "H939150:193",
+    "H939150:204",
+    "H939150:215",
+    "H939150:235",
+    "H939150:243",
+    "H939150:254",
+    "H939150:305",
+    "H939150:492",
+    "H939150:668",
+    "H939150:682",
+    "H939150:704",
+    "H939150:730",
+    "H939150:741",
+    "H939150:752",
+    "H939150:763",
+    "H939150:771"
+  ],
+  "printed_tables": [
+    "H939150:300",
+    "H939150:487"
+  ],
+  "own_starts": [
+    {
+      "start": "2010-01-01",
+      "units": [
+        "5",
+        "6",
+        "16",
+        "17",
+        "20",
+        "complementarias-transitorias-segunda",
+        "complementarias-transitorias-tercera"
+      ],
+      "clause": "con excepción de los artículos 5, 6, 16, 17 y 20; las disposiciones complementarias transitorias segunda y tercera; y el inciso a) de la disposición complementaria derogatoria única, los que entran en vigencia el 1 de enero de 2010",
+      "source": "https://busquedas.elperuano.pe/api/archivo/file/DbmtYKym4M1AOWuQTY92a6/*/NL20091231.pdf",
+      "criterion": "La Ley 29308 aplazó la vigencia de estas partes y la Ley 29492 la fijó con este texto."
+    },
+    {
+      "start": "2010-01-01",
+      "units": [
+        "complementaria-derogatoria-unica"
+      ],
+      "clause": "con excepción de los artículos 5, 6, 16, 17 y 20; las disposiciones complementarias transitorias segunda y tercera; y el inciso a) de la disposición complementaria derogatoria única, los que entran en vigencia el 1 de enero de 2010",
+      "source": "https://busquedas.elperuano.pe/api/archivo/file/DbmtYKym4M1AOWuQTY92a6/*/NL20091231.pdf",
+      "paragraph": "a) Los incisos h)",
+      "criterion": "La Ley 29308 aplazó la vigencia de estas partes y la Ley 29492 la fijó con este texto."
+    },
+    {
+      "start": "2010-01-01",
+      "units": [
+        "complementaria-derogatoria-unica"
+      ],
+      "clause": "y los incisos a) y d) de la disposición complementaria derogatoria Única, los que entran en vigencia el 1 de enero de 2010",
+      "source": "https://busquedas.elperuano.pe/api/archivo/file/DbmtYKym4M1AOWuQTY92a6/*/NL20091231.pdf",
+      "paragraph": "d) El tercer párrafo",
+      "criterion": "La Ley 29308 aplazó el inciso d) y la Ley 29492 lo quitó antes de que rigiera."
+    }
+  ]
+}

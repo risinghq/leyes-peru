@@ -1,0 +1,83 @@
+{
+  "bill": "07771/2023-CR",
+  "joined_bills": [
+    "00618/2021-CR",
+    "06080/2023-CR",
+    "08166/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-05-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32330 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL CÓDIGO DE RESPONSABILIDAD PENAL DE ADOLESCENTES, DECRETO LEGISLATIVO 1348, PARA INCORPORAR A LOS ADOLESCENTES DE 16 Y 17 AÑOS COMO SUJETOS IMPUTABLES DENTRO DEL SISTEMA PENAL"
+    },
+    {
+      "date": "2025-04-16",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 261 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL CÓDIGO DE RESPONSABILIDAD PENAL DE ADOLESCENTES, DECRETO LEGISLATIVO 1348, PARA INCORPORAR A LOS ADOLESCENTES DE 16 Y 17 AÑOS COMO SUJETOS IMPUTABLES DENTRO DEL SISTEMA PENAL"
+    },
+    {
+      "date": "2025-04-10",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE4OTU4/pdf"
+    },
+    {
+      "date": "2024-11-07",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA SEGUNDA VOTACIÓN PRESENTADA POR LOS CONGRESISTAS PABLO MEDINA, SÁNCHEZ PALOMINO Y FLORES RUIZ"
+    },
+    {
+      "date": "2024-11-07",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA) · 39 votos a favor, 22 en contra y 19 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE4OTYy/pdf",
+      "tally": {
+        "in_favor": 39,
+        "against": 22,
+        "abstain": 19
+      }
+    },
+    {
+      "date": "2024-10-17",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 56 votos a favor, 29 en contra y 7 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE4OTY3/pdf",
+      "tally": {
+        "in_favor": 56,
+        "against": 29,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2024-10-17",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA (RECHAZADA)"
+    },
+    {
+      "date": "2024-10-14",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE OCTUBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-09-03",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 3 DE SETIEMBRE DE 2024, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2024-07-16",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL CÓDIGO DE RESPONSABILIDAD PENAL DE ADOLESCENTES, DECRETO LEGISLATIVO 1348, PARA INCORPORAR A LOS ADOLESCENTES DE 16 Y 17 AÑOS COMO SUJETOS IMPUTABLES DENTRO DEL SISTEMA PENAL (EN RELATORÍA 16/07/2024)"
+    },
+    {
+      "date": "2024-05-08",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2024-05-07",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL CÓDIGO PENAL Y CÓDIGO DE RESPONSABILIDAD PENAL DE ADOLESCENTES PARA COMBATIR LA FIGURA DEL SICARIATO JUVENIL Y OTROS DELITOS"
+    }
+  ]
+}

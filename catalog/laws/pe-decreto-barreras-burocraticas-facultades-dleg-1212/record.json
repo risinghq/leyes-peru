@@ -1,0 +1,33 @@
+{
+  "title": "Decreto Legislativo que refuerza las facultades sobre eliminación de barreras burocráticas para el fomento de la competitividad",
+  "state": "verified",
+  "start": "2015-10-24",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1212"
+    ]
+  },
+  "articles": 8,
+  "quoted_articles": [
+    "H1136938:227"
+  ],
+  "captures": [
+    {
+      "id": "H1136938",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "own_starts": [
+    {
+      "start": "2017-06-29",
+      "units": [
+        "6"
+      ],
+      "clause": "salvo lo dispuesto en el artículo 6 el cual entrará en vigencia con la publicación del Decreto Supremo",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/1291565-2",
+      "criterion": "El Decreto Supremo 071-2017-PCM se publicó el 29 de junio de 2017 (https://busquedas.elperuano.pe/dispositivo/NL/1538903-4)."
+    }
+  ]
+}

@@ -29,11 +29,11 @@ class ResultsTest(WithCopy):
         self.computed()
         self.assertEqual(self.computed(), [])
 
-        text = self.copy / "fuentes/elperuano/ley-32735.txt"
+        text = self.copy / "sources/elperuano/ley-32735.txt"
         text.write_text(text.read_text(encoding="utf-8") + "\n", encoding="utf-8")
         citing = {
             record.parent.name
-            for record in (self.copy / "catalogo/normas").glob("*/ficha.json")
+            for record in (self.copy / "catalog/laws").glob("*/record.json")
             if PUBLICATION in record.read_text(encoding="utf-8")
         }
 
@@ -41,7 +41,7 @@ class ResultsTest(WithCopy):
         self.assertEqual(set(self.computed()), citing)
 
     def test_a_derived_file_changed_by_hand_is_rejected(self):
-        queue = f"revision/{REFORMED}.tsv"
+        queue = f"review/{REFORMED}.tsv"
         (self.copy / queue).write_text("", encoding="utf-8")
 
         self.assertIn(f"{queue} is not reproduced from the capture", ask("check", root=self.copy).stderr)

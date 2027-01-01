@@ -1,0 +1,23 @@
+{
+  "title": "Reglamento de Pólizas de Microseguros",
+  "state": "verified",
+  "inventory_row": "90010",
+  "start": "2016-05-25",
+  "articles": 25,
+  "captures": [
+    {
+      "id": "H1154113",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "Artículo Segundo.- Modificar el literal x)"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-microseguros-sbs-2829-2016",
+    "date": "2024-07-04",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+      "^Artículo Segundo\\.- Modificar el literal[\\s\\S]*\\Z"
+    ]
+  }
+}

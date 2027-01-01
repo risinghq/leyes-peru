@@ -1,0 +1,23 @@
+{
+  "title": "Ley de Promoción del Desarrollo de la Industria del Gas Natural",
+  "state": "verified",
+  "inventory_row": "10001",
+  "start": "1999-06-05",
+  "articles": 11,
+  "captures": [
+    {
+      "id": "H785067",
+      "first_line": "Artículo 1.- Objeto de la Ley",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su promulgación."
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-promocion-gas-natural-ley-27133",
+    "date": "2022-01-13",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto de la Ley$)",
+      "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+    ]
+  }
+}

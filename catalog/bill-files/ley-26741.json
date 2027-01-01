@@ -1,0 +1,26 @@
+{
+  "bill": "02364/1996-CR",
+  "joined_bills": [
+    "02381/1996-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/AAD43D911425207805257777005672D3?OpenDocument",
+  "steps": [
+    {
+      "date": "1996-12-27",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el texto sustitutorio del Proyecto de Ley Nº 2364/96-CR; rectificada la votación, ratificó el resultado por 47 votos a favor, 6 en contra y 8 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/D4C9DE800D0BE9E9052578160059BD3A/$FILE/PLO-1996-24A.pdf#page=9",
+      "tally": {
+        "in_favor": 47,
+        "against": 6,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "1997-01-11",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26741",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/d20ca1b96ba045e40525777700564cb4/$FILE/L%2026741.pdf"
+    }
+  ]
+}

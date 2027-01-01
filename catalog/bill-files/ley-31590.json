@@ -1,0 +1,144 @@
+{
+  "bill": "01120/2021-CR",
+  "joined_bills": [
+    "01096/2021-CR",
+    "01687/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-11-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "31590 - FE DE ERRATAS"
+    },
+    {
+      "date": "2022-10-26",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31590 - LEY QUE REGULA LA TENENCIA COMPARTIDA, MODIFICA LOS ARTÍCULOS 81, 82, 83 Y 84 DEL CÓDIGO DE LOS NIÑOS Y ADOLESCENTES"
+    },
+    {
+      "date": "2022-10-24",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31590"
+    },
+    {
+      "date": "2022-10-24",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE REGULA LA TENENCIA COMPARTIDA, MODIFICA LOS ARTÍCULOS 81, 82, 83 Y 84 DEL CÓDIGO DE LOS NIÑOS · Y ADOLESCENTES (INSISTENCIA)"
+    },
+    {
+      "date": "2022-10-13",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN DE LA INSISTENCIA (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTkwMzI=/pdf"
+    },
+    {
+      "date": "2022-10-13",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN PRESENTADA POR LA CONGRESISTA LUQUE IBARRA"
+    },
+    {
+      "date": "2022-10-13",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 68 votos a favor, 28 en contra y 18 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTI5NjI=/pdf",
+      "tally": {
+        "in_favor": 68,
+        "against": 28,
+        "abstain": 18
+      }
+    },
+    {
+      "date": "2022-09-14",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE SETIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-07-15",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-07-04",
+      "state": "CON DICTAMEN",
+      "detail": "Mujer y Familia · EN MAYORÍA - INSISTENCIA - INSISTENCIA (EN RELATORÍA 04/07/22)"
+    },
+    {
+      "date": "2022-05-18",
+      "state": "EN COMISIÓN",
+      "detail": "Mujer y Familia"
+    },
+    {
+      "date": "2022-05-18",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA DE LEY OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "date": "2022-04-26",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 132 - LEY QUE REGULA LA TENENCIA COMPARTIDA, MODIFICA LOS ARTÍCULOS 81, 82, 83 Y 84 DEL CÓDIGO DE LOS NIÑOS Y ADOLESCENTES"
+    },
+    {
+      "date": "2022-04-21",
+      "state": "APROBADO",
+      "detail": "EL CONGRESISTA PARIONA SINCHE SOLICITA DEJAR SIN EFECTO LA RECONSIDERACIÓN PRESENTADA",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjEzNzQ=/pdf"
+    },
+    {
+      "date": "2022-04-11",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA EXONERACIÓN DE LA SEGUNDA VOTACIÓN PRESENTADA POR EL CONGRESISTA PARIONA SINCHE"
+    },
+    {
+      "date": "2022-04-07",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 78 votos a favor, 11 en contra y 18 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTk2Nzk=/pdf",
+      "tally": {
+        "in_favor": 78,
+        "against": 11,
+        "abstain": 18
+      }
+    },
+    {
+      "date": "2022-04-07",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 76 votos a favor, 10 en contra y 20 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTk2ODM=/pdf",
+      "tally": {
+        "in_favor": 76,
+        "against": 10,
+        "abstain": 20
+      }
+    },
+    {
+      "date": "2022-04-07",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE LA MUJER (RECHAZADA)"
+    },
+    {
+      "date": "2022-04-07",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE LA MUJER - LEY QUE REGULA LA TENENCIA COMPARTIDA, MODIFICA LOS ARTÍCULOS 81, 82, 83 Y 84 DEL CÓDIGO DE LOS NIÑOS Y ADOLECENTES"
+    },
+    {
+      "date": "2022-03-08",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "EXONERACIÓN DE PLAZO DE PUBLICACIÓN DEL DICTAMEN DE LA COMISIÓN DE MUJER Y EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE JUSTICIA, Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-03-07",
+      "state": "CON DICTAMEN",
+      "detail": "Mujer y Familia · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE REGULA LA TENENCIA COMPARTIDA, MODIFICA LOS ARTÍCULOS 81, 82, 83 Y 84 DEL CÓDIGO DE LOS NIÑOS Y ADOLECENTES"
+    },
+    {
+      "date": "2022-01-12",
+      "state": "EN COMISIÓN",
+      "detail": "Mujer y Familia · Justicia y Derechos Humanos · LEY QUE GARANTIZA LA APLICACIÓN DE LA TENENCIA COMPARTIDA, MODIFICANDO EL CÓDIGO DE LOS NIÑOS Y ADOLESCENTES"
+    },
+    {
+      "date": "2022-01-11",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE GARANTIZA LA APLICACIÓN DE LA TENENCIA COMPARTIDA, MODIFICANDO EL CÓDIGO DE LOS NIÑOS Y ADOLESCENTES"
+    }
+  ]
+}

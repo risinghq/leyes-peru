@@ -1,0 +1,22 @@
+{
+  "title": "Ley Orgánica de Gobiernos Regionales",
+  "state": "verified",
+  "inventory_row": "33",
+  "start": "2002-11-19",
+  "articles": 92,
+  "captures": [
+    {
+      "id": "H835780",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su promulgación."
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-organica-gobiernos-regionales-ley-27867",
+    "date": "2024-07-21",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  }
+}

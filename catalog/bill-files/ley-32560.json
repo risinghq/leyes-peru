@@ -1,0 +1,139 @@
+{
+  "bill": "09225/2024-CR",
+  "joined_bills": [
+    "05978/2023-CR",
+    "06354/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2026-03-22",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32560 - LEY QUE PROMUEVE LA GENERACIÓN ELÉCTRICA DE ORIGEN NUCLEAR Y LA INSTALACIÓN DE REACTORES MODULARES PEQUEÑOS (SMR) EN EL PAÍS"
+    },
+    {
+      "date": "2026-03-20",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE PROMUEVE LA GENERACIÓN ELÉCTRICA DE ORIGEN NUCLEAR Y LA INSTALACIÓN DE REACTORES MODULARES PEQUEÑOS (SMR) EN EL PAÍS (ALLANAMIENTO)"
+    },
+    {
+      "date": "2026-03-12",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ALLANAMIENTO · 73 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzg4MTUx/pdf",
+      "tally": {
+        "in_favor": 73,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2025-11-17",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 17 DE NOVIEMBRE DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-07-26",
+      "state": "ORDEN DEL DÍA",
+      "detail": "POR CULMINACIÓN DE LEGISLATURA 2024 -2025"
+    },
+    {
+      "date": "2025-06-13",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 13 DE JUNIO DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-05-26",
+      "state": "CON DICTAMEN",
+      "detail": "Energía y Minas · POR UNANIMIDAD - ALLANAMIENTO - LEY QUE PROMUEVE LA GENERACIÓN ELÉCTRICA DE ORIGEN NUCLEAR Y LA INSTALACIÓN DE REACTORES MODULARES PEQUEÑOS (SMR) EN EL PAÍS (EN RELATORÍA 27/05/2025)"
+    },
+    {
+      "date": "2025-04-29",
+      "state": "EN COMISIÓN",
+      "detail": "Energía y Minas"
+    },
+    {
+      "date": "2025-04-29",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+    },
+    {
+      "date": "2025-04-07",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 237 - LEY QUE PROMUEVE LA GENERACIÓN ELÉCTRICA DE ORIGEN NUCLEAR Y LA INSTALACIÓN DE REACTORES MODULARES PEQUEÑOS (SMR) EN EL PAÍS"
+    },
+    {
+      "date": "2025-04-03",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN (APROBADA) · 70 votos a favor, 2 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc3Nzg3/pdf",
+      "tally": {
+        "in_favor": 70,
+        "against": 2,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2025-03-20",
+      "state": "ACLARACIÓN",
+      "detail": "ACLARACIÓN PRESENTADA POR LA COMISIÓN DE ENERGÍA Y MINAS (EN RELATORÍA 20/03/2025)"
+    },
+    {
+      "date": "2025-03-13",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjY5OTc4/pdf"
+    },
+    {
+      "date": "2025-03-13",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "LA CONGRESISTA LUQUE IBARRA PRESENTÓ RECONSIDERACIÓN A LA EXONERACIÓN DE SEGUNDA VOTACIÓN"
+    },
+    {
+      "date": "2025-03-13",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 72 votos a favor, 2 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjY5OTc1/pdf",
+      "tally": {
+        "in_favor": 72,
+        "against": 2,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2025-03-13",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 71 votos a favor, 2 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjY5OTY1/pdf",
+      "tally": {
+        "in_favor": 71,
+        "against": 2,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2025-03-13",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 13 DE MARZO DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-03-10",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 10 DE MARZO DE 2025, TOMÓ CONOCIMIENTO DE LOS DICTÁMENES Y LOS INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2024-12-10",
+      "state": "CON DICTAMEN",
+      "detail": "Energía y Minas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE PROMUEVE LA GENERACIÓN ELÉCTRICA DE ORIGEN NUCLEAR Y LA INSTALACIÓN DE REACTORES MODULARES PEQUEÑOS (SMR) EN EL PAÍS"
+    },
+    {
+      "date": "2024-10-17",
+      "state": "EN COMISIÓN",
+      "detail": "Energía y Minas"
+    },
+    {
+      "date": "2024-10-16",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE REGULA LA GENERACIÓN DE ENERGÍA ELÉCTRICA CON TECNOLOGÍA NUCLEAR."
+    }
+  ]
+}

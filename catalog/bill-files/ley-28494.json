@@ -1,0 +1,33 @@
+{
+  "bill": "10917/2003-CR",
+  "joined_bills": [
+    "11511/2004-CR",
+    "11535/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/10917",
+  "steps": [
+    {
+      "date": "2005-03-17",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 70 votos a favor, ninguno en contra y 3 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/6c5583cdc1eac0080525747c007504b9/$FILE/AV10917170305.pdf#page=2",
+      "tally": {
+        "in_favor": 70,
+        "against": 0,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2005-03-17",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La Junta de Portavoces dispensó el texto de la segunda votación. El Pleno no votó la dispensa.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/cd19c6d9f7195a670525747c00751aef/$FILE/JP10917170305.pdf"
+    },
+    {
+      "date": "2005-04-14",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28494",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/e944ef843e930f300525747c007548a5/$FILE/28494.pdf"
+    }
+  ]
+}

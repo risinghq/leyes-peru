@@ -1,0 +1,20 @@
+[
+  {
+    "unit": "3",
+    "begins": "Comisario o Jefe de División, Departamento de",
+    "kind": "extraction",
+    "detail": "El lector de la publicación deforma, une o separa palabras, o las lee en otro orden. El impreso dice lo mismo que la captura."
+  },
+  {
+    "unit": "3",
+    "begins": "Comisaría, Departamento o Sección de Investig",
+    "kind": "extraction",
+    "detail": "El lector de la publicación deforma, une o separa palabras, o las lee en otro orden. El impreso dice lo mismo que la captura."
+  },
+  {
+    "unit": "3",
+    "begins": "Jefe de Destacamento o Puesto de Vigilancia d",
+    "kind": "extraction",
+    "detail": "El lector de la publicación deforma, une o separa palabras, o las lee en otro orden. El impreso dice lo mismo que la captura."
+  }
+]

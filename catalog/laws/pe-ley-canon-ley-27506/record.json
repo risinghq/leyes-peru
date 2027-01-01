@@ -1,0 +1,35 @@
+{
+  "title": "Ley de Canon",
+  "state": "verified",
+  "start": "2001-07-11",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-27506",
+      "elperuano-decreto-de-urgencia-001-2002",
+      "elperuano-ley-28077",
+      "elperuano-ley-28322",
+      "elperuano-ley-29281",
+      "elperuano-ley-30512",
+      "elperuano-ley-30848",
+      "H810022",
+      "elperuano-ley-32196",
+      "elperuano-ley-32460",
+      "congreso-ley-32515"
+    ]
+  },
+  "articles": 16,
+  "captures": [
+    {
+      "id": "H810022",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su"
+    }
+  ],
+  "additions": {
+    "H810022:465": {
+      "annotation": "H810022:487",
+      "act": "ley-31720"
+    }
+  }
+}

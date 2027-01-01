@@ -1,0 +1,21 @@
+{
+  "title": "Reglamento de los requisitos para la autorización de realización de publicidad estatal establecidos en la Ley 28874",
+  "state": "verified",
+  "inventory_row": "120034",
+  "start": "2023-05-24",
+  "articles": 13,
+  "captures": [
+    {
+      "id": "H1350129",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-publicidad-estatal-ds-064-2023-pcm",
+    "date": "2023-05-24",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+    ]
+  }
+}

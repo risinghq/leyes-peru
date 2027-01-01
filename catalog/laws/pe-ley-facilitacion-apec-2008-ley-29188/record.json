@@ -1,0 +1,30 @@
+{
+  "title": "Ley de facilitación para el ingreso y salida de bienes en el marco de la APEC 2008 y de la V Cumbre de Jefes de Estado y de Gobierno de América Latina y El Caribe - Unión Europea",
+  "state": "verified",
+  "start": "2008-02-09",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-29188"
+    ]
+  },
+  "notice": "Esta ley esperaba su reglamento, el Decreto Supremo 020-2008-EF, publicado el 8 de febrero de 2008.",
+  "articles": 8,
+  "captures": [
+    {
+      "id": "H957388",
+      "first_line": "Artículo 1.- Objeto de la Ley",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su"
+    }
+  ],
+  "own_starts": [
+    {
+      "start": "2008-01-13",
+      "units": [
+        "transitorias-primera"
+      ],
+      "clause": "excepto la Primera Disposición Transitoria que estará vigente desde el día siguiente de publicada la presente Ley",
+      "source": "https://busquedas.elperuano.pe/api/archivo/file/7p0MxcOXaNFBRzO-ePV787/*/NL20080112.pdf"
+    }
+  ]
+}

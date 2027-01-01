@@ -1,0 +1,30 @@
+{
+  "bill": "08753/2003-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/08753",
+  "steps": [
+    {
+      "date": "2004-01-29",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 64 votos a favor, 2 en contra y 9 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/370ab85d381335e1052574c7005521ac/$FILE/AV08753290104.pdf#page=2",
+      "tally": {
+        "in_favor": 64,
+        "against": 2,
+        "abstain": 9
+      }
+    },
+    {
+      "date": "2004-01-29",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 08753/2003-PE imprime «Dispensado 2da Votación - Ac.J.Portavoces».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/152002005668CBF405256DCD0077D6A1"
+    },
+    {
+      "date": "2004-03-02",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28184",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/521c721f13116f17052574a200553ead/$FILE/28184.pdf"
+    }
+  ]
+}

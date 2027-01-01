@@ -1,0 +1,28 @@
+{
+  "title": "Ley del Contrato de Seguro",
+  "state": "verified",
+  "inventory_row": "90010",
+  "start": "2013-05-26",
+  "articles": 139,
+  "titles_on_their_line": {
+    "except": [
+      "H1068058:49"
+    ]
+  },
+  "captures": [
+    {
+      "id": "H1068058",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-contrato-seguro-ley-29946",
+    "date": "2024-07-04",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+    ]
+  }
+}

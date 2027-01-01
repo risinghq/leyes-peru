@@ -1,0 +1,80 @@
+{
+  "bill": "00611/2021-CR",
+  "joined_bills": [
+    "00840/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-03-05",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31431 - LEY QUE INCORPORA AL PROFESIONAL ODONTÓLOGO EN LA COMUNIDAD EDUCATIVA"
+    },
+    {
+      "date": "2022-03-04",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE INCORPORA AL PROFESIONAL ODONTÓLOGO EN LA COMUNIDAD EDUCATIVA (PROMULGACIÓN)"
+    },
+    {
+      "date": "2022-03-03",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31431"
+    },
+    {
+      "date": "2022-02-08",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 86 - LEY QUE INCORPORA AL PROFESIONAL ODONTÓLOGO EN LA COMUNIDAD EDUCATIVA"
+    },
+    {
+      "date": "2022-02-02",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE 2DA. VOTACIÓN · 79 votos a favor, 0 en contra y 24 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQwNzM=/pdf",
+      "tally": {
+        "in_favor": 79,
+        "against": 0,
+        "abstain": 24
+      }
+    },
+    {
+      "date": "2022-02-02",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN · 81 votos a favor, 0 en contra y 24 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQwNzQ=/pdf",
+      "tally": {
+        "in_favor": 81,
+        "against": 0,
+        "abstain": 24
+      }
+    },
+    {
+      "date": "2022-02-02",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN – RECONSIDERACIÓN DE LA CUESTIÓN PREVIA (APROBADA)"
+    },
+    {
+      "date": "2022-02-02",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN PRESENTADA POR EL CONGRESISTA CERRÓN ROJAS A LA VOTACIÓN DE LA CUESTIÓN PREVIA EFECTUADA EN LA SESIÓN DEL PLENO DEL 02/02/2022"
+    },
+    {
+      "date": "2022-02-02",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE EDUCACIÓN Y PASE A LA COMISIÓN DE SALUD (APROBADA)"
+    },
+    {
+      "date": "2022-01-21",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE EDUCACIÓN Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2021-11-03",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2021-11-03",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE INCORPORA AL PROFESIONAL ODONTÓLOGO EN LA COMUNIDAD EDUCATIVA"
+    }
+  ]
+}

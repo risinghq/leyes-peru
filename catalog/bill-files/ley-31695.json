@@ -1,0 +1,116 @@
+{
+  "bill": "00847/2021-CR",
+  "joined_bills": [
+    "00329/2021-CR",
+    "00829/2021-CR",
+    "01285/2021-CR",
+    "01702/2021-CR",
+    "01725/2021-CR",
+    "01927/2021-CR",
+    "02121/2021-CR",
+    "02265/2021-CR",
+    "02873/2022-CR",
+    "02969/2022-CR",
+    "03372/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2023-02-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31695 - LEY QUE MODIFICA EL ARTÍCULO 33 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL, A FIN DE AMPLIAR LA PERMANENCIA DE LOS DIRECTIVOS DE INSTITUCIONES EDUCATIVAS Y ESPECIALISTAS EN EDUCACIÓN EN SUS CARGOS, SUJETA A LA APROBACIÓN DE LA EVALUACIÓN DE DESEMPEÑO"
+    },
+    {
+      "date": "2023-02-27",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31695"
+    },
+    {
+      "date": "2023-02-16",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 153 - LEY QUE MODIFICA EL ARTÍCULO 33 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL, A FIN DE AMPLIAR LA PERMANENCIA DE LOS DIRECTIVOS DE INSTITUCIONES EDUCATIVAS Y ESPECIALISTAS EN EDUCACIÓN EN SUS CARGOS, SUJETA A LA APROBACIÓN DE LA EVALUACIÓN DE DESEMPEÑO"
+    },
+    {
+      "date": "2023-02-09",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA SEGUNDA VOTACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTg0Nzg=/pdf"
+    },
+    {
+      "date": "2023-01-16",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN DE LA SEGUNDA VOTACIÓN, PRESENTADA POR EL CONGRESISTA PAREDES GONZALES"
+    },
+    {
+      "date": "2023-01-16",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 75 votos a favor, 28 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTg0NDU=/pdf",
+      "tally": {
+        "in_favor": 75,
+        "against": 28,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2023-01-05",
+      "state": "PENDIENTE 2DA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN DEL TEXTO SUSTITUTORIO (RECHAZADA)"
+    },
+    {
+      "date": "2023-01-05",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN DEL PROYECTO DE LEY 329 Y OTROS, PRESENTADA POR EL CONGRESISTA TELLO MONTES"
+    },
+    {
+      "date": "2023-01-05",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 63 votos a favor, 40 en contra y 9 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTg0MDE=/pdf",
+      "tally": {
+        "in_favor": 63,
+        "against": 40,
+        "abstain": 9
+      }
+    },
+    {
+      "date": "2023-01-05",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN DE LA CUESTIÓN PREVIA, PRESENTADA POR EL CONGRESISTA TELLO MONTES"
+    },
+    {
+      "date": "2023-01-05",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE EDUCACIÓN (RECHAZADA)"
+    },
+    {
+      "date": "2023-01-05",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE EDUCACIÓN (RECHAZADA)"
+    },
+    {
+      "date": "2023-01-05",
+      "state": "EN DEBATE - PLENO",
+      "detail": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 3372 AL DICTAMEN DE LA COMISIÓN DE EDUCACIÓN RECAÍDO EN EL PROYECTO DE LEY 329 Y OTROS"
+    },
+    {
+      "date": "2022-11-15",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 15 DE NOVIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-10-27",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL ARTÍCULO 33 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL, A FIN DE AMPLIAR LA PERMANENCIA DE LOS DIRECTIVOS DE INSTITUCIONES EDUCATIVAS Y ESPECIALISTAS EN EDUCACIÓN EN SUS CARGOS, SUJETA A LA APROBACIÓN DE LA EVALUACIÓN DE DESEMPEÑO (EN RELATORÍA 27/20/2022)"
+    },
+    {
+      "date": "2021-11-30",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2021-11-25",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE DEFIENDE EL PRINCIPIO DE PROGRESIÓN Y MERITOCRACIA PARA DIRECTORES DE COLEGIOS PÚBLICOS Y MODIFICA EL ARTÍCULO 33 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "bill": "00054/2011-CR",
+  "joined_bills": [
+    "00059/2011-CR",
+    "00063/2011-CR",
+    "00068/2011-CR",
+    "00071/2011-CR",
+    "00251/2011-CR",
+    "00252/2011-CR",
+    "00253/2011-CR",
+    "00254/2011-CR",
+    "00474/2011-CR",
+    "01213/2011-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00054",
+  "steps": [
+    {
+      "date": "2012-07-04",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La Comisión Permanente aprobó el texto en primera votación por 11 votos a favor, 10 en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/8bd73d99ed8f1a1e05257b01004d55cd/$FILE/AVVP0005404072012.pdf#page=2",
+      "tally": {
+        "in_favor": 11,
+        "against": 10,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2012-07-13",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00054/2011-CR imprime «Dispensado 2da Votación - Ac. JUNTA DE PORTAVOCES.-».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/2A374021ED46450A0525838500627079"
+    },
+    {
+      "date": "2012-07-19",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29903",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//ExpVirPal/Normas_Legales/29903-LEY.pdf"
+    }
+  ]
+}

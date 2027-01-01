@@ -1,0 +1,66 @@
+{
+  "bill": "06889/2023-CR",
+  "joined_bills": [
+    "06322/2023-CR",
+    "07007/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-06-07",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32374 - LEY QUE MODIFICA EL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, PARA INCORPORAR EL USO DE LA TECNOLOGÍA DIGITAL EN LA REMISIÓN DE LA CARPETA FISCAL, EN LA DECLARACIÓN DEL IMPUTADO Y EN LAS DILIGENCIAS DE LA INVESTIGACIÓN PREPARATORIA"
+    },
+    {
+      "date": "2025-05-19",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 303 - LEY QUE MODIFICA EL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, PARA INCORPORAR EL USO DE LA TECNOLOGÍA DIGITAL EN LA REMISIÓN DE LA CARPETA FISCAL, EN LA DECLARACIÓN DEL IMPUTADO Y EN LAS DILIGENCIAS DE LA INVESTIGACIÓN PREPARATORIA"
+    },
+    {
+      "date": "2025-05-19",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 303 - LEY QUE MODIFICA EL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, PARA INCORPORAR EL USO DE LA TECNOLOGÍA DIGITAL EN LA REMISIÓN DE LA CARPETA FISCAL, EN LA DECLARACIÓN DEL IMPUTADO Y EN LAS DILIGENCIAS DE LA INVESTIGACIÓN PREPARATORIA"
+    },
+    {
+      "date": "2025-05-14",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 96 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIzMzc3/pdf",
+      "tally": {
+        "in_favor": 96,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2025-04-10",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 62 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIzMzgx/pdf",
+      "tally": {
+        "in_favor": 62,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2025-04-03",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 3 DE ABRIL DE 2025, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN RESPECTO DEL PROYECTO DE LEY 7007 Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-03-13",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, PARA INCORPORAR EL USO DE LA TECNOLOGÍA DIGITAL EN LA REMISIÓN DE LA CARPETA FISCAL, EN LA DECLARACIÓN DEL IMPUTADO Y EN LAS DILIGENCIAS DE LA INVESTIGACIÓN PREPARATORIA (EN RELATORÍA 03/04/2025)"
+    },
+    {
+      "date": "2024-01-29",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2024-01-26",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO N° 957 NUEVO CÓDIGO PROCESAL PENAL QUE INCORPORA LA DECLARACIÓN DEL IMPUTADO POR MEDIO TECNOLÓGICO EN EL CASO QUE NO RESIDA EN EL LUGAR · O CERCA DE DONDE DEBE PRESTAR DECLARACIÓN"
+    }
+  ]
+}

@@ -22,15 +22,15 @@ class HistoryTest(WithFolder):
         self.export("history")
         repository = self.folder / "history"
 
-        lines = git(repository, "blame", "--line-porcelain", "constitucion/articulos/89.md").splitlines()
+        lines = git(repository, "blame", "--line-porcelain", "constitution/articles/89.md").splitlines()
         printed = next(i for i, line in enumerate(lines) if line.startswith("\t") and "Pueblo Afroperuano" in line)
         previous = max(i for i, line in enumerate(lines[:printed]) if line.startswith("\t"))
         message = git(repository, "show", "--no-patch", "--format=%B", lines[previous + 1].split()[0])
 
-        self.assertIn("Norma: ley-32189\n", message)
-        self.assertIn("Publicacion: 2024-12-11\n", message)
-        self.assertIn("Votacion: 32189-2024-11-20 · segunda votación · aprobado\n", message)
-        self.assertIn("Captura: H682678 sha256:", message)
+        self.assertIn("Act: ley-32189\n", message)
+        self.assertIn("Publication: 2024-12-11\n", message)
+        self.assertIn("Vote: 32189-2024-11-20 · second-vote · approved\n", message)
+        self.assertIn("Capture: H682678 sha256:", message)
 
     def test_it_does_not_write_over_a_target_with_files(self):
         (self.folder / "own.txt").write_text("foreign", encoding="utf-8")

@@ -1,0 +1,28 @@
+{
+  "date": "2022-01-21",
+  "body": "Pleno del Congreso",
+  "session": "PLO-2021-26",
+  "stage": "second-vote",
+  "text": "Segunda votación del texto aprobado el 31 de mayo de 2021",
+  "result": "short-of-the-required-votes",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2022/sesi%C3%B3n_26_-_plo_2021_(21-1-2022).pdf#page=73",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 83,
+      "against": 26,
+      "abstain": 5,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2022/sesi%C3%B3n_26_-_plo_2021_(21-1-2022).pdf#page=73"
+    }
+  ],
+  "roll_call": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIyOTc=/pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 83,
+      "against": 26,
+      "abstain": 5
+    }
+  }
+}

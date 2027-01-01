@@ -1,0 +1,65 @@
+{
+  "bill": "00351/2021-CR",
+  "joined_bills": [
+    "00314/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-01-06",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31390 - LEY QUE RECONOCE A LOS AUXILIARES DE EDUCACIÓN COMO PARTE DE LA COMUNIDAD EDUCATIVA EN LA LEY GENERAL DE EDUCACIÓN"
+    },
+    {
+      "date": "2022-01-05",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31390"
+    },
+    {
+      "date": "2021-12-14",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 35 - LEY QUE RECONOCE A LOS AUXILIARES DE EDUCACIÓN COMO PARTE DE LA COMUNIDAD EDUCATIVA EN LA LEY GENERAL DE EDUCACIÓN"
+    },
+    {
+      "date": "2021-12-09",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 107 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/ODgzOA==/pdf",
+      "tally": {
+        "in_favor": 107,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2021-12-09",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 109 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTY5MTc=/pdf",
+      "tally": {
+        "in_favor": 109,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2021-12-09",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ACUMULACIÓN DEL PROYECTO DE LEY 351/2021-CR"
+    },
+    {
+      "date": "2021-11-18",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · POR UNANIMIDAD - LEY QUE RECONOCE A LOS AUXILIARES DE EDUCACIÓN COMO PARTE DE LA COMUNIDAD EDUCATIVA EN LA LEY GENERAL DE EDUCACIÓN"
+    },
+    {
+      "date": "2021-10-06",
+      "state": "EN COMISIÓN",
+      "detail": "Presupuesto y Cuenta General de la República · Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2021-10-01",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL ARTÍCULO 5 DE LA LEY 30493, LEY QUE REGULA LA POLÍTICA REMUNERATIVA DEL AUXILIAR DE EDUCACIÓN EN LAS INSTITUCIONES EDUCATIVAS PÚBLICAS, EN EL MARCO DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL"
+    }
+  ]
+}

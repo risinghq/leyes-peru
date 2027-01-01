@@ -1,0 +1,40 @@
+{
+  "date": "2023-06-08",
+  "body": "Pleno del Congreso",
+  "session": "SLO-2022-12D",
+  "stage": "preliminary-motion",
+  "text": "Cuestión previa sobre el texto que restablece la bicameralidad",
+  "result": "rejected",
+  "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA5NjE3/pdf#page=2",
+  "tallies": [
+    {
+      "scope": "Totales impresos en el reporte digital",
+      "in_favor": 37,
+      "against": 70,
+      "abstain": 7,
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA5NjE3/pdf#page=2"
+    }
+  ],
+  "roll_call": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA5NjE3/pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 37,
+      "against": 70,
+      "abstain": 7
+    }
+  },
+  "statements": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA5NjE3/pdf#page=2",
+    "locator": "Al pie del reporte digital",
+    "in_favor": [
+      "Palacios Huamán",
+      "Mita Alanoca"
+    ],
+    "against": [
+      "Trigozo Reátegui",
+      "Camones Soriano"
+    ]
+  }
+}

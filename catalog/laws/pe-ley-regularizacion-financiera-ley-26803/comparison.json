@@ -1,0 +1,62 @@
+[
+  {
+    "unit": "3",
+    "begins": "g) Por los Consejos Transitorios de Administr",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "reference",
+    "begins": "c por los proyectos especiales del inade excl",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unit": "reference",
+    "begins": "60 y al contado en cuyo caso la deuda se redu",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unit": "reference",
+    "begins": "asimismo los deudores que se acojan a la moda",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unit": "reference",
+    "begins": "comuniquese al señor presidente de la republi",
+    "kind": "not-of-the-law",
+    "detail": "Encabezado, fórmula, firma o texto de otra norma de la misma página."
+  },
+  {
+    "unit": "reference",
+    "begins": "e creditos otorgados por la banca de fomento e",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unit": "reference",
+    "begins": "la deuda tributaria susceptible de acogimient",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unit": "reference",
+    "begins": "mediante reglamento se establecera el procedi",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unit": "reference",
+    "begins": "los deudores a su eleccion podran pagar parte",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unit": "reference",
+    "begins": "articulo 2 las personas naturales o juridicas",
+    "kind": "not-of-the-law",
+    "detail": "Encabezado, fórmula, firma o texto de otra norma de la misma página."
+  }
+]

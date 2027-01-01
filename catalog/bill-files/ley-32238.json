@@ -1,0 +1,76 @@
+{
+  "bill": "07712/2023-CR",
+  "joined_bills": [
+    "08306/2023-CR",
+    "08354/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-01-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32238 - LEY QUE PROMUEVE LA UNIDAD FAMILIAR EN LA CARRERA PÚBLICA MAGISTERIAL, MODIFICANDO EL ARTÍCULO 68 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL"
+    },
+    {
+      "date": "2025-01-09",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32238"
+    },
+    {
+      "date": "2024-12-16",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 134 - LEY QUE PROMUEVE LA UNIDAD FAMILIAR EN LA CARRERA PÚBLICA MAGISTERIAL, MODIFICANDO EL ARTÍCULO 68 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL"
+    },
+    {
+      "date": "2024-11-29",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 97 votos a favor, 0 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU3ODAy/pdf",
+      "tally": {
+        "in_favor": 97,
+        "against": 0,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2024-11-29",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 102 votos a favor, 0 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQwOTk2/pdf",
+      "tally": {
+        "in_favor": 102,
+        "against": 0,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2024-11-29",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN - LEY QUE PROMUEVE LA UNIDAD FAMILIAR EN LA CARRERA PÚBLICA MAGISTERIAL, MODIFICANDO EL ARTÍCULO 68 DE LA LEY 29944, LEY · DE REFORMA MAGISTERIAL"
+    },
+    {
+      "date": "2024-11-29",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 29 DE NOVIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-09-03",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 3 DE SETIEMBRE DE 2024, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2024-08-07",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE PROMUEVE LA UNIDAD FAMILIAR EN LA CARRERA PÚBLICA MAGISTERIAL, MODIFICANDO EL ARTÍCULO 68 DE LA LEY 29944, LEY DE REFORMA MAGISTERIAL (EN RELATORÍA 07/08/2024)"
+    },
+    {
+      "date": "2024-05-02",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2024-04-29",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE PROMUEVE LA UNIDAD FAMILIAR EN LA CARRERA PÚBLICA MAGISTERIAL, MODIFICANDO EL ARTÍCULO 68° DE LA LEY N° 29944, LEY DE REFORMA MAGISTERIAL"
+    }
+  ]
+}

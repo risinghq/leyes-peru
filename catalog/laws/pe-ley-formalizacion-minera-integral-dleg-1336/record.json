@@ -1,0 +1,23 @@
+{
+  "title": "Decreto Legislativo que establece disposiciones para el proceso de formalización minera integral",
+  "state": "verified",
+  "start": "2017-01-07",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1336",
+      "elperuano-fe-de-erratas-decreto-legislativo-1336"
+    ]
+  },
+  "articles": 26,
+  "without_final_stop": [
+    "H1171584:521"
+  ],
+  "captures": [
+    {
+      "id": "H1171584",
+      "first_line": "TITULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ]
+}

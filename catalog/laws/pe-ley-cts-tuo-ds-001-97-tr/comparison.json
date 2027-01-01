@@ -1,0 +1,35 @@
+[
+  {
+    "unit": "55",
+    "begins": "El saldo del depósito y sus",
+    "kind": "variant",
+    "detail": "La edición dice «Si hubiera hijos menores»; la captura, «Si hubieran»."
+  },
+  {
+    "unit": "transitorias-decimo-quinta",
+    "begins": "Los incrementos de remuneraciones",
+    "kind": "unpublished-erratum",
+    "detail": "La captura dice «imcorporarán» por «incorporarán»."
+  },
+  {
+    "unit": "derogatorias-y-finales-cuarta",
+    "begins": "Sin perjuicio de las normas que",
+    "kind": "extraction",
+    "detail": "Un aviso de la edición tapa las últimas palabras del párrafo."
+  },
+  {
+    "unit": "derogatorias-y-finales-setima",
+    "begins": "Si se hubieren efectuado pagos diminutos",
+    "kind": "extraction",
+    "detail": "Un aviso de la edición tapa las últimas palabras del párrafo."
+  },
+  {
+    "unit": "41",
+    "begins": "El trabajador en caso de ser diagnosticado",
+    "kind": "reference-erratum",
+    "detail": "La edición conserva el primer párrafo y anuncia en una nota la Ley 32322, sin transcribir el segundo.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32322-TXM.pdf"
+    ]
+  }
+]

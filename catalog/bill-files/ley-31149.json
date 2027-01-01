@@ -1,0 +1,35 @@
+{
+  "bill": "05297/2020-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05297",
+  "steps": [
+    {
+      "date": "2021-02-18",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto sustitutorio por 89 votos a favor, ninguno en contra y 10 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0529720210218.pdf#page=2",
+      "tally": {
+        "in_favor": 89,
+        "against": 0,
+        "abstain": 10
+      }
+    },
+    {
+      "date": "2021-02-18",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno acordó exonerar el proyecto de la segunda votación por 85 votos a favor, ninguno en contra y 11 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0529720210218--.pdf#page=2",
+      "tally": {
+        "in_favor": 85,
+        "against": 0,
+        "abstain": 11
+      }
+    },
+    {
+      "date": "2021-03-31",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31149",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31149-LEY.pdf"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "bill": "04267/2018-CGR",
+  "joined_bills": [
+    "04326/2018-CR",
+    "05283/2020-CGR",
+    "05902/2020-CR",
+    "06252/2020-CR",
+    "06406/2020-CR",
+    "07070/2020-CR",
+    "07581/2020-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/04267",
+  "steps": [
+    {
+      "date": "2021-05-21",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 100 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0426720210521.pdf#page=2",
+      "tally": {
+        "in_favor": 100,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2021-05-21",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 98 votos a favor, ninguno en contra y una abstención.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0426720210521.pdf#page=2",
+      "tally": {
+        "in_favor": 98,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2021-07-14",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó la insistencia por 94 votos a favor, ninguno en contra y 9 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVI0426720210714.pdf#page=2",
+      "tally": {
+        "in_favor": 94,
+        "against": 0,
+        "abstain": 9
+      }
+    },
+    {
+      "date": "2021-07-20",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31288",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31288-LEY.pdf"
+    }
+  ]
+}

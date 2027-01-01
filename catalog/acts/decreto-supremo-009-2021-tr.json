@@ -1,0 +1,38 @@
+{
+  "title": "Decreto Supremo 009-2021-TR. Aprueba el Reglamento de la Ley de las Trabajadoras y Trabajadores del Hogar",
+  "law": "pe-reglamento-inspeccion-trabajo-ds-019-2006-tr",
+  "publication": "2021-04-17",
+  "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1280674",
+  "kind": "reform",
+  "commencement": {
+    "start": "2021-04-18",
+    "not_before": "2021-04-18",
+    "clause": "entra en vigencia al día siguiente de su publicación",
+    "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1280674",
+    "criterion": "Artículo 3. Los numerales 23.11 y 24.25 tienen su propia fecha.",
+    "separate_starts": [
+      {
+        "units": [
+          "23"
+        ],
+        "paragraph": "23.11",
+        "start": "2021-10-07",
+        "not_before": "2021-04-18",
+        "clause": "entra en vigencia desde la puesta en funcionamiento del Registro del Trabajo del Hogar, según el plazo establecido en el numeral 1 de la Segunda Disposición Complementaria Transitoria",
+        "source": "https://busquedas.elperuano.pe/dispositivo/NL/2019169-1",
+        "criterion": "El plazo era de 120 días hábiles desde el 18 de abril de 2021. La Resolución Ministerial 243-2021-TR confirma que el sistema pasó a producción el 6 de octubre de 2021."
+      },
+      {
+        "units": [
+          "24"
+        ],
+        "paragraph": "24.25",
+        "start": "2021-10-07",
+        "not_before": "2021-04-18",
+        "clause": "entra en vigencia desde la puesta en funcionamiento del Registro del Trabajo del Hogar, según el plazo establecido en el numeral 1 de la Segunda Disposición Complementaria Transitoria",
+        "source": "https://busquedas.elperuano.pe/dispositivo/NL/2019169-1",
+        "criterion": "El plazo era de 120 días hábiles desde el 18 de abril de 2021. La Resolución Ministerial 243-2021-TR confirma que el sistema pasó a producción el 6 de octubre de 2021."
+      }
+    ]
+  }
+}

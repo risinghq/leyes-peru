@@ -1,0 +1,68 @@
+{
+  "bill": "04985/2022-PE",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-06-29",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31810 - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, RESPECTO AL ENCARGO DEL DESPACHO DE LA PRESIDENCIA DE LA REPÚBLICA Y DE SU GESTIÓN A TRAVÉS DE TECNOLOGÍAS DIGITALES"
+    },
+    {
+      "date": "2023-06-28",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31810"
+    },
+    {
+      "date": "2023-06-22",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 300 - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, RESPECTO AL ENCARGO DEL DESPACHO DE LA PRESIDENCIA DE LA REPÚBLICA Y DE SU GESTIÓN A TRAVÉS DE TECNOLOGÍAS DIGITALES"
+    },
+    {
+      "date": "2023-06-21",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 69 votos a favor, 39 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI1NzE5/pdf",
+      "tally": {
+        "in_favor": 69,
+        "against": 39,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2023-06-08",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 65 votos a favor, 37 en contra y 9 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI1NzIw/pdf",
+      "tally": {
+        "in_favor": 65,
+        "against": 37,
+        "abstain": 9
+      }
+    },
+    {
+      "date": "2023-06-08",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, RESPECTO AL ENCARGO DEL DESPACHO DE LA PRESIDENCIA DE LA REPÚBLICA Y DE SU GESTIÓN A TRAVÉS DE TECNOLOGÍAS DIGITALES"
+    },
+    {
+      "date": "2023-06-06",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 6 DE JUNIO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN LA AGENDA DEL PLENO"
+    },
+    {
+      "date": "2023-05-22",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29158, LEY ORGÁNICA DEL PODER EJECUTIVO, RESPECTO AL ENCARGO DEL DESPACHO DE LA PRESIDENCIA DE LA REPÚBLICA O SU GESTIÓN REMOTA (EN RELATORÍA 22/05/2023)"
+    },
+    {
+      "date": "2023-05-15",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento"
+    },
+    {
+      "date": "2023-05-15",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY ORGÁNICA DEL PODER EJECUTIVO PARA DESARROLLAR EL ENCARGO Y GESTIÓN REMOTA DEL DESPACHO DE LA PRESIDENCIA DE LA REPÚBLICA"
+    }
+  ]
+}

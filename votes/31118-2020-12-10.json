@@ -1,0 +1,28 @@
+{
+  "date": "2020-12-10",
+  "body": "Pleno del Congreso",
+  "session": "SLO-2020-31A",
+  "stage": "first-vote",
+  "text": "Nuevo texto que elimina la inmunidad parlamentaria, sometido otra vez a primera votación",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2020/sesion_31a_-_slo_2020_(10-12-2020).pdf#page=119",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 103,
+      "against": 14,
+      "abstain": 3,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2020/sesion_31a_-_slo_2020_(10-12-2020).pdf#page=119"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2020/sesion_31a_-_slo_2020_(10-12-2020).pdf#page=119",
+    "locator": "Llamado nominal previo al anuncio del resultado",
+    "method": "llamado oral transcrito en el Diario",
+    "tally": {
+      "in_favor": 103,
+      "against": 14,
+      "abstain": 3
+    }
+  }
+}

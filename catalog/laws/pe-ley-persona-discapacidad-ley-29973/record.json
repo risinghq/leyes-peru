@@ -1,0 +1,27 @@
+{
+  "title": "Ley General de la Persona con Discapacidad",
+  "state": "verified",
+  "inventory_row": "90011",
+  "start": "2012-12-25",
+  "repeated_numbers": [
+    "H1069864:1756",
+    "H1069864:1866"
+  ],
+  "articles": 86,
+  "captures": [
+    {
+      "id": "H1069864",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-persona-discapacidad-ley-29973",
+    "date": "2026-07-11",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  }
+}

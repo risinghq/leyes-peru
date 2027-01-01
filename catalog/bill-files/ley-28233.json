@@ -1,0 +1,26 @@
+{
+  "bill": "08240/2003-CR",
+  "joined_bills": [
+    "09013/2003-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/08240",
+  "steps": [
+    {
+      "date": "2004-05-06",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 69 votos a favor, ninguno en contra y 1 abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/64d35ca91c52a5c5052574ce007071af/$FILE/AV08240060504.pdf#page=2",
+      "tally": {
+        "in_favor": 69,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2004-05-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28233",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/ef4b6c7631a8a993052574a200595fbb/$FILE/L%2028233.pdf"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "bill": "07672/2023-CR",
+  "joined_bills": [
+    "05239/2022-CR",
+    "06531/2023-CR",
+    "06869/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-04-06",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32291 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1186, DECRETO LEGISLATIVO QUE REGULA EL USO DE LA FUERZA POR PARTE DE LA POLICÍA NACIONAL DEL PERÚ, PARA PRECISAR EL USO DE ARMAS LETALES Y NO LETALES E INCORPORAR EL USO DE ARMAS DE FUEGO EN CASO DE FLAGRANTE DELITO"
+    },
+    {
+      "date": "2025-04-04",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 235 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1186, DECRETO LEGISLATIVO QUE REGULA EL USO DE LA FUERZA POR PARTE DE LA POLICÍA NACIONAL DEL PERÚ, PARA PRECISAR EL USO DE ARMAS LETALES Y NO LETALES E INCORPORAR EL USO DE ARMAS DE FUEGO EN CASO DE FLAGRANTE DELITO (NUEVO TEXTO)"
+    },
+    {
+      "date": "2025-04-02",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 74 votos a favor, 18 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE0NDQx/pdf",
+      "tally": {
+        "in_favor": 74,
+        "against": 18,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2025-04-02",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 74 votos a favor, 17 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzA3ODcx/pdf",
+      "tally": {
+        "in_favor": 74,
+        "against": 17,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2025-04-02",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DEFENSA NACIONAL - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1186, DECRETO LEGISLATIVO QUE REGULA EL USO DE LA FUERZA POR PARTE DE LA POLICÍA NACIONAL DEL PERÚ PARA PRECISAR EL USO DE ARMAS LETALES Y NO LETALES E INCORPORAR EL USO DE ARMAS DE FUEGO EN CASO DE FLAGRANTE DELITO"
+    },
+    {
+      "date": "2025-04-01",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 1 DE ABRIL DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-03-10",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 10 DE MARZO DE 2025, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2025-01-31",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · POR UNANIMIDAD - NUEVO TEXTO - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1186, DECRETO LEGISLATIVO QUE REGULA EL USO DE LA FUERZA POR PARTE DE LA POLICÍA NACIONAL DEL PERÚ, PARA PRECISAR EL USO DE ARMAS LETALES Y NO LETALES E INCORPORAR EL USO DE ARMAS DE FUEGO EN CASO DE FLAGRANTE DELITO (EN RELATORÍA 31/1/2025)"
+    },
+    {
+      "date": "2024-12-10",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "date": "2024-12-10",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTOGRAFA OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+    },
+    {
+      "date": "2024-11-18",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 69 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1186, DECRETO LEGISLATIVO QUE REGULA EL USO DE LA FUERZA POR PARTE DE LA POLICÍA NACIONAL DEL PERÚ, PARA PRECISAR EL USO DE ARMAS LETALES Y NO LETALES E INCORPORAR EL USO DE ARMAS DE FUEGO EN CASO DE FLAGRANTE DELITO"
+    },
+    {
+      "date": "2024-11-06",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 81 votos a favor, 8 en contra y 7 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM1NTA0/pdf",
+      "tally": {
+        "in_favor": 81,
+        "against": 8,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2024-11-06",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 84 votos a favor, 5 en contra y 7 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjMzMDE4/pdf",
+      "tally": {
+        "in_favor": 84,
+        "against": 5,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2024-11-05",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 5 DE NOVIEMBRE DE 2024, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE DEFENSA NACIONAL Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-11-05",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1186, DECRETO LEGISLATIVO QUE REGULA EL USO DE LA FUERZA POR PARTE DE LA POLICÍA NACIONAL DEL PERÚ, PARA PRECISAR EL USO DE ARMAS LETALES Y NO LETALES E INCORPORAR EL USO DE ARMAS DE FUEGO EN CASO DE FLAGRANTE DELITO (EN RELATORÍA 05/11/2024)"
+    },
+    {
+      "date": "2024-04-24",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "date": "2024-04-23",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1186, PARA EL USO DE ARMAS NO LETALES EN EL CONTROL DE MULTITUDES"
+    }
+  ]
+}

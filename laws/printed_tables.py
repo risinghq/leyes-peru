@@ -31,20 +31,20 @@ def by_items(lines):
         text = clean(printed)
         if start := TABLE.fullmatch(text):
             rows = tables.setdefault(start[1], [])
-            section, group, text = "rotulo", "rotulo", start[1]
-        elif section == "rotulo" and TOPIC.match(text):
-            section, group = "filas", row_key(text, rows, line)
+            section, group, text = "caption", "rotulo", start[1]
+        elif section == "caption" and TOPIC.match(text):
+            section, group = "rows", row_key(text, rows, line)
         elif text == COLUMNS:
-            section, group = "filas", "columnas"
+            section, group = "rows", "columnas"
         elif text == NOTES:
-            section, group = "notas", "notas"
+            section, group = "notes", "notas"
         elif not text or rows is None:
             continue
-        elif section == "filas":
+        elif section == "rows":
             group = row_key(text, rows, line)
-        elif section == "notas" or NOTE.match(text):
-            section, group = "notas", note_key(text, group, rows)
-        elif section == "rotulo" and "SANCIONES)" in rows[-1][2]:
+        elif section == "notes" or NOTE.match(text):
+            section, group = "notes", note_key(text, group, rows)
+        elif section == "caption" and "SANCIONES)" in rows[-1][2]:
             group = "nombre"
         rows.append((group, line, text))
     return tables
@@ -92,7 +92,7 @@ def by_lines(lines):
     return tables
 
 
-READERS = {"numerales": by_items, "codigos": by_codes, "renglones": by_lines}
+READERS = {"items": by_items, "codes": by_codes, "lines": by_lines}
 
 
 def clean(printed):

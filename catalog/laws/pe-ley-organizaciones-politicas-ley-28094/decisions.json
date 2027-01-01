@@ -1,0 +1,34 @@
+[
+  {
+    "unit": "6",
+    "annotation": "De conformidad con el Resolutivo 7 del Expediente N° 00005-2020-PI/TC, publicado el 03 diciembre 2022, el término “procesados” modificado por el artículo 2 de la Ley N° 30414 fue DECLARADA INCONSTITUCIONAL.",
+    "action": "strike",
+    "paragraph": "b) La declaración jurada expresa",
+    "phrases": [
+      "procesados o "
+    ],
+    "reason": "La sentencia declara inconstitucional solo la palabra «procesados» del literal b). El resto del artículo sigue vigente.",
+    "source": "https://www.tc.gob.pe/jurisprudencia/2022/00005-2020-AI.pdf"
+  },
+  {
+    "unit": "32",
+    "annotation": "Extremo modificado por el Artículo 1 de la Ley Nº 31504, publicada el 30 junio 2022, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "La recepción y el gasto de los fondos partidarios"
+    ],
+    "reason": "La ley reescribe el primer párrafo y repite el que empieza con «El acceso a dichas cuentas».",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/1Bj3ghhy4StAXeUjoV2KhE/*/NL20220630.pdf"
+  },
+  {
+    "unit": "32",
+    "annotation": "Extremo modificado por el Artículo Único de la Ley Nº 31744, publicada el 18 mayo 2023, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "La recepción y el gasto de los fondos partidarios",
+      "Los fondos provenientes del financiamiento público"
+    ],
+    "reason": "La ley reescribe los dos párrafos sobre la recepción y el gasto de los fondos y sobre su carácter inembargable.",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/8Q1ID0h7KtUAZHuRqy-EgQ/*/NL20230518.pdf"
+  }
+]

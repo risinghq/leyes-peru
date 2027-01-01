@@ -1,0 +1,232 @@
+{
+  "bill": "03541/2022-CR",
+  "joined_bills": [
+    "02942/2022-CR",
+    "03131/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-05-09",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32323 - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, A FIN DE AMPLIAR LA PROHIBICIÓN DE LAS COMUNICACIONES SPAM"
+    },
+    {
+      "date": "2025-05-07",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, A FIN DE AMPLIAR LA PROHIBICIÓN DE LAS COMUNICACIONES SPAM (INSISTENCIA)"
+    },
+    {
+      "date": "2025-04-29",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA APROBADA · 92 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIxNzEy/pdf",
+      "tally": {
+        "in_favor": 92,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2025-04-01",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 1 DE ABRIL DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-09-03",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 3 DE SETIEMBRE DE 2024, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2024-07-15",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · POR UNANIMIDAD - INSISTENCIA - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, A FIN DE AMPLIAR LA PROHIBICIÓN DE LAS COMUNICACIONES SPAM (EN RELATORÍA 16/07/2024)"
+    },
+    {
+      "date": "2024-07-04",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
+    },
+    {
+      "date": "2024-07-04",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, A FIN DE AMPLIAR LA PROHIBICIÓN DE LAS COMUNICACIONES SPAM"
+    },
+    {
+      "date": "2024-06-13",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 229 - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, A FIN DE AMPLIAR LA PROHIBICIÓN DE LAS COMUNICACIONES SPAM"
+    },
+    {
+      "date": "2024-06-06",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 82 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIxNzQz/pdf",
+      "tally": {
+        "in_favor": 82,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-06-06",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - NUEVO TEXTO · 79 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIxNzUz/pdf",
+      "tally": {
+        "in_favor": 79,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-06-04",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 4 DE JUNIO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-05-17",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · POR UNANIMIDAD - NUEVO TEXTO - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, A FIN DE AMPLIAR LA PROHIBICIÓN DE LAS COMUNICACIONES SPAM (EN RELATORÍA 17/05/2024)"
+    },
+    {
+      "date": "2023-10-11",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
+    },
+    {
+      "date": "2023-10-11",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTE DE LA REPÚBLICA."
+    },
+    {
+      "date": "2023-09-20",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 18 - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, A FIN DE AMPLIAR LA PROHIBICIÓN DE LAS COMUNICACIONES SPAM (NUEVO TEXTO)"
+    },
+    {
+      "date": "2023-09-14",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 107 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTUzODg2/pdf",
+      "tally": {
+        "in_favor": 107,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-09-14",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - NUEVO TEXTO DE LA AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO · 105 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTUzODg5/pdf",
+      "tally": {
+        "in_favor": 105,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-09-14",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DEFENSA DEL CONSUMIDOR"
+    },
+    {
+      "date": "2023-09-13",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 13 DE SETIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-08-29",
+      "state": "ORDEN DEL DÍA",
+      "detail": ""
+    },
+    {
+      "date": "2023-06-14",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 14 DE JUNIO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-06-06",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 6 DE JUNIO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-05-11",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · POR UNANIMIDAD - INSISTENCIA - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, A FIN DE AMPLIAR LA PROHIBICIÓN DE LAS COMUNICACIONES SPAM (EN RELATORÍA 11/05/2023)"
+    },
+    {
+      "date": "2023-05-02",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
+    },
+    {
+      "date": "2023-05-02",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "date": "2023-04-10",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 181 - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, A FIN DE AMPLIAR LA PROHIBICIÓN DE LAS COMUNICACIONES SPAM"
+    },
+    {
+      "date": "2023-03-29",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN DEL TEXTO SUSTITUTORIO APROBADO · 91 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIxODc2/pdf",
+      "tally": {
+        "in_favor": 91,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2023-03-20",
+      "state": "ACLARACIÓN",
+      "detail": "ACLARACIÓN AL TEXTO APROBADO, PRESENTADA POR EL PRESIDENTE DE LA COMISIÓN DE DEFENSA DEL CONSUMIDOR, CONGRESISTA VARAS MELÉNDEZ"
+    },
+    {
+      "date": "2023-03-03",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 105 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTUzOTE3/pdf",
+      "tally": {
+        "in_favor": 105,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-03-03",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 103 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTUzOTIx/pdf",
+      "tally": {
+        "in_favor": 103,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-01-24",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 24 DE ENERO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-01-12",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, A FIN DE AMPLÍAR LA PROHIBICIÓN DE LAS COMUNICACIONES SPAM (EN RELATORÍA 12/01/2023)"
+    },
+    {
+      "date": "2022-11-15",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
+    },
+    {
+      "date": "2022-11-14",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE COMBATE EL SPAM TELEFÓNICO Y MODIFICA LOS LITERALES D) Y E) DEL ARTÍCULO 58.1 DE LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR"
+    }
+  ]
+}

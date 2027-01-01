@@ -1,0 +1,30 @@
+{
+  "title": "Ley sobre el Derecho de Autor",
+  "state": "verified",
+  "inventory_row": "120026",
+  "start": "1996-05-24",
+  "articles": 218,
+  "captures": [
+    {
+      "id": "H770838",
+      "first_line": "TITULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "POR TANTO"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-derecho-autor-dleg-822",
+    "date": "2026-02-08",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true,
+  "additions": {
+    "H770838:2383": {
+      "annotation": "H770838:2587",
+      "act": "decreto-legislativo-1724"
+    }
+  }
+}

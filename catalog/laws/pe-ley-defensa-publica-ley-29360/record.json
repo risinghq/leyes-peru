@@ -1,0 +1,31 @@
+{
+  "title": "Ley del Servicio de Defensa Pública",
+  "state": "verified",
+  "start": "2010-01-01",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-29360",
+      "elperuano-decreto-legislativo-1407"
+    ]
+  },
+  "articles": 17,
+  "own_starts": [
+    {
+      "start": "2009-05-15",
+      "units": [
+        "complementarias-primera",
+        "finales-primera"
+      ],
+      "clause": "salvo lo dispuesto por la primera disposición complementaria y la presente disposición final, las cuales entran en vigencia al día siguiente de su publicación",
+      "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H986473"
+    }
+  ],
+  "captures": [
+    {
+      "id": "H986473",
+      "first_line": "Capítulo I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ]
+}

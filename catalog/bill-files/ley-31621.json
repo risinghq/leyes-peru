@@ -1,0 +1,73 @@
+{
+  "bill": "01317/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-11-15",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31621 - LEY QUE PROMUEVE SERVICIOS DE PROTECCIÓN TEMPORAL PARA VÍCTIMAS DE VIOLENCIA FAMILIAR Y SEXUAL"
+    },
+    {
+      "date": "2022-11-14",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31621"
+    },
+    {
+      "date": "2022-10-24",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 52 - LEY QUE PROMUEVE SERVICIOS DE PROTECCIÓN TEMPORAL PARA VÍCTIMAS DE VIOLENCIA FAMILIAR Y SEXUAL"
+    },
+    {
+      "date": "2022-10-13",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 100 votos a favor, 2 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTk1NjY=/pdf",
+      "tally": {
+        "in_favor": 100,
+        "against": 2,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2022-10-13",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 106 votos a favor, 5 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTk4NTU=/pdf",
+      "tally": {
+        "in_favor": 106,
+        "against": 5,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2022-10-13",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DESCENTRALIZACIÓN"
+    },
+    {
+      "date": "2022-09-14",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE SETIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-06-16",
+      "state": "CON DICTAMEN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE PROMUEVE SERVICIOS DE PROTECCIÓN TEMPORAL PARA VÍCTIMAS DE VIOLENCIA FAMILIAR Y SEXUAL (EN RELATORÍA 16/06/22)"
+    },
+    {
+      "date": "2022-06-08",
+      "state": "CON DICTAMEN",
+      "detail": "Mujer y Familia · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE IMPLEMENTA HOGARES DE REFUGIO TEMPORAL"
+    },
+    {
+      "date": "2022-02-21",
+      "state": "EN COMISIÓN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · Mujer y Familia"
+    },
+    {
+      "date": "2022-02-17",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE PROMUEVE SERVICIOS DE PROTECCIÓN PARA LAS SOBREVIVIENTES DE VIOLENCIA CONTRA LA MUJER COMO PREVENCIÓN DEL FEMINICIDIO"
+    }
+  ]
+}

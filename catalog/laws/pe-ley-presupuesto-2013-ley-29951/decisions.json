@@ -1,0 +1,28 @@
+[
+  {
+    "unit": "6",
+    "annotation": "De conformidad con el literal a) del Numeral 1 del Expediente N° 0003-2013-PI-TC, 0004-2013-PI-TC y 0023-2013-PI-TC, publicado el 18 septiembre 2015, se declaran INCONSTITUCIONALES las expresiones “[.] beneficios de toda índole [.]” y “[.] mecanismo [.]”, en la medida en que no se puede prohibir de modo absoluto el ejercicio del derecho fundamental a la negociación colectiva en la Administración Pública que implique acuerdos relativos a los incrementos remunerativos.",
+    "action": "interpret",
+    "paragraph": "Prohíbese en las entidades",
+    "reason": "El fallo no quita las expresiones: impide leerlas como una prohibición absoluta de negociar incrementos remunerativos.",
+    "source": "https://tc.gob.pe/jurisprudencia/2015/00003-2013-AI%2000004-2013-AI%2000023-2013-AI.pdf"
+  },
+  {
+    "unit": "20",
+    "annotation": "Autorización ampliada por el Artículo 1 de la Ley Nº 29967, publicada el 18 diciembre 2012, para la adquisición de los productos mencionados.",
+    "action": "no-effect",
+    "reason": "La Ley 29967 amplía la autorización con reglas propias y no cambia el texto del artículo. Su lista de dieciséis medicamentos está en el artículo 1 de esa ley.",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/9LkL9ANUqPmBx39hhhQkOV/*/NL20121218.pdf"
+  },
+  {
+    "unit": "complementarias-finales-quincuagesima-octava",
+    "annotation": "De conformidad con el Numeral 3 del Expediente N° 003-2013-PI-TC, 0004-2013-PI-TC y 0023-2013-PI-TC, publicado el 18 septiembre 2015, se declaran FUNDADAS, EN PARTE, las demandas interpuestas contra el tercer párrafo de la presente Disposición.",
+    "action": "close",
+    "act": "expediente-0003-2013-pi-tc",
+    "paragraphs": [
+      "Asimismo, dispóngase que son nulos"
+    ],
+    "reason": "El punto 3 del fallo declara inconstitucional por la forma el tercer párrafo de la disposición.",
+    "source": "https://tc.gob.pe/jurisprudencia/2015/00003-2013-AI%2000004-2013-AI%2000023-2013-AI.pdf"
+  }
+]

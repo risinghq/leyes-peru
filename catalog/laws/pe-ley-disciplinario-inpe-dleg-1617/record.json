@@ -1,0 +1,30 @@
+{
+  "title": "Decreto Legislativo que regula el procedimiento administrativo disciplinario inmediato para servidores/as penitenciarios/as en casos de falta disciplinaria flagrante y otros supuestos",
+  "state": "verified",
+  "start": "2024-03-20",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1617"
+    ]
+  },
+  "articles": 19,
+  "captures": [
+    {
+      "id": "H1365482",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "own_starts": [
+    {
+      "start": "2023-12-22",
+      "units": [
+        "complementarias-finales-cuarta"
+      ],
+      "clause": "El presente Decreto Legislativo entra en vigencia a los noventa (90) días calendarios siguientes a su publicación en el diario oficial El Peruano.",
+      "source": "https://busquedas.elperuano.pe/dispositivo/EX/2247002-3",
+      "criterion": "Fija la vigencia y rige desde el día siguiente al de la publicación de la ley."
+    }
+  ]
+}

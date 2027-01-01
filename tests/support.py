@@ -84,7 +84,7 @@ class WithCopy(WithFolder):
     def setUp(self):
         super().setUp()
         self.copy = self.folder / "copy"
-        ignored = shutil.ignore_patterns(".git", "__pycache__", "capturas", "*.tmp")
+        ignored = shutil.ignore_patterns(".git", "__pycache__", "captures", "*.tmp")
         shutil.copytree(ROOT, self.copy, ignore=ignored)
 
     def read(self, file):

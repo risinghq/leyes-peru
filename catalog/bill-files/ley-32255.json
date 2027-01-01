@@ -1,0 +1,103 @@
+{
+  "bill": "09764/2024-CR",
+  "joined_bills": [
+    "09733/2024-CR",
+    "09760/2024-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-03-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32255 - LEY QUE RESTITUYE Y MODIFICA EL LITERAL A) DEL NUMERAL 1 DEL ARTÍCULO 261 DEL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, REFERIDO A LA DETENCIÓN PRELIMINAR JUDICIAL EN CASOS DE NO FLAGRANCIA"
+    },
+    {
+      "date": "2025-03-07",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE RESTITUYE Y MODIFICA EL LITERAL A) DEL NUMERAL 1 DEL ARTÍCULO 261 DEL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, REFERIDO A LA DETENCIÓN PRELIMINAR JUDICIAL EN CASOS DE NO FLAGRANCIA (INSISTENCIA)"
+    },
+    {
+      "date": "2025-03-06",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE5Nzgy/pdf"
+    },
+    {
+      "date": "2025-03-06",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "LA CONGRESISTA AGÜERO GUTIÉRREZ PRESENTÓ RECONSIDERACIÓN A LA VOTACIÓN DE LA INSISTENCIA"
+    },
+    {
+      "date": "2025-03-06",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA (APROBADA) · 79 votos a favor, 6 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjY1NDc0/pdf",
+      "tally": {
+        "in_favor": 79,
+        "against": 6,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2025-03-06",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 6 DE MARZO DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-02-06",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - INSISTENCIA - LEY QUE RESTITUYE Y MODIFICA EL LITERAL A) DEL NUMERAL 1 DEL ARTÍCULO 261 DEL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, REFERIDO A LA DETENCIÓN PRELIMINAR JUDICIAL EN CASOS DE NO FLAGRANCIA (EN RELATORÍA 6/2/2025)"
+    },
+    {
+      "date": "2025-01-14",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2025-01-13",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+    },
+    {
+      "date": "2024-12-16",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 135 - LEY QUE RESTITUYE Y MODIFICA EL LITERAL A) DEL NUMERAL 1 DEL ARTÍCULO 261 DEL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, REFERIDO A LA DETENCIÓN PRELIMINAR JUDICIAL EN CASOS DE NO FLAGRANCIA"
+    },
+    {
+      "date": "2024-12-14",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 73 votos a favor, 6 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE5Nzg5/pdf",
+      "tally": {
+        "in_favor": 73,
+        "against": 6,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2024-12-14",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 73 votos a favor, 7 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYzMTA0/pdf",
+      "tally": {
+        "in_favor": 73,
+        "against": 7,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-12-14",
+      "state": "EN DEBATE - PLENO",
+      "detail": "DURANTE LA SESIÓN DEL PLENO SE ACUMULARON LOS PROYECTOS DE LEY 9760 Y 9764 AL TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA RECAÍDO EN EL PROYECTO DE LEY 9733"
+    },
+    {
+      "date": "2024-12-13",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2024-12-13",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL NUMERAL 1 DEL ARTÍCULO 261 DEL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, RESPECTO A LA DETENCIÓN PRELIMINAR EN CASOS DE NO FLAGRANCIA DELICTIVA"
+    }
+  ]
+}

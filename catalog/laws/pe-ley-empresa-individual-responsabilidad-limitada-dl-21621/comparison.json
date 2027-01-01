@@ -1,0 +1,35 @@
+[
+  {
+    "unit": "63",
+    "begins": "Determinados los beneficios netos",
+    "kind": "publication-erratum",
+    "detail": "El diario oficial imprime «beneficios retos».",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/21621.pdf"
+    ]
+  },
+  {
+    "unit": "84",
+    "begins": "Para dicho efecto",
+    "kind": "variant",
+    "detail": "El diario oficial cita los decretos leyes sin «Nº»."
+  },
+  {
+    "unit": "84",
+    "begins": "En los casos de quiebra",
+    "kind": "variant",
+    "detail": "El diario oficial cita el decreto ley sin «Nº»."
+  },
+  {
+    "unit": "reference",
+    "begins": "para el desarrollo de actividades economicas gobierno",
+    "kind": "not-of-the-law",
+    "detail": "Titular del diario, considerandos y fórmula de promulgación del decreto ley."
+  },
+  {
+    "unit": "reference",
+    "begins": "dado envia casa de gobierno",
+    "kind": "not-of-the-law",
+    "detail": "Fecha y firmas del decreto ley."
+  }
+]

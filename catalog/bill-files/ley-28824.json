@@ -1,0 +1,24 @@
+{
+  "bill": "11994/2004-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/00CE11ACEC068FBC05257435005239FC?OpenDocument",
+  "steps": [
+    {
+      "date": "2006-07-06",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto sustitutorio por 72 votos a favor, ninguno en contra y ninguna abstención; la transcripción confirma el resultado y registra 8 votos orales adicionales a favor.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/16aa1d5bb9aa275b052574350051d420/$FILE/AV11994060706.pdf#page=2",
+      "tally": {
+        "in_favor": 72,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2006-07-22",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28824",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/f82ececdc82ff8e905257a3a005be85a/$FILE/28824.pdf"
+    }
+  ]
+}

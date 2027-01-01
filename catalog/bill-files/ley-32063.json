@@ -1,0 +1,106 @@
+{
+  "bill": "01808/2021-CR",
+  "joined_bills": [
+    "02818/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-06-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32063 - LEY QUE MODIFICA LA LEY 27037, LEY DE PROMOCIÓN DE LA INVERSIÓN EN LA AMAZONÍA, A FIN DE PRECISAR LOS REQUISITOS Y LAS EXCEPCIONES APLICABLES PARA EXONERACIONES Y BENEFICIOS"
+    },
+    {
+      "date": "2024-06-17",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 27037, LEY DE PROMOCIÓN DE LA INVERSIÓN EN LA AMAZONÍA, A FIN DE PRECISAR LOS REQUISITOS Y LAS EXCEPCIONES APLICABLES PARA EXONERACIONES Y BENEFICIOS (INSISTENCIA)"
+    },
+    {
+      "date": "2024-06-14",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 32063"
+    },
+    {
+      "date": "2024-06-06",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA · 68 votos a favor, 16 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM3MjMz/pdf",
+      "tally": {
+        "in_favor": 68,
+        "against": 16,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2024-06-04",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 4 DE JUNIO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-05-16",
+      "state": "CON DICTAMEN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · EN MAYORÍA - INSISTENCIA - LEY QUE MODIFICA LA LEY 27037, LEY DE PROMOCIÓN DE LA INVERSIÓN EN LA AMAZONÍA, A FIN DE PRECISAR LOS REQUISITOS Y LAS EXCEPCIONES APLICABLES PARA EXONERACIONES Y BENEFICIOS (EN RELATORÍA 16/05/2024)"
+    },
+    {
+      "date": "2023-06-20",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera"
+    },
+    {
+      "date": "2023-06-20",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "LEY QUE MODIFICA LA LEY 27037, LEY DE PROMOCIÓN DE LA INVERSIÓN EN LA AMAZONÍA, A FIN DE PRECISAR LOS REQUISITOS Y LAS EXCEPCIONES APLICABLES PARA EXONERACIONES Y BENEFICIOS"
+    },
+    {
+      "date": "2023-05-30",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 260 - LEY QUE MODIFICA LA LEY 27037, LEY DE PROMOCIÓN DE LA INVERSIÓN EN LA AMAZONÍA, A FIN DE PRECISAR LOS REQUISITOS Y LAS EXCEPCIONES APLICABLES PARA EXONERACIONES Y BENEFICIOS"
+    },
+    {
+      "date": "2023-05-18",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 104 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTAzNjAz/pdf",
+      "tally": {
+        "in_favor": 104,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-05-18",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 101 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTAzNjAx/pdf",
+      "tally": {
+        "in_favor": 101,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-05-18",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE ECONOMÍA - LEY QUE MODIFICA LA LEY 27037, LEY DE PROMOCIÓN DE LA INVERSIÓN EN LA AMAZONIA, A FIN DE PRECISAR LOS REQUISITOS Y LAS · EXCEPCIONES APLICABLES PARA EXONERACIONES Y BENEFICIOS"
+    },
+    {
+      "date": "2023-05-18",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 18 DE MAYO DE 2023, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE ECONOMÍA Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-05-12",
+      "state": "CON DICTAMEN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27037, LEY DE PROMOCIÓN DE LA INVERSIÓN EN LA AMAZONÍA (EN RELATORÍA 12/05/2023)"
+    },
+    {
+      "date": "2022-04-28",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera"
+    },
+    {
+      "date": "2022-04-21",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL ARTÍCULO 13 DE LA LEY 27037, LEY DE PROMOCIÓN DE LA INVERSIÓN EN LA AMAZONÍA"
+    }
+  ]
+}

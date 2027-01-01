@@ -1,0 +1,100 @@
+{
+  "bill": "07085/2023-PE",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2026-06-12",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32643 - LEY QUE MODIFICA LA LEY 29763, LEY FORESTAL Y DE FAUNA SILVESTRE, A FIN DE PRECISAR DISPOSICIONES SOBRE LA VERIFICACIÓN DE ESPECIES Y LA METODOLOGÍA APROBADA POR EL SERVICIO NACIONAL FORESTAL Y DE FAUNA SILVESTRE (SERFOR)"
+    },
+    {
+      "date": "2026-05-26",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 203 - · LEY QUE MODIFICA LA LEY 29763, LEY FORESTAL Y DE FAUNA SILVESTRE, A FIN DE PRECISAR DISPOSICIONES SOBRE LA VERIFICACIÓN DE ESPECIES Y LA METODOLOGÍA APROBADA POR EL SERVICIO NACIONAL FORESTAL Y DE FAUNA SILVESTRE (SERFOR)"
+    },
+    {
+      "date": "2026-05-14",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk2NDg5/pdf"
+    },
+    {
+      "date": "2026-05-14",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "LA CONGRESISTA LUQUE IBARRA, SOLICITA RECONSIDERACIÓN A LA SEGUNDA VOTACIÓN"
+    },
+    {
+      "date": "2026-05-14",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 53 votos a favor, 26 en contra y 7 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk2NDg4/pdf",
+      "tally": {
+        "in_favor": 53,
+        "against": 26,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2026-04-30",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzkyMzQz/pdf"
+    },
+    {
+      "date": "2026-04-30",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 30 DE ABRIL DE 2026, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-07-26",
+      "state": "ORDEN DEL DÍA",
+      "detail": "POR CULMINACIÓN DE LEGISLATURA 2024 -2025"
+    },
+    {
+      "date": "2025-04-16",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "LA CONGRESISTA LUQUE IBARRA SOLICITA RECONSIDERACIÓN A LA PRIMERA VOTACIÓN"
+    },
+    {
+      "date": "2025-04-16",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 66 votos a favor, 23 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg1ODU4/pdf",
+      "tally": {
+        "in_favor": 66,
+        "against": 23,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2025-04-15",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN AGRARIA - LEY QUE MODIFICA LA LEY 29763, LEY FORESTAL Y DE FAUNA SILVESTRE, A FIN DE PRECISAR DISPOSICIONES SOBRE LA VERIFICACIÓN DE ESPECIES Y LA METODOLOGÍA APROBADA POR EL SERVICIO NACIONAL FORESTAL Y DE FAUNA SILVESTRE (SERFOR) (EN RELATORÍA 15/4/2025)"
+    },
+    {
+      "date": "2025-04-14",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE ABRIL DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-10-29",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 29 DE OCTUBRE DE 2024, TOMÓ CONOCIMIENTO DEL DICTAMEN Y ACORDÓ QUE PASE AL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2024-10-17",
+      "state": "CON DICTAMEN",
+      "detail": "Agraria · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL ARTÍCULO 46 DE LA LEY 29763, LEY FORESTAL Y DE FAUNA SILVESTRE, A FIN DE PRECISAR DISPOSICIONES SOBRE LA VERIFICACIÓN DE ESPECIES Y LA METODOLOGÍA APROBADA POR EL SERVICIO NACIONAL FORESTAL Y DE FAUNA SILVESTRE (SERFOR) (EN RELATORÍA 17/10/2024)"
+    },
+    {
+      "date": "2024-02-22",
+      "state": "EN COMISIÓN",
+      "detail": "Agraria"
+    },
+    {
+      "date": "2024-02-20",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY N° 29763, LEY FORESTAL Y DE FAUNA SILVESTRE"
+    }
+  ]
+}

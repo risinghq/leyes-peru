@@ -1,0 +1,37 @@
+{
+  "bill": "01812/2007-CR",
+  "joined_bills": [
+    "03178/2008-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/01812",
+  "steps": [
+    {
+      "date": "2009-05-06",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 75 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/da8a4db8b47f2144052575ba0062cbf1/$FILE/AV01812060509.pdf#page=2",
+      "tally": {
+        "in_favor": 75,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2009-05-06",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 78 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/1b7ab366b45ead4f052575ba0062ee19/$FILE/AVSV01812060509.pdf#page=2",
+      "tally": {
+        "in_favor": 78,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2009-05-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29365",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/cea11043a5adf31d052575ca0055e4c2/$FILE/L29365--.pdf"
+    }
+  ]
+}

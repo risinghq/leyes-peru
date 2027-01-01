@@ -1,0 +1,83 @@
+{
+  "bill": "00904/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-06-23",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31498 - LEY QUE IMPULSA LA CALIDAD DE LOS MATERIALES Y RECURSOS EDUCATIVOS EN EL PERÚ"
+    },
+    {
+      "date": "2022-06-20",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31498"
+    },
+    {
+      "date": "2022-06-20",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE IMPULSA LA CALIDAD DE LOS MATERIALES Y RECURSOS EDUCATIVOS EN EL PERÚ (PROMULGACIÓN)"
+    },
+    {
+      "date": "2022-05-25",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 160 - LEY QUE IMPULSA LA CALIDAD DE LOS MATERIALES Y RECURSOS EDUCATIVOS EN EL PERÚ"
+    },
+    {
+      "date": "2022-05-05",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 91 votos a favor, 18 en contra y 8 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU1NTI=/pdf",
+      "tally": {
+        "in_favor": 91,
+        "against": 18,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2022-05-05",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 88 votos a favor, 17 en contra y 13 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU1NTE=/pdf",
+      "tally": {
+        "in_favor": 88,
+        "against": 17,
+        "abstain": 13
+      }
+    },
+    {
+      "date": "2022-05-05",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN"
+    },
+    {
+      "date": "2022-05-05",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE EDUCACIÓN (RECHAZADA)"
+    },
+    {
+      "date": "2022-01-31",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 31 DE ENERO DE 2022, ACORDÓ LA EXONERACIÓN DEL PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE EDUCACIÓN Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-01-31",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · EN MINORÍA - FÓRMULA SUSTITUTORIA - LEY QUE IMPULSA LA CALIDAD DE LOS MATERIALES Y RECURSOS EDUCATIVOS EN EL PERÚ - CONGRESISTAS PAREDES FONSECA Y BALCÁZAR ZELADA"
+    },
+    {
+      "date": "2022-01-31",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE IMPULSA LA CALIDAD DE LOS MATERIALES Y RECURSOS EDUCATIVOS EN EL PERÚ"
+    },
+    {
+      "date": "2021-12-10",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2021-12-07",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE IMPULSA LA CALIDAD DE LOS MATERIAS Y RECURSOS EDUCATIVOS EN EL PERÚ"
+    }
+  ]
+}

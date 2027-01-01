@@ -1,0 +1,51 @@
+{
+  "date": "2023-11-16",
+  "body": "Pleno del Congreso",
+  "session": "PLO-2023-27",
+  "stage": "reconsideration",
+  "text": "Reconsideración de la primera votación",
+  "result": "rejected",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/plo-2023-27.pdf#page=57",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 32,
+      "against": 69,
+      "abstain": 3,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/plo-2023-27.pdf#page=57"
+    },
+    {
+      "scope": "Totales impresos en el reporte digital",
+      "in_favor": 32,
+      "against": 69,
+      "abstain": 3,
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM4OTU1/pdf#page=2"
+    }
+  ],
+  "roll_call": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM4OTU1/pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 32,
+      "against": 69,
+      "abstain": 3
+    }
+  },
+  "statements": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM4OTU1/pdf#page=2",
+    "locator": "Al pie del reporte digital",
+    "against": [
+      "Tudela",
+      "Salhuana",
+      "Alegría",
+      "Flores Ruiz",
+      "Alva Rojas",
+      "Limachi",
+      "Zeta",
+      "Alcarraz",
+      "Calle Lobatón",
+      "Alva Prieto"
+    ]
+  }
+}

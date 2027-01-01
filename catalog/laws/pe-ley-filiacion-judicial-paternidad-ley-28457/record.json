@@ -1,0 +1,23 @@
+{
+  "title": "Ley que regula el proceso de filiación judicial de paternidad extramatrimonial",
+  "state": "verified",
+  "inventory_row": "86",
+  "start": "2005-01-09",
+  "articles": 6,
+  "captures": [
+    {
+      "id": "H882539",
+      "first_line": "Artículo 1.- Demanda y Juez competente",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su promulgación."
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-filiacion-judicial-paternidad-ley-28457",
+    "date": "2017-08-04",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^[“\"]?Artículo 1)",
+      "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+    ]
+  }
+}

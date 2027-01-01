@@ -1,0 +1,32 @@
+{
+  "bill": "09464/2003-PE",
+  "joined_bills": [
+    "09500/2003-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/09464",
+  "steps": [
+    {
+      "date": "2004-01-29",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 67 votos a favor, uno en contra y 10 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c25cb99c81a37448052574db00719f51/$FILE/AV09464290104.pdf#page=2",
+      "tally": {
+        "in_favor": 67,
+        "against": 1,
+        "abstain": 10
+      }
+    },
+    {
+      "date": "2004-01-29",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 09464/2003-PE imprime «Dispensado 2da Votación - Ac.J.Portavoces».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/EED055BB31D0CDF505256E21007A4489"
+    },
+    {
+      "date": "2004-02-24",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28176",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/bd965e55d8583098052574a20054ba94/$FILE/L28176.pdf"
+    }
+  ]
+}

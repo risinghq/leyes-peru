@@ -1,0 +1,30 @@
+{
+  "bill": "03941/2014-PE",
+  "joined_bills": [],
+  "source": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/30327-FTE.pdf#page=1",
+  "steps": [
+    {
+      "date": "2015-05-15",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 56 votos a favor, 12 en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/ba75101a33765c2c05257e5400552213/f5c42584d6a0eaff05257e980083970c/$FILE/AV0394120150515.pdf#page=2",
+      "tally": {
+        "in_favor": 56,
+        "against": 12,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2015-05-20",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN POR LA JUNTA DE PORTAVOCES",
+      "detail": "La Junta de Portavoces exoneró el texto de la segunda votación.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/20b8da011c24607c05257e4c0013ca32/$FILE/AJP0394120150520.PDF"
+    },
+    {
+      "date": "2015-05-21",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30327",
+      "source": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/30327-FTE.pdf#page=1"
+    }
+  ]
+}

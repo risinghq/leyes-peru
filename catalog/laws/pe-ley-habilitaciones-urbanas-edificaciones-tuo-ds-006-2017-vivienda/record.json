@@ -1,0 +1,22 @@
+{
+  "title": "Texto Único Ordenado de la Ley de Regulación de Habilitaciones Urbanas y de Edificaciones",
+  "state": "verified",
+  "inventory_row": "32",
+  "start": "2017-03-01",
+  "articles": 41,
+  "captures": [
+    {
+      "id": "H1175245",
+      "first_line": "TÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-habilitaciones-urbanas-edificaciones-tuo-ds-006-2017-vivienda",
+    "date": "2024-09-29",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "is_edition": true
+}

@@ -1,0 +1,47 @@
+{
+  "bill": "00138/2016-CR",
+  "joined_bills": [
+    "02488/2017-CR",
+    "02693/2017-CR",
+    "02694/2017-CR",
+    "02867/2017-CR",
+    "02973/2017-CR",
+    "03001/2017-CR",
+    "03170/2018-CR",
+    "03407/2018-CR",
+    "03595/2018-CR",
+    "03931/2018-CR",
+    "04034/2018-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00138",
+  "steps": [
+    {
+      "date": "2019-04-10",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 92 votos a favor, ninguno en contra y 1 abstención.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0013820190410..pdf#page=2",
+      "tally": {
+        "in_favor": 92,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2019-04-10",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 82 votos a favor, ninguno en contra y 3 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0013820190410..pdf#page=2",
+      "tally": {
+        "in_favor": 82,
+        "against": 0,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2019-05-23",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30947",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30947-LEY.pdf"
+    }
+  ]
+}

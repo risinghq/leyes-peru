@@ -1,0 +1,25 @@
+{
+  "bill": "00851/1993-CCD",
+  "joined_bills": [
+    "01238/1993-CCD",
+    "01310/1993-CCD",
+    "01326/1993-CCD",
+    "01989/1994-CCD",
+    "02186/1994-CCD"
+  ],
+  "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/60B8C215D8774FBA05257816005A98CD/$FILE/PLO-1994-21A.pdf#page=38",
+  "steps": [
+    {
+      "date": "1995-06-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26461",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26461.pdf"
+    },
+    {
+      "date": "1995-05-19",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó la nueva fórmula sustitutoria de la Comisión de Justicia, que saca del Código Penal el contrabando y la defraudación de rentas de aduanas y los regula en una ley especial. El Diario de los Debates no imprime cifras.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/3D1ADB4EE930D6CD05257816005A64C1/$FILE/SLO-1994-5A.pdf#page=48"
+    }
+  ]
+}

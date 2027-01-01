@@ -1,0 +1,22 @@
+{
+  "title": "Ley Orgánica del Sistema Nacional de Control y de la Contraloría General de la República",
+  "state": "verified",
+  "inventory_row": "24",
+  "start": "2002-07-24",
+  "articles": 60,
+  "captures": [
+    {
+      "id": "H829340",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su promulgación."
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-organica-contraloria-ley-27785",
+    "date": "2024-06-26",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  }
+}

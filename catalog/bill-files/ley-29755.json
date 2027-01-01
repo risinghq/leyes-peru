@@ -1,0 +1,35 @@
+{
+  "bill": "04646/2010-PJ",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/04646",
+  "steps": [
+    {
+      "date": "2011-06-16",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 68 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/46fcfd2213e3c935052578e700696bdd/$FILE/AV04646160611-.pdf#page=2",
+      "tally": {
+        "in_favor": 68,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2011-06-16",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 66 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/a9a9f1cdcb2363af052578e700692e1a/$FILE/AVE04646160611-.pdf#page=2",
+      "tally": {
+        "in_favor": 66,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2011-07-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29755",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29755-LEY.pdf"
+    }
+  ]
+}

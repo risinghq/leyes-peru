@@ -1,0 +1,35 @@
+{
+  "bill": "02191/2007-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/1683E956E402E4EF0525740500772C07?OpenDocument",
+  "steps": [
+    {
+      "date": "2008-12-11",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el proyecto en primera votación por 77 votos a favor, uno en contra y ninguna abstención; con los votos orales, el debate registra 84 a favor y uno en contra.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/8979ab179de4545005257559006aaca6/$FILE/AV02191111208.pdf#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2008-12-11",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno aprobó la exoneración de segunda votación por 70 votos a favor, uno en contra y ninguna abstención; con los votos orales, el debate registra 80 a favor y uno en contra.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/7b729f71c3dbefd105257559006acf73/$FILE/AVSV02191111208.pdf#page=2",
+      "tally": {
+        "in_favor": 70,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2008-12-22",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29305",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/05f57b334431902705257554006d6afe/$FILE/29305.pdf"
+    }
+  ]
+}

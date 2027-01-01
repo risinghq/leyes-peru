@@ -1,0 +1,37 @@
+{
+  "bill": "00994/2011-CR",
+  "joined_bills": [
+    "03597/2013-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00994",
+  "steps": [
+    {
+      "date": "2015-10-07",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 58 votos a favor, ninguno en contra y 3 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/ba75101a33765c2c05257e5400552213/58c8cb760373c6530525803700741c66/$FILE/AV0099420151007.pdf#page=2",
+      "tally": {
+        "in_favor": 58,
+        "against": 0,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2015-10-07",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 46 votos a favor, 11 en contra y 3 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/ba75101a33765c2c05257e5400552213/7973ddc14c73f61505258037007486af/$FILE/AVE0099420151007.pdf#page=2",
+      "tally": {
+        "in_favor": 46,
+        "against": 11,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2015-11-04",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30354",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30354-LEY.pdf"
+    }
+  ]
+}

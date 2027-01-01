@@ -1,0 +1,24 @@
+{
+  "bill": "02246/1996-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/02246",
+  "steps": [
+    {
+      "date": "1996-12-12",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el proyecto por 78 votos a favor, ninguno en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/40377076880157ca052580fe00563872/$FILE/PLO-1996-23A.pdf#page=16",
+      "tally": {
+        "in_favor": 78,
+        "against": 0,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "1996-12-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26722",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/3092990fc02291700525777700588f42/$FILE/L26722.pdf"
+    }
+  ]
+}

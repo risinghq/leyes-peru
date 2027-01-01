@@ -1,0 +1,44 @@
+{
+  "bill": "03717/2014-PE",
+  "joined_bills": [
+    "02825/2013-CR",
+    "03054/2013-CR",
+    "03280/2013-CR",
+    "03299/2013-CR",
+    "03391/2013-CR",
+    "03475/2013-CR",
+    "03617/2013-CR",
+    "03850/2014-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/Sicr/tradocestproc/Expvirt_2011.nsf/idexpvir/C1116DF64F83BD2E05257D340052D1F7",
+  "steps": [
+    {
+      "date": "2014-12-11",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 81 votos a favor, 2 en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/4373b260f481c5a805257dfd00688f8a/$FILE/AV0282511122014.pdf#page=2",
+      "tally": {
+        "in_favor": 81,
+        "against": 2,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2014-12-11",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 75 votos a favor, 3 en contra y 9 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/3c638bd4e63f483c05257dfd0068b597/$FILE/ESV0282511122014.pdf#page=2",
+      "tally": {
+        "in_favor": 75,
+        "against": 3,
+        "abstain": 9
+      }
+    },
+    {
+      "date": "2015-01-22",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30299",
+      "source": "https://www2.congreso.gob.pe/Sicr/tradocestproc/Expvirt_2011.nsf/idexpvir/C1116DF64F83BD2E05257D340052D1F7"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "unit": "transitorias-y-finales-primera",
+    "begins": "- Los que puedan incorporarse al Ministerio p",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "transitorias-y-finales-cuarta",
+    "begins": "Créase, sobre la base de la Dirección de Bien",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "reference",
+    "begins": "servicio nacional de po cl a lado senado agua",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

@@ -1,0 +1,107 @@
+{
+  "bill": "01224/2021-CR",
+  "joined_bills": [
+    "00533/2021-CR",
+    "00823/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-06-30",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31504 - LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, PARA ESTABLECER CRITERIOS DE PROPORCIONALIDAD EN LA APLICACIÓN DE SANCIONES A CANDIDATOS POR NO INFORMAR LOS GASTOS E INGRESOS EFECTUADOS DURANTE CAMPAÑA Y CONDUCTAS PROHIBIDAS EN PROPAGANDA ELECTORAL"
+    },
+    {
+      "date": "2022-06-28",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31504"
+    },
+    {
+      "date": "2022-06-28",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, PARA ESTABLECER CRITERIOS DE PROPORCIONALIDAD EN LA APLICACIÓN DE SANCIONES A CANDIDATOS POR NO INFORMAR LOS GASTOS E INGRESOS EFECTUADOS DURANTE CAMPAÑA Y CONDUCTAS PROHIBIDAS EN PROPAGANDA ELECTORAL (INSISTENCIA)"
+    },
+    {
+      "date": "2022-06-16",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 80 votos a favor, 19 en contra y 17 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE3ODQ=/pdf",
+      "tally": {
+        "in_favor": 80,
+        "against": 19,
+        "abstain": 17
+      }
+    },
+    {
+      "date": "2022-06-16",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE CONSTITUCIÓN Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-06-14",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · EN MAYORÍA - INSISTENCIA - INSISTENCIA (EN RELATORÍA 15/06/22)"
+    },
+    {
+      "date": "2022-05-24",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento"
+    },
+    {
+      "date": "2022-05-24",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA DE LEY OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "date": "2022-05-04",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 139 - LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, PARA ESTABLECER CRITERIOS DE PROPORCIONALIDAD EN LA APLICACIÓN DE SANCIONES A CANDIDATOS POR NO INFORMAR LOS GASTOS E INGRESOS EFECTUADOS DURANTE CAMPAÑA Y CONDUCTAS PROHIBIDAS EN PROPAGANDA ELECTORAL"
+    },
+    {
+      "date": "2022-04-28",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 93 votos a favor, 11 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzU3NTM=/pdf",
+      "tally": {
+        "in_favor": 93,
+        "against": 11,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2022-04-28",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 91 votos a favor, 11 en contra y 7 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzU3Mzg=/pdf",
+      "tally": {
+        "in_favor": 91,
+        "against": 11,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2022-04-28",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, PARA ESTABLECER CRITERIOS DE PROPORCIONALIDAD EN LA APLICACIÓN DE SANCIONES A CANDIDATOS POR NO INFORMAR LOS GASTOS E INGRESOS EFECTUADOS DURANTE CAMPAÑA Y CONDUCTAS PROHIBIDAS EN PROPAGANDA ELECTORAL"
+    },
+    {
+      "date": "2022-04-26",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 26 DE ABRIL DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-04-06",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, PARA ESTABLECER CRITERIOS DE PROPORCIONALIDAD EN LA APLICACIÓN DE SANCIONES A CANDIDATOS POR NO INFORMAR LOS GASTOS E INGRESOS EFECTUADOS DURANTE CAMPAÑA Y CONDUCTAS PROHIBIDAS EN PROPAGANDA ELECTORAL (EN RELATORÍA 06/04/22)"
+    },
+    {
+      "date": "2022-02-01",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento"
+    },
+    {
+      "date": "2022-01-31",
+      "state": "PRESENTADO",
+      "detail": "LEY POR LA CUAL SE MODIFICA LA LEY N° 28094, LEY DE ORGANIZACIONES POLÍTICAS, PARA GARANTIZAR LA RACIONALIDAD EN LA APLICACIÓN DE LAS SANCIONES A LOS CANDIDATOS Y A LAS ORGANIZACIONES POLÍTICAS CON MULTAS EXCESIVAS E IRRACIONALES"
+    }
+  ]
+}

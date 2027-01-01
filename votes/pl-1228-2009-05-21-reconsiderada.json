@@ -1,0 +1,39 @@
+{
+  "date": "2009-05-21",
+  "body": "Pleno del Congreso",
+  "session": "SLO-2008-13A",
+  "stage": "first-vote",
+  "text": "Reforma del artículo 86, votación posterior a la reconsideración",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_13a_-_slo-2008_(21-5-2009).pdf#page=15",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 83,
+      "against": 21,
+      "abstain": 0,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_13a_-_slo-2008_(21-5-2009).pdf#page=15"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_13a_-_slo-2008_(21-5-2009).pdf#page=15",
+    "locator": "Lista impresa tras el anuncio del resultado",
+    "method": "texto del Diario",
+    "tally": {
+      "in_favor": 83,
+      "against": 21,
+      "abstain": 0
+    }
+  },
+  "statements": {
+    "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_13a_-_slo-2008_(21-5-2009).pdf#page=15",
+    "locator": "Anuncio del resultado",
+    "in_favor": [
+      "Balta Salazar"
+    ],
+    "against": [
+      "Ruiz Delgado",
+      "Galindo Sandoval"
+    ]
+  }
+}

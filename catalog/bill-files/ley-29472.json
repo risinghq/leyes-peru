@@ -1,0 +1,35 @@
+{
+  "bill": "03551/2009-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/8053998C520FE2FD05257646006214E5?OpenDocument",
+  "steps": [
+    {
+      "date": "2009-12-03",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el proyecto por 62 votos a favor, 16 en contra y ninguna abstención; la hoja deja constancia manuscrita de 5 votos orales a favor y 3 en contra.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/71938e34e7f0bda50525768f00618c08/$FILE/AV03551031209.pdf#page=2",
+      "tally": {
+        "in_favor": 62,
+        "against": 16,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2009-12-03",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno aprobó la exoneración por 62 votos a favor, 15 en contra y ninguna abstención; la hoja también consigna votos orales manuscritos.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/f3963d299d89bae20525768f0061aee9/$FILE/AVSV03551031209.pdf#page=2",
+      "tally": {
+        "in_favor": 62,
+        "against": 15,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2009-12-14",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29472",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/4ea6e606a9fa553b0525768f0061cd0c/$FILE/29472.pdf"
+    }
+  ]
+}

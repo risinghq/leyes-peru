@@ -1,0 +1,24 @@
+{
+  "bill": "00626/2001-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00626",
+  "steps": [
+    {
+      "date": "2001-09-26",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el proyecto por 74 votos a favor, uno en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/1bd4217390df72e6052575d00059afd4/$FILE/AV00626260901.pdf#page=2",
+      "tally": {
+        "in_favor": 74,
+        "against": 1,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2001-10-23",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27536",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/dd36f1033dbe19b3052574ab0052d640/$FILE/L27536.pdf"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Decreto Legislativo 495",
+  "publisher": "Diario Oficial El Peruano, publicado por el Congreso de la República",
+  "url": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00495.pdf",
+  "official": true,
+  "publication": "1988-11-15",
+  "capture": "2026-12-31",
+  "method": "Lectura óptica de la imagen del PDF, en cuatro pasadas. Donde difieren vale la que coincide con la edición del SPIJ; una palabra deformada que no existe se lee como la que trae esa edición en su lugar. Los demás pasajes dudosos se leyeron en la imagen.",
+  "sha256": "ab5cf2b298ea1d7cf7e404a425fabcffd19eecdf0194589bfe9695214ea03d0d"
+}

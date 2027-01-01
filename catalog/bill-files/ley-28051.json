@@ -1,0 +1,29 @@
+{
+  "bill": "01908/2001-CR",
+  "joined_bills": [
+    "04255/2002-CR",
+    "04348/2002-CR",
+    "04633/2002-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/01908",
+  "steps": [
+    {
+      "date": "2003-07-03",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó el texto, salvo una disposición complementaria, por 14 votos a favor, 1 en contra y 0 abstenciones. Votó aparte la disposición que permite pactar el plazo para que el beneficio pase a la remuneración computable: el Diario de los Debates imprime 9 votos a favor y 7 en contra; el decreto de votación, 19 a favor y 7 en contra.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/8436a4f8a81d0cb9052574f30077e964/$FILE/DV01908030703.pdf#page=1",
+      "tally": {
+        "in_favor": 14,
+        "against": 1,
+        "abstain": 0
+      },
+      "without_list": "El decreto de votación de la Comisión Permanente solo da el total."
+    },
+    {
+      "date": "2003-08-02",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28051",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/4a9eb81840c76388052574ad0051f48c/$FILE/L28051.PDF"
+    }
+  ]
+}

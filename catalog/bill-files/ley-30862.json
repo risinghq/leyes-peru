@@ -1,0 +1,75 @@
+{
+  "bill": "00062/2016-CR",
+  "joined_bills": [
+    "00348/2016-CR",
+    "00471/2016-CR",
+    "00473/2016-CR",
+    "00788/2016-CR",
+    "01405/2016-CR",
+    "01728/2017-CR",
+    "03294/2018-CR"
+  ],
+  "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/00062PL20190521.pdf#page=15",
+  "steps": [
+    {
+      "date": "2018-03-08",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 101 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0006220180308..pdf#page=2",
+      "tally": {
+        "in_favor": 101,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2018-03-08",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 100 votos a favor, 1 en contra y 0 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0006220180308..pdf#page=2",
+      "tally": {
+        "in_favor": 100,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2018-09-06",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 72 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0006220180906.pdf#page=2",
+      "tally": {
+        "in_favor": 72,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2018-09-06",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 66 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/AVESV0006220180906.pdf#page=2",
+      "tally": {
+        "in_favor": 66,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2018-09-26",
+      "state": "ACLARACIÓN APROBADA EN EL PLENO",
+      "detail": "El Pleno aprobó la aclaración del texto por 77 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVA0006220180926..pdf#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2018-10-25",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30862"
+    }
+  ]
+}

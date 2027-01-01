@@ -1,0 +1,71 @@
+{
+  "title": "Resolución de Superintendencia 000048-2026/SUNAT. Modifica la normativa sobre comprobantes de pago y documentos autorizados",
+  "law": "pe-reglamento-comprobantes-pago-rs-007-99-sunat",
+  "publication": "2026-03-31",
+  "source": "https://www.sunat.gob.pe/legislacion/superin/2026/000048-2026.pdf",
+  "kind": "amendment",
+  "commencement": {
+    "start": "2027-01-01",
+    "not_before": "2026-04-01",
+    "clause": "La presente resolución entra en vigor el 1 de enero de 2027, salvo los párrafos 4.3 y 4.4 del artículo 4, la Cuarta Disposición Complementaria Derogatoria y el literal b) de la Octava Disposición Complementaria Derogatoria de la presente resolución, que entran en vigor el 1 de abril de 2027.",
+    "source": "https://www.sunat.gob.pe/legislacion/superin/2026/000143-2026.pdf",
+    "criterion": "Texto de la cláusula según la Resolución 000143-2026/SUNAT, que postergó las fechas iniciales.",
+    "separate_starts": [
+      {
+        "units": [
+          "4"
+        ],
+        "paragraph": "g) Documentos emitidos por los servicios aeroportuarios",
+        "start": "2027-04-01",
+        "not_before": "2026-04-01",
+        "clause": "salvo los párrafos 4.3 y 4.4 del artículo 4",
+        "source": "https://www.sunat.gob.pe/legislacion/superin/2026/000143-2026.pdf",
+        "criterion": "El párrafo 4.3 de la resolución sustituye el literal g) del numeral 6.1 de este artículo."
+      },
+      {
+        "units": [
+          "4"
+        ],
+        "repealed": "g) Documentos emitidos por los servicios aeroportuarios",
+        "start": "2027-04-01",
+        "not_before": "2026-04-01",
+        "clause": "salvo los párrafos 4.3 y 4.4 del artículo 4",
+        "source": "https://www.sunat.gob.pe/legislacion/superin/2026/000143-2026.pdf",
+        "criterion": "El texto anterior del literal g) rige hasta que empieza el nuevo."
+      },
+      {
+        "units": [
+          "4"
+        ],
+        "repealed": "Para la emisión de dichos documentos",
+        "start": "2027-04-01",
+        "not_before": "2026-04-01",
+        "clause": "salvo los párrafos 4.3 y 4.4 del artículo 4",
+        "source": "https://www.sunat.gob.pe/legislacion/superin/2026/000143-2026.pdf",
+        "criterion": "El texto anterior del literal g) rige hasta que empieza el nuevo."
+      },
+      {
+        "units": [
+          "4"
+        ],
+        "repealed": "- Etiquetas autoadhesivas",
+        "start": "2027-04-01",
+        "not_before": "2026-04-01",
+        "clause": "salvo los párrafos 4.3 y 4.4 del artículo 4",
+        "source": "https://www.sunat.gob.pe/legislacion/superin/2026/000143-2026.pdf",
+        "criterion": "El texto anterior del literal g) rige hasta que empieza el nuevo."
+      },
+      {
+        "units": [
+          "4"
+        ],
+        "repealed": "- Medios electrónicos",
+        "start": "2027-04-01",
+        "not_before": "2026-04-01",
+        "clause": "salvo los párrafos 4.3 y 4.4 del artículo 4",
+        "source": "https://www.sunat.gob.pe/legislacion/superin/2026/000143-2026.pdf",
+        "criterion": "El texto anterior del literal g) rige hasta que empieza el nuevo."
+      }
+    ]
+  }
+}

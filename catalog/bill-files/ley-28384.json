@@ -1,0 +1,34 @@
+{
+  "bill": "04460/2002-CR",
+  "joined_bills": [
+    "06037/2002-CR",
+    "06849/2002-CR",
+    "07544/2002-CR",
+    "07941/2003-CR",
+    "09326/2003-CR",
+    "10927/2003-CR",
+    "10976/2003-CR",
+    "11240/2004-CR",
+    "11241/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/455EB9420FCADB100525749C005183A4?OpenDocument",
+  "steps": [
+    {
+      "date": "2004-10-20",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el texto sustitutorio por 55 votos a favor, 14 en contra y 11 abstenciones; se dejó constancia de un voto oral a favor. El Diario de los Debates confirma el resultado 55–14–11.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/d9afffbccd0642dc0525749c0050fc14/$FILE/AV04460201004.pdf#page=2",
+      "tally": {
+        "in_favor": 55,
+        "against": 14,
+        "abstain": 11
+      }
+    },
+    {
+      "date": "2004-11-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28384",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/6c9f0a4450e264fc0525749c0051594e/$FILE/L28384.pdf"
+    }
+  ]
+}

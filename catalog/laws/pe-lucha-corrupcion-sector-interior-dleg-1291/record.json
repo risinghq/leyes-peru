@@ -1,0 +1,29 @@
+{
+  "title": "Decreto Legislativo que Aprueba Herramientas para la Lucha contra la Corrupción en el Sector Interior",
+  "state": "verified",
+  "start": "2016-12-30",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1291"
+    ]
+  },
+  "own_starts": [
+    {
+      "start": "2017-01-02",
+      "units": [
+        "complementaria-transitoria-unica"
+      ],
+      "clause": "Esta disposición entra en vigencia el 2 de enero de 2017",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01291.pdf"
+    }
+  ],
+  "articles": 20,
+  "captures": [
+    {
+      "id": "H1170748",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ]
+}

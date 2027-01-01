@@ -1,0 +1,32 @@
+{
+  "title": "Ley que previene y sanciona la violencia en los Espectáculos Deportivos",
+  "state": "verified",
+  "start": "2013-09-05",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-30037",
+      "elperuano-ley-30271"
+    ]
+  },
+  "articles": 32,
+  "captures": [
+    {
+      "id": "H1080192",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente Constitucional de la"
+    }
+  ],
+  "own_starts": [
+    {
+      "start": "2013-06-08",
+      "units": [
+        "complementarias-finales-primera",
+        "complementarias-finales-segunda",
+        "complementarias-finales-tercera"
+      ],
+      "clause": "con excepción de las disposiciones complementarias finales, que entran en vigencia al día siguiente de su publicación",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/947389-1"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "bill": "00599/2001-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00599",
+  "steps": [
+    {
+      "date": "2001-10-31",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 60 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/4dc8c5b983979558052575cf006d5fe9/$FILE/AV00599311001.pdf#page=2",
+      "tally": {
+        "in_favor": 60,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2001-11-25",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27564",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/76f0e0b7c7921ba5052574ab0057ae46/$FILE/L%2027564.pdf"
+    }
+  ]
+}

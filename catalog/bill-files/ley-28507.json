@@ -1,0 +1,26 @@
+{
+  "bill": "11698/2004-CR",
+  "joined_bills": [
+    "11528/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/11698",
+  "steps": [
+    {
+      "date": "2005-04-14",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 75 votos a favor, 2 en contra y 10 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/476f31d3a5d3ac1a0525747a006351f8/$FILE/AV11698140405.pdf#page=2",
+      "tally": {
+        "in_favor": 75,
+        "against": 2,
+        "abstain": 10
+      }
+    },
+    {
+      "date": "2005-05-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28507",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/948edb98b4ad522c0525747a00627500/$FILE/28507.pdf"
+    }
+  ]
+}

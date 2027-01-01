@@ -1,0 +1,24 @@
+{
+  "title": "Ley del Colegio de Periodistas del Perú",
+  "state": "verified",
+  "inventory_row": "77",
+  "start": "1980-10-03",
+  "articles": 6,
+  "captures": [
+    {
+      "id": "H721897",
+      "first_line": "Artículo Primero.-",
+      "occurrence": 1,
+      "end_line": "Comuníquese al Presidente"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-colegio-periodistas-ley-23221",
+    "date": "1993-01-14",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo Primero\\.-)",
+      "^Comun[íi]qu[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

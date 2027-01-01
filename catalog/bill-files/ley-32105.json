@@ -1,0 +1,73 @@
+{
+  "bill": "08056/2023-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2024-08-05",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32105 - LEY QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA, PARA DISPONER EL CARÁCTER PERMANENTE DE LA MODALIDAD A DISTANCIA DE LA EDUCACIÓN SUPERIOR Y AFIANZAR SU ACCESO"
+    },
+    {
+      "date": "2024-08-05",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32105"
+    },
+    {
+      "date": "2024-07-24",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 278 - LEY QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA, PARA DISPONER EL CARÁCTER PERMANENTE DE LA MODALIDAD A DISTANCIA DE LA EDUCACIÓN SUPERIOR Y AFIANZAR SU ACCESO"
+    },
+    {
+      "date": "2024-07-19",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 17 votos a favor, 6 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU1Njk4/pdf",
+      "tally": {
+        "in_favor": 17,
+        "against": 6,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2024-07-19",
+      "state": "EN AGENDA DE LA COMISIÓN PERMANENTE",
+      "detail": "JUNTA DE PORTAVOCES DEL 19 DE JULIO DE 2024, EXONERO DEL PLAZO PARA REALIZAR LA SEGUNA VOTACIÓN"
+    },
+    {
+      "date": "2024-07-18",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 13 votos a favor, 9 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU1Njk3/pdf",
+      "tally": {
+        "in_favor": 13,
+        "against": 9,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2024-07-18",
+      "state": "EN AGENDA DE LA COMISIÓN PERMANENTE",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN-LEY QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA, PARA DISPONER EL CARÁCTER PERMANENTE DE LA MODALIDAD A DISTANCIA DE LA EDUCACIÓN SUPERIOR Y AFIANZAR SU ACCESO"
+    },
+    {
+      "date": "2024-07-04",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY DE FORTALECIMIENTO DEL ACCESO Y LA CALIDAD DE LA EDUCACIÓN SUPERIOR UNIVERSITARIA (EN RELATORÍA 04/07/2024)"
+    },
+    {
+      "date": "2024-06-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE JUNIO DE 2024, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN QUE PRESENTE LA COMISIÓN DE EDUCACIÓN Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-06-05",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2024-06-05",
+      "state": "PRESENTADO",
+      "detail": "LEY DE FORTALECIMIENTO DEL ACCESO Y LA CALIDAD DE LA EDUCACION SUPERIOR UNIVERSITARIA"
+    }
+  ]
+}

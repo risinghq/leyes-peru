@@ -1,0 +1,35 @@
+{
+  "bill": "03126/2017-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/03126",
+  "steps": [
+    {
+      "date": "2018-07-23",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 107 votos a favor, 2 en contra y 2 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0312620180723.pdf#page=2",
+      "tally": {
+        "in_favor": 107,
+        "against": 2,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2018-07-23",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 104 votos a favor, 2 en contra y una abstención.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/AVS0312620180723.pdf#page=2",
+      "tally": {
+        "in_favor": 104,
+        "against": 2,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2018-07-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30833",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30833-LEY.pdf"
+    }
+  ]
+}

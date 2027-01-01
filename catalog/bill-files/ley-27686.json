@@ -1,0 +1,28 @@
+{
+  "bill": "01870/2001-CR",
+  "joined_bills": [
+    "01964/2001-PE",
+    "02067/2001-CR",
+    "02173/2001-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/clproley2001.nsf/Justicia2001/DF766725C206872E05256D24007A904A",
+  "steps": [
+    {
+      "date": "2002-03-14",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó con modificaciones por 90 votos a favor, 3 en contra y 8 abstenciones el texto sustitutorio de los Proyectos 1964 y 2067/2001-CR, que modifica los artículos 283 y 315 del Código Penal. El registro oficial del Proyecto 1870 agrupa también los Proyectos 1964, 2067 y 2173/2001-CR; el Diario de Debates identifica para el debate y la votación solo los Proyectos 1964 y 2067.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256B7C0073EFDE/$FILE/SLO-2001-3.pdf#page=3",
+      "tally": {
+        "in_favor": 90,
+        "against": 3,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2002-03-19",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27686, que modifica los artículos 283 y 315 del Código Penal.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27686.pdf#page=1"
+    }
+  ]
+}

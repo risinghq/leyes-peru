@@ -1,0 +1,31 @@
+{
+  "title": "Código de los Niños y Adolescentes",
+  "state": "verified",
+  "inventory_row": "8",
+  "start": "2000-08-08",
+  "articles": 252,
+  "labels": [
+    "H682689:544"
+  ],
+  "captures": [
+    {
+      "id": "H682689",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 2,
+      "end_line": "Comuníquese al señor Presidente de la República para su promulgación."
+    }
+  ],
+  "additions": {
+    "H682689:4700": {
+      "annotation": "H682689:4837",
+      "act": "decreto-legislativo-1204"
+    }
+  },
+  "comparison": {
+    "compilation": "pe-codigo-ninos-adolescentes-ley-27337",
+    "date": "2026-05-30",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "unit": "3",
+    "begins": "2. Denunciar a las personas, autoridades, fun",
+    "kind": "reference-erratum",
+    "detail": "La copia que tecleó el Congreso dice «personas, autoridades, funcionarios servidores públicos, que». La captura lo escribe bien."
+  },
+  {
+    "unit": "12",
+    "begins": "En un plazo no mayor de tres meses después de",
+    "kind": "extraction",
+    "detail": "El texto del PDF deforma una letra: «efect£a»."
+  },
+  {
+    "unit": "13",
+    "begins": "Una vez concluido el proceso electoral, los r",
+    "kind": "extraction",
+    "detail": "El texto del PDF deforma una letra: «P£blico»."
+  },
+  {
+    "unit": "15",
+    "begins": "a) El 30% de lo recaudado por concepto de las",
+    "kind": "reference-erratum",
+    "detail": "La copia que tecleó el Congreso dice «al acto se sufragio» y «al acto se sufragio». La captura lo escribe bien."
+  },
+  {
+    "unit": "16",
+    "begins": "b) El 60% de lo recaudado por concepto de las",
+    "kind": "reference-erratum",
+    "detail": "La copia que tecleó el Congreso dice «al acto se sufragio» y «al acto se sufragio». La captura lo escribe bien."
+  },
+  {
+    "unit": "17",
+    "begins": "La Oficina Nacional de Procesos Electorales f",
+    "kind": "reference-erratum",
+    "detail": "La copia que tecleó el Congreso dice «consolidazción». La captura lo escribe bien."
+  },
+  {
+    "unit": "reference",
+    "begins": "comuniquese al señor presidente de la rep blica para su",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

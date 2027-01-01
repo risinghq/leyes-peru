@@ -1,0 +1,35 @@
+{
+  "bill": "04409/2014-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/04409",
+  "steps": [
+    {
+      "date": "2015-12-10",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 66 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/e114a8e22efb6f2a05258042005d0e0e/$FILE/AV0440920151210.PDF#page=2",
+      "tally": {
+        "in_favor": 66,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2015-12-10",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 64 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/a4d6d29e5654580005258042005d5e6a/$FILE/ESV0440920151210.PDF#page=2",
+      "tally": {
+        "in_favor": 64,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2015-12-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30399",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30399-LEY.pdf"
+    }
+  ]
+}

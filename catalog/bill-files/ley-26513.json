@@ -1,0 +1,35 @@
+{
+  "bill": "02824/1995-CCD",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/A53674788FA83FE805257816005A64CD/$FILE/SLO-SC-1994-2B.pdf#page=4",
+  "steps": [
+    {
+      "date": "1995-07-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26513",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26513.pdf"
+    },
+    {
+      "date": "1995-07-18",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el nuevo texto, que recoge las observaciones del Presidente de la República a la autógrafa. La votación rectificada fue de 46 votos a favor y 14 en contra; la primera había sido de 37 a favor y 7 en contra.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/0CA55519487250E105257816005A64D3/$FILE/SLO-SC-1994-2H.pdf#page=52",
+      "tally": {
+        "in_favor": 46,
+        "against": 14
+      }
+    },
+    {
+      "date": "1995-07-17",
+      "state": "OBSERVADA POR EL PRESIDENTE DE LA REPÚBLICA",
+      "detail": "Oficio 072-95-PR, con las observaciones a la autógrafa que modifica el Decreto Legislativo 728.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/0CA55519487250E105257816005A64D3/$FILE/SLO-SC-1994-2H.pdf#page=5"
+    },
+    {
+      "date": "1995-07-05",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el Proyecto de Ley 2824/95-CCD, que modifica el Decreto Legislativo 728, con los cambios aceptados en el debate. El Diario de los Debates no imprime cifras.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/A53674788FA83FE805257816005A64CD/$FILE/SLO-SC-1994-2B.pdf#page=47"
+    }
+  ]
+}

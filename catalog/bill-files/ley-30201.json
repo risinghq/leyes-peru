@@ -1,0 +1,61 @@
+{
+  "bill": "01106/2011-CR",
+  "joined_bills": [
+    "02117/2012-CR",
+    "02585/2013-CR",
+    "03076/2013-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01106",
+  "steps": [
+    {
+      "date": "2014-04-03",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 85 votos a favor, uno en contra y 8 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/9e300d23ddd84a4805257cd70075b90d/$FILE/AV0110603042014.pdf#page=2",
+      "tally": {
+        "in_favor": 85,
+        "against": 1,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2014-04-15",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el nuevo texto en primera votación por 76 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/59cacaefefc6002705257ddb0064221a/$FILE/AV01106150414.pdf#page=2",
+      "tally": {
+        "in_favor": 76,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2014-04-15",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 60 votos a favor, 17 en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/b9033cb60274349205257ddb00644622/$FILE/EAV01106150414.pdf#page=2",
+      "tally": {
+        "in_favor": 60,
+        "against": 17,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2014-04-29",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó la aclaración del texto por 75 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/b74ea52a6ad2a0cd05257ddb00606438/$FILE/AVA01106290414.pdf#page=2",
+      "tally": {
+        "in_favor": 75,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2014-05-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30201",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/d99575da99ebfbe305256f2e006d1cf0/dc73a2718009e00305257ce60048d3c6/$FILE/30201.pdf"
+    }
+  ]
+}

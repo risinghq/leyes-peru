@@ -1,4 +1,4 @@
-"""Create in catalogo/normas the record of a law whose capture is already in the archive."""
+"""Create in catalog/laws the record of a law whose capture is already in the archive."""
 
 import argparse
 from datetime import date
@@ -22,7 +22,7 @@ def boundary(lines, number):
 
 
 def article_count(law):
-    articles = {unit.id for unit in law.units if unit.kind == "articulo"}
+    articles = {unit.id for unit in law.units if unit.kind == "article"}
     last = 0
     while str(last + 1) in articles:
         last += 1
@@ -33,14 +33,14 @@ def draft(args):
     lines = sources.lines(args.capture)
     start, occurrence = boundary(lines, args.first)
     end, occurrence_of_end = boundary(lines, args.closing)
-    capture = {"id": args.capture, "inicio": start, "ocurrencia": occurrence, "fin": end}
+    capture = {"id": args.capture, "first_line": start, "occurrence": occurrence, "end_line": end}
     if occurrence_of_end > 1:
-        capture["ocurrencia_fin"] = occurrence_of_end
+        capture["end_occurrence"] = occurrence_of_end
 
-    publication = date.fromisoformat(sources.source(args.capture)["publicacion"])
+    publication = date.fromisoformat(sources.source(args.capture)["publication"])
     first_day = args.start.isoformat() if args.start else acts.ordinary_start(publications.own_act(args.key), publication)
-    record = {"titulo": args.title, "estado": "en revisión", "desde": first_day, "articulos": 0, "capturas": [capture]}
-    record["articulos"] = article_count(compilation.compose(args.key, record))
+    record = {"title": args.title, "state": "in-review", "start": first_day, "articles": 0, "captures": [capture]}
+    record["articles"] = article_count(compilation.compose(args.key, record))
     return record
 
 
@@ -62,7 +62,7 @@ def main():
 
     record = draft(args)
     law_folder.save_record(args.key, record)
-    print(f"{args.key}\t{record['desde']}\t{record['articulos']} articles")
+    print(f"{args.key}\t{record['start']}\t{record['articles']} articles")
 
 
 if __name__ == "__main__":

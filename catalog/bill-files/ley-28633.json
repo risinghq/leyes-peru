@@ -1,0 +1,24 @@
+{
+  "bill": "13925/2005-JNE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/13925",
+  "steps": [
+    {
+      "date": "2005-11-10",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 83 votos a favor, ninguno en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/236ee9f8d365e2870525745e005392ce/$FILE/AV13925101105.pdf#page=2",
+      "tally": {
+        "in_favor": 83,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2005-12-03",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28633",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/7c546fe8ab063c2c0525745e0053bfc7/$FILE/28633.pdf"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Ley que prohíbe el uso del castigo físico y humillante contra los niños, niñas y adolescentes",
+  "state": "verified",
+  "inventory_row": "91",
+  "start": "2015-12-31",
+  "articles": 2,
+  "captures": [
+    {
+      "id": "H1143471",
+      "first_line": "Artículo 1. Objeto de la Ley",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su promulgación."
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-castigo-fisico-ley-30403",
+    "date": "2018-06-10",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\. )",
+      "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+    ]
+  }
+}

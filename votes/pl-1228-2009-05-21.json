@@ -1,0 +1,41 @@
+{
+  "date": "2009-05-21",
+  "body": "Pleno del Congreso",
+  "session": "SLO-2008-13A",
+  "stage": "first-vote",
+  "text": "Reforma del artículo 86, elección del directorio del Banco Central de Reserva",
+  "result": "short-of-the-required-votes",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_13a_-_slo-2008_(21-5-2009).pdf#page=9",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 79,
+      "against": 23,
+      "abstain": 0,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_13a_-_slo-2008_(21-5-2009).pdf#page=9"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_13a_-_slo-2008_(21-5-2009).pdf#page=9",
+    "locator": "Lista impresa tras el anuncio del resultado",
+    "method": "texto del Diario",
+    "tally": {
+      "in_favor": 79,
+      "against": 23,
+      "abstain": 0
+    }
+  },
+  "statements": {
+    "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_13a_-_slo-2008_(21-5-2009).pdf#page=9",
+    "locator": "Anuncio del resultado",
+    "in_favor": [
+      "Vílchez Yucra",
+      "Beteta Rubín"
+    ],
+    "against": [
+      "Obregón Peralta",
+      "Uribe Medina"
+    ],
+    "note": "Beteta Rubín cambia su voto a favor; Uribe Medina cambia su voto a favor por voto en contra. El Presidente anuncia su voto a favor y lo retira, porque el Reglamento solo le da voto dirimente."
+  }
+}

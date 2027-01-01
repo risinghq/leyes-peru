@@ -1,0 +1,80 @@
+{
+  "bill": "07475/2023-CR",
+  "joined_bills": [
+    "06546/2023-PJ"
+  ],
+  "steps": [
+    {
+      "date": "2024-11-07",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32155 - LEY QUE MODIFICA LA LEY 29497, NUEVA LEY PROCESAL DEL TRABAJO, A FIN DE GARANTIZAR EL ACCESO A LA JUSTICIA LABORAL"
+    },
+    {
+      "date": "2024-11-06",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32155"
+    },
+    {
+      "date": "2024-10-21",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 44 - LEY QUE MODIFICA LA LEY 29497, NUEVA LEY PROCESAL DEL TRABAJO, A FIN DE GARANTIZAR EL ACCESO A LA JUSTICIA LABORAL"
+    },
+    {
+      "date": "2024-10-09",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 99 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjgxNDA0/pdf",
+      "tally": {
+        "in_favor": 99,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-10-09",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 100 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjI0MTg5/pdf",
+      "tally": {
+        "in_favor": 100,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2024-10-09",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 9 DE OCTUBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-09-03",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 3 DE SETIEMBRE DE 2024, TOMÓ CONOCIMIENTO DE LOS DICTÁMENES Y LOS INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2024-07-08",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29497, NUEVA LEY PROCESAL DEL TRABAJO, A FIN DE GARANTIZAR EL ACCESO A LA JUSTICIA LABORAL (EN RELATORÍA 08/07/2024)"
+    },
+    {
+      "date": "2024-06-13",
+      "state": "CON DICTAMEN",
+      "detail": "Trabajo y Seguridad Social · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29497, NUEVA LEY PROCESAL DEL TRABAJO, A FIN DE GARANTIZAR A LOS TRABAJADORES EL ACCESO OPORTUNO A LA JUSTICIA LABORAL"
+    },
+    {
+      "date": "2024-04-16",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos · EL CONSEJO DIRECTIVO, EN SESIÓN DEL 16 DE ABRIL DE 2024, ACORDÓ QUE PASE PARA ESTUDIO Y DICTAMEN DE LA COMISIÓN DE JUSTICIA, COMO SEGUNDA COMISIÓN"
+    },
+    {
+      "date": "2024-04-05",
+      "state": "EN COMISIÓN",
+      "detail": "Trabajo y Seguridad Social"
+    },
+    {
+      "date": "2024-04-04",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY 29497, A FIN DE GARANTIZAR EL ACCESO OPORTUNO A LA JUSTICIA LABORAL, POR PARTE DE LOS TRABAJADORES"
+    }
+  ]
+}

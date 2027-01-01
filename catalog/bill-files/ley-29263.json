@@ -1,0 +1,47 @@
+{
+  "bill": "00728/2006-CR",
+  "joined_bills": [
+    "00729/2006-CR",
+    "01206/2006-CR",
+    "01268/2006-CR",
+    "01625/2007-CR",
+    "01805/2007-CR",
+    "01972/2007-CR",
+    "02275/2007-CR",
+    "02314/2007-CR",
+    "02325/2007-CR",
+    "02536/2007-CR",
+    "02547/2007-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_expdig_2006.nsf/D_v07",
+  "steps": [
+    {
+      "date": "2008-09-04",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 72 votos a favor, 0 en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/2b2edd95c2bdfed4052574c1005ae63c/$FILE/AV02275040908.pdf#page=2",
+      "tally": {
+        "in_favor": 72,
+        "against": 0,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2008-09-04",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 57 votos a favor, 10 en contra y 5 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/b8aafd578249fa7d052574c1005b10e3/$FILE/AVSV02275040908.pdf#page=2",
+      "tally": {
+        "in_favor": 57,
+        "against": 10,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2008-10-02",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29263",
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/produccion/produccionlegislativa_2008-2009.pdf#page=18"
+    }
+  ]
+}

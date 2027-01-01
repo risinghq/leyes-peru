@@ -1,0 +1,21 @@
+{
+  "title": "Texto Único Ordenado de la Ley de Impulso al Desarrollo Productivo y al Crecimiento Empresarial",
+  "state": "verified",
+  "inventory_row": "76",
+  "start": "2013-12-29",
+  "articles": 89,
+  "captures": [
+    {
+      "id": "H1092949",
+      "first_line": "TÍTULO I",
+      "occurrence": 2
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-tuo-ley-mype-ds-013-2013-produce",
+    "date": "2025-05-28",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$\\s+DISPOSICIONES GENERALES\\s+Artículo 1\\.- Objeto de la Ley\\nLa presente ley)"
+    ]
+  }
+}

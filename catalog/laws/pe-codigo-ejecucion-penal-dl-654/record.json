@@ -1,0 +1,23 @@
+{
+  "title": "Código de Ejecución Penal",
+  "state": "verified",
+  "inventory_row": "120039",
+  "start": "2021-02-28",
+  "articles": 148,
+  "captures": [
+    {
+      "id": "H682688",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "CUADRO DE MODIFICACIONES DEL TEXTO ÚNICO ORDENADO DEL CÓDIGO DE EJECUCIÓN PENAL"
+    }
+  ],
+  "notice": "Los artículos llevan la numeración del Texto Único Ordenado (Decreto Supremo 003-2021-JUS). Las normas posteriores que los modifican citan la numeración del Decreto Legislativo 654.",
+  "comparison": {
+    "compilation": "pe-codigo-ejecucion-penal-dl-654",
+    "date": "2026-07-03",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+    ]
+  }
+}

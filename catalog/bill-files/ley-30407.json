@@ -1,0 +1,46 @@
+{
+  "bill": "01454/2012-IC",
+  "joined_bills": [
+    "03059/2013-CR",
+    "03266/2013-CR",
+    "03371/2013-CR",
+    "03573/2013-CR",
+    "03888/2014-CR",
+    "04100/2014-CR",
+    "04351/2014-CR",
+    "04480/2014-CR",
+    "04666/2014-IC",
+    "04715/2015-CR",
+    "04989/2015-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01454",
+  "steps": [
+    {
+      "date": "2015-11-19",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 82 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/SV0145420151119.pdf#page=2",
+      "tally": {
+        "in_favor": 82,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2015-11-19",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 82 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0145420151119.pdf#page=2",
+      "tally": {
+        "in_favor": 82,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2016-01-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "El expediente registra la publicación de la Ley 30407."
+    }
+  ]
+}

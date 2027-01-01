@@ -1,0 +1,38 @@
+{
+  "bill": "00034/2011-CR",
+  "joined_bills": [
+    "00307/2011-CR",
+    "01136/2011-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00034",
+  "steps": [
+    {
+      "date": "2013-09-12",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 79 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/90ab3be910727a0205257bf000540b2a/$FILE/AV0003412092013.pdf#page=2",
+      "tally": {
+        "in_favor": 79,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2013-09-12",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 57 votos a favor, 19 en contra y 1 abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/1cfd488ba2bb888905257bf000542bd1/$FILE/ESV0003412092013.pdf#page=2",
+      "tally": {
+        "in_favor": 57,
+        "against": 19,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2013-10-22",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30096",
+      "source": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/30096-FTE.pdf#page=1"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "bill": "00231/2006-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/BEF458406830B5F60525724B007D81A6?OpenDocument",
+  "steps": [
+    {
+      "date": "2007-01-11",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el proyecto por 80 votos a favor, ninguno en contra y una abstención; la hoja deja constancia de un voto oral a favor.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/ec5f2780fe07078d052572920055bd48/$FILE/AV00231S110107.pdf#page=2",
+      "tally": {
+        "in_favor": 80,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2007-01-17",
+      "state": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detail": "El Pleno aprobó el proyecto por 67 votos a favor, ninguno en contra y ninguna abstención; la hoja deja constancia de votos orales a favor.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/75c4790a71e9fd5f0525729500517dcf/$FILE/AVSV00231170107.pdf#page=2",
+      "tally": {
+        "in_favor": 67,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2007-01-24",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28963",
+      "source": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/28963-LEY.pdf"
+    }
+  ]
+}

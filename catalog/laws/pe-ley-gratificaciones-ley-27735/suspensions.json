@@ -1,0 +1,34 @@
+[
+  {
+    "act": "ley-29351",
+    "expiry": true,
+    "start": "2011-01-01",
+    "end": "2011-06-20",
+    "clause": "rige hasta el 31 de diciembre de 2010",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29351.pdf",
+    "ending": {
+      "act": "ley-29714",
+      "clause": "rige hasta el 31 de diciembre de 2014",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29714.pdf"
+    },
+    "units": [
+      "8-A"
+    ]
+  },
+  {
+    "act": "ley-29714",
+    "expiry": true,
+    "start": "2015-01-01",
+    "end": "2015-06-25",
+    "clause": "rige hasta el 31 de diciembre de 2014",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29714.pdf",
+    "ending": {
+      "act": "ley-30334",
+      "clause": "Las gratificaciones por Fiestas Patrias y Navidad no se encuentran afectas a aportaciones, contribuciones ni descuentos de índole alguna",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30334.pdf"
+    },
+    "units": [
+      "8-A"
+    ]
+  }
+]

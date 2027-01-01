@@ -1,0 +1,90 @@
+{
+  "bill": "03194/2022-CR",
+  "joined_bills": [
+    "01523/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2023-11-25",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31945 - LEY QUE MODIFICA EL CÓDIGO CIVIL, DECRETO LEGISLATIVO 295, A FIN DE PROHIBIR EL MATRIMONIO DE PERSONAS MENORES DE EDAD"
+    },
+    {
+      "date": "2023-11-24",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31945"
+    },
+    {
+      "date": "2023-11-13",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 82 - LEY QUE MODIFICA EL CÓDIGO CIVIL, DECRETO LEGISLATIVO 295, A FIN DE PROHIBIR EL MATRIMONIO DE PERSONAS MENORES DE EDAD"
+    },
+    {
+      "date": "2023-11-02",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 103 votos a favor, 0 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc2NzMw/pdf",
+      "tally": {
+        "in_favor": 103,
+        "against": 0,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2023-11-02",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 106 votos a favor, 0 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc3Nzg3/pdf",
+      "tally": {
+        "in_favor": 106,
+        "against": 0,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2023-11-02",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO CIVIL, DECRETO LEGISLATIVO 295, A FIN DE PROHIBIR EL MATRIMONIO DE PERSONAS MENORES DE EDAD (17:50 H)"
+    },
+    {
+      "date": "2023-11-02",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "SE REANUDÓ EL DEBATE Y VOLVIÓ A PASAR A UN CUARTO INTERMEDIO"
+    },
+    {
+      "date": "2023-11-02",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO PRESENTADO POR LA COMISIÓN DE JUSTICIA Y DERECHOS HUMANOS - LEY QUE MODIFICA EL CÓDIGO CIVIL, DECRETO LEGISLATIVO 295, A FIN DE PROHIBIR EL MATRIMONIO DE PERSONAS MENORES DE EDAD"
+    },
+    {
+      "date": "2023-11-02",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "SE INICIÓ EL DEBATE Y SE PASÓ A UN CUARTO INTERMEDIO"
+    },
+    {
+      "date": "2023-10-31",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 31 DE OCTUBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-09-04",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 4 DE SETIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-07-07",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE PROHÍBE EL MATRIMONIO DE PERSONAS MENORES DE EDAD"
+    },
+    {
+      "date": "2022-10-04",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2022-09-29",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE ELIMINA EL MATRIMONIO CON MENORES DE EDAD"
+    }
+  ]
+}

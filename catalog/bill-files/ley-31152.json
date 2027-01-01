@@ -1,0 +1,35 @@
+{
+  "bill": "05933/2020-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05933",
+  "steps": [
+    {
+      "date": "2021-03-08",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 77 votos a favor, ninguno en contra y 8 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0593320210308.pdf#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 0,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2021-03-08",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 80 votos a favor, 1 en contra y 7 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0593320210308.pdf#page=2",
+      "tally": {
+        "in_favor": 80,
+        "against": 1,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2021-04-01",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31152",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31152-LEY.pdf"
+    }
+  ]
+}

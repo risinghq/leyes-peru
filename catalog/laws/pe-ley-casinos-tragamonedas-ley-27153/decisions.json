@@ -1,0 +1,94 @@
+[
+  {
+    "unit": "36",
+    "annotation": "Artículo derogado por el Artículo 3 de la Ley N° 28872, publicada el15 agosto 2006, la misma que de conformidad con su Única Disposición Complementaria y Final, regirá a partir del 01 de enero de 2007.",
+    "action": "no-effect",
+    "reason": "La Ley 28872 debía derogar el artículo desde el 1 de enero de 2007. La Ley 28945, publicada el 24 de diciembre de 2006, la derogó antes y dispuso en su artículo 12 que los artículos 36 a 39 mantienen su plena vigencia.",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28945.pdf"
+  },
+  {
+    "unit": "37",
+    "annotation": "Artículo derogado por el Artículo 3 de la Ley N° 28872, publicada el15 agosto 2006, la misma que de conformidad con su Única Disposición Complementaria y Final, regirá a partir del 01 de enero de 2007.",
+    "action": "no-effect",
+    "reason": "La Ley 28872 debía derogar el artículo desde el 1 de enero de 2007. La Ley 28945, publicada el 24 de diciembre de 2006, la derogó antes y dispuso en su artículo 12 que los artículos 36 a 39 mantienen su plena vigencia.",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28945.pdf"
+  },
+  {
+    "unit": "38",
+    "annotation": "Artículo derogado por el Artículo 3 de la Ley N° 28872, publicada el15 agosto 2006, la misma que de conformidad con su Única Disposición Complementaria y Final, regirá a partir del 01 de enero de 2007.",
+    "action": "no-effect",
+    "reason": "La Ley 28872 debía derogar el artículo desde el 1 de enero de 2007. La Ley 28945, publicada el 24 de diciembre de 2006, la derogó antes y dispuso en su artículo 12 que los artículos 36 a 39 mantienen su plena vigencia.",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28945.pdf"
+  },
+  {
+    "unit": "39",
+    "annotation": "Artículo derogado por el Artículo 3 de la Ley N° 28872, publicada el15 agosto 2006,la misma que de conformidad con su Única Disposición Complementaria y Final, regirá a partir del 01 de enero de 2007.",
+    "action": "no-effect",
+    "reason": "La Ley 28872 debía derogar el artículo desde el 1 de enero de 2007. La Ley 28945, publicada el 24 de diciembre de 2006, la derogó antes y dispuso en su artículo 12 que los artículos 36 a 39 mantienen su plena vigencia.",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28945.pdf"
+  },
+  {
+    "unit": "46",
+    "annotation": "Párrafo sustituido por el Artículo 9 de la Ley N° 28945, publicada el 24 diciembre 2006, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "46.1 Las sanciones administrativas",
+      "a) Amonestación",
+      "b) Multa desde",
+      "c) Cierre temporal",
+      "d) Cancelación de autorización",
+      "e) Clausura",
+      "f) Comiso de bienes",
+      "g) Inhabilitación hasta",
+      "h) Inhabilitación permanente"
+    ],
+    "reason": "La ley da de nuevo el numeral 46.1 completo, con otra lista de sanciones.",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28945.pdf"
+  },
+  {
+    "unit": "38",
+    "annotation": "De conformidad con la Sentencia del Tribunal Constitucional: Expediente Nº 009-2001-AI-TC, publicada el 02-02-2002, se declara la inconstitucionalidad de este numeral.",
+    "action": "close",
+    "act": "expediente-009-2001-ai-tc",
+    "paragraphs": [
+      "38.1"
+    ],
+    "reason": "El fallo declara inconstitucional el numeral 38.1.",
+    "source": "https://www.tc.gob.pe/jurisprudencia/2002/00009-2001-AI.html"
+  },
+  {
+    "unit": "39",
+    "annotation": "De conformidad con la Sentencia del Tribunal Constitucional: Expediente Nº 009-2001-AI-TC, publicada el 02-02-2002, se declara la inconstitucionalidad de este artículo.",
+    "action": "close",
+    "act": "expediente-009-2001-ai-tc",
+    "paragraphs": [
+      "La alícuota del Impuesto, tanto"
+    ],
+    "reason": "El fallo declara inconstitucional el artículo 39 completo.",
+    "source": "https://www.tc.gob.pe/jurisprudencia/2002/00009-2001-AI.html"
+  },
+  {
+    "unit": "transitorias-primera",
+    "annotation": "De conformidad con la Sentencia del Tribunal Constitucional: Expediente Nº 009-2001-AI-TC, publicada el 02-02-2002, se declara la inconstitucionalidad de esta Disposición en la parte que señala un\"máximo de (120) ciento veinte días calendario\", debiendo interpretarse según lo expresado en el fundamento jurídico Nº 18 de esta sentencia .",
+    "action": "strike",
+    "act": "expediente-009-2001-ai-tc",
+    "paragraph": "Para adecuarse a lo establecido",
+    "phrases": [
+      " máximo de 120 (ciento veinte) días calendario"
+    ],
+    "reason": "El fallo anula la disposición solo en la parte que señala el plazo máximo de 120 días calendario. No redacta el texto que queda: se quita esa parte.",
+    "source": "https://www.tc.gob.pe/jurisprudencia/2002/00009-2001-AI.html"
+  },
+  {
+    "unit": "transitorias-segunda",
+    "annotation": "De conformidad con la Sentencia del Tribunal Constitucional: Expediente Nº 009-2001-AI-TC, publicada el 02-02-2002, se declara la inconstitucionalidad de esta Disposición.",
+    "action": "close",
+    "act": "expediente-009-2001-ai-tc",
+    "paragraphs": [
+      "Los titulares de salas de bingo y discotecas",
+      "A partir del primero de enero del año 2003"
+    ],
+    "reason": "El fallo declara inconstitucional la disposición completa.",
+    "source": "https://www.tc.gob.pe/jurisprudencia/2002/00009-2001-AI.html"
+  }
+]

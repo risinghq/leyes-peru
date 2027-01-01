@@ -1,0 +1,74 @@
+[
+  {
+    "unit": "2",
+    "begins": "El otorgamiento de título de concesiones mineras metálicas y no metálicas en áreas de expa",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición mezcla renglones de las dos columnas."
+  },
+  {
+    "unit": "2",
+    "begins": "La opinión técnica de la Municipalidad Provincial y de la Distrital deberá ser formulada e",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «peticionable»."
+  },
+  {
+    "unit": "3",
+    "begins": "La concesión minera no metálica en áreas de expansión urbana se otorgará por un plazo de h",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «y»."
+  },
+  {
+    "unit": "4",
+    "begins": "En áreas urbanas o de expansión urbana no procede la imposición de servidumbres con fines",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «En»."
+  },
+  {
+    "unit": "5",
+    "begins": "El incumplimiento de lo dispuesto en el presente artículo constituye causal de extinción d",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «peticionable»."
+  },
+  {
+    "unit": "7",
+    "begins": "En áreas urbanas o de expansión urbana, el cambio de las concesiones metálicas a no metáli",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «o»."
+  },
+  {
+    "unit": "8",
+    "begins": "Los petitorios de concesiones mineras metálicas y no metálicas, ubicadas en áreas de expan",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «100»."
+  },
+  {
+    "unit": "10",
+    "begins": "Lo dispuesto en los Artículos 3, 5, 8 y 9 de la presente Ley, no es aplicable a las conces",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición une palabras."
+  },
+  {
+    "unit": "11",
+    "begins": "Mediante Decreto Supremo refrendado por el Ministro de Energía y Minas, se aprobará el Reg",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición mezcla renglones de las dos columnas."
+  },
+  {
+    "unit": "transitoria-unica",
+    "begins": "Los denuncios y petitorios en trámite, formulados sobre áreas de expansión urbana, en cual",
+    "kind": "extraction",
+    "detail": "La capa de texto de la edición lee mal «se»."
+  },
+  {
+    "unit": "reference",
+    "begins": "ley n 27015 el presidente de la republica por uanto el ongreso de la republica ha dado la",
+    "kind": "not-of-the-law",
+    "detail": "Fórmula de promulgación y título de la ley."
+  },
+  {
+    "unit": "reference",
+    "begins": "comuniquese al señor presidente tie la republica para autorizada conforme a lo previsto en",
+    "kind": "not-of-the-law",
+    "detail": "Fórmula de promulgación y firmas. Se mezcla el texto de la norma vecina."
+  }
+]

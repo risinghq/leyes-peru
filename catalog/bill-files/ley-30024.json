@@ -1,0 +1,38 @@
+{
+  "bill": "00897/2011-CR",
+  "joined_bills": [
+    "01036/2011-CR",
+    "01243/2011-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00897",
+  "steps": [
+    {
+      "date": "2013-04-11",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 83 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/f7918b6d002c991705257b5200585ee0/$FILE/AV0089711042013.pdf#page=2",
+      "tally": {
+        "in_favor": 83,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2013-04-11",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 76 votos a favor, 4 en contra y 3 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/b0ecf44a3f566c4105257b5200589606/$FILE/ESV0089711042013.pdf#page=2",
+      "tally": {
+        "in_favor": 76,
+        "against": 4,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2013-05-22",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30024",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/67d612984a00924d05257b73004df170/$FILE/30024.pdf"
+    }
+  ]
+}

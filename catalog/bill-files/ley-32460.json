@@ -1,0 +1,197 @@
+{
+  "bill": "08807/2024-CR",
+  "joined_bills": [
+    "03114/2022-CR",
+    "04416/2022-CR",
+    "06623/2023-CR",
+    "07417/2023-CR",
+    "08463/2023-CR",
+    "08589/2024-CR",
+    "08635/2024-CR",
+    "09440/2024-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-10-02",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32460 - LEY QUE MODIFICA LA LEY 29230, LEY QUE IMPULSA LA INVERSIÓN PÚBLICA REGIONAL Y LOCAL CON PARTICIPACIÓN DEL SECTOR PRIVADO, A FIN DE AMPLIAR EL DESARROLLO DEL MECANISMO DE OBRAS POR IMPUESTOS"
+    },
+    {
+      "date": "2025-09-30",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 29230, LEY QUE IMPULSA LA INVERSIÓN PÚBLICA REGIONAL Y LOCAL CON PARTICIPACIÓN DEL SECTOR PRIVADO, A FIN DE AMPLIAR EL DESARROLLO DEL MECANISMO DE OBRAS POR IMPUESTOS (INSISTENCIA)"
+    },
+    {
+      "date": "2025-09-10",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA (APROBADA) · 69 votos a favor, 28 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzI0NDM5/pdf",
+      "tally": {
+        "in_favor": 69,
+        "against": 28,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2025-09-10",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 10 DE SETIEMBRE DE 2025, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE ECONOMÍA Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-08-22",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · AUTÓGRAFA OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+    },
+    {
+      "date": "2025-08-22",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+    },
+    {
+      "date": "2025-07-30",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 377 - LEY QUE MODIFICA LA LEY 29230, LEY QUE IMPULSA LA INVERSIÓN PÚBLICA REGIONAL Y LOCAL CON PARTICIPACIÓN DEL SECTOR PRIVADO, A FIN DE AMPLIAR EL DESARROLLO DEL MECANISMO DE OBRAS POR IMPUESTOS (NUEVO TEXTO)"
+    },
+    {
+      "date": "2025-07-24",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN APROBADA (COMISIÓN PERMANENTE) · 19 votos a favor, 3 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzQzMDE0/pdf",
+      "tally": {
+        "in_favor": 19,
+        "against": 3,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2025-07-18",
+      "state": "ACLARACIÓN",
+      "detail": "ACLARACIÓN AL TEXTO APROBADO EN LA SESIÓN DE LA COMISIÓN PERMANENTE DEL 09/07/2025, PRESENTADA POR EL PRESIDENTE DE LA COMISIÓN DE ECONOMÍA CONGRESISTA LÓPEZ UREÑA (EN RELATORÍA 18/7/2025)"
+    },
+    {
+      "date": "2025-07-09",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (COMISIÓN PERMANENTE) · 19 votos a favor, 8 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzQzMDI5/pdf",
+      "tally": {
+        "in_favor": 19,
+        "against": 8,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2025-06-11",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (NO ALCANZÓ EL NÚMERO DE VOTOS)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzQzMDQ0/pdf"
+    },
+    {
+      "date": "2025-06-11",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - NUEVO TEXTO SUSTITUTORIO DE LA COMISIÓN DE ECONOMÍA · 66 votos a favor, 24 en contra y 7 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEwODQ1/pdf",
+      "tally": {
+        "in_favor": 66,
+        "against": 24,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2025-06-05",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN A LA VOTACIÓN DE LA CUESTIÓN PREVIA (APROBADA)"
+    },
+    {
+      "date": "2025-06-05",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "EL CONGRESISTA ALEGRÍA GARCÍA SOLICITA RECONSIDERACIÓN A LA VOTACIÓN DE LA CUESTIÓN PREVIA"
+    },
+    {
+      "date": "2025-06-05",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ECONOMÍA (APROBADA)"
+    },
+    {
+      "date": "2025-06-05",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE ECONOMÍA - LEY QUE MODIFICA LA LEY 29230, LEY QUE IMPULSA LA INVERSIÓN PÚBLICA REGIONAL Y LOCAL CON PARTICIPACIÓN DEL SECTOR PRIVADO, A FIN DE AMPLIAR EL DESARROLLO DEL MECANISMO DE OBRAS POR IMPUESTOS"
+    },
+    {
+      "date": "2025-05-14",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "DICTAMEN DE LA COMISIÓN DE ECONOMÍA-UNANIMIDAD-NUEVO TEXTO- LEY QUE MODIFICA LA LEY 29230, LEY QUE IMPULSA LA INVERSIÓN PÚBLICA REGIONAL Y LOCAL CON PARTICIPACIÓN DEL SECTOR PRIVADO, A FIN DE AMPLIAR EL DESARROLLO DEL MECANISMO DE OBRAS POR IMPUESTOS (EN RELATORÍA 14/5/2025)"
+    },
+    {
+      "date": "2025-04-14",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE ABRIL DE 2025, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE ECONOMÍA RESPECTO DE LOS PROYECTOS DE LEY 3114, 4416, 6623, 7417, 8463, 8589, 8635, 8807 Y 9440, Y LA AMPLIACIÓN DE AGENDA (EN RELATORÍA 14/4/2025)"
+    },
+    {
+      "date": "2025-01-02",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera"
+    },
+    {
+      "date": "2025-01-02",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTOGRAFA OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+    },
+    {
+      "date": "2024-12-02",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 102 - LEY QUE MODIFICA LA LEY 29230, LEY QUE IMPULSA LA INVERSIÓN PÚBLICA REGIONAL Y LOCAL CON PARTICIPACIÓN DEL SECTOR PRIVADO, A FIN DE AMPLIAR EL DESARROLLO DEL MECANISMO DE OBRAS POR IMPUESTOS"
+    },
+    {
+      "date": "2024-11-21",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 70 votos a favor, 8 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU4Mzk3/pdf",
+      "tally": {
+        "in_favor": 70,
+        "against": 8,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2024-11-21",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 60 votos a favor, 7 en contra y 8 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM3OTM0/pdf",
+      "tally": {
+        "in_favor": 60,
+        "against": 7,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2024-11-21",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE ECONOMÍA - LEY QUE MODIFICA LA LEY 29230, LEY QUE IMPULSA LA INVERSIÓN PÚBLICA REGIONAL Y LOCAL CON PARTICIPACIÓN DEL SECTOR PRIVADO, A FIN DE AMPLIAR EL DESARROLLO DEL MECANISMO DE OBRAS POR IMPUESTOS"
+    },
+    {
+      "date": "2024-11-21",
+      "state": "EN DEBATE - PLENO",
+      "detail": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 9440 AL TEXTO SUSTITUTORIO DE LA COMISIÓN DE ECONOMÍA RECAÍDO EN EL PROYECTO DE LEY 3114 Y OTROS"
+    },
+    {
+      "date": "2024-11-20",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 20 DE NOVIEMBRE DE 2024, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN RESPECTO DEL PROYECTO DE LEY 3114 (EN RELATORÍA 20/11/2024)"
+    },
+    {
+      "date": "2024-11-19",
+      "state": "CON DICTAMEN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29230, LEY QUE IMPULSA LA INVERSIÓN PÚBLICA REGIONAL Y LOCAL CON PARTICIPACIÓN DEL SECTOR PRIVADO, A FIN DE AMPLIAR EL DESARROLLO DEL MECANISMO DE OBRAS POR IMPUESTOS"
+    },
+    {
+      "date": "2024-09-05",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera"
+    },
+    {
+      "date": "2024-09-05",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE FORTALECE LOS TECHOS PRESUPUESTALES PARA LA INVERSIÓN DESCENTRALIZADA EN OBRAS POR IMPUESTOS."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "bill": "14558/2005-CR",
+  "joined_bills": [
+    "14568/2005-PE",
+    "14605/2005-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/14558",
+  "steps": [
+    {
+      "date": "2006-06-01",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 66 votos a favor, ninguno en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/1d10318d60f0dbd805257440007abb37/$FILE/AV14558010606.pdf#page=2",
+      "tally": {
+        "in_favor": 66,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2006-06-21",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 14558/2005-CR imprime «Dispensado 2da Votación - Ac. JUNTA PORTAVOCES».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/4E1636D8619EBD0F0525714E006E7687"
+    },
+    {
+      "date": "2006-07-21",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28791",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/d8d3f3b85902daaf05257a390078c9fb/$FILE/28791.pdf"
+    }
+  ]
+}

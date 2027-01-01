@@ -1,0 +1,25 @@
+{
+  "title": "Reglamento Unificado de las Normas Legales que Regulan el Sistema Nacional de Pensiones",
+  "state": "verified",
+  "inventory_row": "45",
+  "start": "2020-11-26",
+  "articles": 196,
+  "captures": [
+    {
+      "id": "H1270933",
+      "first_line": "TÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "printed_tables": [
+    "H1270933:4223"
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-unificado-sistema-nacional-pensiones-ds-354-2020-ef",
+    "date": "2021-10-17",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "is_edition": true
+}

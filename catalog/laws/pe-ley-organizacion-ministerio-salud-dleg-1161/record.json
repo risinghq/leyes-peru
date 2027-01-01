@@ -1,0 +1,27 @@
+{
+  "title": "Decreto Legislativo que aprueba la Ley de Organización y Funciones del Ministerio de Salud",
+  "state": "verified",
+  "start": "2013-12-08",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1161",
+      "elperuano-decreto-legislativo-1504",
+      "elperuano-ley-30545",
+      "elperuano-ley-30895",
+      "elperuano-fe-de-erratas-decreto-legislativo-1161",
+      "elperuano-fe-de-erratas-decreto-legislativo-1504"
+    ]
+  },
+  "articles": 19,
+  "captures": [
+    {
+      "id": "H1091541",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "printed_tables": [
+    "H1091541:119"
+  ]
+}

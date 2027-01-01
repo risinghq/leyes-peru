@@ -1,0 +1,23 @@
+[
+  {
+    "unit": "anexo",
+    "begins": "- Guía de manejo de pacientes con transplante de órganos.",
+    "kind": "unpublished-erratum",
+    "detail": "La captura escribe «transplante» y la edición «trasplante». No se pudo consultar la publicación original."
+  },
+  {
+    "unit": "36",
+    "begins": "Dicha función será ejercida de modo permanente durante el horario de funcionamiento. En ca",
+    "kind": "publication-erratum",
+    "detail": "El diario oficial imprime «preveer».",
+    "sources": [
+      "https://busquedas.elperuano.pe/api/archivo/file/9DKhgtqsK9l8YQQXl5Uvlg/*/NL20060625.pdf"
+    ]
+  },
+  {
+    "unit": "complementarias-decimo-tercera",
+    "begins": "Una vez expedida la norma sanitaria referida a centros ópticos, los Artículos 34 al 47 del",
+    "kind": "reference-erratum",
+    "detail": "La edición omite «Reglamento de Centros y»."
+  }
+]

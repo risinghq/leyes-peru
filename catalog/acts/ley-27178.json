@@ -1,0 +1,25 @@
+{
+  "title": "Ley 27178. Ley del Servicio Militar",
+  "law": "pe-ley-organica-reniec-ley-26497",
+  "publication": "1999-09-29",
+  "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27178.pdf",
+  "kind": "amendment",
+  "commencement": {
+    "start": "2000-01-01",
+    "not_before": "1999-09-30",
+    "clause": "La presente ley entrará en vigencia a partir del 1 de enero del año 2000, salvo la Segunda y Cuarta Disposiciones Finales, que entrarán en vigencia al día siguiente de la publicación",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27178.pdf",
+    "separate_starts": [
+      {
+        "law": "pe-codigo-justicia-militar-dl-23214",
+        "units": [
+          "224"
+        ],
+        "start": "1999-09-30",
+        "not_before": "1999-09-30",
+        "clause": "salvo la Segunda y Cuarta Disposiciones Finales, que entrarán en vigencia al día siguiente de la publicación",
+        "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27178.pdf"
+      }
+    ]
+  }
+}

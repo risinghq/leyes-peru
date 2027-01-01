@@ -1,0 +1,35 @@
+{
+  "bill": "04036/2009-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/1B0475848CE4396C0525772300707E45?OpenDocument",
+  "steps": [
+    {
+      "date": "2010-12-02",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó por 52 votos a favor, ninguno en contra y 2 abstenciones; se dejó constancia de 6 votos orales a favor.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/476a5620729c731f052577ff0075aeec/$FILE/AV04036021210.pdf#page=2",
+      "tally": {
+        "in_favor": 52,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2010-12-02",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "Se exoneró de segunda votación por 50 votos a favor, uno en contra y 2 abstenciones; la hoja deja constancia adicional de votos favorables.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/86688cf99acf3052052577ff0075c2a2/$FILE/AVE04036021210.pdf#page=2",
+      "tally": {
+        "in_favor": 50,
+        "against": 1,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2010-12-17",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29632",
+      "source": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29632-LEY.pdf"
+    }
+  ]
+}

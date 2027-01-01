@@ -1,0 +1,28 @@
+{
+  "title": "Ley de la Policía Nacional del Perú",
+  "state": "verified",
+  "inventory_row": "49",
+  "start": "2016-12-19",
+  "articles": 45,
+  "captures": [
+    {
+      "id": "H1170025",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "POR TANTO"
+    }
+  ],
+  "quoted_articles": [
+    "H1170025:2062"
+  ],
+  "comparison": {
+    "compilation": "pe-ley-policia-nacional-dleg-1267",
+    "date": "2026-07-06",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true,
+  "notice": "El numeral 47.1 del Decreto Legislativo 1451 cambia los nombres «Alta Dirección», «Dirección General», «Sub Dirección» y «Comité de Asesoramiento» por «Alto Mando», «Comandancia General», «Sub Comandancia General» y «Estado Mayor General» en toda la ley. Este archivo aplica el cambio solo en los párrafos en que lo hace el SPIJ."
+}

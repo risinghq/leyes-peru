@@ -1,0 +1,104 @@
+{
+  "bill": "00197/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-06-23",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31499 - LEY QUE MODIFICA LOS ARTÍCULOS 45-A Y 45-D DE LA LEY 28044, LEY GENERAL DE EDUCACIÓN, CON LA FINALIDAD DE INCORPORAR ESPECIALIZACIONES TÉCNICAS EN LA EDUCACIÓN BÁSICA REGULAR Y EDUCACIÓN BÁSICA ALTERNATIVA"
+    },
+    {
+      "date": "2022-06-21",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31499"
+    },
+    {
+      "date": "2022-06-21",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LOS ARTÍCULOS 45-A Y 45-D DE LA LEY 28044, LEY GENERAL DE EDUCACIÓN, CON LA FINALIDAD DE INCORPORAR ESPECIALIZACIONES TÉCNICAS EN LA EDUCACIÓN BÁSICA REGULAR Y EDUCACIÓN BÁSICA ALTERNATIVA (INSISTENCIA)"
+    },
+    {
+      "date": "2022-06-17",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 78 votos a favor, 0 en contra y 14 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE4MTM=/pdf",
+      "tally": {
+        "in_favor": 78,
+        "against": 0,
+        "abstain": 14
+      }
+    },
+    {
+      "date": "2022-06-16",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE EDUCACIÓN Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-06-16",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · EN MAYORÍA - INSISTENCIA - INSISTENCIA (EN RELATORÍA 16/06/22)"
+    },
+    {
+      "date": "2022-05-27",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2022-05-27",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR EL SEÑOR PRESIDENTE DE LA REPÚBLICA"
+    },
+    {
+      "date": "2022-05-10",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 149 - LEY QUE MODIFICA LOS ARTÍCULOS 45-A Y 45-D DE LA LEY 28044, LEY GENERAL DE EDUCACIÓN, CON LA FINALIDAD DE INCORPORAR ESPECIALIZACIONES TÉCNICAS EN LA EDUCACIÓN BÁSICA REGULAR Y EDUCACIÓN BÁSICA ALTERNATIVA"
+    },
+    {
+      "date": "2022-05-05",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 114 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU1NjY=/pdf",
+      "tally": {
+        "in_favor": 114,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-05-05",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 114 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU1NjU=/pdf",
+      "tally": {
+        "in_favor": 114,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-05-05",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN"
+    },
+    {
+      "date": "2022-04-26",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 26 DE ABRIL DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-03-31",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LOS ARTÍCULOS 45-A Y 45-D DE LA LEY 28044, LEY GENERAL DE EDUCACIÓN, CON LA FINALIDAD DE INCORPORAR NUEVAS ESPECIALIZACIONES A LA EDUCACIÓN TÉCNICO-PRODUCTIVA DE LA EDUCACIÓN BÁSICA REGULAR Y EDUCACIÓN BÁSICA ALTERNATIVA (EN RELATORÍA 31/03/22)"
+    },
+    {
+      "date": "2021-09-21",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2021-09-15",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY 28044 - LEY GENERAL DE EDUCACIÓN E INTRODUCE A LA EDUCACIÓN TÉCNICO-PRODUCTIVA OTROS CONOCIMIENTOS TÉCNICOS PARA LA EDUCACIÓN BÁSICA REGULAR Y EDUCACIÓN BÁSICA ALTERNATIVA"
+    }
+  ]
+}

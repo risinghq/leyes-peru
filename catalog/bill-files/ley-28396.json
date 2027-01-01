@@ -1,0 +1,41 @@
+{
+  "bill": "08891/2003-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/08891",
+  "steps": [
+    {
+      "date": "2004-06-30",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 97 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/15ed9300df1e2049052574a30072fff2/$FILE/AV08891300604.pdf#page=2",
+      "tally": {
+        "in_favor": 97,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2004-07-01",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración.",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/32095608F730A5D605256DD600828989"
+    },
+    {
+      "date": "2004-11-23",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el proyecto por 95 votos a favor, ninguno en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/f1300849b4ac572e052574a3007393b9/$FILE/AV08891231104.pdf#page=2",
+      "tally": {
+        "in_favor": 95,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2004-11-25",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28396",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/acc1cac4611d6a9e0525749c007ccb3b/$FILE/L%2028396.pdf"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Ley de Cementerios y Servicios Funerarios",
+  "state": "verified",
+  "inventory_row": "90",
+  "start": "1994-11-11",
+  "articles": 29,
+  "captures": [
+    {
+      "id": "H762511",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-cementerios-ley-26298",
+    "date": "2023-10-01",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^Comun[íi]qu[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

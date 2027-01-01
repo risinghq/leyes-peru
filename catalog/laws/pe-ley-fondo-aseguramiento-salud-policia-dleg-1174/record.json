@@ -1,0 +1,35 @@
+{
+  "title": "Ley del Fondo de Aseguramiento en Salud de la Policía Nacional del Perú",
+  "state": "verified",
+  "start": "2013-12-08",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1174",
+      "elperuano-decreto-legislativo-1230",
+      "elperuano-decreto-legislativo-1267",
+      "elperuano-decreto-legislativo-1601",
+      "elperuano-ley-32736",
+      "elperuano-fe-de-erratas-decreto-legislativo-1174",
+      "elperuano-fe-de-erratas-decreto-legislativo-1230"
+    ]
+  },
+  "articles": 9,
+  "captures": [
+    {
+      "id": "H1091554",
+      "first_line": "Artículo 1.- Objeto",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "own_starts": [
+    {
+      "start": "2014-01-02",
+      "units": [
+        "complementarias-transitorias-sexta"
+      ],
+      "clause": "La presente Disposición entrará en vigencia a partir del día 02 de enero del 2014",
+      "source": "https://busquedas.elperuano.pe/api/archivo/file/Fs9G6hNB4TX9xjrN3xDJDg/*/NL20131207.pdf"
+    }
+  ]
+}

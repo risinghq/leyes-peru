@@ -111,11 +111,11 @@ class SearchTest(unittest.TestCase):
         self.assertEqual(gazette.days_of_the_act("ley-31025", found), ["2020-06-18"])
 
     def test_a_value_that_the_page_shares_is_copied_once(self):
-        data = [[1, 1, -1], {"_2": 3}, "titulo", "Fe de erratas"]
+        data = [[1, 1, -1], {"_2": 3}, "title", "Fe de erratas"]
 
         first, second, nothing = gazette.resolve(data, 0, {})
 
-        self.assertEqual(first, {"titulo": "Fe de erratas"})
+        self.assertEqual(first, {"title": "Fe de erratas"})
         self.assertIs(first, second)
         self.assertIsNone(nothing)
 

@@ -1,0 +1,130 @@
+{
+  "bill": "02632/2021-CR",
+  "joined_bills": [
+    "01376/2021-CR",
+    "01454/2021-CR",
+    "01651/2021-CR",
+    "01691/2021-CR",
+    "03877/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-07-06",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32091 - LEY QUE INCORPORA LOS ARTÍCULOS 96-A, 96-B Y 96-C EN LA LEY 30220, LEY UNIVERSITARIA, A FIN DE ESTABLECER BENEFICIOS LABORALES PARA EL DOCENTE ORDINARIO"
+    },
+    {
+      "date": "2024-07-05",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 32091"
+    },
+    {
+      "date": "2024-07-05",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE INCORPORA LOS ARTÍCULOS 96-A, 96-B Y 96-C EN LA LEY 30220, LEY UNIVERSITARIA, A FIN DE ESTABLECER BENEFICIOS LABORALES PARA EL DOCENTE ORDINARIO (INSISTENCIA)"
+    },
+    {
+      "date": "2024-06-12",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA · 105 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM1NTU2/pdf",
+      "tally": {
+        "in_favor": 105,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2024-06-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE JUNIO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-06-11",
+      "state": "ACUERDO DE COMISIÓN",
+      "detail": "Educación, Juventud y Deporte · POR UNANIMIDAD - ACUERDO DE LA COMISIÓN DE EDUCACIÓN MEDIANTE EL CUAL ACUMULA EL PROYECTO DE LEY 3877 EN EL DICTAMEN RECAÍDO EN EL PROYECTO DE LEY 1376 Y OTROS"
+    },
+    {
+      "date": "2024-05-20",
+      "state": "CON DICTAMEN",
+      "detail": "Presupuesto y Cuenta General de la República · POR UNANIMIDAD - INSISTENCIA - LEY QUE INCORPORA LOS ARTÍCULOS 96-A, 96-B Y 96-C EN LA LEY 30220, LEY UNIVERSITARIA, A FIN DE ESTABLECER BENEFICIOS LABORALES PARA EL DOCENTE ORDINARIO"
+    },
+    {
+      "date": "2023-11-13",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · POR UNANIMIDAD - INSISTENCIA - LEY QUE INCORPORA LOS ARTÍCULOS 96-A, 96-B Y 96-C EN LA LEY 30220, LEY UNIVERSITARIA, A FIN DE ESTABLECER BENEFICIOS LABORALES PARA EL DOCENTE ORDINARIO"
+    },
+    {
+      "date": "2023-10-03",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte · Presupuesto y Cuenta General de la República"
+    },
+    {
+      "date": "2023-10-02",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+    },
+    {
+      "date": "2023-09-12",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 11 - LEY QUE INCORPORA LOS ARTÍCULOS 96-A, 96-B Y 96-C EN LA LEY 30220, LEY UNIVERSITARIA, A FIN DE ESTABLECER BENEFICIOS LABORALES PARA EL DOCENTE ORDINARIO"
+    },
+    {
+      "date": "2023-08-31",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 109 votos a favor, 1 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTUzNjU2/pdf",
+      "tally": {
+        "in_favor": 109,
+        "against": 1,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2023-08-31",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 108 votos a favor, 1 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTUzNjYy/pdf",
+      "tally": {
+        "in_favor": 108,
+        "against": 1,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2023-08-31",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN - LEY QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA, A FIN DE ESTABLECER BENEFICIOS LABORALES PARA EL DOCENTE ORDINARIO"
+    },
+    {
+      "date": "2023-08-29",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 29 DE AGOSTO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-06-22",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 22 DE JUNIO DE 2023, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE EDUCACIÓN RESPECTO DEL PROYECTO DE LEY 3877, LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE PRESUPUESTO Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-06-20",
+      "state": "CON DICTAMEN",
+      "detail": "Presupuesto y Cuenta General de la República · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA, PARA FIJAR LA BASE DE CÁLCULO DE LA COMPENSACIÓN POR TIEMPO DE SERVICIOS (CTS) DE LOS DOCENTES UNIVERSITARIOS DE LAS · UNIVERSIDADES PÚBLICAS (EN RELATORÍA 22/06/2023)"
+    },
+    {
+      "date": "2022-11-22",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE INCORPORA LOS ARTÍCULOS 96-A, 96-B Y 96-C EN LA LEY 30220, LEY UNIVERSITARIA, A FIN DE ESTABLECER BENEFICIOS LABORALES PARA EL DOCENTE ORDINARIO"
+    },
+    {
+      "date": "2022-07-21",
+      "state": "EN COMISIÓN",
+      "detail": "Presupuesto y Cuenta General de la República · Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2022-07-15",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE INCORPORA EL ARTÍCULO 88.14 DE LA LEY N° 30220 - LEY UNIVERSITARIA, CON LA FINALIDAD DE REGULAR LA FORMACIÓN DE CÁLCULO DE LA COMPENSACIÓN POR TIEMPO DE SERVICIO PARA LOS DOCENTES DE LAS UNIVERSIDADES PÚBLICAS"
+    }
+  ]
+}

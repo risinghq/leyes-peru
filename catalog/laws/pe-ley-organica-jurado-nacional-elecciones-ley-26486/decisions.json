@@ -1,0 +1,19 @@
+[
+  {
+    "unit": "5",
+    "annotation": "Literal modificado por el Artículo 3 de la Ley Nº 29688, publicada el 20 mayo 2011, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "x) Desarrollar programas de educación electoral"
+    ],
+    "reason": "El artículo 3 de la Ley 29688 da un nuevo texto al literal x, que la Ley 28582 ya había cambiado.",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29688.pdf"
+  },
+  {
+    "unit": "33",
+    "annotation": "Para la aplicación del Inciso b) de este Artículo, revisar lo dispuesto en el Artículo 4 de la Ley N° 27369, publicada el 18-11-2000.",
+    "action": "no-effect",
+    "reason": "El artículo 4 de la Ley 27369 cambia el inciso b) del artículo 45 de la Ley 26859. No cambia el texto de este artículo.",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27369.pdf"
+  }
+]

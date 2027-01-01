@@ -1,0 +1,35 @@
+{
+  "bill": "03042/2008-BCR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/03042",
+  "steps": [
+    {
+      "date": "2009-10-29",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 85 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/014729939134d99e05257664005f3bae/$FILE/AV03042291009.pdf#page=2",
+      "tally": {
+        "in_favor": 85,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2009-10-29",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 80 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/66ea00b55bb2bba605257664005f5c22/$FILE/AVSV03042291009.pdf#page=2",
+      "tally": {
+        "in_favor": 80,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2009-11-19",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29440",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/9988a18865385c0905257679006f883f/$FILE/L29440.pdf"
+    }
+  ]
+}

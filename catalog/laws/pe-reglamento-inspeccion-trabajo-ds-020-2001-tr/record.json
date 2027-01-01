@@ -1,0 +1,27 @@
+{
+  "title": "Reglamento de la Ley General de Inspección del Trabajo y Defensa del Trabajador",
+  "state": "verified",
+  "inventory_row": "120011",
+  "start": "2001-07-01",
+  "articles": 80,
+  "captures": [
+    {
+      "id": "H809522",
+      "first_line": "TÍTULO PRELIMINAR (*)",
+      "occurrence": 1,
+      "end_line": "Dado en la Casa de Gobierno"
+    }
+  ],
+  "printed_tables": [
+    "H809522:868",
+    "H809522:1622"
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-inspeccion-trabajo-ds-020-2001-tr",
+    "date": "2023-12-03",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO III$)",
+      "^Dado en la Casa de Gobierno[\\s\\S]*\\Z"
+    ]
+  }
+}

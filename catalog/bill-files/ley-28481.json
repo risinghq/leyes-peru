@@ -1,0 +1,27 @@
+{
+  "bill": "12503/2004-CR",
+  "joined_bills": [
+    "12606/2004-CR",
+    "12629/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/12503",
+  "steps": [
+    {
+      "date": "2005-03-23",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 63 votos a favor, ninguno en contra y 3 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/15e9e9c020c61c4d0525749700578fc6/$FILE/AV12503230305.pdf#page=2",
+      "tally": {
+        "in_favor": 63,
+        "against": 0,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2005-03-31",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28481",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/dc7307f5e15ca9b6052574890063ea6d/$FILE/28481.pdf"
+    }
+  ]
+}

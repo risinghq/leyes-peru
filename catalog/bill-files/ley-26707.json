@@ -1,0 +1,24 @@
+{
+  "bill": "02005/1996-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/6B11D90B13C26CAD052577740050C4D2?OpenDocument",
+  "steps": [
+    {
+      "date": "1996-11-28",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el proyecto sustitutorio de la Ley Orgánica del Consejo Nacional de la Magistratura por 68 votos a favor, 7 en contra y 9 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/F300A92D2744F98B052578160059BD2F/$FILE/PLO-1996-21A.pdf#page=36",
+      "tally": {
+        "in_favor": 68,
+        "against": 7,
+        "abstain": 9
+      }
+    },
+    {
+      "date": "1996-12-12",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26707",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/8efca58224b1acf005257774005212ef/$FILE/L26707.pdf"
+    }
+  ]
+}

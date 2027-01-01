@@ -1,0 +1,22 @@
+{
+  "title": "Reglamento de la Ley General de Pesca",
+  "state": "verified",
+  "inventory_row": "51",
+  "start": "2001-03-15",
+  "articles": 151,
+  "captures": [
+    {
+      "id": "H803884",
+      "first_line": "TITULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-ley-general-pesca-ds-012-2001-pe",
+    "date": "2026-04-30",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "is_edition": true
+}

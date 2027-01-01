@@ -1,0 +1,33 @@
+{
+  "bill": "02991/2013-CR",
+  "joined_bills": [
+    "02999/2013-CR",
+    "03017/2013-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/LeyesenWeb/772CA8E550A442ED05257C2E007BE3FB",
+  "steps": [
+    {
+      "date": "2014-02-12",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó el texto por 15 votos a favor, 0 en contra y 1 abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/eeac72a6bce6229c05257c9a00545a5a/$FILE/AVCP0299112022014.pdf#page=3",
+      "tally": {
+        "in_favor": 15,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2014-02-12",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN POR LA JUNTA DE PORTAVOCES",
+      "detail": "La Junta de Portavoces exoneró el texto de la segunda votación.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/d99575da99ebfbe305256f2e006d1cf0/92456e07af7b13a805257c7d00746921/$FILE/AJP02991120214.pdf"
+    },
+    {
+      "date": "2014-03-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30171",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/LeyesenWeb/772CA8E550A442ED05257C2E007BE3FB"
+    }
+  ]
+}

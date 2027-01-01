@@ -1,0 +1,22 @@
+{
+  "title": "Código Civil",
+  "state": "verified",
+  "inventory_row": "60",
+  "start": "1984-11-14",
+  "articles": 2122,
+  "captures": [
+    {
+      "id": "H682684",
+      "first_line": "TITULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "CUADRO DE MODIFICACIONES"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-codigo-civil-dl-295",
+    "date": "2025-01-23",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+    ]
+  }
+}

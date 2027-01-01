@@ -1,0 +1,29 @@
+{
+  "date": "2009-05-21",
+  "body": "Pleno del Congreso",
+  "session": "SLO-2008-13B",
+  "stage": "vote-before-referendum",
+  "text": "Reforma de los Títulos IV y VI",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_13b_-_slo_2008_(21-5-2009).pdf#page=56",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 69,
+      "against": 34,
+      "abstain": 1,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_13b_-_slo_2008_(21-5-2009).pdf#page=56"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2009/sesi%C3%B3n_13b_-_slo_2008_(21-5-2009).pdf#page=56",
+    "locator": "Lista impresa tras el anuncio del resultado",
+    "method": "texto del Diario",
+    "tally": {
+      "in_favor": 68,
+      "against": 34,
+      "abstain": 1
+    },
+    "difference": "La lista nominal suma 68, 34 y 1; el Diario anuncia 69, 34 y 1."
+  }
+}

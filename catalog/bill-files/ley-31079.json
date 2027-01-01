@@ -1,0 +1,65 @@
+{
+  "bill": "06302/2020-CR",
+  "joined_bills": [
+    "04292/2018-CR",
+    "04773/2019-CR",
+    "04820/2019-CR",
+    "04824/2019-CR",
+    "04864/2020-CR",
+    "04871/2020-CR",
+    "04955/2020-CR",
+    "04969/2020-CR",
+    "05042/2020-CR",
+    "05043/2020-CR",
+    "05614/2020-CR",
+    "05703/2020-CR",
+    "05893/2020-CR",
+    "06058/2020-CR",
+    "06060/2020-CR",
+    "06084/2020-CR",
+    "06137/2020-CR",
+    "06278/2020-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/04292",
+  "steps": [
+    {
+      "date": "2020-10-01",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 113 votos a favor, ninguno en contra y 6 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNTS04292-20201001.pdf#page=1",
+      "tally": {
+        "in_favor": 113,
+        "against": 0,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2020-10-01",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 112 votos a favor, ninguno en contra y 6 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNESV04292-20201001.pdf#page=1",
+      "tally": {
+        "in_favor": 112,
+        "against": 0,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2020-11-25",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó la insistencia por 123 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNIAU04292-20201125.pdf#page=1",
+      "tally": {
+        "in_favor": 123,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2020-11-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31079",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31079-LEY.pdf"
+    }
+  ]
+}

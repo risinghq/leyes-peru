@@ -1,0 +1,35 @@
+{
+  "bill": "00884/2006-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00884",
+  "steps": [
+    {
+      "date": "2009-04-23",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación, salvo el artículo 5, por 58 votos a favor, ninguno en contra y 4 abstenciones. El artículo 5 se votó aparte: 55 votos a favor, 4 en contra y 5 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/6f411edabefefe72052575b500088432/$FILE/AVE500884230409.pdf#page=2",
+      "tally": {
+        "in_favor": 58,
+        "against": 0,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2009-04-23",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 54 votos a favor, 4 en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/27386017beb42285052575b50009b8e4/$FILE/AVSV00884230409.pdf#page=2",
+      "tally": {
+        "in_favor": 54,
+        "against": 4,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2009-05-22",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29363",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/3adb662f19f75ed1052575c1005117f1/$FILE/L29363.-.pdf"
+    }
+  ]
+}

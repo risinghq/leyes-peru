@@ -1,0 +1,53 @@
+{
+  "title": "Decreto Legislativo 1235. Modifica la Ley General de Aduanas",
+  "publication": "2015-09-26",
+  "kind": "reform",
+  "law": "pe-ley-general-aduanas-dleg-1053",
+  "source": "https://busquedas.elperuano.pe/dispositivo/NL/1292707-5",
+  "commencement": {
+    "start": "2016-06-23",
+    "not_before": "2015-09-27",
+    "clause": "El presente Decreto Legislativo entra en vigor a partir de la vigencia del Decreto Supremo que adecúa el Reglamento de la Ley General de Aduanas",
+    "source": "https://www.sunat.gob.pe/legislacion/procedim/normasadua/normasociada/gja-00.04/ctrlCambios/anexos/DS163-2016-EF.pdf",
+    "criterion": "El Decreto Supremo 163-2016-EF adecuó el reglamento. Se publicó el 22 de junio de 2016 y empezó a regir por partes: al día siguiente, a los noventa y a los ciento veinte días. Se toma la primera fecha, porque el decreto legislativo no espera al resto.",
+    "separate_starts": [
+      {
+        "units": [
+          "138",
+          "191",
+          "209",
+          "complementarias-finales-decima-tercera"
+        ],
+        "start": "2015-09-27",
+        "not_before": "2015-09-27",
+        "clause": "Las modificaciones de los artículos 138, 191 y 209 (…) y la inclusión de la Décimo Tercera Disposición Complementaria Final (…) entran en vigencia al día siguiente de la publicación",
+        "source": "https://busquedas.elperuano.pe/dispositivo/NL/1292707-5",
+        "criterion": "Primera Disposición Complementaria Final."
+      },
+      {
+        "units": [
+          "44",
+          "45"
+        ],
+        "start": "2016-07-06",
+        "not_before": "2015-09-27",
+        "clause": "las modificaciones de los artículos 44 y 45 (…) entran en vigor a partir de la vigencia del Decreto Supremo al que se alude en el citado artículo 44",
+        "source": "https://www.sunat.gob.pe/legislacion/procedim/normasadua/gja-03/ctrlCambios/cc-gja-03-1235_45-26-9-2015.htm",
+        "criterion": "Es el Decreto Supremo 184-2016-EF, publicado el 5 de julio de 2016. La SUNAT da la misma fecha."
+      },
+      {
+        "units": [
+          "192",
+          "194",
+          "195",
+          "203"
+        ],
+        "start": "2016-07-28",
+        "not_before": "2015-09-27",
+        "clause": "La modificación de los artículos 192, 194 y 203 (…) y la eliminación del numeral 4 del inciso b) del artículo 195 (…) entran en vigor a partir de la vigencia del Decreto Supremo que modifique la Tabla de Sanciones",
+        "source": "https://www.sunat.gob.pe/legislacion/procedim/normasadua/normasociada/gja-00.05/ctrlCambios/cc-gja-00-05-231-27-07-2016.htm",
+        "criterion": "Es el Decreto Supremo 231-2016-EF, publicado el 27 de julio de 2016 y vigente desde el día siguiente."
+      }
+    ]
+  }
+}

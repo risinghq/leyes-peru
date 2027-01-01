@@ -1,0 +1,24 @@
+{
+  "bill": "01467/2012-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01467",
+  "steps": [
+    {
+      "date": "2012-11-30",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 93 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/cfc720b018479a8c05257afc00559225/$FILE/AV0146729112012.pdf#page=2",
+      "tally": {
+        "in_favor": 93,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2012-12-04",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29952",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/3569771ecd32147e05257aca0051983d/$FILE/L29952.pdf"
+    }
+  ]
+}

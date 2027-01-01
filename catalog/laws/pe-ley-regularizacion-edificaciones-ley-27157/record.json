@@ -1,0 +1,24 @@
+{
+  "title": "Ley de Regularización de Edificaciones, del Procedimiento para la Declaratoria de Fábrica y del Régimen de Unidades Inmobiliarias de Propiedad Exclusiva y de Propiedad Común",
+  "state": "verified",
+  "inventory_row": "54",
+  "start": "1999-07-21",
+  "articles": 51,
+  "captures": [
+    {
+      "id": "H785818",
+      "first_line": "TITULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-regularizacion-edificaciones-ley-27157",
+    "date": "2023-12-18",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

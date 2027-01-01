@@ -1,0 +1,108 @@
+{
+  "bill": "08507/2024-CR",
+  "joined_bills": [
+    "08959/2024-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-12-11",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32182 - LEY QUE MODIFICA LA LEY 30483, LEY DE LA CARRERA FISCAL; LA LEY 29277, LEY DE LA CARRERA JUDICIAL; EL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957; Y EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA OPTIMIZAR LA ADMINISTRACIÓN DE JUSTICIA EN LA LUCHA CONTRA LA CRIMINALIDAD ORGANIZADA"
+    },
+    {
+      "date": "2024-12-05",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32182"
+    },
+    {
+      "date": "2024-11-18",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 72 - LEY QUE MODIFICA LA LEY 30483, LEY DE LA CARRERA FISCAL; LA LEY 29277, LEY DE LA CARRERA JUDICIAL; EL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957; Y EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA OPTIMIZAR LA ADMINISTRACIÓN DE JUSTICIA EN LA LUCHA CONTRA LA CRIMINALIDAD ORGANIZADA"
+    },
+    {
+      "date": "2024-11-06",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA) · 78 votos a favor, 22 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYzNDYz/pdf",
+      "tally": {
+        "in_favor": 78,
+        "against": 22,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2024-11-06",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (APROBADA)"
+    },
+    {
+      "date": "2024-10-31",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "LA CONGRESISTA TUDELA GUTIÉRREZ PRESENTÓ RECONSIDERACIÓN A LA SEGUNDA VOTACIÓN"
+    },
+    {
+      "date": "2024-10-31",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYzNDY3/pdf"
+    },
+    {
+      "date": "2024-10-16",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYzNDY5/pdf"
+    },
+    {
+      "date": "2024-10-15",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN DE LA EXONERACIÓN DE LA SEGUNDA VOTACIÓN PRESENTADA POR EL CONGRESISTA MUÑANTE BARRIOS"
+    },
+    {
+      "date": "2024-10-11",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYzNDcx/pdf"
+    },
+    {
+      "date": "2024-10-11",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN – TEXTO SUSTITUTORIO · 71 votos a favor, 20 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYzNDcz/pdf",
+      "tally": {
+        "in_favor": 71,
+        "against": 20,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2024-10-11",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA LA LEY 30483, LEY DE LA CARRERA FISCAL; LA LEY 29277, LEY DE LA CARRERA JUDICIAL; EL NUEVO CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957; Y EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA OPTIMIZAR LA ADMINISTRACIÓN DE JUSTICIA EN LA LUCHA CONTRA LA CRIMINALIDAD ORGANIZADA"
+    },
+    {
+      "date": "2024-10-11",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "PASÓ A UN CUARTO INTERMEDIO"
+    },
+    {
+      "date": "2024-10-11",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTION PREVIA PARA QUE SE DEBATA EL DICTAMEN DE LA COMISIÓN DE JUSTICIA, RESPECTO A LOS PROYECTOS DE LEY 1195, 6776 Y OTROS ( RECHAZADA)"
+    },
+    {
+      "date": "2024-10-10",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 10 DE OCTUBRE DE 2024, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE JUSTICIA Y LA AMPLIACIÓN DE AGENDA."
+    },
+    {
+      "date": "2024-08-09",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2024-07-30",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE FORTALECE LA LUCHA CONTRA LA INCORRECTA ADMINISTRACIÓN DE JUSTICIA Y MODIFICA LOS ARTÍCULOS, 47 DE LA LEY 30483, LEY DE LA CARRERA FISCAL, 48 DE LA LEY 29277, LEY DE LA CARRERA JUDICIAL Y 418 DEL DECRETO LEGISLATIVO 635, CÓDIGO PENAL."
+    }
+  ]
+}

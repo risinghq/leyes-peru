@@ -1,0 +1,35 @@
+{
+  "date": "2022-01-31",
+  "body": "Pleno del Congreso",
+  "session": "PLO-2021-27",
+  "stage": "reconsideration",
+  "text": "Reconsideración de la votación del 21 de enero de 2022",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2022/sesi%C3%B3n_27_-_plo_2021_(31-1-2022).pdf#page=68",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 92,
+      "against": 11,
+      "abstain": 7,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2022/sesi%C3%B3n_27_-_plo_2021_(31-1-2022).pdf#page=68"
+    },
+    {
+      "scope": "Totales impresos en el reporte digital",
+      "in_favor": 92,
+      "against": 11,
+      "abstain": 7,
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM4Mzk=/pdf#page=2"
+    }
+  ],
+  "roll_call": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM4Mzk=/pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 92,
+      "against": 11,
+      "abstain": 7
+    }
+  }
+}

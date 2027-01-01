@@ -1,0 +1,23 @@
+{
+  "title": "Ley que regula la autorización de viajes al exterior de servidores y funcionarios públicos",
+  "state": "verified",
+  "inventory_row": "90017",
+  "start": "2002-01-06",
+  "articles": 6,
+  "captures": [
+    {
+      "id": "H819014",
+      "first_line": "Artículo 1.- Objeto de la ley",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-viajes-exterior-ley-27619",
+    "date": "2013-05-19",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- Objeto de la ley)",
+      "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Código Procesal Civil",
+  "state": "verified",
+  "inventory_row": "120007",
+  "start": "1993-07-28",
+  "articles": 840,
+  "titles_on_their_line": {
+    "only": [
+      "H682685:9031",
+      "H682685:11719",
+      "H682685:12822"
+    ]
+  },
+  "captures": [
+    {
+      "id": "H682685",
+      "first_line": "TITULO PRELIMINAR",
+      "occurrence": 2,
+      "end_line": "CUADRO DE MODIFICACIONES DEL TEXTO ÚNICO ORDENADO DEL"
+    }
+  ],
+  "inserts": [
+    {
+      "id": "congreso-decreto-legislativo-768",
+      "first_line": "Artículo 519.-Competencia por materia.-",
+      "end_line": "Subcapítulo 5",
+      "before": "(2) SUBCAPÍTULO 4 VIGENTE"
+    }
+  ],
+  "additions": {
+    "H682685:13593": {
+      "annotation": "H682685:13645",
+      "act": "decreto-legislativo-1384"
+    }
+  },
+  "comparison": {
+    "compilation": "pe-codigo-procesal-civil-dl-768",
+    "date": "2025-06-08",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+    ]
+  }
+}

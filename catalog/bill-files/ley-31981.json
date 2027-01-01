@@ -1,0 +1,96 @@
+{
+  "bill": "06155/2023-CR",
+  "joined_bills": [
+    "03125/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-01-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31981 - LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, SOBRE ELECCIONES PRIMARIAS"
+    },
+    {
+      "date": "2024-01-17",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31981"
+    },
+    {
+      "date": "2023-12-27",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 128 - LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, SOBRE ELECCIONES PRIMARIAS"
+    },
+    {
+      "date": "2023-12-14",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE SEGUNDA VOTACIÓN · 79 votos a favor, 34 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU1MDky/pdf",
+      "tally": {
+        "in_favor": 79,
+        "against": 34,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2023-12-14",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU1MDg1/pdf"
+    },
+    {
+      "date": "2023-12-14",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN PRESENTADA POR EL CONGRESISTA BERMEJO ROJAS"
+    },
+    {
+      "date": "2023-12-14",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUORIO · 70 votos a favor, 35 en contra y 12 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU1MDgz/pdf",
+      "tally": {
+        "in_favor": 70,
+        "against": 35,
+        "abstain": 12
+      }
+    },
+    {
+      "date": "2023-12-14",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, SOBRE ELECCIONES PRIMARIAS"
+    },
+    {
+      "date": "2023-12-14",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTÓN PREVIA PARA QUE PASE A LA COMISIÓN DE JUSTICIA (RECHAZADA)"
+    },
+    {
+      "date": "2023-12-14",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTÓN PREVIA PARA QUE RETORNE A COMISIÓN (RECHAZADA)"
+    },
+    {
+      "date": "2023-12-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE DICIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-12-04",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 4 DE DICIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-11-23",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, SOBRE ELECCIONES PRIMARIAS (EN RELATORÍA 23/11/2023)"
+    },
+    {
+      "date": "2023-10-18",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento"
+    },
+    {
+      "date": "2023-10-17",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, SOBRE ELECCIONES PRIMARIAS"
+    }
+  ]
+}

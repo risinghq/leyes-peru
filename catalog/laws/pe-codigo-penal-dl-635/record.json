@@ -1,0 +1,80 @@
+{
+  "title": "Código Penal",
+  "state": "verified",
+  "inventory_row": "2",
+  "start": "1991-04-24",
+  "articles": 452,
+  "titles_on_their_line": {
+    "only": [
+      "H682692:3974",
+      "H1373649:2633",
+      "H1373649:2786",
+      "H1373649:2898",
+      "H1373649:5017"
+    ]
+  },
+  "captures": [
+    {
+      "id": "H682692",
+      "first_line": "TITULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "(VER SEGUNDA PARTE"
+    },
+    {
+      "id": "H1373649",
+      "first_line": "Chantaje",
+      "occurrence": 1,
+      "end_line": "VER CUADRO DE MODIFICACIONES",
+      "substitutions": [
+        {
+          "reference": "${ES_1794413166602_52}$",
+          "read_as": "Artículo 3 del Decreto Legislativo Nº 1744",
+          "appearances": 7,
+          "source": "https://busquedas.elperuano.pe/dispositivo/EX/2572858-2"
+        }
+      ]
+    }
+  ],
+  "additions": {
+    "H682692:9829": {
+      "annotation": "H682692:9861",
+      "act": "ley-26326"
+    },
+    "H1373649:230": {
+      "annotation": "H1373649:258",
+      "act": "ley-27309"
+    },
+    "H1373649:272": {
+      "annotation": "H1373649:276",
+      "act": "ley-27309"
+    },
+    "H1373649:1273": {
+      "annotation": "H1373649:1279",
+      "act": "ley-27649"
+    },
+    "H1373649:3024": {
+      "annotation": "H1373649:3042",
+      "act": "ley-27202"
+    },
+    "H1373649:4200": {
+      "annotation": "H1373649:4301",
+      "act": "ley-26926"
+    },
+    "H1373649:4308": {
+      "annotation": "H1373649:4320",
+      "act": "ley-27270"
+    },
+    "H1373649:4374": {
+      "annotation": "H1373649:4381",
+      "act": "ley-27636"
+    },
+    "H1373649:6652": {
+      "annotation": "H1373649:6670",
+      "act": "ley-32595"
+    }
+  },
+  "comparison": {
+    "compilation": "pe-codigo-penal-dl-635",
+    "date": "2026-11-09"
+  }
+}

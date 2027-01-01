@@ -1,0 +1,43 @@
+[
+  {
+    "line": "H1091142:46",
+    "end": "H1091142:186",
+    "begins": "GOBIERNO CENTRAL",
+    "whole_line": true,
+    "read_as": "GOBIERNO CENTRAL | Nuevos Soles\nCorrespondiente al Gobierno Nacional | 83 195 553 964,00\nGastos corrientes | 51 677 383 907,00\nGastos de capital | 21 694 806 830,00\nServicio de la deuda | 9 823 363 227,00\nINSTANCIAS DESCENTRALIZADAS | Nuevos Soles\nCorrespondiente a los Gobiernos Regionales | 18 795 075 027,00\nGastos corrientes | 13 976 340 225,00\nGastos de capital | 4 755 955 869,00\nServicio de la deuda | 62 778 933,00\nCorrespondiente a los Gobiernos Locales | 16 943 624 922,00\nGastos corrientes | 9 358 761 193,00\nGastos de capital | 7 341 081 797,00\nServicio de la deuda | 243 781 932,00\nTOTAL | S/. 118 934 253 913,00",
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/1021929-1",
+    "location": "Artículo 1, tabla. La captura pone cada celda en su propia línea."
+  },
+  {
+    "line": "H1091142:191",
+    "end": "H1091142:354",
+    "begins": "Descripción",
+    "whole_line": true,
+    "read_as": "Descripción | Anexo\n- Distribución del gasto del presupuesto del sector público por categoría y genérica del gasto. | 1\n- Distribución del gasto del presupuesto del sector público por nivel de gobierno y genérica del gasto. | 2\n- Distribución del gasto del presupuesto del sector público por nivel de gobierno y funciones. | 3\n- Distribución del gasto del presupuesto del sector público por niveles de gobierno, pliegos y fuentes de financiamiento. | 4\n- Distribución del gasto del presupuesto del sector público por pliegos del Gobierno Nacional a nivel de productos, proyectos y actividades. | 5\n- Distribución del gasto del presupuesto del sector público por gobierno regional a nivel de productos, proyectos y actividades. | 6\n- Distribución del gasto del presupuesto del sector público por gobiernos locales y fuentes de financiamiento. | 7\n- Distribución del gasto del presupuesto del sector público por programas presupuestales y pliegos. | 8",
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/1021929-1",
+    "location": "Artículo 1, tabla. La captura pone cada celda en su propia línea."
+  },
+  {
+    "line": "H1091142:367",
+    "end": "H1091142:435",
+    "begins": "Fuentes de financiamiento",
+    "whole_line": true,
+    "read_as": "Fuentes de financiamiento | Nuevos Soles\nRecursos ordinarios | 82 977 000 000,00\nRecursos directamente recaudados | 10 287 445 286,00\nRecursos por operaciones oficiales de crédito | 4 562 754 666,00\nDonaciones y transferencias | 677 794 579,00\nRecursos determinados | 20 429 259 382,00\nTOTAL | S/. 118 934 253 913,00",
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/1021929-1",
+    "location": "Artículo 2, tabla. La captura pone cada celda en su propia línea."
+  },
+  {
+    "line": "H1091142:1183",
+    "says": "Disposición derogada el Literal c)",
+    "read_as": "Disposición derogada por el Literal c)",
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/1464781-2",
+    "location": "Vigésima cuarta disposición final, anotación del SPIJ. Le falta «por»."
+  },
+  {
+    "line": "H1091142:1641",
+    "says": "de la Sentencia N° 0008-2017-PI-TC, publicada",
+    "read_as": "del Expediente N° 0008-2017-PI-TC, publicado",
+    "source": "https://tc.gob.pe/jurisprudencia/2018/00008-2017-AI.pdf",
+    "location": "Septuagésima segunda disposición final, anotación del SPIJ. Las demás citan el fallo por su expediente."
+  }
+]

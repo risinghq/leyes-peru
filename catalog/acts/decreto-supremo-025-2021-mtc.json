@@ -1,0 +1,30 @@
+{
+  "title": "Decreto Supremo 025-2021-MTC. Aprueba el Reglamento del Sistema de Control de Licencias de Conducir por Puntos y modifica el Reglamento Nacional de Tránsito",
+  "law": "pe-reglamento-nacional-transito-tuo-ds-016-2009-mtc",
+  "publication": "2021-07-17",
+  "source": "https://busquedas.elperuano.pe/api/archivo/file/92b0e_KR48U8zn0SX-iwJq/*/NL20210717.pdf",
+  "kind": "amendment",
+  "commencement": {
+    "start": "2022-07-18",
+    "not_before": "2021-07-18",
+    "clause": "La aplicación de los numerales 1 y 2 del literal a) del artículo 162 y del artículo 163 del Reglamento Nacional de Tránsito, modificados por el presente Decreto Supremo, entra en vigencia a partir del día siguiente de vencido plazo establecido en la Tercera Disposición Complementaria Final del presente Decreto Supremo.",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/92b0e_KR48U8zn0SX-iwJq/*/NL20210717.pdf",
+    "criterion": "El plazo de esa disposición es de trescientos sesenta y cinco días calendario y vence el 17 de julio de 2022. Los demás artículos rigen desde el día siguiente de la publicación.",
+    "units": [
+      "162",
+      "163"
+    ],
+    "separate_starts": [
+      {
+        "units": [
+          "anexo-1-conductores"
+        ],
+        "start": "2022-01-14",
+        "not_before": "2021-07-18",
+        "clause": "La aplicación de la infracción con código M20 del numeral I. Conductores/as de Vehículos Automotores del Anexo I “CUADRO DE TIPIFICACIÓN, SANCIONES, MEDIDAS PREVENTIVAS Y CONTROL DE PUNTOS APLICABLES A LAS INFRACCIONES AL TRÁNSITO TERRESTRE” del Reglamento Nacional de Tránsito, modificada por el presente Decreto Supremo, entra en vigencia a partir del día siguiente del plazo establecido en la Segunda Disposición Complementaria Final del presente Decreto Supremo.",
+        "source": "https://busquedas.elperuano.pe/dispositivo/NL/1974058-2",
+        "criterion": "El plazo de esa disposición es de ciento ochenta días calendario y vence el 13 de enero de 2022. Los puntajes rigen desde el día siguiente de la publicación."
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "bill": "00328/2000-CR",
+  "joined_bills": [
+    "00501/2000-CR",
+    "00718/2000-CR",
+    "00921/2000-CR",
+    "00930/2000-PE",
+    "01086/2000-CR",
+    "01104/2000-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2000.nsf/ProyectosExpDigital/00328",
+  "steps": [
+    {
+      "date": "2000-12-28",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 55 votos a favor, 1 en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/a95b7786c3e0c1e8052576be00705c6b/$FILE/AV00328291200.pdf#page=2",
+      "tally": {
+        "in_favor": 55,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2000-12-30",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27388",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/be476fb14f424381052576be0070fe89/$FILE/L27388.pdf"
+    }
+  ]
+}

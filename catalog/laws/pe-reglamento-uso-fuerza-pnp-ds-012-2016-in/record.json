@@ -1,0 +1,22 @@
+{
+  "title": "Reglamento del Decreto Legislativo que regula el Uso de la Fuerza por parte de la Policía Nacional del Perú",
+  "state": "verified",
+  "inventory_row": "10002",
+  "start": "2016-07-28",
+  "articles": 15,
+  "captures": [
+    {
+      "id": "H1159083",
+      "first_line": "TÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-uso-fuerza-pnp-ds-012-2016-in",
+    "date": "2026-01-01",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "is_edition": true
+}

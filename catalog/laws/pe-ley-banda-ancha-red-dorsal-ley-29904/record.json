@@ -1,0 +1,24 @@
+{
+  "title": "Ley de Promoción de la Banda Ancha y Construcción de la Red Dorsal Nacional de Fibra Óptica",
+  "state": "verified",
+  "inventory_row": "82",
+  "start": "2012-07-21",
+  "articles": 32,
+  "captures": [
+    {
+      "id": "H1059693",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-banda-ancha-red-dorsal-ley-29904",
+    "date": "2021-06-03",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^Comuníquese al señor[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

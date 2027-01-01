@@ -14,7 +14,7 @@ EDITIONS = {"2023-12-31": ("2023-12-31",), "2026-05": ("2026-04-11", "2026-04-12
 
 def paragraphs_in_force(unit, day):
     version = compilation.version_on(units.versions(unit), day)
-    return version["texto"].split("\n\n") if version and version["texto"] else []
+    return version["text"].split("\n\n") if version and version["text"] else []
 
 
 def with_the_laws():
@@ -22,9 +22,9 @@ def with_the_laws():
     for unit in compilation.reading(CONSTITUTION).units:
         for paragraph in unit.paragraphs:
             act = acts[paragraph.act]
-            if paragraph.is_title or act.get("captura", "H682678") == "H682678":
+            if paragraph.is_title or act.get("capture", "H682678") == "H682678":
                 continue
-            yield f"ley:{paragraph.act}", unit.id, contains(sources.text(act["captura"]), paragraph.text)
+            yield f"ley:{paragraph.act}", unit.id, contains(sources.text(act["capture"]), paragraph.text)
 
 
 def with_the_editions():
@@ -60,12 +60,12 @@ def results():
 
 
 def registered():
-    return read_json("catalogo/discrepancias.json")
+    return read_json("catalog/discrepancies.json")
 
 
 def check():
     tally, different = results()
-    known = {(entry["cotejo"], entry["unidad"]) for entry in registered() if "cotejo" in entry}
+    known = {(entry["compared_with"], entry["unit"]) for entry in registered() if "compared_with" in entry}
     if known != different.keys():
         raise ValueError(f"discrepancies not registered or already resolved: {sorted(known ^ different.keys())[:5]}")
     check_metadata()
@@ -73,14 +73,14 @@ def check():
 
 
 def metadata():
-    return [entry for entry in registered() if "cotejo" not in entry]
+    return [entry for entry in registered() if "compared_with" not in entry]
 
 
 def check_metadata():
     own = {unit.id for unit in compilation.reading(CONSTITUTION).units}
     known = own | compilation.acts().keys() | bill_files.catalog().keys()
     for entry in metadata():
-        if entry["unidad"] not in known or not entry["fuentes"]:
-            raise ValueError(f"discrepancy without a law or without a source: {entry['unidad']}")
-        for source in entry["fuentes"]:
+        if entry["unit"] not in known or not entry["sources"]:
+            raise ValueError(f"discrepancy without a law or without a source: {entry['unit']}")
+        for source in entry["sources"]:
             require_https(source)

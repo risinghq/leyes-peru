@@ -1,0 +1,39 @@
+{
+  "bill": "02529/2007-JNE",
+  "joined_bills": [
+    "04134/2009-CR",
+    "04447/2010-CR",
+    "04490/2010-JNE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/02529",
+  "steps": [
+    {
+      "date": "2011-04-28",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 82 votos a favor, ninguno en contra y 6 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/07e0230eb81803ba0525788f005cb667/$FILE/AV0252928042011.pdf#page=2",
+      "tally": {
+        "in_favor": 82,
+        "against": 0,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2011-04-28",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 83 votos a favor, ninguno en contra y 7 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/9121d5ef15e074760525788f005ce837/$FILE/AV0252928042011.-.pdf#page=2",
+      "tally": {
+        "in_favor": 83,
+        "against": 0,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2011-05-20",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29688",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/1e9e95a79f46972d05257a060069ba36/$FILE/29688.pdf"
+    }
+  ]
+}

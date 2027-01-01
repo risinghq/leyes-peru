@@ -1,0 +1,87 @@
+{
+  "title": "Código de Comercio",
+  "state": "verified",
+  "start": "1902-07-01",
+  "comparison": {
+    "publications": [
+      "sweet-maxwell-pe-codigo-comercio-1902",
+      "elperuano-decreto-ley-18948",
+      "congreso-ley-13253",
+      "elperuano-ley-23327",
+      "congreso-ley-6190",
+      "congreso-ley-6500"
+    ]
+  },
+  "articles": 966,
+  "inserts": [
+    {
+      "id": "sweet-maxwell-pe-codigo-comercio-1902",
+      "before": "SECCION VI",
+      "first_line": "TÍTULO I. De las Bolsas de Comercio",
+      "end_line": "SECCIÓN VI. De los agentes"
+    },
+    {
+      "id": "sweet-maxwell-pe-codigo-comercio-1902",
+      "before": "SECCION VII",
+      "first_line": "TÍTULO I. Disposiciones comunes á los agentes",
+      "end_line": "SECCIÓN VII. De los rematadores"
+    },
+    {
+      "id": "sweet-maxwell-pe-codigo-comercio-1902",
+      "before": "SECCION XI",
+      "first_line": "TÍTULO I. Requisitos esenciales",
+      "end_line": "SECCIÓN XI. De los vales"
+    },
+    {
+      "id": "sweet-maxwell-pe-codigo-comercio-1902",
+      "before": "SECCION XII",
+      "first_line": "TÍTULO I. De los vales y pagarés",
+      "end_line": "SECCIÓN XII. De la efectos"
+    },
+    {
+      "id": "sweet-maxwell-pe-codigo-comercio-1902",
+      "before": "SECCION XIII",
+      "first_line": "TÍTULO I. De los efectos al portador",
+      "end_line": "SECCIÓN XIII. De las cartas"
+    },
+    {
+      "id": "sweet-maxwell-pe-codigo-comercio-1902",
+      "before": "SECCION II",
+      "occurrence": 3,
+      "first_line": "TÍTULO I. De la suspensión de pago",
+      "end_line": "SECCIÓN II. De las prescripciones"
+    }
+  ],
+  "titles_on_their_line": {
+    "only": []
+  },
+  "labels": [
+    "H682686:1120",
+    "H682686:5936",
+    "H682686:6134",
+    "H682686:6224",
+    "H682686:6287",
+    "H682686:6404",
+    "H682686:6512",
+    "H682686:6875",
+    "H682686:6984",
+    "H682686:7150",
+    "H682686:7449",
+    "H682686:7556",
+    "sweet-maxwell-pe-codigo-comercio-1902:1841",
+    "sweet-maxwell-pe-codigo-comercio-1902:1869",
+    "sweet-maxwell-pe-codigo-comercio-1902:1907",
+    "sweet-maxwell-pe-codigo-comercio-1902:1933",
+    "sweet-maxwell-pe-codigo-comercio-1902:1955",
+    "sweet-maxwell-pe-codigo-comercio-1902:1993"
+  ],
+  "captures": [
+    {
+      "id": "H682686",
+      "first_line": "LIBRO PRIMERO",
+      "occurrence": 1,
+      "end_line": "CUADRO DE MODIFICACIONES DEL CODIGO DE COMERCIO"
+    }
+  ],
+  "notice": "Los títulos de los artículos son del SPIJ: la ley de 1902 no los trae."
+}

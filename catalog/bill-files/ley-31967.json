@@ -1,0 +1,79 @@
+{
+  "bill": "00909/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-12-24",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31967 - LEY QUE MODIFICA EL CÓDIGO PROCESAL CIVIL PARA ESTABLECER AUXILIO JUDICIAL PARA EL DEMANDANTE DE PRESCRIPCIÓN ADQUISITIVA"
+    },
+    {
+      "date": "2023-12-23",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31967"
+    },
+    {
+      "date": "2023-12-12",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 111 - LEY QUE MODIFICA EL CÓDIGO PROCESAL CIVIL PARA ESTABLECER AUXILIO JUDICIAL PARA EL DEMANDANTE DE PRESCRIPCIÓN ADQUISITIVA"
+    },
+    {
+      "date": "2023-11-30",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN – SEGUNDA VOTACIÓN · 84 votos a favor, 10 en contra y 7 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3NDE4/pdf",
+      "tally": {
+        "in_favor": 84,
+        "against": 10,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2023-10-18",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN – TEXTO SUSTITUTORIO (EXONERACIÓN DE SEGUNDA VOTACIÓN) NO ALCANZÓ EL NÚMERO DE VOTOS REQUERIDO",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3NDE5/pdf"
+    },
+    {
+      "date": "2023-10-18",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN – TEXTO SUSTITUTORIO · 76 votos a favor, 8 en contra y 20 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM4NzU5/pdf",
+      "tally": {
+        "in_favor": 76,
+        "against": 8,
+        "abstain": 20
+      }
+    },
+    {
+      "date": "2023-10-17",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 17 DE OCTUBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-08-29",
+      "state": "ORDEN DEL DÍA",
+      "detail": ""
+    },
+    {
+      "date": "2023-05-24",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 23 DE MAYO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-04-25",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PROCESAL CIVIL PARA ESTABLECER AUXILIO JUDICIAL PARA EL DEMANDANTE DE PRESCRIPCIÓN ADQUISITIVA (EN RELATORÍA 25/04/2023)"
+    },
+    {
+      "date": "2021-12-10",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2021-12-07",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL ARTÍCULO 506 DEL CÓDIGO PROCESAL CIVIL SOBRE NOTIFICACIÓN A LOS COPROPIETARIOS"
+    }
+  ]
+}

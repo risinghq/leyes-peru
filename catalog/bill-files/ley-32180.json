@@ -1,0 +1,75 @@
+{
+  "bill": "07086/2023-CR",
+  "joined_bills": [
+    "05771/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-12-11",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32180 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, A FIN DE ESTABLECER NUEVOS SUPUESTOS DE CONSUCTAS DELICTIVAS Y AMPLIAR EL UMBRAL DE PROTECCIÓN A LAS MUJERES, PERSONAS CON DISCAPACIDAD, ADULTO MAYOR, CENTROS EDUCATIVOS, CUERPO GENERAL DE BOMBEROS VOLUNTARIOS DEL PERÚ Y CENTROS DE SALUD"
+    },
+    {
+      "date": "2024-12-05",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32180"
+    },
+    {
+      "date": "2024-11-18",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 71 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, A FIN DE ESTABLECER NUEVOS SUPUESTOS DE CONDUCTAS DELICTIVAS Y AMPLIAR EL UMBRAL DE PROTECCIÓN A LAS MUJERES, PERSONAS CON DISCAPACIDAD, ADULTO MAYOR, CENTROS EDUCATIVOS, CUERPO GENERAL DE BOMBEROS VOLUNTARIOS DEL PERÚ Y CENTROS DE SALUD"
+    },
+    {
+      "date": "2024-11-06",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 94 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM2OTAz/pdf",
+      "tally": {
+        "in_favor": 94,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2024-11-06",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 95 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjMzMDQ5/pdf",
+      "tally": {
+        "in_favor": 95,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2024-11-06",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, A FIN DE ESTABLECER NUEVOS SUPUESTOS DE CONDUCTAS DELICTIVAS Y · AMPLIAR EL UMBRAL DE PROTECCIÓN A LAS MUJERES, PERSONAS CON DISCAPACIDAD, ADULTO MAYOR, CENTROS EDUCATIVOS, CUERPO GENERAL DE BOMBEROS VOLUNTARIOS DEL PERÚ Y ENTROS DE SALUD"
+    },
+    {
+      "date": "2024-11-05",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 5 DE NOVIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-09-03",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 3 DE SETIEMBRE DE 2024, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2024-06-17",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, A FIN DE ESTABLECER NUEVOS SUPUESTOS DE CONDUCTAS DELICTIVAS Y AMPLIAR EL UMBRAL DE PROTECCIÓN A LAS MUJERES, CENTROS EDUCATIVOS Y DE SALUD (EN RELATORÍA 17/06/2024)"
+    },
+    {
+      "date": "2024-02-22",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2024-02-21",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL CÓDIGO PENAL CON LA FINALIDAD DE DISMINUIR EL HURTO AGRAVADO, ROBO AGRAVADO Y RECEPTACIÓN DE VEHÍCULOS, AUTOPARTES O ACCESORIOS"
+    }
+  ]
+}

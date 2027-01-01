@@ -1,0 +1,27 @@
+{
+  "bill": "00646/2000-CR",
+  "joined_bills": [
+    "00008/2000-CR",
+    "00020/2000-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2000.nsf/ProyectosExpDigital/00646",
+  "steps": [
+    {
+      "date": "2000-10-26",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el proyecto por 106 votos a favor, ninguno en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/1c65367a01b84da3052576be00617d15/$FILE/AV00646261000.pdf#page=2",
+      "tally": {
+        "in_favor": 106,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2000-10-31",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27362",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/6197a6b50435f4c6052576be006267a9/$FILE/L27362.pdf"
+    }
+  ]
+}

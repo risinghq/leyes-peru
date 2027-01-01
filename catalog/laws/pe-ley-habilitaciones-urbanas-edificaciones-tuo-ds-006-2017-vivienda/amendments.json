@@ -1,0 +1,95 @@
+[
+  {
+    "unit": "2",
+    "act": "decreto-legislativo-1675",
+    "passages": [
+      {
+        "lines": [
+          23,
+          30
+        ],
+        "start": "2.4 Los procedimientos administrativos",
+        "end": "b. Principio de Transparencia"
+      }
+    ]
+  },
+  {
+    "unit": "3",
+    "act": "decreto-legislativo-1675",
+    "passages": [
+      {
+        "lines": [
+          35,
+          36
+        ],
+        "start": "13. Proyecto Integral"
+      }
+    ]
+  },
+  {
+    "unit": "7",
+    "act": "decreto-legislativo-1675",
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          37,
+          37
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          38,
+          39
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "11",
+    "act": "decreto-legislativo-1675",
+    "passages": [
+      {
+        "lines": [
+          42,
+          43
+        ],
+        "start": "El informe técnico de los Revisores Urbanos"
+      }
+    ]
+  },
+  {
+    "unit": "41",
+    "act": "decreto-legislativo-1675",
+    "passages": [
+      {
+        "lines": [
+          48,
+          48
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "42",
+    "act": "decreto-legislativo-1675",
+    "after": "41",
+    "note": "H1175245:2237",
+    "passages": [
+      {
+        "lines": [
+          49,
+          49
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          50,
+          50
+        ]
+      }
+    ]
+  }
+]

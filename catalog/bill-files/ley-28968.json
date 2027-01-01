@@ -1,0 +1,35 @@
+{
+  "bill": "00595/2006-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00595",
+  "steps": [
+    {
+      "date": "2007-01-10",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 81 votos a favor, 10 en contra y 3 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/bbf02a7919543fb2052572920054d06a/$FILE/AV00595100107.pdf#page=2",
+      "tally": {
+        "in_favor": 81,
+        "against": 10,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2007-01-10",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 85 votos a favor, 9 en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/0c8c80238ae83f9f0525729600508cdb/$FILE/AVDSV00595100107.pdf#page=2",
+      "tally": {
+        "in_favor": 85,
+        "against": 9,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2007-01-24",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28968",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/28968-LEY.pdf"
+    }
+  ]
+}

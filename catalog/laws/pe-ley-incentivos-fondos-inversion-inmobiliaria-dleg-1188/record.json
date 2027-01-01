@@ -1,0 +1,35 @@
+{
+  "title": "Decreto Legislativo que otorga incentivos fiscales para promover los Fondos de Inversión en Bienes Inmobiliarios",
+  "state": "verified",
+  "start": "2015-08-22",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1188",
+      "elperuano-decreto-de-urgencia-009-2019",
+      "elperuano-decreto-legislativo-1371",
+      "elperuano-ley-30532",
+      "elperuano-ley-31650"
+    ]
+  },
+  "own_starts": [
+    {
+      "start": "2016-01-01",
+      "units": [
+        "2",
+        "3",
+        "4"
+      ],
+      "clause": "Los incentivos tributarios establecidos en el presente Decreto Legislativo entran en vigencia el 1 de enero del año 2016.",
+      "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1134665"
+    }
+  ],
+  "articles": 5,
+  "captures": [
+    {
+      "id": "H1134665",
+      "first_line": "Artículo 1.- Objeto",
+      "occurrence": 1,
+      "end_line": "POR TANTO"
+    }
+  ]
+}

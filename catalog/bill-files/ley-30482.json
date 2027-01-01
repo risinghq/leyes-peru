@@ -1,0 +1,48 @@
+{
+  "bill": "02122/2012-CR",
+  "joined_bills": [
+    "02310/2012-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/02122",
+  "steps": [
+    {
+      "date": "2015-12-10",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 70 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/bde694f24a55dadd0525810f00533b25/$FILE/AV0212220151210.pdf#page=2",
+      "tally": {
+        "in_favor": 70,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2015-12-10",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 69 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/e597cf0c0c76590e0525810f0053c11e/$FILE/ESV0212220151210.pdf#page=2",
+      "tally": {
+        "in_favor": 69,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2016-05-19",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó la insistencia por 70 votos a favor, ninguno en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/12fb1566963ba2230525810f0050a575/$FILE/AV0212220160519.pdf#page=2",
+      "tally": {
+        "in_favor": 70,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2016-07-06",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30482",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30482-LEY.pdf"
+    }
+  ]
+}

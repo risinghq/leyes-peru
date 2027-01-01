@@ -1,0 +1,65 @@
+{
+  "bill": "10361/2024-CR",
+  "joined_bills": [
+    "09266/2024-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-05-17",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32336 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA INCORPORAR EL DELITO DE CAPTACIÓN DE MENORES DE EDAD PARA LA COMISIÓN DE DELITOS"
+    },
+    {
+      "date": "2025-04-30",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 272 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA INCORPORAR EL DELITO DE CAPTACIÓN DE MENORES DE EDAD PARA LA COMISIÓN DE DELITOS"
+    },
+    {
+      "date": "2025-04-10",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 79 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE0OTY5/pdf",
+      "tally": {
+        "in_favor": 79,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2025-04-10",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 78 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjgxNzUz/pdf",
+      "tally": {
+        "in_favor": 78,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2025-04-10",
+      "state": "EN DEBATE - PLENO",
+      "detail": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 9266 AL TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA RECAÍDO EN EL PROYECTO DE LEY 10361"
+    },
+    {
+      "date": "2025-04-10",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA INCORPORAR EL DELITO DE CAPTACIÓN DE MENORES DE EDAD PARA LA COMISIÓN DE DELITOS"
+    },
+    {
+      "date": "2025-04-10",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 10 DE ABRIL DE 2025, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE JUSTICIA Y LA AMPLIACIÓN DE AGENDA (EN RELATORÍA 10/4/2025)"
+    },
+    {
+      "date": "2025-02-27",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2025-02-27",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE INCORPORA EL ARTÍCULO 129-Q AL CÓDIGO PENAL, TIPIFICANDO EL DELITO DE CAPTACIÓN DE MENORES DE EDAD PARA LA COMISIÓN DE DELITOS"
+    }
+  ]
+}

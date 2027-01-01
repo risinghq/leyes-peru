@@ -1,0 +1,25 @@
+{
+  "title": "Ley que regula el Régimen Disciplinario de la Policía Nacional del Perú",
+  "state": "verified",
+  "inventory_row": "120023",
+  "start": "2017-12-31",
+  "articles": 84,
+  "captures": [
+    {
+      "id": "H1197214",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "Enlace Web"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-regimen-disciplinario-policia-ley-30714",
+    "date": "2026-01-25",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^REGLAMENTO DE LA LEY DEL[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true,
+  "notice": "Las tablas de infracciones y sanciones, que son el anexo de la ley, quedan fuera de este archivo."
+}

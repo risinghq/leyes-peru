@@ -1,0 +1,28 @@
+{
+  "date": "2002-03-06",
+  "body": "Pleno del Congreso",
+  "session": "SLO-2001-2",
+  "stage": "second-vote",
+  "text": "Ley de reforma constitucional del Capítulo XIV del Título IV, sobre descentralización",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2002/sesi%C3%B3n_2_-_slo_2001_(6-3-2002).pdf#page=40",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 97,
+      "against": 1,
+      "abstain": 8,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2002/sesi%C3%B3n_2_-_slo_2001_(6-3-2002).pdf#page=40"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2002/sesi%C3%B3n_2_-_slo_2001_(6-3-2002).pdf#page=40",
+    "locator": "Lista impresa tras el anuncio del resultado",
+    "method": "texto del Diario",
+    "tally": {
+      "in_favor": 97,
+      "against": 1,
+      "abstain": 8
+    }
+  }
+}

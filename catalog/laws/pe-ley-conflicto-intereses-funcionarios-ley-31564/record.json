@@ -1,0 +1,31 @@
+{
+  "title": "Ley de prevención y mitigación del conflicto de intereses en el acceso y salida de personal del servicio público",
+  "state": "verified",
+  "start": "2023-07-20",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-31564"
+    ]
+  },
+  "articles": 12,
+  "captures": [
+    {
+      "id": "H1322564",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su"
+    }
+  ],
+  "own_starts": [
+    {
+      "start": "2022-08-18",
+      "units": [
+        "complementarias-finales-primera",
+        "complementarias-finales-segunda"
+      ],
+      "clause": "La presente ley entra en vigor a partir del día siguiente de la publicación de su reglamento, con excepción de la segunda disposición complementaria final, la cual entra en vigor a partir del día siguiente de la publicación de la ley.",
+      "source": "https://busquedas.elperuano.pe/api/archivo/file/11MkIl2nqq-9lozZ12ZSgh/*/NL20220817.pdf",
+      "criterion": "El reglamento, el Decreto Supremo 082-2023-PCM, se publicó el 19 de julio de 2023. La disposición primera fija la vigencia y rige desde el mismo día que la segunda."
+    }
+  ]
+}

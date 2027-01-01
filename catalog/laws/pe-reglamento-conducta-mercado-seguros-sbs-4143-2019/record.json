@@ -1,0 +1,91 @@
+{
+  "title": "Reglamento de Gestión de Conducta de Mercado del Sistema de Seguros",
+  "state": "verified",
+  "inventory_row": "90010",
+  "start": "2019-12-01",
+  "own_starts": [
+    {
+      "start": "2020-03-10",
+      "units": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "clause": "El Título II del Reglamento aprobado por el Artículo Primero y el Artículo Cuarto de la presente Resolución entran en vigencia a los ciento ochenta (180) días desde su fecha de publicación",
+      "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1243538",
+      "criterion": "Artículo sexto. Ciento ochenta días calendario desde el 12 de septiembre de 2019."
+    },
+    {
+      "start": "2020-09-06",
+      "units": [
+        "20",
+        "21",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36"
+      ],
+      "clause": "El Título V del Reglamento aprobado por el Artículo Primero de la presente Resolución entra en vigencia a los trescientos sesenta (360) días desde la fecha de su publicación",
+      "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1243538",
+      "criterion": "Artículo sexto. Trescientos sesenta días calendario desde el 12 de septiembre de 2019."
+    },
+    {
+      "start": "2021-03-05",
+      "units": [
+        "22"
+      ],
+      "clause": "salvo el Artículo 22 que entra en vigencia a los quinientos cuarenta (540) días de la referida fecha",
+      "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1243538",
+      "criterion": "Artículo sexto. Quinientos cuarenta días calendario desde el 12 de septiembre de 2019."
+    }
+  ],
+  "articles": 36,
+  "printed_tables": [
+    "H1243538:1307",
+    "H1243538:1493"
+  ],
+  "captures": [
+    {
+      "id": "H1243538",
+      "first_line": "TITULO I",
+      "occurrence": 1,
+      "end_line": "Artículo Segundo.- Incorporar en el Texto Único",
+      "annexes": [
+        {
+          "unit": "anexo-1",
+          "first_line": "ANEXO Nº 1"
+        },
+        {
+          "unit": "anexo-2",
+          "first_line": "ANEXO Nº 2",
+          "end_line": "Enlace Web: TUPA"
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-conducta-mercado-seguros-sbs-4143-2019",
+    "date": "2024-07-04",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^Artículo Segundo\\.- Incorporar en el Texto[\\s\\S]*?(?=^ANEXO Nº 1$)",
+      "^Nota\\.- El TUPA no fue publicado[\\s\\S]*\\Z"
+    ]
+  }
+}

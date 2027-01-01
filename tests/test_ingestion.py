@@ -39,7 +39,7 @@ DE LA DEFENSORÍA DEL PUEBLO
 class IngestionTest(WithFolder):
     def capture_with(self, *changes, capture=CONSTITUTION):
         """Save the archived capture with each (original, changed) replaced once."""
-        content = (ROOT / f"fuentes/spij/{capture}.txt").read_text(encoding="utf-8")
+        content = (ROOT / f"sources/spij/{capture}.txt").read_text(encoding="utf-8")
         for original, changed in changes:
             self.assertIn(original, content)
             content = content.replace(original, changed, 1)
@@ -62,7 +62,7 @@ class IngestionTest(WithFolder):
         self.assertIn("Routine changes: 1. To review: 0.", proposed.stdout)
         self.assertIn("routine\t4\t2030-01-11\tnew version", proposed.stdout)
         self.assertEqual(applied.returncode, 1)
-        self.assertIn("register first in catalogo/actos: ley-99999", applied.stderr)
+        self.assertIn("register first in catalog/acts: ley-99999", applied.stderr)
 
     def test_the_annotation_of_another_article_without_a_new_version_needs_review(self):
         changes = (PARAGRAPH, AMENDED_PARAGRAPH), (ARTICLE_5, ANNOTATION_WITHOUT_CHANGE)
@@ -117,7 +117,7 @@ class IngestionTest(WithFolder):
 
 class NewCaptureTest(WithCopy):
     def test_applying_a_capture_saves_the_text_with_its_new_digest(self):
-        archived = "fuentes/spij/H1388988.txt"
+        archived = "sources/spij/H1388988.txt"
         capture = self.folder / "capture.txt"
         capture.write_text((ROOT / archived).read_text(encoding="utf-8") + "\n", encoding="utf-8")
 

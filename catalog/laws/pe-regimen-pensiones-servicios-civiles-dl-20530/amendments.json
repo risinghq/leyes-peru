@@ -1,0 +1,34 @@
+[
+  {
+    "unit": "7",
+    "act": "ley-28047",
+    "partly_noted": true,
+    "passages": [
+      {
+        "lines": [22, 24],
+        "join": true
+      },
+      {
+        "lines": [25, 26],
+        "join": true
+      },
+      {
+        "lines": [27, 28],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "32",
+    "act": "expediente-050-2004-ai-tc",
+    "partly_noted": true,
+    "passages": [
+      {
+        "start": "c) Se otorgará al varón",
+        "end": "d) El cónyuge sobreviviente",
+        "lines": [76, 78],
+        "join": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "bill": "04209/2002-CR",
+  "joined_bills": [
+    "04402/2002-PE",
+    "04483/2002-CR",
+    "04569/2002-CR",
+    "05378/2002-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256D3A0056B747/$FILE/SLO-2002-24.pdf#page=47",
+  "steps": [
+    {
+      "date": "2003-04-30",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó con modificaciones el texto sustitutorio de los Proyectos 4209, 4402, 4483, 4569 y 5378/2002-CR, que modifica los artículos 296 al 299 del Código Penal en materia de tráfico ilícito de drogas, por 56 votos a favor, 2 en contra y 29 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256D3A0056B747/$FILE/SLO-2002-24.pdf#page=47",
+      "tally": {
+        "in_favor": 56,
+        "against": 2,
+        "abstain": 29
+      }
+    },
+    {
+      "date": "2003-06-17",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28002, que modifica el Código Penal en materia de tráfico ilícito de drogas.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28002.pdf#page=1"
+    }
+  ]
+}

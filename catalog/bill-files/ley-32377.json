@@ -1,0 +1,70 @@
+{
+  "bill": "03070/2022-CR",
+  "joined_bills": [
+    "02673/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-06-07",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32377 - LEY QUE MODIFICA EL CÓDIGO PROCESAL CIVIL, DECRETO LEGISLATIVO 768, Y LA LEY 26662, LEY DE COMPETENCIA NOTARIAL EN ASUNTOS NO CONTENCIOSOS, CON LA FINALIDAD DE OPTIMIZAR EL TRÁMITE DE LA SUCESIÓN INTESTADA"
+    },
+    {
+      "date": "2025-05-26",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 318 - LEY QUE MODIFICA EL CÓDIGO PROCESAL CIVIL, DECRETO LEGISLATIVO 768, Y LA LEY 26662, LEY DE COMPETENCIA NOTARIAL EN ASUNTOS NO CONTENCIOSOS, CON LA FINALIDAD DE OPTIMIZAR EL TRÁMITE DE LA SUCESIÓN INTESTADA"
+    },
+    {
+      "date": "2025-05-21",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 94 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE4NTYz/pdf",
+      "tally": {
+        "in_favor": 94,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2025-05-21",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 95 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjk0NDEy/pdf",
+      "tally": {
+        "in_favor": 95,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2025-05-21",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PROCESAL CIVIL, DECRETO LEGISLATIVO 768, Y LA LEY 26662, LEY DE COMPETENCIA NOTARIAL EN ASUNTOS NO CONTENCIOSOS, CON LA FINALIDAD DE OPTIMIZAR EL TRÁMITE DE LA SUCESIÓN INTESTADA"
+    },
+    {
+      "date": "2025-05-19",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 19 DE MAYO DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-12-04",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 4 DE DICIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-11-15",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL TEXTO ÚNICO ORDENADO DEL CÓDIGO PROCESAL CIVIL, RESOLUCIÓN MINISTERIAL 010-93-JUS, Y LA LEY 26662, LEY DE COMPETENCIA NOTARIAL EN ASUNTOS NO CONTENCIOSOS, CON LA FINALIDAD DE OPTIMIZAR EL TRÁMITE DE LA SUCESIÓN INTESTADA."
+    },
+    {
+      "date": "2022-09-19",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2022-09-14",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL CÓDIGO PROCESAL CIVIL Y LA LEY 26662, LEY DE COMPETENCIA NOTARIAL EN ASUNTOS NO CONTENCIOSOS, PARA DARLE CELERIDAD PROCESAL A LA SUCESIÓN INTESTADA"
+    }
+  ]
+}

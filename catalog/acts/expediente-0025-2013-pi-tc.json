@@ -1,0 +1,28 @@
+{
+  "title": "Sentencia del Tribunal Constitucional sobre la Ley del Servicio Civil, expedientes 0025-2013-PI/TC, 0003-2014-PI/TC, 0008-2014-PI/TC y 0017-2014-PI/TC",
+  "law": "pe-ley-servicio-civil-ley-30057",
+  "publication": "2016-05-04",
+  "source": "https://www.tc.gob.pe/jurisprudencia/2016/00025-2013-AI%2000003-2014-AI%2000008-2014-AI%2000017-2014-AI.pdf",
+  "kind": "ruling",
+  "commencement": {
+    "start": "2017-07-28",
+    "not_before": "2016-05-05",
+    "clause": "a partir de la primera legislatura ordinaria del periodo 2016-2017 y por el plazo que no podrá exceder de un año, lapso dentro del cual se decreta la vacatio sententiae del punto resolutivo 1.b al 1.i y el punto resolutivo 2",
+    "source": "https://www.tc.gob.pe/jurisprudencia/2016/00025-2013-AI%2000003-2014-AI%2000008-2014-AI%2000017-2014-AI.pdf",
+    "criterion": "La primera legislatura ordinaria del periodo 2016-2017 empezó el 27 de julio de 2016. El Congreso no aprobó la regulación en ese año: el fallo surte efecto al terminar el plazo.",
+    "separate_starts": [
+      {
+        "units": [
+          "49",
+          "85",
+          "complementarias-finales-primera"
+        ],
+        "start": "2016-05-05",
+        "not_before": "2016-05-05",
+        "clause": "se decreta la vacatio sententiae del punto resolutivo 1.b al 1.i y el punto resolutivo 2",
+        "source": "https://www.tc.gob.pe/jurisprudencia/2016/00025-2013-AI%2000003-2014-AI%2000008-2014-AI%2000017-2014-AI.pdf",
+        "criterion": "El plazo no alcanza a los puntos 1.a, 1.j y 3: rigen desde el día siguiente de la publicación."
+      }
+    ]
+  }
+}

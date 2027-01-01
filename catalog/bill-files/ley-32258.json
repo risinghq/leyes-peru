@@ -1,0 +1,69 @@
+{
+  "bill": "09036/2024-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2025-03-14",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32258 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA DETERMINAR LA PENA EN CASOS DE TENTATIVA E INCORPORAR DELITOS PARA LA SUSPENSIÓN DE LA EJECUCIÓN DE LA PENA"
+    },
+    {
+      "date": "2025-02-24",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 185 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA DETERMINAR LA PENA EN CASOS DE TENTATIVA E INCORPORAR DELITOS PARA LA SUSPENSIÓN DE LA EJECUCIÓN DE LA PENA"
+    },
+    {
+      "date": "2025-02-19",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA) · Comisión Permanente: 10 votos a favor, 1 en contra y 8 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc4Nzgx/pdf",
+      "tally": {
+        "in_favor": 10,
+        "against": 1,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2024-10-11",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc4Nzg3/pdf"
+    },
+    {
+      "date": "2024-10-11",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 81 votos a favor, 12 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjI1MTgx/pdf",
+      "tally": {
+        "in_favor": 81,
+        "against": 12,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2024-10-11",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "PASÓ A UN CUARTO INTERMEDIO"
+    },
+    {
+      "date": "2024-10-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA DETERMINAR LA PENA EN CASOS DE TENTATIVA E INCORPORAR DELITOS PARA LA SUSPENSIÓN DE LA EJECUCIÓN DE LA PENA"
+    },
+    {
+      "date": "2024-10-10",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 10 DE OCTUBRE DE 2024, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE JUSTICIA Y LA AMPLIACIÓN DE AGENDA."
+    },
+    {
+      "date": "2024-09-30",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2024-09-30",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL CÓDIGO PENAL PARA SANCIONAR DE FORMA EFECTIVA LA COMISIÓN DE DELITOS GRAVES EN GRADO DE TENTATIVA"
+    }
+  ]
+}

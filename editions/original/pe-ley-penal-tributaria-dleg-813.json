@@ -1,0 +1,14 @@
+{
+  "title": "Ley Penal Tributaria",
+  "instrument": "Decreto Legislativo N.° 813",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100011",
+    "format": "application/pdf",
+    "cover_date": "2026-02-04",
+    "text_cutoff_date": "2026-02-04",
+    "pdf_sha256": "4befe88ba0058967e22d827706ef29b5ee998f8c2409d2f8bd414303a02c31f2"
+  },
+  "sha256": "879d4001a5f679487c3cc9d964d9d1cd6281af0f27a87287c85b334f14b05844",
+  "text_method": "Poppler column crops in page order using tools/extract_compilation.py --paginas 2 5. Retains amendment notes."
+}

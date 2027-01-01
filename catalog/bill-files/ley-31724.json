@@ -1,0 +1,104 @@
+{
+  "bill": "02095/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-04-11",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31724 - LEY QUE PROMUEVE EL REGISTRO DE SIGNOS DISTINTIVOS ESTABLECIENDO LA REDUCCIÓN DEL DERECHO DE TRAMITACIÓN PARA LA MICRO Y PEQUEÑA EMPRESA (MYPE)"
+    },
+    {
+      "date": "2023-04-10",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31724"
+    },
+    {
+      "date": "2023-04-10",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE PROMUEVE EL REGISTRO DE SIGNOS DISTINTIVOS ESTABLECIENDO LA REDUCCIÓN DEL DERECHO DE TRAMITACIÓN PARA LA MICRO Y PEQUEÑA EMPRESA (MYPE) [INSISTENCIA]"
+    },
+    {
+      "date": "2023-03-23",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA (APROBADA) · 112 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA0NzY5/pdf",
+      "tally": {
+        "in_favor": 112,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-03-22",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 22 DE MARZO DE 2023, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE DEFENSA DEL CONSUMIDOR Y LA AMPLIACIÓN DE AGENDA."
+    },
+    {
+      "date": "2023-03-16",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · POR UNANIMIDAD - INSISTENCIA - INSISTENCIA - LEY QUE PROMUEVE EL REGISTRO DE SIGNOS DISTINTIVOS ESTABLECIENDO LA REDUCCIÓN DEL DERECHO DE TRAMITACIÓN PARA LA MICRO Y PEQUEÑA EMPRESA (MYPE) (EN RELATORÍA 16/03/2023)"
+    },
+    {
+      "date": "2022-12-06",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
+    },
+    {
+      "date": "2022-12-06",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "date": "2022-11-15",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 74 - LEY QUE PROMUEVE EL REGISTRO DE SIGNOS DISTINTIVOS ESTABLECIENDO LA REDUCCIÓN DEL DERECHO DE TRAMITACIÓN PARA LA MICRO Y PEQUEÑA EMPRESA (MYPE)"
+    },
+    {
+      "date": "2022-11-03",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 103 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTczODc=/pdf",
+      "tally": {
+        "in_favor": 103,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2022-11-03",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 104 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTczODY=/pdf",
+      "tally": {
+        "in_favor": 104,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2022-11-03",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DEFENSA DEL CONSUMIDOR"
+    },
+    {
+      "date": "2022-11-02",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 2 DE NOVIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-10-21",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE PROMUEVE EL REGISTRO DE SIGNOS DISTINTIVOS, ESTABLECIENDO LA REDUCCIÓN DEL DERECHO DE TRAMITACIÓN PARA LA MICRO Y PEQUEÑA EMPRESA (MYPE) (EN RELATORÍA 21/10/2022)"
+    },
+    {
+      "date": "2022-05-24",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
+    },
+    {
+      "date": "2022-05-24",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE PROMUEVE EL REGISTRO DE SIGNOS DISTINTIVOS ANTE EL INDECOPI"
+    }
+  ]
+}

@@ -51,12 +51,12 @@ class ReformTest(unittest.TestCase):
 
         for expected in (
             "Publication · 2024-03-20",
-            "90-A · derogado · 2026-04-12",
-            "102-B · incorporado · 2026-04-12",
+            "90-A · repealed · 2026-04-12",
+            "102-B · added · 2026-04-12",
             "List of names in PDF",
-            "votaciones/31988-2024-03-06.csv",
-            "favor 87, contra 30, abstencion 1",
-            "favor 91, contra 30, abstencion 1",
+            "votes/31988-2024-03-06.csv",
+            "in favor 87, against 30, abstain 1",
+            "in favor 91, against 30, abstain 1",
             "Limachi Quispe",
         ):
             with self.subTest(expected=expected):
@@ -81,14 +81,14 @@ class TextOnADateTest(LawTest):
     def test_the_recognition_of_the_afro_peruvian_people(self):
         self.assertNotIn("Pueblo Afroperuano", self.on("89", "2024-12-11"))
         self.assertIn("Pueblo Afroperuano", self.on("89", "2024-12-12"))
-        self.assertIn("favor 109, contra 0, abstencion 1", ask("reform", "ley-32189").stdout)
+        self.assertIn("in favor 109, against 0, abstain 1", ask("reform", "ley-32189").stdout)
 
     def test_the_powers_of_each_chamber_are_added_when_the_reform_starts(self):
         for article, chamber in (("102-A", "Senado"), ("102-B", "Cámara de Diputados")):
             with self.subTest(article=article):
                 self.assertIn("added from 2026-04-12", self.on(article, "2026-04-11"))
                 self.assertIn(chamber, self.on(article, "2026-04-12"))
-                self.assertIn("\tincorporado", self.history(CONSTITUTION, article))
+                self.assertIn("\tadded", self.history(CONSTITUTION, article))
 
     def test_a_repealed_article_keeps_its_earlier_text(self):
         before, after = (self.on("90-A", day) for day in ("2026-04-11", "2026-04-12"))
@@ -96,7 +96,7 @@ class TextOnADateTest(LawTest):
         self.assertIn("no pueden ser reelegidos", before)
         self.assertIn("Derogado desde 2026-04-12", after)
         self.assertNotIn("no pueden ser reelegidos", after)
-        self.assertIn("\tderogado", self.history(CONSTITUTION, "90-A"))
+        self.assertIn("\trepealed", self.history(CONSTITUTION, "90-A"))
 
     def test_an_article_changes_on_the_day_the_reform_starts(self):
         self.assertIn("cámara única", self.on("90", "2026-04-11"))

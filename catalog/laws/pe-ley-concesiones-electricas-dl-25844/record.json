@@ -1,0 +1,58 @@
+{
+  "title": "Ley de Concesiones Eléctricas",
+  "state": "verified",
+  "start": "1992-12-05",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-ley-25844",
+      "elperuano-decreto-legislativo-1002",
+      "elperuano-decreto-legislativo-1041",
+      "elperuano-decreto-legislativo-1221",
+      "elperuano-decreto-legislativo-1451",
+      "elperuano-decreto-legislativo-1740",
+      "elperuano-ley-26734",
+      "elperuano-ley-26876",
+      "elperuano-ley-26896",
+      "elperuano-ley-26980",
+      "elperuano-ley-27010",
+      "elperuano-ley-27116",
+      "elperuano-ley-27239",
+      "elperuano-ley-28447",
+      "elperuano-ley-28832",
+      "elperuano-ley-29178",
+      "elperuano-ley-31937",
+      "elperuano-ley-32560",
+      "elperuano-fe-de-erratas-decreto-legislativo-1041",
+      "elperuano-fe-de-erratas-decreto-legislativo-1451",
+      "elperuano-fe-de-erratas-ley-28832"
+    ]
+  },
+  "articles": 123,
+  "own_starts": [
+    {
+      "start": "1994-07-01",
+      "units": [
+        "57"
+      ],
+      "clause": "Las compensaciones por racionamiento de energía previstas en el artículo 57 de la presente Ley, regirán a partir del 1 de julio de 1994",
+      "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H756722"
+    }
+  ],
+  "without_final_stop": [
+    "H756722:180"
+  ],
+  "captures": [
+    {
+      "id": "H756722",
+      "first_line": "TITULO I",
+      "occurrence": 1,
+      "end_line": "Dado en la Casa de Gobierno, en Lima, a los seis días del",
+      "annexes": [
+        {
+          "unit": "anexo",
+          "first_line": "ANEXO DE LA LEY DE CONCESIONES ELECTRICAS"
+        }
+      ]
+    }
+  ]
+}

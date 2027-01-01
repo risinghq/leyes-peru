@@ -1,0 +1,35 @@
+{
+  "bill": "00461/2011-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00461",
+  "steps": [
+    {
+      "date": "2012-12-05",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 84 votos a favor, ninguno en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/965b15187630c4c005257afd00615a16/$FILE/AV0046105122012.pdf#page=2",
+      "tally": {
+        "in_favor": 84,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2012-12-05",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 76 votos a favor, 3 en contra y 6 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/1c826f8f320fcd2c05257afd0061784f/$FILE/ESV0046105122012.pdf#page=2",
+      "tally": {
+        "in_favor": 76,
+        "against": 3,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2013-01-26",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29990",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//ExpVirPal/Normas_Legales/29990-LEY.pdf"
+    }
+  ]
+}

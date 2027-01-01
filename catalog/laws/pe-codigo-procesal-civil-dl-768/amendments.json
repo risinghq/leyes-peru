@@ -1,0 +1,64 @@
+[
+  {
+    "unit": "759",
+    "act": "ley-32377",
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          27,
+          27
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          28,
+          31
+        ],
+        "join": true
+      },
+      {
+        "lines": [
+          32,
+          34
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "834",
+    "act": "ley-32377",
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          35,
+          35
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          36,
+          41
+        ],
+        "join": true
+      },
+      {
+        "lines": [
+          42,
+          44
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "835",
+    "act": "ley-32377",
+    "repeal": true,
+    "line": 74
+  }
+]

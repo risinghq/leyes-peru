@@ -1,0 +1,35 @@
+{
+  "bill": "07797/2003-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/07797",
+  "steps": [
+    {
+      "date": "2004-10-28",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 76 votos a favor, ninguno en contra y 3 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/d463bc4ba9c322ed05257480005601b9/$FILE/AV07797281004.pdf#page=2",
+      "tally": {
+        "in_favor": 76,
+        "against": 0,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2005-04-14",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó la insistencia por 62 votos a favor, 6 en contra y 22 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/3cc23ec1600ce87e052574800056a306/$FILE/AV07797140405.pdf#page=2",
+      "tally": {
+        "in_favor": 62,
+        "against": 6,
+        "abstain": 22
+      }
+    },
+    {
+      "date": "2005-04-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28496",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/d9a139cb0a134858052574800056dafe/$FILE/28496.pdf"
+    }
+  ]
+}

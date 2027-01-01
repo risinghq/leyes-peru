@@ -1,0 +1,24 @@
+{
+  "bill": "04638/1998-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/04638",
+  "steps": [
+    {
+      "date": "1999-03-30",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 49 votos a favor, 16 en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/c972d9f0e33ac32405257dcd005fa262/$FILE/AV04638300399.pdf#page=2",
+      "tally": {
+        "in_favor": 49,
+        "against": 16,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "1999-04-06",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27085",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/938dcab0dfc64bfc05257dcd005f6226/$FILE/27085.pdf"
+    }
+  ]
+}

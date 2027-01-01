@@ -1,0 +1,30 @@
+{
+  "title": "Ley general de protección a las personas con Diabetes",
+  "state": "verified",
+  "start": "2005-06-20",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-28553",
+      "elperuano-ley-30867"
+    ]
+  },
+  "articles": 10,
+  "captures": [
+    {
+      "id": "H894659",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su"
+    }
+  ],
+  "quoted_articles": [
+    "H894659:95",
+    "H894659:110"
+  ],
+  "additions": {
+    "H894659:121": {
+      "annotation": "H894659:145",
+      "act": "ley-30867"
+    }
+  }
+}

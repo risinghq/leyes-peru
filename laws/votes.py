@@ -6,15 +6,15 @@ from functools import cache
 from laws.corpus import ROOT, plain, records, require_https
 
 FIELDS = {
-    "fecha", "organo", "sesion", "etapa", "texto", "resultado", "fuente",
-    "recuentos", "nominal", "constancias", "brecha", "camara",
+    "date", "body", "session", "stage", "text", "result", "source",
+    "tallies", "roll_call", "statements", "gap", "chamber",
 }
 METHODS = {"texto del Diario", "llamado oral transcrito en el Diario", "OCR", "lectura visual"}
-RESULTS = {"aprobado", "rechazado", "no alcanzó la votación requerida"}
-ROUNDS = {"primera votación", "segunda votación", "votación previa al referéndum"}
-STAGES = ROUNDS | {"cuestión previa", "reconsideración", "remisión a referéndum", "acuerdo de trámite"}
-DIRECTIONS = ("favor", "contra", "abstencion")
-LABELS = {"favor": "in favour", "contra": "against", "abstencion": "abstaining"}
+RESULTS = {"approved", "rejected", "short-of-the-required-votes"}
+ROUNDS = {"first-vote", "second-vote", "vote-before-referendum"}
+STAGES = ROUNDS | {"preliminary-motion", "reconsideration", "referral-to-referendum", "procedural-agreement"}
+DIRECTIONS = ("in_favor", "against", "abstain")
+LABELS = {"in_favor": "in favour", "against": "against", "abstain": "abstaining"}
 # Until 1992 the number is that of the larger chamber, the Chamber of Deputies.
 LEGAL_NUMBER = (("1992-12-30", 180), ("1995-07-26", 80), ("2011-07-26", 120), ("2026-07-26", 130))
 BICAMERAL = LEGAL_NUMBER[-1][0]
@@ -23,7 +23,7 @@ CHAMBER_MEMBERS = {"D": 130, "S": 60}
 
 @cache
 def catalog():
-    return records("votaciones")
+    return records("votes")
 
 
 def vote(key):
@@ -33,7 +33,7 @@ def vote(key):
 
 
 def name_list(key):
-    path = ROOT / "votaciones" / f"{key}.csv"
+    path = ROOT / "votes" / f"{key}.csv"
     with path.open(encoding="utf-8", newline="") as stream:
         reader = csv.DictReader(stream)
         if reader.fieldnames != ["name", "vote"]:
@@ -51,14 +51,14 @@ def words(name):
 
 def statements(record):
     for direction in DIRECTIONS:
-        for name in record.get("constancias", {}).get(direction, ()):
+        for name in record.get("statements", {}).get(direction, ()):
             yield name, direction
 
 
 def votes_of(legislator):
     wanted = words(legislator)
     for key, record in catalog().items():
-        cast = [(*entry, "list") for entry in name_list(key)] if "nominal" in record else []
+        cast = [(*entry, "list") for entry in name_list(key)] if "roll_call" in record else []
         cast += [(*entry, "statement") for entry in statements(record)]
         for name, direction, origin in cast:
             if wanted <= words(name):
@@ -84,16 +84,16 @@ def final_votes(key):
 
 
 def ruling_count(record):
-    return next((count for count in record.get("recuentos", ()) if count.get("rige")), None)
+    return next((count for count in record.get("tallies", ()) if count.get("prevails")), None)
 
 
 def in_favour(key):
     record = vote(key)
     if ruling_count(record):
-        return ruling_count(record)["favor"]
-    if "nominal" in record:
-        return final_votes(key)["favor"]
-    return max((count["favor"] for count in record.get("recuentos", ())), default=None)
+        return ruling_count(record)["in_favor"]
+    if "roll_call" in record:
+        return final_votes(key)["in_favor"]
+    return max((count["in_favor"] for count in record.get("tallies", ())), default=None)
 
 
 def chambers_on(day):
@@ -111,10 +111,10 @@ def legal_number(key, day, chamber=None):
 
 
 def required_votes(key, record):
-    if record["etapa"] not in ROUNDS:
+    if record["stage"] not in ROUNDS:
         return None
-    members = legal_number(key, record["fecha"], record.get("camara"))
-    if record["etapa"] == "votación previa al referéndum":
+    members = legal_number(key, record["date"], record.get("chamber"))
+    if record["stage"] == "vote-before-referendum":
         return members // 2 + 1
     return members * 2 // 3 + 1
 
@@ -122,38 +122,38 @@ def required_votes(key, record):
 def check_form(key, record):
     if record.keys() - FIELDS:
         raise ValueError(f"unknown fields in the vote {key}: {sorted(record.keys() - FIELDS)}")
-    date.fromisoformat(record["fecha"])
-    if record["fecha"] not in key:
+    date.fromisoformat(record["date"])
+    if record["date"] not in key:
         raise ValueError(f"the date does not match the identifier: {key}")
-    if record.get("camara") not in chambers_on(record["fecha"]):
-        raise ValueError(f"chamber missing or wrong for the date in the vote {key}: {record.get('camara')}")
-    if record["etapa"] not in STAGES or record["resultado"] not in RESULTS:
+    if record.get("chamber") not in chambers_on(record["date"]):
+        raise ValueError(f"chamber missing or wrong for the date in the vote {key}: {record.get('chamber')}")
+    if record["stage"] not in STAGES or record["result"] not in RESULTS:
         raise ValueError(f"unknown stage or result: {key}")
-    if "nominal" not in record and not record.get("brecha"):
+    if "roll_call" not in record and not record.get("gap"):
         raise ValueError(f"vote without a list of names and without a declared gap: {key}")
 
 
 def check_sources(record):
-    require_https(record["fuente"])
-    for count in record.get("recuentos", ()):
-        require_https(count["fuente"])
-    for part in ("nominal", "constancias"):
+    require_https(record["source"])
+    for count in record.get("tallies", ()):
+        require_https(count["source"])
+    for part in ("roll_call", "statements"):
         if part in record:
-            require_https(record[part]["fuente"])
+            require_https(record[part]["source"])
 
 
 def check_list(key, record):
-    nominal = record["nominal"]
+    nominal = record["roll_call"]
     rows = name_list(key)
-    if nominal.get("metodo") not in METHODS:
+    if nominal.get("method") not in METHODS:
         raise ValueError(f"unknown reading method: {key}")
     if any(direction not in DIRECTIONS or not name for name, direction in rows):
         raise ValueError(f"empty name or unknown vote: {key}")
 
-    explained = "diferencia" in nominal
+    explained = "difference" in nominal
     if len({identity(name) for name, _ in rows}) != len(rows) and not explained:
         raise ValueError(f"repeated names: {key}")
-    if Counter(direction for _, direction in rows) != Counter(nominal["recuento"]):
+    if Counter(direction for _, direction in rows) != Counter(nominal["tally"]):
         raise ValueError(f"the count of the names does not match: {key}")
     if not matches_a_count(record) and not explained:
         raise ValueError(f"the list matches no announced count and does not explain the difference: {key}")
@@ -161,19 +161,19 @@ def check_list(key, record):
 
 
 def matches_a_count(record):
-    own = [record["nominal"]["recuento"].get(direction, 0) for direction in DIRECTIONS]
+    own = [record["roll_call"]["tally"].get(direction, 0) for direction in DIRECTIONS]
     return any(
-        [count.get(direction, 0) for direction in DIRECTIONS] == own for count in record.get("recuentos", ())
+        [count.get(direction, 0) for direction in DIRECTIONS] == own for count in record.get("tallies", ())
     )
 
 
 def check_ruling_count(key, record):
-    marked = [count["rige"] for count in record.get("recuentos", ()) if "rige" in count]
+    marked = [count["prevails"] for count in record.get("tallies", ()) if "prevails" in count]
     if not marked:
         return
     if marked != [True]:
         raise ValueError(f"only one count can rule, marked with true: {key}")
-    if "diferencia" not in record.get("nominal", {}):
+    if "difference" not in record.get("roll_call", {}):
         raise ValueError(f"a count rules only if the list of names explains its difference: {key}")
 
     ruling, gathered = ruling_count(record), final_votes(key)
@@ -188,7 +188,7 @@ def check_threshold(key, record):
     required, gathered = required_votes(key, record), in_favour(key)
     if required is None or gathered is None:
         return
-    if (record["resultado"] == "aprobado") != (gathered >= required):
+    if (record["result"] == "approved") != (gathered >= required):
         raise ValueError(f"result incompatible with the votes: {key}, {gathered} of {required} required")
 
 
@@ -197,13 +197,13 @@ def check(ordinary_laws=frozenset()):
     for key, record in catalog().items():
         check_form(key, record)
         check_sources(record)
-        if "nominal" in record:
+        if "roll_call" in record:
             individual += check_list(key, record)
         check_ruling_count(key, record)
         if key not in ordinary_laws:
             check_threshold(key, record)
-    lists = {path.stem for path in (ROOT / "votaciones").glob("*.csv")}
-    expected = {key for key, record in catalog().items() if "nominal" in record}
+    lists = {path.stem for path in (ROOT / "votes").glob("*.csv")}
+    expected = {key for key, record in catalog().items() if "roll_call" in record}
     if lists != expected:
         raise ValueError(f"lists of names without a record: {sorted(lists ^ expected)}")
     return len(catalog()), len(lists), individual

@@ -1,0 +1,72 @@
+{
+  "bill": "04438/2022-CR",
+  "joined_bills": [
+    "06329/2023-CR",
+    "07584/2023-CR",
+    "07967/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-01-19",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32250 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA FORTALECER LA LUCHA CONTRA EL TRÁFICO ILÍCITO DE DROGAS"
+    },
+    {
+      "date": "2025-01-18",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32250"
+    },
+    {
+      "date": "2024-12-20",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 161 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA FORTALECER LA LUCHA CONTRA EL TRÁFICO ILÍCITO DE DROGAS"
+    },
+    {
+      "date": "2024-12-11",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 92 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYxNzUw/pdf",
+      "tally": {
+        "in_favor": 92,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2024-12-11",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 97 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYxNzU3/pdf",
+      "tally": {
+        "in_favor": 97,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2024-12-02",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 2 DE DICIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-11-19",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, PARA FORTALECER LA LUCHA CONTRA EL TRÁFICO ILÍCITO DE DROGAS (EN RELATORÍA 19/11/2024)"
+    },
+    {
+      "date": "2023-06-26",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · POR UNANIMIDAD - INHIBICIÓN - LEY QUE MODIFICA EL ARTICULO 297° DEL CÓDIGO PENAL, EN FAVOR DE LAS COMUNIDADES NATIVAS, PUEBLOS INDÍGENAS, ORIGINARIOS O NO CONTACTADOS"
+    },
+    {
+      "date": "2023-03-13",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos · Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "date": "2023-03-09",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL ARTICULO 297° DEL CÓDIGO PENAL, EN FAVOR DE LAS COMUNIDADES NATIVAS, PUEBLOS INDÍGENAS, ORIGINARIOS O NO CONTACTADOS"
+    }
+  ]
+}

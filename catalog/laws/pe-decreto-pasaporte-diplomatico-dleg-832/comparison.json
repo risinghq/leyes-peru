@@ -1,0 +1,14 @@
+[
+  {
+    "unit": "2",
+    "begins": "Agregar los siguientes artículos a la Ley Nº 2",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "reference",
+    "begins": "modifican la ley n 23274 referida a la determ",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

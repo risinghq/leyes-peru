@@ -1,0 +1,75 @@
+{
+  "bill": "04084/2022-JNE",
+  "joined_bills": [
+    "01227/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2023-11-25",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31943 - LEY QUE MODIFICA LA LEY 26859, LEY ORGANICA DE ELECCIONES, RESPECTO DE LA DEPURACIÓN PERIODICA DE LOS FALLECIDOS LUEGO DE APROBADO EL PADRÓN ELECTORAL, Y LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, RESPECTO DE LA REMISIÓN DEL PADRÓN DE AFILIADOS"
+    },
+    {
+      "date": "2023-11-24",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31943"
+    },
+    {
+      "date": "2023-11-07",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 75 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, RESPECTO DE LA DEPURACIÓN PERIÓDICA DE LOS FALLECIDOS LUEGO DE APROBADO EL PADRÓN ELECTORAL, Y LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, RESPECTO DE LA REMISIÓN DEL PADRÓN DE AFILIADOS"
+    },
+    {
+      "date": "2023-11-02",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 105 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3MzIz/pdf",
+      "tally": {
+        "in_favor": 105,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-11-02",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 108 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQyMTYx/pdf",
+      "tally": {
+        "in_favor": 108,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-11-02",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, RESPECTO DE LA DEPURACIÓN PERIÓDICA DE LOS FALLECIDOS · LUEGO DE APROBADO EL PADRÓN ELECTORAL, Y LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, RESPECTO DE LA REMISIÓN DEL PADRÓN DE AFILIADOS"
+    },
+    {
+      "date": "2023-08-29",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 29 DE AGOSTO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-06-06",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 6 DE JUNIO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN LA AGENDA DEL PLENO"
+    },
+    {
+      "date": "2023-04-27",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL ARTÍCULO 202 DE LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, RESPECTO DE LA DEPURACIÓN PERIÓDICA DE LOS FALLECIDOS LUEGO DE APROBADO EL PADRÓN ELECTORAL, Y EL ARTÍCULO 7 DE LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, RESPECTO DE LA REMISIÓN DEL PADRÓN DE AFILIADOS (EN RELATORÍA 27/04/2023)"
+    },
+    {
+      "date": "2023-02-01",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento"
+    },
+    {
+      "date": "2023-01-27",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL ARTÍCULO 202° DE LA LEY N° 26859, LEY ORGÁNICA DE ELECCIONES"
+    }
+  ]
+}

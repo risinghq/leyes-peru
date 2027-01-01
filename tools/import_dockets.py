@@ -29,45 +29,45 @@ def read_detail(tracked):
 def read_step(tracked, readings):
     """A step of the portal. If the count of one of its vote sheets was already read, it keeps that reading."""
     step = {
-        "fecha": datetime.fromisoformat(tracked["fecha"]).astimezone(LIMA_TIME).date().isoformat(),
-        "estado": tracked["desEstado"].strip().upper(),
-        "detalle": read_detail(tracked),
+        "date": datetime.fromisoformat(tracked["fecha"]).astimezone(LIMA_TIME).date().isoformat(),
+        "state": tracked["desEstado"].strip().upper(),
+        "detail": read_detail(tracked),
     }
     if tracked.get("codTipoParl", "C") != "C":
-        step["camara"] = tracked["codTipoParl"]
+        step["chamber"] = tracked["codTipoParl"]
     sheets = [link(document) for document in tracked["archivos"] or [] if document["publico"]]
-    if not sheets or not bill_files.APPROVAL.search(step["estado"]):
+    if not sheets or not bill_files.APPROVAL.search(step["state"]):
         return step
-    return step | next((readings[sheet] for sheet in sheets if sheet in readings), {"fuente": sheets[0]})
+    return step | next((readings[sheet] for sheet in sheets if sheet in readings), {"source": sheets[0]})
 
 
 def read_docket(data, readings):
     steps = [read_step(tracked, readings) for tracked in data["seguimientos"]]
-    publications = [step["detalle"] for step in steps if step["estado"] == bill_files.PUBLISHED]
+    publications = [step["detail"] for step in steps if step["state"] == bill_files.PUBLISHED]
     docket = {
-        "proyecto": data["general"]["proyectoLey"],
-        "acumulados": sorted(joined["proyectoLey"] for joined in data["acumulados"] or []),
-        "seguimientos": steps,
+        "bill": data["general"]["proyectoLey"],
+        "joined_bills": sorted(joined["proyectoLey"] for joined in data["acumulados"] or []),
+        "steps": steps,
     }
     return docket, {found[1] for detail in publications if (found := LAW.match(detail))}
 
 
 def sheet_readings(files):
     """What was read in each vote sheet: its counts, the detail that cites them and why it gives no names."""
-    fields = ("detalle", "fuente", "sin_lista", "votos", "votos_finales")
+    fields = ("detail", "source", "without_list", "tally", "final_tally")
     return {
-        step["fuente"]: {field: step[field] for field in fields if field in step}
+        step["source"]: {field: step[field] for field in fields if field in step}
         for record in files.values()
-        for step in record.get("seguimientos", ())
-        if "votos" in step
+        for step in record.get("steps", ())
+        if "tally" in step
     }
 
 
 def join_chambers(revision, origin):
     """Since 2026 one chamber approves and the other revises, each with its docket: the law has the steps of both."""
     return origin | {
-        "revision": revision["proyecto"],
-        "seguimientos": revision["seguimientos"] + origin["seguimientos"],
+        "review": revision["bill"],
+        "steps": revision["steps"] + origin["steps"],
     }
 
 
@@ -81,7 +81,7 @@ def gather(directory, linkable, readings):
         if laws and data["general"].get("remitidaSentido") == "POR":
             origin = data["general"]["remitidaProyectoLey"]
             if origin not in read:
-                raise ValueError(f"{origin} is not captured, the bill that {docket['proyecto']} revises")
+                raise ValueError(f"{origin} is not captured, the bill that {docket['bill']} revises")
             docket = join_chambers(docket, read[origin][0])
         for law in laws:
             if f"ley-{law}" in linkable:
@@ -90,16 +90,16 @@ def gather(directory, linkable, readings):
 
 
 def choose(found):
-    return max(found, key=lambda docket: (len(docket["seguimientos"]), docket["proyecto"]))
+    return max(found, key=lambda docket: (len(docket["steps"]), docket["bill"]))
 
 
 def join(previous, found):
     main_docket = previous or choose(found)
-    read_again = next((docket for docket in found if docket["proyecto"] == main_docket["proyecto"]), main_docket)
-    linked = {bill for docket in (main_docket, *found) for bill in (docket["proyecto"], *docket["acumulados"])}
+    read_again = next((docket for docket in found if docket["bill"] == main_docket["bill"]), main_docket)
+    linked = {bill for docket in (main_docket, *found) for bill in (docket["bill"], *docket["joined_bills"])}
     return main_docket | {
-        "acumulados": sorted(linked - {main_docket["proyecto"]}),
-        "seguimientos": read_again["seguimientos"],
+        "joined_bills": sorted(linked - {main_docket["bill"]}),
+        "steps": read_again["steps"],
     }
 
 

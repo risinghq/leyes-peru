@@ -1,0 +1,33 @@
+{
+  "title": "Reglamento para la Gestión de las Plantaciones Forestales y los Sistemas Agroforestales",
+  "state": "verified",
+  "inventory_row": "100010",
+  "start": "2015-10-01",
+  "articles": 115,
+  "captures": [
+    {
+      "id": "H1137350",
+      "first_line": "TÍTULO I",
+      "occurrence": 2,
+      "end_line": "ANEXO Nº 1",
+      "end_occurrence": 2,
+      "annexes": [
+        {
+          "unit": "anexo-1",
+          "first_line": "ANEXO Nº 1"
+        }
+      ]
+    }
+  ],
+  "printed_tables": [
+    "H1137350:2211",
+    "H1137350:4864"
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-plantaciones-forestales-ds-020-2015-minagri",
+    "date": "2026-06-13",
+    "running_heads": [
+      "\\A[\\s\\S]*(?=^TÍTULO I$)"
+    ]
+  }
+}

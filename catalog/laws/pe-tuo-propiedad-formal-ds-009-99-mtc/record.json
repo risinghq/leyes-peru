@@ -1,0 +1,22 @@
+{
+  "title": "Texto Único Ordenado del Decreto Legislativo N.° 803, Ley de Promoción del Acceso a la Propiedad Formal",
+  "state": "verified",
+  "inventory_row": "61",
+  "start": "1999-04-12",
+  "articles": 50,
+  "captures": [
+    {
+      "id": "H784174",
+      "first_line": "TITULO PRIMERO",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-tuo-propiedad-formal-ds-009-99-mtc",
+    "date": "2020-10-22",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRIMERO$)"
+    ]
+  },
+  "is_edition": true
+}

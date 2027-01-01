@@ -1,0 +1,32 @@
+{
+  "title": "Ley que regula el trabajo de los técnicos y auxiliares asistenciales de salud",
+  "state": "verified",
+  "start": "2005-06-30",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-28561"
+    ]
+  },
+  "articles": 12,
+  "captures": [
+    {
+      "id": "H895112",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "own_starts": [
+    {
+      "start": "2006-01-01",
+      "units": [
+        "capitulo-v",
+        "9",
+        "10",
+        "11"
+      ],
+      "clause": "excepto el “Capítulo V” que entrará en vigencia el 1 de enero de 2006",
+      "source": "https://busquedas.elperuano.pe/api/archivo/file/5oF_nSCKanN8pfi7phGTv1/*/NL20050629.pdf"
+    }
+  ]
+}

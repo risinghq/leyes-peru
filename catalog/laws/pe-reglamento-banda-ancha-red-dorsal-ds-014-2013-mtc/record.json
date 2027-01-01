@@ -1,0 +1,31 @@
+{
+  "title": "Reglamento de la Ley de Promoción de la Banda Ancha y Construcción de la Red Dorsal Nacional de Fibra Óptica",
+  "state": "verified",
+  "inventory_row": "82",
+  "start": "2013-11-05",
+  "articles": 63,
+  "without_final_stop": [
+    "H1089378:3027"
+  ],
+  "captures": [
+    {
+      "id": "H1089378",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "ANEXO 1"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-banda-ancha-red-dorsal-ds-014-2013-mtc",
+    "date": "2021-06-03",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^“ANEXO 1$[\\s\\S]*\\Z"
+    ]
+  },
+  "printed_tables": [
+    "H1089378:2100"
+  ],
+  "is_edition": true,
+  "notice": "Faltan los anexos 1 y 2, con las condiciones de uso de la infraestructura y su contraprestación."
+}

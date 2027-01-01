@@ -1,0 +1,22 @@
+{
+  "title": "Reglamento de la Ley de Rondas Campesinas",
+  "state": "verified",
+  "inventory_row": "60001",
+  "start": "2003-12-31",
+  "articles": 23,
+  "captures": [
+    {
+      "id": "H856661",
+      "first_line": "TÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-rondas-campesinas-ds-025-2003-jus",
+    "date": "2008-08-11",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "is_edition": true
+}

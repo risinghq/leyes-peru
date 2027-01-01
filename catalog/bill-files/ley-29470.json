@@ -1,0 +1,60 @@
+{
+  "bill": "00321/2006-CR",
+  "joined_bills": [
+    "00370/2006-PE",
+    "00733/2006-CR",
+    "00900/2006-CR",
+    "01663/2007-CR",
+    "01948/2007-CR",
+    "02213/2007-CR",
+    "03386/2009-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00321",
+  "steps": [
+    {
+      "date": "2009-09-17",
+      "state": "RECHAZADO",
+      "detail": "El Pleno votó el texto y no lo aprobó: 45 votos a favor, 19 en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/c62215632c269b7805257639005bbfda/$FILE/AV00321170909.pdf#page=2"
+    },
+    {
+      "date": "2009-12-03",
+      "state": "RECONSIDERACIÓN APROBADA EN EL PLENO",
+      "detail": "El Pleno aprobó la reconsideración de la votación por 72 votos a favor, 17 en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/201e4673526649e80525768f0063ded3/$FILE/RC00321031209.pdf#page=2",
+      "tally": {
+        "in_favor": 72,
+        "against": 17,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2009-12-03",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 63 votos a favor, 26 en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/9518e4eb9b0dba4b0525768f00633892/$FILE/AV00321031209.pdf#page=2",
+      "tally": {
+        "in_favor": 63,
+        "against": 26,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2009-12-03",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 60 votos a favor, 26 en contra y 3 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/0e8e47f96c9abd9d0525768f006355c7/$FILE/AVSV00321031209.pdf#page=2",
+      "tally": {
+        "in_favor": 60,
+        "against": 26,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2009-12-14",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29470",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29470-LEY.pdf"
+    }
+  ]
+}

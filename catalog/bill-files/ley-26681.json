@@ -1,0 +1,26 @@
+{
+  "bill": "01715/1996-CR",
+  "joined_bills": [
+    "02089/1996-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/01715",
+  "steps": [
+    {
+      "date": "1996-10-31",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 73 votos a favor, 2 en contra y 12 abstenciones. La votación se rectificó; la primera cuenta dio 10 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/57AC67FE6528B0E4052578160059BD25/$FILE/PLO-1996-15A.pdf#page=22",
+      "tally": {
+        "in_favor": 73,
+        "against": 2,
+        "abstain": 12
+      }
+    },
+    {
+      "date": "1996-11-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26681",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/1882a6ffc6e512280525778a005a4426/$FILE/L26681.pdf"
+    }
+  ]
+}

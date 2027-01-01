@@ -1,0 +1,47 @@
+{
+  "date": "2023-11-16",
+  "body": "Pleno del Congreso",
+  "session": "PLO-2023-27",
+  "stage": "preliminary-motion",
+  "text": "Cuestión previa para que los proyectos vuelvan a la Comisión de Constitución",
+  "result": "rejected",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/plo-2023-27.pdf#page=41",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 33,
+      "against": 77,
+      "abstain": 2,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/plo-2023-27.pdf#page=41"
+    },
+    {
+      "scope": "Totales impresos en el reporte digital",
+      "in_favor": 33,
+      "against": 77,
+      "abstain": 2,
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQ3NTU3/pdf#page=2"
+    }
+  ],
+  "roll_call": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQ3NTU3/pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 33,
+      "against": 77,
+      "abstain": 2
+    }
+  },
+  "statements": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQ3NTU3/pdf#page=2",
+    "locator": "Al pie del reporte digital",
+    "against": [
+      "Camones Soriano",
+      "Cavero Alva",
+      "Aguinaga Recuenco",
+      "Zeta Chunga",
+      "Alva Rojas",
+      "Barbarán Reyes"
+    ]
+  }
+}

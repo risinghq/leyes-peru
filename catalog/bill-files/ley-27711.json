@@ -1,0 +1,37 @@
+{
+  "bill": "01321/2001-PE",
+  "joined_bills": [
+    "01237/2001-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/01321",
+  "steps": [
+    {
+      "date": "2002-01-15",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 91 votos a favor, ninguno en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c1758c0692846456052575a600784a03/$FILE/AV01321150102.pdf#page=2",
+      "tally": {
+        "in_favor": 91,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2002-04-11",
+      "state": "APROBADO",
+      "detail": "Después de la observación del Poder Ejecutivo, el Pleno aprobó como nuevo proyecto un texto con cambios por 63 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/bf1134383801dae2052575a60079583f/$FILE/AV01321110402.pdf#page=2",
+      "tally": {
+        "in_favor": 63,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2002-04-30",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27711",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/41769a2a546f6c59052574ab006cbcca/$FILE/L27711.pdf"
+    }
+  ]
+}

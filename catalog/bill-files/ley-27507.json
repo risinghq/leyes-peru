@@ -1,0 +1,31 @@
+{
+  "bill": "01895/2000-CR",
+  "joined_bills": [
+    "01897/2000-CR",
+    "01898/2000-CR",
+    "01900/2000-CR",
+    "01905/2000-CR",
+    "01912/2000-CR",
+    "01924/2000-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2000.nsf/ProyectosExpDigital/01895",
+  "steps": [
+    {
+      "date": "2001-06-15",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto sustitutorio por 72 votos a favor, ninguno en contra y una abstención. La hoja lleva anexas dos cartas de congresistas que justifican no haber registrado su asistencia: Flores-Aráoz y Rodas Díaz.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/5bb7da57aa1f8f0a052576cd004e59a5/$FILE/AV01895150601.pdf#page=2",
+      "tally": {
+        "in_favor": 72,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2001-07-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27507",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/64b661dd9d8f33d305257a9800738a2f/$FILE/27507.pdf"
+    }
+  ]
+}

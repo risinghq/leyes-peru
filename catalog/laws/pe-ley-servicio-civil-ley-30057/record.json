@@ -1,0 +1,70 @@
+{
+  "title": "Ley del Servicio Civil",
+  "state": "verified",
+  "inventory_row": "78",
+  "start": "2014-06-14",
+  "articles": 98,
+  "own_starts": [
+    {
+      "start": "2013-07-05",
+      "units": [
+        "TP-III",
+        "4",
+        "5",
+        "6",
+        "7",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "complementarias-finales-tercera",
+        "complementarias-finales-novena",
+        "complementarias-finales-decima",
+        "complementarias-transitorias-sexta",
+        "complementarias-modificatorias-segunda"
+      ],
+      "clause": "A partir del día siguiente de la publicación de la Ley, entran en vigencia las disposiciones sobre el artículo III del Título Preliminar",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30057.pdf",
+      "criterion": "La ley se publicó el 4 de julio de 2013. Las disposiciones novena y décima fijan su vigencia y mandan reglamentarla: rigen desde el mismo día. Las demás rigen desde el día siguiente de la publicación de los tres reglamentos, el 13 de junio de 2014."
+    },
+    {
+      "start": "2014-09-14",
+      "units": [
+        "85",
+        "86",
+        "87",
+        "88",
+        "89",
+        "90",
+        "91",
+        "92",
+        "93",
+        "94",
+        "95",
+        "96",
+        "97",
+        "98"
+      ],
+      "clause": "el Título V, referido al Régimen Disciplinario y Procedimiento Sancionador, se aplican una vez que entren en vigencia las normas reglamentarias de dichas materias",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30057.pdf",
+      "criterion": "El reglamento general puso en vigor su título sobre el régimen disciplinario a los tres meses de publicado."
+    }
+  ],
+  "captures": [
+    {
+      "id": "H1081863",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1
+    }
+  ],
+  "notice": "Cada entidad pasa a este régimen cuando concluye su tránsito. Los artículos 17 y 18 se aplican en una entidad desde su resolución de inicio. El literal l) del artículo 35 rige desde el 5 de julio de 2013, antes que el resto del artículo.",
+  "comparison": {
+    "compilation": "pe-ley-servicio-civil-ley-30057",
+    "date": "2026-06-06",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+    ]
+  }
+}

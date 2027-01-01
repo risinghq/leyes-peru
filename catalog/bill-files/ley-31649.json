@@ -1,0 +1,106 @@
+{
+  "bill": "00872/2021-GL",
+  "joined_bills": [
+    "03424/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-12-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31649 - LEY QUE INCORPORA EL ARTÍCULO 9-A EN EL DECRETO LEGISLATIVO 1310, DECRETO LEGISLATIVO QUE APRUEBA MEDIDAS ADICIONALES DE SIMPLIFICACIÓN ADMINISTRATIVA"
+    },
+    {
+      "date": "2022-12-27",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE INCORPORA EL ARTÍCULO 9-A EN EL DECRETO LEGISLATIVO 1310, DECRETO LEGISLATIVO QUE APRUEBA MEDIDAS ADICIONALES DE SIMPLIFICACIÓN ADMINISTRATIVA (ALLANAMIENTO)"
+    },
+    {
+      "date": "2022-12-27",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31649"
+    },
+    {
+      "date": "2022-12-21",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ALLANAMIENTO A LAS OBSERVACIONES FORMULADAS POR EL PRESIDENTE DE LA REPÚBLICA A LA AUTÓGRAFA · 98 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Njg2NzY=/pdf",
+      "tally": {
+        "in_favor": 98,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-12-21",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 21 DE DICIEMBRE DE 2022, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-12-15",
+      "state": "CON DICTAMEN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · EN MAYORÍA - ALLANAMIENTO - LEY QUE INCORPORA EL ARTÍCULO 9-A EN EL DECRETO LEGISLATIVO 1310, DECRETO LEGISLATIVO QUE APRUEBA MEDIDAS ADICIONALES DE SIMPLIFICACIÓN ADMINISTRATIVA"
+    },
+    {
+      "date": "2022-12-05",
+      "state": "EN COMISIÓN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+    },
+    {
+      "date": "2022-12-05",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "date": "2022-11-15",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 79 - LEY QUE INCORPORA EL ARTÍCULO 9-A EN EL DECRETO LEGISLATIVO 1310, DECRETO LEGISLATIVO QUE APRUEBA MEDIDAS ADICIONALES DE SIMPLIFICACIÓN ADMINISTRATIVA"
+    },
+    {
+      "date": "2022-11-03",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 98 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTczNzI=/pdf",
+      "tally": {
+        "in_favor": 98,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2022-11-03",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 100 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTczNzE=/pdf",
+      "tally": {
+        "in_favor": 100,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2022-11-03",
+      "state": "EN DEBATE - PLENO",
+      "detail": "DURANTE LA SESIÓN DEL PLENO DEL 3 DE NOVIEMBRE DE 2022 SE ACUMULÓ EL PL 3424 AL DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN RECAÍDO EN EL PL 872"
+    },
+    {
+      "date": "2022-11-03",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 3 DE NOVIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-10-20",
+      "state": "CON DICTAMEN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE INCORPORA EL ARTÍCULO 9-A EN EL DECRETO LEGISLATIVO 1310, DECRETO LEGISLATIVO QUE APRUEBA MEDIDAS ADICIONALES DE SIMPLIFICACIÓN ADMINISTRATIVA (EN RELATORÍA 20/10/2022)"
+    },
+    {
+      "date": "2021-12-06",
+      "state": "EN COMISIÓN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+    },
+    {
+      "date": "2021-11-30",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA DISPONER LA PUBLICACIÓN GRATUITA DE LAS NORMAS MUNICIPALES EN EL PORTAL ELECTRÓNICO DEL DIARIO OFICIAL EL PERUANO"
+    }
+  ]
+}

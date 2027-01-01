@@ -1,4 +1,4 @@
-"""Writing of the name lists of votaciones/leyes."""
+"""Writing of the name lists of votes/laws."""
 
 import csv
 

@@ -1,0 +1,73 @@
+{
+  "bill": "07216/2023-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2024-10-24",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32141 - LEY QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA, A FIN DE FORTALECER LA INSTITUCIONALIDAD DE LAS UNIVERSIDADES PÚBLICAS LICENCIADAS"
+    },
+    {
+      "date": "2024-10-24",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32141"
+    },
+    {
+      "date": "2024-10-01",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 021 - LEY QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA, A FIN DE FORTALECER LA INSTITUCIONALIDAD DE LAS UNIVERSIDADES PÚBLICAS LICENCIADAS"
+    },
+    {
+      "date": "2024-09-19",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 79 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU2MzA2/pdf",
+      "tally": {
+        "in_favor": 79,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2024-09-19",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 81 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU2MzA4/pdf",
+      "tally": {
+        "in_favor": 81,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2024-09-18",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN - LEY QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA, A FIN DE FORTALECER LA INSTITUCIONALIDAD DE LAS UNIVERSIDADES PÚBLICAS LICENCIADAS"
+    },
+    {
+      "date": "2024-09-09",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 9 DE SETIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-09-03",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 3 DE SETIEMBRE DE 2024, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2024-07-31",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LOS ARTÍCULOS 8 INC. 8.5 Y 54 DE LA LEY 30220, LEY UNIVERSITARIA, A FIN DE FORTALECER LA INSTITUCIONALIDAD DE LAS UNIVERSIDADES PÚBLICAS LICENCIADAS (EN RELATORÍA 31/07/2024)"
+    },
+    {
+      "date": "2024-03-11",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2024-03-07",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LOS ARTÍCULOS 8, 54 Y 91 DE LA LEY N.°30220, LEY UNIVERSITARIA, A FIN DE FORTALECER LA AUTONOMÍA DE LAS UNIVERSIDADES PÚBLICAS LICENCIADAS"
+    }
+  ]
+}

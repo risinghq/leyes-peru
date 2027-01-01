@@ -1,0 +1,35 @@
+{
+  "bill": "05289/2020-MP",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05289",
+  "steps": [
+    {
+      "date": "2021-05-07",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 100 votos a favor, 1 en contra y 1 abstención.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0528920210507.pdf#page=2",
+      "tally": {
+        "in_favor": 100,
+        "against": 1,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2021-05-07",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 98 votos a favor, 1 en contra y 0 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0528920210507.pdf#page=2",
+      "tally": {
+        "in_favor": 98,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2021-06-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31212. El expediente identifica 05289/2020-CR, ‘Ley que propone modificar el artículo 196 del Código Procesal Penal, derogar el artículo 179 del Código de Procedimientos Penales, así como los artículos 239 y 240 del Código Procesal Penal de 1991’. No enumera otros proyectos bajo ese expediente. La ficha técnica atribuye la iniciativa al Ministerio Público.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Ficha_Tecnica_Espanol/31212-FTE.pdf#page=1"
+    }
+  ]
+}

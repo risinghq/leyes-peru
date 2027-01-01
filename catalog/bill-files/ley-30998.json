@@ -1,0 +1,39 @@
+{
+  "bill": "02214/2017-CR",
+  "joined_bills": [
+    "02971/2017-CR",
+    "03877/2018-CR",
+    "04187/2018-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/02214",
+  "steps": [
+    {
+      "date": "2019-07-23",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 70 votos a favor, 18 en contra y 16 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0221420190723.pdf#page=2",
+      "tally": {
+        "in_favor": 70,
+        "against": 18,
+        "abstain": 16
+      }
+    },
+    {
+      "date": "2019-07-23",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 60 votos a favor, 40 en contra y 5 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0221420190723.pdf#page=2",
+      "tally": {
+        "in_favor": 60,
+        "against": 40,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2019-08-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30998",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30998-LEY.pdf"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Ley Orgánica del Banco Central de Reserva del Perú",
+  "state": "verified",
+  "start": "1993-01-01",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-ley-26123",
+      "elperuano-ley-26711",
+      "elperuano-ley-31143"
+    ]
+  },
+  "own_starts": [
+    {
+      "start": "1995-07-28",
+      "units": [
+        "12"
+      ],
+      "clause": "El artículo 12, inciso i) entrará en vigencia a partir del 28 de julio de 1995.",
+      "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H757418",
+      "paragraph": "i. Los"
+    }
+  ],
+  "articles": 97,
+  "captures": [
+    {
+      "id": "H757418",
+      "first_line": "TITULO I",
+      "occurrence": 1,
+      "end_line": "Dado en la Casa de Gobierno, en Lima, a los veinticuatro"
+    }
+  ]
+}

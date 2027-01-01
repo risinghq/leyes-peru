@@ -1,0 +1,24 @@
+{
+  "bill": "00643/2000-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/2C4E478B6E67A75B05256D810053DB7E",
+  "steps": [
+    {
+      "date": "2001-05-24",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó por 72 votos a favor, ninguno en contra y 2 abstenciones el texto sustitutorio del Proyecto 643/2000-CR, que modifica el inciso 2 del artículo 135 del Código Penal. El acta nombra el proyecto votado y registra la lista nominal de votos a favor y abstenciones.",
+      "source": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/2C4E478B6E67A75B05256D810053DB7E",
+      "tally": {
+        "in_favor": 72,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2001-06-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27480, que modifica el inciso 2 del artículo 135 del Código Penal.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27480.pdf#page=1"
+    }
+  ]
+}

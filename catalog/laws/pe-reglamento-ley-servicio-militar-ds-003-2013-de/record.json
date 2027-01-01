@@ -1,0 +1,31 @@
+{
+  "title": "Reglamento de la Ley del Servicio Militar",
+  "state": "verified",
+  "inventory_row": "90018",
+  "start": "2013-06-04",
+  "articles": 143,
+  "without_final_stop": [
+    "H1079953:1120",
+    "H1079953:1410"
+  ],
+  "captures": [
+    {
+      "id": "H1079953",
+      "first_line": "TÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-ley-servicio-militar-ds-003-2013-de",
+    "date": "2026-01-02",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^REGLAMENTO DE LA LEY Nº 29248 -\\nLEY DEL SERVICIO MILITAR$"
+    ]
+  },
+  "is_edition": true,
+  "printed_tables": [
+    "H1079953:1027",
+    "H1079953:1317"
+  ]
+}

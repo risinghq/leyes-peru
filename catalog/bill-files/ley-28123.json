@@ -1,0 +1,27 @@
+{
+  "bill": "08066/2003-CR",
+  "joined_bills": [
+    "08083/2003-CR",
+    "08202/2003-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/08066",
+  "steps": [
+    {
+      "date": "2003-11-20",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el texto por 73 votos a favor, ninguno en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/70338c08264692c2052574d4004e5ac8/$FILE/AV08066201103.pdf#page=2",
+      "tally": {
+        "in_favor": 73,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2003-12-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28123",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/729633a0f3c33a7d052574ad0059ade1/$FILE/L%2028123.pdf"
+    }
+  ]
+}

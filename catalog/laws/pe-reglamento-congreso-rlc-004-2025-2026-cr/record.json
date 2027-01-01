@@ -1,0 +1,32 @@
+{
+  "title": "Reglamento del Congreso de la República",
+  "state": "verified",
+  "inventory_row": "120045",
+  "start": "2026-07-27",
+  "articles": 153,
+  "own_starts": [
+    {
+      "start": "2025-11-14",
+      "units": [
+        "complementarias-transitorias-primera"
+      ],
+      "clause": "la cual rige a partir del día siguiente de su publicación",
+      "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1422060"
+    }
+  ],
+  "captures": [
+    {
+      "id": "H1422060",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "Publíquese, comuníquese y cúmplase."
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-congreso-rlc-004-2025-2026-cr",
+    "date": "2026-07-27",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "act": "decreto-legislativo-1530",
+    "start": "2022-03-04",
+    "indefinite": true,
+    "clause": "excepto el artículo 2 respecto al numeral vi) del inciso a.2) del literal a) del artículo 150 (…), que entra en vigor a partir de la publicación del decreto supremo al que se alude en el artículo 132",
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/2044433-3",
+    "note": "El archivo no conoce la publicación de ese decreto supremo.",
+    "parts": {
+      "150": "Numeral vi) del inciso a.2)"
+    },
+    "units": [
+      "150"
+    ]
+  },
+  {
+    "act": "decreto-legislativo-1433",
+    "start": "2019-12-31",
+    "indefinite": true,
+    "clause": "La modificación del literal a) del artículo 132, el inciso a) del artículo 140 y el numeral vi) del literal a.2) del inciso a) del artículo 150 de la Ley, contenida en el artículo 3 del presente dispositivo legal, entra en vigor a partir de la publicación del Decreto Supremo al que se alude en el citado artículo 132",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/BWNfHomd4U2AO3pcXGuHhq/*/NL20180927.pdf",
+    "note": "El archivo no conoce la publicación de ese decreto supremo.",
+    "parts": {
+      "132": "Literal a)",
+      "150": "Numeral vi) del inciso a.2)"
+    },
+    "units": [
+      "132",
+      "150"
+    ]
+  }
+]

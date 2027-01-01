@@ -1,0 +1,37 @@
+{
+  "bill": "02798/1996-CR",
+  "joined_bills": [
+    "04561/1998-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/02798",
+  "steps": [
+    {
+      "date": "1999-03-25",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 73 votos a favor, 3 en contra y 11 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/683c7489e2f9900d05257de40077701f/$FILE/AV02798250399.pdf#page=2",
+      "tally": {
+        "in_favor": 73,
+        "against": 3,
+        "abstain": 11
+      }
+    },
+    {
+      "date": "1999-04-22",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 63 votos a favor, 20 en contra y 1 abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/4186e3bcb596363905257de40078b4f5/$FILE/AV02798220499.pdf#page=2",
+      "tally": {
+        "in_favor": 63,
+        "against": 20,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "1999-05-06",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27102",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/ec00bb6c8dcbee2f05257de400792067/$FILE/L27102.pdf"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "bill": "01325/2011-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01325",
+  "steps": [
+    {
+      "date": "2013-04-04",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación, salvo el último párrafo del artículo 24, el artículo 25, el inciso h del artículo 30 y dos disposiciones complementarias, por 73 votos a favor, ninguno en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/aafcdb4533fd684e05257b4a0070f1a6/$FILE/AV0132504042013.pdf#page=2",
+      "tally": {
+        "in_favor": 73,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2013-04-04",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el último párrafo del artículo 24, el artículo 25 y el inciso h del artículo 30 por 51 votos a favor, 21 en contra y 3 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/c5302c10fdde225a05257b4a00723c67/$FILE/AV0132504042013.pdf#page=2",
+      "tally": {
+        "in_favor": 51,
+        "against": 21,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2013-04-04",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó la primera disposición complementaria final por 57 votos a favor, ninguno en contra y 17 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/ddf969c4d040766b05257b4a00729fc3/$FILE/AV0132504042013.pdf#page=2",
+      "tally": {
+        "in_favor": 57,
+        "against": 0,
+        "abstain": 17
+      }
+    },
+    {
+      "date": "2013-04-04",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó la disposición complementaria transitoria única, con un plazo de tres años, por 45 votos a favor, 7 en contra y 23 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/2c6e9c393d9e586f05257b4a0073644c/$FILE/AV0132504042013.pdf#page=2",
+      "tally": {
+        "in_favor": 45,
+        "against": 7,
+        "abstain": 23
+      }
+    },
+    {
+      "date": "2013-06-06",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó un nuevo texto sustitutorio en primera votación por 52 votos a favor, 2 en contra y 26 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/208434c3d59a3cdf05257b8e006f52f4/$FILE/AV0132506062013.pdf#page=2",
+      "tally": {
+        "in_favor": 52,
+        "against": 2,
+        "abstain": 26
+      }
+    },
+    {
+      "date": "2013-06-20",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto en segunda votación por 60 votos a favor, 4 en contra y 18 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/be323681176d7d8e05257ba20072152f/$FILE/ESV0132520062013.pdf#page=2",
+      "tally": {
+        "in_favor": 60,
+        "against": 4,
+        "abstain": 18
+      }
+    },
+    {
+      "date": "2013-07-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30065",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/fe14e44cc56360da05257ba900523a69/$FILE/30065.pdf"
+    }
+  ]
+}

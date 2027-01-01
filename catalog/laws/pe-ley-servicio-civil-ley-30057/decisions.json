@@ -1,0 +1,63 @@
+[
+  {
+    "unit": "40",
+    "annotation": "Tercer párrafo declarado inconstitucional por el Literal e) del Resolutivo 1 del Pleno Jurisdiccional del Tribunal Constitucional Expedientes 0025-2013-PI-TC; 0003-2014-PI-TC; 0008-2014-PI-TC; 0017-2014-PI-TC, decretado con vacatio sententiae ,publicado el 04 mayo 2016, quedando redactado el presente artículo conforme al siguiente texto:",
+    "action": "replace",
+    "paragraphs": [
+      "Los derechos colectivos de los servidores",
+      "Se aplica supletoriamente",
+      "Ninguna negociación colectiva puede alterar"
+    ],
+    "reason": "El fallo suprime el tercer párrafo y transcribe los dos que subsisten.",
+    "source": "https://www.tc.gob.pe/jurisprudencia/2016/00025-2013-AI%2000003-2014-AI%2000008-2014-AI%2000017-2014-AI.pdf"
+  },
+  {
+    "unit": "44",
+    "annotation": "Extremo 44.b) declarado inconstitucional por el Literal d) del Resolutivo 1 del Pleno Jurisdiccional del Tribunal Constitucional Expedientes 0025-2013-PI-TC; 0003-2014-PI-TC; 0008-2014-PI-TC; 0017-2014-PI-TC, decretado con vacatio sententiae, publicado el 04 mayo 2016.",
+    "action": "close",
+    "paragraph": "b) La contrapropuesta o propuestas",
+    "reason": "El fallo declara inconstitucional todo el literal b).",
+    "source": "https://www.tc.gob.pe/jurisprudencia/2016/00025-2013-AI%2000003-2014-AI%2000008-2014-AI%2000017-2014-AI.pdf"
+  },
+  {
+    "unit": "85",
+    "annotation": "Extremo (la prevaricación) declarado inconstitucional por el Literal j) del Resolutivo 1 del Pleno Jurisdiccional del Tribunal Constitucional Expedientes 0025-2013-PI-TC; 0003-2014-PI-TC; 0008-2014-PI-TC; 0017-2014-PI-TC, publicado el 04 mayo 2016, quedando redactado de la siguiente manera:",
+    "action": "replace",
+    "paragraphs": [
+      "h) El abuso de autoridad"
+    ],
+    "reason": "El fallo transcribe el literal h) sin la expresión «la prevaricación».",
+    "source": "https://www.tc.gob.pe/jurisprudencia/2016/00025-2013-AI%2000003-2014-AI%2000008-2014-AI%2000017-2014-AI.pdf"
+  },
+  {
+    "unit": "31",
+    "annotation": "Extremo (ni es materia de negociación) declarado inconstitucional por el Literal b) del Resolutivo 1 del Pleno Jurisdiccional del Tribunal Constitucional Expedientes 0025-2013-PI-TC; 0003-2014-PI-TC; 0008-2014-PI-TC; 0017-2014-PI-TC, decretado con vacatio sententiae, publicado el 04 mayo 2016, quedando redactado el presente numeral conforme al siguiente texto:",
+    "action": "replace",
+    "paragraphs": [
+      "31.2 La compensación económica"
+    ],
+    "reason": "El fallo transcribe el numeral 31.2 sin la frase «ni es materia de negociación».",
+    "source": "https://www.tc.gob.pe/jurisprudencia/2016/00025-2013-AI%2000003-2014-AI%2000008-2014-AI%2000017-2014-AI.pdf"
+  },
+  {
+    "unit": "42",
+    "annotation": "Extremo (compensaciones no económicas, incluyendo el cambio de) declarado inconstitucional por el Literal c) del Resolutivo 1 del Pleno Jurisdiccional del Tribunal Constitucional Expedientes 0025-2013-PI-TC; 0003-2014-PI-TC; 0008-2014-PI-TC; 0017-2014-PI-TC, decretado con vacatio sententiae publicado el 04 mayo 2016, quedando redactado de la siguiente manera:",
+    "action": "replace",
+    "paragraphs": [
+      "Los servidores civiles tienen derecho a solicitar"
+    ],
+    "reason": "El fallo transcribe el artículo sin la mención de las compensaciones no económicas.",
+    "source": "https://www.tc.gob.pe/jurisprudencia/2016/00025-2013-AI%2000003-2014-AI%2000008-2014-AI%2000017-2014-AI.pdf"
+  },
+  {
+    "unit": "complementarias-transitorias-cuarta",
+    "annotation": "De conformidad con el Expediente N° 00018-2013-PI-TC , publicado el 29 mayo 2014, se declara fundada en parte la demanda y, en consecuencia INCONSTITUCIONAL la expresión “o judicial” del segundo párrafo de la presente Disposición.",
+    "action": "strike",
+    "paragraph": "Los servidores bajo los regímenes de los Decretos Legislativos 276, 728 y 1057 que ganen",
+    "phrases": [
+      "o judicial"
+    ],
+    "reason": "El fallo declara inconstitucional solo esa expresión.",
+    "source": "https://www.tc.gob.pe/jurisprudencia/2014/00018-2013-AI.pdf"
+  }
+]

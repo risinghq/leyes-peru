@@ -1,0 +1,44 @@
+{
+  "title": "Reglamento para la explotación de juegos de casino y máquinas tragamonedas",
+  "state": "verified",
+  "inventory_row": "120028",
+  "start": "2002-11-14",
+  "articles": 79,
+  "captures": [
+    {
+      "id": "H835452",
+      "first_line": "TÍTULO I",
+      "occurrence": 2,
+      "end_line": "ANEXO “A”",
+      "annexes": [
+        {
+          "unit": "anexo-a",
+          "first_line": "ANEXO “A”"
+        },
+        {
+          "unit": "anexo-b",
+          "first_line": "ANEXO “B”"
+        },
+        {
+          "unit": "anexo-c",
+          "first_line": "ANEXO “C”"
+        },
+        {
+          "unit": "anexo-d",
+          "first_line": "ANEXO “D”",
+          "end_line": "ANEXO “E”"
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-casinos-tragamonedas-ds-009-2002-mincetur",
+    "date": "2020-05-04",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^ANEXO .E.[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true,
+  "notice": "Quedan fuera de este archivo los anexos E, F y G, que son formularios, y el anexo H, con la tabla de infracciones y sanciones."
+}

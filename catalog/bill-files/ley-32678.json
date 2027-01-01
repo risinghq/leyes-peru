@@ -1,0 +1,63 @@
+{
+  "bill": "10674/2024-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2026-06-25",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32678 - LEY QUE MODIFICA LA LEY 26979, LEY DE PROCEDIMIENTO DE EJECUCIÓN COACTIVA, PARA FORTALECER DICHO PROCEDIMIENTO"
+    },
+    {
+      "date": "2026-06-04",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 217 - LEY QUE MODIFICA LA LEY 26979, LEY DE PROCEDIMIENTO DE EJECUCIÓN COACTIVA, PARA FORTALECER DICHO PROCEDIMIENTO"
+    },
+    {
+      "date": "2026-05-21",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 77 votos a favor, 7 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk4ODA3/pdf",
+      "tally": {
+        "in_favor": 77,
+        "against": 7,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2026-05-21",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 81 votos a favor, 4 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk4ODAw/pdf",
+      "tally": {
+        "in_favor": 81,
+        "against": 4,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2026-05-21",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO - LEY QUE MODIFICA LA LEY 26979, LEY DE PROCEDIMIENTO DE EJECUCIÓN COACTIVA, PARA FORTALECER DICHO PROCEDIMIENTO"
+    },
+    {
+      "date": "2026-05-21",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 21 DE MAYO DE 2026, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE ECONOMÍA Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-12-12",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 26979, LEY DE PROCEDIMIENTO DE EJECUCIÓN COACTIVA, PARA FORTALECER DICHO PROCEDIMIENTO"
+    },
+    {
+      "date": "2025-04-03",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos · Economía, Banca, Finanzas e Inteligencia Financiera"
+    },
+    {
+      "date": "2025-04-01",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE INCORPORAN LOS ARTÍCULOS 33-C, 33-D Y 33-E A LA LEY N° 26979, LEY DE PROCEDIMIENTO DE EJECUCIÓN COACTIVA"
+    }
+  ]
+}

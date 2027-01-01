@@ -1,0 +1,29 @@
+{
+  "title": "Texto Único Ordenado de la Ley N.° 28194, Ley para la Lucha contra la Evasión y para la Formalización de la Economía",
+  "state": "verified",
+  "inventory_row": "90020",
+  "start": "2007-09-24",
+  "articles": 23,
+  "captures": [
+    {
+      "id": "H950605",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "APÉNDICE"
+    }
+  ],
+  "printed_tables": [
+    "H950605:735"
+  ],
+  "comparison": {
+    "compilation": "pe-tuo-ley-lucha-evasion-ds-150-2007-ef",
+    "date": "2022-03-20",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+      "^APÉNDICE$[\\s\\S]*\\Z"
+    ]
+  },
+  "footnotes": true,
+  "is_edition": true,
+  "notice": "Falta el Apéndice, con las operaciones exoneradas del Impuesto a las Transacciones Financieras."
+}

@@ -5,10 +5,10 @@ from dataclasses import dataclass, field, replace
 from laws.acts import Act
 
 # States of an annotation that the reader could not simply apply.
-TO_REVIEW = "por revisar"
-UNDATED = "sin fecha"
-AWAITING_REGULATION = "por reglamentar"
-NO_EFFECT = "sin efecto"
+TO_REVIEW = "to-review"
+UNDATED = "undated"
+AWAITING_REGULATION = "awaiting-regulation"
+NO_EFFECT = "no-effect"
 
 
 @dataclass
@@ -90,17 +90,17 @@ class Law:
 
 
 def defer(unit, key, clause):
-    found = [p for p in unit.paragraphs if p.act == key and p.text.startswith(clause["parrafo"])]
-    if len(found) != 1 or found[0].end and found[0].end <= clause["desde"]:
+    found = [p for p in unit.paragraphs if p.act == key and p.text.startswith(clause["paragraph"])]
+    if len(found) != 1 or found[0].end and found[0].end <= clause["start"]:
         raise ValueError(f"the clause of {key} does not point to a single paragraph in force: {unit.id}")
-    found[0].start = clause["desde"]
+    found[0].start = clause["start"]
 
 
 def date_repeal(unit, key, clause):
-    found = [p for p in unit.paragraphs if p.end_act == key and p.text.startswith(clause["derogado"])]
-    if len(found) != 1 or found[0].start >= clause["desde"]:
+    found = [p for p in unit.paragraphs if p.end_act == key and p.text.startswith(clause["repealed"])]
+    if len(found) != 1 or found[0].start >= clause["start"]:
         raise ValueError(f"the clause of {key} does not point to a single repealed paragraph: {unit.id}")
-    found[0].end = clause["desde"]
+    found[0].end = clause["start"]
 
 
 def strike_phrases(unit, before, phrases, ruling, notice=""):
@@ -139,7 +139,7 @@ def never_in_force(unit):
         return []
     text = "\n\n".join(p.text for p in paragraphs if not p.is_title)
     title = next((p.text for p in paragraphs if p.is_title), unit.title)
-    return [{"desde": paragraphs[0].start, "actos": [paragraphs[0].act], "sumilla": title, "texto": text}]
+    return [{"start": paragraphs[0].start, "acts": [paragraphs[0].act], "heading": title, "text": text}]
 
 
 def versions(unit):
@@ -150,7 +150,7 @@ def versions(unit):
         acts = sorted({p.act for p in unit.paragraphs if p.start == day} | {p.end_act for p in unit.paragraphs if p.end == day})
         text = "\n\n".join(p.text for p in current if not p.is_title)
         title = next((p.text for p in current if p.is_title), unit.title)
-        if result and (result[-1]["texto"], result[-1]["sumilla"]) == (text, title):
+        if result and (result[-1]["text"], result[-1]["heading"]) == (text, title):
             continue
-        result.append({"desde": day, "actos": acts, "sumilla": title, "texto": text})
+        result.append({"start": day, "acts": acts, "heading": title, "text": text})
     return result

@@ -1,0 +1,38 @@
+{
+  "bill": "01781/2001-CR",
+  "joined_bills": [
+    "02864/2001-CR",
+    "04121/2002-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/01781",
+  "steps": [
+    {
+      "date": "2002-05-23",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 74 votos a favor, uno en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/97070efdc262028205257528005918d4/$FILE/AV01781230502.pdf#page=2",
+      "tally": {
+        "in_favor": 74,
+        "against": 1,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2002-10-23",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el texto por 79 votos a favor, uno en contra y 6 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/2159134aa0ac1a3005257528005692fb/$FILE/AV01781231002.pdf#page=2",
+      "tally": {
+        "in_favor": 79,
+        "against": 1,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2002-11-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27866",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/406a520bee1708f7052574ac005e75cc/$FILE/l%2027866.pdf"
+    }
+  ]
+}

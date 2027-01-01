@@ -43,12 +43,12 @@ def main():
     captures.mkdir(parents=True, exist_ok=True)
 
     catalog = index.catalog()
-    by_subject = {key: capture(key, captures / f"{key}.json") for key in catalog["materias"]}
+    by_subject = {key: capture(key, captures / f"{key}.json") for key in catalog["subjects"]}
     rows = list(index.gather(by_subject))
 
-    write(ROOT / catalog["archivo"], rows)
-    updated = catalog | {"captura": date.today().isoformat(), "registros": len(rows)}
-    (ROOT / "catalogo/indice-spij.json").write_text(to_json(updated), encoding="utf-8")
+    write(ROOT / catalog["file"], rows)
+    updated = catalog | {"capture": date.today().isoformat(), "record_count": len(rows)}
+    (ROOT / "catalog/spij-index.json").write_text(to_json(updated), encoding="utf-8")
     print(f"Subjects: {len(by_subject)}. Laws: {len(rows)}.", file=sys.stderr)
 
 

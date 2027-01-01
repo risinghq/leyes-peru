@@ -1,0 +1,24 @@
+{
+  "title": "Normas Técnicas del Seguro Complementario de Trabajo de Riesgo",
+  "state": "verified",
+  "inventory_row": "120049",
+  "start": "1998-04-15",
+  "articles": 42,
+  "captures": [
+    {
+      "id": "H778926",
+      "first_line": "CAPITULO I",
+      "occurrence": 1
+    }
+  ],
+  "printed_tables": [
+    "H778926:1138"
+  ],
+  "comparison": {
+    "compilation": "pe-normas-tecnicas-sctr-ds-003-98-sa",
+    "date": "2023-08-12",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAPITULO I$)"
+    ]
+  }
+}

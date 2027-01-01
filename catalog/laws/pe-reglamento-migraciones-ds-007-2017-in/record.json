@@ -1,0 +1,28 @@
+{
+  "title": "Reglamento del Decreto Legislativo de Migraciones",
+  "state": "verified",
+  "inventory_row": "73",
+  "start": "2017-03-30",
+  "articles": 230,
+  "labels": [
+    "H1177282:7393"
+  ],
+  "captures": [
+    {
+      "id": "H1177282",
+      "first_line": "TÍTULO I",
+      "occurrence": 1
+    }
+  ],
+  "printed_tables": [
+    "H1177282:2133"
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-migraciones-ds-007-2017-in",
+    "date": "2025-10-01",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "is_edition": true
+}

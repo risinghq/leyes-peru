@@ -1,0 +1,28 @@
+{
+  "date": "2021-05-31",
+  "body": "Pleno del Congreso",
+  "session": "TLO-2020-26",
+  "stage": "first-vote",
+  "text": "Ley de reforma constitucional que fortalece la lucha anticorrupción en el marco del levantamiento del secreto bancario y la reserva tributaria",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2021/sesi%C3%B3n_26_-_tlo_2020_(31-5-2021).pdf#page=107",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 111,
+      "against": 1,
+      "abstain": 2,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2021/sesi%C3%B3n_26_-_tlo_2020_(31-5-2021).pdf#page=107"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0564320210531.pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 111,
+      "against": 1,
+      "abstain": 2
+    }
+  }
+}

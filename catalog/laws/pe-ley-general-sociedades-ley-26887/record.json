@@ -1,0 +1,24 @@
+{
+  "title": "Ley General de Sociedades",
+  "state": "verified",
+  "inventory_row": "15",
+  "start": "1998-01-01",
+  "articles": 448,
+  "captures": [
+    {
+      "id": "H777285",
+      "first_line": "LIBRO PRIMERO",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-general-sociedades-ley-26887",
+    "date": "2021-05-15",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^LIBRO PRIMERO$)",
+      "^Comun[íi][qc][\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

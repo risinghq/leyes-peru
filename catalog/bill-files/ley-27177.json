@@ -1,0 +1,27 @@
+{
+  "bill": "04983/1998-PE",
+  "joined_bills": [
+    "05117/1999-CR",
+    "05152/1999-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/04983",
+  "steps": [
+    {
+      "date": "1999-09-16",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 86 votos a favor, 2 en contra y 6 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/cc7ccbacb826e0dc05257e8800502562/$FILE/AV04983990916.PDF#page=2",
+      "tally": {
+        "in_favor": 86,
+        "against": 2,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "1999-09-25",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27177",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/bd9876b3d5f5de4d05257e88005374f4/$FILE/27177-LEY.PDF"
+    }
+  ]
+}

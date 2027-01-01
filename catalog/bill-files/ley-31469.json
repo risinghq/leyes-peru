@@ -1,0 +1,112 @@
+{
+  "bill": "00327/2021-CR",
+  "joined_bills": [
+    "00905/2021-CR",
+    "01335/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-05-11",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31469 - LEY QUE MODIFICA LA LEY 26790, LEY DE MODERNIZACIÓN DE LA SEGURIDAD SOCIAL EN SALUD, PARA ESTABLECER LA COBERTURA INMEDIATA A LA MUJER GESTANTE AFILIADA AL SISTEMA DE SEGURIDAD SOCIAL DE ESSALUD"
+    },
+    {
+      "date": "2022-05-10",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31469"
+    },
+    {
+      "date": "2022-05-10",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 26790, LEY DE MODERNIZACIÓN DE LA SEGURIDAD SOCIAL EN SALUD, PARA ESTABLECER LA COBERTURA INMEDIATA A LA MUJER GESTANTE AFILIADA AL SISTEMA DE SEGURIDAD SOCIAL DE ESSALUD (INSISTENCIA)"
+    },
+    {
+      "date": "2022-05-05",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 107 votos a favor, 0 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTQxMDk=/pdf",
+      "tally": {
+        "in_favor": 107,
+        "against": 0,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2022-05-05",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE TRABAJO Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-05-05",
+      "state": "CON DICTAMEN",
+      "detail": "Trabajo y Seguridad Social · POR UNANIMIDAD - INSISTENCIA - INSISTENCIA EN LA AUTÓGRAFA DE LEY OBSERVADA POR EL SEÑOR PRESIDENTE DE LA REPÚBLICA (EN RELATORÍA 05/05/22)"
+    },
+    {
+      "date": "2022-04-06",
+      "state": "EN COMISIÓN",
+      "detail": "Trabajo y Seguridad Social"
+    },
+    {
+      "date": "2022-04-06",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA DE LEY OBSERVADA POR EL SEÑOR PRESIDENTE DE LA REPÚBLICA"
+    },
+    {
+      "date": "2022-03-16",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 99 - LEY QUE MODIFICA LA LEY 26790, LEY DE MODERNIZACIÓN DE LA SEGURIDAD SOCIAL EN SALUD, PARA ESTABLECER LA COBERTURA INMEDIATA A LA MUJER GESTANTE AFILIADA AL SISTEMA DE SEGURIDAD SOCIAL DE ESSALUD"
+    },
+    {
+      "date": "2022-03-08",
+      "state": "ORDEN DEL DÍA",
+      "detail": "SE ACUMULÓ EL PROYECTO 1335 AL DICTAMEN DE LA COMISIÓN DE TRABAJO DE LOS PROYECTOS 327 Y 905"
+    },
+    {
+      "date": "2022-03-08",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE 2DA. VOTACIÓN · 110 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU4NTc=/pdf",
+      "tally": {
+        "in_favor": 110,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-03-08",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN · 111 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU4NzA=/pdf",
+      "tally": {
+        "in_favor": 111,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-03-08",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA CDOMISIÓN DE TRABAJO - LEY QUE MODIFICA LA LEY 26790, LEY DE MODERNIZACIÓN DE LA SEGURIDAD SOCIAL EN SALUD, PARA ESTABLECER LA COBERTURA INMEDIATA A LA MUJER GESTANTE AFILIADA AL SISTEMA DE SEGURIDAD SOCIAL DE ESSALUD"
+    },
+    {
+      "date": "2022-03-07",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DE 7 DE MARZO DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-02-16",
+      "state": "CON DICTAMEN",
+      "detail": "Trabajo y Seguridad Social · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE ESTABLECE LA COBERTURA INMEDIATA A LA MUJER GESTANTE AFILIADA AL SISTEMA DE SEGURIDAD SOCIAL DE ESSALUD (EN RELATORÍA 16/02/22)"
+    },
+    {
+      "date": "2021-10-21",
+      "state": "EN COMISIÓN",
+      "detail": "Trabajo y Seguridad Social"
+    },
+    {
+      "date": "2021-09-30",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE ESTABLECE LA COBERTURA INMEDIATA A LA MUJER GESTANTE AFILIADA AL SISTEMA DE SEGURIDAD SOCIAL DE ESSALUD"
+    }
+  ]
+}

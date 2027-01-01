@@ -1,0 +1,29 @@
+{
+  "title": "Régimen de percepciones del impuesto general a las ventas",
+  "state": "verified",
+  "start": "2008-01-01",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-29173",
+      "elperuano-decreto-legislativo-1053",
+      "elperuano-decreto-legislativo-1116",
+      "elperuano-decreto-legislativo-1119",
+      "elperuano-decreto-legislativo-1714",
+      "elperuano-ley-29774",
+      "elperuano-ley-30230"
+    ]
+  },
+  "articles": 21,
+  "captures": [
+    {
+      "id": "H956269",
+      "first_line": "Artículo 1.- Definiciones",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su"
+    }
+  ],
+  "notice": "Los Apéndices 1 y 2, que listan las partidas arancelarias, no están archivados: la captura del SPIJ rompe sus tablas.",
+  "printed_tables": [
+    "H956269:798"
+  ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "act": "ley-26623",
+    "start": "1996-06-20",
+    "end": "1999-01-01",
+    "clause": "por el plazo de vigencia de la reorganización del Poder Judicial, quedan en suspenso la competencia y atribuciones del Organo Rector, previsto en los Artículos 4º inciso a), 5º y 6º de la Ley Nº 26335",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26623.pdf",
+    "ending": {
+      "act": "ley-26623",
+      "clause": "hasta el 31-12-98",
+      "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H763896"
+    },
+    "units": [
+      "4",
+      "5",
+      "6"
+    ],
+    "parts": {
+      "4": "Inciso a), Consejo Directivo"
+    }
+  },
+  {
+    "act": "ley-27009",
+    "start": "1998-12-06",
+    "end": "2000-11-07",
+    "clause": "Quedan suspendidos los Artículos 4º inciso a), 5º y 6º de la Ley Nº 26335, Ley Orgánica de la Academia de la Magistratura, durante la vigencia de la Comisión Ejecutiva del Poder Judicial",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27009.pdf",
+    "ending": {
+      "act": "ley-27367",
+      "clause": "Deróganse las disposiciones transitorias, complementarias y finales de la Ley Nº 26623, Ley Nº 27009",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27367.pdf"
+    },
+    "units": [
+      "4",
+      "5",
+      "6"
+    ],
+    "parts": {
+      "4": "Inciso a), Consejo Directivo"
+    }
+  }
+]

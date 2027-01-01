@@ -1,0 +1,52 @@
+{
+  "date": "2025-03-06",
+  "body": "Pleno del Congreso",
+  "session": "SLO-2024-1",
+  "stage": "second-vote",
+  "text": "Restitución de la firma en el texto constitucional, Proyecto de Ley 9385",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2024/slo-2024-1.pdf#page=44",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 54,
+      "against": 23,
+      "abstain": 18,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2024/slo-2024-1.pdf#page=44"
+    },
+    {
+      "scope": "Totales impresos en el reporte digital",
+      "in_favor": 54,
+      "against": 23,
+      "abstain": 18,
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEzMDQ1/pdf#page=2"
+    }
+  ],
+  "roll_call": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEzMDQ1/pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 54,
+      "against": 23,
+      "abstain": 18
+    }
+  },
+  "statements": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEzMDQ1/pdf#page=2",
+    "locator": "Al pie del reporte digital",
+    "in_favor": [
+      "Juárez Gallegos",
+      "Camones Soriano",
+      "Echaíz de Núñez Izaga"
+    ],
+    "against": [
+      "Héctor Acuña Peralta",
+      "Sánchez Palomino"
+    ],
+    "abstain": [
+      "Mita Alanoca"
+    ],
+    "note": "Nombres según el pie del reporte digital. El Diario los abrevia y llama Acuña a Héctor Acuña Peralta, que no es María Grimaneza Acuña Peralta, y Sánchez a Sánchez Palomino."
+  }
+}

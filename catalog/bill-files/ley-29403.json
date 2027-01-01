@@ -1,0 +1,42 @@
+{
+  "bill": "00506/2006-CR",
+  "joined_bills": [
+    "00579/2006-PE",
+    "00611/2006-PE",
+    "00874/2006-CR",
+    "01302/2006-CR",
+    "02575/2007-CR",
+    "02694/2008-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00506",
+  "steps": [
+    {
+      "date": "2009-05-21",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 98 votos a favor, uno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/740b1b8c66e8f5e1052575cb00576fb5/$FILE/AV00506210509.pdf#page=2",
+      "tally": {
+        "in_favor": 98,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2009-09-03",
+      "state": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en segunda votación por 100 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/571386f4fe819f660525762c005d1c3b/$FILE/AVSV00506030909.pdf#page=2",
+      "tally": {
+        "in_favor": 100,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2009-09-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29403",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29403-LEY.pdf"
+    }
+  ]
+}

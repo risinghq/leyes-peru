@@ -1,0 +1,35 @@
+{
+  "bill": "00599/2006-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00599",
+  "steps": [
+    {
+      "date": "2006-12-05",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 75 votos a favor, 2 en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/09ed33e9dbe3eb8905257242006a0f42/$FILE/AV00599051206.pdf#page=2",
+      "tally": {
+        "in_favor": 75,
+        "against": 2,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2006-12-05",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 70 votos a favor, 6 en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/d24568667a25108005257242006ab684/$FILE/AVDSV00599051206.pdf#page=2",
+      "tally": {
+        "in_favor": 70,
+        "against": 6,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2006-12-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28923",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/e57bc72479d9f05f05257329005b75df/$FILE/28923.pdf"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "bill": "02574/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-04-04",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31721 - LEY QUE INCORPORA LOS ARTÍCULOS 20-A, 20-B Y LA CUARTA DISPOSICIÓN COMPLEMENTARIA EN LA LEY 26662, LEY DE COMPETENCIA NOTARIAL EN ASUNTOS NO CONTENCIOSOS, E INCORPORA EL ARTÍCULO 56-A EN LA LEY 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, PARA INCLUIR LA RECTIFICACIÓN DE DATOS CON FINES SUCESORIOS"
+    },
+    {
+      "date": "2023-04-03",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31721"
+    },
+    {
+      "date": "2023-03-14",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 170 - LEY QUE INCORPORA LOS ARTÍCULOS 20-A, 20-B Y LA CUARTA DISPOSICIÓN COMPLEMENTARIA EN LA LEY 26662, LEY DE COMPETENCIA NOTARIAL EN ASUNTOS NO CONTENCIOSOS, E INCORPORA EL ARTÍCULO 56-A EN LA LEY 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, PARA INCLUIR LA RECTIFICACIÓN DE DATOS CON FINES SUCESORIOS"
+    },
+    {
+      "date": "2023-03-03",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 91 votos a favor, 0 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/ODMwOTE=/pdf",
+      "tally": {
+        "in_favor": 91,
+        "against": 0,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2023-03-03",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 93 votos a favor, 0 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/ODMwOTA=/pdf",
+      "tally": {
+        "in_favor": 93,
+        "against": 0,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2023-03-03",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN"
+    },
+    {
+      "date": "2023-01-12",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 12 DE ENERO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-11-22",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE INCORPORA LOS ARTÍCULOS 20-A, 20-B Y LA CUARTA DISPOSICIÓN COMPLEMENTARIA FINAL A LA LEY N° 26662, LEY DE COMPETENCIA NOTARIAL EN ASUNTOS NO CONTENCIOSOS E INCORPORA EL ARTÍCULO 56-A A LA LEY 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, PARA INCLUIR LA RECTIFICACIÓN DE DATOS CON FINES SUCESORIOS"
+    },
+    {
+      "date": "2022-07-13",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento"
+    },
+    {
+      "date": "2022-07-13",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE FACULTA AL RENIEC A REGULAR MEDIANTE PROCEDIMIENTO ADMINISTRATIVO SIMPLIFICADO LA RECTIFICACIÓN DE DATOS DE PERSONAS FALLECIDAS"
+    }
+  ]
+}

@@ -38,13 +38,13 @@ def paragraphs_by_act(key):
 
 def dates(key):
     """The day on which each act was published, as the capture of the law cites it."""
-    capture = compilation.instrument(key)["capturas"][0]["id"]
+    capture = compilation.instrument(key)["captures"][0]["id"]
     cited = {
         change.act.id: change.act.publication.isoformat()
         for change in compilation.reading(key).changes
         if change.act and change.act.publication
     }
-    return cited | {own_act(key): sources.source(capture)["publicacion"]}
+    return cited | {own_act(key): sources.source(capture)["publication"]}
 
 
 def archived(act):
@@ -53,12 +53,12 @@ def archived(act):
     ruling = re.match(r"expediente-(\d+)-(\d{4}).*?(-aclaracion)?$", act)
     name = f"exp-{ruling[1]:0>5}-{ruling[2]}{ruling[3] or ''}" if ruling else act
     for publisher in (*OFFICIAL, *PRIVATE):
-        if (ROOT / "fuentes" / publisher / f"{name}.json").exists():
+        if (ROOT / "sources" / publisher / f"{name}.json").exists():
             return f"{publisher}-{name}"
     return declared_source(act)
 
 
 def declared_source(act):
     """An act that the gazette does not publish apart, such as the end of a temporary decree, is read in its declared source."""
-    address = compilation.acts().get(act, {}).get("fuente")
+    address = compilation.acts().get(act, {}).get("source")
     return next((key for key, record in sources.index().items() if record["url"] == address), None)

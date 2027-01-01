@@ -46,7 +46,7 @@ def page(url):
 
 def period_of(url):
     for key, data in bills.periods().items():
-        if url.lower().startswith(data.get("expedientes", "-").lower() + "/"):
+        if url.lower().startswith(data.get("dockets", "-").lower() + "/"):
             return key
     raise ValueError(f"docket outside the historical archive of Congress: {url}")
 
@@ -62,7 +62,7 @@ def locate(law):
 
 def follow(number, key):
     """The follow-up sheet of a bill, with its address, or None if the register does not have it."""
-    url = bill_tracking.locate(bills.period(key)["vista"], number, request)
+    url = bill_tracking.locate(bills.period(key)["historical_view"], number, request)
     if url is None:
         return None
     sheet = bill_tracking.read(digital_docket.lines(page(url), url))
@@ -74,15 +74,15 @@ def follow(number, key):
 
 def identifier(number, key, filed):
     """The official number, or one with "??" that `tools.add_bill_files` rejects until someone reads it."""
-    as_read = {bills.number(bill): bill for bill in bills.period(key).get("leidos", {})}
+    as_read = {bills.number(bill): bill for bill in bills.period(key).get("read_bills", {})}
     row = bills.by_number(key).get(number)
     if number in as_read:
         return as_read[number]
-    if row and bills.IDENTIFIER.fullmatch(row["proyecto"]):
-        return row["proyecto"]
+    if row and bills.IDENTIFIER.fullmatch(row["bill"]):
+        return row["bill"]
 
     sheet = follow(number, key) or {}
-    filing = row["presentacion"] if row else filed
+    filing = row["filed"] if row else filed
     years = bills.possible_years(filing) if filing else set()
     year = sheet.get("year") or (years.pop() if len(years) == 1 else "????")
     return f"{number:05d}/{year}-{sheet.get('suffix') or '??'}"
@@ -101,10 +101,10 @@ def approvals(bill, number, key):
     sheet = follow(number, key) or {"approvals": ()}
     return [
         {
-            "fecha": step["date"],
-            "estado": step["state"],
-            "detalle": f"La ficha de seguimiento del Proyecto {bill} imprime «{step['printed']}».",
-            "fuente": sheet["url"],
+            "date": step["date"],
+            "state": step["state"],
+            "detail": f"La ficha de seguimiento del Proyecto {bill} imprime «{step['printed']}».",
+            "source": sheet["url"],
         }
         for step in sheet["approvals"]
     ]
@@ -138,17 +138,17 @@ def draft(law, url, found, documents):
     numbers = with_grouped(numbers, documents, key)
     head = main_bill(numbers, documents)
     publication = {
-        "fecha": bill_files.amending_laws()[law],
-        "estado": bill_files.PUBLISHED,
-        "detalle": f"Ley {law.removeprefix('ley-')}",
+        "date": bill_files.amending_laws()[law],
+        "state": bill_files.PUBLISHED,
+        "detail": f"Ley {law.removeprefix('ley-')}",
     }
     if publications:
-        publication["fuente"] = publications[0]["url"]
+        publication["source"] = publications[0]["url"]
     return {
-        "proyecto": numbers[head],
-        "acumulados": sorted(bill for number, bill in numbers.items() if number != head),
-        "fuente": url,
-        "seguimientos": [*approvals(numbers[head], head, key), publication],
+        "bill": numbers[head],
+        "joined_bills": sorted(bill for number, bill in numbers.items() if number != head),
+        "source": url,
+        "steps": [*approvals(numbers[head], head, key), publication],
     }
 
 
@@ -209,7 +209,7 @@ def main():
         found, documents = digital_docket.read(digital_docket.lines(page(url), url))
         # A docket already linked keeps what was read: it only lacks steps or votes.
         linked = bill_files.catalog().get(args.law, {})
-        record = linked if "proyecto" in linked else draft(args.law, url, found, documents)
+        record = linked if "bill" in linked else draft(args.law, url, found, documents)
     except (OSError, ValueError, HTTPException) as error:
         sys.exit(f"Error: {error}")
 

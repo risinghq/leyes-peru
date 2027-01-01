@@ -1,0 +1,93 @@
+{
+  "bill": "01122/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-10-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31913 - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, CON LA FINALIDAD DE CREAR LA GERENCIA REGIONAL DE GESTIÓN DEL RIESGO DE DESASTRES"
+    },
+    {
+      "date": "2023-10-27",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31913"
+    },
+    {
+      "date": "2023-10-12",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 44 - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, CON LA FINALIDAD DE CREAR LA GERENCIA REGIONAL DE GESTIÓN DEL RIESGO DE DESASTRES"
+    },
+    {
+      "date": "2023-10-04",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO (SEGUNDA VOTACIÓN) · 87 votos a favor, 2 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQ1Njk2/pdf",
+      "tally": {
+        "in_favor": 87,
+        "against": 2,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2023-08-31",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 76 votos a favor, 9 en contra y 21 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQ1Njk0/pdf",
+      "tally": {
+        "in_favor": 76,
+        "against": 9,
+        "abstain": 21
+      }
+    },
+    {
+      "date": "2023-08-31",
+      "state": "EN DEBATE - PLENO",
+      "detail": "SE INICIÓ EL DEBATE"
+    },
+    {
+      "date": "2023-08-31",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DESCENTRALIZACIÓN"
+    },
+    {
+      "date": "2023-08-29",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 29 DE AGOSTO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-11-23",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 23 DE NOVIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-11-15",
+      "state": "ORDEN DEL DÍA",
+      "detail": ""
+    },
+    {
+      "date": "2022-06-15",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 15 DE JUNIO DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-05-23",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 23 DE MAYO DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2022-05-10",
+      "state": "CON DICTAMEN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, CON LA FINALIDAD DE CREAR LA GERENCIA REGIONAL DE GESTIÓN DEL RIESGO DE DESASTRES (EN RELATORÍA 10/05/22)"
+    },
+    {
+      "date": "2022-01-14",
+      "state": "EN COMISIÓN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · PROYECTO DE LEY QUE MODIFICA LA LEY ORGÁNICA DE GOBIERNOS REGIONALES, CREANDO LA GERENCIA DE GESTIÓN DE RIESGOS DE DESASTRES"
+    },
+    {
+      "date": "2022-01-12",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY ORGÁNICA DE GOBIERNOS REGIONALES, CREANDO LA GERENCIA DE GESTIÓN DE RIESGOS DE DESASTRES"
+    }
+  ]
+}

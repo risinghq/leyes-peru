@@ -1,0 +1,89 @@
+{
+  "bill": "03991/2022-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-05-25",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31751 - LEY QUE MODIFICA EL CÓDIGO PENAL Y EL NUEVO CÓDIGO PROCESAL PENAL PARA MODIFICAR LA SUSPENSIÓN DEL PLAZO DE PRESCRIPCIÓN"
+    },
+    {
+      "date": "2023-05-24",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31751"
+    },
+    {
+      "date": "2023-05-19",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 241 - LEY QUE MODIFICA EL CÓDIGO PENAL Y EL NUEVO CO´DIGO PROCESAL PENAL PARA MODIFICAR LA SUSPENSIÓN DEL PLAZO DE PRESCRIPCIÓN"
+    },
+    {
+      "date": "2023-05-11",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 87 votos a favor, 12 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI0MTcw/pdf",
+      "tally": {
+        "in_favor": 87,
+        "against": 12,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2023-05-11",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN DEL TEXTO SUSTITUTORIO (APROBADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTAyMTM0/pdf"
+    },
+    {
+      "date": "2023-04-13",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN, PRESENTADA POR LA CONGRESISTA LUQUE IBARRA"
+    },
+    {
+      "date": "2023-04-13",
+      "state": "PENDIENTE 2DA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+    },
+    {
+      "date": "2023-04-13",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 76 votos a favor, 19 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTUyNTE=/pdf",
+      "tally": {
+        "in_favor": 76,
+        "against": 19,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2023-03-30",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PENAL Y EL NUEVO CÓDIGO PROCESAL PENAL PARA MODIFICAR LA SUSPENSIÓN DEL PLAZO DE PRESCRIPCIÓN"
+    },
+    {
+      "date": "2023-03-30",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 30 DE MARZO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-03-28",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 24 DE MARZO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-03-13",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PENAL Y CÓDIGO PROCESAL PENAL, PARA MODIFICAR LA SUSPENSIÓN DEL PLAZO DE PRESCRIPCIÓN (EN RELATORÍA 13/03/2023)"
+    },
+    {
+      "date": "2023-01-17",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2023-01-13",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL ARTÍCULO 84° DEL TÍTULO V DEL LIBRO PRIMERO DEL DECRETO LEGISLATIVO 635"
+    }
+  ]
+}

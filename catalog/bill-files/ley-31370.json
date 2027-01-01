@@ -1,0 +1,58 @@
+{
+  "bill": "00331/2021-PJ",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2021-12-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31370 - LEY QUE MODIFICA LOS ARTÍCULOS 23 Y 33-B DE LA LEY 26979, LEY DE PROCEDIMIENTO DE EJECUCIÓN COACTIVA, RESPECTO A LA REVISIÓN JUDICIAL DEL PROCEDIMIENTO DE EJECUCIÓN COACTIVA, Y EL ARTÍCULO 24 DE LA LEY 27584, LEY QUE REGULA EL PROCESO CONTENCIOSO ADMINISTRATIVO"
+    },
+    {
+      "date": "2021-12-06",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31370"
+    },
+    {
+      "date": "2021-11-23",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 18 - LEY QUE MODIFICA LOS ARTÍCULOS 23 Y 33-B DE LA LEY 26979, LEY DE PROCEDIMIENTO DE EJECUCIÓN COACTIVA, RESPECTO A LA REVISIÓN JUDICIAL DEL PROCEDIMIENTO DE EJECUCIÓN COACTIVA, Y EL ARTÍCULO 24 DE LA LEY 27584, LEY QUE REGULA EL PROCESO CONTENCIOSO ADMINISTRATIVO"
+    },
+    {
+      "date": "2021-11-18",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 107 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjYzMw==/pdf",
+      "tally": {
+        "in_favor": 107,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2021-11-18",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 103 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjYzMg==/pdf",
+      "tally": {
+        "in_favor": 103,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2021-11-12",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LOS ARTÍCULOS 23 Y 33-B DE LA LEY 26979, LEY DE PROCEDIMIENTO DE EJECUCIÓN COACTIVA, RESPECTO A LA REVISIÓN JUDICIAL DEL PROCEDIMIENTO DE EJECUCIÓN COACTIVA, Y EL ARTÍCULO 24 DE LA LEY 27584, LEY QUE REGULA EL PROCESO CONTENCIOSO ADMINISTRATIVO (EN RELATORÍA 12/11/21)"
+    },
+    {
+      "date": "2021-10-05",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2021-09-30",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL ARTÍCULO 23 Y EL NUMERAL 2 DEL ARTÍCULO 33-B DE LA LEY 26979, LEY DE PROCEDIMIENTO DE EJECUCIÓN COACTIVA"
+    }
+  ]
+}

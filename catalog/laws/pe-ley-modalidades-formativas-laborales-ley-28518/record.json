@@ -1,0 +1,23 @@
+{
+  "title": "Ley sobre modalidades formativas laborales",
+  "state": "verified",
+  "inventory_row": "36",
+  "start": "2005-05-25",
+  "articles": 53,
+  "captures": [
+    {
+      "id": "H892854",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-modalidades-formativas-laborales-ley-28518",
+    "date": "2016-11-11",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+    ]
+  }
+}

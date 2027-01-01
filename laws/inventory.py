@@ -6,16 +6,16 @@ from datetime import date
 from laws import compilation
 from laws.corpus import ROOT, read_json, require_https
 
-FIELDS = ("id", "titulo", "norma", "materia")
-STATES = ("verificado", "en revisión", "pendiente")
+FIELDS = ("id", "title", "law", "subject")
+STATES = ("verified", "in-review", "pending")
 
 
 def catalog():
-    return read_json("catalogo/inventario.json")
+    return read_json("catalog/inventory.json")
 
 
 def rows():
-    with (ROOT / catalog()["archivo"]).open(encoding="utf-8", newline="") as stream:
+    with (ROOT / catalog()["file"]).open(encoding="utf-8", newline="") as stream:
         reader = csv.DictReader(stream)
         if tuple(reader.fieldnames or ()) != FIELDS:
             raise ValueError("invalid header of the inventory")
@@ -26,8 +26,8 @@ def covered():
     """The instruments of each row: the official gazette gathers several in a single edition."""
     by_row = {}
     for key, record in compilation.instruments().items():
-        if "inventario" in record:
-            by_row.setdefault(record["inventario"], {})[key] = record["estado"]
+        if "inventory_row" in record:
+            by_row.setdefault(record["inventory_row"], {})[key] = record["state"]
     return by_row
 
 
@@ -35,7 +35,7 @@ def states():
     ingested = covered()
     for row in rows():
         own = ingested.get(row["id"], {})
-        state = max(own.values(), key=STATES.index, default="pendiente")
+        state = max(own.values(), key=STATES.index, default="pending")
         yield row, state, ", ".join(own)
 
 
@@ -48,7 +48,7 @@ def compare(earlier_rows, new_rows):
 
     for key in sorted(recent, key=int):
         if key not in old:
-            yield key, "new", "", recent[key]["titulo"]
+            yield key, "new", "", recent[key]["title"]
         else:
             for field in FIELDS[1:]:
                 if old[key][field] != recent[key][field]:
@@ -56,13 +56,13 @@ def compare(earlier_rows, new_rows):
 
 
 def check():
-    require_https(catalog()["fuente"])
-    date.fromisoformat(catalog()["captura"])
+    require_https(catalog()["source"])
+    date.fromisoformat(catalog()["capture"])
     registered = rows()
     keys = {row["id"] for row in registered}
-    if len(keys) != len(registered) or len(registered) != catalog()["registros"]:
+    if len(keys) != len(registered) or len(registered) != catalog()["record_count"]:
         raise ValueError("the national inventory has repeated or missing rows")
-    if any(not row["id"].isdigit() or not row["titulo"] or not row["materia"] for row in registered):
+    if any(not row["id"].isdigit() or not row["title"] or not row["subject"] for row in registered):
         raise ValueError("incomplete row in the inventory")
     if covered().keys() - keys:
         raise ValueError(f"instruments missing from the inventory: {sorted(covered().keys() - keys)}")

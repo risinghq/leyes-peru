@@ -1,0 +1,75 @@
+{
+  "bill": "03963/2022-CR",
+  "joined_bills": [
+    "03914/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-05-15",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32023 - LEY QUE MODIFICA LA LEY 27261, LEY DE AERONÁUTICA CIVIL DEL PERÚ CON LA FINALIDAD DE AMPLIAR LA AUTORIZACIÓN LEGAL PARA OPERAR TALLERES DE MANTENIMIENTO AERONÁUTICO"
+    },
+    {
+      "date": "2024-05-13",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32023"
+    },
+    {
+      "date": "2024-04-23",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 172 - LEY QUE MODIFICA LA LEY 27261, LEY DE AERONÁUTICA CIVIL DEL PERÚ, CON LA FINALIDAD DE AMPLIAR LA AUTORIZACIÓN LEGAL PARA OPERAR TALLERES DE MANTENIMIENTO AERONÁUTICO"
+    },
+    {
+      "date": "2024-04-18",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 82 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc5MzY4/pdf",
+      "tally": {
+        "in_favor": 82,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-01-18",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 23 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc5Mzcw/pdf",
+      "tally": {
+        "in_favor": 23,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2024-01-18",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRANSPORTES - LEY QUE MODIFICA LA LEY 27261, LEY DE AERONÁUTICA CIVIL DEL PERÚ, CON LA FINALIDAD DE AMPLIAR LA AUTORIZACIÓN LEGAL PARA OPERAR TALLERES DE MANTENIMIENTO AERONÁUTICO"
+    },
+    {
+      "date": "2023-12-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE DICIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-12-04",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 4 DE DICIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-11-07",
+      "state": "CON DICTAMEN",
+      "detail": "Transportes y Comunicaciones · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27261, LEY DE AERONÁUTICA CIVIL DEL PERÚ, CON LA FINALIDAD DE AMPLIAR LA AUTORIZACIÓN LEGAL PARA OPERAR TALLERES DE MANTENIMIENTO AERONÁUTICO (EN RELATORÍA 07/11/2023)"
+    },
+    {
+      "date": "2023-01-13",
+      "state": "EN COMISIÓN",
+      "detail": "Transportes y Comunicaciones"
+    },
+    {
+      "date": "2023-01-11",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY 27261, LEY DE AERONÁUTICA CIVIL DEL PERÚ"
+    }
+  ]
+}

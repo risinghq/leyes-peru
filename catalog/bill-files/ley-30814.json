@@ -1,0 +1,59 @@
+{
+  "bill": "01722/2017-PE",
+  "joined_bills": [
+    "01897/2017-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01722",
+  "steps": [
+    {
+      "date": "2018-04-05",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 105 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV01722_20180405.pdf#page=2",
+      "tally": {
+        "in_favor": 105,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2018-04-05",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 97 votos a favor, ninguno en contra y 6 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV01722_20180405.pdf#page=2",
+      "tally": {
+        "in_favor": 97,
+        "against": 0,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2018-05-03",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó la aclaración del texto por 63 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/01722_20180503.pdf#page=2",
+      "tally": {
+        "in_favor": 63,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2018-06-19",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó la insistencia en la autógrafa observada por 99 votos a favor, ninguno en contra y una abstención.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV01722_20180619.pdf#page=2",
+      "tally": {
+        "in_favor": 99,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2018-07-09",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30814",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30814-LEY.pdf"
+    }
+  ]
+}

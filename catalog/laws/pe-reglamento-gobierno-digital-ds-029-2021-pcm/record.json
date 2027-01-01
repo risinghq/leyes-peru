@@ -1,0 +1,56 @@
+{
+  "title": "Reglamento de la Ley de Gobierno Digital",
+  "state": "verified",
+  "inventory_row": "120013",
+  "start": "2021-02-20",
+  "articles": 121,
+  "captures": [
+    {
+      "id": "H1277162",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "ANEXO",
+      "annexes": [
+        {
+          "unit": "anexo",
+          "first_line": "ANEXO"
+        }
+      ]
+    }
+  ],
+  "quoted_articles": [
+    "H1277162:3278",
+    "H1277162:3292",
+    "H1277162:3310",
+    "H1277162:3317",
+    "H1277162:3327",
+    "H1277162:3343",
+    "H1277162:3355",
+    "H1277162:3431",
+    "H1277162:3441",
+    "H1277162:3453",
+    "H1277162:3469",
+    "H1277162:3482",
+    "H1277162:3489",
+    "H1277162:3507",
+    "H1277162:3519",
+    "H1277162:3534",
+    "H1277162:3564",
+    "H1277162:3571",
+    "H1277162:3587",
+    "H1277162:3601",
+    "H1277162:3608",
+    "H1277162:3618",
+    "H1277162:3633",
+    "H1277162:3645",
+    "H1277162:3709"
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-gobierno-digital-ds-029-2021-pcm",
+    "date": "2025-07-31",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "is_edition": true
+}

@@ -1,0 +1,41 @@
+{
+  "bill": "00510/2011-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00510",
+  "steps": [
+    {
+      "date": "2012-05-23",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó la reconsideración de la votación del 10 de noviembre de 2011, por 88 votos a favor, uno en contra y ninguna abstención. No es una votación del texto.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/7cebf8f23b0a28c605257a4c0070a24a/$FILE/AVR0051023052012.pdf#page=2"
+    },
+    {
+      "date": "2012-05-23",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 98 votos a favor, uno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/c4047948dcc0491305257a4c007014d8/$FILE/AV0051023052012.pdf#page=2",
+      "tally": {
+        "in_favor": 98,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2012-05-23",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 95 votos a favor, uno en contra y 3 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/9266fe8c692aff3105257a4c00704288/$FILE/ESV0051023052012.pdf#page=2",
+      "tally": {
+        "in_favor": 95,
+        "against": 1,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2012-06-07",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29882",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/ba311b3ab459ba6005257a160053243c/$FILE/29882.pdf"
+    }
+  ]
+}

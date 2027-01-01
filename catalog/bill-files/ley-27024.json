@@ -1,0 +1,24 @@
+{
+  "bill": "03869/1998-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052566D80007971D/$FILE/PLO-1998-21B.pdf#page=18",
+  "steps": [
+    {
+      "date": "1998-12-11",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el texto sustitutorio del Proyecto 3869/98-CR, iniciativa del Poder Ejecutivo para modificar el artículo 22 del Código Penal sobre responsabilidad restringida por edad, por 65 votos a favor, 2 en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052566D80007971D/$FILE/PLO-1998-21B.pdf#page=18",
+      "tally": {
+        "in_favor": 65,
+        "against": 2,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "1998-12-25",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27024, Ley modificatoria del artículo 22 del Código Penal.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27024.pdf#page=1"
+    }
+  ]
+}

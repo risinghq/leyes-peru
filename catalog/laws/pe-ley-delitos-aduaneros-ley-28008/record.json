@@ -1,0 +1,36 @@
+{
+  "title": "Ley de los Delitos Aduaneros",
+  "state": "verified",
+  "start": "2003-08-28",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-28008",
+      "elperuano-decreto-legislativo-1111",
+      "elperuano-decreto-legislativo-1122",
+      "elperuano-decreto-legislativo-1542",
+      "elperuano-decreto-legislativo-957",
+      "elperuano-ley-28510",
+      "elperuano-ley-29769",
+      "elperuano-ley-30219"
+    ]
+  },
+  "articles": 50,
+  "own_starts": [
+    {
+      "start": "2003-06-20",
+      "units": [
+        "finales-primera"
+      ],
+      "clause": "La presente Ley, a excepción de la Primera Disposición Final que ordena la reglamentación, entrará en vigencia a partir del día siguiente de la publicación de su Reglamento",
+      "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H846919"
+    }
+  ],
+  "captures": [
+    {
+      "id": "H846919",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "bill": "05469/2020-CR",
+  "joined_bills": [
+    "00667/2016-CR",
+    "04182/2018-CR",
+    "04751/2019-CR",
+    "04979/2020-CR",
+    "05008/2020-CR",
+    "05123/2020-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00667",
+  "steps": [
+    {
+      "date": "2020-07-03",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 124 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNTS00667-20200703.pdf#page=1",
+      "tally": {
+        "in_favor": 124,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2020-07-03",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 124 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNESV00667-20200703.pdf#page=1",
+      "tally": {
+        "in_favor": 124,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2020-07-23",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31032",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31032-LEY.pdf"
+    }
+  ]
+}

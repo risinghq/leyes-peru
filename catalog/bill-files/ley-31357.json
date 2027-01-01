@@ -1,0 +1,143 @@
+{
+  "bill": "00296/2021-JNE",
+  "joined_bills": [
+    "00285/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2021-10-31",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31357 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, Y LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, CON LA FINALIDAD DE ASEGURAR EL DESARROLLO DE LAS ELECCIONES REGIONALES Y MUNICIPALES DEL AÑO 2022 EN EL MARCO DE LA LUCHA CONTRA LA COVID-19"
+    },
+    {
+      "date": "2021-10-30",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31357"
+    },
+    {
+      "date": "2021-10-30",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 8 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, Y LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, CON LA FINALIDAD DE ASEGURAR EL DESARROLLO DE LAS ELECCIONES REGIONALES Y MUNICIPALES DEL AÑO 2022 EN EL MARCO DE LA LUCHA CONTRA LA COVID-19"
+    },
+    {
+      "date": "2021-10-28",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN NOMINAL - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 80 votos a favor, 34 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTUwODc=/pdf",
+      "tally": {
+        "in_favor": 80,
+        "against": 34,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2021-10-28",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN NOMINAL - RECONSIDERACIÓN DE LA VOTACIÓN DE LA EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 79 votos a favor, 33 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTg3NA==/pdf",
+      "tally": {
+        "in_favor": 79,
+        "against": 33,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2021-10-28",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN DE LA EXONERACIÓN DE LA SEGUNDA VOTACIÓN"
+    },
+    {
+      "date": "2021-10-28",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTg3Mg==/pdf"
+    },
+    {
+      "date": "2021-10-28",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN DE LA UNDÉCIMA DISPOSICIÓN TRANSITORIA DEL ART. 3 DEL TEXTO SUSTITUTORIO (RECHAZADA)"
+    },
+    {
+      "date": "2021-10-28",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUARTA DISPOSICIÓN TRANSITORIA DEL ART. 2 DEL TEXTO SUSTITUTORIO"
+    },
+    {
+      "date": "2021-10-28",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN DE LA UNDÉCIMA DISPOSICIÓN TRANSITORIA DEL ARTÍCULO 3 DEL TEXTO SUSTITUTORIO"
+    },
+    {
+      "date": "2021-10-28",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUARTA DISPOSICIÓN TRANSITORIA DEL ART. 2 DEL TEXTO SUSTITUTORIO · 53 votos a favor, 30 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTg3NQ==/pdf",
+      "tally": {
+        "in_favor": 53,
+        "against": 30,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2021-10-28",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - UNDÉCIMA DISPOSICIÓN TRANSITORIA DEL ART. 3 DEL TEXTO SUSTITUTORIO (RECHAZADA)"
+    },
+    {
+      "date": "2021-10-28",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN DE LA CUARTA DISPOSICIÓN TRANSITORIA DEL ARTÍCULO 2 DEL TEXTO SUSTITUTORIO"
+    },
+    {
+      "date": "2021-10-28",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUARTA DISPOSICIÓN TRANSITORIA DEL ART. 2 DEL TEXTO SUSTITUTORIO (RECHAZADA)"
+    },
+    {
+      "date": "2021-10-28",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO CON EXCEPCIÓN DE LA CUARTA DISPOSICIÓN TRANSITORIA DEL ARTÍCULO 2 Y LA UNDÉCIMA DISPOSICIÓN TRANSITORIA DE ARTÍCULO 3 · 61 votos a favor, 21 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTg2Nw==/pdf",
+      "tally": {
+        "in_favor": 61,
+        "against": 21,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2021-10-28",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA VOTAR POR SEPARADO LA 4TA. DISPOSICIÓN TRANSITORIA (APROBADA)"
+    },
+    {
+      "date": "2021-10-28",
+      "state": "EN DEBATE - PLENO",
+      "detail": "NUEVO TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN"
+    },
+    {
+      "date": "2021-10-27",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN Y REGLAMENTO"
+    },
+    {
+      "date": "2021-10-21",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN Y REGLAMENTO"
+    },
+    {
+      "date": "2021-10-11",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE INCENTIVA LA PARTICIPACIÓN DE MIEMBROS DE MESA Y ESTABLECE REGLAS ELECTORALES APLICABLES EN LAS ELECCIONES REGIONALES Y MUNICIPALES DEL AÑO 2022 (EN RELATORÍA 12/10/21)"
+    },
+    {
+      "date": "2021-09-29",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento"
+    },
+    {
+      "date": "2021-09-28",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE ESTABLECE NORMAS TRANSITORIAS EN LA LEGISLACIÓN ELECTORAL PARA LAS ELECCIONES REGIONALES Y MUNICIPALES DEL AÑO 2022, EN EL MARCO DE LA EMERGENCIA NACIONAL SANITARIA OCASIONADA POR EL COVID-19"
+    }
+  ]
+}

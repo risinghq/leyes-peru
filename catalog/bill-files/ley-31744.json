@@ -1,0 +1,119 @@
+{
+  "bill": "02970/2022-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-05-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31744 - LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, PARA CONSOLIDAR EL FINANCIAMIENTO TRANSPARENTE DE LA ACTIVIDAD PARTIDARIA"
+    },
+    {
+      "date": "2023-05-17",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, PARA CONSOLIDAR EL FINANCIAMIENTO TRANSPARENTE DE LA ACTIVIDAD PARTIDARIA (INSISTENCIA)"
+    },
+    {
+      "date": "2023-05-16",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31744"
+    },
+    {
+      "date": "2023-05-04",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 98 votos a favor, 2 en contra y 7 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM2NDI2/pdf",
+      "tally": {
+        "in_favor": 98,
+        "against": 2,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2023-04-12",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE ABRIL DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-03-28",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 24 DE MARZO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2022-11-24",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · EN MAYORÍA - INSISTENCIA - (EN RELATORÍA 24/11/2022)"
+    },
+    {
+      "date": "2022-11-18",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento"
+    },
+    {
+      "date": "2022-11-18",
+      "state": "PRESENTADO",
+      "detail": "AUTOGRAFA DE LEY OBSEVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "date": "2022-10-26",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 61 - LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, PARA CONSOLIDAR EL FINANCIAMIENTO TRANSPARENTE DE LA ACTIVIDAD PARTIDARIA"
+    },
+    {
+      "date": "2022-10-20",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 87 votos a favor, 10 en contra y 12 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjM4MTE=/pdf",
+      "tally": {
+        "in_favor": 87,
+        "against": 10,
+        "abstain": 12
+      }
+    },
+    {
+      "date": "2022-10-06",
+      "state": "PENDIENTE 2DA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (NO ALCANZÓ LOS VOTOS)"
+    },
+    {
+      "date": "2022-10-06",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 77 votos a favor, 24 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjM4MTg=/pdf",
+      "tally": {
+        "in_favor": 77,
+        "against": 24,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2022-10-06",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN Y REGLAMENTO"
+    },
+    {
+      "date": "2022-10-06",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE CONSTITUCIÓN (RECHAZADA)"
+    },
+    {
+      "date": "2022-10-05",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 5 DE OCTUBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-09-26",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28094, LEY DE ORGANIZACIONES POLÍTICAS, PARA CONSOLIDAR EL FINANCIAMIENTO TRANSPARENTE DE LA ACTIVIDAD PARTIDARIA (EN RELATORÍA 26/09/2022)"
+    },
+    {
+      "date": "2022-09-08",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento"
+    },
+    {
+      "date": "2022-09-06",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL ARTÍCULO 32 DE LA LEY DE ORGANIZACIONES POLÍTICAS PARA CONSOLIDAR EL FINANCIAMIENTO TRANSPARENTE DE LA ACTIVIDAD PARTIDARIA"
+    }
+  ]
+}

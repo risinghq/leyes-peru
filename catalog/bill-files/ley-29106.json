@@ -1,0 +1,35 @@
+{
+  "bill": "01315/2006-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/05256D7B007504430525734F0007DACE",
+  "steps": [
+    {
+      "date": "2007-09-27",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 49 votos a favor, 0 en contra y 5 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/cff1d57e5e77a6890525737100790fef/$FILE/AV01315270907.pdf#page=2",
+      "tally": {
+        "in_favor": 49,
+        "against": 0,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2007-09-27",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 48 votos a favor, 0 en contra y 5 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/2c2a29cf1044b4680525737100791f78/$FILE/AVSV01315270907.pdf#page=2",
+      "tally": {
+        "in_favor": 48,
+        "against": 0,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2007-10-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29106, que modifica la Ley 25054 y los artículos 36 y 38 del Código Penal.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29106.pdf#page=1"
+    }
+  ]
+}

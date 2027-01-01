@@ -1,0 +1,52 @@
+{
+  "bill": "04912/2020-CR",
+  "joined_bills": [
+    "04833/2019-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/04912",
+  "steps": [
+    {
+      "date": "2020-03-26",
+      "state": "PRESENTADO",
+      "detail": "Proyecto 04912/2020-CR"
+    },
+    {
+      "date": "2020-06-16",
+      "state": "CON DICTAMEN",
+      "detail": "Comisión de Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2021-07-09",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 85 votos a favor, 0 en contra y 3 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0491220210709.pdf#page=2",
+      "tally": {
+        "in_favor": 85,
+        "against": 0,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2021-07-09",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 86 votos a favor, 0 en contra y 1 abstención.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0491220210709.pdf#page=2",
+      "tally": {
+        "in_favor": 86,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2021-07-14",
+      "state": "AUTÓGRAFA",
+      "detail": "Remitida al Poder Ejecutivo"
+    },
+    {
+      "date": "2021-08-07",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31333",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31333-LEY.pdf"
+    }
+  ]
+}

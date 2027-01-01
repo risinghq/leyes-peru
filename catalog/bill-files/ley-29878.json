@@ -1,0 +1,35 @@
+{
+  "bill": "00010/2011-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00010",
+  "steps": [
+    {
+      "date": "2012-05-10",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 103 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/3d4634fe3fc97d0d05257a060055aabc/$FILE/AV0001010052012.pdf#page=2",
+      "tally": {
+        "in_favor": 103,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2012-05-10",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 99 votos a favor, 1 en contra y 1 abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/c39eb632d3fee42f05257a060055c8a6/$FILE/ESV0001010052012.pdf#page=2",
+      "tally": {
+        "in_favor": 99,
+        "against": 1,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2012-06-05",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29878",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//ExpVirPal/Normas_Legales/29878-LEY.pdf"
+    }
+  ]
+}

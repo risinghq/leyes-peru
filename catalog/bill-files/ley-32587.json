@@ -1,0 +1,101 @@
+{
+  "bill": "09680/2024-CR",
+  "joined_bills": [
+    "09566/2024-CR"
+  ],
+  "steps": [
+    {
+      "date": "2026-05-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32587 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1256, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE PREVENCIÓN Y ELIMINACIÓN DE BARRERAS BUROCRÁTICAS, Y EL DECRETO LEGISLATIVO 1044, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE REPRESIÓN DE LA COMPETENCIA DESLEAL, PARA FORTALECER LA ELIMINACIÓN DE BARRERAS BUROCRÁTICAS"
+    },
+    {
+      "date": "2026-05-07",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1256, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE PREVENCIÓN Y ELIMINACIÓN DE BARRERAS BUROCRÁTICAS, Y EL DECRETO LEGISLATIVO 1044, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE REPRESIÓN DE LA COMPETENCIA DESLEAL, PARA FORTALECER LA ELIMINACIÓN DE BARRERAS BUROCRÁTICAS (ALLANAMIENTO)"
+    },
+    {
+      "date": "2026-04-30",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ALLANAMIENTO (APROBADO) · 84 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzkyMzc1/pdf",
+      "tally": {
+        "in_favor": 84,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2026-04-28",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 27 DE ABRIL DE 2026, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2026-03-03",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 3 DE MARZO DE 2026, TOMÓ CONOCIMIENTO DEL DICTAMEN Y ACORDÓ QUE PASE AL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2025-11-12",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · POR UNANIMIDAD - ALLANAMIENTO - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1256, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE PREVENCIÓN Y ELIMINACIÓN DE BARRERAS BUROCRÁTICAS, Y EL DECRETO LEGISLATIVO 1044, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE REPRESIÓN DE LA COMPETENCIA DESLEAL, PARA FORTALECER LA ELIMINACIÓN DE BARRERAS BUROCRÁTICAS (DERIVADO A RELATORÍA 12/11/2025)"
+    },
+    {
+      "date": "2025-10-01",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · AUTÓGRAFA OBSERVADA POR LA PRESIDENTA DEL PODER EJECUTIVO"
+    },
+    {
+      "date": "2025-09-30",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR LA PRESIDENTA DEL PODER EJECUTIVO"
+    },
+    {
+      "date": "2025-09-09",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 19 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1256, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE PREVENCIÓN Y ELIMINACIÓN DE BARRERAS BUROCRÁTICAS, Y EL DECRETO LEGISLATIVO 1044, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE REPRESIÓN DE LA COMPETENCIA DESLEAL, PARA FORTALECER LA ELIMINACIÓN DE BARRERAS BUROCRÁTICAS"
+    },
+    {
+      "date": "2025-08-20",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 84 votos a favor, 0 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzUzMTA0/pdf",
+      "tally": {
+        "in_favor": 84,
+        "against": 0,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2025-08-20",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 90 votos a favor, 0 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIwNjQ4/pdf",
+      "tally": {
+        "in_favor": 90,
+        "against": 0,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2025-08-18",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 18 DE AGOSTO DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-05-16",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1256, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE PREVENCIÓN Y ELIMINACIÓN DE BARRERAS BUROCRÁTICAS, Y EL DECRETO LEGISLATIVO 1044, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE REPRESIÓN DE LA COMPETENCIA DESLEAL, PARA FORTALECER LA ELIMINACIÓN DE BARRERAS BUROCRÁTICAS (EN RELATORÍA 16/5/2025)"
+    },
+    {
+      "date": "2024-12-04",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
+    },
+    {
+      "date": "2024-12-03",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE PRECISA EL ACCIONAR DE LAS OFICINAS REGIONALES DE INDECOPI REFERIDO A LA ELIMINACION DE BARRERAS BUROCRATICAS"
+    }
+  ]
+}

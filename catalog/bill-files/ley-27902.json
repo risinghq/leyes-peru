@@ -1,0 +1,73 @@
+{
+  "bill": "04499/2002-CR",
+  "joined_bills": [
+    "04578/2002-CR",
+    "04596/2002-PE",
+    "04610/2002-CR",
+    "04616/2002-CR",
+    "04628/2002-CR",
+    "04630/2002-CR",
+    "04632/2002-CR",
+    "04635/2002-CR",
+    "04643/2002-CR",
+    "04655/2002-CR",
+    "04668/2002-CR",
+    "04669/2002-CR",
+    "04670/2002-CR",
+    "04671/2002-CR",
+    "04672/2002-CR",
+    "04681/2002-CR",
+    "04682/2002-CR",
+    "04687/2002-CR",
+    "04690/2002-CR",
+    "04691/2002-CR",
+    "04699/2002-CR",
+    "04702/2002-CR",
+    "04703/2002-CR",
+    "04722/2002-CR",
+    "04724/2002-CR",
+    "04727/2002-CR",
+    "04737/2002-CR",
+    "04759/2002-CR",
+    "04818/2002-CR",
+    "04823/2002-CR",
+    "04946/2002-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/04499",
+  "steps": [
+    {
+      "date": "2002-12-17",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el proyecto por 61 votos a favor, 9 en contra y 10 abstenciones. El 18 de diciembre anuló esta votación.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/ec5e72c9c4dcf49905257516007aca33/$FILE/AV04499171202.pdf#page=2",
+      "tally": {
+        "in_favor": 61,
+        "against": 9,
+        "abstain": 10
+      }
+    },
+    {
+      "date": "2002-12-18",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el nuevo texto por 100 votos a favor, uno en contra y 6 abstenciones, con excepción del artículo 45 y de la disposición transitoria. Aprobó el artículo 45 por 70 votos a favor, 30 en contra y 6 abstenciones, y la disposición transitoria por 69 votos a favor, 32 en contra y 5 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/87c871dc056d53e80525751a0054ac43/$FILE/AV04499181202.pdf#page=2",
+      "tally": {
+        "in_favor": 100,
+        "against": 1,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2002-12-20",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración.",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/7D24BE602216331805256D24007AA330"
+    },
+    {
+      "date": "2003-01-01",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27902",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/3b53223ae9206581052574ac0063bb6e/$FILE/L27902.pdf"
+    }
+  ]
+}

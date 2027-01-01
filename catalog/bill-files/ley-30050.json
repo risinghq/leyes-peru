@@ -1,0 +1,35 @@
+{
+  "bill": "02276/2012-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/02276",
+  "steps": [
+    {
+      "date": "2013-06-06",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 80 votos a favor, 7 en contra y 5 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/1036d02eb40cbf2205257b8e00706c03/$FILE/AV0227606062013.pdf#page=2",
+      "tally": {
+        "in_favor": 80,
+        "against": 7,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2013-06-06",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 46 votos a favor, 43 en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/121edfa898a554da05257b8e00708df4/$FILE/ESV0227606062013.pdf#page=2",
+      "tally": {
+        "in_favor": 46,
+        "against": 43,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2013-06-26",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30050.",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/02276"
+    }
+  ]
+}

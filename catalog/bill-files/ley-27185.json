@@ -1,0 +1,30 @@
+{
+  "bill": "03752/1997-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03752",
+  "steps": [
+    {
+      "date": "1999-09-09",
+      "state": "RETORNA A COMISIÓN",
+      "detail": "El Pleno devolvió los proyectos 3752, 2570 y 3549 a comisión por 99 votos a favor, ninguno en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/d8985745b192435e05257ea80050746f/$FILE/AV03752990909.PDF#page=2"
+    },
+    {
+      "date": "1999-09-30",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 83 votos a favor, ninguno en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/6b1bc11894adb9f705257ea800507584/$FILE/AV03752990930.PDF#page=2",
+      "tally": {
+        "in_favor": 83,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "1999-10-19",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27185",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/ddfff21245e9e6db05257ea80054c132/$FILE/27185-LEY.PDF"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "bill": "00335/2000-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2000.nsf/ProyectosExpDigital/00335",
+  "steps": [
+    {
+      "date": "2000-09-21",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el proyecto por 58 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/d621c70456ae6e6a052576bf0082aba3/$FILE/AV00335210900.pdf#page=2",
+      "tally": {
+        "in_favor": 58,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2000-10-09",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27352",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/14a649d5df95430c052576bf008311be/$FILE/L27352.pdf"
+    }
+  ]
+}

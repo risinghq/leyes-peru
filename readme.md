@@ -49,13 +49,13 @@ missing.
 | How did each member vote?                    | `python -m laws vote 32189-2024-11-20`                   |
 | How did one member vote?                     | `python -m laws votes --legislator "Limachi Quispe"`     |
 | Which constitutional reforms failed?         | `python -m laws bill`                                    |
-| Which bills were archived?                   | `python -m laws bills --outcome archivado`               |
+| Which bills were archived?                   | `python -m laws bills --outcome archived`                |
 | Where do the sources disagree?               | `python -m laws discrepancies`                           |
 | What does a printed edition say?             | `python -m laws show 1 --edition 2026-05`                |
 | How do two printed editions differ?          | `python -m laws compare 102-A 2023-12-31 2026-05`        |
 
-The printed editions are the [December 2023](ediciones/2023-12-31.md) and the
-[May 2026](ediciones/2026-05.md) editions of the Constitution.
+The printed editions are the [December 2023](editions/2023-12-31.md) and the
+[May 2026](editions/2026-05.md) editions of the Constitution.
 
 ## Git history of the Constitution
 

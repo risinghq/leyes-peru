@@ -1,0 +1,22 @@
+{
+  "title": "Reglamento de Inscripciones del Registro Nacional de Identificación y Estado Civil",
+  "state": "verified",
+  "inventory_row": "30002",
+  "start": "1998-04-26",
+  "articles": 98,
+  "captures": [
+    {
+      "id": "H779063",
+      "first_line": "CAPITULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-inscripciones-reniec-ds-015-98-pcm",
+    "date": "2025-03-21",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+    ]
+  },
+  "is_edition": true
+}

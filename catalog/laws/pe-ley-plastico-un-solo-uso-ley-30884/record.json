@@ -1,0 +1,40 @@
+{
+  "title": "Ley que regula el plástico de un solo uso y los recipientes o envases descartables",
+  "state": "verified",
+  "inventory_row": "56",
+  "start": "2018-12-20",
+  "own_starts": [
+    {
+      "start": "2019-08-01",
+      "units": [
+        "12"
+      ],
+      "clause": "El impuesto al consumo de las bolsas de plástico entra en vigencia el 1 de agosto del año 2019",
+      "source": "https://busquedas.elperuano.pe/api/archivo/file/ATlzXjoEKnC8q1lIfm9sri/*/NL20181219.pdf"
+    }
+  ],
+  "articles": 12,
+  "captures": [
+    {
+      "id": "H1223852",
+      "first_line": "Artículo 1. Objeto y finalidad de la ley",
+      "occurrence": 1,
+      "end_line": "ANEXO",
+      "annexes": [
+        {
+          "unit": "anexo",
+          "first_line": "ANEXO",
+          "end_line": "Comuníquese al señor"
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-plastico-un-solo-uso-ley-30884",
+    "date": "2019-08-01",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\. Objeto)",
+      "^REGLAMENTO DE LA LEY N. 30884[\\s\\S]*\\Z"
+    ]
+  }
+}

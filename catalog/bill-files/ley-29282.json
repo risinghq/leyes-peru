@@ -1,0 +1,28 @@
+{
+  "bill": "00155/2006-CR",
+  "joined_bills": [
+    "00311/2006-CR",
+    "00542/2006-CR",
+    "01614/2007-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/B7A77CC3ACB40D210525724A0007D8CE?OpenDocument",
+  "steps": [
+    {
+      "date": "2008-11-13",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó el allanamiento a las observaciones por 80 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/bdcb6f397d52c27e05257555006b5f7c/$FILE/AV00155131108.pdf#page=2",
+      "tally": {
+        "in_favor": 80,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2008-11-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29282",
+      "source": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29282-LEY.pdf"
+    }
+  ]
+}

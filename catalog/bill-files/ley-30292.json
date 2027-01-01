@@ -1,0 +1,35 @@
+{
+  "bill": "00742/2011-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/D_v07?Count=1000&Expand=3&OpenForm=&Seq=2&Start=1",
+  "steps": [
+    {
+      "date": "2014-10-30",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 71 votos a favor, 0 en contra y 1 abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/ba75101a33765c2c05257e5400552213/ba0c95d13f2b719405257e9900002525/$FILE/AV0074220141030.pdf#page=2",
+      "tally": {
+        "in_favor": 71,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2014-12-04",
+      "state": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en segunda votación por 62 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/ba75101a33765c2c05257e5400552213/9322b268feb2f5ce05257e990000583b/$FILE/AVSV0074220141204.pdf#page=2",
+      "tally": {
+        "in_favor": 62,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2014-12-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30292",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/D_v07?Count=1000&Expand=3&OpenForm=&Seq=2&Start=1"
+    }
+  ]
+}

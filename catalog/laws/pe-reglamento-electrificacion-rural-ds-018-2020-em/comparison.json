@@ -1,0 +1,35 @@
+[
+  {
+    "unit": "complementarias-finales-octava",
+    "begins": "Formulación, elaboración y aprobación del Programa",
+    "kind": "extraction",
+    "detail": "La disposición es un cuadro, y el PDF parte sus celdas en varias líneas."
+  },
+  {
+    "unit": "complementarias-finales-octava",
+    "begins": "Procedimiento para atender",
+    "kind": "extraction",
+    "detail": "La disposición es un cuadro, y el PDF parte sus celdas en varias líneas."
+  },
+  {
+    "unit": "reference",
+    "begins": "literal modificado por",
+    "kind": "not-of-the-law",
+    "detail": "Es una nota de la edición sobre la norma que modifica."
+  },
+  {
+    "unit": "reference",
+    "begins": "f la auditoria",
+    "kind": "reference-erratum",
+    "detail": "La edición conserva el literal f). El Decreto Supremo 003-2026-EM lo derogó.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/Boletin_de_Normas_Legales/2026/NL20260425.pdf"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "formulacion elaboracion",
+    "kind": "extraction",
+    "detail": "La disposición es un cuadro, y el PDF parte sus celdas en varias líneas."
+  }
+]

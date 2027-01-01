@@ -1,0 +1,51 @@
+{
+  "bill": "00174/2006-CR",
+  "joined_bills": [
+    "00323/2006-CR",
+    "01350/2006-CR",
+    "01690/2007-CR",
+    "01893/2007-PE",
+    "01935/2007-CR",
+    "01937/2007-CR",
+    "01951/2007-CR",
+    "02289/2007-CR",
+    "02936/2008-PE",
+    "03081/2008-CR",
+    "03101/2008-PE",
+    "03119/2008-CR",
+    "03152/2008-CR",
+    "03170/2008-CR",
+    "03240/2008-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/9FDC75F7C18ACDB80525724A000FDEE9?OpenDocument",
+  "steps": [
+    {
+      "date": "2009-07-16",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó el proyecto por 16 votos a favor, 8 en contra y ninguna abstención; la transcripción confirma el resultado.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/fd70b47fb68be79e052578bf006801b4/$FILE/AVCP00174160709.pdf#page=1",
+      "tally": {
+        "in_favor": 16,
+        "against": 8,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2009-09-10",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó la insistencia por 77 votos a favor, 5 en contra y ninguna abstención; se dejó constancia manuscrita de votos orales favorables.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/af76e6403c56715a05257633006fd31f/$FILE/AV00174100909.pdf#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 5,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2009-09-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29407",
+      "source": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29407-LEY.pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2005-03-10",
+  "body": "Pleno del Congreso",
+  "session": "SLO-2004-2B",
+  "stage": "second-vote",
+  "text": "Ley de reforma de los artículos 31 y 34 de la Constitución Política del Perú",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2005/sesi%C3%B3n_2b_-_slo_2004_(10-3-2005).pdf#page=39",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 86,
+      "against": 1,
+      "abstain": 8,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2005/sesi%C3%B3n_2b_-_slo_2004_(10-3-2005).pdf#page=39"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2005/sesi%C3%B3n_2b_-_slo_2004_(10-3-2005).pdf#page=39",
+    "locator": "Lista impresa tras el anuncio del resultado",
+    "method": "texto del Diario",
+    "tally": {
+      "in_favor": 86,
+      "against": 1,
+      "abstain": 8
+    }
+  }
+}

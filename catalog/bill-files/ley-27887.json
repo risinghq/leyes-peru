@@ -1,0 +1,65 @@
+{
+  "bill": "00507/2001-CR",
+  "joined_bills": [
+    "00518/2001-CR",
+    "00584/2001-CR",
+    "01002/2001-CR",
+    "01256/2001-CR",
+    "01257/2001-CR",
+    "01293/2001-CR",
+    "01322/2001-CR",
+    "01375/2001-CR",
+    "01495/2001-CR",
+    "01583/2001-CR",
+    "02172/2001-CR",
+    "02205/2001-CR",
+    "02230/2001-CR",
+    "02289/2001-CR",
+    "02369/2001-CR",
+    "02630/2001-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00507",
+  "steps": [
+    {
+      "date": "2002-07-16",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó el texto por 18 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/bee1bd2a38267b060525747c005e2566/$FILE/TSCP13-C160702.pdf#page=74",
+      "tally": {
+        "in_favor": 18,
+        "against": 0,
+        "abstain": 0
+      },
+      "without_list": "La Comisión Permanente votó a mano alzada y el Diario de los Debates solo da el total."
+    },
+    {
+      "date": "2002-07-17",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00507/2001-CR imprime «Dispensado 2da Votación - Ac.Junta de Portavoces».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/E7E2280CBE90B0C905256D24007A86A4"
+    },
+    {
+      "date": "2002-09-26",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el texto por unanimidad. El Diario de los Debates no imprime cifras.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/40071649dbfb3cc30525747c006eb05d/$FILE/TSP13-A260902.pdf#page=66"
+    },
+    {
+      "date": "2002-12-12",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó la insistencia por 90 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/82d5a51e357bcd030525750e006d3e87/$FILE/AV00507121202.pdf#page=2",
+      "tally": {
+        "in_favor": 90,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2002-12-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27887",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/31ca9baedf57e17f052574ac00622a6c/$FILE/L27887.pdf"
+    }
+  ]
+}

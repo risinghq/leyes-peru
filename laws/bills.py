@@ -6,8 +6,8 @@ from functools import cache
 
 from laws.corpus import ROOT, plain, read_json, records, require_https
 
-FIELDS = ("proyecto", "presentacion", "estado", "titulo")
-INDEX_FIELDS = (*FIELDS, "autores", "fecha_impresa", "pagina")
+FIELDS = ("bill", "filed", "state", "title")
+INDEX_FIELDS = (*FIELDS, "authors", "printed_date", "page")
 IDENTIFIER = re.compile(r"(\d{5})(?:/(\d{4})|-(\d{4})-\d{4})-[A-Z]+")
 # The old registers print the number alone, or with an incomplete suffix.
 PRINTED = re.compile(r"(\d{5})(?:[/-].*)?")
@@ -22,11 +22,11 @@ SUFFIXES = {"S": "S", "CD": "D"}
 
 
 def catalog():
-    return read_json("catalogo/proyectos.json")
+    return read_json("catalog/bills.json")
 
 
 def periods():
-    return catalog()["periodos"]
+    return catalog()["periods"]
 
 
 def period(key):
@@ -37,12 +37,12 @@ def period(key):
 
 def is_index(chamber):
     """An index of the Archive lists only the files that it keeps and does not give their outcome."""
-    return "indice" in chamber
+    return "index" in chamber
 
 
 def periods_with_register():
     """The periods whose register can confirm the number of a bill."""
-    return [key for key, data in periods().items() if not any(map(is_index, data["camaras"].values()))]
+    return [key for key, data in periods().items() if not any(map(is_index, data["chambers"].values()))]
 
 
 def read_register(path, fields=FIELDS):
@@ -54,14 +54,14 @@ def read_register(path, fields=FIELDS):
 
 
 def rows(key):
-    for code, chamber in period(key)["camaras"].items():
+    for code, chamber in period(key)["chambers"].items():
         fields = INDEX_FIELDS if is_index(chamber) else FIELDS
-        for row in read_register(ROOT / chamber["archivo"], fields):
+        for row in read_register(ROOT / chamber["file"], fields):
             yield code, row
 
 
 def outcome(state):
-    for kind, states in catalog()["disposiciones"].items():
+    for kind, states in catalog()["outcomes"].items():
         if state in states:
             return kind
     raise ValueError(f"state of a bill without a class: {state}")
@@ -94,39 +94,39 @@ def portal_link(key, chamber, number):
 
 
 def link(key, bill):
-    if "pagina" in period(key):
-        return f"{period(key)['pagina']}{printed_number(bill):05d}"
+    if "page" in period(key):
+        return f"{period(key)['page']}{printed_number(bill):05d}"
     return portal_link(key, chamber_of(bill), number(bill))
 
 
 def row_link(key, code, row):
-    chamber = period(key)["camaras"][code]
+    chamber = period(key)["chambers"][code]
     if is_index(chamber):
-        return f"{chamber['indice']}#page={row['pagina']}"
-    return link(key, row["proyecto"])
+        return f"{chamber['index']}#page={row['page']}"
+    return link(key, row["bill"])
 
 
 def search(query="", state=None, kind=None, key=None):
-    if kind is not None and kind not in catalog()["disposiciones"]:
-        raise ValueError(f"unknown outcome: {kind}. Options: {', '.join(catalog()['disposiciones'])}")
+    if kind is not None and kind not in catalog()["outcomes"]:
+        raise ValueError(f"unknown outcome: {kind}. Options: {', '.join(catalog()['outcomes'])}")
 
     needle = plain(query)
     for chosen in [key] if key else periods():
         for code, row in rows(chosen):
-            if state and row["estado"].casefold() != state.casefold():
+            if state and row["state"].casefold() != state.casefold():
                 continue
-            if kind and outcome(row["estado"]) != kind:
+            if kind and outcome(row["state"]) != kind:
                 continue
-            if needle in plain(f'{row["proyecto"]} {row["titulo"]}'):
+            if needle in plain(f'{row["bill"]} {row["title"]}'):
                 yield chosen, code, row
 
 
 @cache
 def by_number(key, chamber="C"):
     return {
-        printed_number(row["proyecto"]): row
+        printed_number(row["bill"]): row
         for code, row in rows(key)
-        if code == chamber and not from_another_period(row["proyecto"], key)
+        if code == chamber and not from_another_period(row["bill"], key)
     }
 
 
@@ -158,7 +158,7 @@ def possible_years(filed):
 def verify(bill):
     """Reject a number that the register of its Congress does not have or contradicts."""
     key = period_of(bill)
-    if key is not None and bill not in period(key).get("leidos", {}):
+    if key is not None and bill not in period(key).get("read_bills", {}):
         compare_with_register(bill, key)
 
 
@@ -166,16 +166,16 @@ def compare_with_register(bill, key):
     row = by_number(key, chamber_of(bill)).get(number(bill))
     if row is None:
         raise ValueError(f"bill missing from the register {key}: {bill}")
-    printed = row["proyecto"]
+    printed = row["bill"]
     if IDENTIFIER.fullmatch(printed):
         if printed != bill:
             raise ValueError(f"bill different from the register {key}: {bill}, printed {printed}")
-    elif year_of(bill) not in possible_years(row["presentacion"]):
-        raise ValueError(f"year of the bill contrary to its filing on {row['presentacion']}: {bill}")
+    elif year_of(bill) not in possible_years(row["filed"]):
+        raise ValueError(f"year of the bill contrary to its filing on {row['filed']}: {bill}")
 
 
 def bill_records():
-    return records("proyectos")
+    return records("bills")
 
 
 def bill_record(key):
@@ -185,15 +185,15 @@ def bill_record(key):
 
 
 def count(key):
-    totals = {code: Counter() for code in period(key)["camaras"]}
+    totals = {code: Counter() for code in period(key)["chambers"]}
     for code, row in rows(key):
-        totals[code][outcome(row["estado"])] += 1
+        totals[code][outcome(row["state"])] += 1
     return totals
 
 
 def compare(earlier_rows, new_rows):
-    old = {row["proyecto"]: row for row in earlier_rows}
-    recent = {row["proyecto"]: row for row in new_rows}
+    old = {row["bill"]: row for row in earlier_rows}
+    recent = {row["bill"]: row for row in new_rows}
     missing = sorted(old.keys() - recent.keys())
     if missing:
         raise ValueError(f"the capture omits bills already registered: {missing[:5]}")
@@ -201,7 +201,7 @@ def compare(earlier_rows, new_rows):
     for key, row in recent.items():
         earlier = old.get(key)
         if earlier is None:
-            yield key, "new", "", row["estado"]
+            yield key, "new", "", row["state"]
             continue
         for field in FIELDS[1:]:
             if earlier[field] != row[field]:
@@ -210,7 +210,7 @@ def compare(earlier_rows, new_rows):
 
 def check_numbers_read(key):
     """Require that each number read in the bill itself be missing from the register or contradict it."""
-    for bill, source in period(key).get("leidos", {}).items():
+    for bill, source in period(key).get("read_bills", {}).items():
         require_https(source)
         try:
             compare_with_register(bill, key)
@@ -220,17 +220,17 @@ def check_numbers_read(key):
 
 
 def check_registers():
-    require_https(catalog()["fuente"])
+    require_https(catalog()["source"])
     for key, capture in periods().items():
         check_numbers_read(key)
-        for code, chamber in capture["camaras"].items():
-            date.fromisoformat(chamber["captura"])
+        for code, chamber in capture["chambers"].items():
+            date.fromisoformat(chamber["capture"])
             if is_index(chamber):
-                require_https(chamber["indice"])
-                total = check_index(ROOT / chamber["archivo"], key)
+                require_https(chamber["index"])
+                total = check_index(ROOT / chamber["file"], key)
             else:
-                total = check_register(ROOT / chamber["archivo"], historical="vista" in capture)
-            if total != chamber["registros"]:
+                total = check_register(ROOT / chamber["file"], historical="historical_view" in capture)
+            if total != chamber["record_count"]:
                 raise ValueError(f"number of bills different from the published total for {key}, {CHAMBERS[code]}")
             yield key, CHAMBERS[code], total
 
@@ -238,11 +238,11 @@ def check_registers():
 def check_register(path, historical):
     seen = set()
     for row in read_register(path):
-        bill = row["proyecto"]
-        date.fromisoformat(row["presentacion"])
-        outcome(row["estado"])
+        bill = row["bill"]
+        date.fromisoformat(row["filed"])
+        outcome(row["state"])
         form = PRINTED if historical else IDENTIFIER
-        lacks_title = not row["titulo"] and not historical
+        lacks_title = not row["title"] and not historical
         if not form.fullmatch(bill) or bill in seen or lacks_title:
             raise ValueError(f"incomplete or repeated entry of a bill: {bill}")
         seen.add(bill)
@@ -253,10 +253,10 @@ def check_index(path, key):
     """Count the rows of an index, which repeats numbers and leaves empty cells."""
     total = 0
     for row in read_register(path, INDEX_FIELDS):
-        outcome(row["estado"])
-        if row["presentacion"]:
-            date.fromisoformat(row["presentacion"])
-        for bill in row["proyecto"].split(","):
+        outcome(row["state"])
+        if row["filed"]:
+            date.fromisoformat(row["filed"])
+        for bill in row["bill"].split(","):
             form = IN_INDEX.fullmatch(bill)
             if form is None or form[1] != key:
                 raise ValueError(f"invalid number in the index {path.name}: {bill}")
@@ -266,12 +266,12 @@ def check_index(path, key):
 
 def check_records(votes):
     for key, file in bill_records().items():
-        require_https(file["fuente"])
-        for vote in file.get("votaciones", ()):
+        require_https(file["source"])
+        for vote in file.get("votes", ()):
             if vote not in votes:
                 raise ValueError(f"vote without a record in the bill {key}: {vote}")
-        filed, resolved = file["presentacion"], file["resultado_fecha"]
-        if None in (filed, resolved) and not file.get("brechas"):
+        filed, resolved = file["filed"], file["result_date"]
+        if None in (filed, resolved) and not file.get("gaps"):
             raise ValueError(f"bill without a date and without a declared gap: {key}")
         if filed and resolved and date.fromisoformat(resolved) < date.fromisoformat(filed):
             raise ValueError(f"outcome earlier than the filing of the bill: {key}")

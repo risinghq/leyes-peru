@@ -1,0 +1,28 @@
+{
+  "bill": "11281/2004-CR",
+  "joined_bills": [
+    "11100/2004-CR",
+    "11239/2004-CR",
+    "11752/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/11281",
+  "steps": [
+    {
+      "date": "2005-04-28",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 69 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/79820c9a50f6d1070525748000649246/$FILE/AV11281280405.pdf#page=2",
+      "tally": {
+        "in_favor": 69,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2005-05-25",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28526",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/6710ddf5b234c6c4052574800064f589/$FILE/28526.pdf"
+    }
+  ]
+}

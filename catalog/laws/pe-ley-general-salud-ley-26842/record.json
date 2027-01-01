@@ -1,0 +1,68 @@
+{
+  "title": "Ley General de Salud",
+  "state": "verified",
+  "inventory_row": "30001",
+  "start": "1998-01-16",
+  "articles": 137,
+  "own_starts": [
+    {
+      "start": "1997-07-21",
+      "units": [
+        "49",
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "88",
+        "89",
+        "90",
+        "91",
+        "92",
+        "93",
+        "94",
+        "95"
+      ],
+      "clause": "con excepción de los Capítulos III y V del Título Segundo, que rigen desde el día siguiente a la publicación de esta Ley",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26842.pdf"
+    }
+  ],
+  "captures": [
+    {
+      "id": "H775516",
+      "first_line": "TITULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-general-salud-ley-26842",
+    "date": "2026-05-17",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

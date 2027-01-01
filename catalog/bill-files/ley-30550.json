@@ -1,0 +1,34 @@
+{
+  "bill": "00201/2016-CR",
+  "joined_bills": [],
+  "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Seguimiento_de_Proyectos_de_Ley/00201PL20170524.PDF#page=1",
+  "steps": [
+    {
+      "date": "2017-03-08",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 102 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0020120170308.PDF#page=2",
+      "tally": {
+        "in_favor": 102,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2017-03-08",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 100 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/AVESV0020120170308.PDF#page=2",
+      "tally": {
+        "in_favor": 100,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2017-04-05",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "El seguimiento del Proyecto 00201 indica su publicación como Ley 30550."
+    }
+  ]
+}

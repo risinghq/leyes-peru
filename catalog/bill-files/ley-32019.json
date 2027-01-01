@@ -1,0 +1,124 @@
+{
+  "bill": "02441/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2024-05-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32019 - LEY QUE FORTALECE Y PROMUEVE EL SANEAMIENTO FÍSICO-LEGAL DE LA PROPIEDAD ESTATAL"
+    },
+    {
+      "date": "2024-05-09",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 32019"
+    },
+    {
+      "date": "2024-05-09",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE FORTALECE Y PROMUEVE EL SANEAMIENTO FÍSICO-LEGAL DE LA PROPIEDAD ESTATAL (INSISTENCIA)"
+    },
+    {
+      "date": "2024-05-02",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA · 82 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM5NTA1/pdf",
+      "tally": {
+        "in_favor": 82,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2024-04-30",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 30 DE ABRIL DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA."
+    },
+    {
+      "date": "2024-02-27",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 27 DE FEBRERO DE 2024, ACORDÓ QUE EL DICTAMEN PASE AL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-11-27",
+      "state": "CON DICTAMEN",
+      "detail": "Vivienda y Construcción · POR UNANIMIDAD - INSISTENCIA - LEY QUE FORTALECE Y PROMUEVE EL SANEAMIENTO FÍSICO-LEGAL DE LA PROPIEDAD ESTATAL (EN RELATORÍA 27/11/2023)"
+    },
+    {
+      "date": "2023-07-21",
+      "state": "EN COMISIÓN",
+      "detail": "Vivienda y Construcción"
+    },
+    {
+      "date": "2023-07-21",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "LEY QUE FORTALECE Y PROMUEVE EL SANEAMIENTO FÍSICO-LEGAL DE LA PROPIEDAD ESTATAL"
+    },
+    {
+      "date": "2023-07-07",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 318 - LEY QUE FORTALECE Y PROMUEVE EL SANEAMIENTO FÍSICO-LEGAL DE LA PROPIEDAD ESTATAL"
+    },
+    {
+      "date": "2023-06-22",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 98 votos a favor, 0 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTE3NDk3/pdf",
+      "tally": {
+        "in_favor": 98,
+        "against": 0,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2023-06-22",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 98 votos a favor, 1 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTE3NDk2/pdf",
+      "tally": {
+        "in_favor": 98,
+        "against": 1,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2023-06-22",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE VIVIENDA (RECHAZADA)"
+    },
+    {
+      "date": "2023-06-22",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE VIVIENDA (APROBADA)"
+    },
+    {
+      "date": "2023-03-09",
+      "state": "EN DEBATE - PLENO",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE EL PROYECTO DE LEY RETORNE A LA COMISIÓN DE VIVIENDA Y CONSTRUCCIÓN"
+    },
+    {
+      "date": "2023-03-09",
+      "state": "EN COMISIÓN",
+      "detail": "Vivienda y Construcción · ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE VIVIENDA (APROBADA)"
+    },
+    {
+      "date": "2023-01-24",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 24 DE ENERO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-01-11",
+      "state": "CON DICTAMEN",
+      "detail": "Vivienda y Construcción · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE FORTALECE Y PROMUEVE EL SANEAMIENTO FÍSICO LEGAL DE LA PROPIEDAD ESTATAL (EN RELATORÍA 11/01/2023)"
+    },
+    {
+      "date": "2022-07-04",
+      "state": "EN COMISIÓN",
+      "detail": "Vivienda y Construcción"
+    },
+    {
+      "date": "2022-06-30",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE PROMUEVE EL SANEAMIENTO FÍSICO LEGAL DE LA PROPIEDAD ESTATAL"
+    }
+  ]
+}

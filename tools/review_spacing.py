@@ -86,11 +86,11 @@ def count(key):
 
 def printings(key):
     """Each printing of the law with the address that proves it."""
-    reference = compilation.instrument(key)["contraste"]
-    if "compilacion" in reference:
-        addresses = [comparison.compiled_law(reference["compilacion"])["source"]["url"]]
+    reference = compilation.instrument(key)["comparison"]
+    if "compilation" in reference:
+        addresses = [comparison.compiled_law(reference["compilation"])["source"]["url"]]
     else:
-        addresses = [sources.source(source)["url"] for source in reference.get("publicaciones") or [reference["fuente"]]]
+        addresses = [sources.source(source)["url"] for source in reference.get("publications") or [reference["source"]]]
     return [(Printing(text), address) for text, address in zip(comparison.printings(key), addresses, strict=True)]
 
 
@@ -202,11 +202,11 @@ def text_of_the_law(key):
     They rule out the notes of SPIJ and the titles, which are also lines of the capture.
     """
     texts = [
-        (unit.kind, version["texto"] or "")
+        (unit.kind, version["text"] or "")
         for unit in compilation.reading(key).units
         for version in units.versions(unit)
     ]
-    paragraphs = {paragraph.strip() for kind, text in texts if kind != "nivel" for paragraph in text.split("\n")}
+    paragraphs = {paragraph.strip() for kind, text in texts if kind != "division" for paragraph in text.split("\n")}
     endings = defaultdict(set)
     for paragraph in paragraphs:
         running = letters(paragraph)
@@ -244,11 +244,11 @@ def propose(tally, pairs, key):
         for start, end, reading, address in sorted(found, reverse=True):
             since = unique_fragment(line, start, end)
             proposals.append({
-                "linea": number,
-                "dice": line[since:end],
-                "leer": line[since:start] + reading,
-                "fuente": address,
-                "ubicacion": f"{locate(number)}. Errata de la captura.",
+                "line": number,
+                "says": line[since:end],
+                "read_as": line[since:start] + reading,
+                "source": address,
+                "location": f"{locate(number)}. Errata de la captura.",
             })
     return key, proposals
 
@@ -271,7 +271,7 @@ def main():
 
     for key, proposals in found.items():
         for proposal in proposals:
-            print(key, proposal["linea"], proposal["dice"], proposal["leer"], sep="\t")
+            print(key, proposal["line"], proposal["says"], proposal["read_as"], sep="\t")
     if args.save:
         args.save.write_text(to_json({key: own for key, own in found.items() if own}), encoding="utf-8")
 

@@ -1,0 +1,294 @@
+[
+  {
+    "compared_with": "original:pdba-per93",
+    "unit": "31",
+    "detail": "El texto de Georgetown añade la frase sobre la neutralidad estatal que incorporó la Ley 28480 en 2005.",
+    "settlement": "Se conserva el texto del SPIJ para 1993. La frase entra el 2005-03-31 con la Ley 28480."
+  },
+  {
+    "compared_with": "original:pdba-per93",
+    "unit": "42",
+    "detail": "El texto de Georgetown une al artículo el encabezado del Título II.",
+    "settlement": "Diferencia de composición. Se conserva el SPIJ."
+  },
+  {
+    "compared_with": "original:pdba-per93",
+    "unit": "92",
+    "detail": "El texto de Georgetown omite el segundo y el tercer párrafo.",
+    "settlement": "Se conserva el SPIJ. Las ediciones del Congreso contienen esos párrafos."
+  },
+  {
+    "compared_with": "original:pdba-per93",
+    "unit": "158",
+    "detail": "El SPIJ imprime una preposición «del» que Georgetown omite.",
+    "settlement": "Se conserva el SPIJ."
+  },
+  {
+    "compared_with": "original:pdba-per93",
+    "unit": "200",
+    "detail": "El texto de Georgetown repite una frase del inciso 2.",
+    "settlement": "Se conserva el SPIJ."
+  },
+  {
+    "compared_with": "ley:ley-28480",
+    "unit": "34",
+    "detail": "La ley publicada imprime «caros de elección popular». El texto consolidado del SPIJ y las ediciones del Congreso dicen «cargos».",
+    "settlement": "Se conserva «cargos», según el SPIJ y el Congreso. La errata queda en la captura de la ley."
+  },
+  {
+    "compared_with": "ley:ley-30650",
+    "unit": "41",
+    "detail": "La captura de la ley une dos palabras y dice «El plazode prescripción».",
+    "settlement": "Error de composición de la captura. Se conserva el texto consolidado."
+  },
+  {
+    "compared_with": "edicion:2026-05@2026-04-11",
+    "unit": "39",
+    "detail": "La edición de 2026 nombra a la Junta Nacional de Justicia antes de que rija la Ley 31988. El SPIJ mantiene «Consejo Nacional de la Magistratura» hasta esa fecha.",
+    "settlement": "Se conserva el SPIJ. La Ley 30904 creó la Junta y no modificó la redacción del artículo 39."
+  },
+  {
+    "unit": "ley-31507",
+    "detail": "La página del Congreso fecha la publicación el 23 de julio de 2022. El apéndice de la Constitución y el SPIJ dicen 3 de julio de 2022.",
+    "settlement": "Se conserva el 2022-07-03.",
+    "sources": [
+      "https://www3.congreso.gob.pe/diariodebates/leyesrefconstit/ley31507",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/Constitucion-web_2026.pdf#page=172",
+      "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682678"
+    ]
+  },
+  {
+    "unit": "ley-27680",
+    "detail": "La página del Congreso fecha la publicación el 07/03/2022. El apéndice y el SPIJ dicen 7 de marzo de 2002.",
+    "settlement": "Se conserva el 2002-03-07.",
+    "sources": [
+      "https://www3.congreso.gob.pe/diariodebates/leyesrefconstit/ley27680",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/Constitucion-web_2026.pdf#page=172",
+      "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682678"
+    ]
+  },
+  {
+    "unit": "ley-31414",
+    "detail": "La página y la tabla del Congreso citan la sesión 24A, del 13 de enero de 2022, como primera votación. El Diario de los Debates de la sesión 27B registra la primera votación el 23 de abril de 2021. El 13 de enero de 2022 el Pleno acordó continuar el trámite.",
+    "settlement": "Se conserva la fecha del Diario, 2021-04-23.",
+    "sources": [
+      "https://www3.congreso.gob.pe/diariodebates/leyesrefconstit/ley31414",
+      "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/consolidado_cambios-a-la-constitucion-de-1993_%5Bfinal%5D.pdf"
+    ]
+  },
+  {
+    "unit": "ley-31042",
+    "detail": "La edición de 2026 imprime «31043» en un punto del apéndice. La tabla imprime el proyecto 2772 donde el Diario dice 2472, y la página intercambia los rótulos de sus dos sesiones.",
+    "settlement": "Se conservan el número 31042, el proyecto 2472 y las fechas del Diario.",
+    "sources": [
+      "https://www3.congreso.gob.pe/diariodebates/leyesrefconstit/ley31042",
+      "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/consolidado_cambios-a-la-constitucion-de-1993_%5Bfinal%5D.pdf",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/Constitucion-web_2026.pdf#page=172"
+    ]
+  },
+  {
+    "unit": "ley-26470",
+    "detail": "El título de la página del Congreso describe otro proyecto.",
+    "settlement": "Se conserva el título de la ley publicada.",
+    "sources": [
+      "https://www3.congreso.gob.pe/diariodebates/leyesrefconstit/ley26470",
+      "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682678"
+    ]
+  },
+  {
+    "unit": "ley-26472",
+    "detail": "El título de la página del Congreso describe otro proyecto.",
+    "settlement": "Se conserva el título de la ley publicada.",
+    "sources": [
+      "https://www3.congreso.gob.pe/diariodebates/leyesrefconstit/ley26472",
+      "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682678"
+    ]
+  },
+  {
+    "unit": "ley-31878",
+    "detail": "La tabla del Congreso cita el inciso 8 del artículo 2, el SPIJ el inciso 4, y el apéndice solo el artículo 14-A.",
+    "settlement": "Se conserva el SPIJ, que transcribe el inciso 4 modificado.",
+    "sources": [
+      "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/consolidado_cambios-a-la-constitucion-de-1993_%5Bfinal%5D.pdf",
+      "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682678",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/Constitucion-web_2026.pdf#page=172"
+    ]
+  },
+  {
+    "unit": "ley-31988",
+    "detail": "La tabla del Congreso resume la reforma como «Artículo 90, inciso 5» e imprime el proyecto 2023 donde el Diario dice 2053.",
+    "settlement": "Se conservan los artículos de la publicación oficial y el proyecto 2053.",
+    "sources": [
+      "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/consolidado_cambios-a-la-constitucion-de-1993_%5Bfinal%5D.pdf",
+      "https://busquedas.elperuano.pe/dispositivo/NL/2272076-2"
+    ]
+  },
+  {
+    "unit": "ley-26623",
+    "detail": "El acta dice que la ley tuvo 26 votos en contra. El Presidente del Congreso anunció 28.",
+    "settlement": "Se registran solo los 63 votos a favor, en los que coinciden las dos versiones.",
+    "sources": [
+      "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/3C3510F42CCCB3B3052578160059FBDA/$FILE/SLO-1995-15D.pdf#page=69"
+    ]
+  },
+  {
+    "unit": "ley-27163",
+    "detail": "La ficha de seguimiento del proyecto da la aprobación el 7 de julio de 1999. La hoja de votación es del 8 de julio.",
+    "settlement": "Se registra la fecha de la hoja, 1999-07-08.",
+    "sources": [
+      "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/1FAAF263E153B9FD05256CE1006A3228",
+      "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/7e5731083a35ba1f05257ea60070edd0/$FILE/AV0305819990708.pdf#page=2"
+    ]
+  },
+  {
+    "unit": "ley-27369",
+    "detail": "La ficha de seguimiento del proyecto da la aprobación el 13 de noviembre de 2000. La hoja de votación es del 14 de noviembre.",
+    "settlement": "Se registra la fecha de la hoja, 2000-11-14.",
+    "sources": [
+      "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso/0DF9B828FDBE3ADD05256CE1006D59AC",
+      "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/23115a1c6ba907a9052576c0005314d3/$FILE/AV0073714112000.pdf#page=2"
+    ]
+  },
+  {
+    "unit": "ley-28961",
+    "detail": "La ficha de seguimiento del proyecto llama segunda votación a la del 19 de enero de 2007. El expediente titula su hoja «Dispensa de segunda votación».",
+    "settlement": "Se registra como exoneración de la segunda votación.",
+    "sources": [
+      "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/0566B9646F60F969052571CD00779093",
+      "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/d77119613ec0201a0525729600502721/$FILE/AVDSV00044190107.pdf#page=2"
+    ]
+  },
+  {
+    "unit": "ley-31032",
+    "detail": "La ficha de seguimiento del proyecto da sus dos votaciones el 4 de julio de 2020. Las hojas son del 3 de julio.",
+    "settlement": "Se registra la fecha de las hojas, 2020-07-03.",
+    "sources": [
+      "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/AA4BBEA8F9A5041305258582005B577D",
+      "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNTS00667-20200703.pdf#page=1"
+    ]
+  },
+  {
+    "unit": "ley-31751",
+    "detail": "El portal del Congreso rotula como aprobada la reconsideración del 11 de mayo de 2023. El registro de votación imprime 24 votos a favor, 80 en contra y 1 abstención.",
+    "settlement": "La reconsideración fue rechazada. El paso conserva el rótulo del portal y no lleva recuento.",
+    "sources": [
+      "https://wb2server.congreso.gob.pe/spley-portal/#/expediente/2021/3991",
+      "https://api.congreso.gob.pe/spley-portal-service/archivo/MTAyMTM0/pdf"
+    ]
+  },
+  {
+    "unit": "ley-30558",
+    "detail": "El rótulo de un enlace de la página del Congreso dice 30588.",
+    "settlement": "Se conserva 30558, el número de la ley enlazada.",
+    "sources": [
+      "https://www3.congreso.gob.pe/diariodebates/leyesrefconstit/ley30558"
+    ]
+  },
+  {
+    "unit": "ley-28389",
+    "detail": "Un enlace de la página del Congreso lleva a un documento de 2014.",
+    "settlement": "No se usa ese documento como fuente.",
+    "sources": [
+      "https://www3.congreso.gob.pe/diariodebates/leyesrefconstit/ley28389"
+    ]
+  },
+  {
+    "unit": "ley-30305",
+    "detail": "El Diario de los Debates del 5 de marzo de 2015 imprime «191, 194 y 230». La ley modifica el artículo 203.",
+    "settlement": "Se conserva el artículo 203 de la ley publicada.",
+    "sources": [
+      "https://www3.congreso.gob.pe/diariodebates/leyesrefconstit/ley30305",
+      "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682678"
+    ]
+  },
+  {
+    "unit": "ley-31590",
+    "detail": "El portal del Congreso rotula como aprobada la reconsideración del 13 de octubre de 2022. El registro de votación imprime 38 votos a favor, 64 en contra y 7 abstenciones.",
+    "settlement": "La reconsideración fue rechazada. El paso conserva el rótulo del portal y no lleva recuento.",
+    "sources": [
+      "https://wb2server.congreso.gob.pe/spley-portal/#/expediente/2021/1120",
+      "https://api.congreso.gob.pe/spley-portal-service/archivo/NTkwMzI=/pdf"
+    ]
+  },
+  {
+    "unit": "ley-31962",
+    "detail": "El portal del Congreso rotula como aprobada la reconsideración del 14 de setiembre de 2023. El registro de votación imprime 31 votos a favor, 69 en contra y 6 abstenciones.",
+    "settlement": "La reconsideración fue rechazada. El paso conserva el rótulo del portal y no lleva recuento.",
+    "sources": [
+      "https://wb2server.congreso.gob.pe/spley-portal/#/expediente/2021/3678",
+      "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU4NTQy/pdf"
+    ]
+  },
+  {
+    "unit": "ley-31967",
+    "detail": "El portal del Congreso rotula como aprobada la exoneración de la segunda votación del 18 de octubre de 2023. El registro de votación imprime 62 votos a favor, 6 en contra y 35 abstenciones.",
+    "settlement": "La exoneración no alcanzó los votos requeridos. El paso conserva el rótulo del portal y no lleva recuento.",
+    "sources": [
+      "https://wb2server.congreso.gob.pe/spley-portal/#/expediente/2021/909",
+      "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3NDE5/pdf"
+    ]
+  },
+  {
+    "unit": "ley-32153",
+    "detail": "El portal del Congreso rotula como aprobada la reconsideración del 9 de octubre de 2024. El registro de votación imprime 32 votos a favor, 58 en contra y 12 abstenciones.",
+    "settlement": "La reconsideración fue rechazada. El paso conserva el rótulo del portal y no lleva recuento.",
+    "sources": [
+      "https://wb2server.congreso.gob.pe/spley-portal/#/expediente/2021/5172",
+      "https://api.congreso.gob.pe/spley-portal-service/archivo/MjgyOTM0/pdf"
+    ]
+  },
+  {
+    "unit": "ley-32191",
+    "detail": "El portal del Congreso rotula como aprobada la reconsideración del 20 de noviembre de 2024. El registro de votación imprime 8 votos a favor, 85 en contra y 2 abstenciones.",
+    "settlement": "La reconsideración fue rechazada. El paso conserva el rótulo del portal y no lleva recuento.",
+    "sources": [
+      "https://wb2server.congreso.gob.pe/spley-portal/#/expediente/2021/1978",
+      "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEwMDg5/pdf"
+    ]
+  },
+  {
+    "unit": "ley-32191",
+    "detail": "El archivo de la exoneración de la segunda votación del 27 de abril de 2023 repite la hoja de la primera votación.",
+    "settlement": "La exoneración no lleva recuento, porque el portal no publica su hoja.",
+    "sources": [
+      "https://wb2server.congreso.gob.pe/spley-portal/#/expediente/2021/1978",
+      "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIyMjI2/pdf"
+    ]
+  },
+  {
+    "unit": "ley-32335",
+    "detail": "El portal del Congreso rotula como aprobada la reconsideración del 4 de abril de 2024. El registro de votación imprime 39 votos a favor, 37 en contra y 6 abstenciones.",
+    "settlement": "La reconsideración fue rechazada. El paso conserva el rótulo del portal y no lleva recuento.",
+    "sources": [
+      "https://wb2server.congreso.gob.pe/spley-portal/#/expediente/2021/343",
+      "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYyNzEz/pdf"
+    ]
+  },
+  {
+    "unit": "expediente-00019-2021-pi-tc",
+    "detail": "El apéndice fecha la sentencia el 11 de noviembre de 2021, día de su expedición. La publicación oficial es del 26 de noviembre.",
+    "settlement": "Los efectos se cuentan desde el día siguiente a la publicación, 2021-11-27.",
+    "sources": [
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/Constitucion-web_2026.pdf#page=172",
+      "https://www.tc.gob.pe/jurisprudencia/2021/00019-2021-AI.pdf"
+    ]
+  },
+  {
+    "unit": "87",
+    "detail": "El SPIJ rotula el cambio de la Ley 31988 como «Párrafo» y transcribe el artículo completo.",
+    "settlement": "Se registra la sustitución del artículo, como en la publicación oficial.",
+    "sources": [
+      "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682678",
+      "https://busquedas.elperuano.pe/dispositivo/NL/2272076-2"
+    ]
+  },
+  {
+    "unit": "89",
+    "detail": "El SPIJ rotula el cambio de la Ley 32189 como «Párrafo tercero» y transcribe el artículo completo.",
+    "settlement": "Se registra la sustitución del artículo, como en la publicación oficial.",
+    "sources": [
+      "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H682678",
+      "https://busquedas.elperuano.pe/dispositivo/NL/2352508-2"
+    ]
+  }
+]

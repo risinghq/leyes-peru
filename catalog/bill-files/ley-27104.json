@@ -1,0 +1,37 @@
+{
+  "bill": "03312/1997-CR",
+  "joined_bills": [
+    "03602/1997-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03312",
+  "steps": [
+    {
+      "date": "1998-12-14",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 77 votos a favor, ninguno en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/c7534685d091317d05257e3f005b31a5/$FILE/AV03312141298.pdf#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "1999-04-15",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 58 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/18ed33b77756ed3605257e3f005e0ec9/$FILE/AV03312150499.pdf#page=2",
+      "tally": {
+        "in_favor": 58,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "1999-05-12",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27104",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/3ad5ce06d620537505257e3f005eaca1/$FILE/L27104.pdf"
+    }
+  ]
+}

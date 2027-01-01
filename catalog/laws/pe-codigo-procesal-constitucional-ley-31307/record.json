@@ -1,0 +1,23 @@
+{
+  "title": "Nuevo Código Procesal Constitucional",
+  "state": "verified",
+  "inventory_row": "7",
+  "start": "2021-07-24",
+  "articles": 124,
+  "captures": [
+    {
+      "id": "H1288461",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-codigo-procesal-constitucional-ley-31307",
+    "date": "2024-11-06",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^POR TANTO:$[\\s\\S]*\\Z"
+    ]
+  }
+}

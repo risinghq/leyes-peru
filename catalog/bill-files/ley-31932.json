@@ -1,0 +1,127 @@
+{
+  "bill": "02002/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-11-14",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31932 - LEY QUE MODIFICA LA LEY 28970, LEY QUE CREA EL REGISTRO DE DEUDORES ALIMENTARIOS MOROSOS, A FIN DE DISPONER LA INSCRIPCIÓN DEL DEUDOR ALIMENTARIO MOROSO A SOLICITUD DE PARTE"
+    },
+    {
+      "date": "2023-11-13",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31932"
+    },
+    {
+      "date": "2023-11-13",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 28970, LEY QUE CREA EL REGISTRO DE DEUDORES ALIMENTARIOS MOROSOS, A FIN DE DISPONER LA INSCRIPCIÓN DEL DEUDOR ALIMENTARIO MOROSO A SOLICITUD DE PARTE (INSISTENCIA)"
+    },
+    {
+      "date": "2023-11-02",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 99 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTYyMDI2/pdf",
+      "tally": {
+        "in_favor": 99,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2023-08-29",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 29 DE AGOSTO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-05-31",
+      "state": "CON DICTAMEN",
+      "detail": "Mujer y Familia · EN MAYORÍA - INSISTENCIA - LEY QUE CREA EL REGISTRO DE DEUDORES ALIMENTARIOS MOROSOS, A FIN DE DISPONER LA INSCRIPCIÓN DEL DEUDOR ALIMENTARIO MOROSO A SOLICITUD DE PARTE (EN RELATORÍA 31/05/2023)"
+    },
+    {
+      "date": "2023-03-13",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · POR UNANIMIDAD - INSISTENCIA - LEY QUE MODIFICA LA LEY 28970, LEY QUE CREA EL REGISTRO DE DEUDORES ALIMENTARIOS MOROSOS, A FIN DE DISPONER LA INSCRIPCIÓN DEL DEUDOR ALIMENTARIO MOROSO A SOLICITUD DE PARTE"
+    },
+    {
+      "date": "2023-01-27",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos · Mujer y Familia"
+    },
+    {
+      "date": "2023-01-27",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR LA PRESIDENTE DE LA REPÚBLICA"
+    },
+    {
+      "date": "2023-01-12",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 128 - LEY QUE MODIFICA LA LEY 28970, LEY QUE CREA EL REGISTRO DE DEUDORES ALIMENTARIOS MOROSOS, A FIN DE DISPONER LA INSCRIPCIÓN DEL DEUDOR ALIMENTARIO MOROSO A SOLICITUD DE PARTE"
+    },
+    {
+      "date": "2022-12-29",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN DEL TEXTO SUSTITUTORIO APROBADO · 95 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjgyNzk=/pdf",
+      "tally": {
+        "in_favor": 95,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2022-11-28",
+      "state": "APROBADO",
+      "detail": "ACLARACIÓN PRESENTADA POR LA COMISIÓN DE JUSTICIA",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTYyMDMz/pdf"
+    },
+    {
+      "date": "2022-11-17",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 89 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTYyMDQ4/pdf",
+      "tally": {
+        "in_favor": 89,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2022-11-17",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 86 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTYyMDUz/pdf",
+      "without_list": "El acta del Pleno solo da el total. El archivo de este paso repite la hoja de la exoneración.",
+      "tally": {
+        "in_favor": 86,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-11-15",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 15 DE NOVIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-11-04",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28970, LEY QUE CREA EL REGISTRO DE DEUDORES ALIMENTARIOS MOROSOS, A FIN DE DISPONER LA INSCRIPCIÓN DEL DEUDOR ALIMENTARIO MOROSO A SOLICITUD DE PARTE (EN RELATORÍA 07/11/2022)"
+    },
+    {
+      "date": "2022-08-18",
+      "state": "CON DICTAMEN",
+      "detail": "Mujer y Familia · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28970, LEY QUE CREA EL REGISTRO DE DEUDORES ALIMENTARIOS MOROSOS, A FIN DE PROMOVER LA INSCRIPCIÓN DEL DEUDOR A SOLICITUD DE PARTE EN DICHO REGISTRO"
+    },
+    {
+      "date": "2022-05-16",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos · Mujer y Familia"
+    },
+    {
+      "date": "2022-05-11",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE PROMUEVE LA INSCRIPCIÓN DE PARTE EN EL REGISTRO DE DEUDORES ALIMENTARIOS MOROSOS"
+    }
+  ]
+}

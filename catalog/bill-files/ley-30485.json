@@ -1,0 +1,54 @@
+{
+  "bill": "02660/2013-CR",
+  "joined_bills": [
+    "05275/2015-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/02660",
+  "steps": [
+    {
+      "date": "2016-05-12",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 79 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/113d83c65d20d59a0525807b006917eb/$FILE/AV0266020160512.pdf#page=2",
+      "tally": {
+        "in_favor": 79,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2016-05-12",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 79 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/44f47a9d150d7ce70525807b00694928/$FILE/ESV0266020160512.pdf#page=2",
+      "tally": {
+        "in_favor": 79,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2016-06-09",
+      "state": "ACLARACIÓN APROBADA EN EL PLENO",
+      "detail": "El Pleno aprobó la aclaración del texto por 80 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/a5b5ea111181ca330525807b006af1b3/$FILE/AV0266020160609.pdf#page=2",
+      "tally": {
+        "in_favor": 80,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2016-06-09",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 02660/2013-CR imprime «Aprobado - Aclaración sobre la rectificación de errores materiales contenidos en el texto sustitutorio del Proyecto de Ley».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/B2F32B94EDDF03E9052583850063A72B"
+    },
+    {
+      "date": "2016-07-07",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30485",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30485-LEY.pdf"
+    }
+  ]
+}

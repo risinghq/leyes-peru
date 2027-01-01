@@ -1,0 +1,26 @@
+[
+  {
+    "unit": "29",
+    "begins": "Para el caso de inhabilitación por enfermedad",
+    "kind": "reference-erratum",
+    "detail": "La referencia omite el último párrafo del artículo, que la separata especial del 13 de noviembre de 2025 imprime.",
+    "sources": [
+      "https://www3.congreso.gob.pe/Docs/comisiones2025/constitucion/files/reglamento_congreso.pdf#page=7"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "los congresistas no son responsables",
+    "kind": "reference-erratum",
+    "detail": "La referencia intercala antes del artículo 26 un párrafo que la separata especial no imprime.",
+    "sources": [
+      "https://www3.congreso.gob.pe/Docs/comisiones2025/constitucion/files/reglamento_congreso.pdf#page=7"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "waldemar jose cerron rojas",
+    "kind": "not-of-the-law",
+    "detail": "La fórmula de publicación y las firmas."
+  }
+]

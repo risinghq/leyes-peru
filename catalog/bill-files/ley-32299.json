@@ -1,0 +1,76 @@
+{
+  "bill": "10324/2024-JNE",
+  "joined_bills": [
+    "09952/2024-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-04-11",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32299 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, PARA REGULAR EL RECUENTO DE VOTOS."
+    },
+    {
+      "date": "2025-04-07",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 236 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, PARA REGULAR EL RECUENTO DE VOTOS"
+    },
+    {
+      "date": "2025-04-02",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA) · 70 votos a favor, 22 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEwMDU0/pdf",
+      "tally": {
+        "in_favor": 70,
+        "against": 22,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2025-03-20",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (NO ALCANZÓ EL NÚMERO DE VOTOS)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEwMDY3/pdf"
+    },
+    {
+      "date": "2025-03-20",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 69 votos a favor, 26 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzEwMDY5/pdf",
+      "tally": {
+        "in_favor": 69,
+        "against": 26,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2025-03-20",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE CONSTITUCIÓN (RECHAZADA)"
+    },
+    {
+      "date": "2025-03-20",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, PARA REGULAR EL RECUENTO DE VOTOS"
+    },
+    {
+      "date": "2025-03-20",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 20 DE MARZO DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-03-12",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, PARA REGULAR EL RECUENTO DE VOTOS (EN RELATORÍA 12/03/2025)"
+    },
+    {
+      "date": "2025-02-25",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento"
+    },
+    {
+      "date": "2025-02-25",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, PARA GARANTIZAR LA INTEGRIDAD DEL VOTO"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Ley Orgánica del Jurado Nacional de Elecciones",
+  "state": "verified",
+  "inventory_row": "70005",
+  "start": "1995-06-22",
+  "articles": 43,
+  "captures": [
+    {
+      "id": "H767437",
+      "first_line": "TITULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al Presidente de la República para su promulgación."
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-organica-jurado-nacional-elecciones-ley-26486",
+    "date": "2021-05-16",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  }
+}

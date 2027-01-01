@@ -1,0 +1,26 @@
+{
+  "bill": "03531/1997-CR",
+  "joined_bills": [
+    "03561/1997-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/DDECD10F01BC9EBA05256D810053DB1B",
+  "steps": [
+    {
+      "date": "1999-11-04",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El acta identifica los Proyectos 3531 y 3561/97-CR y registra la aprobación de la modificación de los artículos 46, 241, 389 y 393 del Código Civil por 62 votos a favor, 6 en contra y 17 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/sicr/RedacActas/Actas.nsf/actas/DDECD10F01BC9EBA05256D810053DB1B",
+      "tally": {
+        "in_favor": 62,
+        "against": 6,
+        "abstain": 17
+      }
+    },
+    {
+      "date": "1999-11-14",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27201, Ley que modifica los artículos 46, 241 inciso 1, 389 y 393 del Código Civil.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27201.pdf"
+    }
+  ]
+}

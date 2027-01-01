@@ -1,0 +1,31 @@
+[
+  {
+    "unit": "7",
+    "annotation": "Tabla 2, sustituida por la Primera Disposición Final del Decreto Supremo N° 097-2004-EF, publicada el 21-07-2004, cuyo texto es el siguiente:",
+    "action": "replace",
+    "reason": "La nota no usa la forma común «tabla sustituida» y cambia solo la Tabla 2.",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/3BhEJGpXqnDB-dQQujnnN7/*/NL20040721.pdf",
+    "act": "decreto-supremo-097-2004-ef",
+    "start": "Tabla 2: Aplicable"
+  },
+  {
+    "unit": "3",
+    "annotation": "Acápite modificado por el Artículo Único del Decreto Legislativo N° 1270, publicado el 20 diciembre 2016, el mismo que entró en vigencia el 1 de enero del 2017, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "(i) Cuyo domicilio"
+    ],
+    "reason": "El acápite se rotula «(i)» en el texto anterior y «i)» en el nuevo.",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/0EgoCjuOKPVAIQh-GUdPxb/*/NL20161220.pdf"
+  },
+  {
+    "unit": "3",
+    "annotation": "Acápite modificado por el Artículo Único del Decreto Legislativo N° 1270, publicado el 20 diciembre 2016, el mismo que entró en vigencia el 1 de enero del 2017, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "(ii) Que efectúen"
+    ],
+    "reason": "El acápite se rotula «(i)» en el texto anterior y «i)» en el nuevo.",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/0EgoCjuOKPVAIQh-GUdPxb/*/NL20161220.pdf"
+  }
+]

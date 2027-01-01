@@ -1,0 +1,132 @@
+{
+  "bill": "07204/2023-CR",
+  "joined_bills": [
+    "00819/2021-CR",
+    "01552/2021-CR",
+    "01775/2021-CR",
+    "04660/2022-CR",
+    "05374/2022-CR",
+    "05396/2022-CR",
+    "05944/2023-CR",
+    "06498/2023-CR",
+    "06574/2023-CR",
+    "06707/2023-CR",
+    "07175/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-10-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32130 - LEY QUE MODIFICA EL CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, PARA FORTALECER LA INVESTIGACIÓN DEL DELITO COMO FUNCIÓN DE LA POLICÍA NACIONAL DEL PERÚ Y AGILIZAR LOS PROCESOS PENALES"
+    },
+    {
+      "date": "2024-10-09",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32130"
+    },
+    {
+      "date": "2024-09-25",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 018 - LEY QUE MODIFICA EL CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, PARA FORTALECER LA INVESTIGACIÓN DEL DELITO COMO FUNCIÓN DE LA POLICÍA NACIONAL DEL PERÚ Y AGILIZAR LOS PROCESOS PENALES"
+    },
+    {
+      "date": "2024-09-18",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN (APROBADA) · 70 votos a favor, 18 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg3MDE3/pdf",
+      "tally": {
+        "in_favor": 70,
+        "against": 18,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2024-09-12",
+      "state": "ACLARACIÓN",
+      "detail": "ACLARACIÓN AL TEXTO SUSTITUTORIO DEL PROYECTO 819 Y OTROS APROBADO EN LA SESIÓN DEL PLENO DEL 4 DE SETIEMBRE DE 2024 (DEJA SIN EFECTO OFICIO 046) - (EN RELATORÍA 12/09/2024)"
+    },
+    {
+      "date": "2024-09-04",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 71 votos a favor, 24 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg2OTg0/pdf",
+      "tally": {
+        "in_favor": 71,
+        "against": 24,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2024-09-04",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE PASE A LA COMISIÓN DE CONSTITUCIÓN (RECHAZADA)"
+    },
+    {
+      "date": "2024-08-22",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg2OTYy/pdf"
+    },
+    {
+      "date": "2024-08-22",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN PRESENTADA POR LAS CONGRESISTAS BAZÁN NARRO, CORTEZ AGUIRRE, LUQUE IBARRA Y PAREDES PIQUÉ"
+    },
+    {
+      "date": "2024-08-22",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 71 votos a favor, 29 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg2OTQw/pdf",
+      "tally": {
+        "in_favor": 71,
+        "against": 29,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2024-08-22",
+      "state": "EN DEBATE - PLENO",
+      "detail": "DURANTE LA SESIÓN DEL PLENO SE ACUMULARON LOS PROYECTOS DE LEY 5374 Y 6707 AL TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA"
+    },
+    {
+      "date": "2024-08-22",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA RETORNE A LA COMISIÓN DE JUSTICIA (RECHAZADA)"
+    },
+    {
+      "date": "2024-08-22",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, PARA FORTALECER LA INVESTIGACIÓN DEL DELITO COMO FUNCIÓN DE LA POLICÍA NACIONAL DEL PERÚ Y AGILIZAR LOS PROCESOS PENALES (16:37 HORAS)"
+    },
+    {
+      "date": "2024-08-22",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, PARA FORTALECER LA INVESTIGACIÓN DEL DELITO COMO FUNCIÓN DE LA POLICÍA NACIONAL DEL PERÚ Y AGILIZAR LOS PROCESOS PENALES"
+    },
+    {
+      "date": "2024-08-20",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 20 DE AGOSTO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-06-28",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, PARA FORTALECER LA INVESTIGACIÓN DEL DELITO COMO FUNCIÓN DE LA POLICÍA NACIONAL DEL PERÚ Y AGILIZAR LOS PROCESOS PENALES (EN RELATORÍA 28/06/2024)"
+    },
+    {
+      "date": "2024-06-10",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PROCESAL PENAL, DECRETO LEGISLATIVO 957, PARA FORTALECER LA INVESTIGACIÓN DEL DELITO COMO FUNCIÓN DE LA POLICÍA NACIONAL DEL PERÚ Y AGILIZAR LOS PROCESOS PENALES"
+    },
+    {
+      "date": "2024-03-08",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2024-03-06",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO N° 957, NUEVO CÓDIGO PROCESAL PENAL, FORTALECIENDO LA LABOR DE LA POLICÍA NACIONAL DEL PERÚ EN EL MARCO DE LAS INVESTIGACIONES"
+    }
+  ]
+}

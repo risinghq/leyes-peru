@@ -1,0 +1,21 @@
+{
+  "title": "Reglamento del Texto Único Ordenado de la Ley de Fomento del Empleo",
+  "state": "verified",
+  "inventory_row": "35",
+  "start": "1996-01-27",
+  "articles": 118,
+  "captures": [
+    {
+      "id": "H769934",
+      "first_line": "TITULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-ley-fomento-empleo-ds-001-96-tr",
+    "date": "2026-06-06",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  }
+}

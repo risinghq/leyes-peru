@@ -1,0 +1,27 @@
+{
+  "title": "Ley de Salud Mental",
+  "state": "verified",
+  "start": "2019-05-24",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-30947",
+      "elperuano-ley-31627",
+      "elperuano-ley-32575"
+    ]
+  },
+  "articles": 43,
+  "captures": [
+    {
+      "id": "H1236049",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su"
+    }
+  ],
+  "additions": {
+    "H1236049:693": {
+      "annotation": "H1236049:737",
+      "act": "ley-31627"
+    }
+  }
+}

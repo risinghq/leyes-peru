@@ -1,0 +1,33 @@
+{
+  "title": "Ley que establece la Política Educativa en materia de Derechos Humanos y Crea un Plan Nacional para su Difusión y Enseñanza",
+  "state": "verified",
+  "start": "2002-05-30",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-27741"
+    ]
+  },
+  "articles": 10,
+  "captures": [
+    {
+      "id": "H826419",
+      "first_line": "Artículo 1.- Obligatoriedad de la difusión y enseñanza de",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su"
+    }
+  ],
+  "quoted_articles": [
+    "H826419:39"
+  ],
+  "own_starts": [
+    {
+      "start": "2003-05-24",
+      "units": [
+        "7"
+      ],
+      "clause": "con excepción de lo prescrito en el Artículo 7 que entrará en vigencia a partir de los 360 (trescientos sesenta) días de su publicación",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27741.pdf",
+      "criterion": "El cómputo excluye el día inicial, como manda el artículo 183 del Código Civil."
+    }
+  ]
+}

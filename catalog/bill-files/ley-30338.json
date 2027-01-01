@@ -1,0 +1,50 @@
+{
+  "bill": "01505/2012-CR",
+  "joined_bills": [
+    "03450/2013-CR",
+    "03911/2014-CR",
+    "03928/2014-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01505",
+  "steps": [
+    {
+      "date": "2015-03-12",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 74 votos a favor, 10 en contra y 8 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/eb8128b6e0792aee05257eae0055ef2d/$FILE/AV0150520150312.pdf#page=2",
+      "tally": {
+        "in_favor": 74,
+        "against": 10,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2015-03-12",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 47 votos a favor, 34 en contra y 7 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/c708a57b145b4df305257eae00561340/$FILE/ESV0150520150312.pdf#page=2",
+      "tally": {
+        "in_favor": 47,
+        "against": 34,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2015-08-20",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el allanamiento a las observaciones por 86 votos a favor, uno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/dff31fef3f6852be05257e22000b22a3/a16aeb1c6a9d255405257f8d005bc3aa/$FILE/AV0150520150820.pdf#page=2",
+      "tally": {
+        "in_favor": 86,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2015-08-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30338",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30338-LEY.pdf"
+    }
+  ]
+}

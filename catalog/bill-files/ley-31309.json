@@ -1,0 +1,35 @@
+{
+  "bill": "00850/2016-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/B8A7D82F30BFAF7305256F260056634D/3AEB103E03F74AA70525809F007C360E",
+  "steps": [
+    {
+      "date": "2021-07-02",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 91 votos a favor, 7 en contra y 2 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0085020210702.pdf#page=2",
+      "tally": {
+        "in_favor": 91,
+        "against": 7,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2021-07-02",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 92 votos a favor, 7 en contra y 2 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0085020210702.pdf#page=2",
+      "tally": {
+        "in_favor": 92,
+        "against": 7,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2021-07-24",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31309. La ficha técnica identifica la norma de modernización y fortalecimiento de los servicios de SUNARP y sus modificaciones al Código Civil.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Ficha_Tecnica_Espanol/31309-FTE.pdf#page=1"
+    }
+  ]
+}

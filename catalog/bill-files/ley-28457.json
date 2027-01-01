@@ -1,0 +1,40 @@
+{
+  "bill": "00060/2001-CR",
+  "joined_bills": [
+    "01455/2001-CR",
+    "01594/2001-CR",
+    "02983/2001-CR",
+    "03618/2002-CR",
+    "04866/2002-CR",
+    "05099/2002-CR",
+    "05781/2002-CR",
+    "07471/2002-CR",
+    "08408/2003-CR",
+    "08837/2003-CR",
+    "09844/2003-CR",
+    "10312/2003-CR",
+    "10772/2003-CR",
+    "10919/2003-CR",
+    "11536/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/D724C9EAA66D07AD05257498006C9634?OpenDocument",
+  "steps": [
+    {
+      "date": "2004-12-13",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto sustitutorio por 88 votos a favor, ninguno en contra y ninguna abstención; la hoja deja constancia de un voto oral adicional a favor de Alvarado Dodero.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/4398f4ac2a9390b8052574980072671f/$FILE/AV00060131204.pdf#page=2",
+      "tally": {
+        "in_favor": 88,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2005-01-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28457",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c6332ae5f52bd3510525748900641dbf/$FILE/L28457.pdf"
+    }
+  ]
+}

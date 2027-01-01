@@ -1,0 +1,96 @@
+{
+  "bill": "12584/2025-CR",
+  "joined_bills": [
+    "12496/2025-CR"
+  ],
+  "steps": [
+    {
+      "date": "2026-07-26",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "FE DE ERRATAS"
+    },
+    {
+      "date": "2026-07-25",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32739 - LEY QUE AUTORIZA UNA NUEVA ESCALA REMUNERATIVA PARA LOS TRABAJADORES DEL INSTITUTO NACIONAL DE DEFENSA DE LA COMPETENCIA Y DE LA PROTECCIÓN DE LA PROPIEDAD INTELECTUAL (INDECOPI) SUJETOS AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728, LEY DE FOMENTO DEL EMPLEO"
+    },
+    {
+      "date": "2026-07-24",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE AUTORIZA UNA NUEVA ESCALA REMUNERATIVA PARA LOS TRABAJADORES DEL INSTITUTO NACIONAL DE DEFENSA DE LA COMPETENCIA Y DE LA PROTECCIÓN DE LA PROPIEDAD INTELECTUAL (INDECOPI) SUJETOS AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728, LEY DE FOMENTO DEL EMPLEO (ACLARACIÓN APROBADA EL 23/6/26)"
+    },
+    {
+      "date": "2026-06-30",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 289 - LEY QUE AUTORIZA UNA NUEVA ESCALA REMUNERATIVA PARA LOS TRABAJADORES DEL INSTITUTO NACIONAL DE DEFENSA DE LA COMPETENCIA Y DE LA PROTECCIÓN DE LA PROPIEDAD INTELECTUAL (INDECOPI) SUJETOS AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728, LEY DE FOMENTO DEL EMPLEO"
+    },
+    {
+      "date": "2026-06-23",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN (APROBADA) · 83 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEwMDAw/pdf",
+      "tally": {
+        "in_favor": 83,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2026-06-22",
+      "state": "ACLARACIÓN",
+      "detail": "CONGRESISTA SOTO REYES, PRESIDENTE DE LA COMISIÓN DE PRESUPUESTO, SOLICITA ACLARACIÓN AL TEXTO APROBADO (DERIVADO A RELATORÍA 22/06/2026 CON RU 2351389)"
+    },
+    {
+      "date": "2026-06-11",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 91 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDA2ODI5/pdf",
+      "tally": {
+        "in_favor": 91,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2026-06-11",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 94 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDA2ODI2/pdf",
+      "tally": {
+        "in_favor": 94,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2026-06-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO - LEY QUE AUTORIZA UNA NUEVA ESCALA REMUNERATIVA PARA LOS TRABAJADORES DEL INSTITUTO NACIONAL DE DEFENSA DELA COMPETENCIA Y DE LA PROTECCIÓN DE LA PROPIEDAD INTELECTUAL (INDECOPI) SUJETOS AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728, LEY DE FOMENTO DEL EMPLEO"
+    },
+    {
+      "date": "2026-05-05",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 5 DE MAYO DE 2026, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2026-04-17",
+      "state": "CON DICTAMEN",
+      "detail": "Presupuesto y Cuenta General de la República · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE AUTORIZA UNA NUEVA ESCALA REMUNERATIVA PARA LOS TRABAJADORES DEL INSTITUTO NACIONAL DE DEFENSA DE LA COMPETENCIA Y DE LA PROTECCIÓN DE LA PROPIEDAD INTELECTUAL (INDECOPI) SUJETOS AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728, LEY DE FOMENTO DEL EMPLEO (DERIVADO A RELATORÍA 17/04/2026)"
+    },
+    {
+      "date": "2025-12-12",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE AUTORIZA UNA NUEVA ESCALA REMUNERATIVA PARA LOS TRABAJADORES DEL INSTITUTO NACIONAL DE DEFENSA DE LA COMPETENCIA Y DE LA PROTECCIÓN DE LA PROPIEDAD INTELECTUAL (INDECOPI), SUJETOS AL RÉGIMEN LABORAL DEL DECRETO LEGISLATIVO 728, LEY DE FOMENTO DEL EMPLEO"
+    },
+    {
+      "date": "2025-09-26",
+      "state": "EN COMISIÓN",
+      "detail": "Presupuesto y Cuenta General de la República · Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · PROYECTO DE LEY DE ACTUALIZACIÓN DE LA ESCALA REMUNERATIVA DE LOS TRABAJADORES DEL INSTITUTO NACIONAL DE DEFENSA DE LA COMPETENCIA Y DE LA PROTECCIÓN DE LA PROPIEDAD INTELECTUAL"
+    },
+    {
+      "date": "2025-09-25",
+      "state": "PRESENTADO",
+      "detail": "PROYECTO DE LEY DE ACTUALIZACIÓN DE LA ESCALA REMUNERATIVA DE LOS TRABAJADORES DEL INSTITUTO NACIONAL DE DEFENSA DE LA COMPETENCIA Y DE LA PROTECCIÓN DE LA PROPIEDAD INTELECTUAL"
+    }
+  ]
+}

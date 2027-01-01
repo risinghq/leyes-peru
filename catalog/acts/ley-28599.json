@@ -1,0 +1,28 @@
+{
+  "title": "Ley 28599. Modifica la Ley de Zona Franca y Zona Comercial de Tacna",
+  "publication": "2005-08-16",
+  "kind": "reform",
+  "law": "pe-ley-zona-franca-tacna-ley-27688",
+  "source": "https://busquedas.elperuano.pe/api/archivo/file/D5I_g1QZqs09LLMrNlgr0o/*/NL20050816.pdf",
+  "commencement": {
+    "start": "2005-12-27",
+    "not_before": "2005-08-17",
+    "clause": "La presente Ley entrará en vigencia a partir de los diez (10) días siguientes a la publicación de su reglamento.",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/D5I_g1QZqs09LLMrNlgr0o/*/NL20050816.pdf",
+    "criterion": "El reglamento es el Decreto Supremo 038-2005-MINCETUR, publicado el 17 de diciembre de 2005 (https://busquedas.elperuano.pe/api/archivo/file/8ADk_ICs4KNBW03RVbsHe2/*/NL20051217.pdf).",
+    "separate_starts": [
+      {
+        "law": "pe-ley-zona-franca-tacna-ley-27688",
+        "units": [
+          "8",
+          "9"
+        ],
+        "start": "2005-08-17",
+        "not_before": "2005-08-17",
+        "clause": "también entrará en vigencia a partir del día siguiente de la publicación de la presente Ley, lo dispuesto en los artículos 3 y 4",
+        "source": "https://busquedas.elperuano.pe/api/archivo/file/D5I_g1QZqs09LLMrNlgr0o/*/NL20050816.pdf",
+        "criterion": "Los artículos 3 y 4 reponen los artículos 8 y 9."
+      }
+    ]
+  }
+}

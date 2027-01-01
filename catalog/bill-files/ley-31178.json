@@ -1,0 +1,46 @@
+{
+  "bill": "01134/2016-CR",
+  "joined_bills": [
+    "03425/2018-CR",
+    "04933/2020-CR",
+    "04953/2019-CR",
+    "04998/2020-CR",
+    "05041/2020-CR",
+    "05051/2020-CR",
+    "05114/2020-CR",
+    "05269/2020-CR",
+    "05389/2020-CR",
+    "05526/2020-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05389",
+  "steps": [
+    {
+      "date": "2021-03-18",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 90 votos a favor, 1 en contra y 13 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV01134-20210318.pdf#page=1",
+      "tally": {
+        "in_favor": 90,
+        "against": 1,
+        "abstain": 13
+      }
+    },
+    {
+      "date": "2021-03-18",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 86 votos a favor, 3 en contra y 12 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/AVESV01134-20210318.pdf#page=1",
+      "tally": {
+        "in_favor": 86,
+        "against": 3,
+        "abstain": 12
+      }
+    },
+    {
+      "date": "2021-04-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31178",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05389"
+    }
+  ]
+}

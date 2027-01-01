@@ -1,0 +1,28 @@
+{
+  "title": "Ley que Regula la Numeración y Publicación de las Leyes, Resoluciones Legislativas y Resoluciones Legislativas del Congreso",
+  "state": "verified",
+  "inventory_row": "100012",
+  "start": "2022-09-23",
+  "articles": 4,
+  "notice": "La primera disposición complementaria final se llamaba «Única» hasta el 19 de setiembre de 2024. La Ley 32120, que agregó la segunda, le dio su nombre actual.",
+  "quoted_articles": [
+    "H1325478:78",
+    "H1325478:82"
+  ],
+  "captures": [
+    {
+      "id": "H1325478",
+      "first_line": "Artículo 1. Objeto de la Ley",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-numeracion-publicacion-leyes-ley-31577",
+    "date": "2026-11-26",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\. Objeto de la Ley$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  }
+}

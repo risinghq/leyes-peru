@@ -1,0 +1,30 @@
+{
+  "title": "Ley de Reforma Magisterial",
+  "state": "verified",
+  "inventory_row": "50001",
+  "start": "2012-11-26",
+  "articles": 79,
+  "captures": [
+    {
+      "id": "H1067993",
+      "first_line": "TÍTULO PRIMERO",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-reforma-magisterial-ley-29944",
+    "date": "2026-05-31",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRIMERO$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true,
+  "printed_tables": [
+    "H1067993:325"
+  ],
+  "repeated_numbers": [
+    "H1067993:2369"
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "unit": "2",
+    "begins": "Esta norma, y las demás pertinentes, serán ig",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «ortos». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00723.pdf"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "corpac asumira la seguridad integral de las instalaciones aeroportuarias asi",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

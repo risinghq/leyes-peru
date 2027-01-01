@@ -1,0 +1,24 @@
+{
+  "bill": "04170/2009-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/LeyesenWeb/18C96CAE1930D2B20525776C006033BB?OpenDocument",
+  "steps": [
+    {
+      "date": "2011-01-27",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó en primera votación por 21 votos a favor, ninguno en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/4f8b7c9996339d9005257864005228df/$FILE/AVP00417027012011.pdf#page=2",
+      "tally": {
+        "in_favor": 21,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2011-02-04",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29660",
+      "source": "https://www2.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29660-LEY.pdf"
+    }
+  ]
+}

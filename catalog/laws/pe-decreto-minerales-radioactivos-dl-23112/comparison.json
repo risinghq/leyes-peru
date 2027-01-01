@@ -1,0 +1,56 @@
+[
+  {
+    "unit": "4",
+    "begins": "Facúltase al IPEN a celebrar contratos para l",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «establecido». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/23112.pdf"
+    ]
+  },
+  {
+    "unit": "7",
+    "begins": "Por razones de interés nacional, previamente",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «Decretos Supremo». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/23112.pdf"
+    ]
+  },
+  {
+    "unit": "8",
+    "begins": "Es de aplicación a la prospección lo dispuest",
+    "kind": "variant",
+    "detail": "La publicación abrevia «inc.»."
+  },
+  {
+    "unit": "12",
+    "begins": "La empresa que haya realizado las actividades",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «realilizar». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/23112.pdf"
+    ]
+  },
+  {
+    "unit": "14",
+    "begins": "Las empresas que hayan realizado la prospecci",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «siguiente». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/23112.pdf"
+    ]
+  },
+  {
+    "unit": "19",
+    "begins": "% máximo de la Renta Neta Reinvertible",
+    "kind": "variant",
+    "detail": "La publicación abrevia «% máximo de la Renta Neta Reinvertible / Índice de Selectividad»."
+  },
+  {
+    "unit": "reference",
+    "begins": "b yacimiento de minerales radiactivos al cuerpo definido que contiene",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

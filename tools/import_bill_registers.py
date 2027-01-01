@@ -12,12 +12,12 @@ from laws import bills
 from laws.corpus import ROOT, to_json
 
 PER_PAGE = 100
-CATALOG = ROOT / "catalogo/proyectos.json"
+CATALOG = ROOT / "catalog/bills.json"
 
 
 def open_periods():
-    """The periods of the portal. Those with a `vista` belong to the historical archive, which is closed."""
-    return [key for key in bills.periods_with_register() if "vista" not in bills.period(key)]
+    """The periods of the portal. Those with a `historical_view` belong to the historical archive, which is closed."""
+    return [key for key in bills.periods_with_register() if "historical_view" not in bills.period(key)]
 
 
 def request(period, chamber, page):
@@ -29,7 +29,7 @@ def request(period, chamber, page):
         "rowStart": (page - 1) * PER_PAGE,
     }
     order = Request(
-        bills.catalog()["fuente"],
+        bills.catalog()["source"],
         data=json.dumps(query).encode("utf-8"),
         headers={"Content-Type": "application/json"},
     )
@@ -61,10 +61,10 @@ def download(period, chamber):
 
 def normalize(row):
     return {
-        "proyecto": row["proyectoLey"],
-        "presentacion": datetime.fromisoformat(row["fecPresentacion"]).date().isoformat(),
-        "estado": row["desEstado"],
-        "titulo": " ".join(row["titulo"].split()),
+        "bill": row["proyectoLey"],
+        "filed": datetime.fromisoformat(row["fecPresentacion"]).date().isoformat(),
+        "state": row["desEstado"],
+        "title": " ".join(row["titulo"].split()),
     }
 
 
@@ -78,18 +78,18 @@ def write(path, rows):
 
 
 def unclassified(rows):
-    known = {state for states in bills.catalog()["disposiciones"].values() for state in states}
-    return sorted({row["estado"] for row in rows} - known)
+    known = {state for states in bills.catalog()["outcomes"].values() for state in states}
+    return sorted({row["state"] for row in rows} - known)
 
 
 def update(period, chamber, register):
-    path = ROOT / register["archivo"]
+    path = ROOT / register["file"]
     rows = download(int(period), chamber)
     earlier = list(bills.read_register(path)) if path.is_file() else []
     changes = list(bills.compare(earlier, rows))
 
     write(path, rows)
-    register |= {"captura": date.today().isoformat(), "registros": len(rows)}
+    register |= {"capture": date.today().isoformat(), "record_count": len(rows)}
     return changes, unclassified(rows)
 
 
@@ -100,16 +100,16 @@ def main():
 
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
     to_classify = []
-    for chamber, register in catalog["periodos"][period]["camaras"].items():
+    for chamber, register in catalog["periods"][period]["chambers"].items():
         changes, states = update(period, chamber, register)
         for change in changes:
             print("\t".join(change))
         to_classify += states
-        print(f"{bills.CHAMBERS[chamber]}: {register['registros']} bills, {len(changes)} changes", file=sys.stderr)
+        print(f"{bills.CHAMBERS[chamber]}: {register['record_count']} bills, {len(changes)} changes", file=sys.stderr)
     CATALOG.write_text(to_json(catalog), encoding="utf-8")
 
     if to_classify:
-        sys.exit(f"Classify these states in catalogo/proyectos.json: {to_classify}")
+        sys.exit(f"Classify these states in catalog/bills.json: {to_classify}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,164 @@
+{
+  "bill": "01620/2021-CR",
+  "joined_bills": [
+    "00882/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2026-04-15",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32582 - LEY QUE MODIFICA LA LEY 27037, LEY DE PROMOCIÓN DE LA INVERSIÓN EN LA AMAZONÍA, PARA LA INNOVACIÓN, REACTIVACIÓN ECONÓMICA Y EQUIDAD DE BENEFICIOS"
+    },
+    {
+      "date": "2026-04-13",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 27037, LEY DE PROMOCIÓN DE LA INVERSIÓN EN LA AMAZONÍA, PARA LA INNOVACIÓN, REACTIVACIÓN ECONÓMICA Y EQUIDAD DE BENEFICIOS (INSISTENCIA)"
+    },
+    {
+      "date": "2026-04-01",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzg4MTU2/pdf"
+    },
+    {
+      "date": "2026-04-01",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "LA CONGRESISTA PAREDES PIQUÉ PLANTEA RECONSIDERACIÓN A LA VOTACIÓN DE INSISTENCIA"
+    },
+    {
+      "date": "2026-04-01",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA · 49 votos a favor, 4 en contra y 7 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzg4MDA2/pdf",
+      "tally": {
+        "in_favor": 49,
+        "against": 4,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2026-03-31",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "PARA LA SESIÓN DEL PLENO DEL 1 DE ABRIL DE 2026"
+    },
+    {
+      "date": "2024-05-14",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 14 DE MAYO DE 2024, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2024-04-25",
+      "state": "CON DICTAMEN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · EN MAYORÍA - INSISTENCIA - LEY QUE MODIFICA LA LEY 27037, LEY DE PROMOCIÓN DE LA INVERSIÓN EN LA AMAZONÍA, PARA LA INNOVACIÓN, REACTIVACIÓN ECONÓMICA Y EQUIDAD DE BENEFICIOS (EN RELATORÍA 25/04/2024)"
+    },
+    {
+      "date": "2022-08-18",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera"
+    },
+    {
+      "date": "2022-08-17",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "date": "2022-07-25",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 247 - LEY QUE MODIFICA LA LEY 27037, LEY DE PROMOCIÓN DE LA INVERSIÓN EN LA AMAZONÍA, PARA LA INNOVACIÓN, REACTIVACIÓN ECONÓMICA Y EQUIDAD DE BENEFICIOS"
+    },
+    {
+      "date": "2022-07-15",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 103 votos a favor, 4 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDQwMDU=/pdf",
+      "tally": {
+        "in_favor": 103,
+        "against": 4,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2022-07-15",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - NUEVO TEXTO SUSTITUTORIO · 101 votos a favor, 4 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDIwODY=/pdf",
+      "tally": {
+        "in_favor": 101,
+        "against": 4,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2022-07-14",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE ECONOMÍA Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-07-13",
+      "state": "CON DICTAMEN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · EN MAYORÍA - NUEVO TEXTO - LEY QUE MODIFICA LA LEY 27037, LEY DE PROMOCIÓN DE LA INVERSIÓN EN LA AMAZONÍA, PARA LA INNOVACIÓN, REACTIVACIÓN ECONÓMICA Y EQUIDAD DE BENEFICIOS (NUEVO TEXTO) - EN RELATORÍA 13/07/22"
+    },
+    {
+      "date": "2022-06-23",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera"
+    },
+    {
+      "date": "2022-06-23",
+      "state": "PRESENTADO",
+      "detail": "AUTÓGRAFA DE LEY OBSERVADA POR EL PODER EJECUTIVO (SE PRECISA QUE ESTA AUTÓGRAFA TENÍA FECHA DE VENCIMIENTO 22, PERO CONSIDERANDO EL FERIADO DEL DÍA 13 SE AMPLÍA UN DÍA MÁS)"
+    },
+    {
+      "date": "2022-06-23",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA DE LEY OBSERVADA POR EL PODER EJECUTIVO (SE PRECISA QUE ESTA AUTÓGRAFA TENÍA FECHA DE VENCIMIENTO 22, PERO CONSIDERANDO EL FERIADO DEL DÍA 13 SE AMPLÍA UN DÍA MÁS)"
+    },
+    {
+      "date": "2022-06-01",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 165 - LEY DE PROMOCIÓN DE LA AMAZONÍA PARA LA INNOVACIÓN, REACTIVACIÓN ECONÓMICA Y EQUIDAD DE BENEFICIOS"
+    },
+    {
+      "date": "2022-05-26",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 99 votos a favor, 0 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEzNDk0/pdf",
+      "tally": {
+        "in_favor": 99,
+        "against": 0,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2022-05-26",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 100 votos a favor, 0 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE5Njc=/pdf",
+      "tally": {
+        "in_favor": 100,
+        "against": 0,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2022-05-24",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 23 DE MAYO DE 2022, LO INCLUYÓ EN LA AGENDA DEL PLENO"
+    },
+    {
+      "date": "2022-05-05",
+      "state": "CON DICTAMEN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY DE PROMOCIÓN DE LA AMAZONÍA, PARA LA INNOVACIÓN, REACTIVACIÓN ECONÓMICA Y EQUIDAD DE BENEFICIOS (EN RELATORÍA 05/05/22)"
+    },
+    {
+      "date": "2022-04-06",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera"
+    },
+    {
+      "date": "2022-04-04",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE INCLUYE A LA PROVINCIA DE CUTERVO, DEPARTAMENTO DE CAJAMARCA, COMO BENEFICIARIO DE LA LEY 27037, LEY DE LA PROMOCIÓN DE LA INVERSIÓN EN LA AMAZONÍA"
+    }
+  ]
+}

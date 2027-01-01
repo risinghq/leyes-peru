@@ -1,0 +1,20 @@
+[
+  {
+    "unit": "7",
+    "begins": "Créase el PROGRAMA DE APOYO A LA LABOR ALIMEN",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "reference",
+    "begins": "02 12 91 ley n 25307 declara de prioritario i",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unit": "reference",
+    "begins": "co por tanto o mando se publique y cumpla alb",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

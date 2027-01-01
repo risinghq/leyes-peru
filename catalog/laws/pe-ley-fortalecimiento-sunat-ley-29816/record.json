@@ -1,0 +1,41 @@
+{
+  "title": "Ley de Fortalecimiento de la SUNAT",
+  "state": "verified",
+  "start": "2011-12-23",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-29816",
+      "elperuano-decreto-de-urgencia-017-2019",
+      "elperuano-decreto-legislativo-1160",
+      "elperuano-decreto-legislativo-1315"
+    ]
+  },
+  "own_starts": [
+    {
+      "start": "2013-01-01",
+      "units": [
+        "5"
+      ],
+      "clause": "El quinto párrafo del artículo 5 de la presente Ley, que entrará en vigencia el 1 de enero de 2013.",
+      "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1045658",
+      "paragraph": "Igualmente, le corresponde"
+    },
+    {
+      "start": "2012-01-02",
+      "units": [
+        "complementarias-finales-septima"
+      ],
+      "clause": "La Séptima Disposición Complementaria Final de la presente Ley, que entrará en vigencia el 2 de enero de 2012.",
+      "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H1045658"
+    }
+  ],
+  "articles": 14,
+  "captures": [
+    {
+      "id": "H1045658",
+      "first_line": "Artículo 1. Objeto de la Ley",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente Constitucional de la"
+    }
+  ]
+}

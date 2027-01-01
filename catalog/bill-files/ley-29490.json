@@ -1,0 +1,51 @@
+{
+  "bill": "02214/2007-CR",
+  "joined_bills": [
+    "02297/2007-CR",
+    "02326/2007-JNE",
+    "02717/2008-CR",
+    "03537/2009-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/02214",
+  "steps": [
+    {
+      "date": "2009-10-22",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 55 votos a favor, 14 en contra y 1 abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/d508d9df1198cc130525765c0048c477/$FILE/AV02214221009.pdf#page=2",
+      "tally": {
+        "in_favor": 55,
+        "against": 14,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2009-10-22",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 52 votos a favor, 14 en contra y 1 abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/ebcc203c59db5cbb0525765c0048efb0/$FILE/AVSV02214221009.pdf#page=2",
+      "tally": {
+        "in_favor": 52,
+        "against": 14,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2009-12-17",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó la insistencia por 63 votos a favor, 16 en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/3a571d52db127535052576c40072190f/$FILE/AV02214171209.pdf#page=2",
+      "tally": {
+        "in_favor": 63,
+        "against": 16,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2009-12-25",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29490",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/99019ebaf595f3c30525769b004f91dc/$FILE/29490.pdf"
+    }
+  ]
+}

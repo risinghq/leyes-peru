@@ -1,0 +1,24 @@
+{
+  "bill": "02011/1996-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/02011",
+  "steps": [
+    {
+      "date": "1996-10-10",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 63 votos a favor, 35 en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/c496168773b3e8760525777d0059bfad/$FILE/AV0201119961010.pdf#page=3",
+      "tally": {
+        "in_favor": 63,
+        "against": 35,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "1996-10-11",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26670",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/cc6287fd9cbcd83f0525777d0058dfd2/$FILE/26670-L.pdf"
+    }
+  ]
+}

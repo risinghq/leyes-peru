@@ -1,0 +1,44 @@
+{
+  "title": "Decreto Legislativo que promueve la transparencia y el derecho de acceso de la ciudadanía al contenido de las decisiones jurisdiccionales",
+  "state": "verified",
+  "start": "2017-01-08",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1342"
+    ]
+  },
+  "articles": 7,
+  "captures": [
+    {
+      "id": "H1171661",
+      "first_line": "Artículo 1.- Objeto",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "quoted_articles": [
+    "H1171661:152"
+  ],
+  "own_starts": [
+    {
+      "start": "2017-03-30",
+      "units": [
+        "complementarias-finales-quinta"
+      ],
+      "clause": "Los párrafos segundo y tercero de la presente norma, entrarán en vigencia conjuntamente con el Decreto Legislativo Nº 1307",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/1471548-2",
+      "paragraph": "El Sistema Nacional Anticorrupción, está compuesto",
+      "criterion": "El Decreto Legislativo 1307 se publicó el 30 de diciembre de 2016 y rige a los noventa días."
+    },
+    {
+      "start": "2017-03-30",
+      "units": [
+        "complementarias-finales-quinta"
+      ],
+      "clause": "Los párrafos segundo y tercero de la presente norma, entrarán en vigencia conjuntamente con el Decreto Legislativo Nº 1307",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/1471548-2",
+      "paragraph": "Las Salas y Juzgados Especializados Anticorrupción",
+      "criterion": "El Decreto Legislativo 1307 se publicó el 30 de diciembre de 2016 y rige a los noventa días."
+    }
+  ]
+}

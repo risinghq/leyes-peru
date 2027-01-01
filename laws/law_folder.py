@@ -1,22 +1,22 @@
-"""The folder of each law in `catalogo/normas`: its record and everything that was decided about it."""
+"""The folder of each law in `catalog/laws`: its record and everything that was decided about it."""
 
 import os
 from functools import cache
 
 from laws.corpus import ROOT, read_json, to_json
 
-LAWS = "catalogo/normas"
-RECORD = "ficha"
+LAWS = "catalog/laws"
+RECORD = "record"
 PARTS = {
     RECORD: "title, state, commencement and captures",
-    "correcciones": "lines that the capture copied wrong",
-    "resoluciones": "decisions about the annotations that the reader cannot apply",
-    "enmiendas": "changes that the capture announces without their text, or later than it",
-    "tablas": "annexed tables that the capture only links to, and their changes",
-    "contraste": "decision about each difference from the publication",
-    "suspensiones": "periods in which an article did not apply",
-    "ultractividad": "repealed articles that still apply",
-    "calendario": "start of the law in each judicial district",
+    "corrections": "lines that the capture copied wrong",
+    "decisions": "decisions about the annotations that the reader cannot apply",
+    "amendments": "changes that the capture announces without their text, or later than it",
+    "tables": "annexed tables that the capture only links to, and their changes",
+    "comparison": "decision about each difference from the publication",
+    "suspensions": "periods in which an article did not apply",
+    "residual-force": "repealed articles that still apply",
+    "calendar": "start of the law in each judicial district",
 }
 
 
@@ -60,12 +60,12 @@ def check():
         raise ValueError(f"files without their record or with an unknown name in {LAWS}: {unknown}")
 
     for key, record in records().items():
-        captures = {part["id"] for part in record["capturas"]}
-        if foreign := {capture_of(correction) for correction in entries(key, "correcciones")} - captures:
+        captures = {part["id"] for part in record["captures"]}
+        if foreign := {capture_of(correction) for correction in entries(key, "corrections")} - captures:
             raise ValueError(f"corrections of {key} to a capture that is not its own: {sorted(foreign)}")
     return len(files) - len(records())
 
 
 def capture_of(correction):
     """The correction points to its line or, if it holds for any line that begins the same, only to its capture."""
-    return correction["linea"].partition(":")[0] if "linea" in correction else correction["captura"]
+    return correction["line"].partition(":")[0] if "line" in correction else correction["capture"]

@@ -1,0 +1,40 @@
+{
+  "title": "Ley que promueve la transformación productiva, competitiva y sostenible del sector agrario con protección social hacia la agricultura moderna",
+  "state": "verified",
+  "start": "2025-09-11",
+  "comparison": {
+    "publications": [
+      "congreso-ley-32434",
+      "elperuano-fe-de-erratas-ley-32434"
+    ]
+  },
+  "articles": 27,
+  "quoted_articles": [
+    "H1415934:493"
+  ],
+  "captures": [
+    {
+      "id": "H1415934",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese a la señora Presidenta de la República para su"
+    }
+  ],
+  "own_starts": [
+    {
+      "start": "2026-01-01",
+      "units": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "complementarias-finales-duodecima"
+      ],
+      "clause": "salvo las disposiciones tributarias relacionadas con el impuesto a la renta y el impuesto general a las ventas, que entran en vigor el 1 de enero de 2026",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32434-TXM.pdf",
+      "criterion": "La ley no enumera esas disposiciones. Son las del capítulo sobre el impuesto a la renta y el IGV, y la que excluye otros regímenes de esos impuestos."
+    }
+  ]
+}

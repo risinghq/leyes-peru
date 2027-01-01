@@ -1,0 +1,32 @@
+{
+  "title": "Ley Orgánica del Registro Nacional de Identificación y Estado Civil",
+  "state": "verified",
+  "inventory_row": "30002",
+  "start": "1995-07-13",
+  "articles": 59,
+  "captures": [
+    {
+      "id": "H767677",
+      "first_line": "TITULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al Presidente"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-organica-reniec-ley-26497",
+    "date": "2025-03-21",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true,
+  "quoted_articles": [
+    "H767677:1014",
+    "H767677:1029"
+  ],
+  "notice": "Los anexos, con los formatos de solicitud, quedan fuera de este archivo.",
+  "without_final_stop": [
+    "H767677:227"
+  ]
+}

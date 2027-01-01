@@ -1,0 +1,44 @@
+[
+  {
+    "unit": "3",
+    "begins": "- Un representante del Concejo Provincial de",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «Consejo Provincial de Cailloma». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/24521.pdf"
+    ]
+  },
+  {
+    "unit": "7",
+    "begins": "b) Las partidas que la Corporación Departamen",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «de Cailloma». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/24521.pdf"
+    ]
+  },
+  {
+    "unit": "8",
+    "begins": "ELECTROPERU, ENTELPERU y los Ministerios de S",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «existencia médica de lo mismos». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/24521.pdf"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "declara de interes nacional y de necesidad publica la promocion",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unit": "6",
+    "begins": "Declárase Reserva Nacional",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «con la dispuesto» por «con lo dispuesto».",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/24521.pdf"
+    ]
+  }
+]

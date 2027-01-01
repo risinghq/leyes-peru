@@ -1,0 +1,49 @@
+{
+  "bill": "00086/2011-CR",
+  "joined_bills": [
+    "00237/2011-CR",
+    "00367/2011-CR",
+    "00468/2011-CR",
+    "00514/2011-CR",
+    "00573/2011-CR",
+    "00666/2011-PE",
+    "00676/2011-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00086",
+  "steps": [
+    {
+      "date": "2012-03-15",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 56 votos a favor, 22 en contra y 3 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/0be647779595e17b05257a0c0072af2e/$FILE/AV0008615032012.pdf#page=2",
+      "tally": {
+        "in_favor": 56,
+        "against": 22,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2012-03-15",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 56 votos a favor, 20 en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/89da5530ac694cb605257a0c00731187/$FILE/ESV0008615032012.pdf#page=2",
+      "tally": {
+        "in_favor": 56,
+        "against": 20,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2012-03-15",
+      "state": "RECHAZADO",
+      "detail": "El Pleno rechazó el dictamen en mayoría, que derogaba el Decreto Legislativo 1057, con 22 votos a favor, 60 en contra y 0 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/723210be1ee57c5205257a0c0072e5de/$FILE/AV0008615032012.-.pdf#page=2"
+    },
+    {
+      "date": "2012-04-06",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29849",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//ExpVirPal/Normas_Legales/29849-LEY.pdf"
+    }
+  ]
+}

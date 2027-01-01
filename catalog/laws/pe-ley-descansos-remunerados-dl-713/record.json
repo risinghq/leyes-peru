@@ -1,0 +1,25 @@
+{
+  "title": "Ley de descansos remunerados de los trabajadores de la actividad privada",
+  "state": "verified",
+  "inventory_row": "110007",
+  "start": "1991-12-08",
+  "articles": 23,
+  "captures": [
+    {
+      "id": "H752413",
+      "first_line": "CAPITULO I",
+      "occurrence": 1,
+      "end_line": "Dado en la Casa de Gobierno"
+    }
+  ],
+  "repeated_numbers": [
+    "H752413:67"
+  ],
+  "comparison": {
+    "compilation": "pe-ley-descansos-remunerados-dl-713",
+    "date": "2023-07-09",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+    ]
+  }
+}

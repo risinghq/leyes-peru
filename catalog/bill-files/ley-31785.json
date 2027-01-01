@@ -1,0 +1,78 @@
+{
+  "bill": "00788/2021-PE",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-06-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31785 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1013, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE CREACIÓN, ORGANIZACIÓN Y FUNCIONES DEL MINISTERIO DEL AMBIENTE, RESPECTO DE LAS FUNCIONES BÁSICAS DEL SERNANP"
+    },
+    {
+      "date": "2023-06-12",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31785"
+    },
+    {
+      "date": "2023-05-30",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 264 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1013, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE CREACIÓN, ORGANIZACIÓN Y FUNCIONES DEL MINISTERIO DEL AMBIENTE, RESPECTO DE LAS FUNCIONES BÁSICAS DEL SERNANP"
+    },
+    {
+      "date": "2023-05-18",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 101 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTE1OTA0/pdf",
+      "tally": {
+        "in_favor": 101,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-05-18",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 100 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTE1OTA1/pdf",
+      "tally": {
+        "in_favor": 100,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-05-17",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 17 DE MAYO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-11-15",
+      "state": "ORDEN DEL DÍA",
+      "detail": ""
+    },
+    {
+      "date": "2022-06-15",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 15 DE JUNIO DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-03-09",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 9 DE MARZO DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2022-01-19",
+      "state": "CON DICTAMEN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1013, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE CREACIÓN, ORGANIZACIÓN Y FUNCIONES DEL MINISTERIO DEL AMBIENTE RESPECTO DE LAS FUNCIONES BÁSICAS DE SERNANP"
+    },
+    {
+      "date": "2021-11-22",
+      "state": "EN COMISIÓN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+    },
+    {
+      "date": "2021-11-18",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1013, DECRETO LEGISLATIVO QUE APRUEBA LA LEY DE CREACIÓN, ORGANIZACIÓN Y FUNCIONES DEL MINISTERIO DEL AMBIENTE"
+    }
+  ]
+}

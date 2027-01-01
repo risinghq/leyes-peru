@@ -1,0 +1,42 @@
+{
+  "bill": "01461/2012-PE",
+  "joined_bills": [
+    "00077/2011-GR",
+    "00180/2011-CR",
+    "00593/2011-CR",
+    "00838/2011-CR",
+    "01485/2012-CR",
+    "01595/2012-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00077",
+  "steps": [
+    {
+      "date": "2012-11-22",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 55 votos a favor, ninguno en contra y 8 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/08312be0220f881a05257afc0050205f/$FILE/AV0146122112012.pdf#page=2",
+      "tally": {
+        "in_favor": 55,
+        "against": 0,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2012-11-22",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 41 votos a favor, 18 en contra y 5 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/612f844b1c5a366a05257afc00504405/$FILE/ESV0146122112012.pdf#page=2",
+      "tally": {
+        "in_favor": 41,
+        "against": 18,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2012-12-20",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29968",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//ExpVirPal/Normas_Legales/29968-LEY.pdf"
+    }
+  ]
+}

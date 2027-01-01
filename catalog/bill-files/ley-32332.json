@@ -1,0 +1,75 @@
+{
+  "bill": "10488/2024-CR",
+  "joined_bills": [
+    "06010/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-05-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32332 - LEY QUE IMPLEMENTA LA PLATAFORMA DENUNCIA DIGITAL PARA EL REGISTRO DE DENUNCIAS DIGITALES POR DELITOS CONTRA EL PATRIMONIO"
+    },
+    {
+      "date": "2025-04-16",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 259 - LEY QUE IMPLEMENTA LA PLATAFORMA DENUNCIA DIGITAL PARA EL REGISTRO DE DENUNCIAS DIGITALES POR DELITOS CONTRA EL PATRIMONIO"
+    },
+    {
+      "date": "2025-04-10",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 76 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzA5OTYz/pdf",
+      "tally": {
+        "in_favor": 76,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2025-04-10",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 77 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjgzMTc1/pdf",
+      "tally": {
+        "in_favor": 77,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2025-04-10",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "EN SESIÓN DEL PLENO DEL 10 DE ABRIL DE 2025, SE ACUMULÓ EL PROYECTO DE LEY 6010 AL PROYECTO DE LEY 10488"
+    },
+    {
+      "date": "2025-04-10",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA (19:25 HORAS) - LEY QUE IMPLEMENTA LA PLATAFORMA DENUNCIA DIGITAL PARA EL REGISTRO DE DENUNCIAS DIGITALES POR DELITOS CONTRA EL PATRIMONIO"
+    },
+    {
+      "date": "2025-04-10",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA (12:11 HORAS) - LEY QUE IMPLEMENTA LA PLATAFORMA DENUNCIA DIGITAL PARA EL REGISTRO DE DENUNCIAS DIGITALES POR DELITOS CONTRA EL PATRIMONIO"
+    },
+    {
+      "date": "2025-04-10",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE IMPLEMENTA LA PLATAFORMA DENUNCIA DIGITAL PARA EL REGISTRO DE DENUNCIAS DIGITALES POR DELITOS CONTRA EL PATRIMONIO"
+    },
+    {
+      "date": "2025-04-07",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE ABRIL DE 2025, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LAS COMISIONES DE JUSTICIA Y DE DEFENSA NACIONAL, Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-03-12",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos · Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "date": "2025-03-11",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE DISPONE LA IMPLEMENTACIÓN DE LA PLATAFORMA “DENUNCIA DIGITAL” PARA LA PRESENTACIÓN DE DENUNCIAS DIGITALES POR DELITOS CONTRA EL PATRIMONIO"
+    }
+  ]
+}

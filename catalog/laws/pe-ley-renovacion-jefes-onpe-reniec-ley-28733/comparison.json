@@ -1,0 +1,23 @@
+[
+  {
+    "unit": "1",
+    "begins": "Puede ser removido por el propio Consejo Naci",
+    "kind": "extraction",
+    "detail": "El lector de la publicación deforma, une o separa palabras, o las lee en otro orden. El impreso dice lo mismo que la captura."
+  },
+  {
+    "unit": "1",
+    "begins": "La renovación en el cargo del Jefe de la Ofic",
+    "kind": "extraction",
+    "detail": "El lector de la publicación deforma, une o separa palabras, o las lee en otro orden. El impreso dice lo mismo que la captura."
+  },
+  {
+    "unit": "2",
+    "begins": "La renovación en el cargo del Jefe del Regist",
+    "kind": "publication-erratum",
+    "detail": "La publicación omite «cargo». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28733.pdf"
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "bill": "02331/1996-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/02331",
+  "steps": [
+    {
+      "date": "1997-01-06",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 92 votos a favor, ninguno en contra y 1 abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/3146DB93B7C1377C052578160059BD3C/$FILE/PLO-1996-25A.pdf#page=6",
+      "tally": {
+        "in_favor": 92,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "1997-01-19",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26745",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/20579cb40e10bad4052581f30053f875/$FILE/26745.pdf"
+    }
+  ]
+}

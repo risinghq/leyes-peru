@@ -1,0 +1,110 @@
+[
+  {
+    "unit": "13",
+    "begins": "Autorízase al Ministerio de Relaciones Exteri",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «artícuo 208o.». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25066.pdf"
+    ]
+  },
+  {
+    "unit": "21",
+    "begins": "04.00 Transferencias Corrientes 20'000,000",
+    "kind": "variant",
+    "detail": "La publicación abrevia «Ctes.»."
+  },
+  {
+    "unit": "21",
+    "begins": "04.00 Transferencia Corrientes 40'000,000",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «Tranferencias Ctes.». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25066.pdf"
+    ]
+  },
+  {
+    "unit": "22",
+    "begins": "El Ministerio de Economía y Finanzas atenderá",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «atenderá, atenderá». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25066.pdf"
+    ]
+  },
+  {
+    "unit": "14",
+    "begins": "04.00 Transferencias Corrientes...... 532'773",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «532'773.00». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25066.pdf"
+    ]
+  },
+  {
+    "unit": "38",
+    "begins": "Precísase que para la aplicación de lo dispue",
+    "kind": "variant",
+    "detail": "La publicación escribe «Leyes Nos. 24790»."
+  },
+  {
+    "unit": "4",
+    "begins": "El Ministerio de Economía y Finanzas proveerá",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "14",
+    "begins": "Público............................. 70,000'0",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "14",
+    "begins": "TOTAL............................... 70,805'6",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "14",
+    "begins": "70,000'000,000",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "14",
+    "begins": "TOTAL 70,805'662,182",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "21",
+    "begins": "EEP 001 : DIGA - Ministerio de la Presidencia",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "21",
+    "begins": "TOTAL I/. 60'000,000",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "58",
+    "begins": "Artículo 14.- Consígnase la suma de VEINTICIN",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "reference",
+    "begins": "autoriza un credito suplementario en el presu",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unit": "reference",
+    "begins": "02 00 bienes ñ_ceeeoe e 19 138 090",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

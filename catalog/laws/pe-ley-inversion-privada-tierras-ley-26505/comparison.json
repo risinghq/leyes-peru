@@ -1,0 +1,38 @@
+[
+  {
+    "unit": "finales-tercera",
+    "begins": "La presente Ley se aprueba",
+    "kind": "publication-erratum",
+    "detail": "El diario oficial imprime «en artículo 106o.», sin «el».",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26505.pdf"
+    ]
+  },
+  {
+    "unit": "finales-cuarta",
+    "begins": "Deróganse todas las disposiciones",
+    "kind": "other-version",
+    "detail": "La publicación original dice «sobre intangibilidad y cambio de uso o propiedad de tierras agrícolas incluyendo las de áreas agrícolas periféricas»; el SPIJ recoge el texto rectificado por una fe de erratas, que no está archivada.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26505.pdf"
+    ]
+  },
+  {
+    "unit": "finales-segunda",
+    "begins": "El Estado garantiza los derechos",
+    "kind": "reference-erratum",
+    "detail": "La copia que tecleó el Congreso escribe «señaladas» sin eñe."
+  },
+  {
+    "unit": "reference",
+    "begins": "a para la adquisicion en propiedad por parte de posesionarios comuneros",
+    "kind": "reference-erratum",
+    "detail": "La copia que tecleó el Congreso escribe «año» sin eñe."
+  },
+  {
+    "unit": "reference",
+    "begins": "comuniquese al senor presidente",
+    "kind": "not-of-the-law",
+    "detail": "Fórmula de promulgación y firmas."
+  }
+]

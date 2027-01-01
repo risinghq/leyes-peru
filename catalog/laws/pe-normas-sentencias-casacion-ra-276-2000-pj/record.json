@@ -1,0 +1,24 @@
+{
+  "title": "Normas para la Publicación de la Separata de Sentencias en Casación en el Diario Oficial El Peruano",
+  "state": "verified",
+  "inventory_row": "100012",
+  "start": "2000-09-01",
+  "articles": 6,
+  "notice": "El SPIJ no publica esta resolución. El texto viene de la compilación de El Peruano, y el artículo 3 original, de la resolución que lo modificó en 2022.",
+  "captures": [
+    {
+      "id": "elperuano-ra-276-2000-pj",
+      "first_line": "Artículo 1.- Aprobar el formato",
+      "occurrence": 1,
+      "end_line": "Regístrese, comuníquese y publíquese."
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-normas-sentencias-casacion-ra-276-2000-pj",
+    "date": "2026-11-26",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.-)",
+      "^Regístrese, comuníquese[\\s\\S]*\\Z"
+    ]
+  }
+}

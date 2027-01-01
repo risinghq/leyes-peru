@@ -1,0 +1,23 @@
+{
+  "title": "Ley General de Electrificación Rural",
+  "state": "verified",
+  "inventory_row": "90015",
+  "start": "2006-06-02",
+  "articles": 22,
+  "captures": [
+    {
+      "id": "H918202",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-electrificacion-rural-ley-28749",
+    "date": "2026-04-26",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^(?:POR TANTO:|Comuníquese al señor Presidente)[\\s\\S]*\\Z"
+    ]
+  }
+}

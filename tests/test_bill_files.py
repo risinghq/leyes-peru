@@ -7,13 +7,13 @@ from tests.support import WithCopy, ask, run_module
 PUBLISHED = "Publicada en el Diario Oficial El Peruano"
 LAW_25291 = "https://www2.congreso.gob.pe/ley/25291"
 LAW_29282 = "https://www2.congreso.gob.pe/ley/29282"
-PUBLICATION_OF_29282 = {"fecha": "2008-11-27", "estado": PUBLISHED.upper(), "detalle": "Ley 29282"}
-BILL_FILE_OF_29282 = {"proyecto": "00155/2006-CR", "acumulados": [], "fuente": LAW_29282}
+PUBLICATION_OF_29282 = {"date": "2008-11-27", "state": PUBLISHED.upper(), "detail": "Ley 29282"}
+BILL_FILE_OF_29282 = {"bill": "00155/2006-CR", "joined_bills": [], "source": LAW_29282}
 
 
 class WithBillFiles(WithCopy):
     def bill_files(self):
-        return {path.stem: self.read(path) for path in (self.copy / "catalogo/expedientes").glob("*.json")}
+        return {path.stem: self.read(path) for path in (self.copy / "catalog/bill-files").glob("*.json")}
 
 
 class ImportTest(WithBillFiles):
@@ -53,14 +53,14 @@ class ImportTest(WithBillFiles):
         without_origin = self.import_captures()
         self.capture("00535-2026-2031-CD", approved, chamber="D")
         complete = self.import_captures()
-        record = self.read("catalogo/expedientes/ley-32758.json")
+        record = self.read("catalog/bill-files/ley-32758.json")
 
         self.assertEqual(without_origin.returncode, 1)
         self.assertIn("00535-2026-2031-CD is not captured", without_origin.stderr)
         self.assertEqual(complete.returncode, 0, complete.stderr)
-        self.assertEqual((record["proyecto"], record["revision"]), ("00535-2026-2031-CD", "00041-2026-2031-S"))
+        self.assertEqual((record["bill"], record["review"]), ("00535-2026-2031-CD", "00041-2026-2031-S"))
         self.assertEqual(
-            [(step["fecha"], step["camara"]) for step in record["seguimientos"]],
+            [(step["date"], step["chamber"]) for step in record["steps"]],
             [("2026-12-24", "S"), ("2026-12-03", "D")],
         )
 
@@ -74,7 +74,7 @@ class ImportTest(WithBillFiles):
         self.assertEqual(self.bill_files(), earlier)
 
     def test_it_dates_in_lima_and_keeps_the_count_that_was_read(self):
-        earlier = self.read("catalogo/expedientes/ley-31751.json")["seguimientos"]
+        earlier = self.read("catalog/bill-files/ley-31751.json")["steps"]
         was_read, unread = ({"proyectoArchivoId": number, "publico": True} for number in (95251, 1))
 
         self.capture(
@@ -86,11 +86,11 @@ class ImportTest(WithBillFiles):
         result = self.import_captures()
 
         self.assertEqual(result.returncode, 0, result.stderr)
-        _, new, again = self.read("catalogo/expedientes/ley-31751.json")["seguimientos"]
-        self.assertEqual(new["fecha"], "2023-05-10")
-        self.assertTrue(new["fuente"].endswith("/archivo/MQ==/pdf"))
-        self.assertNotIn("votos", new)
-        self.assertEqual(again["votos"], {"favor": 76, "contra": 19, "abstencion": 2})
+        _, new, again = self.read("catalog/bill-files/ley-31751.json")["steps"]
+        self.assertEqual(new["date"], "2023-05-10")
+        self.assertTrue(new["source"].endswith("/archivo/MQ==/pdf"))
+        self.assertNotIn("tally", new)
+        self.assertEqual(again["tally"], {"in_favor": 76, "against": 19, "abstain": 2})
         self.assertIn(again, earlier)
 
 
@@ -101,10 +101,10 @@ class AddTest(WithBillFiles):
 
     def test_it_adds_a_valid_record_and_rejects_one_that_is_not_reconciled(self):
         earlier = self.bill_files()
-        step = {"fecha": "1990-12-24", "estado": PUBLISHED.upper(), "detalle": "Ley 25291"}
-        record = {"proyecto": "00263/1990-CR", "acumulados": [], "fuente": LAW_25291, "seguimientos": [step]}
+        step = {"date": "1990-12-24", "state": PUBLISHED.upper(), "detail": "Ley 25291"}
+        record = {"bill": "00263/1990-CR", "joined_bills": [], "source": LAW_25291, "steps": [step]}
 
-        rejected = self.add(record | {"seguimientos": [step | {"fecha": "1990-12-25"}]})
+        rejected = self.add(record | {"steps": [step | {"date": "1990-12-25"}]})
         after_the_rejection = self.bill_files()
         accepted = self.add(record)
 
@@ -115,13 +115,13 @@ class AddTest(WithBillFiles):
         self.assertEqual(self.bill_files(), earlier | {"ley-25291": record})
 
     def test_a_law_without_a_bill_keeps_the_steps_that_cite_their_source(self):
-        published = {"fecha": "1990-12-24", "estado": PUBLISHED.upper(), "detalle": "Ley 25291"}
-        approved = {"fecha": "1990-11-29", "estado": "APROBADO EN EL PLENO", "detalle": "El Pleno aprobó el texto."}
-        record = {"brecha": {"detalle": "El índice no nombra el proyecto.", "fuentes": [LAW_25291]}}
+        published = {"date": "1990-12-24", "state": PUBLISHED.upper(), "detail": "Ley 25291"}
+        approved = {"date": "1990-11-29", "state": "APROBADO EN EL PLENO", "detail": "El Pleno aprobó el texto."}
+        record = {"gap": {"detail": "El índice no nombra el proyecto.", "sources": [LAW_25291]}}
 
-        without_source = self.add(record | {"seguimientos": [published | {"fuente": LAW_25291}, approved]})
-        cited = [step | {"fuente": LAW_25291} for step in (published, approved)]
-        accepted = self.add(record | {"seguimientos": cited})
+        without_source = self.add(record | {"steps": [published | {"source": LAW_25291}, approved]})
+        cited = [step | {"source": LAW_25291} for step in (published, approved)]
+        accepted = self.add(record | {"steps": cited})
         report = ask("bill-file", "ley-25291", root=self.copy)
 
         self.assertIn("step without a source in a law without a bill: ley-25291", without_source.stderr)
@@ -130,11 +130,11 @@ class AddTest(WithBillFiles):
         self.assertIn("1990-11-29\tAPROBADO EN EL PLENO", report.stdout)
 
     def test_it_rejects_a_bill_that_its_register_contradicts(self):
-        record = BILL_FILE_OF_29282 | {"seguimientos": [PUBLICATION_OF_29282]}
+        record = BILL_FILE_OF_29282 | {"steps": [PUBLICATION_OF_29282]}
 
-        other_year = self.add(record | {"proyecto": "00155/2008-CR"}, "ley-29282")
-        absent = self.add(record | {"acumulados": ["09999/2006-CR"]}, "ley-29282")
-        foreign = self.add(record | {"proyecto": "00311/2006-CR"}, "ley-29282")
+        other_year = self.add(record | {"bill": "00155/2008-CR"}, "ley-29282")
+        absent = self.add(record | {"joined_bills": ["09999/2006-CR"]}, "ley-29282")
+        foreign = self.add(record | {"bill": "00311/2006-CR"}, "ley-29282")
 
         self.assertIn("bill different from the register 2006: 00155/2008-CR, printed 00155/2006-CR", other_year.stderr)
         self.assertIn("bill missing from the register 2006: 09999/2006-CR", absent.stderr)
@@ -142,31 +142,31 @@ class AddTest(WithBillFiles):
 
     def test_it_rejects_a_count_that_does_not_approve_or_is_not_the_one_of_its_detail(self):
         cases = {
-            "count contrary to the approval": {"favor": 20, "contra": 44, "abstencion": 0},
-            "count greater than the legal number": {"favor": 99, "contra": 20, "abstencion": 2},
-            "count different from its detail": {"favor": 65, "contra": 0, "abstencion": 0},
-            "malformed count": {"contra": 2, "abstencion": 0},
+            "count contrary to the approval": {"in_favor": 20, "against": 44, "abstain": 0},
+            "count greater than the legal number": {"in_favor": 99, "against": 20, "abstain": 2},
+            "count different from its detail": {"in_favor": 65, "against": 0, "abstain": 0},
+            "malformed count": {"against": 2, "abstain": 0},
         }
         step = {
-            "fecha": "2008-11-06",
-            "estado": "APROBADO EN PRIMERA VOTACIÓN",
-            "detalle": "20 votos a favor y 44 en contra",
+            "date": "2008-11-06",
+            "state": "APROBADO EN PRIMERA VOTACIÓN",
+            "detail": "20 votos a favor y 44 en contra",
         }
 
         for reason, votes in cases.items():
             with self.subTest(reason):
-                steps = [step | {"votos": votes}, PUBLICATION_OF_29282]
-                result = self.add(BILL_FILE_OF_29282 | {"seguimientos": steps}, "ley-29282")
+                steps = [step | {"tally": votes}, PUBLICATION_OF_29282]
+                result = self.add(BILL_FILE_OF_29282 | {"steps": steps}, "ley-29282")
                 self.assertIn(reason, result.stderr)
 
     def test_the_oral_votes_explain_an_approval_that_the_board_does_not_give(self):
         detail = "35 votos a favor y 35 en contra; con los votos orales, 43 a favor y 37 en contra"
-        step = {"fecha": "2008-11-06", "estado": "APROBADO EN PRIMERA VOTACIÓN", "detalle": detail}
-        tie, approved = {"favor": 35, "contra": 35}, {"favor": 43, "contra": 37}
+        step = {"date": "2008-11-06", "state": "APROBADO EN PRIMERA VOTACIÓN", "detail": detail}
+        tie, approved = {"in_favor": 35, "against": 35}, {"in_favor": 43, "against": 37}
 
         def add_with(votes):
-            steps = [step | {"votos": votes, "votos_finales": approved}, PUBLICATION_OF_29282]
-            return self.add(BILL_FILE_OF_29282 | {"seguimientos": steps}, "ley-29282")
+            steps = [step | {"tally": votes, "final_tally": approved}, PUBLICATION_OF_29282]
+            return self.add(BILL_FILE_OF_29282 | {"steps": steps}, "ley-29282")
 
         explained, redundant = add_with(tie), add_with(approved)
 
@@ -181,9 +181,9 @@ class ReportTest(WithCopy):
             ("ley-25291", "APROBADO EN EL PLENO", "El Pleno aprobó el texto por unanimidad."),
             ("ley-25372", "CON DICTAMEN", "Justicia · Por unanimidad, después de la votación."),
         ]:
-            step = {"fecha": "1990-11-29", "estado": state, "detalle": detail}
-            record = {"proyecto": "00263/1990-CR", "acumulados": [], "seguimientos": [step]}
-            self.write(f"catalogo/expedientes/{law}.json", record)
+            step = {"date": "1990-11-29", "state": state, "detail": detail}
+            record = {"bill": "00263/1990-CR", "joined_bills": [], "steps": [step]}
+            self.write(f"catalog/bill-files/{law}.json", record)
 
         result = ask("coverage", root=self.copy)
 

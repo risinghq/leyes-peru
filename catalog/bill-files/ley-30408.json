@@ -1,0 +1,54 @@
+{
+  "bill": "02782/2013-CR",
+  "joined_bills": [
+    "01424/2012-CR",
+    "01795/2012-CR",
+    "02953/2013-CR",
+    "03011/2013-CR",
+    "03027/2013-CR",
+    "03656/2013-CR",
+    "04080/2014-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01424",
+  "steps": [
+    {
+      "date": "2015-10-15",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 69 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/6848c30736589cba052580c1006eb3d4/$FILE/AV0278220151015.pdf#page=2",
+      "tally": {
+        "in_favor": 69,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2015-10-15",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 67 votos a favor, 0 en contra y 0 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/26dff9b5dffd83bf052580c1006edb55/$FILE/ESV0278220151015.pdf#page=2",
+      "tally": {
+        "in_favor": 67,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2015-12-11",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó la insistencia por 65 votos a favor, 1 en contra y 0 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/c79498a21ad53e9a052580c100693fbd/$FILE/AV0142420151211.pdf#page=2",
+      "tally": {
+        "in_favor": 65,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2016-01-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30408",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30408-LEY.pdf"
+    }
+  ]
+}

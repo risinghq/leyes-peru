@@ -1,0 +1,39 @@
+{
+  "bill": "03312/2018-CR",
+  "joined_bills": [
+    "00393/2016-CR",
+    "03643/2018-CR",
+    "03663/2018-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/03312",
+  "steps": [
+    {
+      "date": "2019-04-10",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 79 votos a favor, 6 en contra y 2 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0331220190410.pdf#page=2",
+      "tally": {
+        "in_favor": 79,
+        "against": 6,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2019-04-10",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 74 votos a favor, 6 en contra y 7 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0331220190410.pdf#page=2",
+      "tally": {
+        "in_favor": 74,
+        "against": 6,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2019-04-24",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30933",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30933-LEY.pdf"
+    }
+  ]
+}

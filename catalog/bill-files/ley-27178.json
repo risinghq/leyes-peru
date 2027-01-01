@@ -1,0 +1,51 @@
+{
+  "bill": "03929/1998-CR",
+  "joined_bills": [
+    "03965/1998-CR",
+    "04175/1998-CR",
+    "04177/1998-CR",
+    "04528/1998-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03929",
+  "steps": [
+    {
+      "date": "1999-06-10",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 88 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/7c21fd947fb07d7205257e9f004bf378/$FILE/AV0392919990610---.pdf#page=2",
+      "tally": {
+        "in_favor": 88,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "1999-07-15",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 73 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/a295a51734001f1c05257e9f004834fd/$FILE/AV0392919990715.-.pdf#page=2",
+      "tally": {
+        "in_favor": 73,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "1999-09-09",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 96 votos a favor, ninguno en contra y 1 abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/2eb93aa505c1e8d705257e9e006c5752/$FILE/AV0392919990909-.-.pdf#page=2",
+      "tally": {
+        "in_favor": 96,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "1999-09-29",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27178",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/8235d703ae5a937905257e9e006adceb/$FILE/L27178.pdf"
+    }
+  ]
+}

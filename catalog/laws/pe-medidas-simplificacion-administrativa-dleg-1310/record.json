@@ -1,0 +1,25 @@
+{
+  "title": "Decreto Legislativo que aprueba medidas adicionales de simplificación administrativa",
+  "state": "verified",
+  "start": "2016-12-31",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1310",
+      "elperuano-decreto-de-urgencia-006-2020",
+      "elperuano-decreto-legislativo-1417",
+      "elperuano-decreto-legislativo-1448",
+      "elperuano-decreto-legislativo-1449",
+      "elperuano-ley-31649"
+    ]
+  },
+  "articles": 10,
+  "notice": "El artículo 9 rige desde el primer día hábil del mes siguiente al decreto supremo que lo reglamenta (Primera Disposición Complementaria Final). El archivo no tiene ese decreto y muestra el artículo desde el inicio de la norma.",
+  "captures": [
+    {
+      "id": "H1171036",
+      "first_line": "Artículo 1.- Objeto",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ]
+}

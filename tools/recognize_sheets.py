@@ -22,7 +22,7 @@ from laws import vote_sheets
 
 
 def pending():
-    sources = (step["fuente"].partition("#")[0] for _, step in vote_sheets.steps_without_list())
+    sources = (step["source"].partition("#")[0] for _, step in vote_sheets.steps_without_list())
     return {vote_sheets.document(source): source for source in sources if source.lower().endswith((".pdf", "/pdf"))}
 
 

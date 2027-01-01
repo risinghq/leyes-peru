@@ -1,0 +1,65 @@
+{
+  "bill": "01455/2016-CR",
+  "joined_bills": [
+    "01730/2017-CR",
+    "01744/2017-PJ",
+    "01844/2017-MP",
+    "01852/2017-CR",
+    "01888/2017-CR",
+    "02181/2017-CR",
+    "02580/2017-CR",
+    "05379/2020-CR",
+    "05418/2020-CR",
+    "05550/2020-CR",
+    "05605/2020-CR",
+    "06178/2020-CR",
+    "06255/2020-CR",
+    "06262/2020-CR",
+    "06319/2020-CR",
+    "06508/2020-CR",
+    "06585/2020-CR",
+    "06765/2020-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01455",
+  "steps": [
+    {
+      "date": "2020-12-11",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 113 votos a favor, 1 en contra y 7 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNTS01455-20201211.pdf",
+      "tally": {
+        "in_favor": 113,
+        "against": 1,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2020-12-11",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 113 votos a favor, 1 en contra y 3 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNESVTS01455-20201211.pdf",
+      "tally": {
+        "in_favor": 113,
+        "against": 1,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2021-03-04",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó la insistencia por 94 votos a favor, 0 en contra y 6 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0145520210304.pdf#page=2",
+      "tally": {
+        "in_favor": 94,
+        "against": 0,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2021-03-09",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31131",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31131-LEY.pdf"
+    }
+  ]
+}

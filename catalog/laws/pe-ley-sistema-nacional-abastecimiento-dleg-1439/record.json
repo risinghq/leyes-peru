@@ -1,0 +1,27 @@
+{
+  "title": "Decreto Legislativo del Sistema Nacional de Abastecimiento",
+  "state": "verified",
+  "inventory_row": "87",
+  "start": "2019-10-12",
+  "articles": 27,
+  "quoted_articles": [
+    "H1216407:663"
+  ],
+  "captures": [
+    {
+      "id": "H1216407",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-sistema-nacional-abastecimiento-dleg-1439",
+    "date": "2024-12-31",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

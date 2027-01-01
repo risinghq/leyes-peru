@@ -1,0 +1,41 @@
+{
+  "title": "Ley que Promueve el Desarrollo de Parques Industriales Tecno-Ecológicos",
+  "state": "verified",
+  "start": "2013-11-19",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-30078"
+    ]
+  },
+  "articles": 16,
+  "labels": [
+    "H1084603:59"
+  ],
+  "captures": [
+    {
+      "id": "H1084603",
+      "first_line": "Título Preliminar",
+      "occurrence": 1,
+      "end_line": "ANEXO 1",
+      "annexes": [
+        {
+          "unit": "anexo-1",
+          "first_line": "ANEXO 1",
+          "end_line": "POR TANTO:"
+        }
+      ]
+    }
+  ],
+  "own_starts": [
+    {
+      "start": "2013-08-22",
+      "units": [
+        "complementarias-finales-primera",
+        "complementarias-finales-segunda"
+      ],
+      "clause": "La presente Ley entra en vigencia a los noventa (90) días de su publicación.",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/977601-1",
+      "criterion": "Fijan la vigencia y mandan preparar el reglamento: rigen desde el día siguiente al de la publicación de la ley."
+    }
+  ]
+}

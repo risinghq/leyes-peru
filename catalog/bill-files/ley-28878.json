@@ -1,0 +1,28 @@
+{
+  "bill": "05261/2002-CR",
+  "joined_bills": [
+    "05883/2002-CR",
+    "12451/2004-CR",
+    "12932/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/10616E6AC6B589A6052574300007AB65?OpenDocument",
+  "steps": [
+    {
+      "date": "2006-07-21",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó el proyecto por 14 votos a favor, ninguno en contra y ninguna abstención; la transcripción confirma el resultado.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/b1f62816fbb355f70525743000072543/$FILE/AV05261210706.pdf#page=1",
+      "tally": {
+        "in_favor": 14,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2006-08-17",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28878",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/377950c21ffeeb41052573250060eed6/$FILE/28878.pdf"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "bill": "01383/2012-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01383",
+  "steps": [
+    {
+      "date": "2012-10-18",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 64 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/0e740c99167c326305257abb005e1427/$FILE/AV0138318102012.pdf#page=2",
+      "tally": {
+        "in_favor": 64,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2012-10-18",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 62 votos a favor, ninguno en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/75754edbc4bb2bd905257abb005e3cfd/$FILE/ESV0138318102012.pdf#page=2",
+      "tally": {
+        "in_favor": 62,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2012-11-22",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29941",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/a5f801e6a9b9f5ba05257abf0053c061/$FILE/L29941.pdf"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Ley de la carrera y situación del personal de la Policía Nacional del Perú",
+  "state": "verified",
+  "start": "2013-01-01",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1149",
+      "elperuano-decreto-de-urgencia-012-2020",
+      "elperuano-decreto-legislativo-1175",
+      "elperuano-decreto-legislativo-1193",
+      "elperuano-decreto-legislativo-1230",
+      "elperuano-decreto-legislativo-1242",
+      "elperuano-decreto-legislativo-1609",
+      "elperuano-ley-30488",
+      "elperuano-ley-30862",
+      "elperuano-ley-31379",
+      "elperuano-fe-de-erratas-decreto-legislativo-1149",
+      "elperuano-fe-de-erratas-decreto-legislativo-1175",
+      "elperuano-fe-de-erratas-decreto-legislativo-1230"
+    ]
+  },
+  "articles": 96,
+  "without_final_stop": [
+    "H1068982:3470"
+  ],
+  "captures": [
+    {
+      "id": "H1068982",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "printed_tables": [
+    "H1068982:339",
+    "H1068982:2404",
+    "H1068982:3262"
+  ],
+  "own_starts": [
+    {
+      "start": "2014-01-01",
+      "units": [
+        "36",
+        "37",
+        "38"
+      ],
+      "clause": "El Capítulo V del Título II de la presente Ley, se implementa y entra en vigencia en un plazo máximo de un (1) año, a partir de la vigencia de la presente norma.",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/876803-10",
+      "criterion": "El archivo usa el último día del plazo. No conoce un acto que lo adelante."
+    }
+  ],
+  "notice": "Los artículos 44, 45 y 46 se aplican al oficial de armas desde el 1 de enero de 2014. El numeral 2 de los artículos 76 y 91 rige desde el periodo de evaluación siguiente al 1 de enero de 2013. El archivo no separa esas fechas. Los anexos 1, 2 y 3, con las tablas de puntaje del artículo 52, no están archivados."
+}

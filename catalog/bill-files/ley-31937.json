@@ -1,0 +1,129 @@
+{
+  "bill": "00111/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-11-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31937 - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, Y EL DECRETO LEY 25844, LEY DE CONCESIONES ELÉCTRICAS, RECONOCIENDO DERECHOS EN FAVOR DE LOS USUARIOS"
+    },
+    {
+      "date": "2023-11-17",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31937"
+    },
+    {
+      "date": "2023-11-17",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, Y EL DECRETO LEY 25844, LEY DE CONCESIONES ELÉCTRICAS, RECONOCIENDO DERECHOS EN FAVOR DE LOS USUARIOS (INSISTENCIA)"
+    },
+    {
+      "date": "2023-11-09",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 107 votos a favor, 1 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc4MDA1/pdf",
+      "tally": {
+        "in_favor": 107,
+        "against": 1,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2023-10-17",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 17 DE OCTUBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-06-06",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 6 DE JUNIO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-05-22",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · POR UNANIMIDAD - INSISTENCIA - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, Y EL DECRETO LEY 25844, LEY DE CONCESIONES ELÉCTRICAS, RECONOCIENDO DERECHOS EN FAVOR DE LOS USUARIOS"
+    },
+    {
+      "date": "2023-01-13",
+      "state": "CON DICTAMEN",
+      "detail": "Energía y Minas · POR UNANIMIDAD - INSISTENCIA - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, Y EL DECRETO LEY 25844, LEY DE CONCESIONES ELÉCTRICAS, RECONOCIENDO DERECHOS EN FAVOR DE LOS USUARIOS"
+    },
+    {
+      "date": "2022-12-06",
+      "state": "EN COMISIÓN",
+      "detail": "Energía y Minas · Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
+    },
+    {
+      "date": "2022-12-06",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "date": "2022-11-15",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 77 - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, Y EL DECRETO LEY 25844, LEY DE CONCESIONES ELÉCTRICAS, RECONOCIENDO DERECHOS EN FAVOR DE LOS USUARIOS"
+    },
+    {
+      "date": "2022-11-03",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 95 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTczODk=/pdf",
+      "tally": {
+        "in_favor": 95,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-11-03",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 100 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTczODg=/pdf",
+      "tally": {
+        "in_favor": 100,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-09-23",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, Y EL DECRETO LEY 25844, LEY DE CONCESIONES ELÉCTRICAS, RECONOCIENDO DERECHOS EN FAVOR DE LOS USUARIOS (EN RELATORÍA 23/09/2022)"
+    },
+    {
+      "date": "2022-07-13",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-04-11",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 11 DE ABRIL DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2022-03-21",
+      "state": "CON DICTAMEN",
+      "detail": "Energía y Minas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, Y EL DECRETO LEY 25844, LEY DE CONCESIONES ELÉCTRICAS, RECONOCIENDO DERECHOS EN FAVOR DE LOS USUARIOS (EN RELATORÍA 21/03/22)"
+    },
+    {
+      "date": "2022-02-11",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29571, CÓDIGO DE PROTECCIÓN Y DEFENSA DEL CONSUMIDOR, Y EL DECRETO LEY 25844, LEY DE CONCESIONES ELÉCTRICAS, RECONOCIENDO DERECHOS A FAVOR DE LOS USUARIOS"
+    },
+    {
+      "date": "2021-10-07",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
+    },
+    {
+      "date": "2021-09-06",
+      "state": "EN COMISIÓN",
+      "detail": "Energía y Minas"
+    },
+    {
+      "date": "2021-09-02",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE PROTEGE A LOS USUARIOS EN LOS PROCEDIMIENTOS DE RECLAMOS ANTE LAS EMPRESAS PRESTADORAS DE SERVICIO PÚBLICO DE ELECTRICIDAD"
+    }
+  ]
+}

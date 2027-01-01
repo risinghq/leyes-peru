@@ -1,0 +1,32 @@
+{
+  "bill": "02899/2008-PE",
+  "joined_bills": [
+    "02927/2008-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/02899",
+  "steps": [
+    {
+      "date": "2009-02-03",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó el texto por 24 votos a favor, ninguno en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/1ba857aa8edc00620525788e005a7e38/$FILE/AVP0289903022009.pdf#page=1",
+      "tally": {
+        "in_favor": 24,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2009-02-03",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La Junta de Portavoces exoneró el proyecto de la segunda votación. La Comisión Permanente no votó la exoneración.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/1ba857aa8edc00620525788e005a7e38/$FILE/AVP0289903022009.pdf#page=1"
+    },
+    {
+      "date": "2009-02-11",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29320",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/737dba9337b2515b0525757800592871/$FILE/L29320.-.pdf"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "act": "ley-28938",
+    "expiry": true,
+    "start": "2008-01-01",
+    "end": "2008-02-01",
+    "clause": "regirá hasta el 31 de diciembre de 2007",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/APcGGIDY4sbAn80x76CcI7/*/NL20061219.pdf",
+    "ending": {
+      "act": "ley-29192",
+      "clause": "Restitúyese la vigencia de la Ley Nº 28938",
+      "source": "https://busquedas.elperuano.pe/api/archivo/file/EwBtUrdiKAABU19-sctIfg/*/NL20080125.pdf"
+    },
+    "units": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "complementarias-y-finales-primera",
+      "complementarias-y-finales-segunda",
+      "complementarias-y-finales-tercera",
+      "complementarias-y-finales-cuarta",
+      "complementarias-y-finales-quinta"
+    ]
+  },
+  {
+    "act": "ley-29192",
+    "expiry": true,
+    "start": "2009-01-01",
+    "clause": "rige hasta el 31 de diciembre de 2008",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/EwBtUrdiKAABU19-sctIfg/*/NL20080125.pdf",
+    "units": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "complementarias-y-finales-primera",
+      "complementarias-y-finales-segunda",
+      "complementarias-y-finales-tercera",
+      "complementarias-y-finales-cuarta",
+      "complementarias-y-finales-quinta"
+    ]
+  }
+]

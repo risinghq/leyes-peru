@@ -1,0 +1,24 @@
+{
+  "title": "Reglamento de la Ley 30884, Ley que regula el plástico de un solo uso y los recipientes o envases descartables",
+  "state": "verified",
+  "inventory_row": "56",
+  "start": "2019-08-24",
+  "articles": 33,
+  "captures": [
+    {
+      "id": "H1242205",
+      "first_line": "CAPÍTULO I",
+      "occurrence": 1,
+      "end_line": "Enlace Web: Anexo (PDF)."
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-ley-plastico-un-solo-uso-ds-006-2019-minam",
+    "date": "2019-08-24",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)",
+      "^ANEXO$[\\s\\S]*\\Z"
+    ]
+  },
+  "notice": "Falta el anexo, con la tipificación de infracciones y la escala de sanciones."
+}

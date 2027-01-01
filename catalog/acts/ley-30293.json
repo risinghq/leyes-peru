@@ -1,0 +1,26 @@
+{
+  "title": "Ley 30293. Modifica el Código Procesal Civil para promover la modernidad y la celeridad procesal",
+  "publication": "2014-12-28",
+  "kind": "reform",
+  "law": "pe-codigo-procesal-civil-dl-768",
+  "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30293.pdf",
+  "commencement": {
+    "start": "2015-02-10",
+    "not_before": "2014-12-29",
+    "clause": "La presente Ley entra en vigencia a los treinta días hábiles de su publicación en el diario oficial El Peruano, a excepción del artículo 167, el cual entra en vigencia a los ciento veinte días hábiles.",
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/1182576-2",
+    "criterion": "Primera disposición complementaria final. Fecha calculada: treinta días hábiles desde la publicación, sin contar el 2 de enero de 2015, que el Decreto Supremo 073-2014-PCM declaró no laborable para el sector público.",
+    "separate_starts": [
+      {
+        "units": [
+          "167"
+        ],
+        "start": "2015-06-19",
+        "not_before": "2014-12-29",
+        "clause": "a excepción del artículo 167, el cual entra en vigencia a los ciento veinte días hábiles",
+        "source": "https://busquedas.elperuano.pe/dispositivo/NL/1182576-2",
+        "criterion": "Fecha calculada con los mismos días hábiles que la regla general."
+      }
+    ]
+  }
+}

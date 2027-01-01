@@ -1,0 +1,28 @@
+{
+  "date": "2021-07-16",
+  "body": "Pleno del Congreso",
+  "session": "CLO-2020-4B",
+  "stage": "second-vote",
+  "text": "Ley de reforma constitucional que refuerza la protección del patrimonio cultural de la nación",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2021/sesion_4b_-_clo_2020_(16-7-2021).pdf#page=61",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 88,
+      "against": 6,
+      "abstain": 10,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2021/sesion_4b_-_clo_2020_(16-7-2021).pdf#page=61"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ASV0585820210716.pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 88,
+      "against": 6,
+      "abstain": 10
+    }
+  }
+}

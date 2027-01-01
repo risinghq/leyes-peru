@@ -1,0 +1,40 @@
+{
+  "bill": "00316/2006-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00316",
+  "steps": [
+    {
+      "date": "2006-09-28",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 72 votos a favor, uno en contra y 16 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/0e406af6762a6161052571fb005cd97f/$FILE/VOT00316280906.pdf#page=2",
+      "tally": {
+        "in_favor": 72,
+        "against": 1,
+        "abstain": 16
+      }
+    },
+    {
+      "date": "2006-09-28",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración.",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/092D57FC690DEAA7052571F7005479C1"
+    },
+    {
+      "date": "2006-11-09",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó la insistencia por 101 votos a favor, ninguno en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/827b8cf843f6dc8405257222005924d6/$FILE/AV00316091106.pdf#page=2",
+      "tally": {
+        "in_favor": 101,
+        "against": 0,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2006-11-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28901"
+    }
+  ]
+}

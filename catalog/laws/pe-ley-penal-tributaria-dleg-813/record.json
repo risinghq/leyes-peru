@@ -1,0 +1,23 @@
+{
+  "title": "Ley Penal Tributaria",
+  "state": "verified",
+  "inventory_row": "100011",
+  "start": "1996-04-21",
+  "articles": 17,
+  "captures": [
+    {
+      "id": "H770772",
+      "first_line": "TITULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-penal-tributaria-dleg-813",
+    "date": "2026-02-05",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  }
+}

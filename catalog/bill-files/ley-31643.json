@@ -1,0 +1,119 @@
+{
+  "bill": "00485/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-12-15",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31643 - LEY QUE MODIFICA EL CÓDIGO CIVIL PARA FACULTAR A LOS NOTARIOS A CELEBRAR MATRIMONIO CIVIL"
+    },
+    {
+      "date": "2022-12-14",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31643"
+    },
+    {
+      "date": "2022-12-14",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA EL CÓDIGO CIVIL PARA FACULTAR A LOS NOTARIOS A CELEBRAR MATRIMONIO CIVIL (PROMULGACIÓN)"
+    },
+    {
+      "date": "2022-11-15",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 81 - LEY QUE MODIFICA EL CÓDIGO CIVIL PARA FACULTAR A LOS NOTARIOS A CELEBRAR MATRIMONIO CIVIL"
+    },
+    {
+      "date": "2022-11-03",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN DE LA SEGUNDA VOTACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjQwMDQ=/pdf"
+    },
+    {
+      "date": "2022-09-01",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN PRESENTADA POR EL CONGRESISTA HECTOR ACUÑA PERALTA"
+    },
+    {
+      "date": "2022-09-01",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN PRESENTADA POR EL CONGRESISTA VALER PINTO"
+    },
+    {
+      "date": "2022-09-01",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN PRESENTADA POR LA CONGRESISTA RUIZ RODRÍGUEZ"
+    },
+    {
+      "date": "2022-09-01",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN PRESENTADA POR EL CONGRESISTA CRUZ MAMANI"
+    },
+    {
+      "date": "2022-09-01",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN PRESENTADA POR EL CONGRESISTA MARTÍNEZ TALAVERA"
+    },
+    {
+      "date": "2022-09-01",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 56 votos a favor, 55 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDQyNDU=/pdf",
+      "tally": {
+        "in_favor": 56,
+        "against": 55,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2022-09-01",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA (RECHAZADA)"
+    },
+    {
+      "date": "2022-06-02",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN PRESENTADA POR EL CONGRESISTA MUÑANTE BARRIOS"
+    },
+    {
+      "date": "2022-06-02",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN PRESENTADA POR LA CONGRESISTA RUIZ RODRÍGUEZ"
+    },
+    {
+      "date": "2022-06-02",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 58 votos a favor, 49 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjk4NDQ=/pdf",
+      "tally": {
+        "in_favor": 58,
+        "against": 49,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2022-06-02",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO CIVIL PARA FACULTAR A LOS NOTARIOS A CELEBRAR MATRIMONIO CIVIL"
+    },
+    {
+      "date": "2022-05-26",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-04-11",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE FACULTA A LOS NOTARIOS A CELEBRAR MATRIMONIO CIVIL Y ESTABLECE OTRAS DISPOSICIONES (EN RELATORÍA 11/04/22)"
+    },
+    {
+      "date": "2021-10-21",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2021-10-19",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LOS ARTÍCULO 248, 250, 252, 253, 258, 259 Y 260 DEL DECRETO LEGISLATIVO 295, CÓDIGO CIVIL Y DE LA LEY 26662 LEY DE COMPETENCIA NOTARIAL EN ASUNTOS NO CONTENCIOSOS, FACULTANDO A CELEBRAR MATRIMONIO CIVIL"
+    }
+  ]
+}

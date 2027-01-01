@@ -1,0 +1,76 @@
+{
+  "bill": "06840/2020-CR",
+  "joined_bills": [
+    "06821/2020-CR",
+    "06826/2020-CR",
+    "06832/2020-CR",
+    "06839/2020-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/06821",
+  "steps": [
+    {
+      "date": "2020-12-20",
+      "state": "RECHAZADO",
+      "detail": "El Pleno rechazó el texto sustitutorio con 25 votos a favor, 43 en contra y 46 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNTS06821-20201220.pdf"
+    },
+    {
+      "date": "2020-12-28",
+      "state": "RECHAZADO",
+      "detail": "El Pleno rechazó el texto de la Comisión de Trabajo con 53 votos a favor, 58 en contra y 9 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV06821-20201228.pdf"
+    },
+    {
+      "date": "2020-12-28",
+      "state": "RECHAZADO",
+      "detail": "El Pleno rechazó el texto de la Comisión de Economía con 16 votos a favor, 45 en contra y 58 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV06826-20201228.pdf"
+    },
+    {
+      "date": "2020-12-29",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto, salvo la novena disposición complementaria final, en primera votación por 57 votos a favor, 32 en contra y 30 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNTS06821-20201229.pdf",
+      "tally": {
+        "in_favor": 57,
+        "against": 32,
+        "abstain": 30
+      }
+    },
+    {
+      "date": "2020-12-29",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 68 votos a favor, 28 en contra y 20 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNESVTS06821-20201229.pdf",
+      "tally": {
+        "in_favor": 68,
+        "against": 28,
+        "abstain": 20
+      }
+    },
+    {
+      "date": "2020-12-29",
+      "state": "RECHAZADO",
+      "detail": "La novena disposición complementaria final obtuvo 62 votos a favor, 24 en contra y 33 abstenciones y no quedó en la ley.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNNDCTS06821-20201229.pdf"
+    },
+    {
+      "date": "2020-12-29",
+      "state": "RECONSIDERACIÓN RECHAZADA EN EL PLENO",
+      "detail": "La reconsideración de la novena disposición complementaria final obtuvo 63 votos a favor, 26 en contra y 20 abstenciones y no prosperó.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNRV06821-20201229.pdf"
+    },
+    {
+      "date": "2020-12-29",
+      "state": "RECONSIDERACIÓN RECHAZADA EN EL PLENO",
+      "detail": "El Pleno rechazó la reconsideración de la votación del texto con 18 votos a favor, 83 en contra y 13 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Votacion_Nominal/VNRVTS06821-20201229.pdf"
+    },
+    {
+      "date": "2020-12-31",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31110",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31110-LEY.pdf"
+    }
+  ]
+}

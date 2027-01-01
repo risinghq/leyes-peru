@@ -1,0 +1,24 @@
+{
+  "bill": "05982/2002-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/05982",
+  "steps": [
+    {
+      "date": "2003-08-28",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el texto por 57 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/ecab81549581c73b052574e9005113f5/$FILE/AV05982280803.pdf#page=2",
+      "tally": {
+        "in_favor": 57,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2003-09-26",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28071",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/ee3aa02e2592746f052574ad00548749/$FILE/L%2028071.pdf"
+    }
+  ]
+}

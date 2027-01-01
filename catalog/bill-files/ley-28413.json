@@ -1,0 +1,49 @@
+{
+  "bill": "10259/2003-CR",
+  "joined_bills": [
+    "11245/2004-PE",
+    "11565/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/D67C0B43078A69B7052574A300771D63?OpenDocument",
+  "steps": [
+    {
+      "date": "2004-06-30",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el proyecto por 88 votos a favor, 5 en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/19ae6e1e386ce98a052574a30076666a/$FILE/AV10259300604.pdf#page=2",
+      "tally": {
+        "in_favor": 88,
+        "against": 5,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2004-11-11",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó en primera votación por 94 votos a favor, ninguno en contra y una abstención; se dejó constancia de un voto favorable adicional.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/de634f6068164c0e052574a30076da43/$FILE/AV10259111104.pdf#page=2",
+      "tally": {
+        "in_favor": 94,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2004-11-24",
+      "state": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detail": "El Pleno aprobó en segunda votación por 92 votos a favor, ninguno en contra y ninguna abstención; se dejó constancia del voto favorable de Pastor Valdivieso.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/b690166aed0e68e6052574a30076e9aa/$FILE/AV10259241104.pdf#page=2",
+      "tally": {
+        "in_favor": 92,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2004-12-11",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28413",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/aeca2bc13ef468250525749c007e311a/$FILE/L%2028413.pdf"
+    }
+  ]
+}

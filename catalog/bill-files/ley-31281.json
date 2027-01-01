@@ -1,0 +1,35 @@
+{
+  "bill": "01695/2016-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01695",
+  "steps": [
+    {
+      "date": "2021-06-01",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 114 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0169520210601.pdf#page=2",
+      "tally": {
+        "in_favor": 114,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2021-06-01",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 111 votos a favor, ninguno en contra y 2 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0169520210601.pdf#page=2",
+      "tally": {
+        "in_favor": 111,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2021-07-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31281",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31281-LEY.pdf"
+    }
+  ]
+}

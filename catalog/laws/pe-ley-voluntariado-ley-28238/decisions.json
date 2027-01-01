@@ -1,0 +1,34 @@
+[
+  {
+    "unit": "2",
+    "annotation": "Párrafo modificado por el Artículo 1 de la Ley N° 29094, publicada el 28 septiembre 2007, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "Para efectos de esta Ley",
+      "Voluntariado",
+      "Labor o actividad"
+    ],
+    "reason": "La ley reproduce el epígrafe, el párrafo inicial y la definición de voluntariado.",
+    "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H867145"
+  },
+  {
+    "unit": "2",
+    "annotation": "Primer y segundo párrafos modificados por el Artículo 2 del Decreto Legislativo N° 1294, publicado el 30 diciembre 2016, el mismo que entró en vigencia al día siguiente de la publicación de la modificación de su reglamento, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "Voluntariado",
+      "Labor o actividad",
+      "Voluntario",
+      "Persona natural o jurídica"
+    ],
+    "reason": "El decreto legislativo reemplaza las definiciones de voluntariado y de voluntario, con sus rótulos.",
+    "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H867145"
+  },
+  {
+    "unit": "finales-y-complementarias-cuarta",
+    "annotation": "Constituyen comisión encargada de elaborar proyecto de reglamento de la presente Ley, de conformidad con el Artículo 1 de R.M. N° 198-2004-PCM, publicada el 25-06-2004",
+    "action": "no-effect",
+    "reason": "La resolución ministerial crea una comisión para redactar el reglamento. No cambia la ley.",
+    "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H867145"
+  }
+]

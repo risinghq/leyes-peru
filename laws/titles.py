@@ -10,9 +10,9 @@ CUTS = (grammar.ARTICLE, grammar.DISPOSITION, grammar.DIVISION, grammar.ANNOTATI
 
 def remove_stops(lines, record):
     """The reader tells the title of an article from its text by the full stop, so the titles lose theirs."""
-    if "titulos_con_punto" in record:
-        lines = list(remove_stop_above_article(lines, record["titulos_con_punto"]["salvo"]))
-    return list(remove_stop_in_line(lines, record.get("titulos_en_su_linea")))
+    if "titles_with_stop" in record:
+        lines = list(remove_stop_above_article(lines, record["titles_with_stop"]["except"]))
+    return list(remove_stop_in_line(lines, record.get("titles_on_their_line")))
 
 
 def remove_stop_above_article(lines, exceptions):
@@ -62,7 +62,7 @@ def choose(declared, titled, with_stop):
         return with_stop if titled >= TITLED else set()
     [(mode, lines)] = declared.items()
     check(lines, with_stop)
-    return {"solo": set(lines), "salvo": with_stop - set(lines)}[mode]
+    return {"only": set(lines), "except": with_stop - set(lines)}[mode]
 
 
 def check(declared, present):

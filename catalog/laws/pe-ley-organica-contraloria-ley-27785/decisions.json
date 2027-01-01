@@ -1,0 +1,70 @@
+[
+  {
+    "unit": "17",
+    "annotation": "Segundo párrafo derogado por la Primera Disposición Complementaria Derogatoria de la Ley N° 30742, publicada el 28 marzo 2018. La vigencia de la citada disposición se sujeta a la efectiva incorporación de los órganos de control institucional a la Contraloría General de la República.",
+    "action": "undated",
+    "reason": "la derogación rige cuando el órgano de control de cada entidad pasa a la Contraloría",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Texto_Consolidado/30742-TXM.pdf"
+  },
+  {
+    "unit": "19",
+    "annotation": "Primer y segundo párrafos modificados por el Artículo 3 de la Ley N° 30742, publicada el 28 marzo 2018, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "La Contraloría General, aplicando",
+      "Los Jefes de los Órganos de Auditoría Interna pueden"
+    ],
+    "reason": "La ley reescribe el primer y el segundo párrafo.",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Texto_Consolidado/30742-TXM.pdf"
+  },
+  {
+    "unit": "46",
+    "annotation": "Extremo modificado por el Artículo 3 de la Ley N° 30742, publicada el 28 marzo 2018, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "Conductas infractoras en materia"
+    ],
+    "reason": "La ley reescribe solo el párrafo que introduce la lista.",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Texto_Consolidado/30742-TXM.pdf"
+  },
+  {
+    "unit": "47",
+    "annotation": "Frase \"que fueron referidas en el artículo 46\" declarada inconstitucional por conexidad, por el Resolutivo 1 del Expediente N° 0020-2015-PI-TC, publicado el 26 abril 2019.",
+    "action": "strike",
+    "paragraph": "1. Las infracciones de responsabilidad administrativa funcional",
+    "phrases": [
+      " que fueron referidas en el artículo 46"
+    ],
+    "reason": "El resolutivo 1 retira solo la frase que cita.",
+    "source": "https://www.tc.gob.pe/jurisprudencia/2019/00020-2015-AI.pdf"
+  },
+  {
+    "unit": "51",
+    "annotation": "Párrafos modificados por el Artículo 2 de la Ley N° 31288, publicada el 20 julio 2021, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "El procedimiento para sancionar por responsabilidad administrativa funcional se sujeta",
+      "En el caso de irregularidades flagrantes"
+    ],
+    "reason": "La ley reescribe el primer párrafo y el de las irregularidades flagrantes.",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31288-LEY.pdf"
+  },
+  {
+    "unit": "finales-cuarta",
+    "annotation": "Mediante Oficio N° 000508-2025-CG/GRI de fecha 26 de junio de 2025, enviado por el Gerente de Relaciones Institucionales de la Contraloría General de la República, se señala que la presente disposición estaría derogada en forma tácita por la Ley N° 31305, al señalarse que con la modificación \"4. Del Contralor General de la República respecto de funcionarios y servidores públicos que administren o manejen fondos del Estado o de organismos sostenidos por éste, en los tres niveles de gobierno, en el marco de una acción de control\", se faculta al Contralor General a solicitar de manera directa el levantamiento de la reserva tributaria y el secreto bancario, sin la necesidad de recurrir ante el juez competente, pero únicamente respecto de los funcionarios y servidores públicos que administren o manejen fondos del Estado o de organismos sostenidos por éste, en los tres niveles de gobierno, en el marco de una acción de control. Por lo que, la modificatoria impacta en la presente disposición, que señalaba que el pedido de levantamiento de la reserva tributaria y del secreto bancario debía formularse al juez competente, quedando esta disposición tácitamente derogada.(*). Posteriormente, mediante el Oficio N.° 000185-2026-CG/GRI, de fecha 17 de marzo de 2026, se solicita suprimir la anotación referida a la Cuarta Disposición Final de la Ley N.° 27785, la cual fue realizada en virtud del Oficio N.° 000508-2025-CG/GRI. Esta solicitud se sustenta en que no debió considerarse la Ley N.° 31305, por haber sido declarada inconstitucional conforme a lo establecido en la Sentencia 918/2021 del Pleno. En ese sentido, se señala que no existe modificación ni derogación tácita de la Cuarta Disposición Final de la Ley N.° 27785, la cual se mantiene vigente.",
+    "action": "no-effect",
+    "reason": "la Contraloría opina que la Ley 31305 derogó la disposición de forma tácita; ninguna ley la deroga",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31305-LEY.pdf"
+  },
+  {
+    "unit": "finales-novena",
+    "annotation": "Definición modificada por elArtículo 2 de la Ley N° 31288, publicada el 20 julio 2021, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "Responsabilidad Administrativa Funcional.- Es aquella",
+      "Incurren también en responsabilidad administrativa funcional"
+    ],
+    "reason": "La ley reescribe los dos párrafos de la definición.",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31288-LEY.pdf"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "title": "Ley que modifica el Régimen de Prestaciones de Salud, el Sistema Nacional de Pensiones, el Sistema Privado de Fondos de Pensiones y la estructura de contribuciones al FONAVI",
+  "state": "verified",
+  "start": "1995-07-19",
+  "own_starts": [
+    {
+      "start": "1995-08-01",
+      "units": [
+        "2..5",
+        "7"
+      ],
+      "clause": "con excepción de los Artículos 2, 3, 4, 5 y 7, que entrarán en vigencia el 1 de agosto de 1995",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26504.pdf"
+    }
+  ],
+  "comparison": {
+    "publications": [
+      "congreso-ley-26504"
+    ]
+  },
+  "articles": 17,
+  "captures": [
+    {
+      "id": "H767744",
+      "first_line": "Artículo 1.- Los pensionistas de jubilación, invalidez y",
+      "occurrence": 1,
+      "end_line": "Comuníquese al Presidente de la República para su"
+    }
+  ],
+  "quoted_articles": [
+    "H767744:87"
+  ]
+}

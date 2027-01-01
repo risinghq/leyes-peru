@@ -1,0 +1,22 @@
+{
+  "title": "Reglamento del Registro de Sociedades",
+  "state": "verified",
+  "inventory_row": "120022",
+  "start": "2001-09-01",
+  "articles": 169,
+  "captures": [
+    {
+      "id": "H811096",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-registro-sociedades-res-200-2001-sunarp",
+    "date": "2021-04-30",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+    ]
+  },
+  "is_edition": true
+}

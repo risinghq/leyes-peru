@@ -1,7 +1,7 @@
 """Compare a law with the publication of each act that gave it text, and mark it as verified if nothing is undecided.
 
 The list of publications comes from the acts that the law cites, plus those of
-`otras_publicaciones`. If one is not archived the command writes nothing, and
+`other_publications`. If one is not archived the command writes nothing, and
 `tools.gather_publications` archives it. What is undecided is printed with its
 unit.
 """
@@ -10,7 +10,7 @@ import argparse
 
 from laws import comparison, compilation, law_folder, publications
 
-FIRST_FIELDS = ("titulo", "estado", "desde", "contraste")
+FIRST_FIELDS = ("title", "state", "start", "comparison")
 
 
 def reference_of(key):
@@ -21,12 +21,12 @@ def reference_of(key):
         raise ValueError(f"{key}: not archived yet: {', '.join(missing)}")
 
     corrections = filter(None, (publications.archived(f"fe-de-erratas-{act}") for act in archived))
-    others = compilation.instrument(key).get("contraste", {}).get("otras_publicaciones", [])
-    reference = {"publicaciones": [*filter(None, archived.values()), *corrections, *others]}
+    others = compilation.instrument(key).get("comparison", {}).get("other_publications", [])
+    reference = {"publications": [*filter(None, archived.values()), *corrections, *others]}
     if others:
-        reference["otras_publicaciones"] = others
+        reference["other_publications"] = others
     if without_publication:
-        reference["sin_publicacion"] = without_publication
+        reference["without_publication"] = without_publication
     return reference
 
 
@@ -43,10 +43,10 @@ def verify(key):
     """Write the record with its reference and return what is still undecided."""
     record = compilation.instrument(key)
     # The comparison reads the same record, so the reference must be in it before the differences are asked.
-    record["contraste"] = reference_of(key)
+    record["comparison"] = reference_of(key)
     pending = list(undecided(key))
 
-    record["estado"] = "en revisión" if pending else "verificado"
+    record["state"] = "in-review" if pending else "verified"
     fields = (*FIRST_FIELDS, *(field for field in record if field not in FIRST_FIELDS))
     law_folder.save_record(key, {field: record[field] for field in fields if field in record})
     return pending

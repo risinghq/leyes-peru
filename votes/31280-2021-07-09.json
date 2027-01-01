@@ -1,0 +1,28 @@
+{
+  "date": "2021-07-09",
+  "body": "Pleno del Congreso",
+  "session": "CLO-2020-3B",
+  "stage": "second-vote",
+  "text": "Ley de reforma constitucional que establece el régimen de residencia temporal del expresidente de la República",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2021/sesion_3b_-_clo_2020_(9-7-2021).pdf#page=166",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 94,
+      "against": 0,
+      "abstain": 5,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2021/sesion_3b_-_clo_2020_(9-7-2021).pdf#page=166"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/AVS0634820210709.pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 94,
+      "against": 0,
+      "abstain": 5
+    }
+  }
+}

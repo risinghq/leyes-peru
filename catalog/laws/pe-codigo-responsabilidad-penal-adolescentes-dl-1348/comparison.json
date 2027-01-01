@@ -1,0 +1,44 @@
+[
+  {
+    "unit": "8",
+    "begins": "En lo que no se encuentre regulado",
+    "kind": "extraction",
+    "detail": "El texto del PDF sale en otro orden. Las palabras son las mismas."
+  },
+  {
+    "unit": "10",
+    "begins": "c. Conocer de los demás casos",
+    "kind": "reference-erratum",
+    "detail": "La referencia intercala los literales d) y e) del texto original, que el Decreto Legislativo 1709 ya no trae."
+  },
+  {
+    "unit": "101",
+    "begins": "100.2 El auto de enjuiciamiento",
+    "kind": "publication-erratum",
+    "detail": "El diario oficial numera «100.2» el segundo numeral del artículo 101. La referencia lo corrige a «101.2».",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01348.pdf#page=17"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "c conocer de los demas casos",
+    "kind": "reference-erratum",
+    "detail": "Artículo 10, numeral 10.4. Conserva los literales d) y e) del texto original."
+  },
+  {
+    "unit": "reference",
+    "begins": "si el adolescente tiene entre dieciseis",
+    "kind": "other-version",
+    "detail": "Artículo I del Título Preliminar. La referencia trae la oración de la Ley 32330 que la sentencia 00008-2025-PI/TC retira desde el 24 de enero de 2026.",
+    "sources": [
+      "https://tc.gob.pe/jurisprudencia/2026/00008-2025-AI.pdf"
+    ]
+  },
+  {
+    "unit": "reference",
+    "begins": "salas penales que conozcan",
+    "kind": "reference-erratum",
+    "detail": "Epígrafe anterior del artículo 11. El Decreto Legislativo 1673 lo cambió."
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "bill": "04228/2018-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/04228",
+  "steps": [
+    {
+      "date": "2019-07-24",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La Comisión Permanente aprobó el texto en primera votación por 16 votos a favor, 1 en contra y 2 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVCP0422820190724.pdf#page=2",
+      "tally": {
+        "in_favor": 16,
+        "against": 1,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2019-07-24",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La Junta de Portavoces acordó exonerar el texto de la segunda votación.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Acuerdos/Junta_Portavoces/AJP0422820190724.pdf"
+    },
+    {
+      "date": "2019-08-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30999",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30999-LEY.pdf"
+    }
+  ]
+}

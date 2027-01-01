@@ -1,0 +1,38 @@
+{
+  "bill": "00678/2000-CR",
+  "joined_bills": [
+    "00396/2000-CR",
+    "00696/2000-CR",
+    "00763/2000-CR",
+    "00816/2000-CR",
+    "00840/2000-CR",
+    "00841/2000-CR",
+    "00846/2000-CR",
+    "00853/2000-CR",
+    "00868/2000-PE",
+    "00871/2000-CR",
+    "00876/2000-CR",
+    "00877/2000-CR",
+    "00895/2000-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2000.nsf/ProyectosExpDigital/00678",
+  "steps": [
+    {
+      "date": "2000-11-30",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 56 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/e1073ef7c2d059f605257c3e0070f372/$FILE/V0067830112000.pdf#page=1",
+      "tally": {
+        "in_favor": 56,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2000-12-01",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27373",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/6617991c47f11b4f05257c3e0071202f/$FILE/L27373.pdf"
+    }
+  ]
+}

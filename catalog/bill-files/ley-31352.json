@@ -1,0 +1,71 @@
+{
+  "bill": "00195/2021-CR",
+  "joined_bills": [
+    "00191/2021-MP",
+    "00203/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2021-09-17",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31352 - LEY QUE INCORPORA EL ARTÍCULO 112-A A LA LEY 26842, LEY GENERAL DE SALUD, A FIN DE ESTABLECER EL DESTINO DE CADÁVERES DE INTERNOS QUE VENÍAN CUMPLIENDO CONDENA POR LOS DELITOS DE TRAICIÓN A LA PATRIA O DE TERRORISMO EN SU CONDICIÓN DE LÍDER, CABECILLA O INTEGRANTE DE LA CÚPULA DE ORGANIZACIONES TERRORISTAS"
+    },
+    {
+      "date": "2021-09-17",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31352"
+    },
+    {
+      "date": "2021-09-17",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 4 - LEY QUE INCORPORA EL ARTÍCULO 112-A A LA LEY 26842, LEY GENERAL DE SALUD, A FIN DE ESTABLECER EL DESTINO DE CADÁVERES DE INTERNOS QUE VENÍAN CUMPLIENDO CONDENA POR LOS DELITOS DE TRAICIÓN A LA PATRIA O DE TERRORISMO EN SU CONDICIÓN DE LÍDER, CABECILLA O INTEGRANTE DE LA CÚPULA DE ORGANIZACIONES TERRORISTAS"
+    },
+    {
+      "date": "2021-09-16",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE SEGUNDA VOTACIÓN · 81 votos a favor, 37 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjAzNg==/pdf",
+      "tally": {
+        "in_favor": 81,
+        "against": 37,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2021-09-16",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - PRIMERA VOTACIÓN · 70 votos a favor, 32 en contra y 14 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjAzMw==/pdf",
+      "tally": {
+        "in_favor": 70,
+        "against": 32,
+        "abstain": 14
+      }
+    },
+    {
+      "date": "2021-09-16",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA Y DERECHOS HUMANOS (7:56 P.M.)"
+    },
+    {
+      "date": "2021-09-16",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA Y DERECHOS HUMANOS"
+    },
+    {
+      "date": "2021-09-15",
+      "state": "ORDEN DEL DÍA",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ, LA EXONERACIÓN DEL TRÁMITE DE ENVÍO A COMISIÓN, EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO Y AMPLIACIÓN DE AGENDA."
+    },
+    {
+      "date": "2021-09-15",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2021-09-15",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL ARTÍCULO 114 DE LA LEY 26842, LEY GENERAL DE SALUD, REFERIDO A LA DISPOSICIÓN Y DESTINO FINAL DE LOS CADÁVERES DE LOS CONDENADOS POR EL DELITO DE TERRORISMO Y TRAICIÓN A LA PATRIA"
+    }
+  ]
+}

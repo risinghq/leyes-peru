@@ -1,0 +1,52 @@
+{
+  "title": "Ley General del Sistema Financiero y del Sistema de Seguros y Orgánica de la Superintendencia de Banca y Seguros",
+  "state": "verified",
+  "inventory_row": "100009",
+  "start": "1996-12-10",
+  "own_starts": [
+    {
+      "start": "1997-06-30",
+      "units": [
+        "188..193",
+        "195"
+      ],
+      "clause": "Los factores de ponderación de riesgo crediticio a que se refieren los artículos 188 a 193, y 195, entrarán en vigencia el 30 de junio de 1997",
+      "source": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=100009"
+    }
+  ],
+  "articles": 381,
+  "titles_on_their_line": {
+    "except": []
+  },
+  "captures": [
+    {
+      "id": "H773064",
+      "first_line": "TITULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "ANEXO - GLOSARIO",
+      "annexes": [
+        {
+          "unit": "anexo",
+          "first_line": "ANEXO - GLOSARIO",
+          "end_line": "Comuníquese al señor",
+          "indent": 20
+        }
+      ]
+    }
+  ],
+  "printed_tables": [
+    "H773064:5625",
+    "H773064:8377"
+  ],
+  "comparison": {
+    "compilation": "pe-ley-general-sistema-financiero-seguros-ley-26702",
+    "date": "2025-06-01",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+    ]
+  },
+  "is_edition": true,
+  "without_final_stop": [
+    "H773064:1271"
+  ]
+}

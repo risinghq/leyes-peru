@@ -1,0 +1,29 @@
+[
+  {
+    "unit": "32",
+    "begins": "b) El pago de las pensiones que el Estado abo",
+    "kind": "variant",
+    "detail": "La publicación abrevia «Art.»."
+  },
+  {
+    "unit": "transitorias-segunda",
+    "begins": "Mientras los miembros de la Caja no ostenten",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «Deecreto». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/21021.pdf"
+    ]
+  },
+  {
+    "unit": "1",
+    "begins": "b) Administrar los recursos de la Caja con la",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "reference",
+    "begins": "gobierno crea caja de pensiones militar litar",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

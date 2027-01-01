@@ -1,0 +1,35 @@
+{
+  "bill": "03010/2008-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/03010",
+  "steps": [
+    {
+      "date": "2010-10-07",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 54 votos a favor, ninguno en contra y 3 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/20c8bba53b25abf0052577ba005a8d78/$FILE/AV03010071010.pdf#page=2",
+      "tally": {
+        "in_favor": 54,
+        "against": 0,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2010-10-07",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 50 votos a favor, ninguno en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/8171b5f7d89c3095052577ba005aa724/$FILE/AVE2DAV03010071010.pdf#page=2",
+      "tally": {
+        "in_favor": 50,
+        "against": 0,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2010-10-15",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29600",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/f7d0d54b55fb52ac052577bd00696225/$FILE/29600.pdf"
+    }
+  ]
+}

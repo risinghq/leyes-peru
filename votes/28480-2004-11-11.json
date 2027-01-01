@@ -1,0 +1,28 @@
+{
+  "date": "2004-11-11",
+  "body": "Pleno del Congreso",
+  "session": "PLO-2004-20C",
+  "stage": "first-vote",
+  "text": "Ley de reforma de los artículos 31 y 34 de la Constitución Política del Perú",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2004/sesi%C3%B3n_20c_-_plo_2004_(11-11-2004).pdf#page=49",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 99,
+      "against": 2,
+      "abstain": 4,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2004/sesi%C3%B3n_20c_-_plo_2004_(11-11-2004).pdf#page=49"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2004/sesi%C3%B3n_20c_-_plo_2004_(11-11-2004).pdf#page=49",
+    "locator": "Lista impresa tras el anuncio del resultado",
+    "method": "texto del Diario",
+    "tally": {
+      "in_favor": 99,
+      "against": 2,
+      "abstain": 4
+    }
+  }
+}

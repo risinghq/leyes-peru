@@ -1,0 +1,25 @@
+{
+  "bill": "14223/2005-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/C456CE8A341A0C200525745500577EC4?OpenDocument",
+  "steps": [
+    {
+      "date": "2006-01-25",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó el proyecto por 14 votos a favor, ninguno en contra y ninguna abstención; la transcripción confirma el resultado.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/875f8e4a1b079877052574c6004e165e/$FILE/DV14223250106.pdf#page=1",
+      "without_list": "La hoja de la Comisión Permanente solo imprime el total.",
+      "tally": {
+        "in_favor": 14,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2006-01-31",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28671",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/8b4f0c758aa4f3da05257a360058902b/$FILE/28671.pdf"
+    }
+  ]
+}

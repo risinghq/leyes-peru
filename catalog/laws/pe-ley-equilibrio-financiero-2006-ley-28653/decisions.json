@@ -1,0 +1,25 @@
+[
+  {
+    "unit": "3",
+    "annotation": "Párrafo modificado por el Artículo 3 de la Ley N° 28750, publicada el 03 junio 2006, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "Recursos Ordinarios",
+      "Los Recursos Ordinarios hasta",
+      "El monto aprobado en la fuente"
+    ],
+    "reason": "La Ley 28750 da el nuevo texto de los recursos ordinarios.",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/1b4_Bwt-qlXBXJSD_eYkZY/*/NL20060603.pdf"
+  },
+  {
+    "unit": "3",
+    "annotation": "Párrafo modificado por el Artículo 3 de la Ley N° 28750, publicada el 03 junio 2006, cuyo texto es el siguiente:",
+    "action": "replace",
+    "paragraphs": [
+      "Canon, Sobrecanon y Regalías",
+      "Los recursos por Canon"
+    ],
+    "reason": "La Ley 28750 da el nuevo texto del canon, con su título.",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/1b4_Bwt-qlXBXJSD_eYkZY/*/NL20060603.pdf"
+  }
+]

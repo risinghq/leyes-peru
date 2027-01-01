@@ -1,0 +1,68 @@
+{
+  "bill": "05836/2023-PE",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2025-01-19",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32251 - LEY QUE UNIFICA Y ARMONIZA LA REGULACIÓN DE LOS SÍMBOLOS DE LA PATRIA, SÍMBOLOS DEL ESTADO Y EMBLEMAS NACIONALES"
+    },
+    {
+      "date": "2025-01-18",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32251"
+    },
+    {
+      "date": "2024-12-20",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 169 - LEY QUE UNIFICA Y ARMONIZA LA REGULACIÓN DE LOS SÍMBOLOS DE LA PATRIA, SÍMBOLOS DEL ESTADO Y EMBLEMAS NACIONALES"
+    },
+    {
+      "date": "2024-12-13",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 64 votos a favor, 13 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc4NzU3/pdf",
+      "tally": {
+        "in_favor": 64,
+        "against": 13,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2024-12-05",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 56 votos a favor, 12 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc4NzYy/pdf",
+      "tally": {
+        "in_favor": 56,
+        "against": 12,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2024-12-04",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 4 DE DICIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-10-29",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 29 DE OCTUBRE DE 2024, TOMÓ CONOCIMIENTO DEL DICTAMEN Y ACORDÓ QUE PASE AL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2024-09-23",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE UNIFICA Y ARMONIZA LA REGULACIÓN DE LOS SÍMBOLOS DE LA PATRIA, SÍMBOLOS DEL ESTADO Y EMBLEMAS NACIONALES (EN RELATORÍA 23/09/2024)"
+    },
+    {
+      "date": "2023-09-07",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento"
+    },
+    {
+      "date": "2023-09-05",
+      "state": "PRESENTADO",
+      "detail": "LEY DE LOS SÍMBOLOS DE LA PATRIA, SÍMBOLOS DEL ESTADO Y EMBLEMAS NACIONALES"
+    }
+  ]
+}

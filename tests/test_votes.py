@@ -8,7 +8,7 @@ from pathlib import Path
 from laws import vote_sheets
 from tests.support import ROOT, WithCopy, ask, run_module
 
-ROUND = "votaciones/31988-2023-06-08"
+ROUND = "votes/31988-2023-06-08"
 
 # The reading by tesseract of page 2 of the sheet that approved Ley 31347.
 READING = ROOT / "tests" / "readings" / "d33bffaab05f-2.tsv"
@@ -24,8 +24,8 @@ class WithChecks(WithCopy):
 class ReformVoteTest(WithChecks):
     def test_a_statement_by_surname_replaces_the_vote_of_the_list(self):
         record = self.read(f"{ROUND}.json")
-        record["constancias"]["favor"].append("Persona Ausente")
-        record["constancias"]["contra"].append("Aguinaga Recuenco")
+        record["statements"]["in_favor"].append("Persona Ausente")
+        record["statements"]["against"].append("Aguinaga Recuenco")
         self.write(f"{ROUND}.json", record)
 
         result = ask("check", root=self.copy)
@@ -34,23 +34,23 @@ class ReformVoteTest(WithChecks):
 
     def record_incomplete_list(self, **announced):
         record = self.read(f"{ROUND}.json")
-        record["resultado"] = "aprobado"
-        record["nominal"]["diferencia"] = "A la lista le falta un voto a favor."
-        record["recuentos"].append({"alcance": "Resultado final", "fuente": record["fuente"]} | announced)
+        record["result"] = "approved"
+        record["roll_call"]["difference"] = "A la lista le falta un voto a favor."
+        record["tallies"].append({"scope": "Resultado final", "source": record["source"]} | announced)
         self.write(f"{ROUND}.json", record)
 
     def test_the_ruling_count_decides_and_the_incomplete_list_is_kept(self):
-        self.record_incomplete_list(favor=87, contra=35, abstencion=2, rige=True)
+        self.record_incomplete_list(in_favor=87, against=35, abstain=2, prevails=True)
 
         check = ask("check", root=self.copy)
         vote = ask("vote", Path(ROUND).name, root=self.copy)
 
         self.assertEqual(check.returncode, 0, check.stderr)
-        self.assertIn("Resultado final · favor 87, contra 35, abstencion 2 · prevails over the incomplete list", vote.stdout)
-        self.assertRegex(vote.stdout, "Transcribed list of names .* favor 84, contra 32, abstencion 3\n")
+        self.assertIn("Resultado final · in favor 87, against 35, abstain 2 · prevails over the incomplete list", vote.stdout)
+        self.assertRegex(vote.stdout, "Transcribed list of names .* in favor 84, against 32, abstain 3\n")
 
     def test_a_count_that_contradicts_the_list_cannot_rule(self):
-        self.record_incomplete_list(favor=90, contra=30, abstencion=4, rige=True)
+        self.record_incomplete_list(in_favor=90, against=30, abstain=4, prevails=True)
 
         self.assertIn(
             "does not complete the list of names and its statements: 31988-2023-06-08", self.rejection()
@@ -58,7 +58,7 @@ class ReformVoteTest(WithChecks):
 
     def reject_a_round_of_2026(self, **chamber):
         new = ROUND.replace("2023-06-08", "2026-08-01")
-        self.write(f"{new}.json", self.read(f"{ROUND}.json") | {"fecha": "2026-08-01"} | chamber)
+        self.write(f"{new}.json", self.read(f"{ROUND}.json") | {"date": "2026-08-01"} | chamber)
         shutil.copy(self.copy / f"{ROUND}.csv", self.copy / f"{new}.csv")
 
         return self.rejection()
@@ -67,11 +67,11 @@ class ReformVoteTest(WithChecks):
         self.assertIn("chamber missing or wrong for the date in the vote 31988-2026-08-01", self.reject_a_round_of_2026())
 
     def test_a_round_of_the_senate_needs_the_votes_of_its_chamber(self):
-        self.assertRegex(self.reject_a_round_of_2026(camara="S"), "31988-2026-08-01, [0-9]+ of 41 required")
+        self.assertRegex(self.reject_a_round_of_2026(chamber="S"), "31988-2026-08-01, [0-9]+ of 41 required")
 
 
 def step_of(law, state):
-    return next(step for law_of_step, step in vote_sheets.steps_with_count() if (law_of_step, step["estado"]) == (law, state))
+    return next(step for law_of_step, step in vote_sheets.steps_with_count() if (law_of_step, step["state"]) == (law, state))
 
 
 def voters(file):
@@ -99,16 +99,16 @@ class VoteSheetTest(WithChecks):
         self.assertEqual(self.list.read_text(encoding="utf-8"), self.original)
 
     def test_a_list_that_does_not_add_up_to_its_count_is_rejected(self):
-        self.list.write_text(self.original.replace(",abstencion", ",favor", 1), encoding="utf-8")
+        self.list.write_text(self.original.replace(",abstain", ",in_favor", 1), encoding="utf-8")
 
         self.assertIn("the list does not add up to the count of ley-31347, 2021-07-14", self.rejection())
 
     def test_a_count_with_a_list_cannot_be_declared_without_one(self):
-        file = "catalogo/expedientes/ley-31347.json"
+        file = "catalog/bill-files/ley-31347.json"
         record = self.read(file)
-        for step in record["seguimientos"]:
+        for step in record["steps"]:
             if step == self.step:
-                step["sin_lista"] = "La hoja solo imprime el total."
+                step["without_list"] = "La hoja solo imprime el total."
         self.write(file, record)
 
         self.assertIn("list of a count that is declared without a list in ley-31347, 2021-07-14", self.rejection())
@@ -119,7 +119,7 @@ class VoteSheetTest(WithChecks):
             f"{self.list.stem} {direction}: "
             + ", ".join(name.replace(",", "") for name, vote in votes.items() if vote == direction)
             + "\n"
-            for direction in ("favor", "abstencion")
+            for direction in ("in_favor", "abstain")
         ]
         reading = self.folder / "reading.txt"
         self.list.unlink()
@@ -137,9 +137,9 @@ class VoteSheetTest(WithChecks):
 
 class MinutesTest(WithCopy):
     HEADINGS = {
-        "favor": "Señores congresistas que votaron a favor: ",
-        "contra": "Señores congresistas que votaron en contra: ",
-        "abstencion": "Señores congresistas que se abstuvieron: ",
+        "in_favor": "Señores congresistas que votaron a favor: ",
+        "against": "Señores congresistas que votaron en contra: ",
+        "abstain": "Señores congresistas que se abstuvieron: ",
     }
 
     def minutes(self, votes):
@@ -161,7 +161,7 @@ class MinutesTest(WithCopy):
 
         written = []
         for named in (votes[1:], votes):
-            (texts / f"{vote_sheets.document(step['fuente'])}.txt").write_text(self.minutes(named), encoding="utf-8")
+            (texts / f"{vote_sheets.document(step['source'])}.txt").write_text(self.minutes(named), encoding="utf-8")
             reading = run_module("tools.read_minutes", texts, "--write", root=self.copy)
             self.assertEqual(reading.returncode, 0, reading.stderr)
             written.append(file.read_text(encoding="utf-8") if file.exists() else None)

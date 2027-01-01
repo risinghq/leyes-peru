@@ -1,0 +1,73 @@
+{
+  "bill": "00693/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-11-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "31603 - FE DE ERRATAS"
+    },
+    {
+      "date": "2022-11-05",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31603 - LEY QUE MODIFICA EL ARTÍCULO 207 DE LA LEY 27444, LEY DEL PROCEDIMIENTO ADMINISTRATIVO GENERAL, A FIN DE REDUCIR EL PLAZO PARA RESOLVER EL RECURSO DE RECONSIDERACIÓN"
+    },
+    {
+      "date": "2022-11-04",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31603"
+    },
+    {
+      "date": "2022-10-19",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 35 - LEY QUE MODIFICA EL ARTÍCULO 207 DE LA LEY 27444, LEY DEL PROCEDIMIENTO ADMINISTRATIVO GENERAL, A FIN DE REDUCIR EL PLAZO PARA RESOLVER EL RECURSO DE RECONSIDERACIÓN"
+    },
+    {
+      "date": "2022-10-06",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 92 votos a favor, 3 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTg1Mzk=/pdf",
+      "tally": {
+        "in_favor": 92,
+        "against": 3,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2022-10-06",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 92 votos a favor, 6 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTg1NDM=/pdf",
+      "tally": {
+        "in_favor": 92,
+        "against": 6,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2022-09-14",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE SETIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-03-09",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 9 DE MARZO DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2022-02-04",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL ARTÍCULO 207 DE LA LEY 27444, LEY DEL PROCEDIMIENTO ADMINISTRATIVO GENERAL, A FIN DE REDUCIR EL PLAZO PARA RESOLVER EL RECURSO DE RECONSIDERACIÓN"
+    },
+    {
+      "date": "2021-11-18",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2021-11-11",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL ARTÍCULO 218 DE LA LEY 27444, LEY DEL PROCEDIMIENTO ADMINISTRATIVO GENERAL, REDUCCIÓN DEL PLAZO PARA RESOLVER EL RECURSO DE RECONSIDERACIÓN"
+    }
+  ]
+}

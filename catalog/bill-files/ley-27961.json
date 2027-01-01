@@ -1,0 +1,26 @@
+{
+  "bill": "06192/2002-PE",
+  "joined_bills": [
+    "05937/2002-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/06192",
+  "steps": [
+    {
+      "date": "2003-05-06",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el proyecto por 45 votos a favor, 28 en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/6a17f9987583833c0525750500623c59/$FILE/AV06192060503.pdf#page=2",
+      "tally": {
+        "in_favor": 45,
+        "against": 28,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2003-05-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27961",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/5b23580edd1d9030052574ac00713119/$FILE/L%2027961.pdf"
+    }
+  ]
+}

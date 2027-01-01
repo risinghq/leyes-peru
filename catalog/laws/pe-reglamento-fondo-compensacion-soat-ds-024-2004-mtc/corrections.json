@@ -1,0 +1,17 @@
+[
+  {
+    "line": "H867995:207",
+    "begins": "TÍTULO ll:",
+    "whole_line": true,
+    "read_as": "TÍTULO II:",
+    "source": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=90019",
+    "location": "Encabezado del Título II. La captura escribe dos letras «l» en lugar del número romano."
+  },
+  {
+    "line": "H867995:417",
+    "begins": "I) Requerir a las empresas de seguros",
+    "read_as": "l) Requerir a las empresas de seguros",
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/2112560-5",
+    "location": "Artículo 11, literal l). La captura pone una i mayúscula en lugar de una ele."
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "bill": "02354/1996-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/02354",
+  "steps": [
+    {
+      "date": "1997-04-30",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 63 votos a favor, 23 en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/BE6D3310ED6304C105257816005973B9/$FILE/SLO-1996-15A.pdf#page=56",
+      "tally": {
+        "in_favor": 63,
+        "against": 23,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "1997-07-02",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó la insistencia por 64 votos a favor, 16 en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/019f6340f46a6cce052580d600587c52/$FILE/DV0235419970702.pdf#page=1",
+      "tally": {
+        "in_favor": 64,
+        "against": 16,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "1997-07-26",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26845",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/c099e6429daebbb2052580d600580f10/$FILE/26845.pdf"
+    }
+  ]
+}

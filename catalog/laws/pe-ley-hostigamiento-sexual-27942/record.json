@@ -1,0 +1,33 @@
+{
+  "title": "Ley de Prevención y Sanción del Hostigamiento Sexual",
+  "state": "verified",
+  "inventory_row": "79",
+  "start": "2003-02-28",
+  "articles": 22,
+  "captures": [
+    {
+      "id": "H841372",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-hostigamiento-sexual-27942",
+    "date": "2021-07-27",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)",
+      "^(Ley de Prevención y Sanción|del Hostigamiento Sexual +Inicio)$\\n?",
+      "^Comuníquese al señor Presidente[\\s\\S]*\\Z"
+    ]
+  },
+  "quoted_articles": [
+    "H841372:513",
+    "H841372:529",
+    "H841372:540",
+    "H841372:590",
+    "H841372:596",
+    "H841372:612",
+    "H841372:615"
+  ]
+}

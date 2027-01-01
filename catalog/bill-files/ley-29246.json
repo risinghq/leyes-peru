@@ -1,0 +1,52 @@
+{
+  "bill": "01088/2006-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/01088",
+  "steps": [
+    {
+      "date": "2008-02-20",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó el texto en primera votación por 20 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/cc02477cd429f4180525742b00522c47/$FILE/AV01088200208.pdf",
+      "tally": {
+        "in_favor": 20,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2008-03-01",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 01088/2006-CR imprime «Dispensado 2da Votación - Ac. JUNTA DE PORTAVOCES».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/B0EBD7ABE223623E052572A00054500F"
+    },
+    {
+      "date": "2008-05-29",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 68 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/149a2e4da12860ae0525745f0063e1ed/$FILE/AV01088290508.pdf#page=2",
+      "tally": {
+        "in_favor": 68,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2008-05-29",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 64 votos a favor, ninguno en contra y 1 abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/73be1e5f17bca3fc0525745f00640200/$FILE/AVSV01088290508.pdf#page=2",
+      "tally": {
+        "in_favor": 64,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2008-06-24",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29246",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/916528c31a6d68560525747a0072a283/$FILE/29246.pdf"
+    }
+  ]
+}

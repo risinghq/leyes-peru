@@ -1,0 +1,30 @@
+{
+  "bill": "01859/2017-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01859",
+  "steps": [
+    {
+      "date": "2018-05-03",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 62 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0185920180503..pdf#page=2",
+      "tally": {
+        "in_favor": 62,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2018-06-07",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 01859/2017-CR imprime «Dispensado 2da Votación - por Acuerdo de la Junta de Portavoces/12.06.18 Of. 1194-2017-2018-ADP-D/CR O.M. comunica a Pdta. Com. Educación que J.Portavoces exoneró de segunda votación al proyecto».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/9EE18CB4AC55E2920525819500768756"
+    },
+    {
+      "date": "2018-07-07",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30810",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30810-LEY.pdf"
+    }
+  ]
+}

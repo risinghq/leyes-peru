@@ -1,0 +1,24 @@
+{
+  "bill": "02134/1994-CCD",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/AA520E9D57CA0DC605257816005A98BD/$FILE/PLO-1994-13A.pdf#page=32",
+  "steps": [
+    {
+      "date": "1994-10-26",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26373",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26373.pdf"
+    },
+    {
+      "date": "1994-10-05",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó con votación calificada el Proyecto de Ley 2134/94, sobre la elección del Presidente de la Corte Suprema y de los Presidentes de las Cortes Superiores por sus pares, con 49 votos a favor y 8 en contra.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/AA520E9D57CA0DC605257816005A98BD/$FILE/PLO-1994-13A.pdf#page=39",
+      "tally": {
+        "in_favor": 49,
+        "against": 8,
+        "abstain": 0
+      }
+    }
+  ]
+}

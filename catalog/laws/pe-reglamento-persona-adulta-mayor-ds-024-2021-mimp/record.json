@@ -1,0 +1,28 @@
+{
+  "title": "Reglamento de la Ley 30490, Ley de la Persona Adulta Mayor",
+  "state": "verified",
+  "inventory_row": "11",
+  "start": "2021-07-28",
+  "articles": 159,
+  "captures": [
+    {
+      "id": "H1288839",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "ANEXO",
+      "annexes": [
+        {
+          "unit": "anexo",
+          "first_line": "ANEXO"
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-persona-adulta-mayor-ds-024-2021-mimp",
+    "date": "2021-07-28",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  }
+}

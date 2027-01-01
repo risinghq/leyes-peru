@@ -1,0 +1,22 @@
+{
+  "title": "Reglamento de la Ley que regula el otorgamiento de gratificaciones",
+  "state": "verified",
+  "inventory_row": "60003",
+  "start": "2002-07-05",
+  "articles": 6,
+  "captures": [
+    {
+      "id": "H828327",
+      "first_line": "Artículo 1.-",
+      "occurrence": 1,
+      "end_line": "Dado en la Casa de Gobierno"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-gratificaciones-ds-005-2002-tr",
+    "date": "2015-06-25",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- Ámbito)"
+    ]
+  }
+}

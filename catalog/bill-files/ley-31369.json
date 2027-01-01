@@ -1,0 +1,65 @@
+{
+  "bill": "00104/2021-MP",
+  "joined_bills": [
+    "00103/2021-MP"
+  ],
+  "steps": [
+    {
+      "date": "2021-12-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31369 - LEY QUE MODIFICA LA LEY 30483, LEY DE LA CARRERA FISCAL, A FIN DE FORTALECER LAS COMPETENCIAS SANCIONADORAS DEL MINISTERIO PÚBLICO"
+    },
+    {
+      "date": "2021-12-06",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31369"
+    },
+    {
+      "date": "2021-11-23",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 17 - LEY QUE MODIFICA LA LEY 30483, LEY DE LA CARRERA FISCAL, A FIN DE FORTALECER LAS COMPETENCIAS SANCIONADORAS DEL MINISTERIO PÚBLICO"
+    },
+    {
+      "date": "2021-11-18",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 110 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDcwMTc=/pdf",
+      "tally": {
+        "in_favor": 110,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2021-11-18",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 110 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTY4Mjk=/pdf",
+      "tally": {
+        "in_favor": 110,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2021-11-18",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA"
+    },
+    {
+      "date": "2021-10-29",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA ARTÍCULOS DE LA LEY 30483, LEY DE LA CARRERA FISCAL, A FIN DE FORTALECER LAS COMPETENCIAS SANCIONADORAS DEL MINISTERIO PÚBLICO"
+    },
+    {
+      "date": "2021-09-02",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2021-08-31",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE PROPONE MODIFICAR EL ARTÍCULO 60 DE LA LEY 30483, LEY DE LA CARRERA FISCAL"
+    }
+  ]
+}

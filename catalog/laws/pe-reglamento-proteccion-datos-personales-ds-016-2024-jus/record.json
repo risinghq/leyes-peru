@@ -1,0 +1,33 @@
+{
+  "title": "Reglamento de la Ley de Protección de Datos Personales",
+  "state": "verified",
+  "inventory_row": "23",
+  "start": "2025-03-30",
+  "articles": 135,
+  "own_starts": [
+    {
+      "start": "2025-09-30",
+      "units": [
+        "76"
+      ],
+      "clause": "La disposición prevista en el artículo 76, referida la Portabilidad de Datos Personales, surte efecto a partir de los 6 meses posteriores a la entrada en vigencia del presente Reglamento",
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/DIDP/files/ds_016-2024-jus.pdf"
+    }
+  ],
+  "captures": [
+    {
+      "id": "elperuano-ds-016-2024-jus",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "2349653-1"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-proteccion-datos-personales-ds-016-2024-jus",
+    "date": "2024-12-01",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+    ]
+  },
+  "notice": "El deber de designar un oficial de datos personales de los numerales 2 y 3 del párrafo 37.1 empieza entre el 30 de noviembre de 2025 y el 30 de noviembre de 2028, según las ventas anuales de la empresa: lo fija la primera disposición complementaria final."
+}

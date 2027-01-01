@@ -1,0 +1,48 @@
+{
+  "bill": "03627/2013-PE",
+  "joined_bills": [
+    "00107/2011-CR"
+  ],
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/GestionInformacionEstadistica/files/produccion/produccionlegislativa_2013-2014.pdf#page=23",
+  "steps": [
+    {
+      "date": "2012-05-24",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación del Proyecto 00107/2011-CR por 63 votos a favor, 28 en contra y 11 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/7f78a9e8c899bdfc05257a140070e986/$FILE/AV0010724052012.pdf#page=2",
+      "tally": {
+        "in_favor": 63,
+        "against": 28,
+        "abstain": 11
+      }
+    },
+    {
+      "date": "2012-05-24",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación del Proyecto 00107/2011-CR por 62 votos a favor, 32 en contra y 8 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/7af12f0da48fefcf05257a1400715596/$FILE/ESV0010724052012.pdf#page=2",
+      "tally": {
+        "in_favor": 62,
+        "against": 32,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2014-07-03",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La Comisión Permanente aprobó el texto del Proyecto 03627/2013-PE por 11 votos a favor, 3 en contra y 7 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/d160e002718611e105257d48004ba1b7/$FILE/AVCP0362703072014.pdf#page=3",
+      "tally": {
+        "in_favor": 11,
+        "against": 3,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2014-07-12",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30230",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Expvirt_2011.nsf/D_v07?Count=1000&Expand=3&OpenForm=&Seq=1&Start=1"
+    }
+  ]
+}

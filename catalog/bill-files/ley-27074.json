@@ -1,0 +1,24 @@
+{
+  "bill": "03872/1998-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256732000783B3/$FILE/SLO-1998-3.pdf#page=36",
+  "steps": [
+    {
+      "date": "1999-03-11",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó por 60 votos a favor, ninguno en contra y 3 abstenciones el texto sustitutorio del Proyecto 3872/98-CR, que modifica el artículo 397 del Código Penal sobre negociación incompatible con el cargo público.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256732000783B3/$FILE/SLO-1998-3.pdf#page=36",
+      "tally": {
+        "in_favor": 60,
+        "against": 0,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "1999-03-26",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27074, Ley que modifica el artículo 397 del Código Penal.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27074.pdf#page=1"
+    }
+  ]
+}

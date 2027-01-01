@@ -1,0 +1,98 @@
+{
+  "bill": "03312/2022-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-06-04",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31764 - LEY QUE INCORPORA EL TÍTULO PRELIMINAR A LA LEY 26859, LEY ORGÁNICA DE ELECCIONES"
+    },
+    {
+      "date": "2023-06-02",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31764"
+    },
+    {
+      "date": "2023-05-18",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 239 - LEY QUE INCORPORA EL TÍTULO PRELIMINAR A LA LEY 26859, LEY ORGÁNICA DE ELECCIONES"
+    },
+    {
+      "date": "2023-05-11",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 87 votos a favor, 22 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTAyMDQ1/pdf",
+      "tally": {
+        "in_favor": 87,
+        "against": 22,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2023-05-11",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO (APROBADA)"
+    },
+    {
+      "date": "2023-04-13",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN, PRESENTADA POR EL CONGRESISTA GUERRA GARCÍA CAMPOS"
+    },
+    {
+      "date": "2023-04-13",
+      "state": "AL ARCHIVO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO"
+    },
+    {
+      "date": "2023-01-26",
+      "state": "EN DEBATE - PLENO",
+      "detail": "EN LA SESIÓN DEL PLENO DEL 26 DE ENERO DE 2023, SE INICIÓ EL DEBATE"
+    },
+    {
+      "date": "2023-01-12",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 72 votos a favor, 37 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI0NzI4/pdf",
+      "tally": {
+        "in_favor": 72,
+        "against": 37,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-01-12",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE PASE A LA COMISIÓN DE DESCENTRALIZACIÓN (RECHAZADA)"
+    },
+    {
+      "date": "2023-01-12",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE INCORPORA EL TÍTULO PRELIMINAR A LA LEY 26859, LEY ORGÁNICA DE ELECCIONES"
+    },
+    {
+      "date": "2023-01-12",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE SE POSTERGUE LA VOTACIÓN (RECHAZADA)"
+    },
+    {
+      "date": "2023-01-10",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 10 DE ENERO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-11-14",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE INCORPORA EL TÍTULO PRELIMINAR A LA LEY 26859, LEY ORGÁNICA DE ELECCIONES (EN RELATORÍA 14/11/2022)"
+    },
+    {
+      "date": "2022-10-17",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento"
+    },
+    {
+      "date": "2022-10-14",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE INCORPORA EL TITULO PRELIMINAR A LA LEY 26859, LEY ORGÁNICA DE ELECCIONES"
+    }
+  ]
+}

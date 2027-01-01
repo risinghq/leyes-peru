@@ -1,0 +1,40 @@
+[
+  {
+    "line": "H921869:348",
+    "says": "N umeral",
+    "read_as": "Numeral",
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/195865-3",
+    "location": "La captura parte la palabra."
+  },
+  {
+    "line": "H921869:903",
+    "begins": "(*) Capítulo octavo incorporado por el Artículo 2 de la Ley ",
+    "read_as": "",
+    "whole_line": true,
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/2363369-2",
+    "location": "Capítulo Octavo. La nota se repite al final del capítulo."
+  },
+  {
+    "line": "H921869:899",
+    "says": "Capítulo Octavo",
+    "read_as": "CAPÍTULO OCTAVO",
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/2363369-2",
+    "location": "Capítulo Octavo. El título va en mayúsculas, como los demás de la ley."
+  },
+  {
+    "line": "H921869:154",
+    "begins": "Sistema Complementario de Transmisión: “ Conjunto de activos",
+    "read_as": "",
+    "whole_line": true,
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28832.pdf",
+    "location": "Una resolución de Osinergmin no modifica una ley. La definición ya está en el numeral 29."
+  },
+  {
+    "line": "H921869:157",
+    "begins": "(*) Definición agregada por el Numeral 7 del Artículo 3 de l",
+    "read_as": "",
+    "whole_line": true,
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28832.pdf",
+    "location": "Una resolución de Osinergmin no modifica una ley. La definición ya está en el numeral 29."
+  }
+]

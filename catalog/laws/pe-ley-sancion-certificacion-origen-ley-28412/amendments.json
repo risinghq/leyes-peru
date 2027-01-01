@@ -1,0 +1,163 @@
+[
+  {
+    "unit": "1",
+    "act": "decreto-legislativo-1056",
+    "without_note": true,
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          59,
+          59
+        ],
+        "is_title": true,
+        "join": true
+      },
+      {
+        "lines": [
+          60,
+          71
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "2",
+    "act": "decreto-legislativo-1056",
+    "without_note": true,
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          72,
+          73
+        ],
+        "is_title": true,
+        "join": true
+      },
+      {
+        "lines": [
+          74,
+          83
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "3",
+    "act": "decreto-legislativo-1056",
+    "without_note": true,
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          84,
+          84
+        ],
+        "is_title": true,
+        "join": true
+      },
+      {
+        "lines": [
+          85,
+          94
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "4",
+    "act": "decreto-legislativo-1056",
+    "without_note": true,
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          95,
+          95
+        ],
+        "is_title": true,
+        "join": true
+      },
+      {
+        "lines": [
+          96,
+          100
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "5",
+    "act": "decreto-legislativo-1056",
+    "without_note": true,
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          101,
+          101
+        ],
+        "is_title": true,
+        "join": true
+      },
+      {
+        "lines": [
+          102,
+          112
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "6",
+    "act": "decreto-legislativo-1056",
+    "without_note": true,
+    "after": "5",
+    "passages": [
+      {
+        "lines": [
+          113,
+          113
+        ],
+        "is_title": true,
+        "join": true
+      },
+      {
+        "lines": [
+          19,
+          25
+        ],
+        "join": true,
+        "corrected": "elperuano-fe-de-erratas-decreto-legislativo-1056"
+      },
+      {
+        "lines": [
+          121,
+          124
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "complementaria-y-final-unica",
+    "act": "decreto-legislativo-1056",
+    "without_note": true,
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          126,
+          131
+        ],
+        "join": true
+      }
+    ]
+  }
+]

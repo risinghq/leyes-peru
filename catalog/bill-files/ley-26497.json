@@ -1,0 +1,23 @@
+{
+  "bill": "02800/1995-CCD",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/142D25BCF9863B5005257816005A64C8/$FILE/SLO-SC-1994-1B.pdf#page=2",
+  "steps": [
+    {
+      "date": "1995-07-12",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26497",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26497.pdf"
+    },
+    {
+      "date": "1995-06-13",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó con modificaciones el Proyecto de Ley 2800/95-CCD, de la congresista Martha Chávez Cossío, Ley Orgánica del Registro Nacional de Identificación y Estado Civil. La votación rectificada fue de 48 votos a favor y 13 en contra.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/142D25BCF9863B5005257816005A64C8/$FILE/SLO-SC-1994-1B.pdf#page=70",
+      "tally": {
+        "in_favor": 48,
+        "against": 13
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Ley 28923. Régimen temporal extraordinario de formalización y titulación de predios urbanos",
+  "law": "pe-tuo-propiedad-formal-ds-009-99-mtc",
+  "publication": "2006-12-08",
+  "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28923.pdf",
+  "kind": "amendment",
+  "commencement": {
+    "start": "2006-12-09",
+    "not_before": "2006-12-09",
+    "clause": "Las derogatorias a que se refiere el párrafo precedente, a excepción del artículo 2 del Decreto Legislativo N° 803 y del artículo 2 del Decreto Supremo N° 009-99-MTC, entrarán en vigencia una vez concluidas las acciones de reorganización de COFOPRI",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28923.pdf",
+    "separate_starts": [
+      {
+        "units": [
+          "5"
+        ],
+        "start": "2007-07-29",
+        "not_before": "2006-12-09",
+        "clause": "Las derogatorias entrarán en vigencia una vez concluidas las acciones de reorganización de COFOPRI",
+        "source": "https://faolex.fao.org/docs/pdf/per74265.pdf",
+        "criterion": "Ninguna norma declara el día en que concluyó la reorganización. El archivo usa el comienzo del Decreto Supremo 025-2007-VIVIENDA, publicado el 28 de julio de 2007, que aprobó el nuevo Reglamento de Organización y Funciones y derogó el Estatuto anterior."
+      }
+    ]
+  }
+}

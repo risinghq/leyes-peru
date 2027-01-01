@@ -1,0 +1,82 @@
+{
+  "bill": "04990/2022-CR",
+  "joined_bills": [
+    "02444/2021-CR",
+    "03152/2022-CR",
+    "03817/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-06-07",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32051 - LEY QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA, CON EL FIN DE FACILITAR EL ACCESO A SERVICIOS DE CUIDADO INFANTIL PARA LOS HIJOS MENORES DE TRES AÑOS DE ESTUDIANTES UNIVERSITARIOS"
+    },
+    {
+      "date": "2024-06-06",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32051"
+    },
+    {
+      "date": "2024-05-17",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 198 - LEY QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA, CON EL FIN DE FACILITAR EL ACCESO A SERVICIOS DE CUIDADO INFANTIL PARA LOS HIJOS MENORES DE TRES AÑOS DE ESTUDIANTES UNIVERSITARIOS"
+    },
+    {
+      "date": "2024-05-09",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 91 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ4MjUw/pdf",
+      "tally": {
+        "in_favor": 91,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-05-09",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 92 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTg2NTQ5/pdf",
+      "tally": {
+        "in_favor": 92,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2024-05-08",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN - LEY QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA, CON EL FIN DE FACILITAR EL ACCESO A SERVICIOS DE CUIDADO · INFANTIL PARA LOS HIJOS MENORES DE TRES AÑOS DE ESTUDIANTES UNIVERSITARIOS"
+    },
+    {
+      "date": "2023-10-17",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 17 DE OCTUBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-09-04",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 4 DE SETIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-06-20",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA, CON EL FIN DE FORTALECER EL BIENESTAR UNIVERSITARIO EN LAS UNIVERSIDADES PÚBLICAS Y PRIVADAS MEDIANTE ACCIONES PARA FACILITAR EL ACCESO A SERVICIOS DE CUIDADO INFANTIL PARA LOS HIJOS MENORES DE ESTUDIANTES UNIVERSITARIOS (EN RELATORÍA 21/06/2023)"
+    },
+    {
+      "date": "2023-05-31",
+      "state": "CON DICTAMEN",
+      "detail": "Presupuesto y Cuenta General de la República · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 30220, LEY UNIVERSITARIA, CON EL FIN DE FORTALECER EL BIENESTAR UNIVERSITARIO EN LAS UNIVERSIDADES PÚBLICAS AUTORIZANDO EL FINANCIAMIENTO PARA LA · IMPLEMENTACIÓN Y FUNCIONAMIENTO DE GUARDERÍAS O CUNAS-JARDÍN PARA LOS HIJOS MENORES DE ESTUDIANTES UNIVERSITARIOS"
+    },
+    {
+      "date": "2023-05-17",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte · Presupuesto y Cuenta General de la República"
+    },
+    {
+      "date": "2023-05-15",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE FORTALECE EL SERVICIO DE BIENESTAR UNIVERSITARIO, MEDIANTE LA MODIFICACIÓN DE LOS ARTÍCULOS 28°, 100° Y 126° AL 131° DE LA LEY 30220, LEY UNIVERSITARIA"
+    }
+  ]
+}

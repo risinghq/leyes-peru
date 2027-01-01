@@ -1,0 +1,35 @@
+{
+  "date": "2021-05-14",
+  "body": "Pleno del Congreso",
+  "session": "TLO-2020-24A",
+  "stage": "first-vote",
+  "text": "Ley de reforma constitucional que establece el régimen de residencia temporal del expresidente de la República",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2021/sesion_24a_-_tlo_2020_(14-5-2021).pdf#page=121",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 99,
+      "against": 0,
+      "abstain": 0,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2021/sesion_24a_-_tlo_2020_(14-5-2021).pdf#page=121"
+    },
+    {
+      "scope": "Totales impresos en el reporte digital",
+      "in_favor": 99,
+      "against": 0,
+      "abstain": 6,
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0634820210514.pdf#page=2"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0634820210514.pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 99,
+      "against": 0,
+      "abstain": 6
+    }
+  }
+}

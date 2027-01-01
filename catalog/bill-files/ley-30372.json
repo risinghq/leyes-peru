@@ -1,0 +1,38 @@
+{
+  "bill": "04764/2015-PE",
+  "joined_bills": [
+    "04543/2014-CR",
+    "04854/2015-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/04764",
+  "steps": [
+    {
+      "date": "2015-11-28",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el proyecto, con excepción de la Sexta Disposición Complementaria Modificatoria, por 54 votos a favor, 32 en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/fc9bcac7d1196b0705258034005bce89/$FILE/AV0476420151128.pdf#page=2",
+      "tally": {
+        "in_favor": 54,
+        "against": 32,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2015-11-28",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó la Sexta Disposición Complementaria Modificatoria por 73 votos a favor, 12 en contra y 6 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/2b84d25bdeb5f0b805258034005c347b/$FILE/AV0476420151128.pdf#page=2",
+      "tally": {
+        "in_favor": 73,
+        "against": 12,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2015-12-06",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30372",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30372-LEY.pdf"
+    }
+  ]
+}

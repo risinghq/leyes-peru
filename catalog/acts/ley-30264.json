@@ -1,0 +1,16 @@
+{
+  "title": "Ley 30264. Ley que establece medidas para promover el crecimiento económico",
+  "law": "pe-ley-comprobantes-pago-dl-25632",
+  "publication": "2014-11-16",
+  "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30264.pdf",
+  "capture": "congreso-ley-30264",
+  "kind": "amendment",
+  "commencement": {
+    "start": "2015-05-12",
+    "not_before": "2014-11-17",
+    "clause": "con excepción de la modificación al artículo 2° del Texto Único Ordenado de la Ley del Impuesto General a las Ventas e Impuesto Selectivo al Consumo que regirá a partir de la entrada en vigencia de la norma que reglamente su aplicación",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30264.pdf",
+    "criterion": "El Decreto Supremo 065-2015-EF, publicado el 26 de marzo de 2015, rige a los treinta días hábiles, según la edición anotada de la Sunat (https://www.sunat.gob.pe/legislacion/igv/ley/capitul1.pdf). La cuenta de días hábiles deja fuera los fines de semana, el 2 y el 3 de abril y el 1 de mayo.",
+    "units": ["2"]
+  }
+}

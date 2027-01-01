@@ -1,0 +1,20 @@
+[
+  {
+    "unit": "19",
+    "begins": "2. Que, la información proporcionada permita e",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "reference",
+    "begins": "apoyar la rehabilitacion del drogadicto y sus",
+    "kind": "variant",
+    "detail": "La fórmula imprime «narcotráfico» y nombra después la ley."
+  },
+  {
+    "unit": "reference",
+    "begins": "contradrogas con el proposito de prevenir el c",
+    "kind": "not-of-the-law",
+    "detail": "Es el texto del Decreto Legislativo 825, que la página imprime a continuación."
+  }
+]

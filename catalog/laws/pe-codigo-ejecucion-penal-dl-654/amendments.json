@@ -1,0 +1,1502 @@
+[
+  {
+    "unit": "51",
+    "act": "decreto-legislativo-1576",
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          45,
+          45
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          47,
+          53
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "55",
+    "act": "decreto-legislativo-1576",
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          55,
+          55
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          57,
+          61
+        ],
+        "numbered_items": [
+          "55.1",
+          "55.2",
+          "55.3"
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "49",
+    "act": "decreto-legislativo-1585",
+    "passages": [
+      {
+        "lines": [
+          149,
+          149
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          151,
+          151
+        ],
+        "start": "49.1 ",
+        "end": "49.2 ",
+        "numbered_items": [
+          "49.1"
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "50",
+    "act": "decreto-legislativo-1585",
+    "passages": [
+      {
+        "lines": [
+          155,
+          155
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          157,
+          157
+        ],
+        "start": "50.1 ",
+        "end": "50.2 ",
+        "numbered_items": [
+          "50.1"
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "52",
+    "act": "decreto-legislativo-1585",
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          161,
+          161
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          163,
+          165
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "28",
+    "act": "decreto-legislativo-1688",
+    "passages": [
+      {
+        "lines": [
+          263,
+          263
+        ],
+        "start": "5.- ",
+        "end": "6.- "
+      }
+    ]
+  },
+  {
+    "unit": "40",
+    "act": "decreto-legislativo-1688",
+    "note": "H682688:676",
+    "passages": [
+      {
+        "lines": [
+          267,
+          267
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          271,
+          271
+        ],
+        "start": "40.2 ",
+        "end": "(Texto",
+        "numbered_items": [
+          "40.2"
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "128",
+    "act": "decreto-legislativo-1688",
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          273,
+          273
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          275,
+          277
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "40-A",
+    "act": "decreto-legislativo-1688",
+    "after": "40",
+    "note": "H682688:678",
+    "passages": [
+      {
+        "lines": [
+          283,
+          283
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          285,
+          287
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "40-B",
+    "act": "ley-32209",
+    "after": "40-A",
+    "note": "H682688:682",
+    "passages": [
+      {
+        "lines": [
+          51,
+          51
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          52,
+          54
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "TP-IV",
+    "act": "ley-32330",
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          111,
+          111
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          112,
+          114
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "11",
+    "act": "ley-32330",
+    "passages": [
+      {
+        "lines": [
+          119,
+          119
+        ],
+        "start": "4.- ",
+        "end": "5.- "
+      }
+    ]
+  },
+  {
+    "unit": "71",
+    "act": "ley-32330",
+    "whole_unit": true,
+    "renumber": [
+      "63",
+      "71"
+    ],
+    "passages": [
+      {
+        "lines": [
+          121,
+          121
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          123,
+          128
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "71-A",
+    "act": "ley-32330",
+    "after": "71",
+    "note": "H682688:1304",
+    "renumber": [
+      "63-A",
+      "71-A"
+    ],
+    "passages": [
+      {
+        "lines": [
+          135,
+          136
+        ],
+        "is_title": true,
+        "join": true
+      },
+      {
+        "lines": [
+          137,
+          145
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "71-B",
+    "act": "ley-32330",
+    "after": "71-A",
+    "note": "H682688:1304",
+    "renumber": [
+      "63-B",
+      "71-B"
+    ],
+    "passages": [
+      {
+        "lines": [
+          146,
+          146
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          147,
+          154
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "71-C",
+    "act": "ley-32330",
+    "after": "71-B",
+    "note": "H682688:1304",
+    "passages": [
+      {
+        "lines": [
+          155,
+          155
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          156,
+          166
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "71-D",
+    "act": "ley-32330",
+    "after": "71-C",
+    "note": "H682688:1304",
+    "renumber": [
+      "63-D",
+      "71-D"
+    ],
+    "passages": [
+      {
+        "lines": [
+          167,
+          167
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          168,
+          176
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "TP-IV",
+    "act": "expediente-00008-2025-pi-tc",
+    "note": "H682688:287",
+    "strike": {
+      "paragraph": "El tratamiento penitenciario",
+      "phrases": [
+        "dieciséis "
+      ],
+      "notice": "El Tribunal Constitucional (expediente 00008-2025-PI/TC y acumulados) dejó sin efecto la edad de dieciséis años que fijaba este texto y ordenó leer toda referencia a personas desde los 16 años como referida a personas desde los 18 años."
+    }
+  },
+  {
+    "unit": "11",
+    "act": "expediente-00008-2025-pi-tc",
+    "note": "H682688:287",
+    "strike": {
+      "paragraph": "4.- ",
+      "phrases": [
+        "dieciséis "
+      ],
+      "notice": "El Tribunal Constitucional (expediente 00008-2025-PI/TC y acumulados) dejó sin efecto la edad de dieciséis años que fijaba este texto y ordenó leer toda referencia a personas desde los 16 años como referida a personas desde los 18 años."
+    }
+  },
+  {
+    "unit": "71",
+    "act": "expediente-00008-2025-pi-tc",
+    "note": "H682688:287",
+    "strike": {
+      "paragraph": "71.2 ",
+      "phrases": [
+        "dieciséis "
+      ],
+      "notice": "El Tribunal Constitucional (expediente 00008-2025-PI/TC y acumulados) dejó sin efecto la edad de dieciséis años que fijaba este texto y ordenó leer toda referencia a personas desde los 16 años como referida a personas desde los 18 años."
+    }
+  },
+  {
+    "unit": "71-A",
+    "act": "expediente-00008-2025-pi-tc",
+    "note": "H682688:287",
+    "strike": {
+      "paragraph": "71-A.1 ",
+      "phrases": [
+        "16 "
+      ],
+      "notice": "El Tribunal Constitucional (expediente 00008-2025-PI/TC y acumulados) dejó sin efecto la edad de dieciséis años que fijaba este texto y ordenó leer toda referencia a personas desde los 16 años como referida a personas desde los 18 años."
+    }
+  },
+  {
+    "unit": "71-B",
+    "act": "expediente-00008-2025-pi-tc",
+    "note": "H682688:287",
+    "strike": {
+      "paragraph": "71-B.1 ",
+      "phrases": [
+        "16 "
+      ],
+      "notice": "El Tribunal Constitucional (expediente 00008-2025-PI/TC y acumulados) dejó sin efecto la edad de dieciséis años que fijaba este texto y ordenó leer toda referencia a personas desde los 16 años como referida a personas desde los 18 años."
+    }
+  },
+  {
+    "unit": "71-C",
+    "act": "expediente-00008-2025-pi-tc",
+    "note": "H682688:287",
+    "strike": {
+      "paragraph": "La Administración Penitenciaria",
+      "phrases": [
+        "dieciséis "
+      ],
+      "notice": "El Tribunal Constitucional (expediente 00008-2025-PI/TC y acumulados) dejó sin efecto la edad de dieciséis años que fijaba este texto y ordenó leer toda referencia a personas desde los 16 años como referida a personas desde los 18 años."
+    }
+  },
+  {
+    "unit": "71-D",
+    "act": "expediente-00008-2025-pi-tc",
+    "note": "H682688:287",
+    "strike": {
+      "paragraph": "71-D.1 ",
+      "phrases": [
+        "dieciséis "
+      ],
+      "notice": "El Tribunal Constitucional (expediente 00008-2025-PI/TC y acumulados) dejó sin efecto la edad de dieciséis años que fijaba este texto y ordenó leer toda referencia a personas desde los 16 años como referida a personas desde los 18 años."
+    }
+  },
+  {
+    "unit": "73",
+    "act": "decreto-legislativo-1736",
+    "whole_unit": true,
+    "renumber": [
+      "65",
+      "73"
+    ],
+    "passages": [
+      {
+        "lines": [
+          161,
+          161
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          163,
+          165
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "74",
+    "act": "decreto-legislativo-1736",
+    "whole_unit": true,
+    "note": "H682688:1343",
+    "passages": [
+      {
+        "lines": [
+          167,
+          167
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          169,
+          169
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "74-A",
+    "act": "decreto-legislativo-1736",
+    "after": "74",
+    "note": "H682688:1345",
+    "passages": [
+      {
+        "lines": [
+          197,
+          197
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          199,
+          199
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "109",
+    "act": "decreto-legislativo-1736",
+    "whole_unit": true,
+    "note": "H682688:1733",
+    "renumber": [
+      "99",
+      "109"
+    ],
+    "passages": [
+      {
+        "lines": [
+          171,
+          171
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          173,
+          175
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "109-A",
+    "act": "decreto-legislativo-1736",
+    "after": "109",
+    "note": "H682688:1735",
+    "passages": [
+      {
+        "lines": [
+          201,
+          201
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          203,
+          221
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "109-B",
+    "act": "decreto-legislativo-1736",
+    "after": "109-A",
+    "note": "H682688:1735",
+    "renumber": [
+      "99-B",
+      "109-B"
+    ],
+    "passages": [
+      {
+        "lines": [
+          223,
+          223
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          225,
+          235
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "115",
+    "act": "decreto-legislativo-1736",
+    "whole_unit": true,
+    "renumber": [
+      "105",
+      "115"
+    ],
+    "passages": [
+      {
+        "lines": [
+          177,
+          177
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          179,
+          181
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "126",
+    "act": "decreto-legislativo-1736",
+    "renumber": [
+      "113",
+      "126"
+    ],
+    "passages": [
+      {
+        "lines": [
+          185,
+          185
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          191,
+          191
+        ],
+        "end": "(Texto"
+      }
+    ]
+  },
+  {
+    "unit": "13",
+    "act": "decreto-legislativo-1737",
+    "whole_unit": true,
+    "note": "H682688:300",
+    "renumber": [
+      "11-B",
+      "13"
+    ],
+    "passages": [
+      {
+        "lines": [
+          51,
+          51
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          53,
+          67
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "14",
+    "act": "decreto-legislativo-1737",
+    "whole_unit": true,
+    "note": "H682688:300",
+    "renumber": [
+      "11-C",
+      "14"
+    ],
+    "passages": [
+      {
+        "lines": [
+          69,
+          69
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          71,
+          99
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "19",
+    "act": "decreto-legislativo-1737",
+    "whole_unit": true,
+    "renumber": [
+      "16",
+      "19"
+    ],
+    "passages": [
+      {
+        "lines": [
+          101,
+          101
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          103,
+          109
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "29",
+    "act": "decreto-legislativo-1737",
+    "passages": [
+      {
+        "lines": [
+          117,
+          117
+        ],
+        "start": "5.- ",
+        "end": "6.- "
+      }
+    ]
+  },
+  {
+    "unit": "51",
+    "act": "decreto-legislativo-1737",
+    "whole_unit": true,
+    "note": "H682688:862",
+    "renumber": [
+      "46",
+      "51"
+    ],
+    "passages": [
+      {
+        "lines": [
+          121,
+          121
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          123,
+          129
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "52-A",
+    "act": "decreto-legislativo-1737",
+    "after": "52",
+    "note": "H682688:876",
+    "renumber": [
+      "47-A",
+      "52-A"
+    ],
+    "passages": [
+      {
+        "lines": [
+          135,
+          135
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          137,
+          171
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "40-A",
+    "act": "ley-32684",
+    "note": "H682688:680",
+    "passages": [
+      {
+        "lines": [
+          59,
+          59
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "40-C",
+    "act": "ley-32684",
+    "after": "40-B",
+    "note": "H682688:684",
+    "passages": [
+      {
+        "lines": [
+          65,
+          65
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          67,
+          71
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "TP-II",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          53,
+          53
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          55,
+          57
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "TP-IV",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          59,
+          59
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          61,
+          65
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "10-A",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "after": "10",
+    "passages": [
+      {
+        "lines": [
+          283,
+          283
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          285,
+          291
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "11",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "line": 67,
+    "awaiting_regulation": "rige cuando entre en vigor el decreto supremo que adecúa el reglamento (Decreto Supremo 015-2003-JUS)"
+  },
+  {
+    "unit": "13",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "line": 91,
+    "awaiting_regulation": "rige cuando entre en vigor el decreto supremo que adecúa el reglamento (Decreto Supremo 015-2003-JUS)"
+  },
+  {
+    "unit": "14",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "line": 97,
+    "awaiting_regulation": "rige cuando entre en vigor el decreto supremo que adecúa el reglamento (Decreto Supremo 015-2003-JUS)"
+  },
+  {
+    "unit": "14",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "line": 293,
+    "awaiting_regulation": "rige cuando entre en vigor el decreto supremo que adecúa el reglamento (Decreto Supremo 015-2003-JUS)"
+  },
+  {
+    "unit": "40",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "whole_unit": true,
+    "renumber": [
+      "37",
+      "40"
+    ],
+    "passages": [
+      {
+        "lines": [
+          105,
+          105
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          107,
+          111
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "40-C",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "whole_unit": true,
+    "renumber": [
+      "37-C",
+      "40-C"
+    ],
+    "passages": [
+      {
+        "lines": [
+          113,
+          113
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          115,
+          119
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "40-D",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "after": "40-C",
+    "renumber": [
+      "37-D",
+      "40-D"
+    ],
+    "passages": [
+      {
+        "lines": [
+          297,
+          297
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          299,
+          301
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "41",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "whole_unit": true,
+    "renumber": [
+      "38",
+      "41"
+    ],
+    "passages": [
+      {
+        "lines": [
+          121,
+          121
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          123,
+          131
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "43",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "whole_unit": true,
+    "renumber": [
+      "39-A",
+      "43"
+    ],
+    "passages": [
+      {
+        "lines": [
+          133,
+          133
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          135,
+          137
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "44",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          139,
+          139
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          141,
+          141
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "51",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "renumber": [
+      "46",
+      "51"
+    ],
+    "passages": [
+      {
+        "lines": [
+          143,
+          143
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          145,
+          145
+        ],
+        "start": "51.1 ",
+        "end": "51.2 "
+      },
+      {
+        "lines": [
+          149,
+          149
+        ],
+        "start": "51.3 ",
+        "end": "51.4 "
+      }
+    ]
+  },
+  {
+    "unit": "55",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "passages": [
+      {
+        "lines": [
+          153,
+          153
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          157,
+          159
+        ],
+        "start": "55.2 ",
+        "numbered_items": [
+          "55.2",
+          "55.3"
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "68",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "line": 161,
+    "awaiting_regulation": "rige cuando entre en vigor el decreto supremo que adecúa el reglamento (Decreto Supremo 015-2003-JUS)"
+  },
+  {
+    "unit": "69",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "line": 165,
+    "awaiting_regulation": "rige cuando entre en vigor el decreto supremo que adecúa el reglamento (Decreto Supremo 015-2003-JUS)"
+  },
+  {
+    "unit": "70",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "line": 171,
+    "awaiting_regulation": "rige cuando entre en vigor el decreto supremo que adecúa el reglamento (Decreto Supremo 015-2003-JUS)"
+  },
+  {
+    "unit": "71",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "line": 177,
+    "awaiting_regulation": "rige cuando entre en vigor el decreto supremo que adecúa el reglamento (Decreto Supremo 015-2003-JUS)"
+  },
+  {
+    "unit": "72",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "line": 181,
+    "awaiting_regulation": "rige cuando entre en vigor el decreto supremo que adecúa el reglamento (Decreto Supremo 015-2003-JUS)"
+  },
+  {
+    "unit": "71-A",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "repeal": true,
+    "line": 431
+  },
+  {
+    "unit": "71-B",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "repeal": true,
+    "line": 431
+  },
+  {
+    "unit": "71-C",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "repeal": true,
+    "line": 431
+  },
+  {
+    "unit": "71-D",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "repeal": true,
+    "line": 431
+  },
+  {
+    "unit": "71-E",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "after": "71-D",
+    "renumber": [
+      "63-E",
+      "71-E"
+    ],
+    "passages": [
+      {
+        "lines": [
+          303,
+          303
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          305,
+          307
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "93-A",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "after": "93",
+    "passages": [
+      {
+        "lines": [
+          309,
+          309
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          311,
+          311
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "titulo-iv",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          219,
+          219
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "titulo-iv-capitulo-primero",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          223,
+          223
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "105",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          225,
+          225
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          227,
+          227
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "titulo-iv-capitulo-primero-subcapitulo-primero",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "after": "105",
+    "division": [
+      "subcapitulo",
+      "primero"
+    ],
+    "passages": [
+      {
+        "lines": [
+          231,
+          231
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "106",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          233,
+          233
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          235,
+          245
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "107",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          247,
+          247
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          249,
+          255
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "108",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          257,
+          257
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          259,
+          263
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "108-A",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "after": "108",
+    "passages": [
+      {
+        "lines": [
+          313,
+          313
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          315,
+          315
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "114",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          265,
+          265
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          267,
+          269
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "titulo-iv-capitulo-primero-subcapitulo-segundo",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "after": "115",
+    "division": [
+      "subcapitulo",
+      "segundo"
+    ],
+    "passages": [
+      {
+        "lines": [
+          273,
+          273
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "115-A",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "after": "titulo-iv-capitulo-primero-subcapitulo-segundo",
+    "passages": [
+      {
+        "lines": [
+          275,
+          275
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          277,
+          277
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "139",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          185,
+          185
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          187,
+          187
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "139-A",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "after": "139",
+    "passages": [
+      {
+        "lines": [
+          317,
+          317
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          319,
+          319
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "141",
+    "act": "decreto-legislativo-1761",
+    "without_note": true,
+    "whole_unit": true,
+    "renumber": [
+      "127",
+      "141"
+    ],
+    "passages": [
+      {
+        "lines": [
+          189,
+          189
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          191,
+          213
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "title": "Ley de Organización y Funciones del Indecopi",
+  "state": "verified",
+  "start": "2008-08-24",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1033",
+      "elperuano-decreto-de-urgencia-013-2019",
+      "elperuano-decreto-legislativo-1212",
+      "elperuano-decreto-legislativo-1308",
+      "elperuano-decreto-legislativo-1391",
+      "elperuano-decreto-legislativo-1397",
+      "elperuano-decreto-legislativo-1510",
+      "elperuano-ley-29571",
+      "elperuano-ley-30224",
+      "elperuano-ley-30264",
+      "elperuano-ley-31112",
+      "elperuano-ley-32739"
+    ]
+  },
+  "articles": 54,
+  "own_starts": [
+    {
+      "start": "2008-06-26",
+      "units": [
+        "complementarias-primera",
+        "transitorias-segunda",
+        "transitorias-tercera"
+      ],
+      "clause": "salvo lo dispuesto en su Primera Disposición Complementaria y en su Segunda y Tercera Disposiciones Transitorias que regirán a partir del día siguiente de su publicación",
+      "source": "https://spij.minjus.gob.pe/spij-ext-web/#/detallenorma/H967426"
+    }
+  ],
+  "captures": [
+    {
+      "id": "H967426",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ]
+}

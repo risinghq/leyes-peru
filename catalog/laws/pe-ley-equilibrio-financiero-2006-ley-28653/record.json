@@ -1,0 +1,30 @@
+{
+  "title": "Ley de equilibrio financiero del presupuesto del sector público para el año fiscal 2006",
+  "state": "verified",
+  "start": "2006-01-01",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-28653",
+      "elperuano-ley-28750"
+    ]
+  },
+  "articles": 8,
+  "captures": [
+    {
+      "id": "H906507",
+      "first_line": "Artículo 1.- Objeto de la Ley",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su"
+    }
+  ],
+  "own_starts": [
+    {
+      "start": "2005-12-23",
+      "units": [
+        "finales-decima"
+      ],
+      "clause": "salvo la Décima Disposición Final que rige a partir del día siguiente de su publicación",
+      "source": "https://busquedas.elperuano.pe/api/archivo/file/0B74fKsq4URBQTXy5HYwnb/*/NL20051222.pdf"
+    }
+  ]
+}

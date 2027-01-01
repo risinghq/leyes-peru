@@ -1,0 +1,80 @@
+{
+  "bill": "06084/2023-CR",
+  "joined_bills": [
+    "01142/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-06-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32054 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y LA LEY 30424, LEY QUE REGULA LA RESPONSABILIDAD ADMINISTRATIVA DE LAS PERSONAS JURÍDICAS EN EL PROCESO PENAL, A FIN DE OPTIMIZAR LA DEMOCRACIA REPRESENTATIVA Y ESTABLECER MEDIDAS PARA LA LUCHA CONTRA LA CORRUPCIÓN EN LAS ORGANIZACIONES POLÍTICAS"
+    },
+    {
+      "date": "2024-06-10",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32054"
+    },
+    {
+      "date": "2024-05-17",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 197 - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y LA LEY 30424, LEY QUE REGULA LA RESPONSABILIDAD ADMINISTRATIVA DE LAS PERSONAS JURÍDICAS EN EL PROCESO PENAL, A FIN DE OPTIMIZAR LA DEMOCRACIA REPRESENTATIVA Y ESTABLECER MEDIDAS PARA LA LUCHA CONTRA LA CORRUPCIÓN EN LAS ORGANIZACIONES POLÍTICAS"
+    },
+    {
+      "date": "2024-05-10",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 84 votos a favor, 15 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTg4ODMz/pdf",
+      "tally": {
+        "in_favor": 84,
+        "against": 15,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2024-05-10",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 83 votos a favor, 14 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTg4ODMx/pdf",
+      "tally": {
+        "in_favor": 83,
+        "against": 14,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2024-05-10",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y LA LEY 30424, LEY QUE REGULA LA RESPONSABILIDAD ADMINISTRATIVA DE LAS PERSONAS JURÍDICAS EN EL PROCESO PENAL, A FIN DE OPTIMIZAR LA DEMOCRACIA REPRESENTATIVA Y ESTABLECER MEDIDAS PARA LA LUCHA CONTRA LA CORRUPCIÓN EN LAS ORGANIZACIONES POLÍTICAS"
+    },
+    {
+      "date": "2024-05-10",
+      "state": "EN DEBATE - PLENO",
+      "detail": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 1142 AL TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN RECAÍDO EN EL PROYECTO DE LEY 6084"
+    },
+    {
+      "date": "2024-05-07",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE MAYO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-04-15",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE OPTIMIZA LA DEMOCRACIA REPRESENTATIVA Y ESTABLECE MEDIDAS PARA LA LUCHA CONTRA LA CORRUPCIÓN EN LAS ORGANIZACIONES POLÍTICAS"
+    },
+    {
+      "date": "2024-04-02",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE OPTIMIZA LA DEMOCRACIA REPRESENTATIVA Y ESTABLECE MEDIDAS PARA LA LUCHA CONTRA LA CORRUPCIÓN EN LAS ORGANIZACIONES POLÍTICAS"
+    },
+    {
+      "date": "2023-10-06",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento · Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2023-10-05",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE RECONOCE A LOS PARTIDOS POLÍTICOS COMO ASOCIACIONES DE INTERÉS PÚBLICO Y SU NO CRIMINALIZACIÓN"
+    }
+  ]
+}

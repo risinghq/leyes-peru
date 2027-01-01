@@ -1,0 +1,51 @@
+{
+  "bill": "04855/2015-CR",
+  "joined_bills": [
+    "04865/2015-CR",
+    "04884/2015-CR",
+    "04890/2015-CR",
+    "04897/2015-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/04855",
+  "steps": [
+    {
+      "date": "2015-10-22",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 56 votos a favor, 7 en contra y 3 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/39c13bc4524a7f850525810c004ea50b/$FILE/AV0485520151022.pdf#page=2",
+      "tally": {
+        "in_favor": 56,
+        "against": 7,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2015-10-22",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 54 votos a favor, 12 en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/a537fa8f99d0d77e0525810c004f0ff2/$FILE/AV0485520151022.pdf#page=2",
+      "tally": {
+        "in_favor": 54,
+        "against": 12,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2015-11-25",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó la insistencia en la autógrafa observada por 66 votos a favor, 8 en contra y 3 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/45a5f081a5976341052581090051826c/$FILE/AV0485520151125.pdf#page=2",
+      "tally": {
+        "in_favor": 66,
+        "against": 8,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2015-12-22",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30395",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30395-LEY.pdf"
+    }
+  ]
+}

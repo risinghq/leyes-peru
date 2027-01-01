@@ -1,0 +1,61 @@
+[
+  {
+    "line": "H931323:652",
+    "begins": "Los documentos que se acompañarán al FOR, son:",
+    "read_as": "Los documentos que se acompañarán al FOR, son:(*)\n(*) Párrafo modificado por el Artículo 1 del Decreto Supremo N° 008-2019-VIVIENDA, publicado el 12 febrero 2019, cuyo texto es el siguiente:\n“Los documentos que se adjuntan al FOR, son:”",
+    "whole_line": true,
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/6TzDjuZRaqa8VSjHISxMaP/*/NL20190212.pdf",
+    "location": "Decreto Supremo 008-2019-VIVIENDA, artículo 1: la captura omite el cambio del primer párrafo"
+  },
+  {
+    "line": "H931323:662",
+    "begins": "\" b) Declaración Jurada del Verificador Responsable, adjunto o inserto en su Informe de Verificación, señalando bajo su responsabilidad, que la edificación materia de regularización cumple los parámetros urbanísticos y edificatorios reglamentarios correspondientes a la fecha de ejecución, o de lo con",
+    "read_as": "\" b) Declaración Jurada del Verificador Responsable, adjunto o inserto en su Informe de Verificación, señalando bajo su responsabilidad, que la edificación materia de regularización cumple los parámetros urbanísticos y edificatorios reglamentarios correspondientes a la fecha de ejecución, o de lo contrario consigna las observaciones a que hubiere lugar, en la forma que se establece en el artículo 13 del presente reglamento.”",
+    "whole_line": true,
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/6TzDjuZRaqa8VSjHISxMaP/*/NL20190212.pdf",
+    "location": "Decreto Supremo 008-2019-VIVIENDA, artículo 1: la captura corta el final del literal b)"
+  },
+  {
+    "line": "H931323:1003",
+    "begins": "(*) Ítem b, modificado por el Artículo 1 del Decreto Supremo Nº 018-2008-VIVIENDA, publicado el 11 junio 2008, cuyo texto es el siguiente:",
+    "read_as": "(*) Párrafo modificado por el Artículo 1 del Decreto Supremo Nº 018-2008-VIVIENDA, publicado el 11 junio 2008, cuyo texto es el siguiente:",
+    "whole_line": true,
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/07n-PNLAq5482wFZEuCNXA/*/NL20080611.pdf",
+    "location": "Decreto Supremo 018-2008-VIVIENDA, artículo 1"
+  },
+  {
+    "line": "H931323:442",
+    "says": "Reglamento",
+    "read_as": "Reglamento.",
+    "source": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=54",
+    "location": "Artículo 10. Errata de la captura."
+  },
+  {
+    "line": "H931323:1676",
+    "says": "deObra",
+    "read_as": "de Obra",
+    "source": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=54",
+    "location": "Artículo 77. Errata de la captura."
+  },
+  {
+    "line": "H931323:1697",
+    "says": "paraObras",
+    "read_as": "para Obras",
+    "source": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=54",
+    "location": "Artículo 77. Errata de la captura."
+  },
+  {
+    "line": "H931323:1721",
+    "says": "3Si",
+    "read_as": "3 Si",
+    "source": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=54",
+    "location": "Artículo 77. Errata de la captura."
+  },
+  {
+    "line": "H931323:796",
+    "says": "21y",
+    "read_as": "21 y",
+    "source": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=54",
+    "location": "Artículo 38. Errata de la captura."
+  }
+]

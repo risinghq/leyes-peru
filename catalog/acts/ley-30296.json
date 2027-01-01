@@ -1,0 +1,31 @@
+{
+  "title": "Ley 30296. Promueve la reactivación de la economía",
+  "publication": "2014-12-31",
+  "kind": "reform",
+  "law": "pe-codigo-tributario-dl-816",
+  "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30296.pdf",
+  "commencement": {
+    "start": "2015-06-24",
+    "not_before": "2015-01-01",
+    "clause": "a los 120 días hábiles computados a partir de la entrada en vigencia de la citada Ley",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30296.pdf",
+    "criterion": "Quinta disposición complementaria final, numeral 4. Fecha calculada: 120 días hábiles desde el 1 de enero de 2015, sin contar el 2 de enero, que el Decreto Supremo 073-2014-PCM declaró no laborable para el sector público, aunque lo considera hábil para fines tributarios.",
+    "units": [
+      "92",
+      "95-A"
+    ],
+    "separate_starts": [
+      {
+        "law": "pe-ley-general-aduanas-dleg-1053",
+        "units": [
+          "197"
+        ],
+        "start": "2016-10-29",
+        "not_before": "2015-01-01",
+        "clause": "Las disposiciones establecidas en el Capítulo V de la presente Ley entrarán en vigencia a partir del día siguiente de publicado el decreto supremo que modifique la Tabla de Sanciones",
+        "source": "https://www.sunat.gob.pe/legislacion/procedim/normasadua/gja-03/ctrlCambios/cc-gja-03-30296_197-31-12-2014.htm",
+        "criterion": "Es el Decreto Supremo 295-2016-EF, publicado el 28 de octubre de 2016."
+      }
+    ]
+  }
+}

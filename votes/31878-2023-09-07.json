@@ -1,0 +1,43 @@
+{
+  "date": "2023-09-07",
+  "body": "Pleno del Congreso",
+  "session": "PLO-2023-8",
+  "stage": "second-vote",
+  "text": "Ley de reforma constitucional que promueve el uso de las tecnologías de la información y la comunicación, y reconoce el derecho de acceso a internet libre en todo el país",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/plo-2023-8.pdf#page=98",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 115,
+      "against": 0,
+      "abstain": 0,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/plo-2023-8.pdf#page=98"
+    },
+    {
+      "scope": "Totales impresos en el reporte digital",
+      "in_favor": 114,
+      "against": 0,
+      "abstain": 1,
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM3Mzcx/pdf#page=2"
+    }
+  ],
+  "roll_call": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM3Mzcx/pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 114,
+      "against": 0,
+      "abstain": 1
+    },
+    "difference": "La lista nominal suma 114, 0 y 1; el Diario anuncia 115, 0 y 0."
+  },
+  "statements": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM3Mzcx/pdf#page=2",
+    "locator": "Al pie del reporte digital",
+    "in_favor": [
+      "Medina Hermosilla"
+    ]
+  }
+}

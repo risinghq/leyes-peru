@@ -1,0 +1,66 @@
+{
+  "bill": "04757/2002-MP",
+  "joined_bills": [
+    "05650/2002-CR",
+    "05892/2002-CR",
+    "07817/2003-CR",
+    "08135/2003-CR",
+    "08176/2003-CR",
+    "08488/2003-CR",
+    "08544/2003-CR",
+    "10737/2003-PE",
+    "11094/2004-CR",
+    "11217/2004-CR",
+    "11626/2004-CR",
+    "11957/2004-CR",
+    "12028/2004-GL",
+    "12036/2004-CR",
+    "12076/2004-CR",
+    "12100/2004-CR",
+    "12141/2004-CR",
+    "12298/2004-CR",
+    "12450/2004-CR",
+    "12594/2004-CR",
+    "13078/2004-CR",
+    "13395/2004-CR",
+    "13455/2005-CR",
+    "13478/2005-CR",
+    "13514/2005-CR",
+    "13535/2005-CR",
+    "13541/2005-CR",
+    "13542/2005-CR",
+    "13545/2005-CR",
+    "13625/2005-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/LeyesenWeb/53157B8AC6DCCF3705257448005F0E44?OpenDocument",
+  "steps": [
+    {
+      "date": "2005-10-06",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el proyecto por 78 votos a favor, uno en contra y 10 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/e9d0e71a0a40232205257448005d872f/$FILE/AV04757061005.pdf#page=2",
+      "tally": {
+        "in_favor": 78,
+        "against": 1,
+        "abstain": 10
+      }
+    },
+    {
+      "date": "2006-05-04",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó la insistencia por 68 votos a favor, 2 en contra y 9 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/12e6232f67d115df05257448005dcf06/$FILE/AV04757040506.pdf#page=2",
+      "tally": {
+        "in_favor": 68,
+        "against": 2,
+        "abstain": 9
+      }
+    },
+    {
+      "date": "2006-05-09",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28726",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/2267d5d970a0e3f605257a38005a87b0/$FILE/28726.pdf"
+    }
+  ]
+}

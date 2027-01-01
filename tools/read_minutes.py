@@ -26,7 +26,7 @@ def tidy(text):
 
 def direction_of(heading):
     phrase = (heading[2] or "abstencion").lower()
-    return "favor" if "favor" in phrase else "contra" if "contra" in phrase else "abstencion"
+    return "in_favor" if "favor" in phrase else "against" if "contra" in phrase else "abstain"
 
 
 def roll_calls(text, members):
@@ -89,7 +89,7 @@ def identify(lists, members):
 
 
 def names_the_bill(title, record):
-    bills = [record.get("proyecto") or "", *record.get("acumulados", ())]
+    bills = [record.get("bill") or "", *record.get("joined_bills", ())]
     numbers = {bill.partition("/")[0].lstrip("0") for bill in bills} - {""}
     return any(re.search(rf"\b{number}\b", title) for number in numbers)
 
@@ -113,14 +113,14 @@ def main():
 
     catalog = bill_files.catalog()
     for law, step in vote_sheets.steps_with_count():
-        path = args.texts / f"{vote_sheets.document(step['fuente'])}.txt"
+        path = args.texts / f"{vote_sheets.document(step['source'])}.txt"
         if vote_sheets.has_list(step) or not path.is_file():
             continue
 
         text, members = tidy(path.read_text(encoding="utf-8")), legislators.members(step)
         found = roll_calls(text, members)
-        exact = [(start, lists) for start, lists in found if matches(lists, step["votos"])]
-        print(f"{vote_sheets.key_of(step)} {law} {step['votos']}: {len(exact)} of {len(found)} roll calls add up to the count")
+        exact = [(start, lists) for start, lists in found if matches(lists, step["tally"])]
+        print(f"{vote_sheets.key_of(step)} {law} {step['tally']}: {len(exact)} of {len(found)} roll calls add up to the count")
         if not (chosen := choose(exact, text, catalog[law])):
             continue
 

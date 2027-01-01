@@ -1,0 +1,63 @@
+{
+  "bill": "14501/2025-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2026-07-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32724 - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA GARANTIZAR EL ACCESO IDÓNEO, OPORTUNO Y EFECTIVO A LA INFORMACIÓN DE LAS PERSONAS CON DISCAPACIDAD AUDITIVA QUE SE DIFUNDE EN LOS MEDIOS DE COMUNICACIÓN"
+    },
+    {
+      "date": "2026-07-06",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 302 - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA GARANTIZAR EL ACCESO IDÓNEO, OPORTUNO Y EFECTIVO A LA INFORMACIÓN DE LAS PERSONAS CON DISCAPACIDAD AUDITIVA QUE SE DIFUNDE EN LOS MEDIOS DE COMUNICACIÓN"
+    },
+    {
+      "date": "2026-06-24",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 80 votos a favor, 3 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEwMTg0/pdf",
+      "tally": {
+        "in_favor": 80,
+        "against": 3,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2026-06-24",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 78 votos a favor, 4 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEwMTgz/pdf",
+      "tally": {
+        "in_favor": 78,
+        "against": 4,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2026-06-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA GARANTIZAR EL ACCESO IDÓNEO, OPORTUNO Y EFECTIVO A LA INFORMACIÓN DE LAS PERSONAS CON DISCAPACIDAD AUDITIVA QUE SE DIFUNDE EN LOS MEDIOS DE COMUNICACIÓN"
+    },
+    {
+      "date": "2026-06-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 11 DE JUNIO DE 2026, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE TRANSPORTES Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2026-05-25",
+      "state": "CON DICTAMEN",
+      "detail": "Inclusión Social y Personas con Discapacidad · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, PARA GARANTIZAR EL ACCESO IDÓNEO, OPORTUNO Y EFECTIVO A LA INFORMACIÓN DE LAS PERSONAS CON DISCAPACIDAD AUDITIVA QUE SE DIFUNDE EN LOS MEDIOS DE COMUNICACIÓN"
+    },
+    {
+      "date": "2026-05-04",
+      "state": "EN COMISIÓN",
+      "detail": "Inclusión Social y Personas con Discapacidad · Transportes y Comunicaciones · PROYECTO DE LEY DE INCLUSIÓN Y ACCESO UNIVERSAL A LA INFORMACIÓN PARA PERSONAS CON DISCAPACIDAD AUDITIVA"
+    },
+    {
+      "date": "2026-04-30",
+      "state": "PRESENTADO",
+      "detail": "PROYECTO DE LEY DE INCLUSIÓN Y ACCESO UNIVERSAL A LA INFORMACIÓN PARA PERSONAS CON DISCAPACIDAD AUDITIVA"
+    }
+  ]
+}

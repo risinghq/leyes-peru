@@ -1,0 +1,49 @@
+{
+  "bill": "04215/1998-CR",
+  "joined_bills": [
+    "04277/1998-CR",
+    "04296/1998-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/04215",
+  "steps": [
+    {
+      "date": "1999-01-21",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el proyecto de Ley General de Expropiaciones por 68 votos a favor, ninguno en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE90525670100541060",
+      "tally": {
+        "in_favor": 68,
+        "against": 0,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "1999-03-18",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto final de la Ley General de Expropiaciones, por las observaciones del Poder Ejecutivo, por 63 votos a favor, 3 en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256739004E1994",
+      "tally": {
+        "in_favor": 63,
+        "against": 3,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "1999-05-06",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto alternativo de la autógrafa de la Ley General de Expropiaciones por 76 votos a favor, 11 en contra y 7 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE90525676A001B18F0",
+      "tally": {
+        "in_favor": 76,
+        "against": 11,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "1999-05-20",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27117",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/dd1f9b048193b9a605257e540059e1be/$FILE/L27117.pdf"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Decreto Legislativo de la Sociedad por Acciones Cerrada Simplificada",
+  "instrument": "Decreto Legislativo N.° 1409",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=31",
+    "format": "application/pdf",
+    "cover_date": "2018-09-11",
+    "text_cutoff_date": "2018-09-11",
+    "pdf_sha256": "62928ea2206de4044751e3a50dca434b727b6b3eae1e8f73bc571ef7e56109a4"
+  },
+  "sha256": "0e688b1d19f1e64cbb2a11d816580fff08efac0f2e60f2e89004aa8d2e9d0924",
+  "text_method": "Poppler column crops in page order using tools/extract_compilation.py --paginas 2 4 --sin-pie. Retains amendment notes."
+}

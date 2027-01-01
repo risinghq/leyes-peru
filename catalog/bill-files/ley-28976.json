@@ -1,0 +1,35 @@
+{
+  "bill": "00581/2006-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00581",
+  "steps": [
+    {
+      "date": "2007-01-17",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 70 votos a favor, 12 en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/5d6fa0bff4e1084805257292005507fb/$FILE/AV00581170107.pdf#page=2",
+      "tally": {
+        "in_favor": 70,
+        "against": 12,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2007-01-17",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 64 votos a favor, 16 en contra y 5 abstenciones. La transcripción de la sesión lee 12 abstenciones; la hoja del tablero nombra 5.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/baef7b32abbc48df052572960050a22d/$FILE/AVDSV00581170107.pdf#page=2",
+      "tally": {
+        "in_favor": 64,
+        "against": 16,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2007-02-05",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28976",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/28976-LEY.pdf"
+    }
+  ]
+}

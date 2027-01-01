@@ -66,9 +66,9 @@ def instruments():
         measures = measures_of(key)
         yield (
             key,
-            record["estado"],
-            record["desde"],
-            proportion(measures["numbered"], record["articulos"]),
+            record["state"],
+            record["start"],
+            proportion(measures["numbered"], record["articles"]),
             measures["units"],
             measures["versions"],
             len(acts_of(key)),
@@ -82,22 +82,22 @@ def acts_of(key):
     if key != CONSTITUTION:
         return bill_files.amending_acts(key)
     return {
-        act: record["publicacion"]
+        act: record["publication"]
         for act, record in compilation.acts().items()
-        if record.get("norma", CONSTITUTION) == key and record["clase"] != "promulgación"
+        if record.get("law", CONSTITUTION) == key and record["kind"] != "promulgation"
     }
 
 
 def passage(law):
     """Whether the archive has the bill of a law, a dated vote, its count and its list of names."""
     if law in reforms.proceedings():
-        registered = [votes.vote(key) for key in reforms.proceeding(law)["votaciones"]]
-        return True, bool(registered), *(any(field in record for record in registered) for field in ("recuentos", "nominal"))
+        registered = [votes.vote(key) for key in reforms.proceeding(law)["votes"]]
+        return True, bool(registered), *(any(field in record for record in registered) for field in ("tallies", "roll_call"))
     if law in bill_files.catalog():
         approvals = bill_files.approvals(law)
-        with_count = any("votos" in step for step in approvals)
+        with_count = any("tally" in step for step in approvals)
         with_list = any(vote_sheets.has_list(step) for step in approvals)
-        return "proyecto" in bill_files.bill_file(law), bool(approvals), with_count, with_list
+        return "bill" in bill_files.bill_file(law), bool(approvals), with_count, with_list
     return False, False, False, False
 
 
@@ -123,26 +123,26 @@ def rounds():
     yield "period", "body", "reforms", "votes", "rounds", "with_names", "individual_votes", "gaps"
     groups = {}
     for law, data in reforms.proceedings().items():
-        for key in data["votaciones"]:
-            groups.setdefault((data["periodo"], votes.vote(key)["organo"]), []).append((law, key))
+        for key in data["votes"]:
+            groups.setdefault((data["period"], votes.vote(key)["body"]), []).append((law, key))
     for (period, body), linked in sorted(groups.items()):
         keys = sorted({key for _, key in linked})
         records = [votes.vote(key) for key in keys]
-        with_names = [key for key, record in zip(keys, records) if "nominal" in record]
+        with_names = [key for key, record in zip(keys, records) if "roll_call" in record]
         yield (
             period,
             body,
             len({law for law, _ in linked}),
             len(records),
-            sum(record["etapa"] in votes.ROUNDS for record in records),
+            sum(record["stage"] in votes.ROUNDS for record in records),
             proportion(len(with_names), len(records)),
             sum(len(votes.name_list(key)) for key in with_names),
-            sum("brecha" in record for record in records),
+            sum("gap" in record for record in records),
         )
 
 
 def registers():
-    outcomes = list(bills.catalog()["disposiciones"])
+    outcomes = list(bills.catalog()["outcomes"])
     yield "period", "chamber", "bills", *outcomes
     for name, _ in PERIODS:
         if name in WITHOUT_CONGRESS:
@@ -158,7 +158,7 @@ def national():
     yield "subject", "laws", *inventory.STATES
     by_subject = {}
     for row, state, _ in inventory.states():
-        by_subject.setdefault(row["materia"], Counter())[state] += 1
+        by_subject.setdefault(row["subject"], Counter())[state] += 1
     for subject, tally in sorted(by_subject.items(), key=lambda pair: (-sum(pair[1].values()), pair[0])):
         yield subject, sum(tally.values()), *(tally[state] for state in inventory.STATES)
     total = sum(by_subject.values(), Counter())

@@ -1,0 +1,24 @@
+{
+  "bill": "00451/2001-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/052564B400212FE105256B0C00547716/$FILE/PLO-2001-31.pdf#page=72",
+  "steps": [
+    {
+      "date": "2001-11-21",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó por 79 votos a favor, ninguno en contra y ninguna abstención el texto sustitutorio del Proyecto 451/2001-CR, con 84 congresistas presentes; se dejó constancia del voto favorable de Alva Castro. La ley modifica los artículos 254, 255 y 257 e incorpora el artículo 257-A del Código Penal. El Diario de Debates identifica la iniciativa original como presentada por el Banco Central de Reserva del Perú.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/052564B400212FE105256B0C00547716/$FILE/PLO-2001-31.pdf#page=76",
+      "tally": {
+        "in_favor": 79,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2001-12-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27593, Ley complementaria para la represión de los delitos monetarios.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27593.pdf#page=1"
+    }
+  ]
+}

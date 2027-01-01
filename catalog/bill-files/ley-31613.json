@@ -1,0 +1,68 @@
+{
+  "bill": "01359/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-11-11",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31613 - LEY QUE PROMUEVE EL ACCESO A LA VIVIENDA PARA LAS MUJERES VÍCTIMAS DE VIOLENCIA E INCORPORAR A OTRAS INSTITUCIONES PÚBLICAS PARA ASIGNAR BIENES INMUEBLES A LOS HOGARES DE REFUGIO TEMPORAL"
+    },
+    {
+      "date": "2022-11-11",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31613"
+    },
+    {
+      "date": "2022-10-19",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 36 - LEY QUE PROMUEVE EL ACCESO A LA VIVIENDA PARA LAS MUJERES VÍCTIMAS DE VIOLENCIA E INCORPORA A OTRAS INSTITUCIONES PÚBLICAS PARA ASIGNAR BIENES INMUEBLES A LOS HOGARES DE REFUGIO TEMPORAL"
+    },
+    {
+      "date": "2022-10-06",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 104 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTIxMzA=/pdf",
+      "tally": {
+        "in_favor": 104,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-10-06",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO (DICTAMEN DE LA COMISIÓN DE VIVIENDA) · 104 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTIxMjk=/pdf",
+      "tally": {
+        "in_favor": 104,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-09-22",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 22 DE SETIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-07-12",
+      "state": "CON DICTAMEN",
+      "detail": "Vivienda y Construcción · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE PROMUEVE EL ACCESO A LA VIVIENDA PARA LAS MUJERES VÍCTIMAS DE VIOLENCIA E INCORPORA A OTRAS INSTITUCIONES PÚBLICAS PARA ASIGNAR BIENES INMUEBLES A LOS HOGARES DE REFUGIO TEMPORAL (EN RELATORÍA 12/07/22)"
+    },
+    {
+      "date": "2022-05-11",
+      "state": "CON DICTAMEN",
+      "detail": "Mujer y Familia · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY DE ACCESO A LA VIVIENDA Y REFUGIO TEMPORAL PARA LAS VÍCTIMAS DE VIOLENCIA CONTRA LAS MUJERES E INTEGRANTES DEL GRUPO FAMILIAR"
+    },
+    {
+      "date": "2022-02-28",
+      "state": "EN COMISIÓN",
+      "detail": "Mujer y Familia · Vivienda y Construcción"
+    },
+    {
+      "date": "2022-02-22",
+      "state": "PRESENTADO",
+      "detail": "LEY DE ACCESO A LA VIVIENDA Y REFUGIO TEMPORAL PARA LAS MUJERES VÍCTIMAS DE VIOLENCIA"
+    }
+  ]
+}

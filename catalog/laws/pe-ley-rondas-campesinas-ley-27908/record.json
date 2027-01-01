@@ -1,0 +1,24 @@
+{
+  "title": "Ley de Rondas Campesinas",
+  "state": "verified",
+  "inventory_row": "60001",
+  "start": "2003-01-08",
+  "articles": 9,
+  "captures": [
+    {
+      "id": "H838562",
+      "first_line": "Artículo 1.- Personalidad jurídica",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-rondas-campesinas-ley-27908",
+    "date": "2008-08-11",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.- Personalidad)",
+      "^Comun[íi]qu[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

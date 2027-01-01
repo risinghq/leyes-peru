@@ -1,0 +1,36 @@
+{
+  "title": "Código de Justicia Militar Policial",
+  "state": "verified",
+  "start": "2006-01-12",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-961",
+      "tc-exp-00012-2006",
+      "elperuano-fe-de-erratas-decreto-legislativo-961"
+    ]
+  },
+  "articles": 526,
+  "captures": [
+    {
+      "id": "H682690",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 2,
+      "end_line": "CUADRO DE MODIFICACIONES DEL CÓDIGO DE JUSTICIA MILITAR"
+    }
+  ],
+  "notice": "El Decreto Legislativo 1094 aprobó el Código Penal Militar Policial, que rige desde el 2 de setiembre de 2010, y su parte procesal desde el 1 de enero de 2011. Deroga lo que se le opone sin nombrar este código. Según su segunda disposición, los procesos abiertos antes siguen con el Decreto Legislativo 961. Los artículos 150 a 172 se aplican además desde el 12 de enero de 2008, porque el artículo 45 de la Ley 29182 remite a ellos.",
+  "without_final_stop": [
+    "H682690:7196"
+  ],
+  "own_starts": [
+    {
+      "start": "2009-07-10",
+      "units": [
+        "150..526"
+      ],
+      "clause": "la parte procesal y de ejecución penal del Código de Justicia Militar Policial, aprobado por Decreto Legislativo Nº 961, entrará en vigencia en un plazo de dieciocho (18) meses contados a partir de la promulgación de la ley que subsane los vacíos normativos",
+      "source": "https://busquedas.elperuano.pe/api/archivo/file/7Gablls4Kh8BndQHxXxc1Q/*/NL20061216.pdf",
+      "criterion": "La Ley 28934 aplazó el año que fijaba la primera disposición final. La ley que reguló la justicia militar es la 29182, promulgada el 10 de enero de 2008."
+    }
+  ]
+}

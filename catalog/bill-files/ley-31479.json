@@ -1,0 +1,63 @@
+{
+  "bill": "00652/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-05-25",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31479 - LEY QUE ESTABLECE LA LICENCIA CON GOCE DE HABER Y POSTERIOR COMPENSACIÓN PARA LOS TRABAJADORES QUE REALICEN EXÁMENES ONCOLÓGICOS PREVENTIVOS ANUALES"
+    },
+    {
+      "date": "2022-05-24",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31479"
+    },
+    {
+      "date": "2022-05-11",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 151 - LEY QUE ESTABLECE LA LICENCIA CON GOCE DE HABER Y POSTERIOR COMPENSACIÓN PARA LOS TRABAJADORES QUE REALICEN EXÁMENES ONCOLÓGICOS PREVENTIVOS ANUALES"
+    },
+    {
+      "date": "2022-05-05",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 112 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU1NDg=/pdf",
+      "tally": {
+        "in_favor": 112,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-05-05",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 112 votos a favor, 1 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU1NDc=/pdf",
+      "tally": {
+        "in_favor": 112,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-05-05",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE SALUD (PRINCIPAL) Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-03-01",
+      "state": "CON DICTAMEN",
+      "detail": "Trabajo y Seguridad Social · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE ESTABLECE LA LICENCIA CON GOCE DE HABER Y POSTERIOR COMPENSACIÓN PARA LOS TRABAJADORES QUE REALICEN EXÁMENES ONCOLÓGICOS PREVENTIVOS ANUALES (EN RELATORÍA 05/05/22)"
+    },
+    {
+      "date": "2021-11-09",
+      "state": "EN COMISIÓN",
+      "detail": "Salud y Población · Trabajo y Seguridad Social"
+    },
+    {
+      "date": "2021-11-05",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE ESTABLECE LA LICENCIA CON GOCE DE HABER COMPENSABLE PARA EXÁMENES ONCOLÓGICOS PREVENTIVOS ANUALES"
+    }
+  ]
+}

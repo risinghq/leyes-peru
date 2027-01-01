@@ -1,0 +1,26 @@
+{
+  "title": "Ley 29688. Modifica la Ley Orgánica de Elecciones y la Ley Orgánica del Jurado Nacional de Elecciones",
+  "publication": "2011-05-20",
+  "kind": "reform",
+  "law": "pe-ley-organica-elecciones-ley-26859",
+  "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29688.pdf",
+  "commencement": {
+    "start": "2011-07-04",
+    "not_before": "2011-05-21",
+    "clause": "entra en vigencia a partir del día siguiente de la culminación de las elecciones municipales complementarias del 3 de julio del año 2011",
+    "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29688.pdf",
+    "criterion": "Disposición complementaria final única. Se cuenta desde las elecciones del 3 de julio, que la cláusula nombra. El Jurado Nacional de Elecciones declaró concluido el proceso el 5 de agosto de 2011, en la Resolución 0674-2011-JNE.",
+    "separate_starts": [
+      {
+        "units": [
+          "5"
+        ],
+        "start": "2011-05-21",
+        "not_before": "2011-05-21",
+        "clause": "con excepción de la modificación del literal x) del artículo 5 de la Ley 26486",
+        "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29688.pdf",
+        "criterion": "Rige desde el día siguiente de la publicación."
+      }
+    ]
+  }
+}

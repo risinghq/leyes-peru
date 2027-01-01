@@ -1,0 +1,73 @@
+[
+  {
+    "act": "decreto-legislativo-1211",
+    "start": "2015-09-25",
+    "end": "2019-05-05",
+    "clause": "La presente norma entra en vigencia a partir del día siguiente de la publicación de su reglamento",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/FzoWgCAJqZk9ruMMEgzrq8/*/NL20150924.pdf",
+    "ending": {
+      "act": "decreto-supremo-090-2019-pcm",
+      "clause": "El reglamento se publicó el 4 de mayo de 2019 y la norma rige desde el día siguiente.",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/1766338-1"
+    },
+    "units": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "6",
+      "8",
+      "9",
+      "complementarias-finales-primera",
+      "complementarias-finales-segunda",
+      "complementarias-finales-tercera"
+    ]
+  },
+  {
+    "act": "decreto-legislativo-1211",
+    "start": "2015-09-25",
+    "end": "2018-09-17",
+    "clause": "La presente norma entra en vigencia a partir del día siguiente de la publicación de su reglamento",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/FzoWgCAJqZk9ruMMEgzrq8/*/NL20150924.pdf",
+    "ending": {
+      "act": "decreto-legislativo-1447",
+      "clause": "con excepción de los artículos 3, 7, 10, 3C, 10A y el inciso 1 del artículo 6B que son de aplicación inmediata",
+      "source": "https://busquedas.elperuano.pe/api/archivo/file/Bmpl_t1yqR28KGaeNa2pgc/*/NL20180916.pdf"
+    },
+    "units": [
+      "3",
+      "7",
+      "10"
+    ]
+  },
+  {
+    "act": "decreto-legislativo-1447",
+    "start": "2018-09-17",
+    "end": "2019-05-05",
+    "clause": "con excepción de los artículos 3, 7, 10, 3C, 10A y el inciso 1 del artículo 6B que son de aplicación inmediata",
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/Bmpl_t1yqR28KGaeNa2pgc/*/NL20180916.pdf",
+    "note": "Lo que no es de aplicación inmediata espera al reglamento del Decreto Legislativo 1211.",
+    "ending": {
+      "act": "decreto-supremo-090-2019-pcm",
+      "clause": "El reglamento se publicó el 4 de mayo de 2019 y la norma rige desde el día siguiente.",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/1766338-1"
+    },
+    "parts": {
+      "6-B": "Numerales 2, 3 y 4"
+    },
+    "units": [
+      "3-A",
+      "3-B",
+      "3-D",
+      "6-A",
+      "6-B",
+      "6-C",
+      "11",
+      "12",
+      "complementarias-finales-quinta",
+      "complementarias-finales-sexta",
+      "complementarias-finales-setima",
+      "complementarias-finales-octava"
+    ]
+  }
+]

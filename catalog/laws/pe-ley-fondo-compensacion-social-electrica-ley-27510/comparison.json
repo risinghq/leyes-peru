@@ -1,0 +1,122 @@
+[
+  {
+    "unit": "3",
+    "begins": "Usuarios | Sector* | Reducción Tarifaria para consumos menores o iguales a 30 kw.h/mes | Reducción Tarifaria para consumos mayores a 30 kw.h/mes hasta 100 kw.h/mes",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "3",
+    "begins": "Sistema Interconectado | Urbano | 25% del cargo de energía | 7.5 kw.h/mes por cargo de energía",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "3",
+    "begins": "Sistema Interconectado | Urbano-rural y Rural | 50% del cargo de energía | 15 kw.h/mes por cargo de energía",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "3",
+    "begins": "Sistemas Aislados | Urbano | 50% del cargo de energía | 15 kw.h/mes por cargo de energía",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "3",
+    "begins": "Sistemas Aislados | Urbano-rural y Rural | 62.5% del cargo de energía | 18.75 kw.h/mes por cargo de energía",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "3",
+    "begins": "Usuarios | Sector* | Reducción tarifaria para consumos menores o iguales a 30 kW.h/mes | Reducción tarifaria para consumos mayores a 30 kW.h/mes hasta 100 kW.h/mes",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "3",
+    "begins": "Sistemas Interconectados | Urbano | 25% del cargo de energía | 7.5 kW.h/mes por cargo de energía",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "3",
+    "begins": "Sistemas Interconectados | Urbano-Rural y Rural | 62% del cargo de energía | 18.6 kW.h/mes por cargo de energía",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "3",
+    "begins": "Sistemas Aislados | Urbano | 50% del cargo de energía | 15 kW.h/mes por cargo de energía",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "3",
+    "begins": "Sistemas Aislados | Urbano-Rural y Rural | 77.5% del cargo de energía | 23.25 kW.h/mes por cargo de energía",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "3",
+    "begins": "Usuarios | Sector* | Rango de Consumo: 0-30 kW.h/mes (% del Cargo por Energía) | Rango de Consumo: 31-100 kW.h/mes (kW.h)",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden. El decreto no titula la columna de sistemas; se conserva el título «Usuarios» de la tabla que modifica."
+  },
+  {
+    "unit": "3",
+    "begins": "Sistema Interconectado | Urbano | 25,0% | 7,50",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "3",
+    "begins": "Sistema Interconectado | Urbano-Rural y Rural | 50,0% | 15,0",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "3",
+    "begins": "Sistemas Aislados | Urbano | 50,0% | 15,00",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "3",
+    "begins": "Sistemas Aislados | Urbano-Rural y Rural | 77,5% | 23,25",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "3",
+    "begins": "Usuarios* | Sector** | Reducción tarifaria para consumos menores o iguales a 30 kWh/mes | Reducción tarifaria para consumos mayores a 30 kWh/mes hasta 140 kWh/mes",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "3",
+    "begins": "Sistemas interconectados | Urbano | 30% del cargo de energía | 9 kWh/mes por cargo de energía",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "3",
+    "begins": "Sistemas interconectados | Urbano-rural y rural | 60% del cargo de energía | 18 kWh/mes por cargo de energía",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "3",
+    "begins": "Sistemas aislados | Urbano | 60% del cargo de energía | 18 kWh/mes por cargo de energía",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  },
+  {
+    "unit": "3",
+    "begins": "Sistemas aislados | Urbano-rural y rural | 77,5% del cargo de energía | 23,25 kWh/mes por cargo de energía",
+    "kind": "extraction",
+    "detail": "La publicación imprime la tabla por columnas y el lector junta sus celdas en otro orden."
+  }
+]

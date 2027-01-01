@@ -1,0 +1,108 @@
+{
+  "bill": "00065/2021-CR",
+  "joined_bills": [
+    "01357/2021-CR",
+    "01437/2021-CR",
+    "01856/2021-CR",
+    "02245/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2023-06-05",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31770 - LEY QUE MODIFICA LA LEY 28296, LEY GENERAL DEL PATRIMONIO CULTURAL DE LA NACIÓN"
+    },
+    {
+      "date": "2023-06-05",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31770"
+    },
+    {
+      "date": "2023-05-15",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 220 - LEY QUE MODIFICA LA LEY 28296, LEY GENERAL DEL PATRIMONIO CULTURAL DE LA NACIÓN"
+    },
+    {
+      "date": "2023-04-28",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 82 votos a favor, 2 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTkzMzc=/pdf",
+      "tally": {
+        "in_favor": 82,
+        "against": 2,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-04-28",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - NUEVO TEXTO SUSTITUTORIO · 83 votos a favor, 2 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTkzMzI=/pdf",
+      "tally": {
+        "in_favor": 83,
+        "against": 2,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-04-27",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "NUEVO TEXTO SUSTITUTORIO DE LA COMISIÓN DE CULTURA - LEY QUE MODIFICA LA LEY 28296, LEY GENERAL DEL PATRIMONIO CULTURAL DE LA NACIÓN"
+    },
+    {
+      "date": "2023-04-27",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CULTURA - LEY QUE MODIFICA LA LEY 28296, LEY GENERAL DEL PATRIMONIO CULTURAL DE LA NACIÓN"
+    },
+    {
+      "date": "2023-04-27",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE CULTURA (RECHAZADA)"
+    },
+    {
+      "date": "2023-04-27",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 27 DE ABRIL DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-04-10",
+      "state": "CON DICTAMEN",
+      "detail": "Cultura y Patrimonio Cultural · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28296, LEY GENERAL DEL PATRIMONIO CULTURAL DE LA NACIÓN"
+    },
+    {
+      "date": "2023-01-06",
+      "state": "EN COMISIÓN",
+      "detail": "Cultura y Patrimonio Cultural · RETIRO DE LA SOLICITUD DE RECONSIDERACIÓN A LA VOTACIÓN, PRESENTADA POR EL CONGRESISTA PAREDES GONZALES"
+    },
+    {
+      "date": "2022-12-28",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN PRESENTADA POR EL CONGRESISTA PAREDES GONZALES"
+    },
+    {
+      "date": "2022-12-28",
+      "state": "PASA A COMISIÓN",
+      "detail": "Cultura y Patrimonio Cultural · ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE CULTURA (APROBADA)"
+    },
+    {
+      "date": "2022-09-14",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE SETIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-06-22",
+      "state": "CON DICTAMEN",
+      "detail": "Cultura y Patrimonio Cultural · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28296, LEY GENERAL DEL PATRIMONIO CULTURAL DE LA NACIÓN (EN RELATORÍA 22/06/22)"
+    },
+    {
+      "date": "2021-08-26",
+      "state": "EN COMISIÓN",
+      "detail": "Cultura y Patrimonio Cultural"
+    },
+    {
+      "date": "2021-08-26",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY 28296, LEY GENERAL DEL PATRIMONIO CULTURAL DE LA NACIÓN"
+    }
+  ]
+}

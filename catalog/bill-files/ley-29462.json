@@ -1,0 +1,43 @@
+{
+  "bill": "00402/2006-CR",
+  "joined_bills": [
+    "01156/2006-CR",
+    "01274/2006-RENIEC",
+    "01449/2006-PE",
+    "01562/2007-CR",
+    "01925/2007-CR",
+    "03018/2008-RENIEC",
+    "03471/2009-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/00402",
+  "steps": [
+    {
+      "date": "2009-11-19",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 76 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/0ff623712d22bc1c0525767a0053c78f/$FILE/AV00402191109.pdf#page=2",
+      "tally": {
+        "in_favor": 76,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2009-11-19",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 69 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/843264b45d54ef940525767a0053e554/$FILE/AVSV00402191109.pdf#page=2",
+      "tally": {
+        "in_favor": 69,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2009-11-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29462",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29462-LEY.pdf"
+    }
+  ]
+}

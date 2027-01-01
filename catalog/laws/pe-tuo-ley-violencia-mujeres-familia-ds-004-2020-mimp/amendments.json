@@ -1,0 +1,443 @@
+[
+  {
+    "unit": "52",
+    "act": "ley-31439",
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          37,
+          37
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          38,
+          40
+        ],
+        "join": true
+      },
+      {
+        "lines": [
+          41,
+          45
+        ],
+        "join": true
+      },
+      {
+        "lines": [
+          46,
+          47
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "53",
+    "act": "ley-31439",
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          48,
+          48
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          49,
+          51
+        ],
+        "join": true
+      },
+      {
+        "lines": [
+          52,
+          56
+        ],
+        "join": true
+      },
+      {
+        "lines": [
+          57,
+          58
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "54",
+    "act": "ley-31439",
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          59,
+          59
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          60,
+          62
+        ],
+        "join": true
+      },
+      {
+        "lines": [
+          63,
+          67
+        ],
+        "join": true
+      },
+      {
+        "lines": [
+          68,
+          69
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "54-A",
+    "act": "ley-31439",
+    "after": "54",
+    "note": "H1265883:1188",
+    "renumber": [
+      "39-A",
+      "54-A"
+    ],
+    "passages": [
+      {
+        "lines": [
+          76,
+          77
+        ],
+        "is_title": true,
+        "join": true
+      },
+      {
+        "lines": [
+          78,
+          79
+        ],
+        "join": true
+      },
+      {
+        "lines": [
+          80,
+          85
+        ],
+        "join": true
+      },
+      {
+        "lines": [
+          86,
+          88
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "54-B",
+    "act": "ley-31439",
+    "after": "54-A",
+    "note": "H1265883:1188",
+    "renumber": [
+      "39-B",
+      "54-B"
+    ],
+    "passages": [
+      {
+        "lines": [
+          89,
+          90
+        ],
+        "is_title": true,
+        "join": true
+      },
+      {
+        "lines": [
+          91,
+          96
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "44",
+    "act": "ley-31613",
+    "passages": [
+      {
+        "lines": [
+          69,
+          72
+        ],
+        "start": "Es política permanente",
+        "end": "El Ministerio de la Mujer y Poblaciones Vulnerables implementa",
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "15",
+    "act": "ley-31715",
+    "passages": [
+      {
+        "lines": [
+          29,
+          38
+        ],
+        "start": "La denuncia puede ser interpuesta",
+        "end": "Para interponer una denuncia",
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "19",
+    "act": "ley-31715",
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          40,
+          40
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          41,
+          42
+        ],
+        "join": true
+      },
+      {
+        "lines": [
+          43,
+          49
+        ],
+        "join": true
+      },
+      {
+        "lines": [
+          50,
+          52
+        ],
+        "join": true
+      },
+      {
+        "lines": [
+          53,
+          55
+        ],
+        "join": true
+      },
+      {
+        "lines": [
+          56,
+          59
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "32",
+    "act": "ley-31715",
+    "passages": [
+      {
+        "lines": [
+          71,
+          75
+        ],
+        "start": "2. Impedimento",
+        "end": "3. Prohibición",
+        "join": true
+      },
+      {
+        "lines": [
+          62,
+          66
+        ],
+        "start": "1. Retiro",
+        "end": "2. Impedimento",
+        "join": true
+      },
+      {
+        "lines": [
+          67,
+          69
+        ],
+        "end": "2. Impedimento",
+        "join": true
+      },
+      {
+        "lines": [
+          70,
+          70
+        ],
+        "end": "2. Impedimento"
+      },
+      {
+        "lines": [
+          77,
+          79
+        ],
+        "start": "7. Prohibición",
+        "end": "8. Prohibición",
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "36",
+    "act": "ley-31715",
+    "passages": [
+      {
+        "lines": [
+          82,
+          89
+        ],
+        "start": "La Policía Nacional del Perú es responsable",
+        "end": "Los nombres y ubicación",
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "60",
+    "act": "ley-31715",
+    "passages": [
+      {
+        "lines": [
+          95,
+          99
+        ],
+        "start": "e) Brindar atención oportuna y prioritaria",
+        "end": "f) Expedir formularios tipo",
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "44",
+    "act": "decreto-legislativo-1551",
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          20,
+          20
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          21,
+          23
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "complementarias-finales-sexta",
+    "act": "decreto-legislativo-1551",
+    "note": "H1265883:1048",
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          24,
+          24
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          25,
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "10",
+    "act": "ley-32298",
+    "passages": [
+      {
+        "lines": [
+          41,
+          50
+        ],
+        "end": "b. Asistencia jurídica",
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "61",
+    "act": "ley-32351",
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          29,
+          29
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          30,
+          35
+        ],
+        "join": true
+      },
+      {
+        "lines": [
+          36,
+          43
+        ],
+        "join": true
+      }
+    ]
+  },
+  {
+    "unit": "10",
+    "act": "decreto-legislativo-1703",
+    "passages": [
+      {
+        "lines": [
+          162,
+          163
+        ],
+        "start": "La defensa de las víctimas",
+        "end": "c. "
+      }
+    ]
+  },
+  {
+    "unit": "16",
+    "act": "decreto-legislativo-1703",
+    "passages": [
+      {
+        "lines": [
+          166,
+          166
+        ],
+        "start": "Adicionalmente, la Policía",
+        "end": "Culminado el Informe"
+      }
+    ]
+  }
+]

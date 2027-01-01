@@ -1,0 +1,35 @@
+{
+  "bill": "01840/2017-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01840",
+  "steps": [
+    {
+      "date": "2017-11-15",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 89 votos a favor, 9 en contra y 5 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0184020171115.pdf#page=2",
+      "tally": {
+        "in_favor": 89,
+        "against": 9,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2017-11-15",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 85 votos a favor, 14 en contra y una abstención.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0184020171115..pdf#page=2",
+      "tally": {
+        "in_favor": 85,
+        "against": 14,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2017-12-05",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30692",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30692-LEY.pdf"
+    }
+  ]
+}

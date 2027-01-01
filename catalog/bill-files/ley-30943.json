@@ -1,0 +1,56 @@
+{
+  "bill": "03160/2018-PE",
+  "joined_bills": [
+    "00881/2016-CR",
+    "00882/2016-CR",
+    "03316/2018-PJ",
+    "03374/2018-CR",
+    "03602/2018-PJ",
+    "03681/2018-CR",
+    "03763/2018-CR",
+    "03767/2018-CR",
+    "04129/2018-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/03160",
+  "steps": [
+    {
+      "date": "2019-04-03",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 78 votos a favor, uno en contra y ninguna abstención.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV_PL03160_20190403..pdf#page=2",
+      "tally": {
+        "in_favor": 78,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2019-04-03",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 79 votos a favor, ninguno en contra y una abstención.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV_PL03160_20190403..pdf#page=2",
+      "tally": {
+        "in_favor": 79,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2019-04-16",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó la aclaración del texto por 77 votos a favor, 7 en contra y 6 abstenciones.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVA0316020190416.pdf#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 7,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2019-05-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30943",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30943-LEY.pdf"
+    }
+  ]
+}

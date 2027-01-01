@@ -1,0 +1,25 @@
+{
+  "bill": "03012/1997-CR",
+  "joined_bills": [
+    "03020/1997-CR",
+    "03026/1997-CR",
+    "03040/1997-CR",
+    "03076/1997-CR",
+    "03102/1997-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03012",
+  "steps": [
+    {
+      "date": "1997-11-12",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por unanimidad. El Diario de los Debates no imprime cifras.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052565680069DD9B/$FILE/PLO-1997-23B.pdf#page=2"
+    },
+    {
+      "date": "1997-11-29",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26881",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/663327bf159ac20405257ad20076c98f/$FILE/26881.pdf"
+    }
+  ]
+}

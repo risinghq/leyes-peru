@@ -1,0 +1,22 @@
+{
+  "title": "Ley Orgánica de Municipalidades",
+  "state": "verified",
+  "inventory_row": "28",
+  "start": "2003-05-28",
+  "articles": 166,
+  "captures": [
+    {
+      "id": "H845702",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su promulgación."
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-organica-municipalidades-ley-27972",
+    "date": "2025-03-23",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+    ]
+  }
+}

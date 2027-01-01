@@ -1,0 +1,107 @@
+{
+  "bill": "12258/2025-CR",
+  "joined_bills": [
+    "10564/2024-CR",
+    "11281/2024-CR",
+    "11295/2024-CR",
+    "11302/2024-CR",
+    "11485/2024-CR",
+    "12141/2025-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-12-25",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32536 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, A FIN DE AMPLIAR EL PERÍODO DE AFILIACIÓN PARA PARTICIPAR EN LAS ELECCIONES REGIONALES Y MUNICIPALES 2026"
+    },
+    {
+      "date": "2025-12-12",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 118 - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, A FIN DE AMPLIAR EL PERÍODO DE AFILIACIÓN PARA PARTICIPAR EN LAS ELECCIONES REGIONALES Y MUNICIPALES 2026"
+    },
+    {
+      "date": "2025-12-04",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzYwMjIx/pdf"
+    },
+    {
+      "date": "2025-12-04",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "LA CONGRESISTA ZEGARRA SABOYA SOLICITA RECONSIDERACIÓN A LA VOTACIÓN DE LA SEGUNDA VOTACIÓN"
+    },
+    {
+      "date": "2025-12-04",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA) · 75 votos a favor, 22 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzYwMjE0/pdf",
+      "tally": {
+        "in_favor": 75,
+        "against": 22,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2025-11-20",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzUyNTM3/pdf"
+    },
+    {
+      "date": "2025-11-20",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "EL CONGRESISTA SALHUANA CAVIDES PLANTEÓ RECONSIDERACIÓN A LA VOTACIÓN DE LA PRIMERA VOTACIÓN"
+    },
+    {
+      "date": "2025-11-20",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 67 votos a favor, 23 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzUyNTI1/pdf",
+      "tally": {
+        "in_favor": 67,
+        "against": 23,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2025-11-20",
+      "state": "EN DEBATE - PLENO",
+      "detail": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 11485 AL TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN RECAÍDO EN EL PROYECTO DE LEY 10564 Y OTROS"
+    },
+    {
+      "date": "2025-11-20",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, A FIN DE AMPLIAR EL PERÍODO DE AFILIACIÓN PARA PARTICIPAR EN LAS ELECCIONES REGIONALES Y MUNICIPALES 2026"
+    },
+    {
+      "date": "2025-10-23",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "SE INICIÓ EL DEBATE Y PASÓ A UN CUARTO INTERMEDIO"
+    },
+    {
+      "date": "2025-10-23",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, A FIN DE AMPLIAR EL PERÍODO DE AFILIACIÓN PARA PARTICIPAR EN LAS ELECCIONES REGIONALES Y MUNICIPALES 2026"
+    },
+    {
+      "date": "2025-10-01",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 1 DE OCTUBRE DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-09-15",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 26859, LEY ORGÁNICA DE ELECCIONES, A FIN AMPLIAR EL PERIODO DE AFILIACIÓN PARA PARTICIPAR EN LAS ELECCIONES REGIONALES Y MUNICIPALES 2026 (DERIVADO A RELATORÍA 15/9/2025)"
+    },
+    {
+      "date": "2025-09-02",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento · PROYECTO DE LEY QUE MODIFICA LA LEY Nº26859, LEY ORGÁNICA DE ELECCIONES"
+    },
+    {
+      "date": "2025-09-01",
+      "state": "PRESENTADO",
+      "detail": "PROYECTO DE LEY QUE MODIFICA LA LEY Nº26859, LEY ORGÁNICA DE ELECCIONES"
+    }
+  ]
+}

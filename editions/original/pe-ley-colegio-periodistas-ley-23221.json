@@ -1,0 +1,14 @@
+{
+  "title": "Ley del Colegio de Periodistas del Perú",
+  "instrument": "Ley N.° 23221",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=77",
+    "format": "application/pdf",
+    "cover_date": "1992-12-28",
+    "text_cutoff_date": "1992-12-28",
+    "pdf_sha256": "dc89f6da1dfc8b5870505b8e36c57b286d75af27ab4ee6ea85a6f16b24f2e12b"
+  },
+  "sha256": "73b6afdaae76a9f2dfad7743c4ba1394ba9529728ef57264fc982da0c58912af",
+  "text_method": "Poppler column crops in page order using tools/extract_compilation.py --paginas 2 2 --sin-pie. Retains amendment notes."
+}

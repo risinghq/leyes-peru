@@ -1,0 +1,14 @@
+{
+  "title": "Ley Orgánica de Municipalidades",
+  "instrument": "Ley N.° 27972",
+  "source": {
+    "publisher": "Diario Oficial El Peruano / Editora Perú",
+    "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=28",
+    "format": "application/pdf",
+    "cover_date": "2024-07-20",
+    "text_cutoff_date": "2024-07-20",
+    "pdf_sha256": "114890fcc05264215594b2a09f8cc1702079634acdc560f6e08c52d999425ccb"
+  },
+  "sha256": "dfb58371643706af84fb234d043ebca5bc32790a9f19711dd2e0ebc867dacaf7",
+  "text_method": "Poppler column crops in page order using tools/extract_compilation.py --paginas 3 36. Retains amendment notes."
+}

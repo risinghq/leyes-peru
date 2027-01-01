@@ -1,0 +1,24 @@
+{
+  "title": "Ley Marco de Telesalud",
+  "state": "verified",
+  "inventory_row": "69",
+  "start": "2016-04-03",
+  "articles": 13,
+  "captures": [
+    {
+      "id": "H1150256",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-telesalud-ley-30421",
+    "date": "2021-01-24",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)",
+      "^POR TANTO:[\\s\\S]*\\Z"
+    ]
+  },
+  "is_edition": true
+}

@@ -1,0 +1,75 @@
+{
+  "bill": "00440/2021-CR",
+  "joined_bills": [
+    "00020/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-07-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31515 - LEY QUE MODIFICA LA LEY 28874, LEY QUE REGULA LA PUBLICIDAD ESTATAL"
+    },
+    {
+      "date": "2022-07-15",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31515"
+    },
+    {
+      "date": "2022-06-27",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 192 - LEY QUE MODIFICA LA LEY 28874, LEY QUE REGULA LA PUBLICIDAD ESTATAL"
+    },
+    {
+      "date": "2022-06-15",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 108 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE3MjY=/pdf",
+      "tally": {
+        "in_favor": 108,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-06-15",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 108 votos a favor, 0 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE3MjU=/pdf",
+      "tally": {
+        "in_favor": 108,
+        "against": 0,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2022-06-15",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRANSPORTES"
+    },
+    {
+      "date": "2022-06-15",
+      "state": "EN DEBATE - PLENO",
+      "detail": "DURANTE LA SESIÓN DEL PLENO FUE ACUMULADO AL DICTAMEN DE LA COMISIÓN DE TRANSPORTES RECAÍDO EN EL PROYECTO DE LEY 440"
+    },
+    {
+      "date": "2022-02-28",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 28 DE FEBRERO DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-01-31",
+      "state": "CON DICTAMEN",
+      "detail": "Transportes y Comunicaciones · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28874, LEY QUE REGULA LA PUBLICIDAD ESTATAL"
+    },
+    {
+      "date": "2021-10-18",
+      "state": "EN COMISIÓN",
+      "detail": "Transportes y Comunicaciones"
+    },
+    {
+      "date": "2021-10-12",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE ESTABLECE UNA NUEVA LEY DE REGULACIÓN DE LA PUBLICIDAD ESTATAL DEL ESTADO PERUANO"
+    }
+  ]
+}

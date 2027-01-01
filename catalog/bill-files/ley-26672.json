@@ -1,0 +1,21 @@
+{
+  "bill": "01563/1996-PE",
+  "joined_bills": [
+    "01660/1996-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/0A66282F0BC3438805257782005C1F3D?OpenDocument",
+  "steps": [
+    {
+      "date": "1996-10-03",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó por unanimidad el texto sustitutorio de la Comisión de Relaciones Exteriores sobre las armas químicas; sin cuenta impresa.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/88B50265267A7B23052578160059BD1D/$FILE/PLO-1996-11.pdf#page=23"
+    },
+    {
+      "date": "1996-10-20",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26672",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/bd382a4e68d4336d05257782005d7831/$FILE/26672.pdf"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "bill": "04726/2015-CR",
+  "joined_bills": [
+    "04749/2015-CR",
+    "04750/2015-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/04726",
+  "steps": [
+    {
+      "date": "2015-09-03",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 65 votos a favor, 10 en contra y 12 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/contdoc03_2011.nsf/Docpub/BE5F17E5C0D125590525812F0071C077/$FILE/AV0472620150903.pdf#page=2",
+      "tally": {
+        "in_favor": 65,
+        "against": 10,
+        "abstain": 12
+      }
+    },
+    {
+      "date": "2015-09-03",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 66 votos a favor, 10 en contra y 11 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/contdoc03_2011.nsf/Docpub/449A3020E6A817BA0525812F0072342A/$FILE/ESV0472620150903.pdf#page=2",
+      "tally": {
+        "in_favor": 66,
+        "against": 10,
+        "abstain": 11
+      }
+    },
+    {
+      "date": "2015-10-22",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "El Pleno aprobó la insistencia por 73 votos a favor, 10 en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/contdoc03_2011.nsf/Docpub/E49DCF50C1AF14790525812F00796708/$FILE/AV0472620151022.pdf#page=2",
+      "tally": {
+        "in_favor": 73,
+        "against": 10,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2015-11-06",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30357",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30357-LEY.pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2005-04-14",
+  "body": "Pleno del Congreso",
+  "session": "SLO-2004-8B",
+  "stage": "first-vote",
+  "text": "Primer párrafo del artículo 90, bicameralidad",
+  "result": "short-of-the-required-votes",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2005/sesi%C3%B3n_8b_-_slo_2004_(14-4-2005).pdf#page=42",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 72,
+      "against": 36,
+      "abstain": 3,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2005/sesi%C3%B3n_8b_-_slo_2004_(14-4-2005).pdf#page=42"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2005/sesi%C3%B3n_8b_-_slo_2004_(14-4-2005).pdf#page=42",
+    "locator": "Lista impresa tras el anuncio del resultado",
+    "method": "texto del Diario",
+    "tally": {
+      "in_favor": 72,
+      "against": 36,
+      "abstain": 3
+    }
+  }
+}

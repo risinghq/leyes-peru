@@ -1,0 +1,24 @@
+{
+  "bill": "03491/1997-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03491",
+  "steps": [
+    {
+      "date": "1998-12-10",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 67 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/669c0f44d36a43060525805d007cd3ae/$FILE/AV0349119981210.pdf#page=2",
+      "tally": {
+        "in_favor": 67,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "1998-12-24",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27023",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/8110739b3ddb788a0525805d007e359f/$FILE/L27023.pdf"
+    }
+  ]
+}

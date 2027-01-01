@@ -1,0 +1,53 @@
+[
+  {
+    "unit": "17",
+    "begins": "Una vez inscritos los derechos a que se refie",
+    "kind": "variant",
+    "detail": "La publicación escribe en cifras «8o.»."
+  },
+  {
+    "unit": "42",
+    "begins": "Si el inmueble vendido estuviese ocupado por",
+    "kind": "publication-erratum",
+    "detail": "La publicación imprime «adquiriente». La referencia lo corrige.",
+    "sources": [
+      "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00495.pdf"
+    ]
+  },
+  {
+    "unit": "9",
+    "begins": "iii. El formulario registral donde consten la",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "22",
+    "begins": "iii) Copia autenticada de la Resolución Munic",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "28",
+    "begins": "iii) Que asegure el cumplimiento de una oblig",
+    "kind": "extraction",
+    "detail": "Renglón que la lectura óptica deja entre otros textos o deforma. La imagen lo trae igual."
+  },
+  {
+    "unit": "reference",
+    "begins": "creada por el decreto legislativo n 469 el ac",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unit": "reference",
+    "begins": "capitulo iii articulo 21o0 son inscribibles e",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  },
+  {
+    "unit": "reference",
+    "begins": "e el contrato de mandato a que se refiere el a",
+    "kind": "extraction",
+    "detail": "Encabezado, considerandos, fórmula o renglón repetido cuyas letras deforma la lectura del PDF."
+  }
+]

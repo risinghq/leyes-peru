@@ -1,0 +1,78 @@
+{
+  "bill": "00627/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-03-06",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31433 - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, Y LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, RESPECTO A LAS ATRIBUCIONES Y RESPONSABILIDADES DE CONCEJOS MUNICIPALES Y CONCEJOS REGIONALES, PARA FORTALECER EL EJERCICIO DE SU FUNCIÓN DE FISCALIZACIÓN"
+    },
+    {
+      "date": "2022-03-04",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, Y LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, RESPECTO A LAS ATRIBUCIONES Y RESPONSABILIDADES DE CONCEJOS MUNICIPALES Y CONSEJOS REGIONALES, PARA FORTALECER EL EJERCICIO DE SU FUNCIÓN DE FISCALIZACIÓN (PROMULGACIÓN)"
+    },
+    {
+      "date": "2022-03-03",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31433"
+    },
+    {
+      "date": "2022-02-08",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 95 - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, Y LA LEY 27867, LEY ORGÁNICA DE GOBIERNOS REGIONALES, RESPECTO A LAS ATRIBUCIONES Y RESPONSABILIDADES DE CONCEJOS MUNICIPALES Y CONSEJOS REGIONALES, PARA FORTALECER EL EJERCICIO DE SU FUNCIÓN DE FISCALIZACIÓN"
+    },
+    {
+      "date": "2022-02-02",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE 2DA. VOTACIÓN · 107 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ2MTM=/pdf",
+      "tally": {
+        "in_favor": 107,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2022-02-02",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN · 106 votos a favor, 2 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ2MTU=/pdf",
+      "tally": {
+        "in_favor": 106,
+        "against": 2,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2022-02-02",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE PASE A LA COMISIÓN DE CONSTITUCIÓN (RECHAZADA)"
+    },
+    {
+      "date": "2022-02-01",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE SALUD - LEY QUE FORTALECE EL EJERCICIO DE LA FUNCIÓN DE FISCALIZACIÓN EN CONCEJOS MUNICIPALES Y CONSEJOS REGIONALES"
+    },
+    {
+      "date": "2022-01-10",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA PARA INCLUIR EL DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN"
+    },
+    {
+      "date": "2021-12-13",
+      "state": "CON DICTAMEN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE FORTALECE EL EJERCICIO DE LA FUNCIÓN DE FISCALIZACIÓN EN CONCEJOS MUNICIPALES Y CONSEJOS REGIONALES"
+    },
+    {
+      "date": "2021-11-08",
+      "state": "EN COMISIÓN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+    },
+    {
+      "date": "2021-11-04",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE FORTALECE LA FUNCIÓN FISCALIZADORA DE LOS CONSEJOS REGIONALES Y CONSEJO MUNICIPALES"
+    }
+  ]
+}

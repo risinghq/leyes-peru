@@ -1,0 +1,87 @@
+{
+  "bill": "05341/2022-CR",
+  "joined_bills": [
+    "01539/2021-CR",
+    "03710/2022-CR",
+    "04681/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-01-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32237 - LEY QUE MODIFICA LA LEY 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, CON EL OBJETO DE FORTALECER EL DERECHO FUNDAMENTAL A LA IDENTIDAD"
+    },
+    {
+      "date": "2025-01-09",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32237"
+    },
+    {
+      "date": "2024-12-16",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 133 - LEY QUE MODIFICA LA LEY 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, CON EL OBJETO DE FORTALECER EL DERECHO FUNDAMENTAL A LA IDENTIDAD"
+    },
+    {
+      "date": "2024-12-11",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 97 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc4NzEx/pdf",
+      "tally": {
+        "in_favor": 97,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2024-12-11",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 100 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ3MzM5/pdf",
+      "tally": {
+        "in_favor": 100,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2024-12-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE CONSTITUCIÓN - LEY QUE MODIFICA LA LEY 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, CON EL OBJETO DE · FORTALECER EL DERECHO FUNDAMENTAL A LA IDENTIDAD"
+    },
+    {
+      "date": "2024-08-20",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 20 DE AGOSTO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-07-31",
+      "state": "ORDEN DEL DÍA",
+      "detail": "POR CULMINACIÓN DE LEGISLATURA 2023-2024"
+    },
+    {
+      "date": "2023-11-07",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE NOVIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-11-06",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 6 DE NOVIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-10-23",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, CON EL OBJETO DE FORTALECER EL DERECHO FUNDAMENTAL A LA IDENTIDAD DE LAS PERSONAS (EN RELATORÍA 23/10/2023)"
+    },
+    {
+      "date": "2023-06-15",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento"
+    },
+    {
+      "date": "2023-06-14",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE ESTABLECE LA GRATUIDAD EN EL TRÁMITE DE ACTUALIZACIÓN DE DATOS EN EL DNI CUANDO EL TITULAR RECTIFIQUE SU DECISIÓN INICIAL Y SE CONSTITUYA EN DONANTE DE ÓRGANOS Y TEJIDOS."
+    }
+  ]
+}

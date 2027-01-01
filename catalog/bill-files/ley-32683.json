@@ -1,0 +1,99 @@
+{
+  "bill": "10337/2024-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2026-07-02",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32683 - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, RESPECTO DE LAS PENSIONES NO CONTRIBUTIVAS POR DISCAPACIDAD SEVERA"
+    },
+    {
+      "date": "2026-06-30",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, RESPECTO DE LAS PENSIONES NO CONTRIBUTIVAS POR DISCAPACIDAD SEVERA (INSISTENCIA)"
+    },
+    {
+      "date": "2026-06-24",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA · 96 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEwMTMx/pdf",
+      "tally": {
+        "in_favor": 96,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2025-12-01",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 1 DE DICIEMBRE DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-08-19",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 19 DE AGOSTO DE 2025, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2025-06-11",
+      "state": "CON DICTAMEN",
+      "detail": "Presupuesto y Cuenta General de la República · POR UNANIMIDAD - INSISTENCIA - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, RESPECTO DE LAS PENSIONES NO CONTRIBUTIVAS POR DISCAPACIDAD SEVERA (EN RELATORÍA 11/06/2025)"
+    },
+    {
+      "date": "2025-05-28",
+      "state": "EN COMISIÓN",
+      "detail": "Presupuesto y Cuenta General de la República"
+    },
+    {
+      "date": "2025-05-28",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+    },
+    {
+      "date": "2025-05-07",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 280 - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, RESPECTO DE LAS PENSIONES NO CONTRIBUTIVAS POR DISCAPACIDAD SEVERA"
+    },
+    {
+      "date": "2025-04-29",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 82 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg2NTgx/pdf",
+      "tally": {
+        "in_favor": 82,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2025-04-29",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 88 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg2NTgw/pdf",
+      "tally": {
+        "in_favor": 88,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2025-04-28",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 28 DE ABRIL DE 2025, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE INCLUSIÓN SOCIAL RESPECTO DEL PROYECTO DE LEY 10337, Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-04-07",
+      "state": "CON DICTAMEN",
+      "detail": "Presupuesto y Cuenta General de la República · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD, RESPECTO DE LAS PENSIONES NO CONTRIBUTIVAS POR DISCAPACIDAD SEVERA (EN RELATORÍA 28/4/2025)"
+    },
+    {
+      "date": "2025-02-26",
+      "state": "EN COMISIÓN",
+      "detail": "Presupuesto y Cuenta General de la República · Inclusión Social y Personas con Discapacidad"
+    },
+    {
+      "date": "2025-02-25",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL ARTÍCULO 59 DE LA LEY N° 29973, LEY GENERAL DE LA PERSONA CON DISCAPACIDAD"
+    }
+  ]
+}

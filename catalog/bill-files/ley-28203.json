@@ -1,0 +1,48 @@
+{
+  "bill": "04451/2002-CR",
+  "joined_bills": [
+    "04846/2002-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/04451",
+  "steps": [
+    {
+      "date": "2003-05-07",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el texto en primera votación por 70 votos a favor, ninguno en contra y 18 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/b71e3abc5430e879052574d3005af0d6/$FILE/AV04451070503.pdf#page=2",
+      "tally": {
+        "in_favor": 70,
+        "against": 0,
+        "abstain": 18
+      }
+    },
+    {
+      "date": "2003-06-03",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto en segunda votación por 77 votos a favor, ninguno en contra y 1 abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/5d2977199c8c14f2052574d3005a372a/$FILE/AV04451030603.pdf#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2004-04-06",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el allanamiento a las observaciones del Poder Ejecutivo por 81 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/623a5cf548277bea052574d3005fd6b3/$FILE/AV04451060404.pdf#page=2",
+      "tally": {
+        "in_favor": 81,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2004-04-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28203",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/42caed568c3a394a052574a200569950/$FILE/L%2028203.pdf"
+    }
+  ]
+}

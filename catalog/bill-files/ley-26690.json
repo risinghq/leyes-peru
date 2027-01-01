@@ -1,0 +1,21 @@
+{
+  "bill": "00388/1995-CR",
+  "joined_bills": [
+    "02151/1996-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/LeyesenWeb/0007133770931A3C05257792007203D4?OpenDocument",
+  "steps": [
+    {
+      "date": "1996-11-07",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "El Pleno aprobó el proyecto sustitutorio que modifica el artículo 228 del Código Penal; sin cuenta impresa.",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/42FC5E0EFB176C0F052578160059BD26/$FILE/PLO-1996-16.pdf#page=1"
+    },
+    {
+      "date": "1996-11-30",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26690",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/6df988d6d4d89a1a052577920071d86f/$FILE/L%2026690.pdf"
+    }
+  ]
+}

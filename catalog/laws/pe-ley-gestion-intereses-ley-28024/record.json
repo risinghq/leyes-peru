@@ -1,0 +1,33 @@
+{
+  "title": "Ley que regula la gestión de intereses en la administración pública",
+  "state": "verified",
+  "start": "2004-01-19",
+  "comparison": {
+    "publications": [
+      "elperuano-ley-28024",
+      "elperuano-decreto-legislativo-1353",
+      "elperuano-decreto-legislativo-1415"
+    ]
+  },
+  "articles": 22,
+  "captures": [
+    {
+      "id": "H848156",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor Presidente de la República para su"
+    }
+  ],
+  "own_starts": [
+    {
+      "start": "2003-07-13",
+      "units": [
+        "complementarias-primera",
+        "complementarias-segunda"
+      ],
+      "clause": "La presente Ley entrará en vigencia a los (treinta) días naturales, posteriores a la publicación su reglamento.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28024.pdf",
+      "criterion": "El reglamento, el Decreto Supremo 099-2003-PCM, se publicó el 20 de diciembre de 2003. Fijan la vigencia y mandan preparar el reglamento: rigen desde el día siguiente al de la publicación de la ley."
+    }
+  ]
+}

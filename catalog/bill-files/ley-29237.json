@@ -1,0 +1,48 @@
+{
+  "bill": "01025/2006-CR",
+  "joined_bills": [
+    "01094/2006-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/01025",
+  "steps": [
+    {
+      "date": "2008-03-27",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación, con excepción de la Tercera Disposición Complementaria, por 85 votos a favor, 2 en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/f55d384db07db6a3052574240073d5bc/$FILE/AV01094MTDC270308.pdf#page=2",
+      "tally": {
+        "in_favor": 85,
+        "against": 2,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2008-03-27",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 66 votos a favor, 18 en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/499c03d113c75892052574240073fb2f/$FILE/AVSV01094270308.pdf#page=2",
+      "tally": {
+        "in_favor": 66,
+        "against": 18,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2008-05-22",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el allanamiento a las observaciones por 83 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/eb5c866ed4abf41d05257457005a3d8f/$FILE/AV01025220508.pdf#page=2",
+      "tally": {
+        "in_favor": 83,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2008-05-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29237",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/1bf805c5ac84c30e0525745700655f71/$FILE/29237.pdf"
+    }
+  ]
+}

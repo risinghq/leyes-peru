@@ -1,0 +1,45 @@
+{
+  "title": "Reglamento para la Gestión Forestal y de Fauna Silvestre en Comunidades Nativas y Comunidades Campesinas",
+  "state": "verified",
+  "inventory_row": "100010",
+  "start": "2015-10-01",
+  "articles": 148,
+  "titles_on_their_line": {
+    "except": [
+      "H1137351:5234"
+    ]
+  },
+  "without_final_stop": [
+    "H1137351:3221"
+  ],
+  "captures": [
+    {
+      "id": "H1137351",
+      "first_line": "TÍTULO I",
+      "occurrence": 2,
+      "end_line": "ANEXO Nº 1",
+      "end_occurrence": 2,
+      "annexes": [
+        {
+          "unit": "anexo-1",
+          "first_line": "ANEXO Nº 1"
+        },
+        {
+          "unit": "anexo-2",
+          "first_line": "ANEXO Nº 2"
+        }
+      ]
+    }
+  ],
+  "printed_tables": [
+    "H1137351:2747",
+    "H1137351:6139"
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-forestal-comunidades-ds-021-2015-minagri",
+    "date": "2026-06-13",
+    "running_heads": [
+      "\\A[\\s\\S]*(?=^TÍTULO I$)"
+    ]
+  }
+}

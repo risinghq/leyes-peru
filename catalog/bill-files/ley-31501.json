@@ -1,0 +1,68 @@
+{
+  "bill": "00677/2021-PE",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-06-29",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31501 - LEY QUE MODIFICA EL CÓDIGO PENAL A FIN DE FORTALECER LA LUCHA CONTRA LOS DELITOS DE ADMINISTRACIÓN FRAUDULENTA, CONTABILIDAD PARALELA Y COHECHO TRANSNACIONAL"
+    },
+    {
+      "date": "2022-06-28",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31501"
+    },
+    {
+      "date": "2022-06-10",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 173 - LEY QUE MODIFICA EL CÓDIGO PENAL A FIN DE FORTALECER LA LUCHA CONTRA LOS DELITOS DE ADMINISTRACIÓN FRAUDULENTA, CONTABILIDAD PARALELA Y COHECHO TRANSNACIONAL"
+    },
+    {
+      "date": "2022-06-02",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 115 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjk4NDg=/pdf",
+      "tally": {
+        "in_favor": 115,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-06-02",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 116 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjk4NDc=/pdf",
+      "tally": {
+        "in_favor": 116,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-06-02",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL CÓDIGO PENAL A FIN DE FORTALECER LA LUCHA CONTRA LOS DELITOS DE ADMINISTRACIÓN FRAUDULENTA, CONTABILIDAD PARALELA Y COHECHO TRANSNACIONAL"
+    },
+    {
+      "date": "2022-05-26",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-03-08",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL CÓDIGO PENAL A FIN DE FORTALECER LA LUCHA CONTRA LOS DELITOS DE ADMINISTRACIÓN FRAUDULENTA, CONTABILIDAD PARALELA Y COHECHO TRANSNACIONAL (EN RELATORÍA 08/03/22)"
+    },
+    {
+      "date": "2021-11-11",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2021-11-10",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL CÓDIGO PENAL, EL CÓDIGO PROCESAL PENAL Y LA LEY DE ACTUALIZACIÓN DE LA LEY 13253 DE PROFESIONALIZACIÓN DEL CONTADOR PÚBLICO Y DE CREACIÓN DE LOS COLEGIOS DE CONTADORES PÚBLICOS, CONFORME A RECOMENDACIONES INTERNACIONALES"
+    }
+  ]
+}

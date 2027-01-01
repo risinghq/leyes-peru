@@ -30,9 +30,9 @@ class Result:
 
 def measure(key):
     law = compilation.reading(key)
-    numbers = {str(number) for number in range(1, compilation.instrument(key)["articulos"] + 1)}
+    numbers = {str(number) for number in range(1, compilation.instrument(key)["articles"] + 1)}
     measures = {
-        "articles": len({unit.id for unit in law.units if unit.kind == "articulo"}),
+        "articles": len({unit.id for unit in law.units if unit.kind == "article"}),
         "numbered": len(numbers & {unit.id for unit in law.units}),
         "units": len(law.units),
         "versions": sum(len(units.versions(unit)) for unit in law.units),
@@ -95,7 +95,7 @@ def files_read(key):
     for string in citations(key):
         capture = string.partition(":")[0]
         if capture in sources.index():
-            text = ROOT / sources.source(capture)["archivo"]
+            text = ROOT / sources.source(capture)["file"]
             read |= {text, text.with_suffix(".json")}
         if string in comparison.compiled_laws():
             read.add(ROOT / comparison.COMPILATIONS / f"{string}.txt")
@@ -112,7 +112,7 @@ def digest_of(files):
 @cache
 def common_digest():
     """The program and the acts, which the reader consults for any law."""
-    files = [*(ROOT / "laws").glob("*.py"), *(ROOT / "catalogo/actos").glob("*.json")]
+    files = [*(ROOT / "laws").glob("*.py"), *(ROOT / "catalog/acts").glob("*.json")]
     return f"{sys.version} {digest_of(files)}"
 
 

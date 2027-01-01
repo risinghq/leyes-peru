@@ -1,0 +1,30 @@
+{
+  "title": "Reglamento de Establecimientos de Salud y Servicios Médicos de Apoyo",
+  "state": "verified",
+  "inventory_row": "30001",
+  "start": "2006-07-25",
+  "articles": 134,
+  "captures": [
+    {
+      "id": "H920066",
+      "first_line": "TÍTULO PRIMERO",
+      "occurrence": 1,
+      "end_line": "ANEXO",
+      "annexes": [
+        {
+          "unit": "anexo",
+          "first_line": "ANEXO"
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-establecimientos-salud-ds-013-2006-sa",
+    "date": "2026-05-17",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRIMERO$)"
+    ]
+  },
+  "is_edition": true,
+  "notice": "El primer párrafo del artículo 8 rige en forma gradual, según se aprueban las normas técnicas sobre categorización (décimo cuarta disposición complementaria)."
+}

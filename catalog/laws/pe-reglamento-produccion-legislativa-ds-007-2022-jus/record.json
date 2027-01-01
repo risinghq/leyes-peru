@@ -1,0 +1,21 @@
+{
+  "title": "Reglamento de la Ley Marco para la Producción y Sistematización Legislativa",
+  "state": "verified",
+  "inventory_row": "100012",
+  "start": "2022-10-07",
+  "articles": 52,
+  "captures": [
+    {
+      "id": "H1327260",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-produccion-legislativa-ds-007-2022-jus",
+    "date": "2026-11-26",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+    ]
+  }
+}

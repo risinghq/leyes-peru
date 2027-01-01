@@ -1,0 +1,49 @@
+{
+  "date": "2023-06-08",
+  "body": "Pleno del Congreso",
+  "session": "SLO-2022-12D",
+  "stage": "first-vote",
+  "text": "Texto sustitutorio que restablece la bicameralidad",
+  "result": "short-of-the-required-votes",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/slo-2022-12d(t).pdf#page=187",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 84,
+      "against": 32,
+      "abstain": 3,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/slo-2022-12d(t).pdf#page=187"
+    },
+    {
+      "scope": "Totales impresos en el reporte digital",
+      "in_favor": 84,
+      "against": 32,
+      "abstain": 3,
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA5NjM1/pdf#page=2"
+    }
+  ],
+  "roll_call": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA5NjM1/pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 84,
+      "against": 32,
+      "abstain": 3
+    }
+  },
+  "statements": {
+    "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA5NjM1/pdf#page=2",
+    "locator": "Al pie del reporte digital",
+    "in_favor": [
+      "Williams Zapata",
+      "Alcarraz Agüero"
+    ],
+    "against": [
+      "Mita Alanoca",
+      "Palacios Huamán",
+      "Limachi Quispe"
+    ],
+    "note": "Limachi Quispe cambia su abstención por voto en contra."
+  }
+}

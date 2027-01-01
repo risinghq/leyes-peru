@@ -19,7 +19,7 @@ from tools import gazette
 
 # A reading is valid only for the code that made it: if the reader changes, the edition is read again.
 READER = hashlib.sha256(Path(gazette.__file__).read_bytes()).hexdigest()[:12]
-READINGS = ROOT / "capturas/diario" / READER
+READINGS = ROOT / "captures/diario" / READER
 DOWNLOADS_AT_ONCE = 3
 # The rest can be errors of the capture: three are already a tenth of a short article. The comparison decides them.
 REQUIRED_SHARE = 0.8
@@ -90,14 +90,14 @@ def best_cutting(act, paragraphs, of_the_day):
 def archive(act, day, cutting, sheets, address):
     first, last = sheets
     place = f"página {first}" if first == last else f"páginas {first} a {last}"
-    sources.save(f"fuentes/elperuano/{act}.txt", cutting.encode(), {
-        "titulo": title(act),
-        "editor": "Diario Oficial El Peruano",
+    sources.save(f"sources/elperuano/{act}.txt", cutting.encode(), {
+        "title": title(act),
+        "publisher": "Diario Oficial El Peruano",
         "url": address,
-        "oficial": True,
-        "publicacion": day,
-        "captura": date.today().isoformat(),
-        "metodo": f"Capa de texto del PDF de El Peruano, {place}, leída por columnas y recortada a la norma.",
+        "official": True,
+        "publication": day,
+        "capture": date.today().isoformat(),
+        "method": f"Capa de texto del PDF de El Peruano, {place}, leída por columnas y recortada a la norma.",
     })
 
 

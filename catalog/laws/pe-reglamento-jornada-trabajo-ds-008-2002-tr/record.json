@@ -1,0 +1,22 @@
+{
+  "title": "Reglamento del Texto Único Ordenado de la Ley de Jornada de Trabajo, Horario y Trabajo en Sobretiempo",
+  "state": "verified",
+  "inventory_row": "120048",
+  "start": "2002-07-05",
+  "articles": 27,
+  "captures": [
+    {
+      "id": "H828330",
+      "first_line": "Artículo 1.-",
+      "occurrence": 1,
+      "end_line": "Dado en la Casa de Gobierno"
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-jornada-trabajo-ds-008-2002-tr",
+    "date": "2002-08-10",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^Artículo 1\\.-)"
+    ]
+  }
+}

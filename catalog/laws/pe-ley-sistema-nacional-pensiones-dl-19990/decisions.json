@@ -1,0 +1,38 @@
+[
+  {
+    "unit": "54",
+    "annotation": "Frase\"de viudez\"declarada inconstitucional por el inciso D) del Resolutivo N° 2 de la Sentencia del Tribunal Constitucional Expediente N° 050-2004-AI-TC, publicada el 12 Junio 2005.",
+    "action": "strike",
+    "act": "expediente-050-2004-ai-tc",
+    "paragraph": "El monto máximo de la pensión de viudez",
+    "phrases": [
+      " de viudez"
+    ],
+    "reason": "El resolutivo 2 quita la frase y publica el texto que queda. Entre paréntesis aclara que la pensión es de viudez u orfandad.",
+    "source": "https://tc.gob.pe/jurisprudencia/2005/00050-2004-AI%2000051-2004-AI%2000004-2005-AI%2000007-2005-AI%2000009-2005-AI.pdf"
+  },
+  {
+    "unit": "56",
+    "annotation": "Frase 'Hasta que el beneficiario cumpla veintiún años' declarada inconstitucional por el inciso B) del Resolutivo N° 2 de la Sentencia del Tribunal Constitucional Expediente N° 050-2004-AI-TC, publicada el 12 Junio 2005.",
+    "action": "strike",
+    "act": "expediente-050-2004-ai-tc",
+    "paragraph": "a) Hasta que el beneficiario cumpla veintiún años",
+    "phrases": [
+      "Hasta que el beneficiario cumpla veintiún años, "
+    ],
+    "reason": "El resolutivo 2 quita la frase y publica el texto que queda, que empieza en «siempre que siga».",
+    "source": "https://tc.gob.pe/jurisprudencia/2005/00050-2004-AI%2000051-2004-AI%2000004-2005-AI%2000007-2005-AI%2000009-2005-AI.pdf"
+  },
+  {
+    "unit": "57",
+    "annotation": "Oración 'El monto máximo de la pensión de orfandad de cada hijo es igual al veinte por ciento del monto de la pensión de invalidez o jubilación que percibía o hubiera podido percibir el causante' declarada inconstitucional por el inciso C) del Resolutivo N° 2 de la Sentencia del Tribunal Constitucional Expediente N° 050-2004-AI-TC, publicada el 12 Junio 2005.",
+    "action": "strike",
+    "act": "expediente-050-2004-ai-tc",
+    "paragraph": "El monto máximo de la pensión de orfandad de cada hijo",
+    "phrases": [
+      "El monto máximo de la pensión de orfandad de cada hijo es igual al veinte por ciento del monto de la pensión de invalidez o jubilación que percibía o hubiera podido percibir el causante."
+    ],
+    "reason": "El resolutivo 2 quita la primera oración. El resto del párrafo sigue vigente.",
+    "source": "https://tc.gob.pe/jurisprudencia/2005/00050-2004-AI%2000051-2004-AI%2000004-2005-AI%2000007-2005-AI%2000009-2005-AI.pdf"
+  }
+]

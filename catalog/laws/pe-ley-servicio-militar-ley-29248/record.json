@@ -1,0 +1,29 @@
+{
+  "title": "Ley del Servicio Militar",
+  "state": "verified",
+  "inventory_row": "90018",
+  "start": "2009-01-01",
+  "articles": 83,
+  "captures": [
+    {
+      "id": "H967696",
+      "first_line": "TÍTULO I",
+      "occurrence": 1,
+      "end_line": "Comuníquese al señor",
+      "annexes": [
+        {
+          "unit": "anexo",
+          "first_line": "ANEXO"
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-ley-servicio-militar-ley-29248",
+    "date": "2026-01-02",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO I$)"
+    ]
+  },
+  "is_edition": true
+}

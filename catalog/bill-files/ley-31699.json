@@ -1,0 +1,79 @@
+{
+  "bill": "00930/2021-PJ",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-03-01",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31699 - LEY QUE OPTIMIZA EL RECURSO DE CASACIÓN EN LA NUEVA LEY PROCESAL DEL TRABAJO"
+    },
+    {
+      "date": "2023-02-28",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31699"
+    },
+    {
+      "date": "2023-02-14",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 151 - LEY QUE OPTIMIZA EL RECURSO DE CASACIÓN EN LA NUEVA LEY PROCESAL DEL TRABAJO"
+    },
+    {
+      "date": "2023-01-26",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 113 votos a favor, 1 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzQyOTQ=/pdf",
+      "tally": {
+        "in_favor": 113,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-01-16",
+      "state": "PENDIENTE 2DA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (NO APROBADA)"
+    },
+    {
+      "date": "2023-01-16",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 83 votos a favor, 37 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/ODg4MTM=/pdf",
+      "without_list": "El archivo de este paso es el acta del Pleno, que solo da el total.",
+      "tally": {
+        "in_favor": 83,
+        "against": 37,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-01-16",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRABAJO - LEY QUE OPTIMIZA EL RECURSO DE CASACIÓN EN LA NUEVA LEY PROCESAL DE TRABAJO"
+    },
+    {
+      "date": "2023-01-05",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 5 DE ENERO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-11-03",
+      "state": "CON DICTAMEN",
+      "detail": "Trabajo y Seguridad Social · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE OPTIMIZA EL RECURSO DE CASACIÓN EN LA NUEVA LEY PROCESAL DE TRABAJO (EN RELATORÍA 03/11/2022)"
+    },
+    {
+      "date": "2022-06-15",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29497, NUEVA LEY PROCESAL DEL TRABAJO, A FIN DE OPTIMIZAR EL RECURSO DE CASACIÓN PARA FORTALECER LAS FUNCIONES DE LA CORTE SUPREMA DE JUSTICIA DE LA REPÚBLICA"
+    },
+    {
+      "date": "2021-12-15",
+      "state": "EN COMISIÓN",
+      "detail": "Trabajo y Seguridad Social · Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2021-12-09",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE REFORMA EL RECURSO DE CASACIÓN EN LA NUEVA LEY PROCESAL DEL TRABAJO"
+    }
+  ]
+}

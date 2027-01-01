@@ -1,0 +1,55 @@
+{
+  "bill": "04943/2020-CR",
+  "joined_bills": [
+    "05067/2020-CR",
+    "05387/2020-CR",
+    "05943/2020-CR",
+    "06021/2020-CR",
+    "06276/2020-CR",
+    "07305/2020-PE",
+    "07629/2020-CR",
+    "07633/2020-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/04943",
+  "steps": [
+    {
+      "date": "2021-05-14",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 105 votos a favor, ninguno en contra y 5 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AV0494320210514.pdf#page=2",
+      "tally": {
+        "in_favor": 105,
+        "against": 0,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2021-05-14",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 104 votos a favor, ninguno en contra y 5 abstenciones.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/Exoneracion_de_Segunda_Votacion/ESV0494320210514.pdf#page=2",
+      "tally": {
+        "in_favor": 104,
+        "against": 0,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2021-06-09",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó la aclaración del texto por 111 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/Asistencia_y_Votacion/Proyectos_de_Ley/AVA0494320210609.pdf#page=2",
+      "tally": {
+        "in_favor": 111,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2021-06-30",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31248",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31248-LEY.pdf"
+    }
+  ]
+}

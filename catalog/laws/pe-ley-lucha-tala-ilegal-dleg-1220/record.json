@@ -1,0 +1,35 @@
+{
+  "title": "Decreto Legislativo que establece medidas para la lucha contra la tala ilegal",
+  "state": "verified",
+  "start": "2015-10-24",
+  "comparison": {
+    "publications": [
+      "elperuano-decreto-legislativo-1220"
+    ]
+  },
+  "articles": 14,
+  "quoted_articles": [
+    "H1136946:321",
+    "H1136946:339",
+    "H1136946:347"
+  ],
+  "captures": [
+    {
+      "id": "H1136946",
+      "first_line": "Capítulo I",
+      "occurrence": 1,
+      "end_line": "POR TANTO:"
+    }
+  ],
+  "own_starts": [
+    {
+      "start": "2015-09-25",
+      "units": [
+        "14"
+      ],
+      "clause": "El presente Decreto Legislativo entra en vigencia a los treinta días calendario desde su publicación.",
+      "source": "https://busquedas.elperuano.pe/dispositivo/NL/1291565-10",
+      "criterion": "Fija la vigencia y rige desde el día siguiente al de la publicación de la ley."
+    }
+  ]
+}

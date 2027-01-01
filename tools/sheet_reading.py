@@ -88,18 +88,18 @@ def edges_of_groups(table, votes):
 
 
 def direction(read):
-    """The vote that the cell prints, "ninguno" if the legislator did not vote or None if it cannot be read."""
+    """The vote that the cell prints, "none" if the legislator did not vote or None if it cannot be read."""
     text = re.sub(r"[\s.:'\"|”“»«]", "", read).upper()
     if NO_ANSWER.fullmatch(text) or ABSENT.fullmatch(text):
-        return "ninguno"
+        return "none"
     if ABSTENTION.match(text):
-        return "abstencion"
+        return "abstain"
     if OTHER_STATE.match(text):
-        return "ninguno"
+        return "none"
     if AGAINST.match(text):
-        return "contra"
+        return "against"
     if FAVOUR.match(text) or (BLURRED_FAVOUR.match(text) and "." in read):
-        return "favor"
+        return "in_favor"
     return None
 
 

@@ -1,0 +1,144 @@
+[
+  {
+    "unit": "3",
+    "act": "ley-32507",
+    "without_note": true,
+    "passages": [
+      {
+        "lines": [
+          17,
+          21
+        ],
+        "start": "d) ",
+        "end": "e) "
+      }
+    ]
+  },
+  {
+    "unit": "4",
+    "act": "ley-32507",
+    "without_note": true,
+    "passages": [
+      {
+        "lines": [
+          23,
+          23
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          24,
+          29
+        ],
+        "start": "Los siguientes",
+        "end": "Los requisitos mínimos"
+      }
+    ]
+  },
+  {
+    "unit": "4-A",
+    "act": "ley-32507",
+    "without_note": true,
+    "after": "4",
+    "passages": [
+      {
+        "lines": [
+          42,
+          42
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          43,
+          53
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "5",
+    "act": "ley-32507",
+    "without_note": true,
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          31,
+          31
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          32,
+          35
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "complementarias-finales-tercera",
+    "act": "ley-32507",
+    "without_note": true,
+    "whole_unit": true,
+    "passages": [
+      {
+        "lines": [
+          38,
+          38
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          39,
+          39
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "complementarias-finales-quinta",
+    "act": "ley-32507",
+    "without_note": true,
+    "after": "complementarias-finales-cuarta",
+    "passages": [
+      {
+        "lines": [
+          56,
+          56
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          57,
+          58
+        ]
+      }
+    ]
+  },
+  {
+    "unit": "complementarias-finales-sexta",
+    "act": "ley-32507",
+    "without_note": true,
+    "after": "complementarias-finales-quinta",
+    "passages": [
+      {
+        "lines": [
+          59,
+          59
+        ],
+        "is_title": true
+      },
+      {
+        "lines": [
+          60,
+          61
+        ]
+      }
+    ]
+  }
+]

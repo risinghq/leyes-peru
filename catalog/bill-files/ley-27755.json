@@ -1,0 +1,38 @@
+{
+  "bill": "01797/2001-PE",
+  "joined_bills": [
+    "01845/2001-CR",
+    "02605/2001-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/01797",
+  "steps": [
+    {
+      "date": "2002-05-16",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto, salvo el segundo párrafo del artículo 7, por 78 votos a favor, ninguno en contra y 3 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/210f6ef586bbdcc9052575ad0075c1a0/$FILE/AV01797160502..pdf#page=2",
+      "tally": {
+        "in_favor": 78,
+        "against": 0,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2002-05-23",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó, en reconsideración, el artículo 7 por 76 votos a favor, ninguno en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/1c7460dc200f491f052575ad00757778/$FILE/AV01797230502.pdf#page=2",
+      "tally": {
+        "in_favor": 76,
+        "against": 0,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2002-06-15",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27755",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/35951a6b1d038728052574ac00514469/$FILE/27755.pdf"
+    }
+  ]
+}

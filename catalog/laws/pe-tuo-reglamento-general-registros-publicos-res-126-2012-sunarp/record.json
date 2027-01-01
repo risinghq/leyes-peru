@@ -1,0 +1,22 @@
+{
+  "title": "Texto Único Ordenado del Reglamento General de los Registros Públicos",
+  "state": "verified",
+  "inventory_row": "120017",
+  "start": "2012-05-23",
+  "articles": 171,
+  "captures": [
+    {
+      "id": "H1055539",
+      "first_line": "TÍTULO PRELIMINAR",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-tuo-reglamento-general-registros-publicos-res-126-2012-sunarp",
+    "date": "2025-10-01",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^TÍTULO PRELIMINAR$)"
+    ]
+  },
+  "is_edition": true
+}

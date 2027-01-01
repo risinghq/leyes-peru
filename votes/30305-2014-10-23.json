@@ -1,0 +1,41 @@
+{
+  "date": "2014-10-23",
+  "body": "Pleno del Congreso",
+  "session": "PLO-2014-14A",
+  "stage": "first-vote",
+  "text": "Ley de reforma de los artículos 191, 194 y 203 de la Constitución Política del Perú sobre denominación y no relección inmediata de autoridades de los gobiernos regionales y de los alcaldes",
+  "result": "approved",
+  "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2014/sesi%C3%B3n_14a_-_plo_2014_(23-10-2014).pdf#page=118",
+  "tallies": [
+    {
+      "scope": "Resultado anunciado y consignado en el Diario de los Debates",
+      "in_favor": 93,
+      "against": 0,
+      "abstain": 9,
+      "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2014/sesi%C3%B3n_14a_-_plo_2014_(23-10-2014).pdf#page=118"
+    }
+  ],
+  "roll_call": {
+    "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/21c01da4fcf770ac05257da400597cf8/$FILE/AV0029223102014.pdf#page=2",
+    "locator": "Reporte digital de votación",
+    "method": "OCR",
+    "tally": {
+      "in_favor": 93,
+      "against": 0,
+      "abstain": 9
+    }
+  },
+  "statements": {
+    "source": "https://www3.congreso.gob.pe/Docs/DGP/diariodebates/leyesrefconstit/files/2014/sesi%C3%B3n_14a_-_plo_2014_(23-10-2014).pdf#page=118",
+    "locator": "Anuncio del resultado",
+    "in_favor": [
+      "Cabrera Ganoza",
+      "Huaire Chuquichaico",
+      "Falconí Picardo"
+    ],
+    "abstain": [
+      "Spadaro Phillips"
+    ],
+    "note": "El Diario suma además el voto a favor de la Presidenta y da un total de 97 a favor y 10 abstenciones."
+  }
+}

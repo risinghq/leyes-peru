@@ -1,0 +1,35 @@
+{
+  "bill": "08163/2003-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/08163",
+  "steps": [
+    {
+      "date": "2004-06-24",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 52 votos a favor, ninguno en contra y 4 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/1abca8f3f050a42d0525749f005066db/$FILE/AV08163240604.pdf#page=2",
+      "tally": {
+        "in_favor": 52,
+        "against": 0,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2004-10-28",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el allanamiento a las observaciones del Poder Ejecutivo por 81 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/2c1b6ff4e12a7c690525749f00501d9f/$FILE/AV08163281004.pdf#page=2",
+      "tally": {
+        "in_favor": 81,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2004-10-30",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28370",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/fc65c03263c3ea260525749f004ffb13/$FILE/28370.pdf"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Reglamento de la ley de descansos remunerados",
+  "state": "verified",
+  "inventory_row": "110007",
+  "start": "1992-12-04",
+  "articles": 24,
+  "captures": [
+    {
+      "id": "H756953",
+      "first_line": "CAPITULO I",
+      "occurrence": 1
+    }
+  ],
+  "comparison": {
+    "compilation": "pe-reglamento-descansos-remunerados-ds-012-92-tr",
+    "date": "2023-07-09",
+    "running_heads": [
+      "\\A[\\s\\S]*?(?=^CAPÍTULO I$)"
+    ]
+  }
+}

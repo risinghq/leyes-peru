@@ -1,0 +1,56 @@
+{
+  "title": "Decreto Legislativo 1531. Modifica la Ley General del Sistema Financiero y del Sistema de Seguros",
+  "law": "pe-ley-general-sistema-financiero-seguros-ley-26702",
+  "publication": "2022-03-19",
+  "source": "https://leyes.congreso.gob.pe/Documentos/2021_2026/Decretos/Legislativos/2022/DL-1531.pdf",
+  "kind": "amendment",
+  "commencement": {
+    "start": "2022-03-20",
+    "not_before": "2022-03-20",
+    "clause": "El presente Decreto Legislativo entra en vigencia al día siguiente de su publicación en el Diario Oficial El Peruano",
+    "source": "https://leyes.congreso.gob.pe/Documentos/2021_2026/Decretos/Legislativos/2022/DL-1531.pdf",
+    "criterion": "Tercera disposición complementaria final, que señala otra fecha para los artículos sobre requerimientos de capital.",
+    "separate_starts": [
+      {
+        "units": [
+          "184",
+          "185",
+          "186",
+          "194",
+          "199",
+          "199-A",
+          "199-B",
+          "218",
+          "233"
+        ],
+        "start": "2023-01-01",
+        "not_before": "2022-03-20",
+        "clause": "salvo las modificaciones [...] de los artículos 184, 185, 186, 194, 199, 218 y 233, la incorporación de los artículos 199-A y 199-B [...], que entran en vigencia el 01 de enero de 2023.",
+        "source": "https://leyes.congreso.gob.pe/Documentos/2021_2026/Decretos/Legislativos/2022/DL-1531.pdf",
+        "criterion": "Tercera disposición complementaria final."
+      },
+      {
+        "units": [
+          "95"
+        ],
+        "paragraph": "g) Cuando el patrimonio efectivo sea menor al requerido en el numeral 3",
+        "start": "2023-01-01",
+        "not_before": "2022-03-20",
+        "clause": "salvo las modificaciones del literal g) del numeral 2 del artículo 95 [...], que entran en vigencia el 01 de enero de 2023.",
+        "source": "https://leyes.congreso.gob.pe/Documentos/2021_2026/Decretos/Legislativos/2022/DL-1531.pdf",
+        "criterion": "Tercera disposición complementaria final."
+      },
+      {
+        "units": [
+          "104"
+        ],
+        "paragraph": "3. En el caso de empresas del sistema financiero, cuando el patrimonio efectivo sea menos de la mitad del requerido en el numeral 3",
+        "start": "2023-01-01",
+        "not_before": "2022-03-20",
+        "clause": "salvo las modificaciones [...] del numeral 3 del artículo 104 [...], que entran en vigencia el 01 de enero de 2023.",
+        "source": "https://leyes.congreso.gob.pe/Documentos/2021_2026/Decretos/Legislativos/2022/DL-1531.pdf",
+        "criterion": "Tercera disposición complementaria final."
+      }
+    ]
+  }
+}

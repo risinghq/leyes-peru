@@ -1,0 +1,35 @@
+{
+  "bill": "04081/2009-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/04081",
+  "steps": [
+    {
+      "date": "2010-11-18",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 71 votos a favor, ninguno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/1d9acad59a2c5f94052577ed0060f71d/$FILE/AV04081181110.pdf#page=2",
+      "tally": {
+        "in_favor": 71,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2010-11-18",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 52 votos a favor, 16 en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/a4f2120741ac7b4d052577ed006f105c/$FILE/AVE04081181110.pdf#page=2",
+      "tally": {
+        "in_favor": 52,
+        "against": 16,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2010-12-07",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29623",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29623-LEY.pdf"
+    }
+  ]
+}

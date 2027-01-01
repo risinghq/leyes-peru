@@ -1,0 +1,63 @@
+{
+  "bill": "00426/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-03-05",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31432 - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA PROMOVER EL DESARROLLO DE PROYECTOS NACIONALES E INTERNACIONALES DE CIENCIA, TECNOLOGÍA E INNOVACIÓN, Y DECLARA DE INTERÉS NACIONAL LA CONSTRUCCIÓN DEL OBSERVATORIO DE RAYOS GAMMA DE CAMPO AMPLIO DEL HEMISFERIO SUR (SWGO) EN EL SUR DEL PAÍS"
+    },
+    {
+      "date": "2022-03-04",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA PROMOVER EL DESARROLLO DE PROYECTOS NACIONALES E INTERNACIONALES DE CIENCIA, TECNOLOGÍA E INNOVACIÓN, Y DECLARA DE INTERÉS NACIONAL LA CONSTRUCCIÓN DEL OBSERVATORIO DE RAYOS GAMMA DE CAMPO AMPLIO DEL HEMISFERIO SUR (SWGO) EN EL SUR DEL PAÍS (PROMULGACIÓN)"
+    },
+    {
+      "date": "2022-03-03",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31432"
+    },
+    {
+      "date": "2022-02-08",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 90 - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA PROMOVER EL DESARROLLO DE PROYECTOS NACIONALES E INTERNACIONALES DE CIENCIA, TECNOLOGÍA E INNOVACIÓN, Y DECLARA DE INTERÉS NACIONAL LA CONSTRUCCIÓN DEL OBSERVATORIO DE RAYOS GAMMA DE CAMPO AMPLIO DEL HEMISFERIO SUR (SWGO) EN EL SUR DEL PAÍS"
+    },
+    {
+      "date": "2022-02-02",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE 2DA. VOTACIÓN · 103 votos a favor, 5 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTI5MTY=/pdf",
+      "tally": {
+        "in_favor": 103,
+        "against": 5,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-02-02",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN · 101 votos a favor, 5 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTI5MTg=/pdf",
+      "tally": {
+        "in_favor": 101,
+        "against": 5,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2021-12-21",
+      "state": "CON DICTAMEN",
+      "detail": "Ciencia, Innovación y Tecnología · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27972, LEY ORGÁNICA DE MUNICIPALIDADES, PARA PROMOVER EL DESARROLLO DE PROYECTOS NACIONALES E INTERNACIONALES DE CIENCIA, TECNOLOGÍA E INNOVACIÓN, Y DECLARA DE INTERÉS NACIONAL LA CONSTRUCCIÓN DEL OBSERVATORIO DE RAYOS GAMMA DE CAMPO AMPLIO DEL HEMISFERIO SUR (SWGO) EN EL SUR DEL PAÍS (EN RELATORÍA 21/12/21)"
+    },
+    {
+      "date": "2021-10-18",
+      "state": "EN COMISIÓN",
+      "detail": "Ciencia, Innovación y Tecnología"
+    },
+    {
+      "date": "2021-10-12",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE DECLARA DE INTERÉS NACIONAL Y NECESIDAD PÚBLICA LA CONSTRUCCIÓN DEL OBSERVATORIO DE RAYOS GAMMA EN EL DISTRITO DE PITUMARCA EN EL DEPARTAMENTO DEL CUSCO, PARA PROMOVER LA CIENCIA, TECNOLOGÍA E INNOVACIÓN"
+    }
+  ]
+}

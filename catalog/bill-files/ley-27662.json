@@ -1,0 +1,27 @@
+{
+  "bill": "01747/2001-CR",
+  "joined_bills": [
+    "00548/2001-CR",
+    "01796/2001-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/01747",
+  "steps": [
+    {
+      "date": "2002-01-17",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó el texto por 82 votos a favor, uno en contra y una abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/13158885d0983466052575ad0070a951/$FILE/AV01747170102.pdf#page=2",
+      "tally": {
+        "in_favor": 82,
+        "against": 1,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2002-02-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27662",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/2824a46982a8a17c052574ab00621460/$FILE/L%2027662.pdf"
+    }
+  ]
+}

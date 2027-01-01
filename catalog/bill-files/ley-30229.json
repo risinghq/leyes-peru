@@ -1,0 +1,48 @@
+{
+  "bill": "01600/2012-PJ",
+  "joined_bills": [
+    "02152/2012-PJ"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/01600",
+  "steps": [
+    {
+      "date": "2014-06-11",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno aprobó el texto en primera votación por 83 votos a favor, uno en contra y ninguna abstención.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/1cf1d41ff5f3722705257d11006ef475/$FILE/AV0160011062014.pdf#page=2",
+      "tally": {
+        "in_favor": 83,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2014-06-11",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "El Pleno exoneró el texto de la segunda votación por 80 votos a favor, ninguno en contra y 2 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/5f9821c1f047a84805257d12000859fb/$FILE/ESV0160011062014.pdf#page=2",
+      "tally": {
+        "in_favor": 80,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2014-06-25",
+      "state": "APROBADO",
+      "detail": "El Pleno aprobó la aclaración del texto por 55 votos a favor, 2 en contra y 8 abstenciones.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/b41c2a5dcde4dea505257d1000681d3a/$FILE/AV0160025062014.pdf#page=2",
+      "tally": {
+        "in_favor": 55,
+        "against": 2,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2014-07-12",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30229",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/d99575da99ebfbe305256f2e006d1cf0/f14f972d3845b1d805257d150046f18b/$FILE/30229.pdf"
+    }
+  ]
+}
