@@ -1,0 +1,31 @@
+{
+  "titulo": "Texto Único Ordenado del Decreto Legislativo N.° 702, Ley de Telecomunicaciones",
+  "estado": "verificado",
+  "desde": "1993-05-07",
+  "contraste": {
+    "publicaciones": [
+      "congreso-decreto-supremo-013-93-tcc",
+      "elperuano-decreto-legislativo-1277",
+      "elperuano-decreto-legislativo-1478",
+      "elperuano-decreto-legislativo-1479",
+      "elperuano-decreto-legislativo-1627",
+      "elperuano-ley-27010",
+      "elperuano-ley-28737",
+      "elperuano-ley-29904",
+      "elperuano-ley-30114",
+      "elperuano-ley-31761"
+    ],
+    "sin_publicacion": {
+      "decreto-supremo-021-93-tcc": "El Peruano no ofrece en línea ediciones de 1993, el Congreso no publica este decreto y no salió en la web."
+    }
+  },
+  "articulos": 101,
+  "capturas": [
+    {
+      "id": "H758719",
+      "inicio": "TITULO PRELIMINAR",
+      "ocurrencia": 1
+    }
+  ],
+  "aviso": "Las leyes posteriores a veces citan la numeración del Decreto Legislativo 702. Aquí sus cambios van en el artículo que les corresponde de este texto. La Ley 32414, del 14 de julio de 2025, agregó al Decreto Legislativo 702 un capítulo XVI, con los artículos 89 y 90, que obliga a los operadores de cable a incluir los canales de señal abierta. No dijo qué números llevan en este texto, donde los artículos 89 y 90 tratan de otra cosa. La Ley 27336 derogó en el año 2000 los montos y la graduación de las multas de este texto sin indicar los artículos. Por eso los artículos 90 a 92 y 94 se muestran completos, pero las multas siguen la escala del artículo 25 de esa ley."
+}

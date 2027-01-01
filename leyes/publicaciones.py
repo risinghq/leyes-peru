@@ -5,17 +5,19 @@ import re
 from leyes import compilacion, fuentes
 from leyes.corpus import ROOT
 
-CLASES = {"ley": "ley", "dleg": "decreto-legislativo", "dl": "decreto-ley"}
-NUMERO = re.compile(r"-(ley|dl|dleg)-(\d+)\Z")
+CLASES = {"ley": "ley", "dleg": "decreto-legislativo", "dl": "decreto-ley", "ds": "decreto-supremo"}
+NUMERO = re.compile(r"-(?:(ley|dl|dleg)-(\d+)|(ds)-(\d+-\d+-[a-z]+))\Z")
 OFICIALES = ("elperuano", "congreso", "tc")
 
 
 def acto_propio(clave):
-    """El acto que publicó la norma: `pe-ley-canon-ley-27506` salió como `ley-27506`."""
+    """El acto que publicó la norma: `pe-ley-canon-ley-27506` salió como `ley-27506`.
+    Un texto único ordenado sale con el decreto supremo que lo aprueba."""
     hallado = NUMERO.search(clave)
     if not hallado:
-        raise ValueError(f"la clave no termina en ley-N, dl-N o dleg-N: {clave}")
-    return f"{CLASES[hallado[1]]}-{hallado[2]}"
+        raise ValueError(f"la clave no termina en ley-N, dl-N, dleg-N o ds-N-AÑO-SECTOR: {clave}")
+    clase, numero = filter(None, hallado.groups())
+    return f"{CLASES[clase]}-{numero}"
 
 
 def parrafos_por_acto(clave):

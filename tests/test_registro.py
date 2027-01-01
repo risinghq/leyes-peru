@@ -1,3 +1,5 @@
+import shutil
+
 from tests.test_archivo import ConCopia, ejecutar
 
 CLAVE = "pe-ley-control-tabaco-ley-32159"
@@ -32,6 +34,17 @@ class RegistroTest(ConCopia):
 
         self.assertIn(f"ya está en el catálogo: {CLAVE}", resultado.stderr)
         self.assertEqual(self.leer(FICHA), antes)
+
+    def test_un_texto_unico_ordenado_rige_desde_el_dia_siguiente_a_su_decreto(self):
+        clave = "pe-ley-telecomunicaciones-tuo-ds-013-93-tcc"
+        shutil.rmtree(self.copia / "catalogo/normas" / clave)
+
+        resultado = ejecutar(
+            self.copia, "herramientas/registrar-instrumento.py", clave, "H758719", "53", "1244", "--titulo", "Ley de Telecomunicaciones"
+        )
+
+        self.assertEqual(resultado.returncode, 0, resultado.stderr)
+        self.assertEqual(self.leer(f"catalogo/normas/{clave}/ficha.json")["desde"], "1993-05-07")
 
     def test_una_ley_sin_texto_de_referencia_no_puede_figurar_como_verificada(self):
         ficha = self.leer(FICHA) | {"estado": "verificado"}

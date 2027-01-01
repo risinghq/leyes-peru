@@ -51,7 +51,7 @@ def borrador(opciones):
 
 def leer_opciones():
     lector = argparse.ArgumentParser(description=__doc__)
-    lector.add_argument("clave", help="termina en ley-N, dl-N o dleg-N")
+    lector.add_argument("clave", help="termina en ley-N, dl-N, dleg-N o ds-N-AÑO-SECTOR")
     lector.add_argument("captura", help="identificador del SPIJ")
     lector.add_argument("primera", type=int, help="línea de la captura en que empieza el texto")
     lector.add_argument("cierre", type=int, help="línea que sigue al texto, como «Comuníquese»")
