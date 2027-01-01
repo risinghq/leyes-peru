@@ -26,8 +26,8 @@ two. The TUO of Ley 27444 comes from a PDF and has no capture tool.
 
 ```sh
 mkdir -p capturas
-python herramientas/capturar-spij.py H682695 capturas/H682695.txt
-python -m leyes ingerir H682695 capturas/H682695.txt
+python -m tools.capture_spij H682695 capturas/H682695.txt
+python -m laws ingest H682695 capturas/H682695.txt
 ```
 
 `ingerir` reads the new capture and lists each difference in one of two groups:
@@ -48,12 +48,12 @@ reader dates, such as a note. Compare the two files before you save.
 It writes nothing. When the list is right, save it:
 
 ```sh
-python -m leyes ingerir H682695 capturas/H682695.txt --aplicar
+python -m laws ingest H682695 capturas/H682695.txt --apply
 ```
 
-If there are changes to review, `--aplicar` stops. Compare each one with the
-source, then add `--revisado`. The command stores the capture, its date and its
-hash, and rebuilds the derived files. `--revisado` alone is an error. A law in
+If there are changes to review, `--apply` stops. Compare each one with the
+source, then add `--reviewed`. The command stores the capture, its date and its
+hash, and rebuilds the derived files. `--reviewed` alone is an error. A law in
 the state `verificado` accepts no annotation without a resolution. Then remove
 `capturas/` and run `mise run check`.
 
@@ -147,7 +147,7 @@ in the state `por revisar` needs a decision. These are the outcomes:
   faults. Search for them after each new capture:
 
   ```sh
-  python herramientas/revisar-espaciado.py pe-codigo-penal-dl-635 --guardar capturas/erratas.json
+  python -m tools.review_spacing pe-codigo-penal-dl-635 --save capturas/erratas.json
   ```
 
   It proposes only what the publication prints otherwise. Read each proposal: a
@@ -172,14 +172,14 @@ in the state `por revisar` needs a decision. These are the outcomes:
   for an article that waits for an act that was not found, from the day the law
   starts.
 - **The reader does not know the form of the annotation.** Extend the grammar in
-  `leyes/gramatica.py` or the reader in `leyes/spij.py`, and check every version
+  `laws/grammar.py` or the reader in `laws/reader.py`, and check every version
   that the change moves.
 
 Then rebuild and check:
 
 ```sh
-python -m leyes construir
-python -m leyes check
+python -m laws build
+python -m laws check
 ```
 
 If the official sources give no date, use `sin-fecha`. If they leave any other
@@ -220,27 +220,18 @@ of the failed bill in `proyectos/`.
 ## Update the bill registers
 
 ```sh
-python herramientas/importar-proyectos.py 2026
+python -m tools.import_bill_registers 2026
 ```
 
-The argument is the first year of the parliamentary period. A period with a
-`vista` in [`catalogo/proyectos.json`](../catalogo/proyectos.json) comes from
-the historical archive, and the others come from the portal. If Congress prints
-a new state, the command or the check fails until you give it a class in that
-file.
+The argument is the first year of a parliamentary period that the portal of
+Congress still serves. If Congress prints a new state, the command or the check
+fails until you give it a class in
+[`catalogo/proyectos.json`](../catalogo/proyectos.json).
 
-The registers of 1980 to 1992 come from six PDF indexes of the Archive of
-Congress, which do not change. Run this only after a change in the importer:
-
-```sh
-uv run herramientas/importar-indices.py capturas/indices
-```
-
-It downloads the missing PDFs, writes one CSV per chamber and prints the row
-count of each, which you copy to `registros` in the catalog. It also lists what
-to look at on the page: repeated numbers, dates that do not exist or fall
-outside the period, and empty cells. A date it cannot accept stays as printed in
-`fecha_impresa`.
+The older registers are closed and no command imports them. Those of 1980 to
+1992 come from six PDF indexes of the Archive of Congress, and the periods with
+a `vista` in the catalog come from its historical archive. A date that the
+register of 1980 to 1992 prints wrong stays as printed in `fecha_impresa`.
 
 When a register contradicts the first page of a bill, add the number and the URL
 of its PDF to `leidos` in the period. The check then takes the number as read.
@@ -250,9 +241,9 @@ of its PDF to `leidos` in the period. The check then takes the number as read.
 Find the candidate bills, capture their data and import it:
 
 ```sh
-python -m leyes proyectos "código penal" --disposicion publicado --periodo 2021
-python herramientas/capturar-expedientes.py capturas/expedientes 1011 2280
-python herramientas/importar-expedientes.py capturas/expedientes
+python -m laws bills "código penal" --outcome publicado --period 2021
+python -m tools.capture_dockets capturas/expedientes 1011 2280
+python -m tools.import_dockets capturas/expedientes
 ```
 
 Since July 2026 each chamber numbers its own bills. One chamber approves a bill
@@ -261,8 +252,8 @@ folder, each with its chamber: `D` for the Deputies, `S` for the Senate. The
 importer joins them, and stops if the original bill is missing:
 
 ```sh
-python herramientas/capturar-expedientes.py capturas/expedientes 535 --periodo 2026 --camara D
-python herramientas/capturar-expedientes.py capturas/expedientes 41 --periodo 2026 --camara S
+python -m tools.capture_dockets capturas/expedientes 535 --period 2026 --chamber D
+python -m tools.capture_dockets capturas/expedientes 41 --period 2026 --chamber S
 ```
 
 The capture saves, for each bill, the JSON data that the portal page loads. Each
@@ -289,7 +280,7 @@ A later import of the same bill keeps these readings.
 For a law of 1995-2021, capture its docket from the historical archive:
 
 ```sh
-python herramientas/capturar-archivo.py capturas/registros ley-30924
+python -m tools.capture_historical_docket capturas/registros ley-30924
 ```
 
 [`proyectos/leyes-1995-2021.csv`](../proyectos/leyes-1995-2021.csv) holds the
@@ -310,7 +301,7 @@ Complete the draft by eye. Each of its laws has the format of a file in
 - Give each vote its tally in `votos`, with the vote sheet and its page as
   `fuente`. `votos` is the result printed on the sheet. It leaves out the votes
   stated aloud afterwards. An approval without `votos` stays in the table of
-  `python -m leyes cobertura` as a vote to find.
+  `python -m laws coverage` as a vote to find.
 - If the printed result does not approve, read the minutes on the last page.
   When the votes stated aloud decided, put their total in `votos_finales` and in
   `detalle`.
@@ -321,17 +312,17 @@ Complete the draft by eye. Each of its laws has the format of a file in
 Then add the folder to the catalog and read the result:
 
 ```sh
-python herramientas/incorporar-expedientes.py capturas/registros
-python -m leyes expediente ley-30924
+python -m tools.add_bill_files capturas/registros
+python -m laws bill-file ley-30924
 ```
 
 The command replaces the record of a law that already has one. It writes nothing
-when a record breaks a rule of `python -m leyes check`. One of those rules
+when a record breaks a rule of `python -m laws check`. One of those rules
 requires each law to include the bill that Congress published as that law, as
 its main bill or as a joined one.
 
-`python herramientas/importar-vinculos.py` downloads the list of published bills
-again. The list is closed: the archive ends in 2021.
+The list of published bills, `proyectos/leyes-1995-2021.csv`, is closed: the
+archive it comes from ends in 2021.
 
 For a law of 1993-1995, search the Diario de los Debates by the words of the
 law. This address lists the sessions that contain them:
@@ -350,7 +341,7 @@ online has no working session between June 1993 and January 1994.
 When no source identifies the bill, omit `proyecto` and record `brecha.detalle`
 with the search result and `brecha.fuentes` with the official sources checked.
 Such a law can still have steps, and each one needs its own `fuente`.
-`python -m leyes expediente ley-<number>` prints the gap, its sources and the
+`python -m laws bill-file ley-<number>` prints the gap, its sources and the
 steps.
 
 ## Add the names of a vote on a code law
@@ -363,20 +354,20 @@ Its list goes in `votaciones/leyes/`, in a file named after the date and the
    `capturas/hojas/<document>.pdf`:
 
    ```sh
-   python herramientas/reconocer-hojas.py --pendientes
+   python -m tools.recognize_sheets --pending
    ```
 
 2. Read the sheets with OCR. This needs `poppler-utils` and `tesseract` with its
    Spanish data:
 
    ```sh
-   python herramientas/reconocer-hojas.py capturas/hojas capturas/lecturas
+   python -m tools.recognize_sheets capturas/hojas capturas/lecturas
    ```
 
 3. Write the lists that are certain:
 
    ```sh
-   python herramientas/leer-hojas.py capturas/borradores capturas/lecturas
+   python -m tools.read_sheets capturas/borradores capturas/lecturas
    ```
 
    A list is written only when every name belongs to a member of that period and
@@ -384,41 +375,41 @@ Its list goes in `votaciones/leyes/`, in a file named after the date and the
    `capturas/borradores`. Compare them with the image.
 
 4. Write what you read by eye in a text file, and save it with
-   `python herramientas/anotar-hojas.py FILE`. The command also refuses a list
-   that does not add up.
+   `python -m tools.annotate_sheets FILE`. The command also refuses a list that
+   does not add up.
 
 If the sum is wrong, the tally in the catalog can be the error. Read the printed
 result again before you doubt the list.
 
 Votes of 2001 to 2007 can have their names in the minutes or in the Diario
 instead. Extract the text with `pdftotext` to `TEXTS/<document>.txt` and run
-`python herramientas/leer-actas.py TEXTS --escribir`.
+`python -m tools.read_minutes TEXTS --write`.
 
 If the source prints no names, write the reason in `sin_lista`, in the step. The
 check fails when a tally since 2001 has neither a list nor a reason.
 
 [`catalogo/congresistas.json`](../catalogo/congresistas.json) holds the members
 of each period. For a new period, add its first day to `PERIODOS` in
-`leyes/congresistas.py`. Then
-`python herramientas/reunir-congresistas.py capturas/lecturas` proposes the list
-from the sheets already read. Compare it with the official one.
+`laws/legislators.py`. Then
+`python -m tools.gather_legislators capturas/lecturas` proposes the list from
+the sheets already read. Compare it with the official one.
 
 ## Update the national inventory
 
 ```sh
-python herramientas/importar-inventario.py
+python -m tools.import_inventory
 ```
 
 The command prints the laws that El Peruano added or changed. It stops without
 writing if the response omits a law already recorded. The server sometimes drops
 the connection. If it does, wait a few seconds and run it again, or download the
-response and pass it with `--captura FILE`.
+response and pass it with `--capture FILE`.
 
 ## Update the subject index of SPIJ
 
 ```sh
-python herramientas/capturar-indice-spij.py capturas/indice-spij
-python -m leyes indice --estado ausente
+python -m tools.capture_spij_index capturas/indice-spij
+python -m laws index --state ausente
 ```
 
 The tool reads the 94 subjects of the index and rewrites
@@ -435,8 +426,8 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
    SPIJ identifier:
 
    ```sh
-   python herramientas/capturar-spij.py H767998 capturas/H767998.txt
-   python herramientas/registrar-fuente.py captura capturas/H767998.txt --titulo "Ley Orgánica de Municipalidades"
+   python -m tools.capture_spij H767998 capturas/H767998.txt
+   python -m tools.register_source capture capturas/H767998.txt --title "Ley Orgánica de Municipalidades"
    ```
 
    When SPIJ does not carry the law, archive it as El Peruano published it, and
@@ -445,20 +436,20 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
 
    ```sh
    curl -s https://busquedas.elperuano.pe/api/visor_html/2039240-2 -o capturas/ley-31419.html
-   python herramientas/registrar-fuente.py publicacion capturas/ley-31419.html --titulo "Ley 31419" \
-     --url https://busquedas.elperuano.pe/dispositivo/NL/2039240-2 --fecha 2022-02-15
+   python -m tools.register_source publication capturas/ley-31419.html --title "Ley 31419" \
+     --url https://busquedas.elperuano.pe/dispositivo/NL/2039240-2 --date 2022-02-15
    ```
 
 2. Write its `ficha.json` with the tool below. The two numbers are the first
    line of the text in the capture and the line that follows its last one:
 
    ```sh
-   python herramientas/registrar-instrumento.py pe-ley-control-tabaco-ley-32159 H1388988 22 258 \
-     --titulo "Ley del Control del Consumo de Productos de Tabaco, Nicotina o Sucedáneos de Ambos"
+   python -m tools.register_law pe-ley-control-tabaco-ley-32159 H1388988 22 258 \
+     --title "Ley del Control del Consumo de Productos de Tabaco, Nicotina o Sucedáneos de Ambos"
    ```
 
    The tool counts the articles and takes the ordinary first day in force. Pass
-   `--desde` when the law or its regulation sets another day. If the law has a
+   `--start` when the law or its regulation sets another day. If the law has a
    row in `catalogo/inventario.csv`, name it in `inventario`. A law without that
    row must be in the subject index of SPIJ.
 
@@ -477,7 +468,7 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
    that its `ficha.json` does not answer:
 
    ```sh
-   python herramientas/revisar-plazos.py pe-ley-control-tabaco-ley-32159
+   python -m tools.review_dates pe-ley-control-tabaco-ley-32159
    ```
 
    Each line is a lead, not an error. Some rule a contract or another law, and
@@ -501,21 +492,20 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
    regulation to the table of [the plan](plan.md).
 
 3. If El Peruano has a compilation, extract the pages of the law from the PDF
-   with `herramientas/extraer-codigos.py`, into a file with the key of the law
-   as its name. Use `--sin-pie` when its pages have no footer. Then run
-   `python herramientas/registrar-fuente.py edicion`, which writes its data
-   beside it in [`ediciones/fundacionales/`](../ediciones/fundacionales), and
-   name it in `contraste`. Add to `cabeceras` a regular expression for each
-   thing the edition prints around the law, such as page headers and the
-   approving decree.
+   with `tools/extract_compilation.py`, into a file with the key of the law as
+   its name. Use `--no-footer` when its pages have no footer. Then run
+   `python -m tools.register_source edition`, which writes its data beside it in
+   [`ediciones/fundacionales/`](../ediciones/fundacionales), and name it in
+   `contraste`. Add to `cabeceras` a regular expression for each thing the
+   edition prints around the law, such as page headers and the approving decree.
 
    Without a compilation, a law that no act has amended is compared with its own
    publication, on the first day in force. Register the text of the publication
    and name it in `contraste`:
 
    ```sh
-   python herramientas/registrar-fuente.py publicacion capturas/ley-27304.txt --titulo "Ley 27304" \
-     --url https://leyes.congreso.gob.pe/Documentos/Leyes/27304.pdf --fecha 2000-07-12 \
+   python -m tools.register_source publication capturas/ley-27304.txt --title "Ley 27304" \
+     --url https://leyes.congreso.gob.pe/Documentos/Leyes/27304.pdf --date 2000-07-12 \
      --editor elperuano-en-congreso --metodo "Lectura óptica de la imagen del PDF"
    ```
 
@@ -537,7 +527,7 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
      edition, cuts each act that the law still needs and registers it:
 
      ```sh
-     python herramientas/reunir-publicaciones.py pe-ley-refineria-talara-ley-30130
+     python -m tools.gather_publications pe-ley-refineria-talara-ley-30130
      ```
 
      It refuses a cut that lacks the words the act gave to the law. It reads
@@ -585,7 +575,7 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
    Run it again after each correction or decision:
 
    ```sh
-   python herramientas/verificar-norma.py pe-ley-refineria-talara-ley-30130
+   python -m tools.verify_law pe-ley-refineria-talara-ley-30130
    ```
 
    If one is missing, the tool names it and writes nothing. The law has no
@@ -609,14 +599,14 @@ document, add a row to `catalogo/indice-descartes.csv` with its identifier,
    it to the list:
 
    ```sh
-   python herramientas/reunir-publicaciones.py --acto fe-de-erratas-decreto-legislativo-1132 2012-12-11
+   python -m tools.gather_publications --act fe-de-erratas-decreto-legislativo-1132 2012-12-11
    ```
 
    The archive keeps the corrected words, and the decision on the first printing
    cites the notice. A notice can also change a start date.
 
-4. Run `python -m leyes construir`, then `python -m leyes cobertura`. The count
-   of articles must match the official text.
+4. Run `python -m laws build`, then `python -m laws coverage`. The count of
+   articles must match the official text.
 5. Work through the review entries.
 6. Work through the comparison, as below.
    [How the archive works](architecture.md) says when a law takes the state
@@ -747,11 +737,11 @@ SPIJ replaces some annexed tables with a link to a PDF and lists the acts that
 changed them under it. `tablas.json` of the law rebuilds each table from the
 official printings, row by row.
 
-1. Extract the table of each printing. Use `herramientas/extraer-cuadros.py`
-   when the PDF draws the lines of the table, and
-   `herramientas/extraer-tablas.py` when it does not. Both write one row per
-   line, with the cells between bars. Compare the result with the page, because
-   a cell can be lost, then register it as a publication named `ACT-tablas`.
+1. Extract the table of each printing. Use `tools/extract_ruled_tables.py` when
+   the PDF draws the lines of the table, and `tools/extract_penalty_tables.py`
+   when it does not. Both write one row per line, with the cells between bars.
+   Compare the result with the page, because a cell can be lost, then register
+   it as a publication named `ACT-tablas`.
 2. In `tablas`, give each table its `unidad`, the `rotulo` the printing uses and
    the `encabezado` readers see. `enlace` and `fin` are the first and last lines
    of its block in the capture. `fuente` is the first printing of the table.
@@ -826,7 +816,7 @@ the row prints them.
 | `otra versión`             | The edition prints text from before or after the date     | Yes             |
 | `fondo`                    | The rule itself differs, and a source decides             | Yes             |
 
-[`leyes/formulas.py`](../leyes/formulas.py) decides the promulgation formula and
+[`laws/formulas.py`](../laws/formulas.py) decides the promulgation formula and
 its signatures, so they need no entry. It also decides the preamble, even when
 the columns of the gazette split it. A formula with other text in it still needs
 one. So does a piece of a table: a rule loose enough to accept mixed columns
@@ -841,5 +831,5 @@ what the rule decides. It also rejects the state `verificado` while a row is
 removes the decisions of a law that are no longer needed:
 
 ```sh
-python herramientas/podar-decisiones.py pe-ley-residuos-solidos-dleg-1278
+python -m tools.prune_decisions pe-ley-residuos-solidos-dleg-1278
 ```

@@ -8,8 +8,8 @@ This page lists only open work. [Notes on the laws](laws.md) holds what is
 settled, with its sources. These commands print the current figures:
 
 ```sh
-python -m leyes cobertura
-python -m leyes check
+python -m laws coverage
+python -m laws check
 ```
 
 ## State
@@ -22,7 +22,7 @@ a private edition, because the official one of 1902 is not open to read.
 ## Grow the archive
 
 The backlog is empty. The index of SPIJ still has laws that the archive lacks,
-which `python -m leyes indice --estado ausente` prints. Each one only creates or
+which `python -m laws index --state ausente` prints. Each one only creates or
 changes a single district, province or department, and stays out.
 
 The next laws come from El Peruano as they are published. Compare the index of

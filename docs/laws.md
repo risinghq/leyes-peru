@@ -2,9 +2,9 @@
 
 What the sources say about particular laws: dates that needed a decision, text
 that SPIJ omits or prints wrong, annexes left out, and gaps that no source found
-so far closes. The figures are from December 29, 2026.
-`python -m leyes cobertura` prints the current ones. The
-[delivery plan](plan.md) lists the work that is still open.
+so far closes. The figures are from December 29, 2026. `python -m laws coverage`
+prints the current ones. The [delivery plan](plan.md) lists the work that is
+still open.
 
 ## Constitution
 
@@ -20,8 +20,8 @@ Votes since 2014 have their names on the signed vote sheet in the file of the
 bill, even when the Diario prints none.
 
 The legal number of the Senate and of the Chamber of Deputies is in
-`leyes/votaciones.py`, and the steps of an amending law use it. The vote files
-of a reform do not name a chamber yet. The first reform that passes through both
+`laws/votes.py`, and the steps of an amending law use it. The vote files of a
+reform do not name a chamber yet. The first reform that passes through both
 needs that field.
 
 ## Civil, Penal and Criminal Procedure Codes, and Ley 27444
@@ -193,7 +193,7 @@ wait for a regulation, and eight have no effect on the dated text.
 
 ### Criminal Procedure Code: annotations checked
 
-Run `python -m leyes revision pe-codigo-procesal-penal-dl-957` to get the exact
+Run `python -m laws review pe-codigo-procesal-penal-dl-957` to get the exact
 SPIJ lines. For every change, record the act, provision locator, date rule and
 evidence. Check the affected text on both sides of the effective date.
 
@@ -228,7 +228,7 @@ the Ley 30171 wording in 2016, which agrees with that rule.
 Of the 306 laws that amend these four, 298 have a bill and a dated approval, and
 260 a tally. The 97 laws that amend only the seven codes below are counted
 there. [`catalogo/expedientes/`](../catalogo/expedientes) holds the facts, the
-sources and the doubts of each law. `python -m leyes expediente ley-<number>`
+sources and the doubts of each law. `python -m laws bill-file ley-<number>`
 prints one law. The coverage counts links per instrument, so a law that amends
 two instruments counts twice there.
 
@@ -294,8 +294,8 @@ the count, which leaves 156 laws. The archive holds the 156.
 The list does not contain every law in force. On December 29, 2026 it was
 compared with the subject index of SPIJ, which
 [`catalogo/indice-spij.csv`](../catalogo/indice-spij.csv) keeps. The index has
-2,181 laws, decree laws and legislative decrees. `python -m leyes indice` prints
-the state of each one, and `--estado ausente` prints those the archive lacks.
+2,181 laws, decree laws and legislative decrees. `python -m laws index` prints
+the state of each one, and `--state ausente` prints those the archive lacks.
 
 The absent entries all appear under territorial demarcation. The title of each
 one was read, and those without a title were opened. Each one concerns a single

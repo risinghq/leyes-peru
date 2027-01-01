@@ -7,8 +7,8 @@ Huaura y el 15 de junio de 2021 en Lima. El archivo fecha el texto desde su
 publicación y guarda aparte dónde se aplicaba:
 
 ```sh
-python -m leyes calendario
-python -m leyes ver 230 --norma pe-codigo-procesal-penal-dl-957 --fecha 2017-06-30 --distrito Callao
+python -m laws calendar
+python -m laws show 230 --law pe-codigo-procesal-penal-dl-957 --date 2017-06-30 --district Callao
 ```
 
 La primera orden lista los distritos con su fecha y su norma. La segunda muestra
@@ -72,7 +72,7 @@ consulta muestra su último texto mientras quede un distrito pendiente, y avisa
 hasta cuándo se aplica en el distrito que se indique:
 
 ```sh
-python -m leyes ver 200 --norma pe-codigo-ninos-adolescentes-ley-27337 --distrito Tumbes
+python -m laws show 200 --law pe-codigo-ninos-adolescentes-ley-27337 --district Tumbes
 ```
 
 [`ultractividad.json`](../catalogo/normas/pe-codigo-ninos-adolescentes-ley-27337/ultractividad.json),

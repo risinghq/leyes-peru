@@ -7,12 +7,12 @@ Dated text is never edited by hand.
 fuentes/ ──► reader ──► units with dated paragraphs ──► normas/, versiones/
                  ▲                    │
    catalogo/actos/                    ├──► revision/  (what needs a person)
-   catalogo/normas/<law>/             └──► Git history (python -m leyes historia)
+   catalogo/normas/<law>/             └──► Git history (python -m laws export-history)
 
 votaciones/ + catalogo/tramites.json + proyectos/ ──► reforms, votes and bills
 ```
 
-`python -m leyes check` rebuilds the derived files in memory and compares them
+`python -m laws check` rebuilds the derived files in memory and compares them
 with the committed ones. A derived file that does not follow from its source
 fails the check.
 
@@ -126,8 +126,8 @@ from the day after publication and queues the change for review.
 
 The reader applies an annotation only when it can tell which paragraphs change.
 Otherwise it adds an entry to `revision/<law>.tsv` with the unit, the state, the
-line, the reason and the text of the annotation. `python -m leyes revision`
-counts the entries by state, and `ver` prints them for the article you read:
+line, the reason and the text of the annotation. `python -m laws review` counts
+the entries by state, and `show` prints them for the article you read:
 
 | State             | Meaning                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
@@ -144,7 +144,7 @@ is not clear, the annotation stays `por revisar`.
 Two sources announce amendments without printing their text: the 2019 TUO of Law
 27444 and the TUO of the Código de Ejecución Penal. For each, `enmiendas.json`
 points to the published paragraphs and identifies the text they replace.
-[`leyes/enmiendas.py`](../leyes/enmiendas.py) checks the publication date
+[`laws/amendments.py`](../laws/amendments.py) checks the publication date
 against the annotation, then applies the text under the TUO's article numbers.
 The same file carries acts published after the capture (`sin_nota`), which take
 their date from `catalogo/actos/`. The fields are in
@@ -170,7 +170,7 @@ repair the grammar of what is left.
 
 ## Comparison with a reference edition
 
-[`leyes/contraste.py`](../leyes/contraste.py) compares each law with an official
+[`laws/comparison.py`](../laws/comparison.py) compares each law with an official
 consolidated edition, on the date of that edition. A law that no act has amended
 is compared with its own publication instead. An amended law without a
 compilation is compared with its publication and those of the acts that gave it
@@ -188,7 +188,7 @@ directions:
   paragraph compared. This finds text that the archive lost or ended too early.
   The other acts are left out, because they also amend other laws.
 
-[`leyes/impreso.py`](../leyes/impreso.py) reads the edition. It ignores spaces,
+[`laws/printing.py`](../laws/printing.py) reads the edition. It ignores spaces,
 accents and punctuation, because a PDF joins and splits words. It reports a
 passage of the edition only from eight words up. Shorter ones are nearly all
 headings and loose numbers, so a lost phrase of seven words or less would not
@@ -215,9 +215,9 @@ that SPIJ and the reference share does not show either.
 
 ## Results of each law
 
-[`leyes/resultados.py`](../leyes/resultados.py) reads and compares the laws in
-several processes, one law at a time. It keeps each result in `.cache/`, which
-Git ignores: the counts, the acts, the derived files and the first rule the law
+[`laws/results.py`](../laws/results.py) reads and compares the laws in several
+processes, one law at a time. It keeps each result in `.cache/`, which Git
+ignores: the counts, the acts, the derived files and the first rule the law
 breaks. `construir`, `check`, `cobertura` and `expediente` all use it.
 
 A result is valid while the hash of what the law reads stays the same. The hash
@@ -283,9 +283,9 @@ Twelve bills of 2006 contradict their register or are absent from it. `leidos`
 names the PDF of each one, where the number was read.
 
 [`proyectos/leyes-1995-2021.csv`](../proyectos/leyes-1995-2021.csv) holds the
-bill that Congress published as each law of 1995-2021. `leyes/vinculos.py` reads
-it, and the check fails when the record of a law leaves that bill out. The page
-of a docket can have another number than its bill, so the file keeps both.
+bill that Congress published as each law of 1995-2021. `laws/links.py` reads it,
+and the check fails when the record of a law leaves that bill out. The page of a
+docket can have another number than its bill, so the file keeps both.
 
 ## Bills and votes of the amending laws
 
@@ -315,15 +315,15 @@ first vote of Law 32434, `votos_finales` holds the result of the minutes that
 counts them, and that result must approve. The check rejects it anywhere else.
 
 [`votaciones/leyes/`](../votaciones/leyes/) holds the vote of each member, one
-CSV per vote sheet. [`leyes/hojas.py`](../leyes/hojas.py) finds the list of a
-step from its date and source. The check requires every name to belong to a
-member of that period in
+CSV per vote sheet. [`laws/vote_sheets.py`](../laws/vote_sheets.py) finds the
+list of a step from its date and source. The check requires every name to belong
+to a member of that period in
 [`catalogo/congresistas.json`](../catalogo/congresistas.json), and every list to
 add up to its tally. A tally since 2001 without a list gives the reason in
 `sin_lista`.
 
 ```sh
-python -m leyes proyectos "reforma constitucional" --periodo 2021 --estado "Al Archivo"
+python -m laws bills "reforma constitucional" --period 2021 --state "Al Archivo"
 ```
 
 The registers of 1980, 1985 and 1990 are indexes of the files that the Archive
@@ -345,10 +345,10 @@ the list leaves out has no row, and must be in the index below.
 [`catalogo/indice-spij.csv`](../catalogo/indice-spij.csv) is a second, wider
 list: every norm of the public subject index of SPIJ, one row each, with its
 number, its title and its subjects. Its identifier is the one of the SPIJ
-captures. `leyes/indice.py` compares its laws, decree laws and legislative
-decrees with the archive. A law has a text when an archived norm, or its row in
-the inventory, names it, so a consolidated text covers the law it orders. Laws
-and decree laws share one numbering. Legislative decrees have their own.
+captures. `laws/index.py` compares its laws, decree laws and legislative decrees
+with the archive. A law has a text when an archived norm, or its row in the
+inventory, names it, so a consolidated text covers the law it orders. Laws and
+decree laws share one numbering. Legislative decrees have their own.
 
 [`catalogo/indice-descartes.csv`](../catalogo/indice-descartes.csv) names the
 entries that were read and are not archived, each with its reason. An entry is
@@ -357,7 +357,7 @@ of the laws without a text are `ausente`: they are the backlog.
 
 ## Git history
 
-`python -m leyes historia DIRECTORY` writes the Constitution as a new Git
+`python -m laws export-history DIRECTORY` writes the Constitution as a new Git
 repository, one file per unit. It refuses a directory with files in it and any
 path inside this repository. It never touches a branch here.
 
@@ -385,7 +385,7 @@ the same archive have the same hashes.
 ## Printed editions and compilations
 
 The files in [`ediciones/`](../ediciones/) are transcriptions of the editions
-that Congress published. `--edicion` reads one of them and `--fecha` reads the
+that Congress published. `--edition` reads one of them and `--date` reads the
 dated text. The May 2026 edition also prints earlier wordings in its notes, so a
 comparison between editions shows changes in the notes too.
 
@@ -394,5 +394,5 @@ of El Peruano, with their cut-off date. On pages with several columns the
 extraction can change the reading order.
 
 ```sh
-python -m leyes norma pe-codigo-civil-dl-295 --buscar propiedad
+python -m laws compilation pe-codigo-civil-dl-295 --search propiedad
 ```

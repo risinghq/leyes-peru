@@ -8,11 +8,11 @@ depends = ['corpus', 'test', 'lint']
 
 [tasks.corpus]
 description = 'Validate every source, interval, vote count and derived file'
-run = 'python -m leyes check'
+run = 'python -m laws check'
 
 [tasks.test]
 description = 'Run the tests'
-run = 'python -m tests.en_paralelo'
+run = 'python -m tests.parallel'
 
 [tasks.lint]
 description = 'Check the format of the documentation'
