@@ -9,14 +9,26 @@
     {
       "date": "2019-02-01",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 03477/2018-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/6CA0641276707BA50525831A00746410"
+      "detail": "La ficha de seguimiento del Proyecto 03477/2018-CR imprime «Aprobado 1ra. votación». · 68 votos a favor, 7 en contra y 7 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905258395000767E2/$FILE/PLO-2018-20C.pdf#page=88",
+      "tally": {
+        "in_favor": 68,
+        "against": 7,
+        "abstain": 7
+      },
+      "without_list": "El Diario de los Debates no imprime los nombres y el servidor del Congreso no entrega la hoja de la votación."
     },
     {
       "date": "2019-02-01",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 03477/2018-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/6CA0641276707BA50525831A00746410"
+      "detail": "La ficha de seguimiento del Proyecto 03477/2018-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 52 votos a favor, 14 en contra y 4 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905258395000767E2/$FILE/PLO-2018-20C.pdf#page=88",
+      "tally": {
+        "in_favor": 52,
+        "against": 14,
+        "abstain": 4
+      },
+      "without_list": "El Diario de los Debates no imprime los nombres y el servidor del Congreso no entrega la hoja de la votación."
     },
     {
       "date": "2019-02-25",

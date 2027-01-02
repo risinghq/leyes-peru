@@ -8,14 +8,24 @@
     {
       "date": "2017-08-24",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01548/2016-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/1EC1B95AA4E2C32505258141005A4838"
+      "detail": "La ficha de seguimiento del Proyecto 01548/2016-CR imprime «Aprobado 1ra. votación». · 91 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905258187005DAE62/$FILE/PLO-2017-6.pdf#page=87",
+      "tally": {
+        "in_favor": 91,
+        "against": 0,
+        "abstain": 2
+      }
     },
     {
       "date": "2017-08-24",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01548/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/1EC1B95AA4E2C32505258141005A4838"
+      "detail": "La ficha de seguimiento del Proyecto 01548/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 88 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905258187005DAE62/$FILE/PLO-2017-6.pdf#page=90",
+      "tally": {
+        "in_favor": 88,
+        "against": 0,
+        "abstain": 2
+      }
     },
     {
       "date": "2017-09-06",

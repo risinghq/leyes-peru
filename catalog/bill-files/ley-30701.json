@@ -6,14 +6,25 @@
     {
       "date": "2017-09-20",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00893/2016-PE imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/80F97FD55F163BC6052580AC0077FBCD"
+      "detail": "La ficha de seguimiento del Proyecto 00893/2016-PE imprime «Aprobado 1ra. votación». · 86 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052581A200660F52/$FILE/PLO-2017-12.pdf#page=53",
+      "tally": {
+        "in_favor": 86,
+        "against": 0,
+        "abstain": 1
+      },
+      "without_list": "El Diario de los Debates no imprime los nombres y el servidor del Congreso no entrega la hoja de la votación."
     },
     {
       "date": "2017-12-07",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 00893/2016-PE imprime «Aprobado - en Segunda Votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/80F97FD55F163BC6052580AC0077FBCD"
+      "detail": "La ficha de seguimiento del Proyecto 00893/2016-PE imprime «Aprobado - en Segunda Votación». · 77 votos a favor, 1 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052581F00010BEFF/$FILE/PLO-2017-21.pdf#page=157",
+      "tally": {
+        "in_favor": 77,
+        "against": 1,
+        "abstain": 0
+      }
     },
     {
       "date": "2017-12-21",

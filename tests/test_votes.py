@@ -253,27 +253,45 @@ class MinutesTest(WithCopy):
             if any(vote == direction for _, vote in votes)
         )
 
-    def test_the_minutes_give_the_list_only_if_they_name_the_bill_and_every_voter(self):
-        law, step = next(
+    def setUp(self):
+        super().setUp()
+        law, self.step = next(
             (law, step) for law, step in vote_sheets.steps_with_count() if vote_sheets.key_of(step) == "2002-05-23-7930ffba"
         )
-        bill = bill_files.catalog()[law]["bill"].partition("/")[0].lstrip("0")
-        file = self.copy / vote_sheets.path_of(step).relative_to(ROOT)
+        self.bill = bill_files.catalog()[law]["bill"].partition("/")[0].lstrip("0")
         # Two legislators share the surname Rengifo, so the minutes print their first names.
-        votes = [(name.partition(",")[0] if "Rengifo" not in name else name, vote) for name, vote in vote_sheets.name_list(step)]
-        expected = file.read_text(encoding="utf-8")
+        self.votes = [
+            (name.partition(",")[0] if "Rengifo" not in name else name, vote) for name, vote in vote_sheets.name_list(self.step)
+        ]
+        self.list = self.copy / vote_sheets.path_of(self.step).relative_to(ROOT)
+        self.expected = self.list.read_text(encoding="utf-8")
+        self.list.unlink()
+
+    def list_from(self, minutes):
         texts = self.folder / "texts"
-        texts.mkdir()
-        file.unlink()
+        texts.mkdir(exist_ok=True)
+        (texts / f"{vote_sheets.document(self.step['source'])}.txt").write_text(minutes, encoding="utf-8")
+        reading = run_module("tools.read_minutes", texts, "--write", root=self.copy)
+        self.assertEqual(reading.returncode, 0, reading.stderr)
+        return self.list.read_text(encoding="utf-8") if self.list.exists() else None
 
-        written = []
-        for minutes in (self.minutes(bill, votes[1:]), self.minutes("99999", votes), self.minutes(bill, votes)):
-            (texts / f"{vote_sheets.document(step['source'])}.txt").write_text(minutes, encoding="utf-8")
-            reading = run_module("tools.read_minutes", texts, "--write", root=self.copy)
-            self.assertEqual(reading.returncode, 0, reading.stderr)
-            written.append(file.read_text(encoding="utf-8") if file.exists() else None)
+    def test_the_minutes_give_the_list_only_if_they_name_the_bill_and_every_voter(self):
+        self.assertIsNone(self.list_from(self.minutes(self.bill, self.votes[1:])))
+        self.assertIsNone(self.list_from(self.minutes("99999", self.votes)))
+        self.assertEqual(self.list_from(self.minutes(self.bill, self.votes)), self.expected)
 
-        self.assertEqual(written, [None, None, expected])
+    def test_the_list_survives_a_text_without_full_stops_or_without_some_spaces(self):
+        minutes = self.minutes(self.bill, self.votes)
+        without_stops = minutes.replace(".\nSeñores", "\nSeñores")
+        without_spaces = minutes.replace(", ", ",")
+        for heading in self.HEADINGS.values():
+            without_spaces = without_spaces.replace(heading, heading.replace(" ", ""))
+
+        for text in (without_stops, without_spaces):
+            with self.subTest(text[:200]):
+                self.assertNotEqual(text, minutes)
+                self.assertEqual(self.list_from(text), self.expected)
+                self.list.unlink()
 
 
 if __name__ == "__main__":

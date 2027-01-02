@@ -9,8 +9,13 @@ from laws.votes import DIRECTIONS, identity
 from tools import vote_lists
 from tools.name_recognition import recognize
 
-LIST_HEADING = re.compile(r"congresistas?\s+que\s+(?:(?:han\s+)?(vot\w+)\s+(a\s+favor|en\s+contra)|se\s+(?:han\s+)?abst\w+)\s*:", re.IGNORECASE)
-END_OF_LIST = re.compile(r"[.”\"]")
+# The text of some Diarios loses the spaces between words.
+LIST_HEADING = re.compile(
+    r"congresistas?\s*que\s*(?:(?:han\s*)?(vot\w+?)\s*(a\s*favor|en\s*contra)|se\s*(?:han\s*)?abst\w+)\s*:", re.IGNORECASE
+)
+JOINED_WORDS = re.compile(r"(?<=[a-záéíóúñ,])(?=[A-ZÁÉÍÓÚÑ])")
+# Some lists have no full stop, and only the heading of the next one ends them.
+END_OF_LIST = re.compile(r"[.”\"]|Señor")
 # The Comisión Permanente lists its full members first and then their substitutes.
 KIND_OF_MEMBER = re.compile(r",?\s*\(miembros?\s[^)]*\)\s*;?(?:\s+y\b)?")
 RENGIFO = re.compile(r"(?:(Marciano|Wilmer) Rengifo Ruiz|Rengifo Ruiz \((Marciano|Wilmer)\))")
@@ -23,7 +28,7 @@ LETTERS_OF_THE_TITLE = 160
 def tidy(text):
     text = PAGE_HEADER.sub(" ", text)
     text = re.sub(r"\xad\s*|(?<=[a-zé])-\s*\n\s*(?=[a-z])", "", text)
-    return re.sub(r"\s+", " ", text)
+    return re.sub(r"\s+", " ", JOINED_WORDS.sub(" ", text))
 
 
 def direction_of(heading):

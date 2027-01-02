@@ -6,8 +6,13 @@
     {
       "date": "2017-12-07",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00986/2016-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/2144ED9BF75FF518052580D40060183E"
+      "detail": "La ficha de seguimiento del Proyecto 00986/2016-CR imprime «Aprobado 1ra. votación». · 74 votos a favor, 5 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052581F00010BEFF/$FILE/PLO-2017-21.pdf#page=47",
+      "tally": {
+        "in_favor": 74,
+        "against": 5,
+        "abstain": 1
+      }
     },
     {
       "date": "2018-01-09",

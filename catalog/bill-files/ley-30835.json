@@ -6,14 +6,25 @@
     {
       "date": "2018-05-17",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01102/2016-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/5A80189582763155052580E60062BDB1"
+      "detail": "La ficha de seguimiento del Proyecto 01102/2016-CR imprime «Aprobado 1ra. votación». · 72 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE90525829100641F8D/$FILE/SLO-2017-12.pdf#page=132",
+      "tally": {
+        "in_favor": 72,
+        "against": 0,
+        "abstain": 0
+      },
+      "without_list": "El Diario de los Debates no imprime los nombres y el servidor del Congreso no entrega la hoja de la votación."
     },
     {
       "date": "2018-06-26",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 01102/2016-CR imprime «Aprobado - en Segunda Votación, por la Comisió0n Permanente».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/5A80189582763155052580E60062BDB1"
+      "detail": "La ficha de seguimiento del Proyecto 01102/2016-CR imprime «Aprobado - en Segunda Votación, por la Comisió0n Permanente». · 25 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052582B9006CDF01/$FILE/PER-2017-9.pdf#page=57",
+      "tally": {
+        "in_favor": 25,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2018-08-02",

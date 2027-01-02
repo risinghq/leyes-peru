@@ -29,14 +29,26 @@
     {
       "date": "2018-12-05",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 02248/2017-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/9016B5052610DFB1052581F4006E0AEA"
+      "detail": "La ficha de seguimiento del Proyecto 02248/2017-CR imprime «Aprobado 1ra. votación». · 91 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE90525835B0054F69A/$FILE/PLO-2018-17.pdf#page=102",
+      "tally": {
+        "in_favor": 91,
+        "against": 0,
+        "abstain": 2
+      },
+      "without_list": "El Diario de los Debates no imprime los nombres y el servidor del Congreso no entrega la hoja de la votación."
     },
     {
       "date": "2018-12-05",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 02248/2017-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/9016B5052610DFB1052581F4006E0AEA"
+      "detail": "La ficha de seguimiento del Proyecto 02248/2017-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 93 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE90525835B0054F69A/$FILE/PLO-2018-17.pdf#page=103",
+      "tally": {
+        "in_favor": 93,
+        "against": 0,
+        "abstain": 1
+      },
+      "without_list": "El Diario de los Debates no imprime los nombres y el servidor del Congreso no entrega la hoja de la votación."
     },
     {
       "date": "2018-12-19",

@@ -6,14 +6,24 @@
     {
       "date": "2018-03-15",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 02223/2017-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/3CF5202254EA0405052581EF00659FCA"
+      "detail": "La ficha de seguimiento del Proyecto 02223/2017-CR imprime «Aprobado 1ra. votación». · 73 votos a favor, 16 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE90525825200595BF5/$FILE/SLO-2017-2.pdf#page=107",
+      "tally": {
+        "in_favor": 73,
+        "against": 16,
+        "abstain": 1
+      }
     },
     {
       "date": "2018-03-15",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 02223/2017-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/3CF5202254EA0405052581EF00659FCA"
+      "detail": "La ficha de seguimiento del Proyecto 02223/2017-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 73 votos a favor, 17 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE90525825200595BF5/$FILE/SLO-2017-2.pdf#page=109",
+      "tally": {
+        "in_favor": 73,
+        "against": 17,
+        "abstain": 1
+      }
     },
     {
       "date": "2018-04-21",

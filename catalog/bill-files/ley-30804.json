@@ -9,14 +9,26 @@
     {
       "date": "2018-05-24",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01098/2016-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/3C61BD7493494722052580E5007B2FEF"
+      "detail": "La ficha de seguimiento del Proyecto 01098/2016-CR imprime «Aprobado 1ra. votación». · 78 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE90525829800598222/$FILE/SLO-2017-14.pdf#page=84",
+      "tally": {
+        "in_favor": 78,
+        "against": 0,
+        "abstain": 1
+      },
+      "without_list": "El Diario de los Debates no imprime los nombres y el servidor del Congreso no entrega la hoja de la votación."
     },
     {
       "date": "2018-05-24",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01098/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/3C61BD7493494722052580E5007B2FEF"
+      "detail": "La ficha de seguimiento del Proyecto 01098/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 74 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE90525829800598222/$FILE/SLO-2017-14.pdf#page=85",
+      "tally": {
+        "in_favor": 74,
+        "against": 0,
+        "abstain": 0
+      },
+      "without_list": "El Diario de los Debates no imprime los nombres y el servidor del Congreso no entrega la hoja de la votación."
     },
     {
       "date": "2018-07-03",

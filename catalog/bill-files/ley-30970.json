@@ -8,8 +8,14 @@
     {
       "date": "2019-06-14",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 04367/2018-PE imprime «Aprobado - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/F4F0FE06289233D305258402007EC049"
+      "detail": "La ficha de seguimiento del Proyecto 04367/2018-PE imprime «Aprobado - por Acuerdo del Pleno». · 47 votos a favor, 17 en contra y 3 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052584200055B7B3/$FILE/SLO-2018-12.pdf#page=208",
+      "tally": {
+        "in_favor": 47,
+        "against": 17,
+        "abstain": 3
+      },
+      "without_list": "El Diario de los Debates no imprime los nombres y el servidor del Congreso no entrega la hoja de la votación."
     },
     {
       "date": "2019-06-20",

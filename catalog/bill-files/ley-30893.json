@@ -14,14 +14,26 @@
     {
       "date": "2018-12-17",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00480/2016-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/8371B2F1FC9FAF360525805800526360"
+      "detail": "La ficha de seguimiento del Proyecto 00480/2016-CR imprime «Aprobado 1ra. votación». · 72 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE90525837B0078B268/$FILE/PLO-2018-19.pdf#page=244",
+      "tally": {
+        "in_favor": 72,
+        "against": 0,
+        "abstain": 2
+      },
+      "without_list": "El Diario de los Debates no imprime los nombres y el servidor del Congreso no entrega la hoja de la votación."
     },
     {
       "date": "2018-12-17",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00480/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/8371B2F1FC9FAF360525805800526360"
+      "detail": "La ficha de seguimiento del Proyecto 00480/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 71 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE90525837B0078B268/$FILE/PLO-2018-19.pdf#page=245",
+      "tally": {
+        "in_favor": 71,
+        "against": 0,
+        "abstain": 2
+      },
+      "without_list": "El Diario de los Debates no imprime los nombres y el servidor del Congreso no entrega la hoja de la votación."
     },
     {
       "date": "2018-12-28",

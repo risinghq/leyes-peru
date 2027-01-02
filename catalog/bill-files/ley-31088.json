@@ -6,8 +6,13 @@
     {
       "date": "2019-07-24",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00659/2016-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/96795194ED67CC5D0525807400522A8D"
+      "detail": "La ficha de seguimiento del Proyecto 00659/2016-CR imprime «Aprobado 1ra. votación». · 18 votos a favor, 1 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052584410082B6CC/$FILE/PER-2018-12.pdf#page=61",
+      "tally": {
+        "in_favor": 18,
+        "against": 1,
+        "abstain": 0
+      }
     },
     {
       "date": "2019-07-25",

@@ -115,6 +115,9 @@ Complete the draft by eye. Each of its laws has the format of a file in
 - A bill number that ends in `??` has no proposer in the register or in the
   follow-up sheet. Read it on the first page of the bill, not in the minutes or
   the debate, which sometimes cite it wrongly.
+- A docket can join bills of an earlier Congress. The draft gives each one the
+  period whose register has its number and its date. Check the year of a bill
+  that is older than the law's own period.
 - Give each vote its tally in `tally`, with the vote sheet and its page as
   `source`. `tally` is the result printed on the sheet. It leaves out the votes
   stated aloud afterwards. An approval without `tally` or `without_tally` stays
@@ -203,7 +206,9 @@ If the sum is wrong, the tally in the catalog can be the error. Read the printed
 result again before you doubt the list.
 
 Votes since 2001 can have their names in the minutes or in the Diario instead.
-Extract the text with `pdftotext` to `TEXTS/<document>.txt` and run
+The index of the Diario omits the sessions since August 2017, but the dockets
+link many of them. The docket of any other bill debated that day serves. Extract
+the text with `pdftotext` to `TEXTS/<document>.txt` and run
 `python -m tools.read_minutes TEXTS --write`. For a roll call that the columns
 of the Diario break, extract again with `pdftotext -raw`. The file of a list is
 named after the date and the page, so when one page has two votes, cite for each

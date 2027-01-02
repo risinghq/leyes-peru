@@ -66,25 +66,24 @@ The six indexes:
 
 ## Votes without a count
 
-- **Before 2007.** The Diario prints no count for the approvals whose `detail`
-  says so. They stay without `tally`.
-- **Organic laws.** For seven laws of 1995 to 1998 the record of the session
-  prints no count, and `detail` says so: 26535, 26567, 26624, 26636, 26640,
-  26819 and 26966.
-- **Sheets of 2021 to 2026 that did not add up.** For 104 approvals the count of
-  the sheet reader differs from the printed total, the sheet is marked by hand,
-  or it could not be tied to the vote. They have no `tally` until someone reads
-  the sheet by eye.
-- **Votes of 1995 to 2021.** The files added from the follow-up sheets have the
-  date of each approval and not its count. Several dockets of 2001 to 2008 keep
-  a PDF named "Asistencia y votación" with it.
+An approval without a count says why in `without_tally`. The usual reasons are
+that the Diario prints no figures, or that the Junta de Portavoces waived the
+second vote and the Pleno never voted on it.
+
+- **Sheets on a server that is down.** 46 approvals of 23 laws, from November
+  2017 to July 2021, have neither a count nor a reason. Their sheets are on
+  `leyes.congreso.gob.pe`, which answered 503 on January 2, 2027. No Diario of
+  those days was found. `python -m laws coverage` counts them as votes to find.
 - **Votes on Ley 27693 and Ley 31143.** Congress publishes only the attendance
-  of the first vote on Ley 27693, of March 6, 2002. The address of the two votes
-  on Ley 31143, of December 30, 2020, gives no sheet. The archive has no tally
-  for these three.
+  of the first vote on Ley 27693, of March 6, 2002. The docket of Ley 31143
+  gives no sheet for its two votes, of December 30, 2020.
 
 ## Votes without names, or read by eye
 
+- **Counts taken from the Diario of 2017 to 2019.** 41 votes, from September
+  2017 to September 2019, have the count that the Diario prints and no names.
+  The names are on the sheets of `leyes.congreso.gob.pe`, the server that is
+  down.
 - **Ley 31932.** The first vote, 86 to 0, has no list of names: the file of
   Congress repeats the sheet of the second one.
 - **Only a total.** The record of the Permanent Committee on Ley 28710, of

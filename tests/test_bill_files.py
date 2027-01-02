@@ -1,8 +1,9 @@
 import json
 import unittest
 
-from laws import bill_files
+from laws import bill_files, bills
 from tests.support import WithCopy, ask, run_module
+from tools import capture_historical_docket
 
 PUBLISHED = "Publicada en el Diario Oficial El Peruano"
 LAW_25291 = "https://www2.congreso.gob.pe/ley/25291"
@@ -159,6 +160,14 @@ class AddTest(WithBillFiles):
                 result = self.add(BILL_FILE_OF_29282 | {"steps": steps}, "ley-29282")
                 self.assertIn(reason, result.stderr)
 
+    def test_it_rejects_an_approval_later_than_the_law(self):
+        step = {"date": "2008-11-28", "state": "APROBADO EN PRIMERA VOTACIÓN", "detail": "Otro proyecto."}
+
+        result = self.add(BILL_FILE_OF_29282 | {"steps": [step, PUBLICATION_OF_29282]}, "ley-29282")
+
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("approval after the publication of ley-29282: 2008-11-28", result.stderr)
+
     def test_the_oral_votes_explain_an_approval_that_the_board_does_not_give(self):
         detail = "35 votos a favor y 35 en contra; con los votos orales, 43 a favor y 37 en contra"
         step = {"date": "2008-11-06", "state": "APROBADO EN PRIMERA VOTACIÓN", "detail": detail}
@@ -189,6 +198,15 @@ class ReportTest(WithCopy):
 
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertRegex(result.stdout, r"pe-codigo-civil-dl-295\t1990-1992\t4\t2\t2/2 [^\t]+\t1/2 ")
+
+
+class DocketTest(unittest.TestCase):
+    def test_a_bill_of_an_earlier_congress_keeps_its_own_number(self):
+        """Both registers have a bill 4255, and a docket of 2011 joins the one filed in 2010."""
+        filed_earlier = bills.by_number("2006")[4255]["filed"]
+
+        self.assertEqual(capture_historical_docket.identifier(4255, "2011", filed_earlier), "04255/2010-PE")
+        self.assertEqual(capture_historical_docket.identifier(4255, "2011", "2015-03-03"), "04255/2014-CR")
 
 
 class ApprovalTest(unittest.TestCase):

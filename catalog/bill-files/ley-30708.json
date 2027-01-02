@@ -12,8 +12,13 @@
     {
       "date": "2017-12-07",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 01659/2016-PE imprime «Aprobado - en Segunda Votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/C82CA0388211B7670525815C000286E4"
+      "detail": "La ficha de seguimiento del Proyecto 01659/2016-PE imprime «Aprobado - en Segunda Votación». · 74 votos a favor, 0 en contra y 5 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052581F00010BEFF/$FILE/PLO-2017-21.pdf#page=144",
+      "tally": {
+        "in_favor": 74,
+        "against": 0,
+        "abstain": 5
+      }
     },
     {
       "date": "2017-12-24",

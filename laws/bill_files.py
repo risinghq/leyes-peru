@@ -170,6 +170,8 @@ def verify_steps(law, record, publication):
         date.fromisoformat(step["date"])
         if "source" in step:
             verify_source(step["source"])
+        if is_approval(step) and step["date"] > publication:
+            raise ValueError(f"approval after the publication of {law}: {step['date']}, {step['state']}")
         if "without_tally" in step:
             verify_missing_count(law, step)
         if "tally" in step:

@@ -6,14 +6,26 @@
     {
       "date": "2019-09-12",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01916/2017-PE imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/9BA5DB8F322CF7E2052581A6006D8994"
+      "detail": "La ficha de seguimiento del Proyecto 01916/2017-PE imprime «Aprobado 1ra. votación». · 85 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905258474000ED4E1/$FILE/PLO-2019-10.pdf#page=28",
+      "tally": {
+        "in_favor": 85,
+        "against": 0,
+        "abstain": 0
+      },
+      "without_list": "El Diario de los Debates no imprime los nombres y el servidor del Congreso no entrega la hoja de la votación."
     },
     {
       "date": "2019-09-12",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01916/2017-PE imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/9BA5DB8F322CF7E2052581A6006D8994"
+      "detail": "La ficha de seguimiento del Proyecto 01916/2017-PE imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 83 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905258474000ED4E1/$FILE/PLO-2019-10.pdf#page=29",
+      "tally": {
+        "in_favor": 83,
+        "against": 0,
+        "abstain": 0
+      },
+      "without_list": "El Diario de los Debates no imprime los nombres y el servidor del Congreso no entrega la hoja de la votación."
     },
     {
       "date": "2019-10-10",

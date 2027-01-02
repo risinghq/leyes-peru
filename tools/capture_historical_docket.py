@@ -72,8 +72,20 @@ def follow(number, key):
     return {"url": url, **sheet}
 
 
+def period_that_filed(number, key, filed):
+    """The period of a bill of the docket: a law can join bills of an earlier Congress, which keep their number."""
+
+    def files_it(period):
+        row = bills.by_number(period).get(number)
+        return row is not None and row["filed"] == filed
+
+    # Many dockets give another date for their own bills, so only an exact match moves a bill to another period.
+    return next(filter(files_it, [key, *bills.periods_with_register()]), key)
+
+
 def identifier(number, key, filed):
     """The official number, or one with "??" that `tools.add_bill_files` rejects until someone reads it."""
+    key = period_that_filed(number, key, filed)
     as_read = {bills.number(bill): bill for bill in bills.period(key).get("read_bills", {})}
     row = bills.by_number(key).get(number)
     if number in as_read:
@@ -88,12 +100,13 @@ def identifier(number, key, filed):
     return f"{number:05d}/{year}-{sheet.get('suffix') or '??'}"
 
 
-def with_grouped(numbers, documents, key):
+def with_grouped(numbers, documents, url):
     """The bills of the docket and those that its sheet groups.
 
     A docket sometimes leaves out bills of the law, even the one that names it.
     """
-    sheet = follow(main_bill(numbers, documents), key) or {"grouped": ()}
+    key = period_of(url)
+    sheet = follow(main_bill(numbers, documents, url), key) or {"grouped": ()}
     return numbers | {number: identifier(number, key, None) for number in sheet["grouped"] if number not in numbers}
 
 
@@ -112,11 +125,17 @@ def approvals(bill, number, key):
     ]
 
 
-def main_bill(numbers, documents):
-    """The bill that names the vote sheets or, if none does, the first of the docket."""
+def is_of_another_period(bill, key):
+    return bool(bills.IDENTIFIER.fullmatch(bill)) and bills.period_of(bill) != key
+
+
+def main_bill(numbers, documents, url):
+    """The bill that names the vote sheets or, if none does, the one that names the docket or the first of it."""
+    own = [number for number, bill in numbers.items() if not is_of_another_period(bill, period_of(url))]
     files = " ".join(document["url"].rsplit("/", 1)[-1] for document in documents if digital_docket.is_vote(document))
-    named = (number for number in numbers if re.search(rf"(?<!\d){number:05d}[-_]?\d{{6}}", files))
-    return next(named, next(iter(numbers), None))
+    in_sheets = [number for number in own if re.search(rf"(?<!\d){number:05d}[-_]?\d{{6}}", files)]
+    in_address = [number for number in own if url.endswith(f"/{number:05d}")]
+    return next(iter([*in_sheets, *in_address, *own, *numbers]))
 
 
 def check_law(law, publications):
@@ -137,8 +156,8 @@ def draft(law, url, found, documents):
     check_law(law, publications)
 
     numbers = {number: identifier(number, key, data and data["date"]) for number, data in found.items()}
-    numbers = with_grouped(numbers, documents, key)
-    head = main_bill(numbers, documents)
+    numbers = with_grouped(numbers, documents, url)
+    head = main_bill(numbers, documents, url)
     publication = {
         "date": bill_files.amending_laws()[law],
         "state": bill_files.PUBLISHED,

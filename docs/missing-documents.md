@@ -64,7 +64,8 @@ Ask the Archive of Congress. Nothing here changes the text of a law.
 | Names of the votes on Leyes 26470 and 26472, of 1994 and 1995                                              | Who voted for two [reforms of the Constitution](laws/constitution.md)                           |
 | Diario de los Debates, morning session of April 18, 1995                                                   | The bill number of Ley 26447                                                                    |
 | Diario de los Debates, June 1993 to January 1994                                                           | The bills and votes of Leyes 26205, 26207, 26212, 26222, 26223, 26245, 26248, 26270 and 26286   |
-| Diario de los Debates, August 2017 to July 2021                                                            | The votes whose sheet is missing or unreadable in those years. The Diario online has no session |
+| Vote sheets on `leyes.congreso.gob.pe`, November 2017 to July 2021                                         | [46 counts and 41 lists of names](laws/bills-and-votes.md#votes-without-a-count)                |
+| Diario de los Debates, 2017 to 2021: the sessions that no docket links                                     | The same counts, if the server does not return. The index of the Diario omits those years       |
 | Files of the 35 laws [before 1993 without a known bill](laws/bills-and-votes.md#laws-without-a-known-bill) | The [bill of each one](laws/bills-and-votes.md#laws-without-a-known-bill)                       |
 | Vote sheets of Ley 27693 (March 6, 2002), Ley 31143 (December 30, 2020) and the first vote on Ley 31932    | Counts or names that [the site lacks or repeats](laws/bills-and-votes.md#votes-without-a-count) |
 

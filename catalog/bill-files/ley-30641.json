@@ -1,26 +1,32 @@
 {
-  "bill": "05296/2020-CR",
+  "bill": "00543/2016-CR",
   "joined_bills": [
     "00212/2016-CR",
     "00271/2016-CR",
-    "00543/2016-CR",
     "01216/2016-CR",
     "01486/2016-CR",
-    "04682/2019-CR"
+    "04682/2014-CR",
+    "05296/2015-CR"
   ],
   "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00543",
   "steps": [
     {
-      "date": "2020-10-16",
+      "date": "2017-07-19",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 05296/2020-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/781CEA53C3362C910525856E0074F25D"
+      "detail": "La ficha de seguimiento del Proyecto 00543/2016-CR imprime «Aprobado 1ra. votación - por Acuerdo de la Comisión Permanente». · 21 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905258163000BD65B/$FILE/PER-2016-14.pdf#page=57",
+      "tally": {
+        "in_favor": 21,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
-      "date": "2020-10-16",
+      "date": "2017-07-19",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 05296/2020-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno virtual».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/781CEA53C3362C910525856E0074F25D"
+      "detail": "La ficha de seguimiento del Proyecto 00543/2016-CR imprime «Dispensado 2da Votación - por Acuerdo de la Junta de Portavoces».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/940E330D852F114905258064005C72B5",
+      "without_tally": "La Junta de Portavoces exoneró el proyecto de la segunda votación. La Comisión Permanente no votó la exoneración."
     },
     {
       "date": "2017-08-17",

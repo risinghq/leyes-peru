@@ -8,8 +8,14 @@
     {
       "date": "2018-05-24",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01843/2017-PE imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/EAACE663C1779EF205258192006C8683"
+      "detail": "La ficha de seguimiento del Proyecto 01843/2017-PE imprime «Aprobado 1ra. votación». · 73 votos a favor, 4 en contra y 8 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE90525829800598222/$FILE/SLO-2017-14.pdf#page=68",
+      "tally": {
+        "in_favor": 73,
+        "against": 4,
+        "abstain": 8
+      },
+      "without_list": "El Diario de los Debates no imprime los nombres y el servidor del Congreso no entrega la hoja de la votación."
     },
     {
       "date": "2018-12-17",

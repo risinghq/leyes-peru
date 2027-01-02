@@ -9,20 +9,38 @@
     {
       "date": "2018-11-22",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01100/2016-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/6F2E0C7A550273B4052580E60062BDAF"
+      "detail": "La ficha de seguimiento del Proyecto 01100/2016-CR imprime «Aprobado 1ra. votación». · 86 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE90525834E005DC59A/$FILE/PLO-2018-15A.pdf#page=55",
+      "tally": {
+        "in_favor": 86,
+        "against": 0,
+        "abstain": 2
+      },
+      "without_list": "El Diario de los Debates no imprime los nombres y el servidor del Congreso no entrega la hoja de la votación."
     },
     {
       "date": "2019-05-16",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01100/2016-CR imprime «Aprobado 1ra. votación - un nuevo texto sustitutorio».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/6F2E0C7A550273B4052580E60062BDAF"
+      "detail": "La ficha de seguimiento del Proyecto 01100/2016-CR imprime «Aprobado 1ra. votación - un nuevo texto sustitutorio». · 74 votos a favor, 0 en contra y 4 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052583FD00602039/$FILE/SLO-2018-9A.pdf#page=136",
+      "tally": {
+        "in_favor": 74,
+        "against": 0,
+        "abstain": 4
+      },
+      "without_list": "El Diario de los Debates no imprime los nombres y el servidor del Congreso no entrega la hoja de la votación."
     },
     {
       "date": "2019-05-16",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01100/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/6F2E0C7A550273B4052580E60062BDAF"
+      "detail": "La ficha de seguimiento del Proyecto 01100/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 70 votos a favor, 0 en contra y 5 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE9052583FD00602039/$FILE/SLO-2018-9A.pdf#page=137",
+      "tally": {
+        "in_favor": 70,
+        "against": 0,
+        "abstain": 5
+      },
+      "without_list": "El Diario de los Debates no imprime los nombres y el servidor del Congreso no entrega la hoja de la votación."
     },
     {
       "date": "2019-07-03",
