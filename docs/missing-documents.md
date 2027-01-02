@@ -5,7 +5,7 @@ doubt in the archive. Use this list to look for them by hand: in a library, an
 archive or an office.
 
 Last search: January 1, 2027, in El Peruano, Congress, Justia, FAO, LP Derecho
-and Google.
+and Google. The laws on a typed copy were searched again the next day.
 
 When you find one, keep the page with the name and date of the newspaper in
 view. Then register it as [Add a law](add-a-law.md) explains, run
@@ -47,6 +47,18 @@ none of these:
 26288, 26291, 26295, 26303, 26305, 26323, 26331, 26335, 26355, 26361, 26387,
 26390, 26410, 26413, 26430, 26432, 26454, 26473, 26478, 26479, 26487, 26496,
 26503, 26504, 26505, 26508, 26509, 26533, 26564.
+
+On January 2, 2027 the norms of every institution on gob.pe were searched for
+each of the 40, and the web for the sites of the offices that some of them
+concern. No page of the gazette came up. What looks like one is not:
+
+- The Public Ministry's scan of Ley 26295 is a printout of SPIJ.
+- FAO has the gazette page of the rules of Leyes 26258 and 26305, not of the
+  laws. Its copies of Leyes 26410 and 26505 are typed, and their articles say
+  the same as ours. It places Ley 26505 on pages 133165 and 133166 of July
+  18, 1995.
+- The copy of Ley 26454 of the health office of Arequipa repeats a line in
+  article 7. The copy of Congress is right there.
 
 ## Books
 
