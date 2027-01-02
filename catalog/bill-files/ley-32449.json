@@ -63,8 +63,13 @@
     {
       "date": "2025-04-16",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN PL 293 (APROBADO)",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg1Nzkz/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN PL 293 (APROBADO) · 81 votos a favor, 5 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg1Nzkz/pdf",
+      "tally": {
+        "in_favor": 81,
+        "against": 5,
+        "abstain": 5
+      }
     },
     {
       "date": "2025-04-16",
@@ -115,8 +120,13 @@
     {
       "date": "2024-12-14",
       "state": "APROBADO 1ERA. VOTACIÓN",
-      "detail": "ASISTENCIA Y VOTACIÓN - PL 293 Y OTROS - CON EXCEPCIÓN DE LA TERCERA · DISPOSICIÓN COMPLEMENTARIA FINAL, RELATIVA A LA CREACIÓN EXCEPCIONAL DE ZONAS ECONÓMICAS ESPECIALES PRIVADAS,QUE SE VOTARÁ POR SEPARADO (APROBADA)",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ3NDQ1/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - PL 293 Y OTROS - CON EXCEPCIÓN DE LA TERCERA · DISPOSICIÓN COMPLEMENTARIA FINAL, RELATIVA A LA CREACIÓN EXCEPCIONAL DE ZONAS ECONÓMICAS ESPECIALES PRIVADAS,QUE SE VOTARÁ POR SEPARADO (APROBADA) · 75 votos a favor, 15 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ3NDQ1/pdf",
+      "tally": {
+        "in_favor": 75,
+        "against": 15,
+        "abstain": 5
+      }
     },
     {
       "date": "2024-12-14",

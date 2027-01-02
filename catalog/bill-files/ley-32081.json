@@ -31,8 +31,13 @@
     {
       "date": "2024-05-16",
       "state": "APROBADO 1ERA. VOTACIÓN",
-      "detail": "ASISTENCIA Y VOTACIÓN",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjgyNjA1/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN · 50 votos a favor, 37 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjgyNjA1/pdf",
+      "tally": {
+        "in_favor": 50,
+        "against": 37,
+        "abstain": 6
+      }
     },
     {
       "date": "2024-05-14",

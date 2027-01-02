@@ -8,14 +8,24 @@
     {
       "date": "2013-10-10",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 02666/2013-PE imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/31949084AEB6B86B052583850063A735"
+      "detail": "La ficha de seguimiento del Proyecto 02666/2013-PE imprime «Aprobado 1ra. votación». · 71 votos a favor, 2 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/4d2671e46aa525c605257c190061a45d/$FILE/AV0266610102013.pdf#page=2",
+      "tally": {
+        "in_favor": 71,
+        "against": 2,
+        "abstain": 1
+      }
     },
     {
       "date": "2013-10-10",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 02666/2013-PE imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/31949084AEB6B86B052583850063A735"
+      "detail": "La ficha de seguimiento del Proyecto 02666/2013-PE imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 48 votos a favor, 22 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/531edefaaee645ff05257c190061d233/$FILE/ESV0266610102013.pdf#page=2",
+      "tally": {
+        "in_favor": 48,
+        "against": 22,
+        "abstain": 1
+      }
     },
     {
       "date": "2013-10-31",

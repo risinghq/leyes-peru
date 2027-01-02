@@ -6,14 +6,24 @@
     {
       "date": "2009-12-03",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01460/2006-CR imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/121D01FD534CF1970525731700787DD5"
+      "detail": "La ficha de seguimiento del Proyecto 01460/2006-CR imprime «Aprobado - 1ra. votación». · 75 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/479858602740ba610525768f0066c9df/$FILE/AV01460031209.pdf#page=2",
+      "tally": {
+        "in_favor": 75,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2009-12-03",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01460/2006-CR imprime «Dispensado 2da Votación - Ac. Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/121D01FD534CF1970525731700787DD5"
+      "detail": "La ficha de seguimiento del Proyecto 01460/2006-CR imprime «Dispensado 2da Votación - Ac. Pleno». · 71 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/7e259c32feaa92b30525768f0066ed85/$FILE/AVSV01460031209.pdf#page=2",
+      "tally": {
+        "in_favor": 71,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2009-12-14",

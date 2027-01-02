@@ -8,14 +8,20 @@
     {
       "date": "2006-04-27",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 14224/2005-PE imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/5CAD0B8735AC43FF052570D500794CA9"
+      "detail": "La ficha de seguimiento del Proyecto 14224/2005-PE imprime «Aprobado - 1ra. votación». · 53 votos a favor, 4 en contra y 19 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/4d22fca50684a7da05257444007679d5/$FILE/AV14224270406.pdf#page=2",
+      "tally": {
+        "in_favor": 53,
+        "against": 4,
+        "abstain": 19
+      }
     },
     {
       "date": "2006-04-27",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
       "detail": "La ficha de seguimiento del Proyecto 14224/2005-PE imprime «Dispensado 2da Votación - Ac. JUNTA PORTAVOCES».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/5CAD0B8735AC43FF052570D500794CA9"
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/5CAD0B8735AC43FF052570D500794CA9",
+      "without_tally": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración."
     },
     {
       "date": "2006-05-18",

@@ -11,8 +11,13 @@
     {
       "date": "2002-12-10",
       "state": "APROBADO EN EL PLENO",
-      "detail": "La ficha de seguimiento del Proyecto 03998/2002-CR imprime «Aprobado - Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/561D1A80BEA4679005256D24007A9F9F"
+      "detail": "La ficha de seguimiento del Proyecto 03998/2002-CR imprime «Aprobado - Pleno». · 54 votos a favor, 16 en contra y 15 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/c30e0642eeaf7de5052575150073484a/$FILE/AV03998101202.pdf#page=2",
+      "tally": {
+        "in_favor": 54,
+        "against": 16,
+        "abstain": 15
+      }
     },
     {
       "date": "2002-12-31",

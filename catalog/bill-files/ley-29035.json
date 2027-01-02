@@ -8,8 +8,13 @@
     {
       "date": "2007-06-06",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 01316/2006-PE imprime «Aprobado - Se dejan pendientes 2 artículos».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/35BDD411BE6B51A6052572E2004D21FE"
+      "detail": "La ficha de seguimiento del Proyecto 01316/2006-PE imprime «Aprobado - Se dejan pendientes 2 artículos». · 61 votos a favor, 13 en contra y 7 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/147b65c5dee90db9052572fb0072cb8a/$FILE/AV21-01316060607.pdf#page=2",
+      "tally": {
+        "in_favor": 61,
+        "against": 13,
+        "abstain": 7
+      }
     },
     {
       "date": "2007-06-10",

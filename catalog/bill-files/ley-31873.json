@@ -88,8 +88,13 @@
     {
       "date": "2023-05-11",
       "state": "APROBADO 1ERA. VOTACIÓN",
-      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTE2Mjc3/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 90 votos a favor, 3 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTE2Mjc3/pdf",
+      "tally": {
+        "in_favor": 90,
+        "against": 3,
+        "abstain": 6
+      }
     },
     {
       "date": "2023-05-11",

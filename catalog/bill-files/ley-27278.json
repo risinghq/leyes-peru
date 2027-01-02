@@ -6,8 +6,13 @@
     {
       "date": "2000-05-11",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 04616/1998-CR imprime «Aprobado -».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/0728E16173316AF605256CE1006A5CCB"
+      "detail": "La ficha de seguimiento del Proyecto 04616/1998-CR imprime «Aprobado -». · 54 votos a favor, 0 en contra y 14 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/a5bdba382e65d4db05257e7c0051b915/$FILE/AV0461620000511.pdf#page=2",
+      "tally": {
+        "in_favor": 54,
+        "against": 0,
+        "abstain": 14
+      }
     },
     {
       "date": "2000-06-04",

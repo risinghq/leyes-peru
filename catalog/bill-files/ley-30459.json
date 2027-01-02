@@ -8,20 +8,35 @@
     {
       "date": "2016-03-17",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00035/2011-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/A66DA8190B459154052583850062705B"
+      "detail": "La ficha de seguimiento del Proyecto 00035/2011-CR imprime «Aprobado 1ra. votación». · 53 votos a favor, 2 en contra y 6 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/ba75101a33765c2c05257e5400552213/aa67166b18ce57c105258129004ad5d8/$FILE/AV0003520160317.pdf#page=2",
+      "tally": {
+        "in_favor": 53,
+        "against": 2,
+        "abstain": 6
+      }
     },
     {
       "date": "2016-03-17",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00035/2011-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/A66DA8190B459154052583850062705B"
+      "detail": "La ficha de seguimiento del Proyecto 00035/2011-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 47 votos a favor, 3 en contra y 8 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/ba75101a33765c2c05257e5400552213/0eec7d369cbfcdd005258129004ac471/$FILE/ESV0003520160317.pdf#page=2",
+      "tally": {
+        "in_favor": 47,
+        "against": 3,
+        "abstain": 8
+      }
     },
     {
       "date": "2016-05-12",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 00035/2011-CR imprime «Aprobado - el Allanamiento».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/A66DA8190B459154052583850062705B"
+      "detail": "La ficha de seguimiento del Proyecto 00035/2011-CR imprime «Aprobado - el Allanamiento». · 65 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/ba75101a33765c2c05257e5400552213/8eaad5e4088777ce052581280054a6b6/$FILE/AV0003520160512.pdf#page=2",
+      "tally": {
+        "in_favor": 65,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2016-06-15",

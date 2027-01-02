@@ -6,14 +6,24 @@
     {
       "date": "2009-03-18",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 03065/2008-PE imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/B6650F7D938D0BCD0525757400785586"
+      "detail": "La ficha de seguimiento del Proyecto 03065/2008-PE imprime «Aprobado - 1ra. votación». · 76 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/96b34eed8aac3e200525758500586d71/$FILE/AV03065180309.pdf#page=2",
+      "tally": {
+        "in_favor": 76,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2009-03-18",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 03065/2008-PE imprime «Dispensado 2da Votación - Ac. Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/B6650F7D938D0BCD0525757400785586"
+      "detail": "La ficha de seguimiento del Proyecto 03065/2008-PE imprime «Dispensado 2da Votación - Ac. Pleno». · 52 votos a favor, 14 en contra y 4 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/6a7896f85fab6d270525758500589051/$FILE/AVSV03065180309.pdf#page=2",
+      "tally": {
+        "in_favor": 52,
+        "against": 14,
+        "abstain": 4
+      }
     },
     {
       "date": "2009-03-27",

@@ -15,14 +15,24 @@
     {
       "date": "2007-05-31",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01091/2006-CR imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/F43FD27D93FA66E8052572A000545013"
+      "detail": "La ficha de seguimiento del Proyecto 01091/2006-CR imprime «Aprobado - 1ra. votación». · 80 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/82202c9a11e5d154052572fe00640b7b/$FILE/AV01091310507.pdf#page=2",
+      "tally": {
+        "in_favor": 80,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2007-05-31",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01091/2006-CR imprime «Dispensado 2da Votación - Ac. Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/F43FD27D93FA66E8052572A000545013"
+      "detail": "La ficha de seguimiento del Proyecto 01091/2006-CR imprime «Dispensado 2da Votación - Ac. Pleno». · 53 votos a favor, 6 en contra y 20 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/944b24808fb33c79052572fe00645c43/$FILE/AVSV01091310507.pdf#page=2",
+      "tally": {
+        "in_favor": 53,
+        "against": 6,
+        "abstain": 20
+      }
     }
   ]
 }

@@ -17,8 +17,13 @@
     {
       "date": "2014-11-07",
       "state": "APROBADO",
-      "detail": "El Pleno aprobó la cuestión previa para votar por separado el artículo 20, por 45 votos a favor, 26 en contra y una abstención. No es una votación del texto.",
-      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/d99575da99ebfbe305256f2e006d1cf0/591ee584e892acb505257da9005f1165/$FILE/AVCP0369007112014.-.pdf#page=2"
+      "detail": "El Pleno aprobó la cuestión previa para votar por separado el artículo 20, por 45 votos a favor, 26 en contra y una abstención. No es una votación del texto. · 45 votos a favor, 26 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/d99575da99ebfbe305256f2e006d1cf0/591ee584e892acb505257da9005f1165/$FILE/AVCP0369007112014.-.pdf#page=2",
+      "tally": {
+        "in_favor": 45,
+        "against": 26,
+        "abstain": 1
+      }
     },
     {
       "date": "2014-11-07",

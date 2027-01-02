@@ -10,14 +10,24 @@
     {
       "date": "2005-10-27",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 12271/2004-PE imprime «Aprobado - 1ra. votac.Reconsideración a la votac.presentada por Sr. Mufarech N./10-11-2005 no alcanzó votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/521D769094DD29D405256F940063289A"
+      "detail": "La ficha de seguimiento del Proyecto 12271/2004-PE imprime «Aprobado - 1ra. votac.Reconsideración a la votac.presentada por Sr. Mufarech N./10-11-2005 no alcanzó votación». · 64 votos a favor, 13 en contra y 7 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/edcb974f773a08650525745e0071d993/$FILE/AV12271271005.pdf#page=2",
+      "tally": {
+        "in_favor": 64,
+        "against": 13,
+        "abstain": 7
+      }
     },
     {
       "date": "2005-11-10",
       "state": "APROBADO EN SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 12271/2004-PE imprime «Aprobado - 2da. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/521D769094DD29D405256F940063289A"
+      "detail": "La ficha de seguimiento del Proyecto 12271/2004-PE imprime «Aprobado - 2da. votación». · 63 votos a favor, 10 en contra y 9 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/63400a5f98be281e0525745e007214b5/$FILE/AV12271101105.pdf#page=2",
+      "tally": {
+        "in_favor": 63,
+        "against": 10,
+        "abstain": 9
+      }
     },
     {
       "date": "2005-12-02",

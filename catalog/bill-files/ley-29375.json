@@ -6,14 +6,24 @@
     {
       "date": "2009-05-27",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 02470/2007-CR imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/0AAE92206AB3776A0525745F00571F64"
+      "detail": "La ficha de seguimiento del Proyecto 02470/2007-CR imprime «Aprobado - 1ra. votación». · 83 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/10778e2af64344a8052575cb006b398a/$FILE/AV02470270509.pdf#page=2",
+      "tally": {
+        "in_favor": 83,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2009-05-27",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 02470/2007-CR imprime «Dispensado 2da Votación - Ac. Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/0AAE92206AB3776A0525745F00571F64"
+      "detail": "La ficha de seguimiento del Proyecto 02470/2007-CR imprime «Dispensado 2da Votación - Ac. Pleno». · 68 votos a favor, 9 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/e5cb1bc3b4edd2af052575cb006b6700/$FILE/AVSV02470270509.pdf#page=2",
+      "tally": {
+        "in_favor": 68,
+        "against": 9,
+        "abstain": 0
+      }
     },
     {
       "date": "2009-06-10",

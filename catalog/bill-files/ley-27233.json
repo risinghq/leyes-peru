@@ -6,8 +6,13 @@
     {
       "date": "1999-12-14",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 05512/1999-PE imprime «Aprobado -».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/2F1ADCF3AF849C4205256CE1006A5C2B"
+      "detail": "La ficha de seguimiento del Proyecto 05512/1999-PE imprime «Aprobado -». · 61 votos a favor, 26 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/3bdb70edc18d923105257e5f0076516d/$FILE/AV0551219991214.PDF#page=2",
+      "tally": {
+        "in_favor": 61,
+        "against": 26,
+        "abstain": 0
+      }
     },
     {
       "date": "1999-12-19",

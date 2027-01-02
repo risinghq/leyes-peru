@@ -6,8 +6,13 @@
     {
       "date": "2004-03-25",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 08693/2003-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/B6824E25D577301F05256DC800789FCC"
+      "detail": "La ficha de seguimiento del Proyecto 08693/2003-CR imprime «Aprobado». · 79 votos a favor, 11 en contra y 5 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/765f375d07426b7f052574c70076c549/$FILE/AV08693250304.pdf#page=2",
+      "tally": {
+        "in_favor": 79,
+        "against": 11,
+        "abstain": 5
+      }
     },
     {
       "date": "2004-04-22",

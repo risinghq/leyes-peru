@@ -9,8 +9,13 @@
     {
       "date": "2001-11-29",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 00378/2001-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/D9318C98BF5700DE05256D24007A85BD"
+      "detail": "La ficha de seguimiento del Proyecto 00378/2001-CR imprime «Aprobado». · 57 votos a favor, 5 en contra y 11 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/844d1ee0e130edf7052575c10062ec2d/$FILE/AV00378291101.pdf#page=2",
+      "tally": {
+        "in_favor": 57,
+        "against": 5,
+        "abstain": 11
+      }
     },
     {
       "date": "2001-12-13",

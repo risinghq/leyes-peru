@@ -6,20 +6,35 @@
     {
       "date": "2002-05-07",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 01414/2001-CR imprime «Aprobado - Primera votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/84C60C206E8D689005256D24007A8CF8"
+      "detail": "La ficha de seguimiento del Proyecto 01414/2001-CR imprime «Aprobado - Primera votación». · 82 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/db18520880d5148c0525750d005bdaf2/$FILE/AV01414070502.pdf#page=2",
+      "tally": {
+        "in_favor": 82,
+        "against": 0,
+        "abstain": 1
+      }
     },
     {
       "date": "2002-05-15",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 01414/2001-CR imprime «Aprobado - Segunda votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/84C60C206E8D689005256D24007A8CF8"
+      "detail": "La ficha de seguimiento del Proyecto 01414/2001-CR imprime «Aprobado - Segunda votación». · 88 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/469aa62868e5d3140525750d005ba114/$FILE/AV01414150502.pdf#page=2",
+      "tally": {
+        "in_favor": 88,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2002-12-12",
       "state": "APROBADO EN EL PLENO",
-      "detail": "La ficha de seguimiento del Proyecto 01414/2001-CR imprime «Aprobado - Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/84C60C206E8D689005256D24007A8CF8"
+      "detail": "La ficha de seguimiento del Proyecto 01414/2001-CR imprime «Aprobado - Pleno». · 81 votos a favor, 8 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/df531948046370ca0525750d005ae4c4/$FILE/AV01414121202.pdf#page=2",
+      "tally": {
+        "in_favor": 81,
+        "against": 8,
+        "abstain": 2
+      }
     },
     {
       "date": "2002-12-18",

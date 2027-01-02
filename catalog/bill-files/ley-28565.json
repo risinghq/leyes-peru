@@ -6,14 +6,24 @@
     {
       "date": "2005-06-02",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 03590/2002-CR imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/17BF013B0DACE0E505256D24007A9CC1"
+      "detail": "La ficha de seguimiento del Proyecto 03590/2002-CR imprime «Aprobado - 1ra. votación». · 57 votos a favor, 0 en contra y 6 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/b986c1c1b74a77420525746c006e5962/$FILE/AV03590020605.pdf#page=2",
+      "tally": {
+        "in_favor": 57,
+        "against": 0,
+        "abstain": 6
+      }
     },
     {
       "date": "2005-06-08",
       "state": "APROBADO EN SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 03590/2002-CR imprime «Aprobado - 2da. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/17BF013B0DACE0E505256D24007A9CC1"
+      "detail": "La ficha de seguimiento del Proyecto 03590/2002-CR imprime «Aprobado - 2da. votación». · 61 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/0dcc302d5a5617150525746c006ead65/$FILE/AVSV03590080605.pdf#page=2",
+      "tally": {
+        "in_favor": 61,
+        "against": 0,
+        "abstain": 2
+      }
     },
     {
       "date": "2005-07-02",

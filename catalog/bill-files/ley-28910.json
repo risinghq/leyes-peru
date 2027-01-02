@@ -6,14 +6,24 @@
     {
       "date": "2006-11-23",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 00232/2006-PE imprime «Aprobado - Dict. minoría Mallqui».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/9F0B11AA348826D9052571ED0052F162"
+      "detail": "La ficha de seguimiento del Proyecto 00232/2006-PE imprime «Aprobado - Dict. minoría Mallqui». · 65 votos a favor, 0 en contra y 18 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/36afb3b7309d9bd4052572330072defd/$FILE/VOTM00232231106.pdf#page=2",
+      "tally": {
+        "in_favor": 65,
+        "against": 0,
+        "abstain": 18
+      }
     },
     {
       "date": "2006-11-30",
       "state": "APROBADO EN SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00232/2006-PE imprime «Aprobado - 2da. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/9F0B11AA348826D9052571ED0052F162"
+      "detail": "La ficha de seguimiento del Proyecto 00232/2006-PE imprime «Aprobado - 2da. votación». · 77 votos a favor, 0 en contra y 5 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/dc98e629e2fe3f42052572370055c87d/$FILE/AVSV00232301106.pdf#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 0,
+        "abstain": 5
+      }
     },
     {
       "date": "2006-12-03",

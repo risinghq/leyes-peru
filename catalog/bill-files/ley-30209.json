@@ -8,20 +8,35 @@
     {
       "date": "2014-06-11",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 00643/2011-CR imprime «Aprobado - la Reconsideración planteada por los Congresistas Urquizo Maggia, Tubino Arias Schereiber y Benites Rivas».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/A44BC9D50D3780980525838500639AD6"
+      "detail": "La ficha de seguimiento del Proyecto 00643/2011-CR imprime «Aprobado - la Reconsideración planteada por los Congresistas Urquizo Maggia, Tubino Arias Schereiber y Benites Rivas». · 90 votos a favor, 3 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/3884fef64612600505257d11006737ac/$FILE/AV0064311062014.pdf#page=2",
+      "tally": {
+        "in_favor": 90,
+        "against": 3,
+        "abstain": 1
+      }
     },
     {
       "date": "2014-06-11",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00643/2011-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/A44BC9D50D3780980525838500639AD6"
+      "detail": "La ficha de seguimiento del Proyecto 00643/2011-CR imprime «Aprobado 1ra. votación». · 77 votos a favor, 3 en contra y 5 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/2bd76a049c2e650705257d1100684c56/$FILE/AV0064311062014.pdf#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 3,
+        "abstain": 5
+      }
     },
     {
       "date": "2014-06-11",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00643/2011-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/A44BC9D50D3780980525838500639AD6"
+      "detail": "La ficha de seguimiento del Proyecto 00643/2011-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 75 votos a favor, 9 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/4290547885c7e45205257d110068707c/$FILE/ESV0064311062014.pdf#page=2",
+      "tally": {
+        "in_favor": 75,
+        "against": 9,
+        "abstain": 1
+      }
     },
     {
       "date": "2014-06-14",

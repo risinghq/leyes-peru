@@ -6,14 +6,20 @@
     {
       "date": "2006-05-11",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 13688/2005-PE imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/8DD338215A2D60B30525707C005D78B7"
+      "detail": "La ficha de seguimiento del Proyecto 13688/2005-PE imprime «Aprobado - 1ra. votación». · 50 votos a favor, 1 en contra y 7 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/0241a0671b84964e0525744100545243/$FILE/AV13688110506.pdf#page=2",
+      "tally": {
+        "in_favor": 50,
+        "against": 1,
+        "abstain": 7
+      }
     },
     {
       "date": "2006-06-21",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
       "detail": "La ficha de seguimiento del Proyecto 13688/2005-PE imprime «Dispensado 2da Votación - Ac. JUNTA PORTAVOCES».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/8DD338215A2D60B30525707C005D78B7"
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/8DD338215A2D60B30525707C005D78B7",
+      "without_tally": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración."
     },
     {
       "date": "2006-07-13",

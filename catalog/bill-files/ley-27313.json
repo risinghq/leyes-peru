@@ -6,8 +6,13 @@
     {
       "date": "2000-07-05",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 05438/1999-PE imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/ECF659D39D3CBE9505256CE1006A5DC6"
+      "detail": "La ficha de seguimiento del Proyecto 05438/1999-PE imprime «Aprobado». · 53 votos a favor, 0 en contra y 17 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/d09395fb12cdf21805257f53007dab4c/$FILE/AV0543820000705.pdf#page=2",
+      "tally": {
+        "in_favor": 53,
+        "against": 0,
+        "abstain": 17
+      }
     },
     {
       "date": "2000-07-20",

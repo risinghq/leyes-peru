@@ -8,8 +8,13 @@
     {
       "date": "2006-06-01",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 14712/2005-PE imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/F92FC4D852B1283305257177007A0541"
+      "detail": "La ficha de seguimiento del Proyecto 14712/2005-PE imprime «Aprobado». · 43 votos a favor, 7 en contra y 9 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/fa04a549c6d245f40525744800589f2a/$FILE/AV14712010606.pdf#page=2",
+      "tally": {
+        "in_favor": 43,
+        "against": 7,
+        "abstain": 9
+      }
     },
     {
       "date": "2006-06-03",

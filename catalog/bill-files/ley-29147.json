@@ -6,14 +6,24 @@
     {
       "date": "2007-11-29",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01598/2007-MP imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/2FE7A8C0C996DD8505257352006E9A25"
+      "detail": "La ficha de seguimiento del Proyecto 01598/2007-MP imprime «Aprobado - 1ra. votación». · 62 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/d22ae234779a298d052571d2007b681f/$FILE/AV01598291107.pdf#page=2",
+      "tally": {
+        "in_favor": 62,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2007-11-29",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01598/2007-MP imprime «Dispensado 2da Votación - Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/2FE7A8C0C996DD8505257352006E9A25"
+      "detail": "La ficha de seguimiento del Proyecto 01598/2007-MP imprime «Dispensado 2da Votación - Pleno». · 57 votos a favor, 1 en contra y 3 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/477c72e74d28aa47052571e3005c81b4/$FILE/AVSV01598291107.pdf#page=2",
+      "tally": {
+        "in_favor": 57,
+        "against": 1,
+        "abstain": 3
+      }
     },
     {
       "date": "2007-12-13",

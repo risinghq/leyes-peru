@@ -6,14 +6,24 @@
     {
       "date": "2013-12-19",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 03056/2013-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/A155F81C9A9C7634052583850063A99D"
+      "detail": "La ficha de seguimiento del Proyecto 03056/2013-CR imprime «Aprobado 1ra. votación». · 60 votos a favor, 1 en contra y 8 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/b08b276ecb16d92f05257c600055cf3d/$FILE/AV0305619122013.pdf#page=2",
+      "tally": {
+        "in_favor": 60,
+        "against": 1,
+        "abstain": 8
+      }
     },
     {
       "date": "2013-12-19",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 03056/2013-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/A155F81C9A9C7634052583850063A99D"
+      "detail": "La ficha de seguimiento del Proyecto 03056/2013-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 63 votos a favor, 6 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/73f7861c7b9ca19f05257c600055edb0/$FILE/ESV0305619122013.pdf#page=2",
+      "tally": {
+        "in_favor": 63,
+        "against": 6,
+        "abstain": 1
+      }
     },
     {
       "date": "2013-12-20",

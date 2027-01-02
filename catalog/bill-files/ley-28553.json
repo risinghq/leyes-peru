@@ -11,14 +11,24 @@
     {
       "date": "2005-05-18",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 09106/2003-CR imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/63D43F99D8565F8B05256DE50071F619"
+      "detail": "La ficha de seguimiento del Proyecto 09106/2003-CR imprime «Aprobado - 1ra. votación». · 52 votos a favor, 4 en contra y 14 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/abcba253e22359070525747100577810/$FILE/AV09106180505.pdf#page=2",
+      "tally": {
+        "in_favor": 52,
+        "against": 4,
+        "abstain": 14
+      }
     },
     {
       "date": "2005-05-26",
       "state": "APROBADO EN SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 09106/2003-CR imprime «Aprobado - 2da. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/63D43F99D8565F8B05256DE50071F619"
+      "detail": "La ficha de seguimiento del Proyecto 09106/2003-CR imprime «Aprobado - 2da. votación». · 69 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/89c1237326ed06f70525747100579b7e/$FILE/AV09106260505.pdf#page=2",
+      "tally": {
+        "in_favor": 69,
+        "against": 0,
+        "abstain": 1
+      }
     },
     {
       "date": "2005-06-19",

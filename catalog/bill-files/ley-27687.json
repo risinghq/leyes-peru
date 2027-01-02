@@ -8,8 +8,13 @@
     {
       "date": "2002-03-19",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 01877/2001-PE imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/93FAD988EA5A8FE305256D24007A9055"
+      "detail": "La ficha de seguimiento del Proyecto 01877/2001-PE imprime «Aprobado». · 33 votos a favor, 30 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/dd078a077c70f331052575b3005794c9/$FILE/AV01877190302.pdf#page=2",
+      "tally": {
+        "in_favor": 33,
+        "against": 30,
+        "abstain": 2
+      }
     },
     {
       "date": "2002-03-26",

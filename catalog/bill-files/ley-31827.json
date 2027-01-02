@@ -23,8 +23,13 @@
     {
       "date": "2023-06-22",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - ALLANAMIENTO A LAS OBSERVACIONES FORMULADAS",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM3NDY3/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - ALLANAMIENTO A LAS OBSERVACIONES FORMULADAS · 99 votos a favor, 1 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM3NDY3/pdf",
+      "tally": {
+        "in_favor": 99,
+        "against": 1,
+        "abstain": 4
+      }
     },
     {
       "date": "2023-06-20",

@@ -9,8 +9,13 @@
     {
       "date": "2004-03-25",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 09140/2003-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/DDC35A5DBEF15B3D05256DEB004FAD1C"
+      "detail": "La ficha de seguimiento del Proyecto 09140/2003-CR imprime «Aprobado». · 85 votos a favor, 2 en contra y 6 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/96e4567991c6bab6052574c70056996e/$FILE/AV09140250304.pdf#page=2",
+      "tally": {
+        "in_favor": 85,
+        "against": 2,
+        "abstain": 6
+      }
     },
     {
       "date": "2004-04-22",

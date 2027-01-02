@@ -10,14 +10,24 @@
     {
       "date": "2015-03-18",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 02770/2013-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/8F4CEFA6780ABF9D052583850063A7D7"
+      "detail": "La ficha de seguimiento del Proyecto 02770/2013-CR imprime «Aprobado 1ra. votación». · 81 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/f69b0ed47f96a3af05257eac00477adb/$FILE/AV0277020150318.pdf#page=2",
+      "tally": {
+        "in_favor": 81,
+        "against": 0,
+        "abstain": 1
+      }
     },
     {
       "date": "2015-03-18",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 02770/2013-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/8F4CEFA6780ABF9D052583850063A7D7"
+      "detail": "La ficha de seguimiento del Proyecto 02770/2013-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 76 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/10b389671326679f05257eac0047a1e0/$FILE/ESV0277020150318.pdf#page=2",
+      "tally": {
+        "in_favor": 76,
+        "against": 0,
+        "abstain": 2
+      }
     },
     {
       "date": "2015-04-22",

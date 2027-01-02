@@ -20,8 +20,13 @@
     {
       "date": "2022-12-21",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - EXONRACIÓN DE LA SEGUNDA VOTACIÓN",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjU0NTE=/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONRACIÓN DE LA SEGUNDA VOTACIÓN · 81 votos a favor, 23 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjU0NTA=/pdf",
+      "tally": {
+        "in_favor": 81,
+        "against": 23,
+        "abstain": 3
+      }
     },
     {
       "date": "2022-12-21",

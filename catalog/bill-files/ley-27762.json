@@ -6,8 +6,13 @@
     {
       "date": "2002-05-30",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 02459/2001-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/306F0236EA5B439C05256D24007A9475"
+      "detail": "La ficha de seguimiento del Proyecto 02459/2001-CR imprime «Aprobado». · 80 votos a favor, 1 en contra y 4 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/735981fb74d96c2c0525758a007fe2ab/$FILE/AV02459300502.pdf#page=2",
+      "tally": {
+        "in_favor": 80,
+        "against": 1,
+        "abstain": 4
+      }
     },
     {
       "date": "2002-06-26",

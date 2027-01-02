@@ -9,20 +9,35 @@
     {
       "date": "2008-12-18",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00500/2006-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/AD0AC494EE7BE1BC0525720C0076C54E"
+      "detail": "La ficha de seguimiento del Proyecto 00500/2006-CR imprime «Aprobado 1ra. votación». · 72 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/31bb165fba874d120525755c005f5251/$FILE/AV00500181208.pdf#page=2",
+      "tally": {
+        "in_favor": 72,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2008-12-18",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00500/2006-CR imprime «Dispensado 2da Votación - Ac. Pleno.-Of. 108-2008-2009-CRREE-CR del Cong. Fujimori modificación al texto.- 09.01.09.».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/AD0AC494EE7BE1BC0525720C0076C54E"
+      "detail": "La ficha de seguimiento del Proyecto 00500/2006-CR imprime «Dispensado 2da Votación - Ac. Pleno.-Of. 108-2008-2009-CRREE-CR del Cong. Fujimori modificación al texto.- 09.01.09.». · 70 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/aee9cb9529a29d670525755c005f74d5/$FILE/AVSV00500181208.pdf#page=2",
+      "tally": {
+        "in_favor": 70,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2009-01-15",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 00500/2006-CR imprime «Aprobado - la Aclaración».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/AD0AC494EE7BE1BC0525720C0076C54E"
+      "detail": "La ficha de seguimiento del Proyecto 00500/2006-CR imprime «Aprobado - la Aclaración». · 67 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/01c33e5f1f25f00405257555005b3f07/$FILE/AV00500150109.-,.pdf#page=2",
+      "tally": {
+        "in_favor": 67,
+        "against": 0,
+        "abstain": 1
+      }
     },
     {
       "date": "2009-01-20",

@@ -6,14 +6,24 @@
     {
       "date": "2013-12-19",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 02635/2013-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/92DC977EF25BE701052583850063A704"
+      "detail": "La ficha de seguimiento del Proyecto 02635/2013-CR imprime «Aprobado 1ra. votación». · 59 votos a favor, 7 en contra y 10 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/a2ae445e902224ac05257c600054070d/$FILE/AV0263519122013.pdf#page=2",
+      "tally": {
+        "in_favor": 59,
+        "against": 7,
+        "abstain": 10
+      }
     },
     {
       "date": "2013-12-19",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 02635/2013-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/92DC977EF25BE701052583850063A704"
+      "detail": "La ficha de seguimiento del Proyecto 02635/2013-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 51 votos a favor, 25 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/9035375a0cc911ab05257c60005425b4/$FILE/ESV0263519122013.pdf#page=2",
+      "tally": {
+        "in_favor": 51,
+        "against": 25,
+        "abstain": 2
+      }
     },
     {
       "date": "2013-12-24",

@@ -6,8 +6,13 @@
     {
       "date": "1999-10-14",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 04551/1998-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/624108932365924905256CE1006A37A9"
+      "detail": "La ficha de seguimiento del Proyecto 04551/1998-CR imprime «Aprobado». · 65 votos a favor, 15 en contra y 10 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/d16d670a4923e6cb05257ead008305a8/$FILE/AV0455119991014.pdf#page=2",
+      "tally": {
+        "in_favor": 65,
+        "against": 15,
+        "abstain": 10
+      }
     },
     {
       "date": "1999-10-27",

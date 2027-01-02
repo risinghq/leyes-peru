@@ -22,8 +22,13 @@
     {
       "date": "2023-05-10",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIzOTgy/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 62 votos a favor, 39 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTAxOTYw/pdf",
+      "tally": {
+        "in_favor": 62,
+        "against": 39,
+        "abstain": 5
+      }
     },
     {
       "date": "2023-04-27",

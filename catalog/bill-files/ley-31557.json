@@ -24,14 +24,24 @@
     {
       "date": "2022-07-15",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDI0NDc=/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 86 votos a favor, 0 en contra y 7 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDI0NDc=/pdf",
+      "tally": {
+        "in_favor": 86,
+        "against": 0,
+        "abstain": 7
+      }
     },
     {
       "date": "2022-07-15",
       "state": "APROBADO 1ERA. VOTACIÓN",
-      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDI0NTQ=/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 91 votos a favor, 0 en contra y 7 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDI0NTQ=/pdf",
+      "tally": {
+        "in_favor": 91,
+        "against": 0,
+        "abstain": 7
+      }
     },
     {
       "date": "2022-07-15",

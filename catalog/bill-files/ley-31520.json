@@ -72,7 +72,8 @@
       "date": "2022-05-04",
       "state": "APROBADO",
       "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA SEGUNDA VOTACIÓN",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTUyMDk=/pdf"
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTUyMDk=/pdf",
+      "without_tally": "La hoja es de una reconsideración que el Pleno rechazó, por 34 votos a favor, 69 en contra y 3 abstenciones. El portal la anota como aprobada."
     },
     {
       "date": "2022-05-04",

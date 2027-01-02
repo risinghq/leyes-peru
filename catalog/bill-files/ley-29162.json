@@ -6,14 +6,24 @@
     {
       "date": "2007-12-14",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01144/2006-CR imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/24A87B7BB7C9786F052572AB0077B323"
+      "detail": "La ficha de seguimiento del Proyecto 01144/2006-CR imprime «Aprobado - 1ra. votación». · 59 votos a favor, 7 en contra y 9 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/b7d2de85c425a0c9052573de00620257/$FILE/AV01144141207.pdf#page=2",
+      "tally": {
+        "in_favor": 59,
+        "against": 7,
+        "abstain": 9
+      }
     },
     {
       "date": "2007-12-14",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01144/2006-CR imprime «Dispensado 2da Votación - Ac. Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/24A87B7BB7C9786F052572AB0077B323"
+      "detail": "La ficha de seguimiento del Proyecto 01144/2006-CR imprime «Dispensado 2da Votación - Ac. Pleno». · 44 votos a favor, 24 en contra y 10 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/f66072c3d35b4dd4052573de00629d5b/$FILE/AVSV01144141207.pdf#page=2",
+      "tally": {
+        "in_favor": 44,
+        "against": 24,
+        "abstain": 10
+      }
     },
     {
       "date": "2007-12-20",

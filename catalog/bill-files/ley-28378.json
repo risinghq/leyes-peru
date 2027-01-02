@@ -14,8 +14,13 @@
     {
       "date": "2004-10-20",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 11636/2004-PE imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/A30E606E48C3253B05256F2600019D6F"
+      "detail": "La ficha de seguimiento del Proyecto 11636/2004-PE imprime «Aprobado». · 81 votos a favor, 0 en contra y 3 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/679a361f07de0ed3052574a4005496c8/$FILE/AV11636201004.pdf#page=2",
+      "tally": {
+        "in_favor": 81,
+        "against": 0,
+        "abstain": 3
+      }
     },
     {
       "date": "2004-11-10",

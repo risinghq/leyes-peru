@@ -20,14 +20,24 @@
     {
       "date": "2023-10-19",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL NUEVO TEXTO SUSTITUTORIO",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3NTY1/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL NUEVO TEXTO SUSTITUTORIO · 94 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3NTY1/pdf",
+      "tally": {
+        "in_favor": 94,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2023-10-19",
       "state": "APROBADO 1ERA. VOTACIÓN",
-      "detail": "ASISTENCIA Y VOTACIÓN - NUEVO TEXTO SUSTITUTORIO",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3NjI4/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - NUEVO TEXTO SUSTITUTORIO · 91 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM4NTAy/pdf",
+      "tally": {
+        "in_favor": 91,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2023-10-19",
@@ -63,8 +73,13 @@
     {
       "date": "2023-02-09",
       "state": "APROBADO 1ERA. VOTACIÓN",
-      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3NjUw/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 112 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzkwNjQ=/pdf",
+      "tally": {
+        "in_favor": 112,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2023-02-09",

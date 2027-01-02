@@ -20,6 +20,11 @@ def link(document):
     return DOCUMENT.format(b64encode(str(document["proyectoArchivoId"]).encode()).decode())
 
 
+def day_of(moment):
+    """The day in Lima of a moment that the portal gives in another time zone."""
+    return datetime.fromisoformat(moment).astimezone(LIMA_TIME).date().isoformat()
+
+
 def read_detail(tracked):
     committees = (tracked["desComisiones"] or "").split(";")
     parts = [*committees, *(tracked["detalle"] or "").splitlines()]
@@ -29,7 +34,7 @@ def read_detail(tracked):
 def read_step(tracked, readings):
     """A step of the portal. If the count of one of its vote sheets was already read, it keeps that reading."""
     step = {
-        "date": datetime.fromisoformat(tracked["fecha"]).astimezone(LIMA_TIME).date().isoformat(),
+        "date": day_of(tracked["fecha"]),
         "state": tracked["desEstado"].strip().upper(),
         "detail": read_detail(tracked),
     }
@@ -53,13 +58,13 @@ def read_docket(data, readings):
 
 
 def sheet_readings(files):
-    """What was read in each vote sheet: its counts, the detail that cites them and why it gives no names."""
-    fields = ("detail", "source", "without_list", "tally", "final_tally")
+    """What was read in each vote sheet: its counts, the detail that cites them and why it lacks a count or names."""
+    fields = ("detail", "source", "without_list", "without_tally", "tally", "final_tally")
     return {
         step["source"]: {field: step[field] for field in fields if field in step}
         for record in files.values()
         for step in record.get("steps", ())
-        if "tally" in step
+        if "source" in step and ("tally" in step or "without_tally" in step)
     }
 
 

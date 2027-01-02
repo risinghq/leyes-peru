@@ -10,14 +10,24 @@
     {
       "date": "2007-06-14",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00020/2006-CR imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/EA96398F5856EEBF052571C3006FF64D"
+      "detail": "La ficha de seguimiento del Proyecto 00020/2006-CR imprime «Aprobado - 1ra. votación». · 77 votos a favor, 4 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/ba311fb44f2306a105257307005b4461/$FILE/AV00020140607.pdf#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 4,
+        "abstain": 2
+      }
     },
     {
       "date": "2007-06-14",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00020/2006-CR imprime «Dispensado 2da Votación - Ac. Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/EA96398F5856EEBF052571C3006FF64D"
+      "detail": "La ficha de seguimiento del Proyecto 00020/2006-CR imprime «Dispensado 2da Votación - Ac. Pleno». · 67 votos a favor, 7 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/cc0573546ec8a08d05257307005b8b6c/$FILE/AVSV00020140607.pdf#page=2",
+      "tally": {
+        "in_favor": 67,
+        "against": 7,
+        "abstain": 1
+      }
     },
     {
       "date": "2007-07-06",

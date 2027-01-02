@@ -6,14 +6,24 @@
     {
       "date": "2009-09-10",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 02714/2008-PE imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/9592AF2F23C69B24052574CF005CE450"
+      "detail": "La ficha de seguimiento del Proyecto 02714/2008-PE imprime «Aprobado - 1ra. votación». · 45 votos a favor, 9 en contra y 3 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/fc65e141b4f37c8e052576340053a400/$FILE/AV02714100909.pdf#page=2",
+      "tally": {
+        "in_favor": 45,
+        "against": 9,
+        "abstain": 3
+      }
     },
     {
       "date": "2009-09-10",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 02714/2008-PE imprime «Dispensado 2da Votación - Ac. Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/9592AF2F23C69B24052574CF005CE450"
+      "detail": "La ficha de seguimiento del Proyecto 02714/2008-PE imprime «Dispensado 2da Votación - Ac. Pleno». · 43 votos a favor, 10 en contra y 3 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/6baf0af1aadd2a1a052576340053c512/$FILE/AVSV02714100909.pdf#page=2",
+      "tally": {
+        "in_favor": 43,
+        "against": 10,
+        "abstain": 3
+      }
     },
     {
       "date": "2009-09-16",

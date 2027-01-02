@@ -15,8 +15,13 @@
     {
       "date": "2025-05-22",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE5NTY2/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA · 76 votos a favor, 0 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE5NTY2/pdf",
+      "tally": {
+        "in_favor": 76,
+        "against": 0,
+        "abstain": 3
+      }
     },
     {
       "date": "2025-05-15",
@@ -66,14 +71,24 @@
     {
       "date": "2023-06-14",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIyODQx/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 96 votos a favor, 0 en contra y 7 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE5NTc1/pdf",
+      "tally": {
+        "in_favor": 96,
+        "against": 0,
+        "abstain": 7
+      }
     },
     {
       "date": "2023-06-14",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIyODQy/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 94 votos a favor, 0 en contra y 7 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTEwMTY2/pdf",
+      "tally": {
+        "in_favor": 94,
+        "against": 0,
+        "abstain": 7
+      }
     },
     {
       "date": "2023-06-14",

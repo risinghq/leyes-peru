@@ -11,8 +11,13 @@
     {
       "date": "2005-06-09",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 12361/2004-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/261B3DF57ED79B6405256FA500758FB8"
+      "detail": "La ficha de seguimiento del Proyecto 12361/2004-CR imprime «Aprobado». · 64 votos a favor, 0 en contra y 3 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/426c6dbb6743fbbe0525747200757704/$FILE/AV12361090605.pdf#page=2",
+      "tally": {
+        "in_favor": 64,
+        "against": 0,
+        "abstain": 3
+      }
     },
     {
       "date": "2005-07-06",

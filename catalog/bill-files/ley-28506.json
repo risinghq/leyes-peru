@@ -6,14 +6,20 @@
     {
       "date": "2005-04-14",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 12212/2004-PE imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/BC3F25B62BC044BC05256F7F0074B8DE"
+      "detail": "La ficha de seguimiento del Proyecto 12212/2004-PE imprime «Aprobado - 1ra. votación». · 80 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/4f3079b8cab403b90525747a005a9efe/$FILE/AV12212140405.pdf#page=2",
+      "tally": {
+        "in_favor": 80,
+        "against": 0,
+        "abstain": 2
+      }
     },
     {
       "date": "2005-04-14",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
       "detail": "La ficha de seguimiento del Proyecto 12212/2004-PE imprime «Dispensado 2da Votación - Ac. N° 140-2004-2005/Junta de Portavoces».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/BC3F25B62BC044BC05256F7F0074B8DE"
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/BC3F25B62BC044BC05256F7F0074B8DE",
+      "without_tally": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración."
     },
     {
       "date": "2005-05-08",

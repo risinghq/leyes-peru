@@ -32,7 +32,8 @@
       "date": "2023-05-11",
       "state": "APROBADO 1ERA. VOTACIÓN",
       "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN DEL TEXTO SUSTITUTORIO (APROBADA)",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTAyMTM0/pdf"
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTAyMTM0/pdf",
+      "without_tally": "La hoja es de una reconsideración que el Pleno rechazó, por 24 votos a favor, 80 en contra y 1 abstención. El portal la anota como aprobada."
     },
     {
       "date": "2023-04-13",

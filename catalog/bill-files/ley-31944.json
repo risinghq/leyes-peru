@@ -22,8 +22,13 @@
     {
       "date": "2023-11-02",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL NUEVO TEXTO DE LA AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc3ODA2/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL NUEVO TEXTO DE LA AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO · 106 votos a favor, 1 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc3ODA2/pdf",
+      "tally": {
+        "in_favor": 106,
+        "against": 1,
+        "abstain": 2
+      }
     },
     {
       "date": "2023-11-02",
@@ -84,8 +89,13 @@
     {
       "date": "2022-11-03",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc2NDIy/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO · 104 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc2NDIy/pdf",
+      "tally": {
+        "in_favor": 104,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2022-11-02",

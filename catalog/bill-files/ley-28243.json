@@ -16,14 +16,24 @@
     {
       "date": "2004-01-28",
       "state": "APROBADO EN EL PLENO",
-      "detail": "La ficha de seguimiento del Proyecto 03927/2002-CR imprime «Aprobado - Pleno;ampl.legislatura».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/0A910162E7942FC605256D24007A9F27"
+      "detail": "La ficha de seguimiento del Proyecto 03927/2002-CR imprime «Aprobado - Pleno;ampl.legislatura». · 77 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/482f6b6c354215b4052574b8006fad32/$FILE/AV03927280104.pdf#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2004-05-26",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 03927/2002-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/0A910162E7942FC605256D24007A9F27"
+      "detail": "La ficha de seguimiento del Proyecto 03927/2002-CR imprime «Aprobado». · 90 votos a favor, 0 en contra y 4 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/2d58e464dc3b11fa052574b800706971/$FILE/AV03927260504.pdf#page=2",
+      "tally": {
+        "in_favor": 90,
+        "against": 0,
+        "abstain": 4
+      }
     },
     {
       "date": "2004-06-01",

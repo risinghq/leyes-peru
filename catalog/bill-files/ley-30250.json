@@ -6,14 +6,24 @@
     {
       "date": "2014-09-11",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 02833/2013-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/AC85C4F4B6264F12052583850063A839"
+      "detail": "La ficha de seguimiento del Proyecto 02833/2013-CR imprime «Aprobado 1ra. votación». · 66 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/1dd2b4ecb727f59c05257d71005bd00b/$FILE/AV0283311092014.pdf#page=2",
+      "tally": {
+        "in_favor": 66,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2014-09-11",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 02833/2013-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/AC85C4F4B6264F12052583850063A839"
+      "detail": "La ficha de seguimiento del Proyecto 02833/2013-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 39 votos a favor, 26 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/d7eaba0b7d96a9ad05257d71005bf40b/$FILE/ESV0283311092014.pdf#page=2",
+      "tally": {
+        "in_favor": 39,
+        "against": 26,
+        "abstain": 1
+      }
     },
     {
       "date": "2014-10-02",

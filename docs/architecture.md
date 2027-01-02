@@ -308,8 +308,9 @@ An approval holds its tally as numbers in `tally`. The check accepts a tally
 only on an approval. The votes in favor must exceed those against, the sum must
 fit in the legal number, and each number must appear in `detail`. A source that
 prints no votes against or no abstentions leaves that count out: an absent count
-is not a zero. An approval without `tally` has no printed count, or one that
-nobody has read yet.
+is not a zero. An approval whose source gives no count says why in
+`without_tally`. One with neither field is a vote that nobody has read yet.
+`python -m laws coverage` counts the three cases by period.
 
 `tally` is the printed electronic result. It leaves out the votes stated aloud
 afterwards. When those votes decided the approval, as in the 35 to 35 of the

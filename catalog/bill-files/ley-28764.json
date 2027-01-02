@@ -6,20 +6,31 @@
     {
       "date": "2005-12-01",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 13904/2005-CR imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/9FF221A72CD580910525709E0069DB99"
+      "detail": "La ficha de seguimiento del Proyecto 13904/2005-CR imprime «Aprobado - 1ra. votación». · 62 votos a favor, 2 en contra y 6 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/1f788212ddaf9de30525744700724830/$FILE/AV13904011205.pdf#page=2",
+      "tally": {
+        "in_favor": 62,
+        "against": 2,
+        "abstain": 6
+      }
     },
     {
       "date": "2005-12-01",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
       "detail": "La ficha de seguimiento del Proyecto 13904/2005-CR imprime «Dispensado 2da Votación - Ac. N° 68-2005-2006/ JUNTA PORTAVOCES».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/9FF221A72CD580910525709E0069DB99"
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/9FF221A72CD580910525709E0069DB99",
+      "without_tally": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración."
     },
     {
       "date": "2006-06-15",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 13904/2005-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/9FF221A72CD580910525709E0069DB99"
+      "detail": "La ficha de seguimiento del Proyecto 13904/2005-CR imprime «Aprobado». · 60 votos a favor, 4 en contra y 10 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/26c08699dd163d89052574470072b2d0/$FILE/AV13904150606.pdf#page=2",
+      "tally": {
+        "in_favor": 60,
+        "against": 4,
+        "abstain": 10
+      }
     },
     {
       "date": "2006-06-23",

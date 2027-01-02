@@ -9,8 +9,13 @@
     {
       "date": "2006-04-20",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 05300/2002-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/D125F30D2F1E9CAD05256D24007AA85D"
+      "detail": "La ficha de seguimiento del Proyecto 05300/2002-CR imprime «Aprobado». · 57 votos a favor, 0 en contra y 9 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/19b281c7e56de2d80525744500524c43/$FILE/AV5300200406.pdf#page=2",
+      "tally": {
+        "in_favor": 57,
+        "against": 0,
+        "abstain": 9
+      }
     },
     {
       "date": "2006-05-19",

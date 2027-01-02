@@ -8,20 +8,35 @@
     {
       "date": "2016-04-20",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 04463/2014-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/D1D878306B59D545052583850063B236"
+      "detail": "La ficha de seguimiento del Proyecto 04463/2014-CR imprime «Aprobado 1ra. votación». · 62 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/f7c8cd7129b6f81e052580bb00635cf7/$FILE/AV0446320160420.pdf#page=2",
+      "tally": {
+        "in_favor": 62,
+        "against": 0,
+        "abstain": 2
+      }
     },
     {
       "date": "2016-04-20",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 04463/2014-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/D1D878306B59D545052583850063B236"
+      "detail": "La ficha de seguimiento del Proyecto 04463/2014-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 63 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/3a0921dccb335077052580bb006387f8/$FILE/ESV0446320160420.pdf#page=2",
+      "tally": {
+        "in_favor": 63,
+        "against": 0,
+        "abstain": 1
+      }
     },
     {
       "date": "2016-05-26",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 04463/2014-CR imprime «Aprobado - el Allanamiento».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/D1D878306B59D545052583850063B236"
+      "detail": "La ficha de seguimiento del Proyecto 04463/2014-CR imprime «Aprobado - el Allanamiento». · 67 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/e704ef378942f74a052580bb00606fab/$FILE/AV0446320160526.pdf#page=2",
+      "tally": {
+        "in_favor": 67,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2016-06-29",

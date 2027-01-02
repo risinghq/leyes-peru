@@ -292,6 +292,8 @@ def step_fields(step):
         yield step["source"]
     if vote_sheets.has_list(step):
         yield f"votes/laws/{vote_sheets.path_of(step).name}"
+    if "without_tally" in step:
+        yield f'No count: {step["without_tally"]}'
     if "without_list" in step:
         yield f'No list of names: {step["without_list"]}'
 

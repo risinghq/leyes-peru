@@ -6,8 +6,13 @@
     {
       "date": "2013-05-09",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01110/2011-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/6E8287DB4E58A5D60525838500639DAF"
+      "detail": "La ficha de seguimiento del Proyecto 01110/2011-CR imprime «Aprobado 1ra. votación». · 78 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/17be16cb867d8d8a05257b8e00541c61/$FILE/AV0111009052013.pdf#page=2",
+      "tally": {
+        "in_favor": 78,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2013-06-05",

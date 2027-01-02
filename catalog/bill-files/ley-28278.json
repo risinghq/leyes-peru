@@ -31,20 +31,31 @@
     {
       "date": "2004-06-03",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01511/2001-PE imprime «Aprobado - 1ra.votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/9D840B7F925D5C7105256D24007A8DAD"
+      "detail": "La ficha de seguimiento del Proyecto 01511/2001-PE imprime «Aprobado - 1ra.votación». · 75 votos a favor, 1 en contra y 9 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/b7a31bd156d22bb0052574c20065b833/$FILE/AV01511030604.pdf#page=2",
+      "tally": {
+        "in_favor": 75,
+        "against": 1,
+        "abstain": 9
+      }
     },
     {
       "date": "2004-06-17",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
       "detail": "La ficha de seguimiento del Proyecto 01511/2001-PE imprime «Aprobado - 1ra.votac.arts.22º,24º,75º y 76º».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/9D840B7F925D5C7105256D24007A8DAD"
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/9D840B7F925D5C7105256D24007A8DAD",
+      "without_tally": "El Pleno votó los artículos por separado: el 22, por 67 votos a favor, 13 en contra y 15 abstenciones; el 75 y el 76, por 85 a favor y 13 en contra."
     },
     {
       "date": "2004-06-17",
       "state": "APROBADO EN SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01511/2001-PE imprime «Aprobado - 2da.votac.excepto arts. 22º,24º, 75º y 76º».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/9D840B7F925D5C7105256D24007A8DAD"
+      "detail": "La ficha de seguimiento del Proyecto 01511/2001-PE imprime «Aprobado - 2da.votac.excepto arts. 22º,24º, 75º y 76º». · 81 votos a favor, 6 en contra y 14 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/5461b3fc095a43b8052574c2006bf10d/$FILE/AVSV01511170604.pdf#page=2",
+      "tally": {
+        "in_favor": 81,
+        "against": 6,
+        "abstain": 14
+      }
     },
     {
       "date": "2004-07-16",

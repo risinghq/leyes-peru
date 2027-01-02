@@ -6,14 +6,24 @@
     {
       "date": "2009-12-17",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 03687/2009-PE imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/CB8D77782A253788052576730076A9AE"
+      "detail": "La ficha de seguimiento del Proyecto 03687/2009-PE imprime «Aprobado - 1ra. votación». · 77 votos a favor, 1 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/be550e090a298c13052576c40070124f/$FILE/AV03687171209.pdf#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 1,
+        "abstain": 0
+      }
     },
     {
       "date": "2009-12-17",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 03687/2009-PE imprime «Dispensado 2da Votación - Ac. Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/CB8D77782A253788052576730076A9AE"
+      "detail": "La ficha de seguimiento del Proyecto 03687/2009-PE imprime «Dispensado 2da Votación - Ac. Pleno». · 73 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/4d6230c4254b38e0052576c4007035e9/$FILE/AVSV03687171209.pdf#page=2",
+      "tally": {
+        "in_favor": 73,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2009-12-31",

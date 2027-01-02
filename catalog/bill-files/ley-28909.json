@@ -6,14 +6,20 @@
     {
       "date": "2006-11-30",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00641/2006-CR imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/89AADD38602A4E1305257222006F461B"
+      "detail": "La ficha de seguimiento del Proyecto 00641/2006-CR imprime «Aprobado - 1ra. votación». · 62 votos a favor, 9 en contra y 9 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/2dc295d13bfbbc140525723700568671/$FILE/AV00641301106.pdf#page=2",
+      "tally": {
+        "in_favor": 62,
+        "against": 9,
+        "abstain": 9
+      }
     },
     {
       "date": "2006-11-30",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
       "detail": "La ficha de seguimiento del Proyecto 00641/2006-CR imprime «Dispensado 2da Votación - Ac. JUNTA PORTAVOCES».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/89AADD38602A4E1305257222006F461B"
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/89AADD38602A4E1305257222006F461B",
+      "without_tally": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración."
     },
     {
       "date": "2006-12-02",

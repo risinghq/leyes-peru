@@ -19,8 +19,13 @@
     {
       "date": "2004-06-30",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 10738/2003-PE imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/7E036C7E5063D27C05256EA9000154ED"
+      "detail": "La ficha de seguimiento del Proyecto 10738/2003-PE imprime «Aprobado». · 79 votos a favor, 4 en contra y 8 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/bb5ef751d8d2c4dd052574c2005182bd/$FILE/AV10738300604.pdf#page=2",
+      "tally": {
+        "in_favor": 79,
+        "against": 4,
+        "abstain": 8
+      }
     },
     {
       "date": "2004-07-22",

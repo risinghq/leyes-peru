@@ -20,8 +20,13 @@
     {
       "date": "2022-11-03",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Njc4Njk=/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 72 votos a favor, 26 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTczODA=/pdf",
+      "tally": {
+        "in_favor": 72,
+        "against": 26,
+        "abstain": 5
+      }
     },
     {
       "date": "2022-10-24",

@@ -6,14 +6,24 @@
     {
       "date": "2008-05-08",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01844/2007-PE imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/F7F6BAC919D0CCF60525738D005A89CA"
+      "detail": "La ficha de seguimiento del Proyecto 01844/2007-PE imprime «Aprobado - 1ra. votación». · 77 votos a favor, 0 en contra y 19 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/fd0adddaaf4326e305257448007493c2/$FILE/AV01844080508.pdf#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 0,
+        "abstain": 19
+      }
     },
     {
       "date": "2008-05-08",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01844/2007-PE imprime «Dispensado 2da Votación - Ac. Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/F7F6BAC919D0CCF60525738D005A89CA"
+      "detail": "La ficha de seguimiento del Proyecto 01844/2007-PE imprime «Dispensado 2da Votación - Ac. Pleno». · 62 votos a favor, 3 en contra y 27 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/aa310e31e09f8c6b052574480074b086/$FILE/AVSV01844080508.pdf#page=2",
+      "tally": {
+        "in_favor": 62,
+        "against": 3,
+        "abstain": 27
+      }
     },
     {
       "date": "2008-05-16",

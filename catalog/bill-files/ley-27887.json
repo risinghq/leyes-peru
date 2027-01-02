@@ -36,13 +36,15 @@
       "date": "2002-07-17",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
       "detail": "La ficha de seguimiento del Proyecto 00507/2001-CR imprime «Dispensado 2da Votación - Ac.Junta de Portavoces».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/E7E2280CBE90B0C905256D24007A86A4"
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/E7E2280CBE90B0C905256D24007A86A4",
+      "without_tally": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración."
     },
     {
       "date": "2002-09-26",
       "state": "APROBADO EN EL PLENO",
-      "detail": "El Pleno aprobó el texto por unanimidad. El Diario de los Debates no imprime cifras.",
-      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/40071649dbfb3cc30525747c006eb05d/$FILE/TSP13-A260902.pdf#page=66"
+      "detail": "El Pleno aprobó el texto por unanimidad.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/40071649dbfb3cc30525747c006eb05d/$FILE/TSP13-A260902.pdf#page=66",
+      "without_tally": "El Diario de los Debates no imprime cifras."
     },
     {
       "date": "2002-12-12",

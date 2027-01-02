@@ -6,14 +6,20 @@
     {
       "date": "2007-01-10",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00084/2006-CGR imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/4C1849650C87F1F2052571DA0003780C"
+      "detail": "La ficha de seguimiento del Proyecto 00084/2006-CGR imprime «Aprobado - 1ra. votación». · 71 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/03aa1e083969f4b9052572920054bcda/$FILE/AV00084100107.pdf#page=2",
+      "tally": {
+        "in_favor": 71,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2007-01-11",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
       "detail": "La ficha de seguimiento del Proyecto 00084/2006-CGR imprime «Dispensado 2da Votación - Ac. JUNTA PORTAVOCES».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/4C1849650C87F1F2052571DA0003780C"
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/4C1849650C87F1F2052571DA0003780C",
+      "without_tally": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración."
     },
     {
       "date": "2007-02-02",

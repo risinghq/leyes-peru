@@ -6,8 +6,13 @@
     {
       "date": "2002-08-28",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 01733/2001-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/50B522A5A9F444B905256D24007A8F40"
+      "detail": "La ficha de seguimiento del Proyecto 01733/2001-CR imprime «Aprobado». · 75 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/6b8287e8c4628555052575200071041b/$FILE/AV01733280802.pdf#page=2",
+      "tally": {
+        "in_favor": 75,
+        "against": 0,
+        "abstain": 2
+      }
     },
     {
       "date": "2002-09-21",

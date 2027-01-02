@@ -6,14 +6,24 @@
     {
       "date": "2006-10-26",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00025/2006-CR imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/5F3597BE31DA85AC052571C500625B40"
+      "detail": "La ficha de seguimiento del Proyecto 00025/2006-CR imprime «Aprobado - 1ra. votación». · 55 votos a favor, 43 en contra y 5 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/af5c791aa7c13b49052572180059df89/$FILE/AV00025261006.pdf#page=2",
+      "tally": {
+        "in_favor": 55,
+        "against": 43,
+        "abstain": 5
+      }
     },
     {
       "date": "2006-11-02",
       "state": "APROBADO EN SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00025/2006-CR imprime «Aprobado - 2da. votación, pendiente de votación los artículos modificados/05-12-06 aprobado el artículo 1º y exonerado por el Pleno de 2da. votación/aprobado el artículo 9º en segunda votación.».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/5F3597BE31DA85AC052571C500625B40"
+      "detail": "La ficha de seguimiento del Proyecto 00025/2006-CR imprime «Aprobado - 2da. votación, pendiente de votación los artículos modificados/05-12-06 aprobado el artículo 1º y exonerado por el Pleno de 2da. votación/aprobado el artículo 9º en segunda votación.». · 64 votos a favor, 41 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/d0180ee93c8627aa0525721b006fc5f8/$FILE/AV00025021106.pdf#page=2",
+      "tally": {
+        "in_favor": 64,
+        "against": 41,
+        "abstain": 1
+      }
     },
     {
       "date": "2006-12-08",

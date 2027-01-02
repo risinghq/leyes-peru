@@ -8,14 +8,24 @@
     {
       "date": "2010-06-23",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 03955/2009-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/12E0D6DC521663C1052576FF007703E2"
+      "detail": "La ficha de seguimiento del Proyecto 03955/2009-CR imprime «Aprobado 1ra. votación». · 75 votos a favor, 8 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/c82880a71095d75005257766005526eb/$FILE/AV0395523062010.pdf#page=2",
+      "tally": {
+        "in_favor": 75,
+        "against": 8,
+        "abstain": 0
+      }
     },
     {
       "date": "2010-06-23",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 03955/2009-CR imprime «Dispensado 2da Votación - Ac. Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/12E0D6DC521663C1052576FF007703E2"
+      "detail": "La ficha de seguimiento del Proyecto 03955/2009-CR imprime «Dispensado 2da Votación - Ac. Pleno». · 67 votos a favor, 5 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/221531b7cf5d4daa05257766005558a1/$FILE/AV0395523062010.-.pdf#page=2",
+      "tally": {
+        "in_favor": 67,
+        "against": 5,
+        "abstain": 1
+      }
     },
     {
       "date": "2010-06-29",

@@ -6,14 +6,24 @@
     {
       "date": "2007-11-08",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00277/2006-CR imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/944BBCBBCFAA5C73052571EE0059B758"
+      "detail": "La ficha de seguimiento del Proyecto 00277/2006-CR imprime «Aprobado - 1ra. votación». · 65 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/44d28739edf9d950052573980058ee97/$FILE/AV00277081107.pdf#page=2",
+      "tally": {
+        "in_favor": 65,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2007-11-08",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00277/2006-CR imprime «Dispensado 2da Votación - Ac. Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/944BBCBBCFAA5C73052571EE0059B758"
+      "detail": "La ficha de seguimiento del Proyecto 00277/2006-CR imprime «Dispensado 2da Votación - Ac. Pleno». · 56 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/4d00b257249b8a010525739800593220/$FILE/AVSV00277081107.pdf#page=2",
+      "tally": {
+        "in_favor": 56,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2007-11-18",

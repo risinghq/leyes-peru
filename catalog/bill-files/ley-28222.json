@@ -9,8 +9,13 @@
     {
       "date": "2004-04-22",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 01022/2001-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/67EC4574175DB5BF05256D24007A8A34"
+      "detail": "La ficha de seguimiento del Proyecto 01022/2001-CR imprime «Aprobado». · 70 votos a favor, 1 en contra y 4 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/0bfcceb01b10483b052574d0000952dd/$FILE/AV01022220404.pdf#page=2",
+      "tally": {
+        "in_favor": 70,
+        "against": 1,
+        "abstain": 4
+      }
     },
     {
       "date": "2004-05-18",

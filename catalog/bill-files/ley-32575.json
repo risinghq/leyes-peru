@@ -19,14 +19,24 @@
     {
       "date": "2026-03-12",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk5ODk3/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 76 votos a favor, 1 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk5ODk3/pdf",
+      "tally": {
+        "in_favor": 76,
+        "against": 1,
+        "abstain": 0
+      }
     },
     {
       "date": "2026-03-12",
       "state": "APROBADO 1ERA. VOTACIÓN",
-      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk5ODkx/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 80 votos a favor, 1 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzc5NzAx/pdf",
+      "tally": {
+        "in_favor": 80,
+        "against": 1,
+        "abstain": 1
+      }
     },
     {
       "date": "2026-03-10",

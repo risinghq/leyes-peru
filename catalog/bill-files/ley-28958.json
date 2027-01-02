@@ -12,8 +12,13 @@
     {
       "date": "2007-01-11",
       "state": "APROBADO EN SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00104/2006-PE imprime «Aprobado - 2da. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/70D226D2BCD62BC1052571DC005935E6"
+      "detail": "La ficha de seguimiento del Proyecto 00104/2006-PE imprime «Aprobado - 2da. votación». · 46 votos a favor, 11 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/afe281a7049a585a052572950051c045/$FILE/AVSV00104110107.pdf#page=2",
+      "tally": {
+        "in_favor": 46,
+        "against": 11,
+        "abstain": 2
+      }
     },
     {
       "date": "2007-01-20",

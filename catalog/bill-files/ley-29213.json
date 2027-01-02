@@ -6,14 +6,24 @@
     {
       "date": "2008-03-27",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01510/2007-PE imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/3093CB0B02338F3C0525733F005D32C9"
+      "detail": "La ficha de seguimiento del Proyecto 01510/2007-PE imprime «Aprobado - 1ra. votación». · 64 votos a favor, 17 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/3bfbc79e69455d71052574250055ce76/$FILE/AV01510270308.pdf#page=2",
+      "tally": {
+        "in_favor": 64,
+        "against": 17,
+        "abstain": 1
+      }
     },
     {
       "date": "2008-03-27",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01510/2007-PE imprime «Dispensado 2da Votación - AC. Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/3093CB0B02338F3C0525733F005D32C9"
+      "detail": "La ficha de seguimiento del Proyecto 01510/2007-PE imprime «Dispensado 2da Votación - AC. Pleno». · 43 votos a favor, 24 en contra y 3 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/a94a789ebc3c48530525742500561fd0/$FILE/AVSV01510270308.pdf#page=2",
+      "tally": {
+        "in_favor": 43,
+        "against": 24,
+        "abstain": 3
+      }
     },
     {
       "date": "2008-04-18",

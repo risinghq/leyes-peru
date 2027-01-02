@@ -6,8 +6,13 @@
     {
       "date": "1998-12-10",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 04010/1998-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/2E120B4CFFE92FF605256CE1006A35AD"
+      "detail": "La ficha de seguimiento del Proyecto 04010/1998-CR imprime «Aprobado». · 67 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/fe5c6739a419ee240525806c0070d640/$FILE/AV0401019981210.pdf#page=2",
+      "tally": {
+        "in_favor": 67,
+        "against": 0,
+        "abstain": 2
+      }
     },
     {
       "date": "1998-12-30",

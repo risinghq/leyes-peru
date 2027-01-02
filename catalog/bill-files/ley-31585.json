@@ -37,7 +37,8 @@
       "date": "2022-09-15",
       "state": "APROBADO",
       "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · El portal publica en este paso tres oficios de congresistas y no la hoja de votación",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDg4MzI=/pdf"
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDg4MzI=/pdf",
+      "without_tally": "El portal publica en este paso tres oficios de congresistas y no la hoja de votación."
     },
     {
       "date": "2022-09-15",

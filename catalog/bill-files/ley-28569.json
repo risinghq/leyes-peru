@@ -15,20 +15,35 @@
     {
       "date": "2004-12-17",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 04329/2002-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/2FDE368A3D8EF04205256D24007AA215"
+      "detail": "La ficha de seguimiento del Proyecto 04329/2002-CR imprime «Aprobado». · 75 votos a favor, 1 en contra y 8 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/896f9cbfb34c2ea0052574710072fc53/$FILE/AV04329171204.pdf#page=2",
+      "tally": {
+        "in_favor": 75,
+        "against": 1,
+        "abstain": 8
+      }
     },
     {
       "date": "2005-06-02",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 04329/2002-CR imprime «Aprobado - 1ra.votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/2FDE368A3D8EF04205256D24007AA215"
+      "detail": "La ficha de seguimiento del Proyecto 04329/2002-CR imprime «Aprobado - 1ra.votación». · 49 votos a favor, 2 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/137b1210bad89f0d0525747100738abd/$FILE/AV04329020605.pdf#page=2",
+      "tally": {
+        "in_favor": 49,
+        "against": 2,
+        "abstain": 1
+      }
     },
     {
       "date": "2005-06-08",
       "state": "APROBADO EN SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 04329/2002-CR imprime «Aprobado - 2da. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/2FDE368A3D8EF04205256D24007AA215"
+      "detail": "La ficha de seguimiento del Proyecto 04329/2002-CR imprime «Aprobado - 2da. votación». · 57 votos a favor, 4 en contra y 4 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/32f7930588e851dd052574710073b3d1/$FILE/AVSV04329080605.pdf#page=2",
+      "tally": {
+        "in_favor": 57,
+        "against": 4,
+        "abstain": 4
+      }
     },
     {
       "date": "2005-07-05",

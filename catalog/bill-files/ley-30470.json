@@ -6,14 +6,24 @@
     {
       "date": "2016-05-26",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 05290/2015-DP imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/A9A31FE3225C4877052583850063B74B"
+      "detail": "La ficha de seguimiento del Proyecto 05290/2015-DP imprime «Aprobado 1ra. votación». · 58 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/e21da3b7485f652a0525803a004dd696/$FILE/AV0529020160526.pdf#page=2",
+      "tally": {
+        "in_favor": 58,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2016-05-26",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 05290/2015-DP imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/A9A31FE3225C4877052583850063B74B"
+      "detail": "La ficha de seguimiento del Proyecto 05290/2015-DP imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 55 votos a favor, 0 en contra y 5 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/d90233b4a8c5ac290525803a004e13fb/$FILE/ESV0529020160526.pdf#page=2",
+      "tally": {
+        "in_favor": 55,
+        "against": 0,
+        "abstain": 5
+      }
     },
     {
       "date": "2016-06-22",

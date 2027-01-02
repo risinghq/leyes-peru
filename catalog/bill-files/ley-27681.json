@@ -18,8 +18,13 @@
     {
       "date": "2002-03-06",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 00219/2001-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/13525E0E54252F4105256D24007A84AC"
+      "detail": "La ficha de seguimiento del Proyecto 00219/2001-CR imprime «Aprobado». · 76 votos a favor, 2 en contra y 25 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/0d905ddee126c5b9052575bb005997df/$FILE/AV00219060302.pdf#page=2",
+      "tally": {
+        "in_favor": 76,
+        "against": 2,
+        "abstain": 25
+      }
     },
     {
       "date": "2002-03-08",

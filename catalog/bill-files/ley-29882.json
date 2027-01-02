@@ -6,8 +6,13 @@
     {
       "date": "2012-05-23",
       "state": "APROBADO",
-      "detail": "El Pleno aprobó la reconsideración de la votación del 10 de noviembre de 2011, por 88 votos a favor, uno en contra y ninguna abstención. No es una votación del texto.",
-      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/7cebf8f23b0a28c605257a4c0070a24a/$FILE/AVR0051023052012.pdf#page=2"
+      "detail": "El Pleno aprobó la reconsideración de la votación del 10 de noviembre de 2011, por 88 votos a favor, uno en contra y ninguna abstención. No es una votación del texto. · 88 votos a favor, 1 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/7cebf8f23b0a28c605257a4c0070a24a/$FILE/AVR0051023052012.pdf#page=2",
+      "tally": {
+        "in_favor": 88,
+        "against": 1,
+        "abstain": 0
+      }
     },
     {
       "date": "2012-05-23",

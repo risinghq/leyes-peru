@@ -15,13 +15,19 @@
       "date": "2007-08-23",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
       "detail": "La ficha de seguimiento del Proyecto 01029/2006-CR imprime «Dispensado 2da Votación - Acuerdo N° 11-2007-2008/JUNTA PORTAVOCES-CR».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/224697B2CEE7BB06052572920072D0C5"
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/224697B2CEE7BB06052572920072D0C5",
+      "without_tally": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración."
     },
     {
       "date": "2008-03-27",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 01029/2006-CR imprime «Aprobado - Reconsideración a la votación/10-04-08 retirada la reconsideración a la votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/224697B2CEE7BB06052572920072D0C5"
+      "detail": "La ficha de seguimiento del Proyecto 01029/2006-CR imprime «Aprobado - Reconsideración a la votación/10-04-08 retirada la reconsideración a la votación». · 59 votos a favor, 23 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/4e43ad76b56e87ce05257425005211a5/$FILE/AV01029270308.pdf#page=2",
+      "tally": {
+        "in_favor": 59,
+        "against": 23,
+        "abstain": 1
+      }
     },
     {
       "date": "2008-04-23",

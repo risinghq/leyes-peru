@@ -6,8 +6,13 @@
     {
       "date": "2001-12-18",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 01312/2001-PE imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/4B6E5AF9384CD06C05256D24007A8C3B"
+      "detail": "La ficha de seguimiento del Proyecto 01312/2001-PE imprime «Aprobado». · 51 votos a favor, 0 en contra y 8 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/e3474eb2379dcdd6052575c1007a1bda/$FILE/AV01312181201.pdf#page=2",
+      "tally": {
+        "in_favor": 51,
+        "against": 0,
+        "abstain": 8
+      }
     },
     {
       "date": "2002-01-11",

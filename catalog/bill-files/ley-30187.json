@@ -8,20 +8,35 @@
     {
       "date": "2013-06-06",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01774/2012-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/6B9E2E216C10870E052583850063A1C2"
+      "detail": "La ficha de seguimiento del Proyecto 01774/2012-CR imprime «Aprobado 1ra. votación». · 77 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/5adac6369049acdf05257b8e006fae2c/$FILE/AV0177406062013.pdf#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 0,
+        "abstain": 1
+      }
     },
     {
       "date": "2014-04-03",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01774/2012-CR imprime «Aprobado 1ra. votación - el Nuevo Texto Sustitutorio».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/6B9E2E216C10870E052583850063A1C2"
+      "detail": "La ficha de seguimiento del Proyecto 01774/2012-CR imprime «Aprobado 1ra. votación - el Nuevo Texto Sustitutorio». · 86 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/2133e11527126aff05257cd7007541d6/$FILE/AV0177403042014.pdf#page=2",
+      "tally": {
+        "in_favor": 86,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2014-04-03",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01774/2012-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/6B9E2E216C10870E052583850063A1C2"
+      "detail": "La ficha de seguimiento del Proyecto 01774/2012-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 63 votos a favor, 22 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/fa2f3cbcb45e35b605257cd70075605e/$FILE/ESV0177403042014.pdf#page=2",
+      "tally": {
+        "in_favor": 63,
+        "against": 22,
+        "abstain": 0
+      }
     },
     {
       "date": "2014-05-06",

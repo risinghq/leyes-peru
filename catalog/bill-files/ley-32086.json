@@ -68,8 +68,13 @@
     {
       "date": "2023-11-16",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO (EXONERADO DE SEGUNDA VOTACIÓN)",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU5NTU2/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO (EXONERADO DE SEGUNDA VOTACIÓN) · 104 votos a favor, 0 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU5NTcw/pdf",
+      "tally": {
+        "in_favor": 104,
+        "against": 0,
+        "abstain": 6
+      }
     },
     {
       "date": "2023-11-16",

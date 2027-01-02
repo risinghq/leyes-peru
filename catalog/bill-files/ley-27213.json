@@ -9,8 +9,13 @@
     {
       "date": "1999-12-02",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 04994/1999-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/5D45D52047602ED305256CE1006A5AB0"
+      "detail": "La ficha de seguimiento del Proyecto 04994/1999-CR imprime «Aprobado». · 80 votos a favor, 4 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/47aa38e570dbc97e05257e8b00627fde/$FILE/AV04994991202.PDF#page=2",
+      "tally": {
+        "in_favor": 80,
+        "against": 4,
+        "abstain": 0
+      }
     },
     {
       "date": "1999-12-08",

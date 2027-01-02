@@ -1,6 +1,7 @@
 """The votes of the reforms, and the lists of names read from vote sheets and minutes."""
 
 import csv
+import json
 import shutil
 import unittest
 from pathlib import Path
@@ -80,11 +81,33 @@ def voters(file):
 
 
 class VoteSheetTest(WithChecks):
+    FILE = "catalog/bill-files/ley-31347.json"
+
     def setUp(self):
         super().setUp()
         self.step = step_of("ley-31347", "APROBADO EN PRIMERA VOTACIÓN")
         self.list = self.copy / vote_sheets.path_of(self.step).relative_to(ROOT)
         self.original = self.list.read_text(encoding="utf-8")
+
+    def current_step(self):
+        steps = self.read(self.FILE)["steps"]
+        return next(s for s in steps if (s["date"], s["state"]) == (self.step["date"], self.step["state"]))
+
+    def change_step(self, **fields):
+        """Write the step of the vote with other fields. A field that is None is left out."""
+        changed = {key: value for key, value in (self.step | fields).items() if value is not None}
+        record = self.read(self.FILE)
+        current = self.current_step()
+        record["steps"] = [changed if step == current else step for step in record["steps"]]
+        self.write(self.FILE, record)
+
+    def forget_the_count(self, **fields):
+        """Leave the vote as nobody had read its sheet, and return an empty folder for the readings."""
+        self.change_step(tally=None, **fields)
+        self.list.unlink(missing_ok=True)
+        readings = self.folder / "readings"
+        readings.mkdir(exist_ok=True)
+        return readings
 
     def test_a_count_without_a_list_or_a_reason_is_rejected_until_its_sheet_is_read(self):
         self.list.unlink()
@@ -99,17 +122,7 @@ class VoteSheetTest(WithChecks):
         self.assertEqual(self.list.read_text(encoding="utf-8"), self.original)
 
     def test_a_printed_total_is_only_taken_if_its_names_give_the_same_one(self):
-        file = "catalog/bill-files/ley-31347.json"
-        record = self.read(file)
-        step = next(step for step in record["steps"] if step == self.step)
-        detail = step["detail"]
-        expected = step.pop("tally")
-        # The tool reads the approvals with the names that the portal gives since 2021.
-        step["state"] = "APROBADO 1ERA. VOTACIÓN"
-        self.write(file, record)
-        self.list.unlink()
-        readings = self.folder / "readings"
-        readings.mkdir()
+        readings = self.forget_the_count()
         printed = READING.read_text(encoding="utf-8")
 
         counts = []
@@ -117,10 +130,68 @@ class VoteSheetTest(WithChecks):
             (readings / READING.name).write_text(reading, encoding="utf-8")
             result = run_module("tools.read_tallies", readings, root=self.copy)
             self.assertEqual(result.returncode, 0, result.stderr)
-            counts.append(next(s for s in self.read(file)["steps"] if s["state"] == step["state"]))
+            counts.append(self.current_step())
 
-        self.assertEqual([count.get("tally") for count in counts], [None, expected])
-        self.assertEqual(counts[1]["detail"], f"{detail} · 92 votos a favor, 0 en contra y 11 abstenciones")
+        self.assertEqual([count.get("tally") for count in counts], [None, self.step["tally"]])
+        self.assertEqual(
+            counts[1]["detail"], f'{self.step["detail"]} · 92 votos a favor, 0 en contra y 11 abstenciones'
+        )
+
+    def test_the_candidate_sheet_that_gives_the_count_becomes_the_source(self):
+        sheet = self.step["source"].partition("#")[0]
+        readings = self.forget_the_count(source="https://example.org/follow-up")
+        shutil.copy(READING, readings)
+        candidates = self.folder / "candidates.json"
+        candidates.write_text(json.dumps({f'ley-31347 {self.step["date"]}': [sheet]}), encoding="utf-8")
+
+        result = run_module("tools.read_tallies", readings, "--candidates", candidates, root=self.copy)
+
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(self.current_step()["tally"], self.step["tally"])
+        self.assertEqual(self.current_step()["source"], f"{sheet}#page=2")
+
+    def test_a_count_read_by_eye_or_a_reason_settles_an_approval_once(self):
+        self.forget_the_count()
+        read = self.folder / "read.tsv"
+        line = "\t".join(("ley-31347", self.step["date"], self.step["state"], ""))
+
+        read.write_text(f"{line}\tLa hoja es ilegible.\n", encoding="utf-8")
+        explained = run_module("tools.record_counts", read, root=self.copy)
+        reason = self.current_step().get("without_tally")
+        read.write_text(f"{line}\t92 0 11\n", encoding="utf-8")
+        repeated = run_module("tools.record_counts", read, root=self.copy)
+
+        self.assertEqual((explained.returncode, reason), (0, "La hoja es ilegible."), explained.stderr)
+        self.assertIn("0 approvals wait for ley-31347", repeated.stderr)
+        self.assertNotIn("tally", self.current_step())
+
+        self.forget_the_count()
+        counted = run_module("tools.record_counts", read, root=self.copy)
+
+        self.assertEqual(counted.returncode, 0, counted.stderr)
+        self.assertEqual(self.current_step()["tally"], self.step["tally"])
+
+    def test_the_detail_chooses_between_two_approvals_of_a_day_with_the_same_state(self):
+        self.forget_the_count()
+        record = self.read(self.FILE)
+        record["steps"].append(self.current_step() | {"detail": "Artículo 2."})
+        self.write(self.FILE, record)
+        read = self.folder / "read.tsv"
+
+        outcomes = []
+        for state in (self.step["state"], f'{self.step["state"]} | Artículo 2.'):
+            read.write_text(f'ley-31347\t{self.step["date"]}\t{state}\t\tLa hoja es ilegible.\n', encoding="utf-8")
+            outcomes.append(run_module("tools.record_counts", read, root=self.copy))
+
+        self.assertIn("2 approvals wait for ley-31347", outcomes[0].stderr)
+        self.assertEqual(outcomes[1].returncode, 0, outcomes[1].stderr)
+        self.assertEqual(self.read(self.FILE)["steps"][-1]["without_tally"], "La hoja es ilegible.")
+        self.assertNotIn("without_tally", self.current_step())
+
+    def test_a_reason_for_a_missing_count_is_rejected_beside_a_count(self):
+        self.change_step(without_tally="La hoja es ilegible.")
+
+        self.assertIn("reason for a missing count out of place in ley-31347, 2021-07-14", self.rejection())
 
     def test_a_list_that_does_not_add_up_to_its_count_is_rejected(self):
         self.list.write_text(self.original.replace(",abstain", ",in_favor", 1), encoding="utf-8")
@@ -128,12 +199,7 @@ class VoteSheetTest(WithChecks):
         self.assertIn("the list does not add up to the count of ley-31347, 2021-07-14", self.rejection())
 
     def test_a_count_with_a_list_cannot_be_declared_without_one(self):
-        file = "catalog/bill-files/ley-31347.json"
-        record = self.read(file)
-        for step in record["steps"]:
-            if step == self.step:
-                step["without_list"] = "La hoja solo imprime el total."
-        self.write(file, record)
+        self.change_step(without_list="La hoja solo imprime el total.")
 
         self.assertIn("list of a count that is declared without a list in ley-31347, 2021-07-14", self.rejection())
 

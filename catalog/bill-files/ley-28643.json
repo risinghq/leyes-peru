@@ -10,14 +10,20 @@
     {
       "date": "2005-12-01",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 13257/2004-CR imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/F80D86D166BE8F9B05257029000BC329"
+      "detail": "La ficha de seguimiento del Proyecto 13257/2004-CR imprime «Aprobado - 1ra. votación». · 76 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/55520b41969601a70525746000541fe2/$FILE/AV13257011205.pdf#page=2",
+      "tally": {
+        "in_favor": 76,
+        "against": 0,
+        "abstain": 2
+      }
     },
     {
       "date": "2005-12-07",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
       "detail": "La ficha de seguimiento del Proyecto 13257/2004-CR imprime «Dispensado 2da Votación - Ac. Junta de Portavoces».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/F80D86D166BE8F9B05257029000BC329"
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/F80D86D166BE8F9B05257029000BC329",
+      "without_tally": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración."
     },
     {
       "date": "2005-12-08",

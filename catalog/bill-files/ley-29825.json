@@ -6,14 +6,24 @@
     {
       "date": "2011-12-01",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00216/2011-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/58569035AEC17B720525838500627176"
+      "detail": "La ficha de seguimiento del Proyecto 00216/2011-CR imprime «Aprobado 1ra. votación». · 89 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/23432981a1dd34650525796400509ea4/$FILE/AV0021604122011.pdf#page=2",
+      "tally": {
+        "in_favor": 89,
+        "against": 0,
+        "abstain": 2
+      }
     },
     {
       "date": "2011-12-01",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00216/2011-CR imprime «Dispensado 2da Votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/58569035AEC17B720525838500627176"
+      "detail": "La ficha de seguimiento del Proyecto 00216/2011-CR imprime «Dispensado 2da Votación». · 77 votos a favor, 1 en contra y 3 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/14c91e6e1eba1696052579640050d626/$FILE/ESV0021601122011.pdf#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 1,
+        "abstain": 3
+      }
     },
     {
       "date": "2012-01-05",

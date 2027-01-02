@@ -10,7 +10,11 @@ from laws.corpus import records, require_https
 DIRECTORY = "catalog/bill-files"
 START_OF_PERIOD = "2021-07-27"
 PUBLISHED = "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO"
-APPROVAL = re.compile(r"\bAPROBAD[OA]\b|^EXONERADO DE SEGUNDA VOTACIÓN")
+# The portal also prints "NO APROBADO", and "PROPUESTA LEGISLATIVA APROBADA" for the letter that sends the text.
+APPROVAL = re.compile(r"^(?!NO\b|PROPUESTA\b).*\bAPROBAD[OA]\b|^EXONERADO DE SEGUNDA VOTACIÓN")
+# The typos "RECHAZDA" and "ALCAZÓ" are of the portal.
+PORTAL_VOTE = re.compile(r"^ASISTENCIA Y VOTACIÓN")
+FAILED_VOTE = re.compile(r"\bRECHAZA?DA\b|\bNO APROBADA\b|\bNO ALCAN?ZÓ\b")
 
 
 def catalog():
@@ -62,7 +66,24 @@ def units(law):
 
 
 def approvals(law):
-    return [step for step in bill_file(law).get("steps", ()) if APPROVAL.search(step["state"])]
+    return [step for step in bill_file(law).get("steps", ()) if is_approval(step)]
+
+
+def is_approval(step):
+    """Whether the step is a vote that approved something.
+
+    The portal prints on each step the state of the bill, not the result of the step: a letter or a rejected
+    reconsideration also says "APROBADO". Only its detail tells them apart.
+    """
+    if not APPROVAL.search(step["state"]):
+        return False
+    detail = step.get("detail", "")
+    return step["date"] < START_OF_PERIOD or bool(PORTAL_VOTE.search(detail) and not FAILED_VOTE.search(detail))
+
+
+def is_pending(step):
+    """Whether nobody has read the count of this approval, nor said why it has none."""
+    return is_approval(step) and "tally" not in step and "without_tally" not in step
 
 
 def linked_and_missing(key):
@@ -93,7 +114,7 @@ def verify_votes(law, step):
         raise ValueError(f"count in a step that is not an approval in {law}, {step['date']}: {step['state']}")
     verify_count(law, step, step["tally"])
     if "final_tally" not in step:
-        if not approves(step["tally"]):
+        if is_approval(step) and not approves(step["tally"]):
             raise ValueError(f"count contrary to the approval in {law}, {step['date']}: {step['tally']}")
         return
 
@@ -120,6 +141,12 @@ def verify_count(law, step, count):
         raise ValueError(f"count different from its detail in {law}, {step['date']}: {count}")
 
 
+def verify_missing_count(law, step):
+    """Require that a reason for a missing count belong to an approval that has none."""
+    if not is_approval(step) or "tally" in step or not step["without_tally"].strip():
+        raise ValueError(f"reason for a missing count out of place in {law}, {step['date']}: {step['state']}")
+
+
 def verify_gap(law, record):
     """Require an explanation of why the bill is missing, and that each known step cite its own source."""
     gap = record.get("gap")
@@ -143,6 +170,8 @@ def verify_steps(law, record, publication):
         date.fromisoformat(step["date"])
         if "source" in step:
             verify_source(step["source"])
+        if "without_tally" in step:
+            verify_missing_count(law, step)
         if "tally" in step:
             verify_votes(law, step)
         elif "without_list" in step:

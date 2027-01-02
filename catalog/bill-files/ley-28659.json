@@ -8,14 +8,20 @@
     {
       "date": "2005-12-15",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 14222/2005-PE imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/559173AF9B8AE66E052570D500794CA4"
+      "detail": "La ficha de seguimiento del Proyecto 14222/2005-PE imprime «Aprobado - 1ra. votación». · 63 votos a favor, 0 en contra y 5 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/e6c86e9dde56b1a4052574650068f609/$FILE/AV14222151205.pdf#page=2",
+      "tally": {
+        "in_favor": 63,
+        "against": 0,
+        "abstain": 5
+      }
     },
     {
       "date": "2005-12-15",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
       "detail": "La ficha de seguimiento del Proyecto 14222/2005-PE imprime «Dispensado 2da Votación - Ac. N° 88-2005-2006/JUNTA PORTAVOCES».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/559173AF9B8AE66E052570D500794CA4"
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/559173AF9B8AE66E052570D500794CA4",
+      "without_tally": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración."
     },
     {
       "date": "2005-12-29",

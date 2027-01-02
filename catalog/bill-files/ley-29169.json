@@ -6,14 +6,24 @@
     {
       "date": "2007-12-14",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01653/2007-PE imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/27FC856175B7509405257363004EFD14"
+      "detail": "La ficha de seguimiento del Proyecto 01653/2007-PE imprime «Aprobado - 1ra. votación». · 70 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/727e532e5e067978052573de00613346/$FILE/AV01653141207.pdf#page=2",
+      "tally": {
+        "in_favor": 70,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2007-12-14",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01653/2007-PE imprime «Dispensado 2da Votación - Ac. Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/27FC856175B7509405257363004EFD14"
+      "detail": "La ficha de seguimiento del Proyecto 01653/2007-PE imprime «Dispensado 2da Votación - Ac. Pleno». · 63 votos a favor, 11 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/a37c4ed096dbf431052573de006188e9/$FILE/AVSV01653141207.pdf#page=2",
+      "tally": {
+        "in_favor": 63,
+        "against": 11,
+        "abstain": 1
+      }
     },
     {
       "date": "2007-12-20",

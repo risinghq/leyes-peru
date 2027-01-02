@@ -16,14 +16,19 @@
     {
       "date": "2004-12-16",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La Junta de Portavoces exoneró al proyecto del trámite de doble votación.",
-      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c630844c09aeb85b05257496005b7317/$FILE/AJP05414161204.pdf"
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c630844c09aeb85b05257496005b7317/$FILE/AJP05414161204.pdf",
+      "without_tally": "La Junta de Portavoces exoneró al proyecto del trámite de doble votación."
     },
     {
       "date": "2004-12-16",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "El Pleno votó los Proyectos 05414, 11704, 11862 y 11864 a las 7:31 p. m.",
-      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/fdd6b3664b528ea905257496005afd94/$FILE/AV05414161204.pdf"
+      "detail": "El Pleno votó los Proyectos 05414, 11704, 11862 y 11864 a las 7:31 p. m. · 59 votos a favor, 7 en contra y 24 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/fdd6b3664b528ea905257496005afd94/$FILE/AV05414161204.pdf#page=2",
+      "tally": {
+        "in_favor": 59,
+        "against": 7,
+        "abstain": 24
+      }
     }
   ]
 }

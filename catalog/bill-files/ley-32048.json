@@ -48,8 +48,13 @@
     {
       "date": "2024-04-17",
       "state": "APROBADO 1ERA. VOTACIÓN",
-      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc1Mjc5/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 64 votos a favor, 32 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc1Mjc5/pdf",
+      "tally": {
+        "in_favor": 64,
+        "against": 32,
+        "abstain": 4
+      }
     },
     {
       "date": "2024-04-17",

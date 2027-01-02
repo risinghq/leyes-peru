@@ -63,14 +63,24 @@
     {
       "date": "2014-06-26",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00154/2011-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/63711FE479CF8E430525838500627115"
+      "detail": "La ficha de seguimiento del Proyecto 00154/2011-CR imprime «Aprobado 1ra. votación». · 55 votos a favor, 45 en contra y 3 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/d388dcbde94137b605257d10006dacce/$FILE/AV0015426062014.pdf#page=2",
+      "tally": {
+        "in_favor": 55,
+        "against": 45,
+        "abstain": 3
+      }
     },
     {
       "date": "2014-06-26",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00154/2011-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/63711FE479CF8E430525838500627115"
+      "detail": "La ficha de seguimiento del Proyecto 00154/2011-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 54 votos a favor, 43 en contra y 4 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/23a9b80d7f290b1405257d10006dcf77/$FILE/ESV0015426062014.pdf#page=2",
+      "tally": {
+        "in_favor": 54,
+        "against": 43,
+        "abstain": 4
+      }
     },
     {
       "date": "2014-07-09",

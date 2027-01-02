@@ -15,8 +15,13 @@
     {
       "date": "2004-01-29",
       "state": "APROBADA LA INSISTENCIA",
-      "detail": "La ficha de seguimiento del Proyecto 03555/2002-CR imprime «Aprobado - Pleno;ampl.legislatura;se aprobó insistencia».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/A8C3D8CD6009992905256D24007A9C69"
+      "detail": "La ficha de seguimiento del Proyecto 03555/2002-CR imprime «Aprobado - Pleno;ampl.legislatura;se aprobó insistencia». · 94 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/67ea36c9d8f4a203052574d500696595/$FILE/AV03555290104.pdf#page=2",
+      "tally": {
+        "in_favor": 94,
+        "against": 0,
+        "abstain": 2
+      }
     },
     {
       "date": "2004-02-03",

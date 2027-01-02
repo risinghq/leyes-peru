@@ -6,14 +6,24 @@
     {
       "date": "2007-10-04",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01365/2006-PE imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/861C09285BCCC76F052572F10058D732"
+      "detail": "La ficha de seguimiento del Proyecto 01365/2006-PE imprime «Aprobado - 1ra. votación». · 56 votos a favor, 0 en contra y 16 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/d90d79f0b19842c905257371007a6035/$FILE/AV01365041007.pdf#page=2",
+      "tally": {
+        "in_favor": 56,
+        "against": 0,
+        "abstain": 16
+      }
     },
     {
       "date": "2007-10-04",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01365/2006-PE imprime «Dispensado 2da Votación - Ac. Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/861C09285BCCC76F052572F10058D732"
+      "detail": "La ficha de seguimiento del Proyecto 01365/2006-PE imprime «Dispensado 2da Votación - Ac. Pleno». · 48 votos a favor, 15 en contra y 5 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/90c0458b7a53524a05257371007a71d9/$FILE/AVSV01365041007.pdf#page=2",
+      "tally": {
+        "in_favor": 48,
+        "against": 15,
+        "abstain": 5
+      }
     },
     {
       "date": "2007-10-30",

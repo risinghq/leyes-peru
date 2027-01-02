@@ -10,8 +10,13 @@
     {
       "date": "2005-06-15",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 13114/2004-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/71659FAABBCDE0FA052570120079BEE3"
+      "detail": "La ficha de seguimiento del Proyecto 13114/2004-CR imprime «Aprobado». · 65 votos a favor, 12 en contra y 15 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/d5baf3bc742e0ead0525746d005f0c06/$FILE/AV13114150605.pdf#page=2",
+      "tally": {
+        "in_favor": 65,
+        "against": 12,
+        "abstain": 15
+      }
     },
     {
       "date": "2005-06-16",

@@ -10,14 +10,24 @@
     {
       "date": "2012-12-06",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00584/2011-GL imprime «Aprobado 1ra. votación - (texto sustitutorio presentado por la Comisión de Energía y Minas).-».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/BAE6CA3E740CAFE30525838500639A7A"
+      "detail": "La ficha de seguimiento del Proyecto 00584/2011-GL imprime «Aprobado 1ra. votación - (texto sustitutorio presentado por la Comisión de Energía y Minas).-». · 72 votos a favor, 9 en contra y 8 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/afa26a8570e224f005257afe006096ac/$FILE/AV0058406122012.-.pdf#page=2",
+      "tally": {
+        "in_favor": 72,
+        "against": 9,
+        "abstain": 8
+      }
     },
     {
       "date": "2012-12-06",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00584/2011-GL imprime «Dispensado 2da Votación - por el Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/BAE6CA3E740CAFE30525838500639A7A"
+      "detail": "La ficha de seguimiento del Proyecto 00584/2011-GL imprime «Dispensado 2da Votación - por el Pleno». · 46 votos a favor, 40 en contra y 3 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/f28e810f3d045e8f05257afe006036ab/$FILE/ESV0058406122012.pdf#page=2",
+      "tally": {
+        "in_favor": 46,
+        "against": 40,
+        "abstain": 3
+      }
     },
     {
       "date": "2012-12-22",

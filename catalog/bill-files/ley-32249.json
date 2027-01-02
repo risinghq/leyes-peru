@@ -45,8 +45,13 @@
     {
       "date": "2024-12-12",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN. El portal la rotula «aprobado», pero el acta de la misma hoja dice que no superó los tres quintos del número legal: 73 votos a favor, 8 en contra y 21 abstenciones, incluidos los votos orales",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIwNzgw/pdf#page=3"
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN. El portal la rotula «aprobado», pero el acta de la misma hoja dice que no superó los tres quintos del número legal: 73 votos a favor, 8 en contra y 21 abstenciones, incluidos los votos orales · 67 votos a favor, 7 en contra y 20 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIwNzgw/pdf#page=3",
+      "tally": {
+        "in_favor": 67,
+        "against": 7,
+        "abstain": 20
+      }
     },
     {
       "date": "2024-12-12",

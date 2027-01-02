@@ -6,8 +6,13 @@
     {
       "date": "2007-11-27",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 01545/2007-PE imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/9581619DED482E3A052573490050FF83"
+      "detail": "La ficha de seguimiento del Proyecto 01545/2007-PE imprime «Aprobado». · 44 votos a favor, 20 en contra y 5 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/7caad7a57034c61305257547005f66f9/$FILE/AV01545271107.pdf#page=2",
+      "tally": {
+        "in_favor": 44,
+        "against": 20,
+        "abstain": 5
+      }
     },
     {
       "date": "2007-12-10",

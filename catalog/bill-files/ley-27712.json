@@ -11,8 +11,13 @@
     {
       "date": "2002-04-04",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 00707/2001-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/CD3A9F3262D1528605256D24007A880B"
+      "detail": "La ficha de seguimiento del Proyecto 00707/2001-CR imprime «Aprobado». · 77 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/3cf463bd70a479bd052575a700703f7f/$FILE/AV00707040402.pdf#page=2",
+      "tally": {
+        "in_favor": 77,
+        "against": 0,
+        "abstain": 2
+      }
     },
     {
       "date": "2002-05-01",

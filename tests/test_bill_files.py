@@ -191,6 +191,20 @@ class ReportTest(WithCopy):
         self.assertRegex(result.stdout, r"pe-codigo-civil-dl-295\t1990-1992\t4\t2\t2/2 [^\t]+\t1/2 ")
 
 
+class ApprovalTest(unittest.TestCase):
+    def test_on_the_portal_the_detail_tells_which_steps_approved_something(self):
+        for date, detail, approves in (
+            ("2023-05-11", "ASISTENCIA Y VOTACIÓN", True),
+            ("2023-05-11", "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)", False),
+            ("2023-05-11", "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (NO ALCANZÓ EL NÚMERO DE VOTOS)", False),
+            ("2023-05-11", "OFICIO DEL CONGRESISTA", False),
+            ("2008-05-22", "La ficha de seguimiento imprime «Aprobado».", True),
+        ):
+            with self.subTest(date=date, detail=detail):
+                step = {"date": date, "state": "APROBADO EN PRIMERA VOTACIÓN", "detail": detail}
+                self.assertEqual(bill_files.is_approval(step), approves)
+
+
 class LinkTest(unittest.TestCase):
     def test_an_act_has_the_same_publication_date_in_every_text(self):
         property_tax = ("tributacion", {"ley-27616": "2001-12-29", "ley-27305": "2000-07-14"})

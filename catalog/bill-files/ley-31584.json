@@ -20,8 +20,13 @@
     {
       "date": "2022-09-22",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTc0Nzc=/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 72 votos a favor, 24 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTc0Nzc=/pdf",
+      "tally": {
+        "in_favor": 72,
+        "against": 24,
+        "abstain": 2
+      }
     },
     {
       "date": "2022-09-22",

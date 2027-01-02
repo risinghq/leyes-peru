@@ -6,14 +6,24 @@
     {
       "date": "2007-03-21",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00886/2006-PE imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/E33CC33EDEE738E00525726700739AD0"
+      "detail": "La ficha de seguimiento del Proyecto 00886/2006-PE imprime «Aprobado 1ra. votación». · 70 votos a favor, 16 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/bd716430eaa17dd7052572e9005ffd41/$FILE/AV00886210307.pdf#page=2",
+      "tally": {
+        "in_favor": 70,
+        "against": 16,
+        "abstain": 0
+      }
     },
     {
       "date": "2007-03-21",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00886/2006-PE imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/E33CC33EDEE738E00525726700739AD0"
+      "detail": "La ficha de seguimiento del Proyecto 00886/2006-PE imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 69 votos a favor, 17 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/0f4e8f045c6c1156052572e9006940cd/$FILE/AVSV00886210307.pdf#page=2",
+      "tally": {
+        "in_favor": 69,
+        "against": 17,
+        "abstain": 0
+      }
     },
     {
       "date": "2007-04-04",

@@ -13,14 +13,20 @@
     {
       "date": "2002-12-18",
       "state": "APROBADO EN EL PLENO",
-      "detail": "La ficha de seguimiento del Proyecto 00686/2001-CR imprime «Aprobado - Pleno,primera votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/427F82C3C92EBDF105256D24007A87E7"
+      "detail": "La ficha de seguimiento del Proyecto 00686/2001-CR imprime «Aprobado - Pleno,primera votación». · 76 votos a favor, 5 en contra y 11 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/54a457829249680a05257514005462df/$FILE/AV00686181202.pdf#page=2",
+      "tally": {
+        "in_favor": 76,
+        "against": 5,
+        "abstain": 11
+      }
     },
     {
       "date": "2002-12-27",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
       "detail": "La ficha de seguimiento del Proyecto 00686/2001-CR imprime «Dispensado 2da Votación - Ac.Junta de Portavoces».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/427F82C3C92EBDF105256D24007A87E7"
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/427F82C3C92EBDF105256D24007A87E7",
+      "without_tally": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración."
     },
     {
       "date": "2002-12-30",

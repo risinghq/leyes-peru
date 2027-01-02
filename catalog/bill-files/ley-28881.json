@@ -6,14 +6,20 @@
     {
       "date": "2006-09-14",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00011/2006-PE imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/CA5C454D07BF648F052571C3005C4AE3"
+      "detail": "La ficha de seguimiento del Proyecto 00011/2006-PE imprime «Aprobado - 1ra. votación». · 103 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/aa21c1026599b67705257218005c054c/$FILE/AV00011140906.pdf#page=2",
+      "tally": {
+        "in_favor": 103,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2006-09-14",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
       "detail": "La ficha de seguimiento del Proyecto 00011/2006-PE imprime «Dispensado 2da Votación - Ac. JUNTA PORTAVOCES».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/CA5C454D07BF648F052571C3005C4AE3"
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/CA5C454D07BF648F052571C3005C4AE3",
+      "without_tally": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración."
     },
     {
       "date": "2006-09-16",

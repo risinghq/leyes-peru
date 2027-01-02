@@ -8,14 +8,20 @@
     {
       "date": "2004-12-14",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 12020/2004-CR imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/EE17BE08497F43D905256F560082E215"
+      "detail": "La ficha de seguimiento del Proyecto 12020/2004-CR imprime «Aprobado - 1ra. votación». · 75 votos a favor, 5 en contra y 14 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/39c1b8b41de5d43b0525748f00704da8/$FILE/AV12020141204.pdf#page=2",
+      "tally": {
+        "in_favor": 75,
+        "against": 5,
+        "abstain": 14
+      }
     },
     {
       "date": "2004-12-15",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
       "detail": "La ficha de seguimiento del Proyecto 12020/2004-CR imprime «Dispensado 2da Votación - Acuerdo N° 93-2004-2005/Junta Portavoces».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/EE17BE08497F43D905256F560082E215"
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/EE17BE08497F43D905256F560082E215",
+      "without_tally": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración."
     },
     {
       "date": "2004-12-30",

@@ -6,8 +6,13 @@
     {
       "date": "1999-10-28",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 04987/1999-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/78F90DC863AC9DD005256CE1006A5AA9"
+      "detail": "La ficha de seguimiento del Proyecto 04987/1999-CR imprime «Aprobado». · 87 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/c592bdfa4279c51505257e97005c1141/$FILE/AV04987991028.PDF#page=2",
+      "tally": {
+        "in_favor": 87,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "1999-11-24",

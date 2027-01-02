@@ -11,8 +11,13 @@
     {
       "date": "1999-12-02",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 05028/1999-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/9A82D6372457EC2D05256CE1006A5ACD"
+      "detail": "La ficha de seguimiento del Proyecto 05028/1999-CR imprime «Aprobado». · 78 votos a favor, 0 en contra y 5 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/cd1a57bad29966f505257e92005d7ad6/$FILE/AV05028991202.PDF#page=2",
+      "tally": {
+        "in_favor": 78,
+        "against": 0,
+        "abstain": 5
+      }
     },
     {
       "date": "1999-12-10",

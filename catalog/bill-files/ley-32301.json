@@ -21,8 +21,13 @@
     {
       "date": "2025-03-12",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzA3NjE3/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 70 votos a favor, 14 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzA3NjE3/pdf",
+      "tally": {
+        "in_favor": 70,
+        "against": 14,
+        "abstain": 4
+      }
     },
     {
       "date": "2025-03-12",

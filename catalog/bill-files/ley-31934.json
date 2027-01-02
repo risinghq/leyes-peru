@@ -20,8 +20,13 @@
     {
       "date": "2023-11-09",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc3NTk3/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 98 votos a favor, 1 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc3NTk3/pdf",
+      "tally": {
+        "in_favor": 98,
+        "against": 1,
+        "abstain": 6
+      }
     },
     {
       "date": "2023-11-07",
@@ -67,8 +72,13 @@
     {
       "date": "2023-05-25",
       "state": "APROBADO 1ERA. VOTACIÓN",
-      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc3ODQ2/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 90 votos a favor, 7 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc3ODQ2/pdf",
+      "tally": {
+        "in_favor": 90,
+        "against": 7,
+        "abstain": 1
+      }
     },
     {
       "date": "2023-05-25",

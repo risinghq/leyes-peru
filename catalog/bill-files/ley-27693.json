@@ -8,8 +8,13 @@
     {
       "date": "2002-03-06",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 00704/2001-CR imprime «Aprobado - Primera votación,art.73º Regl.Congreso».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/4685FCA8C064738005256D24007A8806"
+      "detail": "La ficha de seguimiento del Proyecto 00704/2001-CR imprime «Aprobado - Primera votación,art.73º Regl.Congreso». · 68 votos a favor, 0 en contra y 5 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/9bb1cfb2f25fd69a05257b4b006166de/$FILE/AV00704060302.pdf#page=2",
+      "tally": {
+        "in_favor": 68,
+        "against": 0,
+        "abstain": 5
+      }
     },
     {
       "date": "2002-03-19",

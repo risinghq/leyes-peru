@@ -6,14 +6,24 @@
     {
       "date": "2012-11-22",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01356/2011-PE imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/F99663118292092B0525838500639F31"
+      "detail": "La ficha de seguimiento del Proyecto 01356/2011-PE imprime «Aprobado 1ra. votación». · 63 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/ad8dc64b267cf1db05257afc0053542b/$FILE/AV0135622112012.pdf#page=2",
+      "tally": {
+        "in_favor": 63,
+        "against": 0,
+        "abstain": 1
+      }
     },
     {
       "date": "2012-12-14",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 01356/2011-PE imprime «Aprobado - en Segunda Votación por el Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/F99663118292092B0525838500639F31"
+      "detail": "La ficha de seguimiento del Proyecto 01356/2011-PE imprime «Aprobado - en Segunda Votación por el Pleno». · 74 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/17c3a62925be703605257b4f005ec47a/$FILE/AV0135614122012.pdf#page=2",
+      "tally": {
+        "in_favor": 74,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2013-01-15",

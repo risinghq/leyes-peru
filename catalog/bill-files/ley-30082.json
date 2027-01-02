@@ -15,14 +15,24 @@
     {
       "date": "2013-09-05",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 02613/2013-PE imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/15149ABF81C12B96052583850063A6E2"
+      "detail": "La ficha de seguimiento del Proyecto 02613/2013-PE imprime «Aprobado 1ra. votación». · 50 votos a favor, 19 en contra y 10 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/8522c5ce786c9dce05257bea005f871c/$FILE/AV0261305092013.pdf#page=2",
+      "tally": {
+        "in_favor": 50,
+        "against": 19,
+        "abstain": 10
+      }
     },
     {
       "date": "2013-09-19",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 02613/2013-PE imprime «Aprobado - en Segunda Votación, por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/15149ABF81C12B96052583850063A6E2"
+      "detail": "La ficha de seguimiento del Proyecto 02613/2013-PE imprime «Aprobado - en Segunda Votación, por Acuerdo del Pleno». · 76 votos a favor, 17 en contra y 5 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/0/5f83571b92af5f9105257bf7004fa6fa/$FILE/ESV0257319092013.pdf#page=2",
+      "tally": {
+        "in_favor": 76,
+        "against": 17,
+        "abstain": 5
+      }
     },
     {
       "date": "2013-09-22",

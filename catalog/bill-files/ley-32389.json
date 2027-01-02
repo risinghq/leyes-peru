@@ -78,8 +78,13 @@
     {
       "date": "2025-03-12",
       "state": "APROBADO 1ERA. VOTACIÓN",
-      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjY5OTA3/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 71 votos a favor, 14 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjY5OTA3/pdf",
+      "tally": {
+        "in_favor": 71,
+        "against": 14,
+        "abstain": 1
+      }
     },
     {
       "date": "2025-03-12",

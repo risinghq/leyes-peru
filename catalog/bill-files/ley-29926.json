@@ -6,14 +6,24 @@
     {
       "date": "2012-09-20",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01443/2012-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/5F67D1069349FEC40525838500639FB9"
+      "detail": "La ficha de seguimiento del Proyecto 01443/2012-CR imprime «Aprobado 1ra. votación». · 82 votos a favor, 1 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/d98045ad6383ab1205257a8d005a9bc0/$FILE/AV0144320092012.pdf#page=2",
+      "tally": {
+        "in_favor": 82,
+        "against": 1,
+        "abstain": 1
+      }
     },
     {
       "date": "2012-09-20",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01443/2012-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/5F67D1069349FEC40525838500639FB9"
+      "detail": "La ficha de seguimiento del Proyecto 01443/2012-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 84 votos a favor, 1 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/2eaec51ea749719205257a8d005ac3b5/$FILE/ESV0144320092012.pdf#page=2",
+      "tally": {
+        "in_favor": 84,
+        "against": 1,
+        "abstain": 1
+      }
     },
     {
       "date": "2012-10-30",

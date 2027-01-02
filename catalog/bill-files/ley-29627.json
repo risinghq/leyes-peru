@@ -6,8 +6,13 @@
     {
       "date": "2010-11-25",
       "state": "APROBADO EN SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 04262/2010-PE imprime «Aprobado - no requiere 2da. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/EE3D1DCBE6ADC93E05257790004D1459"
+      "detail": "La ficha de seguimiento del Proyecto 04262/2010-PE imprime «Aprobado - no requiere 2da. votación». · 62 votos a favor, 16 en contra y 3 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/25fd44a66bd33a11052577fc00559c84/$FILE/AV04262251110.pdf#page=2",
+      "tally": {
+        "in_favor": 62,
+        "against": 16,
+        "abstain": 3
+      }
     },
     {
       "date": "2010-12-09",

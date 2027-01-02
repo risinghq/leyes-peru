@@ -6,14 +6,24 @@
     {
       "date": "2008-12-18",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 02874/2008-PE imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/1AC95E00AA7DE7750525750900555270"
+      "detail": "La ficha de seguimiento del Proyecto 02874/2008-PE imprime «Aprobado - 1ra. votación». · 46 votos a favor, 21 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/30b333ed874a1d520525755c0054efdc/$FILE/AV02874181208.pdf#page=2",
+      "tally": {
+        "in_favor": 46,
+        "against": 21,
+        "abstain": 1
+      }
     },
     {
       "date": "2008-12-18",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 02874/2008-PE imprime «Dispensado 2da Votación - Ac. Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/1AC95E00AA7DE7750525750900555270"
+      "detail": "La ficha de seguimiento del Proyecto 02874/2008-PE imprime «Dispensado 2da Votación - Ac. Pleno». · 43 votos a favor, 21 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/b2ca2a2c8dca6cf40525755c00551114/$FILE/AVSV02874181208.pdf#page=2",
+      "tally": {
+        "in_favor": 43,
+        "against": 21,
+        "abstain": 1
+      }
     },
     {
       "date": "2008-12-31",

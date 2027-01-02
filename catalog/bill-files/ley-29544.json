@@ -15,13 +15,19 @@
       "date": "2009-02-10",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
       "detail": "La ficha de seguimiento del Proyecto 01423/2006-CR imprime «Dispensado 2da Votación - Ac. JUNTA PORTAVOCES.-».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/345F9DB52A122FFF0525730500788CBD"
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/345F9DB52A122FFF0525730500788CBD",
+      "without_tally": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración."
     },
     {
       "date": "2010-06-02",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 01423/2006-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/345F9DB52A122FFF0525730500788CBD"
+      "detail": "La ficha de seguimiento del Proyecto 01423/2006-CR imprime «Aprobado». · 72 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/223b48f23b3b68870525773d0058de5e/$FILE/AV0142302062010.pdf#page=2",
+      "tally": {
+        "in_favor": 72,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2010-06-24",

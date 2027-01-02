@@ -31,14 +31,24 @@
     {
       "date": "2024-05-29",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ5NTE2/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 81 votos a favor, 11 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ5NTE2/pdf",
+      "tally": {
+        "in_favor": 81,
+        "against": 11,
+        "abstain": 6
+      }
     },
     {
       "date": "2024-05-29",
       "state": "APROBADO 1ERA. VOTACIÓN",
-      "detail": "ASISTENCIA Y VOTACIÓN",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ5NTE3/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN · 84 votos a favor, 15 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ5NTE3/pdf",
+      "tally": {
+        "in_favor": 84,
+        "against": 15,
+        "abstain": 6
+      }
     },
     {
       "date": "2024-05-29",

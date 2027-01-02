@@ -8,20 +8,35 @@
     {
       "date": "2015-09-17",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 03333/2013-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/03AB77B02B3A02E7052583850063AB4D"
+      "detail": "La ficha de seguimiento del Proyecto 03333/2013-CR imprime «Aprobado 1ra. votación». · 73 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/d1be58ab0884bf7405257fc3006d4827/$FILE/AV0333320150917.PDF#page=2",
+      "tally": {
+        "in_favor": 73,
+        "against": 0,
+        "abstain": 1
+      }
     },
     {
       "date": "2015-09-17",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 03333/2013-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/03AB77B02B3A02E7052583850063AB4D"
+      "detail": "La ficha de seguimiento del Proyecto 03333/2013-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 76 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/a071a1a126511bb005257fc3006e1079/$FILE/ESV0333320150917.PDF#page=2",
+      "tally": {
+        "in_favor": 76,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2015-11-19",
       "state": "APROBADA LA INSISTENCIA",
-      "detail": "La ficha de seguimiento del Proyecto 03333/2013-CR imprime «Aprobado - la Insistencia, por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/03AB77B02B3A02E7052583850063AB4D"
+      "detail": "La ficha de seguimiento del Proyecto 03333/2013-CR imprime «Aprobado - la Insistencia, por Acuerdo del Pleno». · 78 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/dff31fef3f6852be05257e22000b22a3/344f0f88ea58b68c05257f5b00515dfc/$FILE/AV0333320151119.pdf#page=2",
+      "tally": {
+        "in_favor": 78,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2016-02-13",

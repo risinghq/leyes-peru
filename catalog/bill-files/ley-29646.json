@@ -10,14 +10,24 @@
     {
       "date": "2010-12-09",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00178/2006-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/68B771BD75062A6C052571E80060B949"
+      "detail": "La ficha de seguimiento del Proyecto 00178/2006-CR imprime «Aprobado 1ra. votación». · 27 votos a favor, 24 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/f7ca097f4de9c663052578880053ba7a/$FILE/AV0384709122010.pdf#page=2",
+      "tally": {
+        "in_favor": 27,
+        "against": 24,
+        "abstain": 1
+      }
     },
     {
       "date": "2010-12-09",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00178/2006-CR imprime «Dispensado 2da Votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/68B771BD75062A6C052571E80060B949"
+      "detail": "La ficha de seguimiento del Proyecto 00178/2006-CR imprime «Dispensado 2da Votación». · 26 votos a favor, 24 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/b5674208bed1fee5052578880053f11c/$FILE/AV0384709122010.-.pdf#page=2",
+      "tally": {
+        "in_favor": 26,
+        "against": 24,
+        "abstain": 1
+      }
     },
     {
       "date": "2011-01-01",

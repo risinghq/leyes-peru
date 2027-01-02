@@ -6,14 +6,24 @@
     {
       "date": "2016-04-20",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 04867/2015-PE imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/E75F32CE6DD52324052583850063B4AE"
+      "detail": "La ficha de seguimiento del Proyecto 04867/2015-PE imprime «Aprobado 1ra. votación». · 62 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/9013d6fff48df39405258048004d004b/$FILE/AV0486720160420.PDF#page=2",
+      "tally": {
+        "in_favor": 62,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2016-04-20",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 04867/2015-PE imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/E75F32CE6DD52324052583850063B4AE"
+      "detail": "La ficha de seguimiento del Proyecto 04867/2015-PE imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 60 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/0/e005ec529f65bf2b05258048004d26ec/$FILE/ESV0486720160420.PDF#page=2",
+      "tally": {
+        "in_favor": 60,
+        "against": 0,
+        "abstain": 2
+      }
     },
     {
       "date": "2016-05-14",

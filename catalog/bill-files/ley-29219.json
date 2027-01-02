@@ -9,14 +9,24 @@
     {
       "date": "2008-04-10",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01368/2006-CR imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/071518D4400DCF5B052572F200783D81"
+      "detail": "La ficha de seguimiento del Proyecto 01368/2006-CR imprime «Aprobado - 1ra. votación». · 64 votos a favor, 19 en contra y 10 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/ae9cb3af47e7b8860525742c005c8cf3/$FILE/AV01368100408.pdf#page=2",
+      "tally": {
+        "in_favor": 64,
+        "against": 19,
+        "abstain": 10
+      }
     },
     {
       "date": "2008-04-10",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01368/2006-CR imprime «Dispensado 2da Votación - Ac. Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/071518D4400DCF5B052572F200783D81"
+      "detail": "La ficha de seguimiento del Proyecto 01368/2006-CR imprime «Dispensado 2da Votación - Ac. Pleno». · 51 votos a favor, 33 en contra y 7 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/5a38c3c6f96194f70525742c005cb090/$FILE/AVSV01368100408.pdf#page=2",
+      "tally": {
+        "in_favor": 51,
+        "against": 33,
+        "abstain": 7
+      }
     },
     {
       "date": "2008-04-26",

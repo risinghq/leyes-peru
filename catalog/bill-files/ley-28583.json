@@ -14,14 +14,20 @@
     {
       "date": "2005-06-21",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 04227/2002-CR imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/B2DC31A428C563C905256D24007AA148"
+      "detail": "La ficha de seguimiento del Proyecto 04227/2002-CR imprime «Aprobado - 1ra. votación». · 68 votos a favor, 3 en contra y 10 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/f17bf70b8e5e880b0525746b006aefbf/$FILE/AV04227210605.pdf#page=2",
+      "tally": {
+        "in_favor": 68,
+        "against": 3,
+        "abstain": 10
+      }
     },
     {
       "date": "2005-06-22",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
       "detail": "La ficha de seguimiento del Proyecto 04227/2002-CR imprime «Dispensado 2da Votación - Acuerdo N° 196-2004-2005/JUNTA PORTAVOCES».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/B2DC31A428C563C905256D24007AA148"
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/B2DC31A428C563C905256D24007AA148",
+      "without_tally": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración."
     },
     {
       "date": "2005-07-22",

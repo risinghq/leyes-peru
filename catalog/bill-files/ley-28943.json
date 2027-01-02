@@ -6,14 +6,24 @@
     {
       "date": "2006-12-20",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00643/2006-CR imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/FEA7FBC5CB63284A05257222006F461F"
+      "detail": "La ficha de seguimiento del Proyecto 00643/2006-CR imprime «Aprobado - 1ra. votación». · 74 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/176d9a059a8286aa05257250005eae8d/$FILE/AV00643201206.pdf#page=2",
+      "tally": {
+        "in_favor": 74,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2006-12-20",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00643/2006-CR imprime «Dispensado 2da Votación - Ac. PLENO».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/FEA7FBC5CB63284A05257222006F461F"
+      "detail": "La ficha de seguimiento del Proyecto 00643/2006-CR imprime «Dispensado 2da Votación - Ac. PLENO». · 75 votos a favor, 1 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/3e2d4a622aa302f6052572d8007da5ff/$FILE/AVSV00643201206.pdf#page=2",
+      "tally": {
+        "in_favor": 75,
+        "against": 1,
+        "abstain": 0
+      }
     },
     {
       "date": "2006-12-22",

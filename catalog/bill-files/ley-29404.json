@@ -6,14 +6,24 @@
     {
       "date": "2009-09-03",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 03236/2008-PE imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/8AFAF3401001A168052575AF004FD2C4"
+      "detail": "La ficha de seguimiento del Proyecto 03236/2008-PE imprime «Aprobado - 1ra. votación». · 72 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/406414441b1658e00525762c00619aa4/$FILE/AV03236030909.pdf#page=2",
+      "tally": {
+        "in_favor": 72,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2009-09-03",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 03236/2008-PE imprime «Dispensado 2da Votación - Ac. Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/8AFAF3401001A168052575AF004FD2C4"
+      "detail": "La ficha de seguimiento del Proyecto 03236/2008-PE imprime «Dispensado 2da Votación - Ac. Pleno». · 57 votos a favor, 8 en contra y 3 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/77925e0393ff368d0525762c0061b8ca/$FILE/AVSV03236030909.pdf#page=2",
+      "tally": {
+        "in_favor": 57,
+        "against": 8,
+        "abstain": 3
+      }
     },
     {
       "date": "2009-09-11",

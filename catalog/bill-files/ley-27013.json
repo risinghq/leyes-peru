@@ -6,8 +6,13 @@
     {
       "date": "1998-11-26",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 03934/1998-PE imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/0E3A5FFB9EF5C39A05256CE1006A3568"
+      "detail": "La ficha de seguimiento del Proyecto 03934/1998-PE imprime «Aprobado». · 63 votos a favor, 27 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/2dfd677ed407723205258061006c36d7/$FILE/AV0393419981126.pdf#page=2",
+      "tally": {
+        "in_favor": 63,
+        "against": 27,
+        "abstain": 1
+      }
     },
     {
       "date": "1998-12-16",

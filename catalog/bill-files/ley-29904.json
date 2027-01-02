@@ -12,14 +12,24 @@
     {
       "date": "2012-06-14",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00688/2011-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/ED692F60764EABF20525838500639B1C"
+      "detail": "La ficha de seguimiento del Proyecto 00688/2011-CR imprime «Aprobado 1ra. votación». · 70 votos a favor, 0 en contra y 25 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/1cbbe64d10f5e19f05257b050053b6ca/$FILE/AV0068814062012.pdf#page=2",
+      "tally": {
+        "in_favor": 70,
+        "against": 0,
+        "abstain": 25
+      }
     },
     {
       "date": "2012-06-14",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00688/2011-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/ED692F60764EABF20525838500639B1C"
+      "detail": "La ficha de seguimiento del Proyecto 00688/2011-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 64 votos a favor, 6 en contra y 21 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/93d7ed0ea20b16fb05257b050053ddbd/$FILE/ESV0068814062012.pdf#page=2",
+      "tally": {
+        "in_favor": 64,
+        "against": 6,
+        "abstain": 21
+      }
     },
     {
       "date": "2012-07-20",

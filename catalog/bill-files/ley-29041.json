@@ -6,14 +6,24 @@
     {
       "date": "2007-05-31",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00363/2006-CR imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/66E3CAD07A540712052571FF00755948"
+      "detail": "La ficha de seguimiento del Proyecto 00363/2006-CR imprime «Aprobado - 1ra. votación». · 54 votos a favor, 0 en contra y 6 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/55c7fcc77de57630052572fe00649024/$FILE/AV00363310507.pdf#page=2",
+      "tally": {
+        "in_favor": 54,
+        "against": 0,
+        "abstain": 6
+      }
     },
     {
       "date": "2007-05-31",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00363/2006-CR imprime «Dispensado 2da Votación - Ac. Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/66E3CAD07A540712052571FF00755948"
+      "detail": "La ficha de seguimiento del Proyecto 00363/2006-CR imprime «Dispensado 2da Votación - Ac. Pleno». · 36 votos a favor, 18 en contra y 4 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/9ba655a202748170052572fe0064ceb8/$FILE/AVSV00363310507.pdf#page=2",
+      "tally": {
+        "in_favor": 36,
+        "against": 18,
+        "abstain": 4
+      }
     },
     {
       "date": "2007-06-13",

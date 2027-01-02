@@ -6,14 +6,24 @@
     {
       "date": "2016-05-19",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 04889/2015-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/729C2F3ED9CC3FA4052583850063B4D0"
+      "detail": "La ficha de seguimiento del Proyecto 04889/2015-CR imprime «Aprobado 1ra. votación». · 61 votos a favor, 1 en contra y 31 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/ba75101a33765c2c05257e5400552213/34f0239281f6948905258074006e32f5/$FILE/AV0488920160519.pdf#page=2",
+      "tally": {
+        "in_favor": 61,
+        "against": 1,
+        "abstain": 31
+      }
     },
     {
       "date": "2016-05-19",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 04889/2015-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/729C2F3ED9CC3FA4052583850063B4D0"
+      "detail": "La ficha de seguimiento del Proyecto 04889/2015-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 57 votos a favor, 1 en contra y 33 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc03_2011.nsf/ba75101a33765c2c05257e5400552213/b74bac116affe4bd05258074006e4f7c/$FILE/AVESV0488920160519.pdf#page=2",
+      "tally": {
+        "in_favor": 57,
+        "against": 1,
+        "abstain": 33
+      }
     },
     {
       "date": "2016-08-08",

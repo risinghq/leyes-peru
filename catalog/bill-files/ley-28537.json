@@ -13,8 +13,13 @@
     {
       "date": "2005-05-12",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 10586/2003-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/EA853DD502C9E82905256E99007642E6"
+      "detail": "La ficha de seguimiento del Proyecto 10586/2003-CR imprime «Aprobado». · 74 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/a1cb4b39d5b063750525748d0076426a/$FILE/AV10586120505.pdf#page=2",
+      "tally": {
+        "in_favor": 74,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2005-06-03",

@@ -8,8 +8,13 @@
     {
       "date": "2000-05-04",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 05298/1999-CR imprime «Aprobado -».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/A4CCBF249917564A05256CE1006A5CD9"
+      "detail": "La ficha de seguimiento del Proyecto 05298/1999-CR imprime «Aprobado -». · 54 votos a favor, 4 en contra y 7 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/16f61bd5232860ff05257e740070c816/$FILE/AV0529804052000.pdf#page=2",
+      "tally": {
+        "in_favor": 54,
+        "against": 4,
+        "abstain": 7
+      }
     },
     {
       "date": "2000-05-30",

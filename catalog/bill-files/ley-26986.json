@@ -10,8 +10,13 @@
     {
       "date": "1998-10-22",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 03945/1998-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/39B06DB83B88C2AC05256CE1006A3572"
+      "detail": "La ficha de seguimiento del Proyecto 03945/1998-CR imprime «Aprobado». · 70 votos a favor, 0 en contra y 6 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/f5736a71ae7d508105257b6b004e1fa5/$FILE/AV03945221098.pdf#page=2",
+      "tally": {
+        "in_favor": 70,
+        "against": 0,
+        "abstain": 6
+      }
     },
     {
       "date": "1998-11-02",

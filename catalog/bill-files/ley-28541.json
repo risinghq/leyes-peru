@@ -10,8 +10,13 @@
     {
       "date": "2005-05-25",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 01195/2001-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/20C5528DD8C9133305256D24007A8B68"
+      "detail": "La ficha de seguimiento del Proyecto 01195/2001-CR imprime «Aprobado». · 68 votos a favor, 1 en contra y 6 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/e5d106d6c7d313e60525748a005dc4da/$FILE/AV01195250505.pdf#page=2",
+      "tally": {
+        "in_favor": 68,
+        "against": 1,
+        "abstain": 6
+      }
     },
     {
       "date": "2005-06-10",

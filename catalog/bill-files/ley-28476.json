@@ -29,8 +29,13 @@
     {
       "date": "2005-03-22",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 01045/2001-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/28D7C0F58713EE5305256D24007A8A60"
+      "detail": "La ficha de seguimiento del Proyecto 01045/2001-CR imprime «Aprobado». · 71 votos a favor, 1 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/0/f0525cb06b274a6105257498007d3bd6/$FILE/AV01045220305.pdf#page=2",
+      "tally": {
+        "in_favor": 71,
+        "against": 1,
+        "abstain": 0
+      }
     },
     {
       "date": "2005-03-24",

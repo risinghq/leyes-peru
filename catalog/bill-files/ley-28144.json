@@ -10,14 +10,20 @@
     {
       "date": "2003-12-12",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 09028/2003-CR imprime «Aprobado - Pleno;1ra votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/488B1D97B558C77605256DE20064C3EC"
+      "detail": "La ficha de seguimiento del Proyecto 09028/2003-CR imprime «Aprobado - Pleno;1ra votación». · 56 votos a favor, 4 en contra y 10 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/f6619df9adb821cf052574d60058b735/$FILE/AV09028121203.pdf#page=2",
+      "tally": {
+        "in_favor": 56,
+        "against": 4,
+        "abstain": 10
+      }
     },
     {
       "date": "2003-12-12",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
       "detail": "La ficha de seguimiento del Proyecto 09028/2003-CR imprime «Dispensado 2da Votación - Ac.J.Portavoces».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/488B1D97B558C77605256DE20064C3EC"
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/488B1D97B558C77605256DE20064C3EC",
+      "without_tally": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración."
     },
     {
       "date": "2003-12-30",

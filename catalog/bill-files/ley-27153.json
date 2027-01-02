@@ -21,8 +21,13 @@
     {
       "date": "1999-06-15",
       "state": "APROBADO EN EL PLENO",
-      "detail": "Votación del Pleno. Se aprobó con modificaciones el texto sustitutorio de los proyectos 03984, 04057, 04098, 04240, 04299, 04352, 04538, 04725 y 04796/98-CR.",
-      "source": "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/SesionesPleno/05256D6E0073DFE905256791007B929F/$FILE/SLO-1998-16F.pdf#page=3"
+      "detail": "Votación del Pleno. Se aprobó con modificaciones el texto sustitutorio de los proyectos 03984, 04057, 04098, 04240, 04299, 04352, 04538, 04725 y 04796/98-CR. · 72 votos a favor, 6 en contra y 11 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/ead9799e25e1b16105257e9900686e96/$FILE/AV0398419990615.pdf#page=2",
+      "tally": {
+        "in_favor": 72,
+        "against": 6,
+        "abstain": 11
+      }
     }
   ]
 }

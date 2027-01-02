@@ -6,8 +6,13 @@
     {
       "date": "2002-01-15",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 01117/2001-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/28C5B28818CAE42A05256D24007A8AE0"
+      "detail": "La ficha de seguimiento del Proyecto 01117/2001-CR imprime «Aprobado». · 79 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/7d0e248e7827af11052575ba0062e875/$FILE/AV01117150102.pdf#page=2",
+      "tally": {
+        "in_favor": 79,
+        "against": 0,
+        "abstain": 2
+      }
     },
     {
       "date": "2002-02-07",

@@ -20,19 +20,30 @@
       "date": "2002-07-16",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
       "detail": "La ficha de seguimiento del Proyecto 02424/2001-CR imprime «Dispensado 2da Votación - Ac.Junta de Portavoces».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/01429C405D985FC905256D24007A9435"
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/01429C405D985FC905256D24007A9435",
+      "without_tally": "La Junta de Portavoces exoneró el proyecto de la segunda votación. El Pleno no votó la exoneración."
     },
     {
       "date": "2002-08-22",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 02424/2001-CR imprime «Aprobado - Primera votación,art.73º Regl.Congreso».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/01429C405D985FC905256D24007A9435"
+      "detail": "La ficha de seguimiento del Proyecto 02424/2001-CR imprime «Aprobado - Primera votación,art.73º Regl.Congreso». · 69 votos a favor, 3 en contra y 4 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/e39de1b21c7d62920525751c0056cc37/$FILE/AV02424220802.pdf#page=2",
+      "tally": {
+        "in_favor": 69,
+        "against": 3,
+        "abstain": 4
+      }
     },
     {
       "date": "2002-08-28",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 02424/2001-CR imprime «Aprobado - Segunda votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/01429C405D985FC905256D24007A9435"
+      "detail": "La ficha de seguimiento del Proyecto 02424/2001-CR imprime «Aprobado - Segunda votación». · 71 votos a favor, 1 en contra y 3 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/e7d89502ac0024e20525751c00575ae1/$FILE/AV02424280802.pdf#page=2",
+      "tally": {
+        "in_favor": 71,
+        "against": 1,
+        "abstain": 3
+      }
     },
     {
       "date": "2002-09-12",

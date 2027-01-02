@@ -18,8 +18,13 @@
     {
       "date": "2009-05-06",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 00864/2006-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/AED8834A2ABAA2DE05257264005DCB7A"
+      "detail": "La ficha de seguimiento del Proyecto 00864/2006-CR imprime «Aprobado». · 64 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/158d055f1d401080052575ba005b76fb/$FILE/AV00864060509.pdf#page=2",
+      "tally": {
+        "in_favor": 64,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2009-05-14",

@@ -119,6 +119,25 @@ def tallies_of_period(acts):
     return len(acts), len(laws), *(proportion(total, len(laws)) for total in achieved)
 
 
+def approvals():
+    """The approvals of the amending laws, by the day of the vote."""
+    yield "period", "approvals", "with_count", "with_names", "explained", "pending"
+    by_period = {}
+    for law in bill_files.catalog():
+        for step in bill_files.approvals(law):
+            by_period.setdefault(period_of(step["date"]), []).append(step)
+    for name, _ in PERIODS:
+        if steps := by_period.get(name):
+            yield (
+                name,
+                len(steps),
+                proportion(sum("tally" in step for step in steps), len(steps)),
+                sum(map(vote_sheets.has_list, steps)),
+                sum("without_tally" in step for step in steps),
+                sum(map(bill_files.is_pending, steps)),
+            )
+
+
 def rounds():
     yield "period", "body", "reforms", "votes", "rounds", "with_names", "individual_votes", "gaps"
     groups = {}
@@ -168,6 +187,7 @@ def national():
 SECTIONS = {
     "Instruments": instruments,
     "Amending acts by law and period of publication": periods,
+    "Approvals of the amending laws by period": approvals,
     "Votes of the 36 reforms by period and body": rounds,
     "Registers of bills by period and chamber": registers,
     "National inventory by subject": national,

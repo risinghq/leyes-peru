@@ -12,14 +12,24 @@
     {
       "date": "2007-01-17",
       "state": "APROBADO EN SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00294/2006-CR imprime «Aprobado - 2da. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/C4C8941EEBB8E6D0052571F10057ED8A"
+      "detail": "La ficha de seguimiento del Proyecto 00294/2006-CR imprime «Aprobado - 2da. votación». · 68 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/73dbd9734afc8391052572950051a99b/$FILE/AVSV00294170107.pdf#page=2",
+      "tally": {
+        "in_favor": 68,
+        "against": 0,
+        "abstain": 1
+      }
     },
     {
       "date": "2007-06-14",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 00294/2006-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/C4C8941EEBB8E6D0052571F10057ED8A"
+      "detail": "La ficha de seguimiento del Proyecto 00294/2006-CR imprime «Aprobado». · 58 votos a favor, 14 en contra y 8 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/bb60127e5b328c9805257307005ad046/$FILE/AVI00294140607.pdf#page=2",
+      "tally": {
+        "in_favor": 58,
+        "against": 14,
+        "abstain": 8
+      }
     },
     {
       "date": "2007-06-24",

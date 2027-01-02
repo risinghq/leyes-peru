@@ -6,14 +6,24 @@
     {
       "date": "2010-12-16",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 04159/2009-PE imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/05AA18BB5D7883590525776100069255"
+      "detail": "La ficha de seguimiento del Proyecto 04159/2009-PE imprime «Aprobado 1ra. votación». · 62 votos a favor, 9 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/719dd42670ace6000525783300741178/$FILE/AV04159161210.pdf#page=2",
+      "tally": {
+        "in_favor": 62,
+        "against": 9,
+        "abstain": 1
+      }
     },
     {
       "date": "2010-12-16",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 04159/2009-PE imprime «Dispensado 2da Votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/05AA18BB5D7883590525776100069255"
+      "detail": "La ficha de seguimiento del Proyecto 04159/2009-PE imprime «Dispensado 2da Votación». · 60 votos a favor, 9 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/498ca24e06d635070525783300742f55/$FILE/AVE04159161210.pdf#page=2",
+      "tally": {
+        "in_favor": 60,
+        "against": 9,
+        "abstain": 1
+      }
     },
     {
       "date": "2010-12-22",

@@ -6,8 +6,13 @@
     {
       "date": "2001-10-31",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 00554/2001-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/091F03BF58C6458705256D24007A8700"
+      "detail": "La ficha de seguimiento del Proyecto 00554/2001-CR imprime «Aprobado». · 70 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/7e3c8398d1808d74052575cf0050f192/$FILE/AV00554311001.pdf#page=2",
+      "tally": {
+        "in_favor": 70,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2001-11-25",

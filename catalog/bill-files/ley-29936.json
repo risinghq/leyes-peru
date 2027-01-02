@@ -6,20 +6,35 @@
     {
       "date": "2012-10-03",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00783/2011-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/DA75BBCB32FBA77A0525838500639BB0"
+      "detail": "La ficha de seguimiento del Proyecto 00783/2011-CR imprime «Aprobado 1ra. votación». · 97 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/cfb3e2a32cd905e705257a9b00525afa/$FILE/AV0078303102012.pdf#page=2",
+      "tally": {
+        "in_favor": 97,
+        "against": 0,
+        "abstain": 2
+      }
     },
     {
       "date": "2012-10-11",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00783/2011-CR imprime «Aprobado 1ra. votación - el Nuevo Texto Sustitutorio».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/DA75BBCB32FBA77A0525838500639BB0"
+      "detail": "La ficha de seguimiento del Proyecto 00783/2011-CR imprime «Aprobado 1ra. votación - el Nuevo Texto Sustitutorio». · 62 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/07d08c6a5076291805257abb00592785/$FILE/AV0078311102012.pdf#page=2",
+      "tally": {
+        "in_favor": 62,
+        "against": 0,
+        "abstain": 2
+      }
     },
     {
       "date": "2012-10-18",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 00783/2011-CR imprime «Aprobado - en Segunda Votación, por el Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/DA75BBCB32FBA77A0525838500639BB0"
+      "detail": "La ficha de seguimiento del Proyecto 00783/2011-CR imprime «Aprobado - en Segunda Votación, por el Pleno». · 66 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/3d5998b7287892f805257abc0059f761/$FILE/ESV0078318102012.pdf#page=2",
+      "tally": {
+        "in_favor": 66,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2012-11-21",

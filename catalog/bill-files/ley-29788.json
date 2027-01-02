@@ -6,14 +6,24 @@
     {
       "date": "2011-09-22",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00193/2011-PE imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/C49C6E86A00003370525838500627152"
+      "detail": "La ficha de seguimiento del Proyecto 00193/2011-PE imprime «Aprobado 1ra. votación». · 76 votos a favor, 3 en contra y 18 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/8d1a7fbc6ae4036605257919005d82ba/$FILE/AV0019322092011.pdf#page=2",
+      "tally": {
+        "in_favor": 76,
+        "against": 3,
+        "abstain": 18
+      }
     },
     {
       "date": "2011-09-22",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00193/2011-PE imprime «Dispensado 2da Votación - por el Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/C49C6E86A00003370525838500627152"
+      "detail": "La ficha de seguimiento del Proyecto 00193/2011-PE imprime «Dispensado 2da Votación - por el Pleno». · 79 votos a favor, 6 en contra y 15 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/35312a99055cd7bd05257919005db102/$FILE/ESV0019322092011.pdf#page=2",
+      "tally": {
+        "in_favor": 79,
+        "against": 6,
+        "abstain": 15
+      }
     },
     {
       "date": "2011-09-28",

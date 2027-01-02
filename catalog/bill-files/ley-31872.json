@@ -121,8 +121,13 @@
     {
       "date": "2022-06-16",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzYwNTk=/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 107 votos a favor, 1 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE3Njk=/pdf",
+      "tally": {
+        "in_favor": 107,
+        "against": 1,
+        "abstain": 3
+      }
     },
     {
       "date": "2022-06-16",

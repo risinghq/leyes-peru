@@ -6,14 +6,24 @@
     {
       "date": "2006-10-26",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00161/2006-PE imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/72A74795D1B9247D052571E30077ECF1"
+      "detail": "La ficha de seguimiento del Proyecto 00161/2006-PE imprime «Aprobado - 1ra. votación». · 48 votos a favor, 45 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/a23f415a2a47ce97052572180059a917/$FILE/AV00161261006.pdf#page=2",
+      "tally": {
+        "in_favor": 48,
+        "against": 45,
+        "abstain": 0
+      }
     },
     {
       "date": "2006-11-02",
       "state": "APROBADO EN SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00161/2006-PE imprime «Aprobado - 2da. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/72A74795D1B9247D052571E30077ECF1"
+      "detail": "La ficha de seguimiento del Proyecto 00161/2006-PE imprime «Aprobado - 2da. votación». · 61 votos a favor, 34 en contra y 3 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/6714c25b15fd119d0525721b00703caa/$FILE/AVSV00161021106.pdf#page=2",
+      "tally": {
+        "in_favor": 61,
+        "against": 34,
+        "abstain": 3
+      }
     },
     {
       "date": "2006-11-04",

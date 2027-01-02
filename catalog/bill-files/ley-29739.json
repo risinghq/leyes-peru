@@ -6,14 +6,24 @@
     {
       "date": "2011-06-16",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 03999/2009-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/02D21A61E0ACA7CB05257718004EB558"
+      "detail": "La ficha de seguimiento del Proyecto 03999/2009-CR imprime «Aprobado 1ra. votación». · 91 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/facf2751589fb58d052578e80052cb6b/$FILE/AV0399916062011.pdf#page=2",
+      "tally": {
+        "in_favor": 91,
+        "against": 0,
+        "abstain": 1
+      }
     },
     {
       "date": "2011-06-16",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 03999/2009-CR imprime «Dispensado 2da Votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/02D21A61E0ACA7CB05257718004EB558"
+      "detail": "La ficha de seguimiento del Proyecto 03999/2009-CR imprime «Dispensado 2da Votación». · 83 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/6431325a88e76f9f052578e8005314db/$FILE/AV0399916062011-..pdf#page=2",
+      "tally": {
+        "in_favor": 83,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2011-07-06",

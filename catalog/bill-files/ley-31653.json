@@ -31,8 +31,13 @@
     {
       "date": "2022-12-21",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzE1NDY=/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 109 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzE1NDU=/pdf",
+      "tally": {
+        "in_favor": 109,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2022-12-14",
@@ -73,8 +78,13 @@
     {
       "date": "2022-07-06",
       "state": "APROBADO 1ERA. VOTACIÓN",
-      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEzNTI=/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 106 votos a favor, 0 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEzNTI=/pdf",
+      "tally": {
+        "in_favor": 106,
+        "against": 0,
+        "abstain": 5
+      }
     },
     {
       "date": "2022-07-06",

@@ -13,14 +13,24 @@
     {
       "date": "1999-06-15",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 03514/1997-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/42C13F88648FEC3F05256CE1006A381C"
+      "detail": "La ficha de seguimiento del Proyecto 03514/1997-CR imprime «Aprobado». · 56 votos a favor, 11 en contra y 12 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/80c0a7a604b37d2605257e5b007dce89/$FILE/AV0151419990615.pdf#page=2",
+      "tally": {
+        "in_favor": 56,
+        "against": 11,
+        "abstain": 12
+      }
     },
     {
       "date": "1999-12-03",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 03514/1997-CR imprime «Aprobado -».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/42C13F88648FEC3F05256CE1006A381C"
+      "detail": "La ficha de seguimiento del Proyecto 03514/1997-CR imprime «Aprobado -». · 59 votos a favor, 1 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/59c7cbef6c339ce405257e5b000576b7/$FILE/AV0351419991203.pdf#page=2",
+      "tally": {
+        "in_favor": 59,
+        "against": 1,
+        "abstain": 1
+      }
     },
     {
       "date": "2000-05-11",

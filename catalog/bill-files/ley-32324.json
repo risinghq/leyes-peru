@@ -17,8 +17,13 @@
     {
       "date": "2025-04-29",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN APROBADA",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE5NTUy/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN APROBADA · 75 votos a favor, 7 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE5NTUy/pdf",
+      "tally": {
+        "in_favor": 75,
+        "against": 7,
+        "abstain": 2
+      }
     },
     {
       "date": "2025-04-25",
@@ -69,14 +74,24 @@
     {
       "date": "2024-11-06",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM1Mzk2/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 92 votos a favor, 0 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM1Mzk2/pdf",
+      "tally": {
+        "in_favor": 92,
+        "against": 0,
+        "abstain": 5
+      }
     },
     {
       "date": "2024-11-06",
       "state": "APROBADO 1ERA. VOTACIÓN",
-      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjMzMDU3/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 87 votos a favor, 0 en contra y 8 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjMzMDU3/pdf",
+      "tally": {
+        "in_favor": 87,
+        "against": 0,
+        "abstain": 8
+      }
     },
     {
       "date": "2024-11-06",

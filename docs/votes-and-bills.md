@@ -40,23 +40,54 @@ That document is usually the vote sheet, an image that you read by eye:
 
 1. Write the printed result in `tally`, and add the same numbers to `detail`.
 2. If the step has several documents, set `source` to the sheet you read.
-3. If the sheet contradicts the label of the portal, leave out `tally` and
-   record the case in
+3. If the source gives no count, write the reason in `without_tally`.
+4. If the sheet contradicts the label of the portal, say so in `without_tally`
+   and record the case in
    [`catalog/discrepancies.json`](../catalog/discrepancies.json).
+
+The portal prints on each step the state of the bill, not the result of the
+step. A letter or a rejected reconsideration also says "APROBADO". Only `detail`
+tells them apart, so the check takes as an approval of 2021 or later only a vote
+whose `detail` does not say that it failed.
 
 A later import of the same bill keeps these readings.
 
-For many approvals at once, read their sheets with OCR as in
-[the names of a vote](#add-the-names-of-a-vote-on-a-law), and let the tool take
-the tallies that are certain:
+## Count many approvals at once
 
-```sh
-python -m tools.read_tallies captures/readings
-```
+`python -m laws coverage` shows how many approvals wait for a count. These steps
+settle them for every law:
 
-It writes a tally only when the total that the sheet prints equals its names one
-by one, and the sheet has the date of the step and a bill of the law. It lists
-the other approvals with the reason. Read those by eye.
+1. Download the vote sheets that the dockets date on the day of each approval.
+   The server fails at times, so repeat the command until it asks for nothing
+   more:
+
+   ```sh
+   python -m tools.gather_sheets captures
+   ```
+
+   Add `--portal captures/dockets` for the bills of 2021 and later, whose sheets
+   are in the dockets you captured.
+
+2. Read the sheets with OCR, as in
+   [the names of a vote](#add-the-names-of-a-vote-on-a-law).
+
+3. Let the tool take the tallies that are certain:
+
+   ```sh
+   python -m tools.read_tallies captures/readings --candidates captures/candidates.json
+   ```
+
+   It writes a tally only when the total that the sheet prints equals its names
+   one by one, and the sheet has the date of the step and a bill of the law. It
+   lists the other approvals with the reason. A sheet read at two resolutions
+   gives more certain names: pass both folders.
+
+4. Read the others by eye. Write one line for each in a TSV file, with the count
+   or the reason for having none, and save it with
+   `python -m tools.record_counts FILE`. The header of
+   [`tools/record_counts.py`](../tools/record_counts.py) gives the columns. A
+   step that failed, such as a rejected reconsideration, gets a reason and not a
+   count.
 
 ## A law of 1995 to 2021
 
@@ -86,8 +117,8 @@ Complete the draft by eye. Each of its laws has the format of a file in
   the debate, which sometimes cite it wrongly.
 - Give each vote its tally in `tally`, with the vote sheet and its page as
   `source`. `tally` is the result printed on the sheet. It leaves out the votes
-  stated aloud afterwards. An approval without `tally` stays in the table of
-  `python -m laws coverage` as a vote to find.
+  stated aloud afterwards. An approval without `tally` or `without_tally` stays
+  in the table of `python -m laws coverage` as a vote to find.
 - If the printed result does not approve, read the minutes on the last page.
   When the votes stated aloud decided, put their total in `final_tally` and in
   `detail`.

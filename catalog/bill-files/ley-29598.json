@@ -6,14 +6,24 @@
     {
       "date": "2010-09-23",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 03993/2009-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/F9BB85E3B04432A60525771100701040"
+      "detail": "La ficha de seguimiento del Proyecto 03993/2009-CR imprime «Aprobado 1ra. votación». · 59 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/dc2b881b71333bcf052577f500596b6c/$FILE/AV03993230910.pdf#page=2",
+      "tally": {
+        "in_favor": 59,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2010-09-23",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 03993/2009-CR imprime «Dispensado 2da Votación - Ac. Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/F9BB85E3B04432A60525771100701040"
+      "detail": "La ficha de seguimiento del Proyecto 03993/2009-CR imprime «Dispensado 2da Votación - Ac. Pleno». · 39 votos a favor, 10 en contra y 8 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/eec92164fa749b61052577f500594b96/$FILE/AVE03993230910.pdf#page=2",
+      "tally": {
+        "in_favor": 39,
+        "against": 10,
+        "abstain": 8
+      }
     },
     {
       "date": "2010-10-15",

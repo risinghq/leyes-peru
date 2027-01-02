@@ -26,8 +26,13 @@
     {
       "date": "2005-06-23",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 03809/2002-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/A993BE267F58641705256D24007A9E55"
+      "detail": "La ficha de seguimiento del Proyecto 03809/2002-CR imprime «Aprobado». · 69 votos a favor, 2 en contra y 11 abstenciones",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/69b48ba0857d21da05257471006f672d/$FILE/AV03809230605.pdf#page=2",
+      "tally": {
+        "in_favor": 69,
+        "against": 2,
+        "abstain": 11
+      }
     },
     {
       "date": "2005-07-26",
