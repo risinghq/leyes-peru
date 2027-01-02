@@ -6,14 +6,26 @@
     {
       "date": "2017-05-11",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01284/2016-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/28EB7E40BAFBCDB10525810C0053DE97"
+      "detail": "La ficha de seguimiento del Proyecto 01284/2016-CR imprime «Aprobado 1ra. votación». · 83 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE90525811E0011AB5F/$FILE/SLO-2016-11.pdf#page=83",
+      "tally": {
+        "in_favor": 83,
+        "against": 0,
+        "abstain": 0
+      },
+      "without_list": "El Diario de los Debates nombra a 80 de los 83 congresistas que votaron a favor."
     },
     {
       "date": "2017-05-11",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01284/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/28EB7E40BAFBCDB10525810C0053DE97"
+      "detail": "La ficha de seguimiento del Proyecto 01284/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 81 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE90525811E0011AB5F/$FILE/SLO-2016-11.pdf#page=84",
+      "tally": {
+        "in_favor": 81,
+        "against": 0,
+        "abstain": 0
+      },
+      "without_list": "El Diario de los Debates solo da el total."
     },
     {
       "date": "2017-06-21",

@@ -9,20 +9,38 @@
     {
       "date": "2016-05-12",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 04691/2015-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/2987B645B509C472052583850063B39B"
+      "detail": "La ficha de seguimiento del Proyecto 04691/2015-CR imprime «Aprobado 1ra. votación». · 57 votos a favor, 1 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905257FB2007562DD/$FILE/SLO-2015-8.pdf#page=103",
+      "tally": {
+        "in_favor": 57,
+        "against": 1,
+        "abstain": 1
+      },
+      "without_list": "El Diario de los Debates solo da el total."
     },
     {
       "date": "2016-05-12",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 04691/2015-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/2987B645B509C472052583850063B39B"
+      "detail": "La ficha de seguimiento del Proyecto 04691/2015-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 56 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905257FB2007562DD/$FILE/SLO-2015-8.pdf#page=104",
+      "tally": {
+        "in_favor": 56,
+        "against": 0,
+        "abstain": 2
+      },
+      "without_list": "El Diario de los Debates solo da el total."
     },
     {
       "date": "2016-06-09",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 04691/2015-CR imprime «Aprobado - la Aclaración, la rectificación de errores materiales contenidos en el texto sustitutorio de los proyectos de ley».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/2987B645B509C472052583850063B39B"
+      "detail": "La ficha de seguimiento del Proyecto 04691/2015-CR imprime «Aprobado - la Aclaración, la rectificación de errores materiales contenidos en el texto sustitutorio de los proyectos de ley». · 76 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905257FCE0010C6F5/$FILE/SLO-2015-12A.pdf#page=7",
+      "tally": {
+        "in_favor": 76,
+        "against": 0,
+        "abstain": 0
+      },
+      "without_list": "El Diario de los Debates solo da el total."
     },
     {
       "date": "2016-06-21",

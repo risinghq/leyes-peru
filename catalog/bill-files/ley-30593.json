@@ -6,14 +6,25 @@
     {
       "date": "2017-05-17",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01285/2016-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/846668F0C8903A390525810C0054CB2C"
+      "detail": "La ficha de seguimiento del Proyecto 01285/2016-CR imprime «Aprobado 1ra. votación». · 68 votos a favor, 17 en contra y 16 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE9052581240061E201/$FILE/SLO-2016-12.pdf#page=61",
+      "tally": {
+        "in_favor": 68,
+        "against": 17,
+        "abstain": 16
+      }
     },
     {
       "date": "2017-05-17",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01285/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/846668F0C8903A390525810C0054CB2C"
+      "detail": "La ficha de seguimiento del Proyecto 01285/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 70 votos a favor, 28 en contra y 4 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE9052581240061E201/$FILE/SLO-2016-12.pdf#page=62",
+      "tally": {
+        "in_favor": 70,
+        "against": 28,
+        "abstain": 4
+      },
+      "without_list": "El Diario de los Debates nombra a Pariona Galindo a favor y en contra."
     },
     {
       "date": "2017-06-24",

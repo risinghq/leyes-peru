@@ -9,14 +9,25 @@
     {
       "date": "2017-05-04",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00699/2016-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/986341F1451E3F9D05258079005DFC1A"
+      "detail": "La ficha de seguimiento del Proyecto 00699/2016-CR imprime «Aprobado 1ra. votación». · 93 votos a favor, 0 en contra y 13 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE9052581170071AA61/$FILE/SLO-2016-9.pdf#page=32",
+      "tally": {
+        "in_favor": 93,
+        "against": 0,
+        "abstain": 13
+      }
     },
     {
       "date": "2017-05-04",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00699/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/986341F1451E3F9D05258079005DFC1A"
+      "detail": "La ficha de seguimiento del Proyecto 00699/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 91 votos a favor, 0 en contra y 13 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE9052581170071AA61/$FILE/SLO-2016-9.pdf#page=33",
+      "tally": {
+        "in_favor": 91,
+        "against": 0,
+        "abstain": 13
+      },
+      "without_list": "El Diario de los Debates nombra a 12 de los 13 congresistas que se abstuvieron."
     },
     {
       "date": "2017-11-09",

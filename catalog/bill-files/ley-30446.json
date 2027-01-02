@@ -36,8 +36,14 @@
     {
       "date": "2016-05-05",
       "state": "APROBADA LA INSISTENCIA",
-      "detail": "La ficha de seguimiento del Proyecto 01345/2011-CR imprime «Aprobado - la Insistencia».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/E1DDFC2BE916F4CD0525838500639F20"
+      "detail": "La ficha de seguimiento del Proyecto 01345/2011-CR imprime «Aprobado - la Insistencia». · 72 votos a favor, 4 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905257FAB005E667F/$FILE/SLO-2015-7.pdf#page=17",
+      "tally": {
+        "in_favor": 72,
+        "against": 4,
+        "abstain": 1
+      },
+      "without_list": "El Diario de los Debates solo da el total."
     },
     {
       "date": "2016-06-03",

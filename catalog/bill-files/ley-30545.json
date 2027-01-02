@@ -9,14 +9,25 @@
     {
       "date": "2017-01-31",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00903/2016-CR imprime «Aprobado 1ra. votación - en la Comisión Permanente».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/76F8EE7473840757052580B50075A6A9"
+      "detail": "La ficha de seguimiento del Proyecto 00903/2016-CR imprime «Aprobado 1ra. votación - en la Comisión Permanente». · 18 votos a favor, 3 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE9052580B90081ED56/$FILE/PER-2016-7.pdf#page=31",
+      "tally": {
+        "in_favor": 18,
+        "against": 3,
+        "abstain": 1
+      },
+      "without_list": "El Diario de los Debates nombra a 19 congresistas a favor y cuenta 18."
     },
     {
       "date": "2017-01-31",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 00903/2016-CR imprime «Aprobado - la Aclaración formulada por el Presidente de la Comisión de Constitución, Congresista Torres Morales».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/76F8EE7473840757052580B50075A6A9"
+      "detail": "La ficha de seguimiento del Proyecto 00903/2016-CR imprime «Aprobado - la Aclaración formulada por el Presidente de la Comisión de Constitución, Congresista Torres Morales». · 19 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE9052580B90081ED56/$FILE/PER-2016-7.pdf#page=57",
+      "tally": {
+        "in_favor": 19,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2017-01-31",
@@ -28,8 +39,13 @@
     {
       "date": "2017-03-09",
       "state": "APROBADA LA INSISTENCIA",
-      "detail": "La ficha de seguimiento del Proyecto 00903/2016-CR imprime «Aprobado - la Insistencia, por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/76F8EE7473840757052580B50075A6A9"
+      "detail": "La ficha de seguimiento del Proyecto 00903/2016-CR imprime «Aprobado - la Insistencia, por Acuerdo del Pleno». · 88 votos a favor, 15 en contra y 10 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE9052580DF0006E44D/$FILE/SLO-2016-3.pdf#page=32",
+      "tally": {
+        "in_favor": 88,
+        "against": 15,
+        "abstain": 10
+      }
     },
     {
       "date": "2017-03-11",

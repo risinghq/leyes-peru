@@ -6,14 +6,25 @@
     {
       "date": "2017-06-28",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00772/2016-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/F0E2D1769343C9630525808900670C67"
+      "detail": "La ficha de seguimiento del Proyecto 00772/2016-CR imprime «Aprobado 1ra. votación». · 69 votos a favor, 17 en contra y 3 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE90525814E000C2020/$FILE/SLO-2016-18.pdf#page=47",
+      "tally": {
+        "in_favor": 69,
+        "against": 17,
+        "abstain": 3
+      }
     },
     {
       "date": "2017-06-28",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00772/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/F0E2D1769343C9630525808900670C67"
+      "detail": "La ficha de seguimiento del Proyecto 00772/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 66 votos a favor, 16 en contra y 4 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE90525814E000C2020/$FILE/SLO-2016-18.pdf#page=51",
+      "tally": {
+        "in_favor": 66,
+        "against": 16,
+        "abstain": 4
+      },
+      "without_list": "El Diario de los Debates solo da el total."
     },
     {
       "date": "2017-07-27",

@@ -87,8 +87,14 @@
     {
       "date": "2023-04-27",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIyMjI2/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 79 votos a favor, 0 en contra y 3 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/D408C81F4FB6F217052589A300792080/$FILE/SLO-2022-9(T).pdf#page=70",
+      "tally": {
+        "in_favor": 79,
+        "against": 0,
+        "abstain": 3
+      },
+      "without_list": "El Diario de los Debates solo da el total."
     },
     {
       "date": "2023-04-27",

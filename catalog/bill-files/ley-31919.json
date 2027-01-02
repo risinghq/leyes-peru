@@ -66,14 +66,24 @@
     {
       "date": "2023-07-06",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN – TEXTO SUSTITUTORIO",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI3Mzg4/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN – TEXTO SUSTITUTORIO · 26 votos a favor, 1 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI3Mzg4/pdf",
+      "tally": {
+        "in_favor": 26,
+        "against": 1,
+        "abstain": 1
+      }
     },
     {
       "date": "2023-06-28",
       "state": "APROBADO 1ERA. VOTACIÓN",
-      "detail": "ASISTENCIA Y VOTACIÓN – TEXTO SUSTITUTORIO",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI3Mzky/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN – TEXTO SUSTITUTORIO · 29 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI3Mzky/pdf",
+      "tally": {
+        "in_favor": 29,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2023-06-22",

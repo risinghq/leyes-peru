@@ -9,14 +9,24 @@
     {
       "date": "2016-12-01",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00154/2016-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/57F7A1034BFC693A0525801B0006378D"
+      "detail": "La ficha de seguimiento del Proyecto 00154/2016-CR imprime «Aprobado 1ra. votación». · 95 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE90525807D000E6F5D/$FILE/PLO-2016-21.pdf#page=12",
+      "tally": {
+        "in_favor": 95,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2016-12-01",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00154/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/57F7A1034BFC693A0525801B0006378D"
+      "detail": "La ficha de seguimiento del Proyecto 00154/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 97 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE90525807D000E6F5D/$FILE/PLO-2016-21.pdf#page=14",
+      "tally": {
+        "in_favor": 97,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2016-12-15",

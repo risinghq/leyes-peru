@@ -6,8 +6,13 @@
     {
       "date": "2017-02-28",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00943/2016-CR imprime «Aprobado 1ra. votación - por Acuerdo de la Comisión Permanente».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/004B17B5158C73DD052580C1005272D2"
+      "detail": "La ficha de seguimiento del Proyecto 00943/2016-CR imprime «Aprobado 1ra. votación - por Acuerdo de la Comisión Permanente». · 12 votos a favor, 5 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE9052580D600053FAA/$FILE/PER-2016-10.pdf#page=19",
+      "tally": {
+        "in_favor": 12,
+        "against": 5,
+        "abstain": 0
+      }
     },
     {
       "date": "2017-02-28",

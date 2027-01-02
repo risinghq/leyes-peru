@@ -20,14 +20,24 @@
     {
       "date": "2024-02-15",
       "state": "APROBADO",
-      "detail": "ASISTENCIA Y VOTACIÓN – SEGUNDA VOTACIÓN",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTY1MTgz/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN – SEGUNDA VOTACIÓN · 26 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTY1MTgz/pdf",
+      "tally": {
+        "in_favor": 26,
+        "against": 0,
+        "abstain": 1
+      }
     },
     {
       "date": "2024-01-18",
       "state": "APROBADO 1ERA. VOTACIÓN",
-      "detail": "ASISTENCIA Y VOTACIÓN",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTY1MTkw/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN · 25 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTY1MTkw/pdf",
+      "tally": {
+        "in_favor": 25,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2023-08-29",

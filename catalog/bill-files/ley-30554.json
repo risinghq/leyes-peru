@@ -6,14 +6,24 @@
     {
       "date": "2017-04-20",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01038/2016-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/B2744009BAE57C94052580DD007594EC"
+      "detail": "La ficha de seguimiento del Proyecto 01038/2016-CR imprime «Aprobado 1ra. votación». · 91 votos a favor, 9 en contra y 3 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905258109000E280D/$FILE/SLO-2016-6.pdf#page=58",
+      "tally": {
+        "in_favor": 91,
+        "against": 9,
+        "abstain": 3
+      }
     },
     {
       "date": "2017-04-20",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01038/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/B2744009BAE57C94052580DD007594EC"
+      "detail": "La ficha de seguimiento del Proyecto 01038/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 89 votos a favor, 9 en contra y 3 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905258109000E280D/$FILE/SLO-2016-6.pdf#page=59",
+      "tally": {
+        "in_favor": 89,
+        "against": 9,
+        "abstain": 3
+      }
     },
     {
       "date": "2017-04-22",

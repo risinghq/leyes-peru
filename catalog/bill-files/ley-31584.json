@@ -46,8 +46,13 @@
     {
       "date": "2022-07-21",
       "state": "APROBADO 1ERA. VOTACIÓN",
-      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
-      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTc0OTU=/pdf"
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 24 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTc0OTU=/pdf",
+      "tally": {
+        "in_favor": 24,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2022-07-21",

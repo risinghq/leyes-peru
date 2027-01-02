@@ -204,10 +204,13 @@ result again before you doubt the list.
 
 Votes since 2001 can have their names in the minutes or in the Diario instead.
 Extract the text with `pdftotext` to `TEXTS/<document>.txt` and run
-`python -m tools.read_minutes TEXTS --write`. Two votes of one session can have
-the same tally. The command therefore writes a list only when its title names a
-bill of the law. It prints the other lists that add up with their position. Read
-the page, and pass the right one with `--accept KEY@START`.
+`python -m tools.read_minutes TEXTS --write`. For a roll call that the columns
+of the Diario break, extract again with `pdftotext -raw`. The file of a list is
+named after the date and the page, so when one page has two votes, cite for each
+the page that prints its own roll call. Two votes of one session can have the
+same tally. The command therefore writes a list only when its title names a bill
+of the law. It prints the other lists that add up with their position. Read the
+page, and pass the right one with `--accept KEY@START`.
 
 If the source prints no names, or its names do not add up to its own total, save
 the reason with `python -m tools.record_counts FILE`. It goes in `without_list`.

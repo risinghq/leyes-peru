@@ -6,14 +6,24 @@
     {
       "date": "2017-05-04",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01059/2016-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/5118BEEC61F7AE14052580DF006DFFC3"
+      "detail": "La ficha de seguimiento del Proyecto 01059/2016-CR imprime «Aprobado 1ra. votación». · 60 votos a favor, 0 en contra y 25 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE9052581170071AA61/$FILE/SLO-2016-9.pdf#page=133",
+      "tally": {
+        "in_favor": 60,
+        "against": 0,
+        "abstain": 25
+      }
     },
     {
       "date": "2017-05-04",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01059/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/5118BEEC61F7AE14052580DF006DFFC3"
+      "detail": "La ficha de seguimiento del Proyecto 01059/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 60 votos a favor, 0 en contra y 24 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE9052581170071AA61/$FILE/SLO-2016-9.pdf#page=134",
+      "tally": {
+        "in_favor": 60,
+        "against": 0,
+        "abstain": 24
+      }
     },
     {
       "date": "2017-06-08",

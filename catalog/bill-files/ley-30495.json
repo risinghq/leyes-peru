@@ -9,8 +9,13 @@
     {
       "date": "2016-07-07",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 03162/2013-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/35A8B1D03285DDB5052583850063AA42"
+      "detail": "La ficha de seguimiento del Proyecto 03162/2013-CR imprime «Aprobado 1ra. votación». · 19 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905257FEA005C6B15/$FILE/PER-2015-12.pdf#page=86",
+      "tally": {
+        "in_favor": 19,
+        "against": 0,
+        "abstain": 1
+      }
     },
     {
       "date": "2016-07-07",
