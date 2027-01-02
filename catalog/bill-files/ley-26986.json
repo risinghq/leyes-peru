@@ -1,0 +1,23 @@
+{
+  "bill": "03945/1998-CR",
+  "joined_bills": [
+    "03826/1998-CR",
+    "03919/1998-CR",
+    "03925/1998-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03945",
+  "steps": [
+    {
+      "date": "1998-10-22",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 03945/1998-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/39B06DB83B88C2AC05256CE1006A3572"
+    },
+    {
+      "date": "1998-11-02",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26986",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/7c27b70bf1b3b09405257b6b004f8b0e/$FILE/26986.pdf"
+    }
+  ]
+}

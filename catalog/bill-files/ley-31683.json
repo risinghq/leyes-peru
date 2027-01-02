@@ -1,0 +1,85 @@
+{
+  "bill": "03554/2022-PE",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-02-09",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31683 - LEY QUE PROMUEVE LA REACTIVACIÓN ECONÓMICA DE LAS MICRO, PEQUEÑAS Y MEDIANAS EMPRESAS A TRAVÉS DEL FONDO MIPYME EMPRENDEDOR"
+    },
+    {
+      "date": "2023-02-08",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31683"
+    },
+    {
+      "date": "2023-01-26",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 146 - LEY QUE PROMUEVE LA REACTIVACIÓN ECONÓMICA DE LAS MICRO, PEQUEÑAS Y MEDIANAS EMPRESAS A TRAVÉS DEL FONDO MIPYME EMPRENDEDOR"
+    },
+    {
+      "date": "2023-01-16",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN AL TEXTO SUSTITUTORIO APROBADO · 111 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzY3NjQ=/pdf",
+      "tally": {
+        "in_favor": 111,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-01-16",
+      "state": "APROBADO",
+      "detail": "ACLARACIÓN AL TEXTO APROBADO EN LA SESIÓN DEL PLENO DEL 28 DE DICIEMBRE DE 2022",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzY3NTQ=/pdf"
+    },
+    {
+      "date": "2022-12-28",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 95 votos a favor, 12 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjgxNzE=/pdf",
+      "tally": {
+        "in_favor": 95,
+        "against": 12,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2022-12-28",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 97 votos a favor, 12 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjgxNzA=/pdf",
+      "tally": {
+        "in_favor": 97,
+        "against": 12,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2022-12-21",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 21 DE DICIEMBRE DE 2022, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE PRESUPUESTO Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-12-19",
+      "state": "CON DICTAMEN",
+      "detail": "Presupuesto y Cuenta General de la República · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE PROMUEVE LA REACTIVACIÓN ECONÓMICA DE LAS MICRO, PEQUEÑAS Y MEDIANAS EMPRESAS A TRAVÉS DEL FONDO MIPYME EMPRENDEDOR (EN RELATORÍA 19/12/2022)"
+    },
+    {
+      "date": "2022-12-15",
+      "state": "CON DICTAMEN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE PROMUEVE LA REACTIVACIÓN ECONÓMICA DE LAS MICRO, PEQUEÑAS Y MEDIANAS EMPRESAS A TRAVÉS DEL FONDO MIPYME EMPRENDEDOR. (SE PRESENTA EL DICTAMEN CON LA JUSTIFICACIÓN DE LAS FIRMAS DE LOS SEÑORES CONGRESISTAS MONTALVO CUBAS Y QUITO SARMIENTO)."
+    },
+    {
+      "date": "2022-11-16",
+      "state": "EN COMISIÓN",
+      "detail": "Presupuesto y Cuenta General de la República · Economía, Banca, Finanzas e Inteligencia Financiera"
+    },
+    {
+      "date": "2022-11-15",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE PROMUEVE LA REACTIVACIÓN ECONÓMICA DE LAS MICRO, PEQUEÑAS Y MEDIANAS EMPRESAS A TRAVÉS DEL FONDO MIPYME EMPRENDEDOR"
+    }
+  ]
+}

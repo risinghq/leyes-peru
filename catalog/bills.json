@@ -165,6 +165,9 @@
       "historical_view": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso",
       "page": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/",
       "dockets": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital",
+      "read_bills": {
+        "05414/2003-CR": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/00dc688c2e1754d705257496005c3589/$FILE/05414DCMAY131204.pdf"
+      },
       "chambers": {
         "C": {
           "file": "bills/register-2001.csv",
@@ -183,16 +186,19 @@
         "00229/2006-PE": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/2ef201f660ec393a052571eb0050a2d3/$FILE/00229.pdf",
         "00311/2006-CR": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/fad2db7d7e8627a3052571f60003eb67/$FILE/00311.PDF",
         "00506/2006-CR": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/9176ac2a13b3da180525720d000f2849/$FILE/00506.pdf",
-        "01449/2006-PE": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/8f0fdfb07a6d418e05257310005e39d4/$FILE/01449.PDF",
+        "01183/2006-CR": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/76a7981480787289052572c8000e4819/$FILE/01091DC06MAY240407.pdf",
+        "01449/2006-PE":"https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/8f0fdfb07a6d418e05257310005e39d4/$FILE/01449.PDF",
         "01935/2007-CR": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/5a48e19d33952073052573a80055cafb/$FILE/01935.PDF",
         "01940/2007-CR": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/243a9a43d2db3e25052573a9004f9da9/$FILE/01940.PDF",
         "02060/2007-JNE": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/302f4f780ca01007052573d100804e07/$FILE/02060.PDF",
-        "02155/2007-PE": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/4135c5259ce35917052573fd00544c3b/$FILE/02155.pdf",
+        "02084/2007-CR": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/2b158838d8760a8e052574c70008553f/$FILE/02084DC12MAY160908.pdf",
+        "02155/2007-PE":"https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/4135c5259ce35917052573fd00544c3b/$FILE/02155.pdf",
         "02156/2007-CR": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/9c206fda64b8c924052573fe00609881/$FILE/02156.-.pdf",
         "02240/2007-CR": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/1a308e3cc97cbf5d05257418007f363e/$FILE/02240.pdf",
         "02422/2007-CR": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/6bb8cda31d7a04080525744f0073e3f6/$FILE/02422.PDF",
         "02619/2008-CR": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/892ba663e0a3b183052574b20005a9a3/$FILE/02619.pdf",
-        "02959/2008-PE": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/1ea6434ea1b490b30525753800611582/$FILE/02959,.-.pdf",
+        "02740/2008-CR": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/0528b4c2ec3fd88a0525750e0002883f/$FILE/02418DC21MAY261108.-.pdf",
+        "02959/2008-PE":"https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/1ea6434ea1b490b30525753800611582/$FILE/02959,.-.pdf",
         "03240/2008-CR": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/52c6e1bc5ab8d226052575af006eb4cb/$FILE/03240.pdf",
         "03338/2008-PE": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/a2d2e48c82af79dd052575d6007bc70c/$FILE/03338.pdf",
         "03683/2009-PE": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/3b1377a40362e4ad0525767300744388/$FILE/03683.pdf"

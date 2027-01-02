@@ -1,0 +1,30 @@
+{
+  "bill": "05207/2020-CR",
+  "joined_bills": [
+    "05296/2020-CR",
+    "05322/2020-CR",
+    "05325/2020-CR",
+    "05431/2020-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05207",
+  "steps": [
+    {
+      "date": "2020-10-16",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 05207/2020-CR imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/4E68573409335FB605258569007D4251"
+    },
+    {
+      "date": "2020-10-16",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 05207/2020-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno virtual».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/4E68573409335FB605258569007D4251"
+    },
+    {
+      "date": "2020-11-24",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31073",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31073-LEY.pdf"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "bill": "03112/2022-CR",
+  "joined_bills": [
+    "01299/2021-CR",
+    "01668/2021-CR",
+    "02589/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2023-05-11",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31738 - LEY QUE MODIFICA LA LEY 29698, LEY QUE DECLARA DE INTERÉS NACIONAL Y PREFERENTE ATENCIÓN EL TRATAMIENTO DE PERSONAS QUE PADECEN ENFERMEDADES RARAS O HUÉRFANAS"
+    },
+    {
+      "date": "2023-05-10",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 29698, LEY QUE DECLARA DE INTERÉS NACIONAL Y PREFERENTE ATENCIÓN EL TRATAMIENTO DE PERSONAS QUE PADECEN ENFERMEDADES RARAS O HUÉRFANAS (INSISTENCIA)"
+    },
+    {
+      "date": "2023-05-09",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31738"
+    },
+    {
+      "date": "2023-04-27",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 86 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM1MjQ3/pdf",
+      "tally": {
+        "in_favor": 86,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-04-26",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 26 DE ABRIL DE 2023, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE SALUD Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-04-13",
+      "state": "CON DICTAMEN",
+      "detail": "Salud y Población · POR UNANIMIDAD - INSISTENCIA - LEY QUE DECLARA DE INTERÉS NACIONAL Y PREFERENTE ATENCIÓN EL TRATAMIENTO DE PERSONAS QUE PADECEN ENFERMEDADES RARAS O HUÉRFANAS"
+    },
+    {
+      "date": "2023-02-09",
+      "state": "EN COMISIÓN",
+      "detail": "Salud y Población"
+    },
+    {
+      "date": "2023-02-09",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+    },
+    {
+      "date": "2023-01-23",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 135 - LEY QUE MODIFICA LA LEY 29698, LEY QUE DECLARA DE INTERÉS NACIONAL Y PREFERENTE ATENCIÓN EL TRATAMIENTO DE PERSONAS QUE PADECEN ENFERMEDADES RARAS O HUÉRFANAS"
+    },
+    {
+      "date": "2023-01-05",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzYzNTY=/pdf"
+    },
+    {
+      "date": "2023-01-05",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 110 votos a favor, 1 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzYzNDg=/pdf",
+      "tally": {
+        "in_favor": 110,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-01-05",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE SALUD Y POBLACIÓN"
+    },
+    {
+      "date": "2023-01-05",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 5 DE ENERO DE 2023, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE PRESUPUESTO RESPECTO DEL PROYECTO DE LEY 1299 Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-11-24",
+      "state": "CON DICTAMEN",
+      "detail": "Salud y Población · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29698, LEY QUE DECLARA DE INTERÉS NACIONAL Y PREFERENTE ATENCIÓN EL TRATAMIENTO DE LAS PERSONAS QUE PADECEN ENFERMEDADES RARAS O HUÉRFANAS (EN RELATORÍA 05/01/2023)"
+    },
+    {
+      "date": "2022-09-23",
+      "state": "EN COMISIÓN",
+      "detail": "Salud y Población"
+    },
+    {
+      "date": "2022-09-20",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY 29698, LEY QUE DECLARA DE INTERÉS NACIONAL Y PREFERENTE ATENCIÓN EL TRATAMIENTO DE PERSONAS QUE PADECEN ENFERMEDADES RARAS O HUÉRFANAS"
+    }
+  ]
+}

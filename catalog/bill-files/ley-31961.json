@@ -1,0 +1,68 @@
+{
+  "bill": "05576/2022-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-12-19",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31961 - LEY QUE FORTALECE LA RECTORÍA DEL MINISTERIO DE SALUD EN VIGILANCIA EPIDEMIOLÓGICA EN SALUD PÚBLICA E INTELIGENCIA SANITARIA"
+    },
+    {
+      "date": "2023-12-18",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31961"
+    },
+    {
+      "date": "2023-11-24",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 99 - LEY QUE FORTALECE LA RECTORÍA DEL MINISTERIO DE SALUD EN VIGILANCIA EPIDEMIOLÓGICA EN SALUD PÚBLICA E INTELIGENCIA SANITARIA"
+    },
+    {
+      "date": "2023-11-16",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO (EXONERADO DE SEGUNDA VOTACIÓN)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc1NjU5/pdf"
+    },
+    {
+      "date": "2023-11-16",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 101 votos a favor, 2 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTc1NjYx/pdf",
+      "tally": {
+        "in_favor": 101,
+        "against": 2,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2023-11-16",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE SALUD - LEY QUE FORTALECE LA RECTORÍA DEL MINISTERIO DE SALUD EN VIGILANCIA EPIDEMIOLÓGICA EN SALUD PÚBLICA E INTELIGENCIA SANITARIA"
+    },
+    {
+      "date": "2023-11-14",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE NOVIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-11-06",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 6 DE NOVIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-10-25",
+      "state": "CON DICTAMEN",
+      "detail": "Salud y Población · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE FORTALECE LA RECTORÍA DEL MINISTERIO DE SALUD EN VIGILANCIA EPIDEMIOLÓGICA EN SALUD PÚBLICA E INTELIGENCIA SANITARIA (EN RELATORÍA 25/10/2023)"
+    },
+    {
+      "date": "2023-07-18",
+      "state": "EN COMISIÓN",
+      "detail": "Salud y Población"
+    },
+    {
+      "date": "2023-07-17",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE FORTALECE LA RECTORÍA DEL MINISTERIO DE SALUD EN VIGILANCIA EPIDEMIOLÓGICA EN SALUD PÚBLICA E INTELIGENCIA SANITARIA."
+    }
+  ]
+}

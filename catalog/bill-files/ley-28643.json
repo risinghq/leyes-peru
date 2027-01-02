@@ -1,0 +1,29 @@
+{
+  "bill": "13257/2004-CR",
+  "joined_bills": [
+    "13645/2005-CR",
+    "14029/2005-CR",
+    "14039/2005-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/13257",
+  "steps": [
+    {
+      "date": "2005-12-01",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 13257/2004-CR imprime «Aprobado - 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/F80D86D166BE8F9B05257029000BC329"
+    },
+    {
+      "date": "2005-12-07",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 13257/2004-CR imprime «Dispensado 2da Votación - Ac. Junta de Portavoces».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/F80D86D166BE8F9B05257029000BC329"
+    },
+    {
+      "date": "2005-12-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28643",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/efc3296162d5303e0525746000549211/$FILE/28643.pdf"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "bill": "00290/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2024-01-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31978 - LEY QUE MODIFICA LA LEY 28036, LEY DE PROMOCIÓN Y DESARROLLO DEL DEPORTE, A FIN DE PERMITIR A LOS DEPORTISTAS CALIFICADOS, CALIFICADOS DE ALTO NIVEL Y PARADEPORTISTAS ACCEDER A BECAS PARA ESTUDIOS DE POSGRADO, A EFECTOS DE COMPLEMENTAR SU FORMACIÓN ACADÉMICA Y PROFESIONAL"
+    },
+    {
+      "date": "2024-01-15",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31978"
+    },
+    {
+      "date": "2023-12-27",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 130 - LEY QUE MODIFICA LA LEY 28036, LEY DE PROMOCIÓN Y DESARROLLO DEL DEPORTE, A FIN DE PERMITIR A LOS DEPORTISTAS CALIFICADOS, CALIFICADOS DE ALTO NIVEL Y PARADEPORTISTAS ACCEDER A BECAS PARA ESTUDIOS DE POSGRADO, A EFECTOS DE COMPLEMENTAR SU FORMACIÓN ACADÉMICA Y PROFESIONAL"
+    },
+    {
+      "date": "2023-12-13",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN – EXONERACIÓN DE SEGUNDA VOTACIÓN · 106 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU0ODA4/pdf",
+      "tally": {
+        "in_favor": 106,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2023-12-13",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN – TEXTO SUSTITUTORIO · 109 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU0ODA3/pdf",
+      "tally": {
+        "in_favor": 109,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-12-13",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN - LEY QUE MODIFICA LA LEY 28036, LEY DE PROMOCIÓN Y DESARROLLO DEL DEPORTE, A FIN DE PERMITIR A LOS DEPORTISTAS CALIFICADOS, · CALIFICADOS DE ALTO NIVEL Y PARADEPORTISTAS ACCEDER A BECAS PARA ESTUDIOS DE POSTGRADO, A EFECTOS DE COMPLEMENTAR SU FORMACIÓN ACADÉMICA Y PROFESIONAL"
+    },
+    {
+      "date": "2023-09-13",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 13 DE SETIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-03-28",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 24 DE MARZO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2022-12-02",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28036, LEY DE PROMOCIÓN Y DESARROLLO DEL DEPORTE, A FIN DE PERMITIR A LOS DEPORTISTAS CALIFICADOS, CALIFICADOS DE ALTO NIVEL Y PARADEPORTISTAS · ACCEDER A BECAS PARA ESTUDIOS DE POSTGRADO, A EFECTOS DE COMPLEMENTAR SU FORMACIÓN ACADÉMICA Y PROFESIONAL (EN RELATORÍA 02/12/2022)"
+    },
+    {
+      "date": "2021-09-27",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2021-09-24",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LOS ARTÍCULOS 06, 20, 21, 22, 25, 68 Y 69 DE LA LEY 28036 - LEY DE PROMOCIÓN Y DESARROLLO DEL DEPORTE A FIN DE OTORGAR BECAS DE POSGRADO A DEPORTISTAS CALIFICADOS Y CALIFICADOS DE ALTO NIVEL, ASEGURANDO LA DIRIGENCIA SOSTENIBLE DEL SISTEMA DEPORTIVO NACIONAL"
+    }
+  ]
+}

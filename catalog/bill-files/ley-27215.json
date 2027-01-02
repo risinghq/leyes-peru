@@ -1,0 +1,24 @@
+{
+  "bill": "04995/1999-CR",
+  "joined_bills": [
+    "05025/1999-CR",
+    "05036/1999-CR",
+    "05137/1999-CR",
+    "05176/1999-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/04995",
+  "steps": [
+    {
+      "date": "1999-12-02",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 04995/1999-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/9D095A24A8E5894E05256CE1006A5AB1"
+    },
+    {
+      "date": "1999-12-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27215",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/790de420c37ca62705257e8b004fac07/$FILE/27215-LEY.PDF"
+    }
+  ]
+}

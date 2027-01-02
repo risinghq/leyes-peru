@@ -1,0 +1,23 @@
+{
+  "bill": "03004/1997-CR",
+  "joined_bills": [
+    "03169/1997-CR",
+    "03194/1997-CR",
+    "03212/1997-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03004",
+  "steps": [
+    {
+      "date": "1997-12-03",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 03004/1997-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/541555B333B9928505256CE1006A37F0"
+    },
+    {
+      "date": "1997-12-09",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26888",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/6415976c3fb70c91052580ab004ffcd1/$FILE/26888.pdf"
+    }
+  ]
+}

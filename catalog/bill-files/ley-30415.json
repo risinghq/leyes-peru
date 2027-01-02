@@ -1,0 +1,33 @@
+{
+  "bill": "03333/2013-CR",
+  "joined_bills": [
+    "03749/2014-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/03333",
+  "steps": [
+    {
+      "date": "2015-09-17",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 03333/2013-CR imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/03AB77B02B3A02E7052583850063AB4D"
+    },
+    {
+      "date": "2015-09-17",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 03333/2013-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/03AB77B02B3A02E7052583850063AB4D"
+    },
+    {
+      "date": "2015-11-19",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "La ficha de seguimiento del Proyecto 03333/2013-CR imprime «Aprobado - la Insistencia, por Acuerdo del Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/03AB77B02B3A02E7052583850063AB4D"
+    },
+    {
+      "date": "2016-02-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30415",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30415-LEY.pdf"
+    }
+  ]
+}

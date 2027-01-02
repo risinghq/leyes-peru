@@ -1,0 +1,58 @@
+{
+  "bill": "00033/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2021-12-11",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31371 - LEY QUE INCORPORA EL LITERAL H) EN EL ARTÍCULO 6 DE LA LEY 30355, LEY DE PROMOCIÓN Y DESARROLLO DE LA AGRICULTURA FAMILIAR"
+    },
+    {
+      "date": "2021-12-10",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31371"
+    },
+    {
+      "date": "2021-11-23",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 21 - LEY QUE INCORPORA EL LITERAL H) EN EL ARTÍCULO 6 DE LA LEY 30355, LEY DE PROMOCIÓN Y DESARROLLO DE LA AGRICULTURA FAMILIAR"
+    },
+    {
+      "date": "2021-11-18",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 108 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjYzNw==/pdf",
+      "tally": {
+        "in_favor": 108,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2021-11-18",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 110 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjYzNg==/pdf",
+      "tally": {
+        "in_favor": 110,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2021-11-15",
+      "state": "CON DICTAMEN",
+      "detail": "Agraria · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE INCORPORA EL LITERAL H) DEL ARTÍCULO 6 EN LA LEY 30355, LEY DE PROMOCIÓN Y DESARROLLO DE LA AGRICULTURA FAMILIAR (EN RELATORÍA 15/11/21)"
+    },
+    {
+      "date": "2021-08-20",
+      "state": "EN COMISIÓN",
+      "detail": "Agraria"
+    },
+    {
+      "date": "2021-08-17",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE PROPONE INCLUIR EL LITERAL H) AL ARTÍCULO 6 DE LA LEY 30355 LEY DE PROMOCIÓN Y DESARROLLO DE LA AGRICULTURA FAMILIAR"
+    }
+  ]
+}

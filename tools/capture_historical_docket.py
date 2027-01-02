@@ -99,14 +99,16 @@ def with_grouped(numbers, documents, key):
 
 def approvals(bill, number, key):
     sheet = follow(number, key) or {"approvals": ()}
+    # Some sheets repeat a line.
+    printed = dict.fromkeys((step["date"], step["state"], step["printed"]) for step in sheet["approvals"])
     return [
         {
-            "date": step["date"],
-            "state": step["state"],
-            "detail": f"La ficha de seguimiento del Proyecto {bill} imprime «{step['printed']}».",
+            "date": date,
+            "state": state,
+            "detail": f"La ficha de seguimiento del Proyecto {bill} imprime «{words}».",
             "source": sheet["url"],
         }
-        for step in sheet["approvals"]
+        for date, state, words in printed
     ]
 
 
@@ -189,39 +191,60 @@ def save_all(documents, folder):
 def read_options():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("directory", type=Path, help="folder that `tools.add_bill_files` reads afterwards")
-    parser.add_argument("law", help="such as ley-26832")
+    parser.add_argument("laws", nargs="+", metavar="law", help="such as ley-26832")
     parser.add_argument("--docket", metavar="URL", help="page of the digital docket, if the archive does not give it")
+    parser.add_argument("--draft-only", action="store_true", help="leave the votes and the debates for later")
     args = parser.parse_args()
 
-    if args.law not in bill_files.amending_laws():
-        sys.exit(f"Error: law that changes no archived text: {args.law}")
-    if missing := [program for program in PROGRAMS if not shutil.which(program)]:
+    if unknown := [law for law in args.laws if law not in bill_files.amending_laws()]:
+        sys.exit(f"Error: laws that change no archived text: {' '.join(unknown)}")
+    if args.docket and len(args.laws) > 1:
+        sys.exit("Error: --docket takes a single law")
+    if not args.draft_only and (missing := [program for program in PROGRAMS if not shutil.which(program)]):
         sys.exit(f"Error: install poppler-utils, which has {' and '.join(missing)}")
     return args
 
 
-def main():
-    args = read_options()
-    path, folder = args.directory / f"{args.law}.json", args.directory / args.law
-
-    try:
-        url = args.docket or locate(args.law)
-        found, documents = digital_docket.read(digital_docket.lines(page(url), url))
-        # A docket already linked keeps what was read: it only lacks steps or votes.
-        linked = bill_files.catalog().get(args.law, {})
-        record = linked if "bill" in linked else draft(args.law, url, found, documents)
-    except (OSError, ValueError, HTTPException) as error:
-        sys.exit(f"Error: {error}")
-
-    folder.mkdir(parents=True, exist_ok=True)
+def save_draft(law, directory, docket):
+    """Save the draft of a law, unless it exists, and give the documents of its docket."""
+    url = docket or locate(law)
+    found, documents = digital_docket.read(digital_docket.lines(page(url), url))
+    path = directory / f"{law}.json"
     if path.exists():
         print(f"{path} already exists and does not change.", file=sys.stderr)
-    else:
-        path.write_text(to_json(record), encoding="utf-8")
+        return documents
 
+    # A docket already linked keeps what was read: it only lacks steps or votes.
+    linked = bill_files.catalog().get(law, {})
+    record = linked if "bill" in linked else draft(law, url, found, documents)
+    path.write_text(to_json(record), encoding="utf-8")
+    return documents
+
+
+def capture(law, args):
+    """Capture a docket, and give the problem found or None."""
+    try:
+        documents = save_draft(law, args.directory, args.docket)
+    except (OSError, ValueError, HTTPException) as error:
+        return f"{law}: {error}"
+    if args.draft_only:
+        return None
+
+    folder = args.directory / law
+    folder.mkdir(exist_ok=True)
     useful = {d["url"]: d for d in documents if digital_docket.is_vote(d) or digital_docket.is_debate(d)}
     if failed := save_all(useful.values(), folder):
-        sys.exit(f"Error: {failed} documents are missing. Repeat the command to request only those.")
+        return f"{law}: {failed} documents are missing. Repeat the command to request only those."
+    return None
+
+
+def main():
+    args = read_options()
+    args.directory.mkdir(parents=True, exist_ok=True)
+
+    problems = [problem for law in args.laws if (problem := capture(law, args))]
+    if problems:
+        sys.exit("\n".join(["Error:", *problems]))
 
 
 if __name__ == "__main__":

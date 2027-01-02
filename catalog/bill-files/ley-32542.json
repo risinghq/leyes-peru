@@ -1,0 +1,48 @@
+{
+  "bill": "13593/2025-PE",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2025-12-31",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32542 - LEY QUE MODIFICA LA LEY DEL IMPUESTO GENERAL A LAS VENTAS E IMPUESTO SELECTIVO AL CONSUMO PARA PRORROGAR LA VIGENCIA DE SUS APÉNDICES I Y II"
+    },
+    {
+      "date": "2025-12-29",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 134 - LEY QUE MODIFICA LA LEY DEL IMPUESTO GENERAL A LAS VENTAS E IMPUESTO SELECTIVO AL CONSUMO PARA PRORROGAR LA VIGENCIA DE SUS APÉNDICES I Y II"
+    },
+    {
+      "date": "2025-12-29",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN (APROBADA EN COMISIÓN PERMANENTE)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzYyNTA2/pdf"
+    },
+    {
+      "date": "2025-12-17",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzYxMjM3/pdf"
+    },
+    {
+      "date": "2025-12-17",
+      "state": "EN AGENDA DE LA COMISIÓN PERMANENTE",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE ECONOMÍA"
+    },
+    {
+      "date": "2025-12-17",
+      "state": "EN AGENDA DE LA COMISIÓN PERMANENTE",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 17 DE DICIEMBRE DE 2025, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO, LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE ECONOMÍA Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-12-16",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · PROYECTO DE LEY QUE PRORROGA LA VIGENCIA DE LOS APÉNDICES I Y II DE LA LEY DEL IMPUESTO GENERAL A LAS VENTAS E IMPUESTO SELECTIVO AL CONSUMO"
+    },
+    {
+      "date": "2025-12-16",
+      "state": "PRESENTADO",
+      "detail": "PROYECTO DE LEY QUE PRORROGA LA VIGENCIA DE LOS APÉNDICES I Y II DE LA LEY DEL IMPUESTO GENERAL A LAS VENTAS E IMPUESTO SELECTIVO AL CONSUMO"
+    }
+  ]
+}

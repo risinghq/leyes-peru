@@ -1,0 +1,29 @@
+{
+  "bill": "04536/2010-CR",
+  "joined_bills": [
+    "04621/2010-CR",
+    "04684/2010-CR",
+    "04753/2010-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/04536",
+  "steps": [
+    {
+      "date": "2011-05-26",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 04536/2010-CR imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/EF9CF64281933DEB052577F200620527"
+    },
+    {
+      "date": "2011-05-26",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 04536/2010-CR imprime «Dispensado 2da Votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/EF9CF64281933DEB052577F200620527"
+    },
+    {
+      "date": "2011-06-05",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29701",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29701-LEY.pdf"
+    }
+  ]
+}

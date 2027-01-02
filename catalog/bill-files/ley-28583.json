@@ -1,0 +1,33 @@
+{
+  "bill": "04227/2002-CR",
+  "joined_bills": [
+    "07157/2002-CR",
+    "07757/2003-CR",
+    "08443/2003-CR",
+    "08741/2003-CR",
+    "09561/2003-CR",
+    "10095/2003-CR",
+    "10582/2003-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/04227",
+  "steps": [
+    {
+      "date": "2005-06-21",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 04227/2002-CR imprime «Aprobado - 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/B2DC31A428C563C905256D24007AA148"
+    },
+    {
+      "date": "2005-06-22",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 04227/2002-CR imprime «Dispensado 2da Votación - Acuerdo N° 196-2004-2005/JUNTA PORTAVOCES».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/B2DC31A428C563C905256D24007AA148"
+    },
+    {
+      "date": "2005-07-22",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28583",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/ab3785c89038eb440525746b006d2f53/$FILE/28583.pdf"
+    }
+  ]
+}

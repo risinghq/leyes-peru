@@ -1,0 +1,22 @@
+{
+  "bill": "05300/2002-CR",
+  "joined_bills": [
+    "08785/2003-CR",
+    "10137/2003-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/05300",
+  "steps": [
+    {
+      "date": "2006-04-20",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 05300/2002-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/D125F30D2F1E9CAD05256D24007AA85D"
+    },
+    {
+      "date": "2006-05-19",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28738",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/d1bdad6b78e30e8b05257445005296c7/$FILE/28738.pdf"
+    }
+  ]
+}

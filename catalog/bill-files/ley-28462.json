@@ -1,0 +1,29 @@
+{
+  "bill": "05414/2003-CR",
+  "joined_bills": [
+    "11704/2004-PE",
+    "11862/2004-CR",
+    "11864/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/05414",
+  "steps": [
+    {
+      "date": "2005-01-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28462",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/f755578ee37563610525748900645723/$FILE/L28462.pdf"
+    },
+    {
+      "date": "2004-12-16",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La Junta de Portavoces exoneró al proyecto del trámite de doble votación.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c630844c09aeb85b05257496005b7317/$FILE/AJP05414161204.pdf"
+    },
+    {
+      "date": "2004-12-16",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "El Pleno votó los Proyectos 05414, 11704, 11862 y 11864 a las 7:31 p. m.",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/fdd6b3664b528ea905257496005afd94/$FILE/AV05414161204.pdf"
+    }
+  ]
+}

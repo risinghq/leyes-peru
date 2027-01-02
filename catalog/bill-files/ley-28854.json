@@ -1,0 +1,23 @@
+{
+  "bill": "13822/2005-PE",
+  "joined_bills": [
+    "13720/2005-CR",
+    "13900/2005-CR",
+    "13935/2001-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/13822",
+  "steps": [
+    {
+      "date": "2006-07-19",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La ficha de seguimiento del Proyecto 13822/2005-PE imprime «Aprobado Com.Permanente».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/270CEDCEF5D7B0D80525709000829123"
+    },
+    {
+      "date": "2006-07-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28854",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/9994fec38ee1c44f05257a3a006d9871/$FILE/28854.pdf"
+    }
+  ]
+}

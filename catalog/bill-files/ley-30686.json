@@ -1,0 +1,39 @@
+{
+  "bill": "01162/2016-CR",
+  "joined_bills": [
+    "00926/2016-CR",
+    "01138/2016-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01162",
+  "steps": [
+    {
+      "date": "2017-05-04",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 01162/2016-CR imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/B013E8A1A731F0C6052580F90076C4E5"
+    },
+    {
+      "date": "2017-05-04",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 01162/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/B013E8A1A731F0C6052580F90076C4E5"
+    },
+    {
+      "date": "2017-05-25",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 01162/2016-CR imprime «Aprobado - la Aclaración solicitada por el Presidente de la Comisión de Constitución, Congresista Torres Morales.».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/B013E8A1A731F0C6052580F90076C4E5"
+    },
+    {
+      "date": "2017-11-15",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "La ficha de seguimiento del Proyecto 01162/2016-CR imprime «Aprobado - la Insistencia».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/B013E8A1A731F0C6052580F90076C4E5"
+    },
+    {
+      "date": "2017-11-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30686"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "bill": "01110/2000-CR",
+  "joined_bills": [
+    "01188/2000-PE",
+    "01200/2000-CNM"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2000.nsf/ProyectosExpDigital/01110",
+  "steps": [
+    {
+      "date": "2001-05-30",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27466",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/5a5a463eae8d628d05257a99007091b4/$FILE/27466.pdf"
+    },
+    {
+      "date": "2001-05-17",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 01110/2000-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso/E99D410C5DA8A34B05256CE1006D5A8B"
+    }
+  ]
+}

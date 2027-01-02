@@ -1,0 +1,70 @@
+{
+  "bill": "13309/2025-CR",
+  "joined_bills": [
+    "12507/2025-CR",
+    "13015/2025-CR",
+    "13023/2025-CP",
+    "13228/2025-CR",
+    "13243/2025-CR",
+    "13270/2025-CR"
+  ],
+  "steps": [
+    {
+      "date": "2026-06-14",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32656 - NUEVA LEY QUE CREA EL COLEGIO DE CIRUJANOS DENTISTAS DEL PERÚ"
+    },
+    {
+      "date": "2026-06-10",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 231 - NUEVA LEY QUE CREA EL COLEGIO DE CIRUJANOS DENTISTAS DEL PERÚ"
+    },
+    {
+      "date": "2026-05-21",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk4ODM4/pdf"
+    },
+    {
+      "date": "2026-05-21",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 81 votos a favor, 2 en contra y 8 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk4ODMx/pdf",
+      "tally": {
+        "in_favor": 81,
+        "against": 2,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2026-05-21",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO - NUEVA LEY QUE CREA EL COLEGIO DE CIRUJANOS DENTISTAS DEL PERÚ"
+    },
+    {
+      "date": "2026-05-14",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 14 DE MAYO DE 2026, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2026-03-03",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 3 DE MARZO DE 2026, TOMÓ CONOCIMIENTO DEL DICTAMEN Y ACORDÓ QUE PASE AL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2025-12-02",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · EN MAYORÍA - FÓRMULA SUSTITUTORIA - NUEVA LEY QUE CREA EL COLEGIO DE CIRUJANOS DENTISTAS DEL PERÚ (DERIVADO A RELATORÍA 02/12/2025)"
+    },
+    {
+      "date": "2025-11-25",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte · PROYECTO DE LEY QUE MODIFICA LA LEY 15251, LEY QUE CREA EL COLEGIO ODONTOLÓGICO DEL PERÚ, A FIN DE REEMPLAZAR SU DENOMINACIÓN A COLEGIO DE CIRUJANOS DENTISTAS DEL PERÚ"
+    },
+    {
+      "date": "2025-11-21",
+      "state": "PRESENTADO",
+      "detail": "PROYECTO DE LEY QUE MODIFICA LA LEY 15251, LEY QUE CREA EL COLEGIO ODONTOLÓGICO DEL PERÚ, A FIN DE REEMPLAZAR SU DENOMINACIÓN A COLEGIO DE CIRUJANOS DENTISTAS DEL PERÚ"
+    }
+  ]
+}

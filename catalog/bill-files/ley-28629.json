@@ -1,0 +1,29 @@
+{
+  "bill": "12271/2004-PE",
+  "joined_bills": [
+    "02720/2001-CR",
+    "12703/2004-CR",
+    "12758/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/12271",
+  "steps": [
+    {
+      "date": "2005-10-27",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 12271/2004-PE imprime «Aprobado - 1ra. votac.Reconsideración a la votac.presentada por Sr. Mufarech N./10-11-2005 no alcanzó votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/521D769094DD29D405256F940063289A"
+    },
+    {
+      "date": "2005-11-10",
+      "state": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 12271/2004-PE imprime «Aprobado - 2da. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/521D769094DD29D405256F940063289A"
+    },
+    {
+      "date": "2005-12-02",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28629",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/bbd9dfc96a7d7e1a0525745e0072472c/$FILE/28629.pdf"
+    }
+  ]
+}

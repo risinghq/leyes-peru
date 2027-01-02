@@ -1,0 +1,170 @@
+{
+  "bill": "00553/2021-CR",
+  "joined_bills": [
+    "00094/2021-CR",
+    "00150/2021-CR",
+    "00436/2021-CR",
+    "00796/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-12-31",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31666 - LEY DE PROMOCIÓN Y FORTALECIMIENTO DE LA ACUICULTURA"
+    },
+    {
+      "date": "2022-12-31",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31666"
+    },
+    {
+      "date": "2022-12-30",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 119 - LEY DE PROMOCIÓN Y FORTALECIMIENTO DE LA ACUICULTURA"
+    },
+    {
+      "date": "2022-12-29",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 83 votos a favor, 17 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzI2NDM=/pdf",
+      "tally": {
+        "in_favor": 83,
+        "against": 17,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2022-12-29",
+      "state": "PENDIENTE 2DA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN DE LA EXONERACIÓN DE LA SEGUNDA VOTACIÓN (APROBADA)"
+    },
+    {
+      "date": "2022-12-29",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN DE LA EXONERACIÓN DE SEGUNDA VOTACIÓN PRESENTADA POR LA CONGRESISTA JUÁREZ GALLEGOS"
+    },
+    {
+      "date": "2022-12-29",
+      "state": "PENDIENTE 2DA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (NO ALCANZÓ LOS VOTOS)"
+    },
+    {
+      "date": "2022-12-29",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 69 votos a favor, 33 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzI2NjE=/pdf",
+      "tally": {
+        "in_favor": 69,
+        "against": 33,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2022-12-28",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE ECONOMÍA, BANCA, FINANZAS E INTELIGENCIA"
+    },
+    {
+      "date": "2022-12-21",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 21 DE DICIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-10-21",
+      "state": "CON DICTAMEN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · EN MAYORÍA - INSISTENCIA - INSISTENCIA (EN RELATORÍA 21/10/2022)"
+    },
+    {
+      "date": "2022-07-22",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera"
+    },
+    {
+      "date": "2022-07-22",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "date": "2022-07-01",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 202 - LEY DE PROMOCIÓN Y FORTALECIMIENTO DE LA ACUICULTURA"
+    },
+    {
+      "date": "2022-06-17",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 81 votos a favor, 4 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEzODU=/pdf",
+      "tally": {
+        "in_favor": 81,
+        "against": 4,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2022-06-17",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 86 votos a favor, 0 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEzOTQ=/pdf",
+      "tally": {
+        "in_favor": 86,
+        "against": 0,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2022-06-17",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE ECONOMÍA"
+    },
+    {
+      "date": "2022-05-05",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ECONOMÍA (RECHAZADA)"
+    },
+    {
+      "date": "2022-05-05",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ECONOMÍA (APROBADA)"
+    },
+    {
+      "date": "2022-01-12",
+      "state": "EN DEBATE - PLENO",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN DE LA CUESTIÓN PREVIA"
+    },
+    {
+      "date": "2022-01-12",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ECONOMÍA (APROBADA)"
+    },
+    {
+      "date": "2022-01-12",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE ECONOMÍA - LEY DE PROMOCIÓN Y FORTALECIMIENTO DE LA ACUICULTURA SOSTENIBLE"
+    },
+    {
+      "date": "2022-01-11",
+      "state": "EXONERADO DE DICTAMEN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · LA JUNTA DE PORTAVOCES EN SU SESIÓN DEL 10 ENERO DE 2022, EXONERÓ DE DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN AL PROYECTO DE LEY 553; Y LA AMPLIACIÓN DE AGENDA."
+    },
+    {
+      "date": "2022-01-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES EN SU SESIÓN DEL 10 ENERO DE 2022, EXONERÓ DE DICTAMEN DE LA COMISIÓN DE PRODUCCIÓN AL PROYECTO DE LEY 94; Y LA AMPLIACIÓN DE AGENDA."
+    },
+    {
+      "date": "2021-12-09",
+      "state": "CON DICTAMEN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY DE PROMOCIÓN Y FORTALECIMIENTO DE LA ACUICULTURA"
+    },
+    {
+      "date": "2021-11-03",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado"
+    },
+    {
+      "date": "2021-10-26",
+      "state": "PRESENTADO",
+      "detail": "LEY DE FORTALECIMIENTO DE LOS PEQUEÑOS SECTORES; AGROPECUARIO Y DE ACUICULTURA"
+    }
+  ]
+}

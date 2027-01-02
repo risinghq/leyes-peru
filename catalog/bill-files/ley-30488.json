@@ -1,0 +1,34 @@
+{
+  "bill": "04432/2014-CR",
+  "joined_bills": [
+    "05112/2015-CR",
+    "05161/2015-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/04432",
+  "steps": [
+    {
+      "date": "2016-03-17",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 04432/2014-CR imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/7FDE52AFF2029905052583850063B206"
+    },
+    {
+      "date": "2016-03-17",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 04432/2014-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/7FDE52AFF2029905052583850063B206"
+    },
+    {
+      "date": "2016-06-16",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "La ficha de seguimiento del Proyecto 04432/2014-CR imprime «Aprobado - la Insistencia».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/7FDE52AFF2029905052583850063B206"
+    },
+    {
+      "date": "2016-07-15",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30488",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30488-LEY.pdf"
+    }
+  ]
+}

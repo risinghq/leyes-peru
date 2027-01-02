@@ -1,0 +1,118 @@
+{
+  "bill": "01040/2021-CR",
+  "joined_bills": [
+    "00778/2021-CR",
+    "00813/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-06-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31496 - LEY QUE MODIFICA EL ARTÍCULO 10 DE LA LEY 28359, LEY DE SITUACIÓN MILITAR DE LOS OFICIALES DE LAS FUERZAS ARMADAS"
+    },
+    {
+      "date": "2022-06-17",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA EL ARTÍCULO 10 DE LA LEY 28359, LEY DE SITUACIÓN MILITAR DE LOS OFICIALES DE LAS FUERZAS ARMADAS"
+    },
+    {
+      "date": "2022-06-16",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31496"
+    },
+    {
+      "date": "2022-06-09",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 76 votos a favor, 38 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzM5MDc=/pdf",
+      "tally": {
+        "in_favor": 76,
+        "against": 38,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2022-06-02",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE DEFENSA NACIONAL Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-05-31",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · EN MAYORÍA - INSISTENCIA - INSISTENCIA (EN RELATORÍA 31/05/22)"
+    },
+    {
+      "date": "2022-04-27",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "date": "2022-04-27",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "date": "2022-04-08",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 124 - LEY QUE MODIFICA EL ARTÍCULO 10 DE LA LEY 28359, LEY DE SITUACIÓN MILITAR DE LOS OFICIALES DE LAS FUERZAS ARMADAS"
+    },
+    {
+      "date": "2022-03-31",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN DEL TEXTO SUSTITUTORIO (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDQwMDA=/pdf"
+    },
+    {
+      "date": "2022-03-31",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN"
+    },
+    {
+      "date": "2022-03-31",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 82 votos a favor, 27 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEyNDg=/pdf",
+      "tally": {
+        "in_favor": 82,
+        "against": 27,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2022-03-31",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 81 votos a favor, 27 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDMzNTc=/pdf",
+      "tally": {
+        "in_favor": 81,
+        "against": 27,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-03-30",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 30 DE MARZO DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA."
+    },
+    {
+      "date": "2022-03-09",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 9 DE MARZO DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2022-03-01",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL ARTÍCULO 10 DE LA LEY 28359, LEY DE SITUACIÓN MILITAR DE LOS OFICIALES DE LAS FUERZAS ARMADAS"
+    },
+    {
+      "date": "2021-12-22",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "date": "2021-12-20",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL ARTICULO 10 DE LA LEY 28359, LEY DE SITUACIÓN MILITAR DE LOS OFICIALES DE LAS FUERZAS ARMADAS"
+    }
+  ]
+}

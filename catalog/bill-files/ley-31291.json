@@ -1,0 +1,33 @@
+{
+  "bill": "04271/2018-CR",
+  "joined_bills": [
+    "06764/2020-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/04271",
+  "steps": [
+    {
+      "date": "2021-05-06",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 04271/2018-CR imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/716BE27B28B4604F052583EE00835E80"
+    },
+    {
+      "date": "2021-05-06",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 04271/2018-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno virtual».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/716BE27B28B4604F052583EE00835E80"
+    },
+    {
+      "date": "2021-07-15",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "La ficha de seguimiento del Proyecto 04271/2018-CR imprime «Aprobado - la Insistencia, por Acuerdo del Pleno virtual».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/716BE27B28B4604F052583EE00835E80"
+    },
+    {
+      "date": "2021-07-20",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31291",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31291-LEY.pdf"
+    }
+  ]
+}

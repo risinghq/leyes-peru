@@ -1,0 +1,25 @@
+{
+  "bill": "00193/2011-PE",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00193",
+  "steps": [
+    {
+      "date": "2011-09-22",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00193/2011-PE imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/C49C6E86A00003370525838500627152"
+    },
+    {
+      "date": "2011-09-22",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00193/2011-PE imprime «Dispensado 2da Votación - por el Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/C49C6E86A00003370525838500627152"
+    },
+    {
+      "date": "2011-09-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29788",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//ExpVirPal/Normas_Legales/29788-LEY.pdf"
+    }
+  ]
+}

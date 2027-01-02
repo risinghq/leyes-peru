@@ -1,0 +1,34 @@
+{
+  "bill": "02613/2013-PE",
+  "joined_bills": [
+    "02573/2013-CR",
+    "02607/2013-CR",
+    "02608/2013-CR",
+    "02610/2013-CR",
+    "02614/2013-CR",
+    "02615/2013-CR",
+    "02618/2013-CR",
+    "02625/2013-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/02573",
+  "steps": [
+    {
+      "date": "2013-09-05",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 02613/2013-PE imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/15149ABF81C12B96052583850063A6E2"
+    },
+    {
+      "date": "2013-09-19",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 02613/2013-PE imprime «Aprobado - en Segunda Votación, por Acuerdo del Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/15149ABF81C12B96052583850063A6E2"
+    },
+    {
+      "date": "2013-09-22",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30082",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc02_2011_2.nsf/d99575da99ebfbe305256f2e006d1cf0/9add6a95f1e55a6d05257bef00511c7c/$FILE/30082.pdf"
+    }
+  ]
+}

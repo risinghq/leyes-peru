@@ -1,0 +1,29 @@
+{
+  "bill": "02418/2007-CR",
+  "joined_bills": [
+    "02483/2007-GR",
+    "02513/2007-CR",
+    "02740/2008-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/02418",
+  "steps": [
+    {
+      "date": "2008-12-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29303",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/2f83fc35d54eb1c00525752400714a32/$FILE/29303.pdf"
+    },
+    {
+      "date": "2008-12-11",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 02418/2007-CR imprime «Aprobado - Dict.Minoría 1ra. votación/Dictamen en Mayoría fué rechazado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/668AC28E2E7CE824052580100079D9C9"
+    },
+    {
+      "date": "2008-12-11",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 02418/2007-CR imprime «Dispensado 2da Votación - Ac. Pleno.-».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/668AC28E2E7CE824052580100079D9C9"
+    }
+  ]
+}

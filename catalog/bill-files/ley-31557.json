@@ -1,0 +1,67 @@
+{
+  "bill": "02070/2021-PE",
+  "joined_bills": [
+    "00168/2021-CR",
+    "01923/2021-CR",
+    "02206/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-08-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31557 - LEY QUE REGULA LA EXPLOTACIÓN DE LOS JUEGOS A DISTANCIA Y APUESTAS DEPORTIVAS A DISTANCIA"
+    },
+    {
+      "date": "2022-08-12",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31557"
+    },
+    {
+      "date": "2022-07-25",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 250 - LEY QUE REGULA LA EXPLOTACIÓN DE LOS JUEGOS A DISTANCIA Y APUESTAS DEPORTIVAS A DISTANCIA"
+    },
+    {
+      "date": "2022-07-15",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDI0NDc=/pdf"
+    },
+    {
+      "date": "2022-07-15",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDI0NTQ=/pdf"
+    },
+    {
+      "date": "2022-07-15",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ LOS PROYECTOS 2070 Y 2206 AL TEXTO SUSTITUTORIO DEL DICTAMEN DE LA COMISIÓN DE ECONOMÍA RECAÍDO EN LOS PROYECTOS 168 Y 1923"
+    },
+    {
+      "date": "2022-07-15",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE ECONOMIA, BANCA, FINANZAS E INTELIGENCIA FINANCIERA"
+    },
+    {
+      "date": "2022-07-07",
+      "state": "CON DICTAMEN",
+      "detail": "Comercio Exterior y Turismo · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE REGULA LA EXPLOTACIÓN DE LOS JUEGOS Y APUESTAS DEPORTIVAS A DISTANCIA"
+    },
+    {
+      "date": "2022-06-16",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-05-25",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · Comercio Exterior y Turismo"
+    },
+    {
+      "date": "2022-05-19",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE REGULA LA EXPLOTACIÓN DE LOS JUEGOS A DISTANCIA Y APUESTAS DEPORTIVAS A DISTANCIA"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "bill": "05458/2020-CR",
+  "joined_bills": [
+    "05865/2020-CR",
+    "06170/2020-CR",
+    "06336/2020-CR",
+    "06440/2020-CR",
+    "07040/2020-CR",
+    "07452/2020-CR",
+    "07546/2020-CR",
+    "07625/2020-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/05458",
+  "steps": [
+    {
+      "date": "2021-06-30",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 05458/2020-CR imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/C73B4F5CC5A954B805258581007F193C"
+    },
+    {
+      "date": "2021-06-30",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 05458/2020-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno virtual».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/C73B4F5CC5A954B805258581007F193C"
+    },
+    {
+      "date": "2021-07-24",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31310",
+      "source": "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31310-LEY.pdf"
+    }
+  ]
+}

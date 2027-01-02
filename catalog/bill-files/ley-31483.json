@@ -1,0 +1,68 @@
+{
+  "bill": "00514/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-05-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31483 - LEY QUE PROMUEVE LA FORMALIZACIÓN DE LAS MICRO Y PEQUEÑAS EMPRESAS A TRAVÉS DEL FONDO CRECER"
+    },
+    {
+      "date": "2022-05-26",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31483"
+    },
+    {
+      "date": "2022-05-09",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 147 - LEY QUE PROMUEVE LA FORMALIZACIÓN DE LAS MICRO Y PEQUEÑAS EMPRESAS A TRAVÉS DEL FONDO CRECER"
+    },
+    {
+      "date": "2022-05-04",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 113 votos a favor, 1 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU4NDY=/pdf",
+      "tally": {
+        "in_favor": 113,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-05-04",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 113 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU4NDk=/pdf",
+      "tally": {
+        "in_favor": 113,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-04-07",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE ABRIL DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-03-09",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 9 DE MARZO DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2022-02-01",
+      "state": "CON DICTAMEN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE PROMUEVE LA FORMALIZACIÓN DE LAS MICRO Y PEQUEÑAS EMPRESAS A TRAVÉS DEL FONDO CRECER (EN RELATORÍA 01/02/22)"
+    },
+    {
+      "date": "2021-10-22",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera"
+    },
+    {
+      "date": "2021-10-21",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE DECLARA DE INTERÉS NACIONAL LA CREACIÓN DEL FONDO DE APOYO A LA FORMALIZACIÓN DE LA MICRO Y PEQUEÑA EMPRESA"
+    }
+  ]
+}

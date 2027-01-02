@@ -1,0 +1,150 @@
+{
+  "bill": "02239/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2024-12-20",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32210 - LEY QUE MODIFICA LA LEY 27878, LEY DE TRABAJO DEL CIRUJANO DENTISTA, PARA AMPLIAR Y PRECISAR LOS DERECHOS QUE REGULA"
+    },
+    {
+      "date": "2024-12-19",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 32210"
+    },
+    {
+      "date": "2024-12-19",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 27878, LEY DE TRABAJO DEL CIRUJANO DENTISTA, PARA AMPLIAR Y PRECISAR LOS DERECHOS QUE REGULA (INSISTENCIA)"
+    },
+    {
+      "date": "2024-12-12",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE5ODQw/pdf"
+    },
+    {
+      "date": "2024-12-12",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "EL CONGRESISTA PICÓN QUEDO PRESENTÓ RECONSIDERACIÓN A LA VOTACIÓN DE LA INSISTENCIA"
+    },
+    {
+      "date": "2024-12-11",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA · 79 votos a favor, 4 en contra y 12 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE5ODQx/pdf",
+      "tally": {
+        "in_favor": 79,
+        "against": 4,
+        "abstain": 12
+      }
+    },
+    {
+      "date": "2024-12-11",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (APROBADA)"
+    },
+    {
+      "date": "2024-12-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 11 DE DICIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-07-31",
+      "state": "ORDEN DEL DÍA",
+      "detail": "POR CULMINACIÓN DE LEGISLATURA 2023-2024"
+    },
+    {
+      "date": "2023-08-31",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN DE LA CUESTIÓN PREVIA, PRESENTADA POR EL CONGRESISTA MARTICORENA MENDOZA"
+    },
+    {
+      "date": "2023-08-31",
+      "state": "PASA A COMISIÓN",
+      "detail": "Trabajo y Seguridad Social · ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE TRABAJO (APROBADA)"
+    },
+    {
+      "date": "2023-08-29",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 29 DE AGOSTO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-05-25",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "SE INICIÓ EL DEBATE Y PASÓ A UN CUARTO DE INTERMEDIO"
+    },
+    {
+      "date": "2023-05-24",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 24 DE MAYO DE 2023, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LAS COMISIONES DE TRABAJO Y DE SALUD Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-04-26",
+      "state": "EN COMISIÓN",
+      "detail": "Trabajo y Seguridad Social · Salud y Población"
+    },
+    {
+      "date": "2023-04-25",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTE DE LA REPÚBLICA (EN RELATORÍA 24/05/2023)"
+    },
+    {
+      "date": "2023-03-31",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 175 - LEY QUE MODIFICA LA LEY 27878, LEY DE TRABAJO DEL CIRUJANO DENTISTA, PARA AMPLIAR Y PRECISAR LOS DERECHOS QUE REGULA"
+    },
+    {
+      "date": "2023-03-23",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 98 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzI1OTMy/pdf",
+      "tally": {
+        "in_favor": 98,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2023-03-23",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 99 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzI1OTM0/pdf",
+      "tally": {
+        "in_favor": 99,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-03-23",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRABAJO - LEY QUE MODIFICA LA LEY 27878, LEY DEL TRABAJO DEL CIRUJANO DENTISTA, PARA AMPLIAR Y PRECISAR LOS DERECHOS QUE REGULA"
+    },
+    {
+      "date": "2023-03-09",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "CON ACUERDO DE JUNTA DE PORTAVOCES SE INCLUYÓ EN LA AGENDA DEL PLENO"
+    },
+    {
+      "date": "2023-01-16",
+      "state": "CON DICTAMEN",
+      "detail": "Salud y Población · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27878, LEY DEL TRABAJO DEL CIRUJANO DENTISTA (EN RELATORÍA 16/01/2023)"
+    },
+    {
+      "date": "2023-01-11",
+      "state": "CON DICTAMEN",
+      "detail": "Trabajo y Seguridad Social · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27878, LEY DEL TRABAJO DEL CIRUJANO DENTISTA"
+    },
+    {
+      "date": "2022-06-03",
+      "state": "EN COMISIÓN",
+      "detail": "Trabajo y Seguridad Social · Salud y Población"
+    },
+    {
+      "date": "2022-06-01",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA ARTÍCULOS DE LA LEY 27878, LEY DE TRABAJO DEL CIRUJANO DENTISTA"
+    }
+  ]
+}

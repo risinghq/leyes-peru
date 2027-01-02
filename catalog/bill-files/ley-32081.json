@@ -1,0 +1,63 @@
+{
+  "bill": "04543/2022-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2024-07-02",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32081 - LEY QUE FORTALECE LAS FUNCIONES DE SUPERVISIÓN Y CONTROL DE LA DIRECCIÓN NACIONAL DE INTELIGENCIA - DINI"
+    },
+    {
+      "date": "2024-07-02",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32081"
+    },
+    {
+      "date": "2024-06-11",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 216 - LEY QUE FORTALECE LAS FUNCIONES DE SUPERVISIÓN Y CONTROL DE LA DIRECCIÓN NACIONAL DE INTELIGENCIA - DINI"
+    },
+    {
+      "date": "2024-05-31",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 68 votos a favor, 24 en contra y 8 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjgyNjAw/pdf",
+      "tally": {
+        "in_favor": 68,
+        "against": 24,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2024-05-16",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjgyNjA1/pdf"
+    },
+    {
+      "date": "2024-05-14",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE MAYO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-04-01",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 1 DE ABRIL DE 2024, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2024-03-12",
+      "state": "CON DICTAMEN",
+      "detail": "Inteligencia · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE FORTALECE LAS FUNCIONES DE SUPERVISIÓN Y CONTROL DE LA DIRECCIÓN NACIONAL DE INTELIGENCIA - DINI (EN RELATORÍA 12/03/2024)"
+    },
+    {
+      "date": "2023-03-24",
+      "state": "EN COMISIÓN",
+      "detail": "Inteligencia"
+    },
+    {
+      "date": "2023-03-22",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE FORTALECE LAS FUNCIONES DE SUPERVISIÓN Y CONTROL DE LA DIRECCIÓN NACIONAL DE INTELIGENCIA"
+    }
+  ]
+}

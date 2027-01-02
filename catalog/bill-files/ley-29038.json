@@ -1,0 +1,28 @@
+{
+  "bill": "01091/2006-CR",
+  "joined_bills": [
+    "01129/2006-CR",
+    "01183/2006-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/01091",
+  "steps": [
+    {
+      "date": "2007-06-12",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29038",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/a809dbde7ce8ecfc0525732f00560e73/$FILE/29038.pdf"
+    },
+    {
+      "date": "2007-05-31",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 01091/2006-CR imprime «Aprobado - 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/F43FD27D93FA66E8052572A000545013"
+    },
+    {
+      "date": "2007-05-31",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 01091/2006-CR imprime «Dispensado 2da Votación - Ac. Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/F43FD27D93FA66E8052572A000545013"
+    }
+  ]
+}

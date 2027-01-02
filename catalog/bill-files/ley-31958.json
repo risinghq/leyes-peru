@@ -1,0 +1,127 @@
+{
+  "bill": "03356/2022-CR",
+  "joined_bills": [
+    "00811/2021-CR",
+    "01881/2021-CR",
+    "02415/2021-CR",
+    "02440/2021-CR",
+    "02658/2021-CR",
+    "03353/2022-CR",
+    "05125/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2023-12-12",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31958 - LEY QUE MODIFICA LA LEY 28036, LEY DE PROMOCIÓN Y DESARROLLO DEL DEPORTE, Y LA LEY 27674, LEY QUE ESTABLECE EL ACCESO DE DEPORTISTAS DE ALTO NIVEL A LA ADMINISTRACIÓN PÚBLICA"
+    },
+    {
+      "date": "2023-12-11",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31958"
+    },
+    {
+      "date": "2023-12-11",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 28036, LEY DE PROMOCIÓN Y DESARROLLO DEL DEPORTE, Y LA LEY 27674, LEY QUE ESTABLECE EL ACCESO DE DEPORTISTAS DE ALTO NIVEL A LA ADMINISTRACIÓN PÚBLICA (INSISTENCIA)"
+    },
+    {
+      "date": "2023-11-30",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN – INSISTENCIA · 108 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3ODg2/pdf",
+      "tally": {
+        "in_favor": 108,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-11-30",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN - LEY QUE MODIFICA LA LEY 28036, LEY DE PROMOCIÓN Y DESARROLLO DEL DEPORTE, Y LA LEY 27674, LEY QUE ESTABLECE EL ACCESO DE DEPORTISTAS DE ALTO NIVEL A LA ADMINISTRACIÓN PÚBLICA"
+    },
+    {
+      "date": "2023-11-14",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE NOVIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-11-06",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 6 DE NOVIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-10-25",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · EN MAYORÍA - INSISTENCIA - LEY QUE MODIFICA LA LEY 28036, LEY DE PROMOCIÓN Y DESARROLLO DEL DEPORTE, Y LA LEY 27674, LEY QUE ESTABLECE EL ACCESO DE DEPORTISTAS DE ALTO NIVEL A LA ADMINISTRACIÓN PÚBLICA (EN RELATORÍA 25/10/2023)"
+    },
+    {
+      "date": "2023-07-20",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2023-07-20",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "LEY QUE MODIFICA LA LEY 28036, LEY DE PROMOCIÓN Y DESARROLLO DEL DEPORTE, Y LA LEY 27674, LEY QUE ESTABLECE EL ACCESO DE DEPORTISTAS DE ALTO NIVEL A LA ADMINISTRACIÓN PÚBLICA"
+    },
+    {
+      "date": "2023-06-27",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 304 - LEY QUE MODIFICA LA LEY 28036, LEY DE PROMOCIÓN Y DESARROLLO DEL DEPORTE, Y LA LEY 27674, LEY QUE ESTABLECE EL ACCESO DE DEPORTISTAS DE ALTO NIVEL A LA ADMINISTRACIÓN PÚBLICA"
+    },
+    {
+      "date": "2023-06-22",
+      "state": "EN DEBATE - PLENO",
+      "detail": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 5125 AL DICTAMEN DE LA COMISIÓN DE EDUCACIÓN RECAÍDO EN EL PROYECTO DE LEY 811 Y OTROS"
+    },
+    {
+      "date": "2023-06-20",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 106 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI3NTk3/pdf",
+      "tally": {
+        "in_favor": 106,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-06-20",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 109 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI3NjA1/pdf",
+      "tally": {
+        "in_favor": 109,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-06-20",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE EDUCACIÓN - LEY QUE MODIFICA LA LEY 28036, LEY DE PROMOCIÓN Y DESARROLLO DEL DEPORTE, Y LA LEY 27674, LEY QUE ESTABLECE EL ACCESO DE DEPORTISTAS DE ALTO NIVEL A LA ADMINISTRACIÓN PÚBLICA"
+    },
+    {
+      "date": "2023-05-10",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 10 DE MAYO DE 2023, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN RESPECTO DEL PROYECTO DE LEY 1881 Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-03-02",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL ARTÍCULO 8 DE LA LEY 28036, LEY DE PROMOCIÓN Y DESARROLLO DEL DEPORTE, Y EL ARTÍCULO 2 DE LA LEY 27674, LEY QUE ESTABLECE EL ACCESO DE DEPORTISTAS · DE ALTO NIVEL A LA ADMINISTRACIÓN PÚBLICA"
+    },
+    {
+      "date": "2022-10-21",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2022-10-19",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE REGULA EL DERECHO AL TRABAJO DE LOS DEPORTISTAS DE ALTO NIVEL"
+    }
+  ]
+}

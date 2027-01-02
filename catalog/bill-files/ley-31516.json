@@ -1,0 +1,134 @@
+{
+  "bill": "00738/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-07-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31516 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1154, DECRETO LEGISLATIVO QUE AUTORIZA LOS SERVICIOS COMPLEMENTARIOS EN SALUD, PARA MEJORAR LA COBERTURA DE LOS SERVICIOS DE SALUD EN EL SERVICIO PÚBLICO"
+    },
+    {
+      "date": "2022-07-14",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31516"
+    },
+    {
+      "date": "2022-07-14",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1154, DECRETO LEGISLATIVO QUE AUTORIZA LOS SERVICIOS COMPLEMENTARIOS EN SALUD, PARA MEJORAR LA COBERTURA DE LOS SERVICIOS DE SALUD EN EL SERVICIO PÚBLICO"
+    },
+    {
+      "date": "2022-07-07",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 95 votos a favor, 3 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE1MTY=/pdf",
+      "tally": {
+        "in_favor": 95,
+        "against": 3,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2022-06-15",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "PRECISIÓN RESPECTO DEL DICTAMEN DE INSISTENCIA DE LA COMISIÓN DE SALUD Y POBLACIÓN DE FECHA 05/05/2022 (EN RELATORIA 15/06/22)"
+    },
+    {
+      "date": "2022-06-09",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "RETIRO DEL TEXTO SUSTITUTORIO PRESENTADO EL 05/05/2022"
+    },
+    {
+      "date": "2022-05-26",
+      "state": "TEXTO SUSTITUTORIO",
+      "detail": "Salud y Población · LEY QUE MODIFICA DIVERSOS ARTÍCULOS DEL DECRETO LEGISLATIVO 1154, DECRETO LEGISLATIVO QUE AUTORIZA LOS SERVICIOS COMPLEMENTARIOS EN SALUD EN EL SERVICIO PÚBLICO (EN RELATORÍA 26/05/22)"
+    },
+    {
+      "date": "2022-05-23",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 23 DE MAYO DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN LA AGENDA DEL PLENO"
+    },
+    {
+      "date": "2022-05-05",
+      "state": "CON DICTAMEN",
+      "detail": "Salud y Población · EN MAYORÍA - INSISTENCIA - INSISTENCIA EN LA AUTÓGRAFA DE LEY OBSERVADA POR EL SEÑOR PRESIDENTE DE LA REPÚBLICA (EN RELATORÍA 05/05/22)"
+    },
+    {
+      "date": "2022-04-08",
+      "state": "EN COMISIÓN",
+      "detail": "Salud y Población"
+    },
+    {
+      "date": "2022-04-08",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA DE LEY OBSERVADA POR EL SEÑOR PRESIDENTE DE LA REPÚBLICA"
+    },
+    {
+      "date": "2022-03-21",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 104 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1154, DECRETO LEGISLATIVO QUE AUTORIZA LOS SERVICIOS COMPLEMENTARIOS EN SALUD, PARA MEJORAR LA COBERTURA DE LOS SERVICIOS DE SALUD EN EL SERVICIO PÚBLICO"
+    },
+    {
+      "date": "2022-03-10",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE 2DA. VOTACIÓN · 98 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTUxNzg=/pdf",
+      "tally": {
+        "in_favor": 98,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2022-03-10",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN · 102 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NTUxNzk=/pdf",
+      "tally": {
+        "in_favor": 102,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2022-03-10",
+      "state": "EN DEBATE - PLENO",
+      "detail": "NUEVO TEXTO SUSTITUTORIO DE LA COMISIÓN DE SALUD"
+    },
+    {
+      "date": "2022-03-10",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE SALUD - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1154, DECRETO LEGISLATIVO QUE AUTORIZA LOS SERVICIOS COMPLEMENTARIOS EN SALUD, PARA MEJORAR LA COBERTURA DE LOS SERVICIOS DE SALUD EN EL SERVICIO PÚBLICO (EN RELATORÍA 10/03/22)"
+    },
+    {
+      "date": "2022-01-31",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 31 DE ENERO DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-01-12",
+      "state": "CON DICTAMEN",
+      "detail": "Salud y Población · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA DIVERSOS ARTÍCULOS DEL DECRETO LEGISLATIVO 1154, QUE AUTORIZA LOS SERVICIOS COMPLEMENTARIOS EN SALUD"
+    },
+    {
+      "date": "2021-12-30",
+      "state": "EN COMISIÓN",
+      "detail": "Salud y Población · RETIRO DE DICTAMEN PRESENTADO POR EL PRESIDENTE DE LA COMISIÓN DE SALUD Y POBLACIÓN"
+    },
+    {
+      "date": "2021-11-30",
+      "state": "CON DICTAMEN",
+      "detail": "Salud y Población · EN MAYORÍA - INSISTENCIA - LEY QUE MODIFICA DIVERSOS ARTÍCULOS DEL DECRETO LEGISLATIVO 1154, DECRETO LEGISLATIVO QUE AUTORIZA LOS SERVICIOS COMPLEMENTARIOS EN SALUD"
+    },
+    {
+      "date": "2021-11-19",
+      "state": "EN COMISIÓN",
+      "detail": "Salud y Población"
+    },
+    {
+      "date": "2021-11-17",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA DIVERSOS ARTÍCULOS DEL DECRETO LEGISLATIVO N° 1154, QUE AUTORIZA REALIZAR SERVICIOS COMPLEMENTARIOS EN SALUD"
+    }
+  ]
+}

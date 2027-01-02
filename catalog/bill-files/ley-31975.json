@@ -1,0 +1,73 @@
+{
+  "bill": "04944/2022-CR",
+  "joined_bills": [
+    "02526/2021-CR",
+    "02730/2021-CR",
+    "03503/2022-CR",
+    "04210/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-01-11",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31975 - LEY QUE MODIFICA LA LEY 29885, LEY QUE DECLARA DE INTERÉS NACIONAL LA CREACIÓN DEL PROGRAMA DE TAMIZAJE NEONATAL UNIVERSAL"
+    },
+    {
+      "date": "2024-01-10",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31975"
+    },
+    {
+      "date": "2023-12-22",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 122 - LEY QUE MODIFICA LA LEY 29885, LEY QUE DECLARA DE INTERÉS NACIONAL LA CREACIÓN DEL PROGRAMA DE TAMIZAJE NEONATAL UNIVERSAL"
+    },
+    {
+      "date": "2023-12-14",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE SEGUNDA VOTACIÓN · 108 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTYyMDA1/pdf",
+      "tally": {
+        "in_favor": 108,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2023-12-14",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUORIO · 110 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTYyMDEx/pdf",
+      "tally": {
+        "in_favor": 110,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2023-12-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE DICIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-11-06",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 6 DE NOVIEMBRE DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-10-12",
+      "state": "CON DICTAMEN",
+      "detail": "Salud y Población · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29885, LEY QUE DECLARA DE INTERÉS NACIONAL LA CREACIÓN DEL PROGRAMA DE TAMIZAJE NEONATAL UNIVERSAL (EN RELATORÍA 12/10/2023)"
+    },
+    {
+      "date": "2023-05-15",
+      "state": "EN COMISIÓN",
+      "detail": "Salud y Población"
+    },
+    {
+      "date": "2023-05-10",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LOS ARTÍCULOS 3 Y 4 DE LA LEY N°29885, LEY QUE DECLARA DE INTERÉS NACIONAL LA CREACIÓN DEL PROGRAMA DE TAMIZAJE NEONATAL UNIVERSAL, CON LA FINALIDAD DE INCLUIR EL TAMIZ CARDIACO NEONATAL."
+    }
+  ]
+}

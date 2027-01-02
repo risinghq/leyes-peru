@@ -1,0 +1,28 @@
+{
+  "bill": "03162/2013-CR",
+  "joined_bills": [
+    "03253/2013-CR",
+    "03420/2013-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/03162",
+  "steps": [
+    {
+      "date": "2016-07-07",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 03162/2013-CR imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/35A8B1D03285DDB5052583850063AA42"
+    },
+    {
+      "date": "2016-07-07",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 03162/2013-CR imprime «Dispensado 2da Votación - Ac. JUNTA DE PORTAVOCES».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/35A8B1D03285DDB5052583850063AA42"
+    },
+    {
+      "date": "2016-08-06",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30495",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30495-LEY.pdf"
+    }
+  ]
+}

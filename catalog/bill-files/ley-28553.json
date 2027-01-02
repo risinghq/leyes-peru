@@ -1,0 +1,30 @@
+{
+  "bill": "09106/2003-CR",
+  "joined_bills": [
+    "09137/2003-CR",
+    "10459/2003-CR",
+    "10593/2003-CR",
+    "10614/2003-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/09106",
+  "steps": [
+    {
+      "date": "2005-05-18",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 09106/2003-CR imprime «Aprobado - 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/63D43F99D8565F8B05256DE50071F619"
+    },
+    {
+      "date": "2005-05-26",
+      "state": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 09106/2003-CR imprime «Aprobado - 2da. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/63D43F99D8565F8B05256DE50071F619"
+    },
+    {
+      "date": "2005-06-19",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28553",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/bbed970cabd26705052574710057cf96/$FILE/28553.pdf"
+    }
+  ]
+}

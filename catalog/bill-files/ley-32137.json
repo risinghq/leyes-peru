@@ -1,0 +1,96 @@
+{
+  "bill": "06090/2023-CR",
+  "joined_bills": [
+    "05863/2023-GR"
+  ],
+  "steps": [
+    {
+      "date": "2024-10-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32137 - LEY QUE MODIFICA LA LEY 31614, NUEVA LEY DEL TRABAJADOR PORTEADOR, RESPECTO A SUS CONDICIONES LABORALES"
+    },
+    {
+      "date": "2024-10-15",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 32137"
+    },
+    {
+      "date": "2024-10-15",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 31614, NUEVA LEY DEL TRABAJADOR PORTEADOR, RESPECTO A SUS CONDICIONES LABORALES (INSISTENCIA)"
+    },
+    {
+      "date": "2024-10-03",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA (APROBADA) · 62 votos a favor, 0 en contra y 36 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzA5NjQz/pdf",
+      "tally": {
+        "in_favor": 62,
+        "against": 0,
+        "abstain": 36
+      }
+    },
+    {
+      "date": "2024-09-09",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 9 DE SETIEMBRE DE 2024, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE TRABAJO Y LA AMPLIACIÓN DE AGENDA (EN RELATORÍA 10/09/2024)"
+    },
+    {
+      "date": "2024-07-22",
+      "state": "EN COMISIÓN",
+      "detail": "Trabajo y Seguridad Social"
+    },
+    {
+      "date": "2024-07-22",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTOGRAFA DE LEY OBSERVADA PORLA PRESIDENTA DE LA REPÚBLICA"
+    },
+    {
+      "date": "2024-07-01",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 255 - LEY QUE MODIFICA LA LEY 31614, NUEVA LEY DEL TRABAJADOR PORTEADOR, RESPECTO A SUS CONDICIONES LABORALES"
+    },
+    {
+      "date": "2024-06-12",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 98 votos a favor, 1 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzA5NjYy/pdf",
+      "tally": {
+        "in_favor": 98,
+        "against": 1,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2024-04-18",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzA5NjY1/pdf"
+    },
+    {
+      "date": "2024-04-16",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 16 DE ABRIL DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA."
+    },
+    {
+      "date": "2024-04-02",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 1 DE ABRIL DE 2024, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2024-02-20",
+      "state": "CON DICTAMEN",
+      "detail": "Trabajo y Seguridad Social · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 31614, NUEVA LEY DEL TRABAJADOR PORTEADOR, RESPECTO A SUS CONDICIONES LABORALES (EN RELATORÍA 20/02/2024)"
+    },
+    {
+      "date": "2023-10-06",
+      "state": "EN COMISIÓN",
+      "detail": "Trabajo y Seguridad Social"
+    },
+    {
+      "date": "2023-10-06",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY 31614, NUEVA LEY DEL TRABAJADOR PORTEADOR, CON EL FIN DE FORTALECER LA ACTIVIDAD DE LOS TRABAJADORES PORTEADORES Y MEJORAR LA CALIDAD DE SERVICIOS EN EL RUBRO DE TURISMO."
+    }
+  ]
+}

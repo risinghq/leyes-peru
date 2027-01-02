@@ -1,0 +1,50 @@
+{
+  "bill": "02829/2001-CR",
+  "joined_bills": [
+    "02875/2001-CR",
+    "02897/2001-CR",
+    "03054/2001-CR",
+    "03335/2001-CR",
+    "03494/2002-CR",
+    "04154/2002-CR",
+    "04375/2002-CR",
+    "04634/2002-CR",
+    "04838/2002-CR",
+    "04873/2002-CR",
+    "04981/2002-CR",
+    "05474/2002-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/02829",
+  "steps": [
+    {
+      "date": "2002-12-18",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "La ficha de seguimiento del Proyecto 02829/2001-CR imprime «Aprobado - Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/2A1942B7AF7E28C705256D24007A970C"
+    },
+    {
+      "date": "2002-12-19",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "La ficha de seguimiento del Proyecto 02829/2001-CR imprime «Aprobado - Pleno,primera votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/2A1942B7AF7E28C705256D24007A970C"
+    },
+    {
+      "date": "2002-12-20",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 02829/2001-CR imprime «Dispensado 2da Votación - Ac.Junta de Portavoces».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/2A1942B7AF7E28C705256D24007A970C"
+    },
+    {
+      "date": "2003-01-31",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La ficha de seguimiento del Proyecto 02829/2001-CR imprime «Aprobado Com.Permanente - Comisión Permanente».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/2A1942B7AF7E28C705256D24007A970C"
+    },
+    {
+      "date": "2003-02-05",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27929",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/0e6994516217129f052574ac0066d04c/$FILE/L27929.pdf"
+    }
+  ]
+}

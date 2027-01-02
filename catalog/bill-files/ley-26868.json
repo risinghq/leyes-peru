@@ -1,0 +1,21 @@
+{
+  "bill": "02952/1997-PE",
+  "joined_bills": [
+    "02693/1996-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/02693",
+  "steps": [
+    {
+      "date": "1997-10-23",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 02952/1997-PE imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/B1072CA7E4B16AFD05256CE1006A31C3"
+    },
+    {
+      "date": "1997-11-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26868",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/1f8e36e47cfca89b052580a300520a29/$FILE/L26868.pdf"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "bill": "02908/2022-PE",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-12-06",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31640 - LEY DE ENDEUDAMIENTO DEL SECTOR PÚBLICO PARA EL AÑO FISCAL 2023"
+    },
+    {
+      "date": "2022-12-05",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31640"
+    },
+    {
+      "date": "2022-11-30",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 95 - LEY DE ENDEUDAMIENTO DEL SECTOR PÚBLICO PARA EL AÑO FISCAL 2023"
+    },
+    {
+      "date": "2022-11-30",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 66 votos a favor, 14 en contra y 19 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjI3OTM=/pdf",
+      "tally": {
+        "in_favor": 66,
+        "against": 14,
+        "abstain": 19
+      }
+    },
+    {
+      "date": "2022-11-30",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE PRESUPUESTO - LEY DE ENDEUDAMIENTO DEL SECTOR PÚBLICO PARA EL AÑO FISCAL 2023"
+    },
+    {
+      "date": "2022-11-27",
+      "state": "CON DICTAMEN",
+      "detail": "Presupuesto y Cuenta General de la República · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY DE ENDEUDAMIENTO DEL SECTOR PÚBLICO PARA EL AÑO FISCAL 2023"
+    },
+    {
+      "date": "2022-11-23",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 23 DE NOVIEMBRE DE 2022, ACORDÓ LA EXONERACIÓN DEL PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN QUE PRESENTE LA COMISIÓN DE PRESUPUESTO Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-09-05",
+      "state": "EN COMISIÓN",
+      "detail": "Presupuesto y Cuenta General de la República"
+    },
+    {
+      "date": "2022-08-26",
+      "state": "PRESENTADO",
+      "detail": "LEY DE ENDEUDAMIENTO DEL SECTOR PÚBLICO PARA EL AÑO FISCAL 2023"
+    }
+  ]
+}

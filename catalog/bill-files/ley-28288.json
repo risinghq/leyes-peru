@@ -1,0 +1,29 @@
+{
+  "bill": "09356/2003-CR",
+  "joined_bills": [
+    "09878/2003-CR",
+    "10049/2003-CR",
+    "10335/2003-CR",
+    "10741/2003-CR",
+    "10819/2003-CR",
+    "10860/2003-CR",
+    "10882/2003-CR",
+    "10887/2003-CR",
+    "10888/2003-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/09356",
+  "steps": [
+    {
+      "date": "2004-07-08",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La ficha de seguimiento del Proyecto 09356/2003-CR imprime «Aprobado Com.Permanente - Sr.Solari presentó reconsideración a votación-aprobada».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/ECE998F5B2E99A8305256DFD007A83A1"
+    },
+    {
+      "date": "2004-07-17",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28288",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/60a6154e36bea44b052574a2005e166f/$FILE/L28288.pdf"
+    }
+  ]
+}

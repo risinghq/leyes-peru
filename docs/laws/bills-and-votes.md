@@ -42,18 +42,27 @@ The six indexes:
   For 25291, 25372, 25399 and 25404, the printed indexes of the Archive of
   Congress do not name the bill that became the law. For 26205, 26222 and 26223,
   the online Diario has no working session between June 1993 and January 1994.
-  For 26447, the morning session of April 18, 1995 is missing. No online source
-  found so far closes them. The next place to ask is the Archive of Congress.
+  The same hole leaves five more laws of 1993 without their bill: 26207, 26212,
+  26245, 26248 and 26286. For 26447, the morning session of April 18, 1995 is
+  missing. No online source found so far closes them. The next place to ask is
+  the Archive of Congress.
 - **Organic laws.** Three laws have a recorded gap: 23506, 25037 and 26270.
   `gap` in the catalog names the sources that were searched.
 - **Ley 25224.** It has a recorded gap. The Senate index lists bill 3028 on the
   same article, but does not say that it became the law.
 - **Ley 25002.** It has no confirmed bill. Its record lists three that may
   match.
-- **Laws that amend the texts taken from the index of SPIJ.** Nine have a
-  recorded gap: 6190, 6500, 7566, 13253, 16123, 16587, 23327, 25008 and 25411.
-  The record of the Permanent Commission gives only the total for 27887, 28322,
-  28329 and 28337.
+- **Laws that amend the texts taken from the index of SPIJ.** Nine of them have
+  a recorded gap: 6190, 6500, 7566, 13253, 16123, 16587, 23327, 25008 and 25411.
+- **Laws of 1981 to 1992.** For 18 more, the indexes of the Archive of Congress
+  list no bill that can be tied to the law: 23337, 23370, 23526, 23557, 23596,
+  23689, 23721, 23740, 24030, 24388, 24533, 24640, 24795, 24946, 25067, 25322,
+  25408 and 25410.
+- **Two joined bills left out.** The registers give 09399 as joined to Ley 28278
+  and 09369 to Ley 28299, without their proposer, and Congress has no docket for
+  either.
+- **Votes of the Permanent Commission.** Its record gives only the total for
+  27887, 28322, 28329 and 28337.
 
 ## Votes without a count
 
@@ -62,6 +71,13 @@ The six indexes:
 - **Organic laws.** For seven laws of 1995 to 1998 the record of the session
   prints no count, and `detail` says so: 26535, 26567, 26624, 26636, 26640,
   26819 and 26966.
+- **Sheets of 2021 to 2026 that did not add up.** For 104 approvals the count of
+  the sheet reader differs from the printed total, the sheet is marked by hand,
+  or it could not be tied to the vote. They have no `tally` until someone reads
+  the sheet by eye.
+- **Votes of 1995 to 2021.** The files added from the follow-up sheets have the
+  date of each approval and not its count. Several dockets of 2001 to 2008 keep
+  a PDF named "Asistencia y votación" with it.
 - **Votes on Ley 27693 and Ley 31143.** Congress publishes only the attendance
   of the first vote on Ley 27693, of March 6, 2002. The address of the two votes
   on Ley 31143, of December 30, 2020, gives no sheet. The archive has no tally

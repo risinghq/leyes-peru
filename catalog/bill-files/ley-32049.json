@@ -1,0 +1,88 @@
+{
+  "bill": "05175/2022-PE",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2024-06-06",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32049 - LEY QUE COMPLEMENTA Y MODIFICA EL DECRETO LEGISLATIVO 1413, DECRETO LEGISLATIVO PARA PROMOVER Y FACILITAR EL TRANSPORTE MARÍTIMO EN TRÁFICO DE CABOTAJE DE PASAJEROS Y DE CARGA"
+    },
+    {
+      "date": "2024-06-05",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32049"
+    },
+    {
+      "date": "2024-06-04",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 207 - LEY QUE COMPLEMENTA Y MODIFICA EL DECRETO LEGISLATIVO 1413, DECRETO LEGISLATIVO PARA PROMOVER Y FACILITAR EL TRANSPORTE MARÍTIMO EN TRÁFICO DE CABOTAJE DE PASAJEROS Y DE CARGA"
+    },
+    {
+      "date": "2024-05-30",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 72 votos a favor, 20 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc1NDMz/pdf",
+      "tally": {
+        "in_favor": 72,
+        "against": 20,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2024-05-30",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN APROBADA"
+    },
+    {
+      "date": "2023-12-14",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN PRESENTADA POR EL CONGRESISTA SALHUANA CAVIDES A LA VOTACIÓN DE LA CUESTIÓN PREVIA"
+    },
+    {
+      "date": "2023-12-14",
+      "state": "EN COMISIÓN",
+      "detail": "Comercio Exterior y Turismo · ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE PASE A LA COMISIÓN DE COMERCIO EXTERIOR (APROBADA)"
+    },
+    {
+      "date": "2023-11-30",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN · 55 votos a favor, 49 en contra y 5 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc1NDYz/pdf",
+      "tally": {
+        "in_favor": 55,
+        "against": 49,
+        "abstain": 5
+      }
+    },
+    {
+      "date": "2023-11-30",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN – CUESTIÓN PREVIA PARA QUE RETORNE A COMISIÓN (RECHAZADA)"
+    },
+    {
+      "date": "2023-11-16",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A COMISIÓN (RECHAZADA)"
+    },
+    {
+      "date": "2023-11-16",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 16 DE NOVIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-11-07",
+      "state": "CON DICTAMEN",
+      "detail": "Transportes y Comunicaciones · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE COMPLEMENTA Y MODIFICA EL DECRETO LEGISLATIVO 1413, DECRETO LEGISLATIVO PARA PROMOVER Y FACILITAR EL TRANSPORTE MARÍTIMO EN TRÁFICO DE CABOTAJE DE PASAJEROS Y DE CARGA (EN RELATORÍA 07/11/2023)"
+    },
+    {
+      "date": "2023-05-26",
+      "state": "EN COMISIÓN",
+      "detail": "Transportes y Comunicaciones"
+    },
+    {
+      "date": "2023-05-25",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO N° 1413, DECRETO LEGISLATIVO PARA PROMOVER Y FACILITAR EL TRANSPORTE MARÍTIMO EN TRÁFICO DE CABOTAJE DE PASAJEROS Y DE CARGA, Y APRUEBA OTRAS DISPOSICIONES"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "bill": "04135/2002-CR",
+  "joined_bills": [
+    "06600/2002-PE",
+    "07185/2002-CR",
+    "07190/2002-CR",
+    "07214/2002-PE",
+    "07253/2002-CR",
+    "07285/2002-CR",
+    "07286/2002-CR",
+    "07288/2002-CR",
+    "07314/2002-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/04135",
+  "steps": [
+    {
+      "date": "2003-07-08",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La ficha de seguimiento del Proyecto 04135/2002-CR imprime «Aprobado Com.Permanente - Com.Permanente».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/61201F87ADC9A06305256D24007AA0A6"
+    },
+    {
+      "date": "2003-07-31",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28047",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/570742c80e175aa1052574ad0051d096/$FILE/L28047.PDF"
+    }
+  ]
+}

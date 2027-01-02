@@ -1,0 +1,28 @@
+{
+  "bill": "04881/2020-CR",
+  "joined_bills": [
+    "06478/2020-CR",
+    "07411/2020-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/04881",
+  "steps": [
+    {
+      "date": "2021-06-09",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 04881/2020-CR imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/7B8FAA3546D79134052585360068C593"
+    },
+    {
+      "date": "2021-06-09",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 04881/2020-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno virtual».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/7B8FAA3546D79134052585360068C593"
+    },
+    {
+      "date": "2021-08-06",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31331",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31331-LEY.pdf"
+    }
+  ]
+}

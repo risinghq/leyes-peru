@@ -1,0 +1,31 @@
+{
+  "bill": "00688/2011-CR",
+  "joined_bills": [
+    "00999/2011-CR",
+    "04255/2014-CR",
+    "04392/2014-CR",
+    "04434/2014-CR",
+    "04662/2014-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00688",
+  "steps": [
+    {
+      "date": "2012-06-14",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00688/2011-CR imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/ED692F60764EABF20525838500639B1C"
+    },
+    {
+      "date": "2012-06-14",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00688/2011-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/ED692F60764EABF20525838500639B1C"
+    },
+    {
+      "date": "2012-07-20",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29904",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/0a5612728dba0c8a05257a40004e7403/$FILE/L29904.pdf"
+    }
+  ]
+}

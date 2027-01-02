@@ -1,0 +1,24 @@
+{
+  "bill": "05028/1999-CR",
+  "joined_bills": [
+    "05048/1999-CR",
+    "05075/1999-CR",
+    "05138/1999-CR",
+    "05204/1999-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/05028",
+  "steps": [
+    {
+      "date": "1999-12-02",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 05028/1999-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/9A82D6372457EC2D05256CE1006A5ACD"
+    },
+    {
+      "date": "1999-12-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27216",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/982959f1c1d9df9d05257e92005dc8ec/$FILE/27216-LEY.PDF"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "bill": "02371/1996-CR",
+  "joined_bills": [
+    "02313/1996-CR",
+    "02374/1996-CR",
+    "02474/1996-CR",
+    "02578/1996-CR",
+    "02598/1996-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/02371",
+  "steps": [
+    {
+      "date": "1997-06-13",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 02371/1996-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/1B456D2C473AE59D05256CE1006A2F9A"
+    },
+    {
+      "date": "1997-07-02",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26831",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/cd03bad83fd83780052580cf004fc10a/$FILE/26831.pdf"
+    }
+  ]
+}

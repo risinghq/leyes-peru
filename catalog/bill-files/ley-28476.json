@@ -1,0 +1,42 @@
+{
+  "bill": "01045/2001-CR",
+  "joined_bills": [
+    "01597/2001-CR",
+    "02642/2001-CR",
+    "03055/2001-CR",
+    "03107/2001-CR",
+    "03894/2002-CR",
+    "04095/2002-CR",
+    "04174/2002-CR",
+    "04857/2002-CR",
+    "04976/2002-CR",
+    "05064/2002-CR",
+    "05347/2002-CR",
+    "07200/2002-PE",
+    "09085/2003-CR",
+    "10700/2003-CR",
+    "11334/2004-CR",
+    "11345/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/01045",
+  "steps": [
+    {
+      "date": "2004-07-15",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La ficha de seguimiento del Proyecto 01045/2001-CR imprime «Aprobado Com.Permanente».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/28D7C0F58713EE5305256D24007A8A60"
+    },
+    {
+      "date": "2005-03-22",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 01045/2001-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/28D7C0F58713EE5305256D24007A8A60"
+    },
+    {
+      "date": "2005-03-24",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28476",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/3a81731e247dadf50525748900651e63/$FILE/28476.pdf"
+    }
+  ]
+}

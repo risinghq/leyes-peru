@@ -1,0 +1,68 @@
+{
+  "bill": "01904/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-05-03",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31734 - LEY QUE MODIFICA EL NUMERAL 36.2 DEL ARTÍCULO 36 DEL DECRETO LEGISLATIVO 1141, DECRETO LEGISLATIVO DEL FORTALECIMIENTO Y MODERNIZACIÓN DEL SISTEMA DE INTELIGENCIA NACIONAL - SINA Y DE LA DIRECCIÓN NACIONAL DE INTELIGENCIA - DINI"
+    },
+    {
+      "date": "2023-05-02",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31734"
+    },
+    {
+      "date": "2023-04-10",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 178 - LEY QUE MODIFICA EL NUMERAL 36.2 DEL ARTÍCULO 36 DEL DECRETO LEGISLATIVO 1141, DECRETO LEGISLATIVO DE FORTALECIMIENTO Y MODERNIZACIÓN DEL SISTEMA DE INTELIGENCIA NACIONAL - SINA Y DE LA DIRECCIÓN NACIONAL DE INTELIGENCIA - DINI"
+    },
+    {
+      "date": "2023-03-29",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 79 votos a favor, 18 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA0ODc3/pdf",
+      "tally": {
+        "in_favor": 79,
+        "against": 18,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2023-03-29",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 78 votos a favor, 17 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA0ODc4/pdf",
+      "tally": {
+        "in_favor": 78,
+        "against": 17,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2023-01-24",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 24 DE ENERO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-10-11",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 11 DE OCTUBRE DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2022-06-30",
+      "state": "CON DICTAMEN",
+      "detail": "Inteligencia · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL INCISO 36.2 DEL ARTÍCULO 36 DEL DECRETO LEGISLATIVO 1141, DECRETO LEGISLATIVO DE FORTALECIMIENTO Y MODERNIZACIÓN DEL SISTEMA DE INTELIGENCIA NACIONAL - SINA Y DE LA DIRECCIÓN NACIONAL DE INTELIGENCIA - DINI (EN RELATORÍA 30/06/22)"
+    },
+    {
+      "date": "2022-05-04",
+      "state": "EN COMISIÓN",
+      "detail": "Inteligencia"
+    },
+    {
+      "date": "2022-04-28",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LOS INCISOS 36.1 Y 36.2 DEL ARTÍCULO 36° DEL DECRETO LEGISLATIVO N° 1141, DE FORTALECIMIENTO Y MODERNIZACIÓN DEL SISTEMA DE INTELIGENCIAS - SINA Y DE LA DIRECCIÓN NACIONAL DE INTELIGENCIA DINI"
+    }
+  ]
+}

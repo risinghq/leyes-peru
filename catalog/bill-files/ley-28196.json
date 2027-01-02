@@ -1,0 +1,24 @@
+{
+  "bill": "06783/2002-CR",
+  "joined_bills": [
+    "07162/2002-CR",
+    "09392/2003-PE",
+    "09430/2003-CR",
+    "09529/2003-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/06783",
+  "steps": [
+    {
+      "date": "2004-03-11",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "La ficha de seguimiento del Proyecto 06783/2002-CR imprime «Aprobado - Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/FECB45378B3479B905256D270072F799"
+    },
+    {
+      "date": "2004-03-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28196",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/ab53138d49182a7e052574a200561409/$FILE/L%2028196.pdf"
+    }
+  ]
+}

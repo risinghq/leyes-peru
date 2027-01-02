@@ -1,0 +1,85 @@
+{
+  "bill": "07188/2023-CR",
+  "joined_bills": [
+    "07141/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-06-06",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32048 - LEY QUE MODIFICA LA LEY 27943, LEY DEL SISTEMA PORTUARIO NACIONAL, PARA FOMENTAR EL DESARROLLO PORTUARIO"
+    },
+    {
+      "date": "2024-06-05",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 32048"
+    },
+    {
+      "date": "2024-06-04",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 206 - LEY QUE MODIFICA LA LEY 27943, LEY DEL SISTEMA PORTUARIO NACIONAL, PARA FOMENTAR EL DESARROLLO PORTUARIO"
+    },
+    {
+      "date": "2024-05-30",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 67 votos a favor, 24 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc2Mjc3/pdf",
+      "tally": {
+        "in_favor": 67,
+        "against": 24,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2024-05-30",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN APROBADA"
+    },
+    {
+      "date": "2024-05-02",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIONES PRESENTADAS POR LOS CONGRESISTAS SALHUANA CAVIDES Y CUETO ASERVI A LA VOTACIÓN DE LA CUESTIÓN PREVIA QUE APROBÓ EL RETORNO DE LOS PROYECTOS 7141 Y 7188 A LA COMISIÓN DE ECONOMÍA"
+    },
+    {
+      "date": "2024-05-02",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE PASE A LA COMISIÓN DE ECONOMÍA (APROBADA)"
+    },
+    {
+      "date": "2024-04-17",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjc1Mjc5/pdf"
+    },
+    {
+      "date": "2024-04-17",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRANSPORTES - LEY QUE MODIFICA LA LEY 27943, LEY DEL SISTEMA PORTUARIO NACIONAL, PARA FOMENTAR EL DESARROLLO PORTUARIO"
+    },
+    {
+      "date": "2024-04-17",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA (RECHAZADA)"
+    },
+    {
+      "date": "2024-04-16",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 16 DE ABRIL DE 2024, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE TRANSPORTES."
+    },
+    {
+      "date": "2024-04-11",
+      "state": "CON DICTAMEN",
+      "detail": "Transportes y Comunicaciones · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LOS ARTÍCULOS 9, 10 Y 11 DE LA LEY 27943, LEY DEL SISTEMA PORTUARIO NACIONAL, PARA FOMENTAR EL DESARROLLO PORTUARIO (EN RELATORÍA 11/04/2024)"
+    },
+    {
+      "date": "2024-03-06",
+      "state": "EN COMISIÓN",
+      "detail": "Transportes y Comunicaciones"
+    },
+    {
+      "date": "2024-03-05",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY 27943 – LEY DEL SISTEMA PORTUARIO NACIONAL"
+    }
+  ]
+}

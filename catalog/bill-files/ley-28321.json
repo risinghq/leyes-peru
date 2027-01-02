@@ -1,0 +1,28 @@
+{
+  "bill": "06932/2002-CR",
+  "joined_bills": [
+    "07626/2002-CR",
+    "07930/2003-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/06932",
+  "steps": [
+    {
+      "date": "2004-07-07",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La ficha de seguimiento del Proyecto 06932/2002-CR imprime «Aprobado Com.Permanente - 1ra.votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/DF7490A356ACF97305256D34005DD262"
+    },
+    {
+      "date": "2004-07-15",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La ficha de seguimiento del Proyecto 06932/2002-CR imprime «Aprobado Com.Permanente - 2da.votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/DF7490A356ACF97305256D34005DD262"
+    },
+    {
+      "date": "2004-08-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28321",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/80b50f4f43453485052574a20061d489/$FILE/L%2028321.pdf"
+    }
+  ]
+}

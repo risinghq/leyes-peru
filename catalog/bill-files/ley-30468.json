@@ -1,0 +1,34 @@
+{
+  "bill": "04691/2015-CR",
+  "joined_bills": [
+    "05204/2015-PE",
+    "05250/2015-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/04691",
+  "steps": [
+    {
+      "date": "2016-05-12",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 04691/2015-CR imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/2987B645B509C472052583850063B39B"
+    },
+    {
+      "date": "2016-05-12",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 04691/2015-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/2987B645B509C472052583850063B39B"
+    },
+    {
+      "date": "2016-06-09",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 04691/2015-CR imprime «Aprobado - la Aclaración, la rectificación de errores materiales contenidos en el texto sustitutorio de los proyectos de ley».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/2987B645B509C472052583850063B39B"
+    },
+    {
+      "date": "2016-06-21",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30468",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/ExpVirPal/Normas_Legales/30468-LEY.pdf"
+    }
+  ]
+}

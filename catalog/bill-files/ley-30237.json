@@ -1,0 +1,44 @@
+{
+  "bill": "02137/2012-CR",
+  "joined_bills": [
+    "02589/2013-CR",
+    "02609/2013-CR",
+    "02632/2013-CR",
+    "02640/2013-CR",
+    "02646/2013-CR",
+    "03427/2013-CR",
+    "03544/2013-CR",
+    "03546/2013-CR",
+    "03695/2014-CR",
+    "03698/2014-CR",
+    "03707/2014-CR",
+    "03714/2014-CR",
+    "03740/2014-CR",
+    "03741/2014-CR",
+    "03752/2014-CR",
+    "03753/2014-CR",
+    "03754/2014-CR",
+    "03755/2014-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/02137",
+  "steps": [
+    {
+      "date": "2014-08-28",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 02137/2012-CR imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/64100D4CD02115BD052583850063A3F8"
+    },
+    {
+      "date": "2014-08-28",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 02137/2012-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/64100D4CD02115BD052583850063A3F8"
+    },
+    {
+      "date": "2014-09-17",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30237",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//ExpVirPal/Normas_Legales/30237.pdf"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "bill": "06821/2023-CR",
+  "joined_bills": [
+    "01358/2021-GL",
+    "04559/2022-CR",
+    "04868/2022-CR",
+    "05404/2022-CR",
+    "06712/2023-CR",
+    "06716/2023-CR",
+    "07004/2023-CR",
+    "07186/2023-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-11-03",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32487 - LEY QUE MODIFICA LA LEY 29701, LEY QUE DISPONE BENEFICIOS A FAVOR DE LOS INTEGRANTES DE LAS JUNTAS VECINALES Y ESTABLECE EL DÍA DE LAS JUNTAS VECINALES DE SEGURIDAD CIUDADANA, PARA ESTABLECER MEDIDAS DE IDENTIFICACIÓN Y APOYO A DICHAS JUNTAS"
+    },
+    {
+      "date": "2025-10-13",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 51 - LEY QUE MODIFICA LA LEY 29701, LEY QUE DISPONE BENEFICIOS A FAVOR DE LOS INTEGRANTES DE LAS JUNTAS VECINALES Y ESTABLECE EL DÍA DE LAS JUNTAS VECINALES DE SEGURIDAD CIUDADANA, PARA ESTABLECER MEDIDAS DE IDENTIFICACIÓN Y APOYO A DICHAS JUNTAS"
+    },
+    {
+      "date": "2025-09-17",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 90 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzI3MTEy/pdf",
+      "tally": {
+        "in_favor": 90,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2025-09-17",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO DE LA COMISIÓN DE DESCENTRALIZACIÓN · 92 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzI3MDk0/pdf",
+      "tally": {
+        "in_favor": 92,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2025-09-17",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DESCENTRALIZACIÓN - LEY QUE MODIFICA LA LEY 29701, LEY QUE DISPONE BENEFICIOS A FAVOR DE LOS INTEGRANTES DE LAS JUNTAS VECINALES Y ESTABLECE EL DÍA DE LAS JUNTAS VECINALES DE SEGURIDAD CIUDADANA, PARA ESTABLECER MEDIDAS DE IDENTIFICACIÓN Y APOYO A DICHAS JUNTAS"
+    },
+    {
+      "date": "2025-09-08",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": ""
+    },
+    {
+      "date": "2025-07-26",
+      "state": "ORDEN DEL DÍA",
+      "detail": "POR CULMINACIÓN DE LEGISLATURA 2024 -2025"
+    },
+    {
+      "date": "2024-11-21",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 21 DE NOVIEMBRE DE 2024, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE JUSTICIA RESPECTO DE LOS PROYECTOS DE LEY 4559 Y 6712, · Y LA AMPLIACIÓN DE AGENDA (EN RELATORÍA EL 21/11/2024)"
+    },
+    {
+      "date": "2024-06-17",
+      "state": "CON DICTAMEN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29701, LEY QUE DISPONE BENEFICIOS A FAVOR DE LOS INTEGRANTES DE LAS JUNTAS VECINALES Y ESTABLECE EL DÍA DE LAS JUNTAS VECINALES DE SEGURIDAD CIUDADANA, PARA ESTABLECER MEDIDAS DE IDENTIFICACIÓN Y APOYO A LAS JUNTAS VECINALES DE SEGURIDAD CIUDADANA"
+    },
+    {
+      "date": "2024-06-05",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29701, LEY QUE DISPONE BENEFICIOS A FAVOR DE LOS INTEGRANTES DE LAS JUNTAS VECINALES Y ESTABLECE EL DÍA DE LAS JUNTAS VECINALES DE SEGURIDAD CIUDADANA, PARA LA CREACIÓN DEL REGISTRO NACIONAL DE JUNTAS VECINALES DE SEGURIDAD CIUDADANA Y LA AMPLIACIÓN DE LOS BENEFICIOS DE DICHAS JUNTAS"
+    },
+    {
+      "date": "2024-01-18",
+      "state": "EN COMISIÓN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "date": "2024-01-17",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE FORTALECE LA LABOR DE LAS JUNTAS VECINALES PARA LA SEGURIDAD CIUDADANA"
+    }
+  ]
+}

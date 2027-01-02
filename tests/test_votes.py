@@ -98,6 +98,30 @@ class VoteSheetTest(WithChecks):
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(self.list.read_text(encoding="utf-8"), self.original)
 
+    def test_a_printed_total_is_only_taken_if_its_names_give_the_same_one(self):
+        file = "catalog/bill-files/ley-31347.json"
+        record = self.read(file)
+        step = next(step for step in record["steps"] if step == self.step)
+        detail = step["detail"]
+        expected = step.pop("tally")
+        # The tool reads the approvals with the names that the portal gives since 2021.
+        step["state"] = "APROBADO 1ERA. VOTACIÓN"
+        self.write(file, record)
+        self.list.unlink()
+        readings = self.folder / "readings"
+        readings.mkdir()
+        printed = READING.read_text(encoding="utf-8")
+
+        counts = []
+        for reading in (printed.replace("\t92\n", "\t93\n"), printed):
+            (readings / READING.name).write_text(reading, encoding="utf-8")
+            result = run_module("tools.read_tallies", readings, root=self.copy)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            counts.append(next(s for s in self.read(file)["steps"] if s["state"] == step["state"]))
+
+        self.assertEqual([count.get("tally") for count in counts], [None, expected])
+        self.assertEqual(counts[1]["detail"], f"{detail} · 92 votos a favor, 0 en contra y 11 abstenciones")
+
     def test_a_list_that_does_not_add_up_to_its_count_is_rejected(self):
         self.list.write_text(self.original.replace(",abstain", ",in_favor", 1), encoding="utf-8")
 

@@ -1,0 +1,94 @@
+{
+  "bill": "08002/2023-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2025-04-02",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32278 - LEY QUE CREA EL FONDO SOCIAL PARA EL DESARROLLO DE CHANCAY"
+    },
+    {
+      "date": "2025-04-01",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE CREA EL FONDO SOCIAL PARA EL DESARROLLO DE CHANCAY (INSISTENCIA)"
+    },
+    {
+      "date": "2025-03-20",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA (APROBADO) · 68 votos a favor, 10 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIzNDMy/pdf",
+      "tally": {
+        "in_favor": 68,
+        "against": 10,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2025-03-18",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES , EN SESIÓN DEL 18 DE MARZO DE 2025, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE ECONOMÍA Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-03-13",
+      "state": "CON DICTAMEN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · EN MAYORÍA - INSISTENCIA - LEY QUE CREA EL FONDO SOCIAL PARA EL DESARROLLO DE CHANCAY (EN RELATORÍA 13/3/2025)"
+    },
+    {
+      "date": "2025-01-09",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera"
+    },
+    {
+      "date": "2025-01-09",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+    },
+    {
+      "date": "2024-12-12",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 120 - LEY QUE CREA EL FONDO SOCIAL PARA EL DESARROLLO DE CHANCAY"
+    },
+    {
+      "date": "2024-11-29",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 92 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIzNDM0/pdf",
+      "tally": {
+        "in_favor": 92,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2024-11-29",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 98 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQxMDAy/pdf",
+      "tally": {
+        "in_favor": 98,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2024-11-29",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 29 DE NOVIEMBRE DE 2024, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE ECONOMÍA Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-11-25",
+      "state": "CON DICTAMEN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE CREA EL FONDO SOCIAL PARA EL DESARROLLO DE CHANCAY (EN RELATORÍA 25/11/2024)"
+    },
+    {
+      "date": "2024-06-03",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · LEY QUE CREA EL FONDO SOCIAL PARA EL DESARROLLO DE CHANCAY"
+    },
+    {
+      "date": "2024-05-30",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE CREA EL FONDO SOCIAL PARA EL DESARROLLO DE CHANCAY"
+    }
+  ]
+}

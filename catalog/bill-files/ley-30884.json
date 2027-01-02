@@ -1,0 +1,48 @@
+{
+  "bill": "02248/2017-CR",
+  "joined_bills": [
+    "02368/2017-CR",
+    "02417/2017-CR",
+    "02696/2017-CR",
+    "02702/2017-CR",
+    "02805/2017-CR",
+    "02821/2017-CR",
+    "02843/2017-CR",
+    "02852/2017-CR",
+    "02858/2017-CR",
+    "02882/2017-CR",
+    "02921/2017-CR",
+    "02956/2017-CR",
+    "02976/2017-CR",
+    "02995/2017-CR",
+    "03014/2017-CR",
+    "03022/2017-CR",
+    "03214/2018-CR",
+    "03230/2018-CR",
+    "03278/2018-CR",
+    "03616/2018-CR",
+    "03632/2018-CR",
+    "03689/2018-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/02248",
+  "steps": [
+    {
+      "date": "2018-12-05",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 02248/2017-CR imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/9016B5052610DFB1052581F4006E0AEA"
+    },
+    {
+      "date": "2018-12-05",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 02248/2017-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/9016B5052610DFB1052581F4006E0AEA"
+    },
+    {
+      "date": "2018-12-19",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30884",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30884-LEY.pdf"
+    }
+  ]
+}

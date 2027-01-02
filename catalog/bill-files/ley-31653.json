@@ -1,0 +1,115 @@
+{
+  "bill": "01822/2021-CR",
+  "joined_bills": [
+    "00336/2021-CR",
+    "00342/2021-CR",
+    "00689/2021-CR",
+    "01370/2021-CR",
+    "01817/2021-CR",
+    "01818/2021-CR",
+    "01819/2021-CR",
+    "01820/2021-CR",
+    "01821/2021-CR",
+    "02162/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-12-29",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31653 - LEY QUE MODIFICA LA LEY 30512, LEY DE INSTITUTOS Y ESCUELAS DE EDUCACIÓN SUPERIOR Y DE LA CARRERA PÚBLICA DE SUS DOCENTES"
+    },
+    {
+      "date": "2022-12-28",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N°31653"
+    },
+    {
+      "date": "2022-12-28",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 30512, LEY DE INSTITUTOS Y ESCUELAS DE EDUCACIÓN SUPERIOR Y DE LA CARRERA PÚBLICA DE SUS DOCENTES (INSISTENCIA)"
+    },
+    {
+      "date": "2022-12-21",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzE1NDY=/pdf"
+    },
+    {
+      "date": "2022-12-14",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 13 DE DICIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-11-22",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · POR UNANIMIDAD - INSISTENCIA - INSISTENCIA"
+    },
+    {
+      "date": "2022-08-02",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2022-08-02",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "OBSERVACIÓN A LA AUTÓGRAFA POR EL PODER EJECUTIVO"
+    },
+    {
+      "date": "2022-07-08",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 208 - LEY QUE MODIFICA LA LEY 30512, LEY DE INSTITUTOS Y ESCUELAS DE EDUCACIÓN SUPERIOR Y DE LA CARRERA PÚBLICA DE SUS DOCENTES"
+    },
+    {
+      "date": "2022-07-06",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 110 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEzNDE=/pdf",
+      "tally": {
+        "in_favor": 110,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2022-07-06",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEzNTI=/pdf"
+    },
+    {
+      "date": "2022-07-06",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO 1370 AL DICTAMEN DE LA COMISIÓN DE EDUCACIÓN RECAÍDO EN EL PROYECTO 336 Y OTROS"
+    },
+    {
+      "date": "2022-06-30",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-06-07",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · EN MAYORÍA - LEY QUE MODIFICA LA LEY 30512, LEY DE INSTITUTOS Y ESCUELAS DE EDUCACIÓN SUPERIOR Y DE LA CARRERA PÚBLICA DE SUS DOCENTES"
+    },
+    {
+      "date": "2022-06-07",
+      "state": "CON DICTAMEN",
+      "detail": "Educación, Juventud y Deporte · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 30512, LEY DE INSTITUTOS Y ESCUELAS DE EDUCACIÓN SUPERIOR Y DE LA CARRERA PÚBLICA DE SUS DOCENTES"
+    },
+    {
+      "date": "2022-04-22",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2022-04-22",
+      "state": "EN COMISIÓN",
+      "detail": "Educación, Juventud y Deporte · TEXTO SUSTITUTORIO ACTUALIZADO POR ACUERDO DEL CONSEJO DIRECTIVO DEL 11/04/2022, EL CUAL ACUMULA LOS PROYECTOS 1817, 1818, 1819, 1820, 1821 Y 1822"
+    },
+    {
+      "date": "2022-04-22",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY 30512, LEY DE INSTITUTOS Y ESCUELAS DE EDUCACIÓN SUPERIOR Y DE LA CARRERA PÚBLICA DE SUS DOCENTES"
+    }
+  ]
+}

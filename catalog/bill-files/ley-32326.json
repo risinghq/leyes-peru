@@ -1,0 +1,106 @@
+{
+  "bill": "03577/2022-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2025-05-09",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32326 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 173, DECRETO LEGISLATIVO SOBRE EXTINCIÓN DE DOMINIO, A FIN DE PERFECCIONAR EL PROCESO DE EXTINCIÓN DE DOMINIO"
+    },
+    {
+      "date": "2025-04-29",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 270 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1373, DECRETO LEGISLATIVO SOBRE EXTINCIÓN DE DOMINIO, A FIN DE PERFECCIONAR EL PROCESO DE EXTINCIÓN DE DOMINIO"
+    },
+    {
+      "date": "2025-04-10",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzMyMTUz/pdf"
+    },
+    {
+      "date": "2025-04-10",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "LOS CONGRESISTAS BAZÁN NARRO Y MUÑANTE BARRIOS SOLICITAN RECONSIDERACIÓN A LA SEGUNDA VOTACIÓN"
+    },
+    {
+      "date": "2025-04-10",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 41 votos a favor, 24 en contra y 10 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzMyMTU1/pdf",
+      "tally": {
+        "in_favor": 41,
+        "against": 24,
+        "abstain": 10
+      }
+    },
+    {
+      "date": "2025-04-10",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzMyMTU2/pdf"
+    },
+    {
+      "date": "2025-03-12",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzMyMTU4/pdf"
+    },
+    {
+      "date": "2024-12-13",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "LA CONGRESISTA LUQUE IBARRA PRESENTÓ RECONSIDERACIÓN A LA VOTACIÓN"
+    },
+    {
+      "date": "2024-12-13",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzMyMTYw/pdf"
+    },
+    {
+      "date": "2024-12-12",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1373, DECRETO LEGISLATIVO SOBRE EXTINCIÓN DE DOMINIO, A FIN DE PERFECCIONAR EL PROCESO DE EXTINCIÓN DE DOMINIO"
+    },
+    {
+      "date": "2024-10-31",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE JUSTICIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1373, DECRETO LEGISLATIVO SOBRE EXTINCIÓN DE DOMINIO, A FIN DE PRECISAR LA DEFINICIÓN DE ACTIVIDAD ILÍCITA E INCORPORAR FACULTADES AL PROGRAMA NACIONAL DE BIENES INCAUTADOS (PRONABI)"
+    },
+    {
+      "date": "2024-10-29",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 29 DE OCTUBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-07-31",
+      "state": "ORDEN DEL DÍA",
+      "detail": "POR CULMINACIÓN DE LEGISLATURA 2023-2024"
+    },
+    {
+      "date": "2023-09-19",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 19 DE SETIEMBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-06-06",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 6 DE JUNIO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-04-26",
+      "state": "CON DICTAMEN",
+      "detail": "Justicia y Derechos Humanos · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1373, LEY SOBRE EXTINCIÓN DE DOMINIO, A FIN DE PRECISAR LA DEFINICIÓN DE ACTIVIDAD ILÍCITA E INCORPORAR FACULTADES AL PROGRAMA NACIONAL DE BIENES INCAUTADOS (PRONABI) (EN RELATORÍA 26/04/2023)"
+    },
+    {
+      "date": "2022-11-18",
+      "state": "EN COMISIÓN",
+      "detail": "Justicia y Derechos Humanos"
+    },
+    {
+      "date": "2022-11-17",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1373 SOBRE EXTINCIÓN DE DOMINIO"
+    }
+  ]
+}

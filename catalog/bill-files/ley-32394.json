@@ -1,0 +1,78 @@
+{
+  "bill": "11089/2024-PE",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2025-07-09",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "FE DE ERRATAS"
+    },
+    {
+      "date": "2025-06-29",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32394 - LEY QUE APRUEBA DISPOSICIONES EXTRAORDINARIAS PARA FORTALECER EL DESARROLLO DEL SECTOR TURISMO Y DICTA OTRAS MEDIDAS"
+    },
+    {
+      "date": "2025-06-20",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 354 - LEY QUE APRUEBA DISPOSICIONES EXTRAORDINARIAS PARA FORTALECER EL DESARROLLO DEL SECTOR TURISMO Y DICTA OTRAS MEDIDAS"
+    },
+    {
+      "date": "2025-06-11",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 98 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzQ4MTMy/pdf",
+      "tally": {
+        "in_favor": 98,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2025-06-11",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 99 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzAyNzQw/pdf",
+      "tally": {
+        "in_favor": 99,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2025-06-11",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE PRESUPUESTO - LEY QUE APRUEBA DISPOSICIONES EXTRAORDINARIAS PARA FORTALECER EL DESARROLLO DEL SECTOR TURISMO Y DICTA OTRAS MEDIDAS"
+    },
+    {
+      "date": "2025-06-11",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RATIFICACIÓN (APROBADA)"
+    },
+    {
+      "date": "2025-06-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 11 DE JUNIO DE 2025, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DE LOS DICTÁMENES DE LAS COMISIONES DE PRESUPUESTO Y DE COMERCIO EXTERIOR, Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-06-10",
+      "state": "CON DICTAMEN",
+      "detail": "Comercio Exterior y Turismo · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE FORTALECE EL DESARROLLO DEL SECTOR TURISMO (EN RELATORÍA 10/06/2025)"
+    },
+    {
+      "date": "2025-06-05",
+      "state": "CON DICTAMEN",
+      "detail": "Presupuesto y Cuenta General de la República · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE APRUEBA DISPOSICIONES EXTRAORDINARIAS PARA FORTALECER EL DESARROLLO DEL SECTOR TURISMO"
+    },
+    {
+      "date": "2025-05-13",
+      "state": "EN COMISIÓN",
+      "detail": "Presupuesto y Cuenta General de la República · Comercio Exterior y Turismo"
+    },
+    {
+      "date": "2025-05-09",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE FORTALECE EL DESARROLLO DEL SECTOR TURISMO"
+    }
+  ]
+}

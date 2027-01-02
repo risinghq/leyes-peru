@@ -1,0 +1,36 @@
+{
+  "bill": "00735/2016-CR",
+  "joined_bills": [
+    "00829/2016-CR",
+    "00950/2016-CR",
+    "01364/2016-CR",
+    "01528/2016-CR",
+    "01593/2016-CR",
+    "01680/2016-CR",
+    "01766/2017-CR",
+    "01788/2017-GR",
+    "02043/2017-CR",
+    "02363/2017-GR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00735",
+  "steps": [
+    {
+      "date": "2018-06-26",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00735/2016-CR imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/C2467BFFAB2784BF0525808100603604"
+    },
+    {
+      "date": "2018-07-11",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00735/2016-CR imprime «Dispensado 2da Votación - por Acuerdo de la Junta de Portavoces/ Of. 1269 y 1270-2017-2018-ADPD/CR O.M. comunica a Pdtes. Coms. Justicia y de Economía les comunica exoneración e segunda votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/C2467BFFAB2784BF0525808100603604"
+    },
+    {
+      "date": "2018-08-19",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30841",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30841-LEY.pdf"
+    }
+  ]
+}

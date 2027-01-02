@@ -1,0 +1,31 @@
+{
+  "bill": "04100/2009-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/04100",
+  "steps": [
+    {
+      "date": "2011-04-28",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 04100/2009-CR imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/570B04068CD787CA05257743007D536A"
+    },
+    {
+      "date": "2011-04-28",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 04100/2009-CR imprime «Dispensado 2da Votación - Acuerdo del Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/570B04068CD787CA05257743007D536A"
+    },
+    {
+      "date": "2011-06-14",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "La ficha de seguimiento del Proyecto 04100/2009-CR imprime «Aprobado - la Insistencia».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/570B04068CD787CA05257743007D536A"
+    },
+    {
+      "date": "2011-06-25",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29718",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29718-LEY.pdf"
+    }
+  ]
+}

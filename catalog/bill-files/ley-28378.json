@@ -1,0 +1,27 @@
+{
+  "bill": "11636/2004-PE",
+  "joined_bills": [
+    "07165/2002-CR",
+    "07697/2003-CR",
+    "08591/2003-CR",
+    "11014/2003-CR",
+    "11110/2004-CR",
+    "11111/2004-CR",
+    "11123/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/11636",
+  "steps": [
+    {
+      "date": "2004-10-20",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 11636/2004-PE imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/A30E606E48C3253B05256F2600019D6F"
+    },
+    {
+      "date": "2004-11-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28378",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/6679c2cee3f80723052574a20065f1cb/$FILE/L%2028378.pdf"
+    }
+  ]
+}

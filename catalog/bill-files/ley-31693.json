@@ -1,0 +1,114 @@
+{
+  "bill": "01463/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-02-23",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31693 - LEY QUE MODIFICA LA LEY 29159, LEY QUE DECLARA DE NECESIDAD Y UTILIDAD PÚBLICA LA PRESTACIÓN DE SERVICIOS DE TRANSPORTE AÉREO A ZONAS AISLADAS DONDE NO HAYA OFERTA PRIVADA"
+    },
+    {
+      "date": "2023-02-22",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31693"
+    },
+    {
+      "date": "2023-02-22",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 29159, LEY QUE DECLARA DE NECESIDAD Y UTILIDAD PÚBLICA LA PRESTACIÓN DE SERVICIOS DE TRANSPORTE AÉREO A ZONAS AISLADAS DONDE NO HAYA OFERTA PRIVADA"
+    },
+    {
+      "date": "2023-02-09",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 99 votos a favor, 0 en contra y 17 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/ODIzODM=/pdf",
+      "tally": {
+        "in_favor": 99,
+        "against": 0,
+        "abstain": 17
+      }
+    },
+    {
+      "date": "2023-01-12",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 12 DE ENERO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-12-13",
+      "state": "CON DICTAMEN",
+      "detail": "Transportes y Comunicaciones · EN MAYORÍA - INSISTENCIA - LEY QUE MODIFICA LA LEY 29159, LEY QUE DECLARA DE NECESIDAD Y UTILIDAD PÚBLICA LA PRESTACIÓN DE SERVICIOS DE TRANSPORTE AÉREO A ZONAS AISLADAS DONDE NO HAYA OFERTA PRIVADA (EN RELATORÍA 13/12/2023)"
+    },
+    {
+      "date": "2022-10-24",
+      "state": "EN COMISIÓN",
+      "detail": "Transportes y Comunicaciones"
+    },
+    {
+      "date": "2022-10-24",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA DE LEY OBSERVADO POR EL PODER EJECUTIVO"
+    },
+    {
+      "date": "2022-09-30",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 20 - LEY QUE MODIFICA LA LEY 29159, LEY QUE DECLARA DE NECESIDAD Y UTILIDAD PÚBLICA LA PRESTACIÓN DE SERVICIOS DE TRANSPORTE AÉREO A ZONAS AISLADAS DONDE NO HAYA OFERTA PRIVADA"
+    },
+    {
+      "date": "2022-09-22",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 87 votos a favor, 1 en contra y 26 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDg2NjI=/pdf",
+      "tally": {
+        "in_favor": 87,
+        "against": 1,
+        "abstain": 26
+      }
+    },
+    {
+      "date": "2022-09-22",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 87 votos a favor, 0 en contra y 27 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDg2NTk=/pdf",
+      "tally": {
+        "in_favor": 87,
+        "against": 0,
+        "abstain": 27
+      }
+    },
+    {
+      "date": "2022-09-22",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE PASE A LAS COMISIONES DE ECONOMÍA Y DE COMERCIO EXTERIOR (RECHAZADA)"
+    },
+    {
+      "date": "2022-09-15",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRANSPORTES Y COMUNICACIONES"
+    },
+    {
+      "date": "2022-09-07",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE SETIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-07-14",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-06-15",
+      "state": "CON DICTAMEN",
+      "detail": "Transportes y Comunicaciones · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 29159, LEY QUE DECLARA DE NECESIDAD PÚBLICA LA PRESTACIÓN DE SERVICIOS DE TRANSPORTE AÉREO A ZONAS AISLADAS DONDE NO HAYA OFERTA PRIVADA (EN RELATORÍA 15/06/22)"
+    },
+    {
+      "date": "2022-03-16",
+      "state": "EN COMISIÓN",
+      "detail": "Transportes y Comunicaciones"
+    },
+    {
+      "date": "2022-03-11",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LOS ARTÍCULOS 1 Y 2 DE LA LEY 29159, LEY QUE DECLARA DE NECESIDAD Y UTILIDAD PÚBLICA LA PRESENTACIÓN DE SERVICIOS DE TRANSPORTE AÉREO A ZONAS AISLADAS DONDE NO HAY OFERTA PRIVADA"
+    }
+  ]
+}

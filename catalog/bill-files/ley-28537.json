@@ -1,0 +1,26 @@
+{
+  "bill": "10586/2003-CR",
+  "joined_bills": [
+    "10839/2003-CR",
+    "12696/2004-CR",
+    "12715/2004-CR",
+    "12744/2004-CR",
+    "12780/2004-CR",
+    "12781/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/10586",
+  "steps": [
+    {
+      "date": "2005-05-12",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 10586/2003-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/EA853DD502C9E82905256E99007642E6"
+    },
+    {
+      "date": "2005-06-03",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28537",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/f208fd79f280e73b052574890065a3e6/$FILE/28537.pdf"
+    }
+  ]
+}

@@ -46,6 +46,18 @@ That document is usually the vote sheet, an image that you read by eye:
 
 A later import of the same bill keeps these readings.
 
+For many approvals at once, read their sheets with OCR as in
+[the names of a vote](#add-the-names-of-a-vote-on-a-law), and let the tool take
+the tallies that are certain:
+
+```sh
+python -m tools.read_tallies captures/readings
+```
+
+It writes a tally only when the total that the sheet prints equals its names one
+by one, and the sheet has the date of the step and a bill of the law. It lists
+the other approvals with the reason. Read those by eye.
+
 ## A law of 1995 to 2021
 
 For a law of these years, capture its docket from the historical archive:
@@ -55,13 +67,16 @@ python -m tools.capture_historical_docket captures/records ley-30924
 ```
 
 [`bills/laws-1995-2021.csv`](../bills/laws-1995-2021.csv) holds the bill that
-Congress published as each law, and the command finds the docket there. If the
-file has no docket for the law, or has several, pass the page with
-`--docket URL`. The command needs `poppler-utils`. It saves the vote sheets as
-images, the debates as text and a draft `ley-30924.json`. The follow-up sheet of
-the bill gives the draft its year, its suffix, the bills joined to it and one
-step for each dated approval. If the server fails, repeat the command: it
-downloads only what is missing.
+Congress published as each law, and the command finds the docket there. It takes
+several laws at once. If the file has no docket for the law, or has several,
+pass the page with `--docket URL`. The command needs `poppler-utils`. It saves
+the vote sheets as images, the debates as text and a draft `ley-30924.json`. The
+follow-up sheet of the bill gives the draft its year, its suffix, the bills
+joined to it and one step for each dated approval. If the server fails, repeat
+the command: it downloads only what is missing.
+
+`--draft-only` saves the draft alone, without sheets or debates. Use it to link
+many laws to their bills first and read their votes later.
 
 Complete the draft by eye. Each of its laws has the format of a file in
 [`catalog/bill-files/`](../catalog/bill-files):

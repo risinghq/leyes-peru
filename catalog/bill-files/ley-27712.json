@@ -1,0 +1,24 @@
+{
+  "bill": "00707/2001-CR",
+  "joined_bills": [
+    "02109/2001-CR",
+    "02181/2001-CR",
+    "02280/2001-CR",
+    "02543/2001-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00707",
+  "steps": [
+    {
+      "date": "2002-04-04",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 00707/2001-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/CD3A9F3262D1528605256D24007A880B"
+    },
+    {
+      "date": "2002-05-01",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27712",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/955c4073a374e26b052574ab006cd7a1/$FILE/L%2027712.pdf"
+    }
+  ]
+}

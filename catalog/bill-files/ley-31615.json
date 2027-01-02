@@ -1,0 +1,99 @@
+{
+  "bill": "00519/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-11-15",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31615 - LEY QUE MODIFICA EL ARTÍCULO 11 DEL DECRETO LEGISLATIVO 1213, DECRETO LEGISLATIVO QUE REGULA LOS SERVICIOS DE SEGURIDAD PRIVADA"
+    },
+    {
+      "date": "2022-11-14",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31615"
+    },
+    {
+      "date": "2022-11-14",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA EL ARTÍCULO 11 DEL DECRETO LEGISLATIVO 1213, DECRETO LEGISLATIVO QUE REGULA LOS SERVICIOS DE SEGURIDAD PRIVADA (INSISTENCIA)"
+    },
+    {
+      "date": "2022-11-03",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Njc4Njk=/pdf"
+    },
+    {
+      "date": "2022-10-24",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 24 DE OCTUBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-10-11",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 11 DE OCTUBRE DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2022-09-07",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · POR UNANIMIDAD - INSISTENCIA - LEY QUE MODIFICA EL ARTÍCULO 11 DEL DECRETO LEGISLATIVO 1213, DECRETO LEGISLATIVO QUE REGULA LOS SERVICIOS DE SEGURIDAD PRIVADA"
+    },
+    {
+      "date": "2022-07-27",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "date": "2022-07-27",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA DE LEY OBSERVADA POR EL PRESIDENTE DE LA REPÚBLICA"
+    },
+    {
+      "date": "2022-07-08",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 206 - LEY QUE MODIFICA EL ARTÍCULO 11 DEL DECRETO LEGISLATIVO 1213, DECRETO LEGISLATIVO QUE REGULA LOS SERVICIOS DE SEGURIDAD PRIVADA"
+    },
+    {
+      "date": "2022-06-30",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 88 votos a favor, 5 en contra y 14 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEzMTI=/pdf",
+      "tally": {
+        "in_favor": 88,
+        "against": 5,
+        "abstain": 14
+      }
+    },
+    {
+      "date": "2022-06-30",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 92 votos a favor, 4 en contra y 12 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEzMTE=/pdf",
+      "tally": {
+        "in_favor": 92,
+        "against": 4,
+        "abstain": 12
+      }
+    },
+    {
+      "date": "2022-06-09",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-05-31",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL ARTÍCULO 11 DEL DECRETO LEGISLATIVO 1213, DECRETO LEGISLATIVO QUE REGULA LOS SERVICIOS DE SEGURIDAD PRIVADA (EN RELATORÍA 31/05/22)"
+    },
+    {
+      "date": "2021-10-25",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "date": "2021-10-21",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL ARTÍCULO 11 DEL DECRETO LEGISLATIVO 1213, DECRETO LEGISLATIVO QUE REGULA LOS SERVICIOS DE SEGURIDAD PRIVADA"
+    }
+  ]
+}

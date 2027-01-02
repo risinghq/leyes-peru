@@ -100,17 +100,17 @@ python -m tools.register_source publication captures/ley-27304.txt --title "Ley 
 ```
 
 `--publisher` says who printed the text: `elperuano`, `elperuano-en-congreso`
-for a page of the gazette that Congress keeps, `elperuano-en-faolex` or
-`elperuano-en-justia` for one that those sites serve, `congreso-en-justia` for
-the copy of Congress on Justia, `mtc` for the updated text of the transport
-ministry, `minem` for the annotated edition of the mining ministry, `produce`
-for a page of the production ministry, `congreso` for a copy that Congress
-typed, or `tc` for a ruling of the Constitutional Court. `sweet-maxwell` and
-`promocion-inversiones` are private editions: they serve to compare and cannot
-support an amendment. `--method` says how a scan was read. Read on the image
-each passage where the scan and the capture differ, and correct the reading,
-never the capture, unless the image proves the capture wrong. If a program
-restored misread words by comparing them with SPIJ, say so in `--method`.
+for a page of the gazette that Congress keeps, `elperuano-en-faolex`,
+`elperuano-en-justia` or `elperuano-en-lpderecho` for one that those sites
+serve, `congreso-en-justia` for the copy of Congress on Justia, `mtc` for the
+updated text of the transport ministry, `minem` for the annotated edition of the
+mining ministry, `produce` for a page of the production ministry, `congreso` for
+a copy that Congress typed, or `tc` for a ruling of the Constitutional Court.
+`sweet-maxwell` is a private edition: it serves to compare and cannot support an
+amendment. `--method` says how a scan was read. Read on the image each passage
+where the scan and the capture differ, and correct the reading, never the
+capture, unless the image proves the capture wrong. If a program restored
+misread words by comparing them with SPIJ, say so in `--method`.
 
 ## Where the printings are
 
@@ -153,7 +153,14 @@ These places have the text of a publication, the best first:
 - The copies on other sites, when Congress does not answer.
   `docs.peru.justia.com/federales/leyes/` has the PDFs of Congress, and
   `faolex.fao.org/docs/pdf/` has scans of the gazette on land, water, food and
-  the environment.
+  the environment. LP Derecho, `img.lpderecho.pe/wp-content/uploads/`, has scans
+  of the gazette for a few laws of the nineties. Open the PDF before you trust
+  it: some of its files, and most of those on Justia for 1993 to 1995, are the
+  copy that Congress typed. That copy can lose words, so the gazette comes
+  first.
+
+When no place has the printing, add a row to
+[Missing documents](missing-documents.md).
 
 The daily text of SPIJ, `spij.minjus.gob.pe/Normas/textos/`, is not a
 publication. SPIJ types it, and it repeats the mistakes of the captures. The

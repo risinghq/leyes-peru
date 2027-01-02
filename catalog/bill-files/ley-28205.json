@@ -1,0 +1,24 @@
+{
+  "bill": "09859/2003-CR",
+  "joined_bills": [
+    "09899/2003-CR",
+    "09965/2003-CR",
+    "10045/2003-CR",
+    "10052/2003-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/09859",
+  "steps": [
+    {
+      "date": "2004-03-18",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 09859/2003-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/16B6DB8807A425E705256E4A005D14E4"
+    },
+    {
+      "date": "2004-04-15",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28205",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/e5e95e59c99a4a27052574a20056da65/$FILE/L%2028205.pdf"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "bill": "00391/2001-CR",
+  "joined_bills": [
+    "03095/2001-CR",
+    "05467/2002-CR",
+    "05890/2002-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00391",
+  "steps": [
+    {
+      "date": "2003-05-27",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "La ficha de seguimiento del Proyecto 00391/2001-CR imprime «Aprobado - Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/C048273896076FF405256D24007A85D7"
+    },
+    {
+      "date": "2004-11-11",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 00391/2001-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/C048273896076FF405256D24007A85D7"
+    },
+    {
+      "date": "2004-11-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28386",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/aabd35b96bb838c40525749c007bba8c/$FILE/L28386.pdf"
+    }
+  ]
+}

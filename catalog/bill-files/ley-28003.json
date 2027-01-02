@@ -1,0 +1,34 @@
+{
+  "bill": "02810/2001-PE",
+  "joined_bills": [
+    "03878/2002-CR",
+    "04275/2002-CR",
+    "04697/2002-CR",
+    "04879/2002-CR",
+    "04912/2002-CR",
+    "05957/2002-CR",
+    "06236/2002-CR",
+    "06570/2002-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/02810",
+  "steps": [
+    {
+      "date": "2003-04-15",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "La ficha de seguimiento del Proyecto 02810/2001-PE imprime «Aprobado - Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/6EC50ACEC986581005256D24007A96E2"
+    },
+    {
+      "date": "2003-06-12",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "La ficha de seguimiento del Proyecto 02810/2001-PE imprime «Aprobado - Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/6EC50ACEC986581005256D24007A96E2"
+    },
+    {
+      "date": "2003-06-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28003",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/ea5c9b983f850294052574ac0075a40e/$FILE/L28003.PDF"
+    }
+  ]
+}

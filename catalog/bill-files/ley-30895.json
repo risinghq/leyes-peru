@@ -1,0 +1,28 @@
+{
+  "bill": "01029/2016-CR",
+  "joined_bills": [
+    "02024/2017-CR",
+    "02616/2017-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/01029",
+  "steps": [
+    {
+      "date": "2018-11-21",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 01029/2016-CR imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/7686AF33DDC65CE4052580DC00808F8F"
+    },
+    {
+      "date": "2018-11-21",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 01029/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/7686AF33DDC65CE4052580DC00808F8F"
+    },
+    {
+      "date": "2018-12-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30895",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30895-LEY.pdf"
+    }
+  ]
+}

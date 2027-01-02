@@ -1,0 +1,27 @@
+{
+  "bill": "09251/2003-CR",
+  "joined_bills": [
+    "09284/2003-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/09251",
+  "steps": [
+    {
+      "date": "2003-12-12",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 09251/2003-CR imprime «Aprobado - Pleno;1ra votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/0D177F217C49AAC805256DF2007633B4"
+    },
+    {
+      "date": "2003-12-12",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 09251/2003-CR imprime «Dispensado 2da Votación - Ac.J.Portavoces».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/0D177F217C49AAC805256DF2007633B4"
+    },
+    {
+      "date": "2003-12-30",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28145",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/f256346d729f52bd052574ad005b5a14/$FILE/L28145.pdf"
+    }
+  ]
+}

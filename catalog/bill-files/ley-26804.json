@@ -1,0 +1,25 @@
+{
+  "bill": "02313/1996-CR",
+  "joined_bills": [
+    "02371/1996-CR",
+    "02374/1996-CR",
+    "02474/1996-CR",
+    "02578/1996-CR",
+    "02598/1996-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/02313",
+  "steps": [
+    {
+      "date": "1997-05-15",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 02313/1996-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/C7F6FAEB9BD94C2505256CE1006A2F60"
+    },
+    {
+      "date": "1997-06-04",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26804",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/6bf8c4fbfc0f945705257775007790a5/$FILE/L26804.pdf"
+    }
+  ]
+}

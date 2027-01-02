@@ -1,0 +1,26 @@
+{
+  "bill": "02198/1996-CR",
+  "joined_bills": [
+    "02208/1996-CR",
+    "02228/1996-CR",
+    "02247/1996-CR",
+    "02249/1996-CR",
+    "02301/1996-CR",
+    "02330/1996-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/02228",
+  "steps": [
+    {
+      "date": "1996-12-05",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 02198/1996-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/D350C8ACF0AC977805256CE10069F782"
+    },
+    {
+      "date": "1996-12-07",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26701",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/19892e2188fbbdc505257783005ce00f/$FILE/L26701.pdf"
+    }
+  ]
+}

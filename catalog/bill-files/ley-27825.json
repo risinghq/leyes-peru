@@ -1,0 +1,44 @@
+{
+  "bill": "02424/2001-CR",
+  "joined_bills": [
+    "00674/2001-CR",
+    "02437/2001-CR",
+    "02448/2001-CR",
+    "02526/2001-CR",
+    "02537/2001-PE",
+    "02655/2001-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/02424",
+  "steps": [
+    {
+      "date": "2002-07-15",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La ficha de seguimiento del Proyecto 02424/2001-CR imprime «Aprobado Com.Permanente - Primera votación,art.73º Regl.Congreso».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/01429C405D985FC905256D24007A9435"
+    },
+    {
+      "date": "2002-07-16",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 02424/2001-CR imprime «Dispensado 2da Votación - Ac.Junta de Portavoces».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/01429C405D985FC905256D24007A9435"
+    },
+    {
+      "date": "2002-08-22",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 02424/2001-CR imprime «Aprobado - Primera votación,art.73º Regl.Congreso».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/01429C405D985FC905256D24007A9435"
+    },
+    {
+      "date": "2002-08-28",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 02424/2001-CR imprime «Aprobado - Segunda votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/01429C405D985FC905256D24007A9435"
+    },
+    {
+      "date": "2002-09-12",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27825",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/d99575da99ebfbe305256f2e006d1cf0/930d6ec3b171e646052574240052ac34/$FILE/AU02291030408.pdf"
+    }
+  ]
+}

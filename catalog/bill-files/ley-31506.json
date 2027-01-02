@@ -1,0 +1,63 @@
+{
+  "bill": "01697/2021-CG",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-07-03",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31506 - LEY QUE MODIFICA EL ARTÍCULO 13 DE LA LEY 31227 PARA VIABILIZAR EL OPORTUNO CUMPLIMIENTO DE LA OBLIGACIÓN DE LA PRESENTACIÓN DE LA DECLARACIÓN JURADA DE INTERESES DE CARÁCTER PREVENTIVO POR PARTE DE LOS CANDIDATOS A CARGOS DE ELECCIÓN POPULAR"
+    },
+    {
+      "date": "2022-07-02",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31506"
+    },
+    {
+      "date": "2022-06-15",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 177 - LEY QUE MODIFICA EL ARTÍCULO 13 DE LA LEY 31227 PARA VIABILIZAR EL OPORTUNO CUMPLIMIENTO DE LA OBLIGACIÓN DE LA PRESENTACIÓN DE LA DECLARACIÓN JURADA DE INTERESES DE CARÁCTER PREVENTIVO POR PARTE DE LOS CANDIDATOS A CARGOS DE ELECCIÓN POPULAR"
+    },
+    {
+      "date": "2022-06-09",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 86 votos a favor, 24 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzQzMDg=/pdf",
+      "tally": {
+        "in_favor": 86,
+        "against": 24,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2022-06-09",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 88 votos a favor, 23 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzQzMDk=/pdf",
+      "tally": {
+        "in_favor": 88,
+        "against": 23,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2022-06-09",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-06-01",
+      "state": "CON DICTAMEN",
+      "detail": "Constitución y Reglamento · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL ARTÍCULO 13 DE LA LEY 31227 PARA VIABILIZAR EL OPORTUNO CUMPLIMIENTO DE LA OBLIGACIÓN DE LA PRESENTACIÓN DE LA DECLARACIÓN JURADA DE INTERESES DE CARÁCTER PREVENTIVO POR PARTE DE LOS CANDIDATOS A CARGOS DE ELECCIÓN POPULAR (EN RELATORÍA 01/06/22)"
+    },
+    {
+      "date": "2022-04-13",
+      "state": "EN COMISIÓN",
+      "detail": "Constitución y Reglamento"
+    },
+    {
+      "date": "2022-04-08",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA OPORTUNIDAD DE PRESENTACIÓN DE DECLARACIONES JURADAS DE CARÁCTER PREVENTIVO DE LOS CANDIDATOS A CARGOS DE ELECCIÓN POPULAR"
+    }
+  ]
+}

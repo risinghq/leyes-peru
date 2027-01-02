@@ -1,0 +1,109 @@
+{
+  "bill": "01443/2021-CR",
+  "joined_bills": [
+    "00163/2021-CR",
+    "00479/2021-CR",
+    "01315/2021-CR",
+    "01986/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-11-15",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31617 - LEY QUE MODIFICA LA LEY 28529, LEY DEL GUÍA DE TURISMO"
+    },
+    {
+      "date": "2022-11-14",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31617"
+    },
+    {
+      "date": "2022-11-14",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 28529, LEY DEL GUÍA DE TURISMO (ALLANAMIENTO)"
+    },
+    {
+      "date": "2022-11-03",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ALLANAMIENTO A LAS OBSERVACIONES FORMULADAS POR EL PRESIDENTE DE LA REPÚBLICA A LA AUTÓGRAFA · 102 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Njc1NzU=/pdf",
+      "tally": {
+        "in_favor": 102,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2022-10-13",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE COMERCIO EXTERIOR"
+    },
+    {
+      "date": "2022-09-22",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 22 DE SETIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-09-13",
+      "state": "CON DICTAMEN",
+      "detail": "Comercio Exterior y Turismo · POR UNANIMIDAD - ALLANAMIENTO - ALLANAMIENTO A LAS OBSERVACIONES DEL PODER EJECUTIVO"
+    },
+    {
+      "date": "2022-07-20",
+      "state": "EN COMISIÓN",
+      "detail": "Comercio Exterior y Turismo"
+    },
+    {
+      "date": "2022-07-19",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "date": "2022-06-27",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 197 - LEY QUE MODIFICA LA LEY 28529, LEY DEL GUÍA DE TURISMO"
+    },
+    {
+      "date": "2022-06-17",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 97 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzY2MDI=/pdf",
+      "tally": {
+        "in_favor": 97,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-06-17",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 95 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzY2MTE=/pdf",
+      "tally": {
+        "in_favor": 95,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-06-15",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-06-06",
+      "state": "CON DICTAMEN",
+      "detail": "Comercio Exterior y Turismo · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28529, LEY DEL GUÍA DE TURISMO (EN RELATORÍA 06/06/2022)"
+    },
+    {
+      "date": "2022-03-16",
+      "state": "EN COMISIÓN",
+      "detail": "Comercio Exterior y Turismo"
+    },
+    {
+      "date": "2022-03-09",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY 28529, LEY DEL GUÍA DE TURISMO"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "bill": "03494/2018-CR",
+  "joined_bills": [
+    "03739/2018-CR",
+    "04321/2018-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/03494",
+  "steps": [
+    {
+      "date": "2019-06-14",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 03494/2018-CR imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/DD190112E875DDAE0525831C007390D0"
+    },
+    {
+      "date": "2019-06-14",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 03494/2018-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/DD190112E875DDAE0525831C007390D0"
+    },
+    {
+      "date": "2019-06-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30975",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30975-LEY.pdf"
+    }
+  ]
+}

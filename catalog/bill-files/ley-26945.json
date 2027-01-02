@@ -1,0 +1,27 @@
+{
+  "bill": "02940/1997-CR",
+  "joined_bills": [
+    "02984/1997-CR",
+    "02990/1997-CR",
+    "02995/1997-CR",
+    "03014/1997-CR",
+    "03300/1997-CR",
+    "03371/1997-CR",
+    "03470/1997-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/02940",
+  "steps": [
+    {
+      "date": "1998-04-08",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 02940/1997-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/FC01BE307D243B6905256CE1006A31B8"
+    },
+    {
+      "date": "1998-04-30",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26945",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/ff88ba25039850a605257ff60062a0f1/$FILE/L26945.pdf"
+    }
+  ]
+}

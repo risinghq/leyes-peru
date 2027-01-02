@@ -1,0 +1,31 @@
+{
+  "bill": "00219/2001-CR",
+  "joined_bills": [
+    "00365/2001-CR",
+    "01088/2001-CR",
+    "01189/2001-CR",
+    "01475/2001-CR",
+    "01543/2001-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/00219",
+  "steps": [
+    {
+      "date": "2002-01-17",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 00219/2001-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/13525E0E54252F4105256D24007A84AC"
+    },
+    {
+      "date": "2002-03-06",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 00219/2001-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/13525E0E54252F4105256D24007A84AC"
+    },
+    {
+      "date": "2002-03-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27681",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/711512d97abf6157052574ab006a0593/$FILE/L27681.pdf"
+    }
+  ]
+}

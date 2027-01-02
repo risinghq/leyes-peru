@@ -1,0 +1,30 @@
+{
+  "bill": "01211/2001-CR",
+  "joined_bills": [
+    "01430/2001-CR",
+    "01506/2001-CR",
+    "01526/2001-CR",
+    "01555/2001-CR",
+    "01626/2001-CR",
+    "01846/2001-CR",
+    "02082/2001-CR",
+    "02203/2001-CR",
+    "02222/2001-CR",
+    "02272/2001-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/01211",
+  "steps": [
+    {
+      "date": "2002-03-26",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 01211/2001-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/173EF41CEFA3B43D05256D24007A8B86"
+    },
+    {
+      "date": "2002-04-20",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27702",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/de28b32dfd5b83c0052574ab006be65d/$FILE/L%2027702.pdf"
+    }
+  ]
+}

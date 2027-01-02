@@ -1,0 +1,21 @@
+{
+  "bill": "01877/2001-PE",
+  "joined_bills": [
+    "02104/2001-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/01877",
+  "steps": [
+    {
+      "date": "2002-03-19",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 01877/2001-PE imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/93FAD988EA5A8FE305256D24007A9055"
+    },
+    {
+      "date": "2002-03-26",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27687",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/b8d9505aa6c95287052574ab006a7277/$FILE/L%2027687.pdf"
+    }
+  ]
+}

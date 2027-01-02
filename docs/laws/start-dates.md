@@ -74,6 +74,12 @@ rest on a source other than the law.
 - **They start some days after their publication.** Ley 30037 on September 5,
   2013; Ley 30078 on November 19, 2013; D. Leg. 1220 on October 24, 2015; and D.
   Leg. 1617 on March 20, 2024.
+- **Código Procesal Civil.** Five transitory provisions and two final ones start
+  before the code. The thirteenth and fifteenth final provisions and the first
+  transitory one start on March 5, 1992, by article 2 of D. Leg. 768. The second
+  to fifth transitory ones start on December 12, 1992, by articles 4 and 9 of D.
+  L. 25940. Its article 7 also applied some articles of the code to arbitration
+  earlier, and `notice` says so.
 - **D. Leg. 1024.** It starts on October 29, 2008, 90 working days after its
   publication. The count leaves out weekends, July 28 and 29, and October 8.
 - **Ley 28301.** It starts with the first Código Procesal Constitucional, on

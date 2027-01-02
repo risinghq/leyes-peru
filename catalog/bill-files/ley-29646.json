@@ -1,0 +1,29 @@
+{
+  "bill": "00178/2006-CR",
+  "joined_bills": [
+    "00181/2006-CR",
+    "03847/2009-CR",
+    "03936/2009-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/03847",
+  "steps": [
+    {
+      "date": "2010-12-09",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00178/2006-CR imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/68B771BD75062A6C052571E80060B949"
+    },
+    {
+      "date": "2010-12-09",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00178/2006-CR imprime «Dispensado 2da Votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/68B771BD75062A6C052571E80060B949"
+    },
+    {
+      "date": "2011-01-01",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29646",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2006_2011/ADLP/Normas_Legales/29646-LEY.pdf"
+    }
+  ]
+}

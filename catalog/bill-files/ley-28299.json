@@ -1,0 +1,32 @@
+{
+  "bill": "10738/2003-PE",
+  "joined_bills": [
+    "03521/2002-CR",
+    "03563/2002-CR",
+    "03623/2002-CR",
+    "03625/2002-CR",
+    "03881/2002-CR",
+    "07421/2002-CR",
+    "07863/2003-CR",
+    "07866/2003-CR",
+    "09483/2003-CR",
+    "09614/2003-CR",
+    "09792/2003-CR",
+    "10790/2003-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/10738",
+  "steps": [
+    {
+      "date": "2004-06-30",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 10738/2003-PE imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/7E036C7E5063D27C05256EA9000154ED"
+    },
+    {
+      "date": "2004-07-22",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28299",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/269581492b7037bd052574a2005eef0b/$FILE/L28299.pdf"
+    }
+  ]
+}

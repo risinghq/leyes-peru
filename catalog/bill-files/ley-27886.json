@@ -1,0 +1,31 @@
+{
+  "bill": "01414/2001-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/01414",
+  "steps": [
+    {
+      "date": "2002-05-07",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 01414/2001-CR imprime «Aprobado - Primera votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/84C60C206E8D689005256D24007A8CF8"
+    },
+    {
+      "date": "2002-05-15",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 01414/2001-CR imprime «Aprobado - Segunda votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/84C60C206E8D689005256D24007A8CF8"
+    },
+    {
+      "date": "2002-12-12",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "La ficha de seguimiento del Proyecto 01414/2001-CR imprime «Aprobado - Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/84C60C206E8D689005256D24007A8CF8"
+    },
+    {
+      "date": "2002-12-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27886",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/302e29538a4ce53b052574ac006208e5/$FILE/L27886.pdf"
+    }
+  ]
+}

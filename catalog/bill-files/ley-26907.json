@@ -1,0 +1,21 @@
+{
+  "bill": "03192/1997-CR",
+  "joined_bills": [
+    "03219/1997-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03192",
+  "steps": [
+    {
+      "date": "1997-12-09",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 03192/1997-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/1CE2ACEF5E54F3A405256CE1006A32AB"
+    },
+    {
+      "date": "1997-12-30",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26907",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/067aed5e014e21c605257ad2007fb774/$FILE/26907.pdf"
+    }
+  ]
+}

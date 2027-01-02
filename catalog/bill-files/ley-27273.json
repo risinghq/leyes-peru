@@ -1,0 +1,21 @@
+{
+  "bill": "05298/1999-CR",
+  "joined_bills": [
+    "05646/1999-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/05298",
+  "steps": [
+    {
+      "date": "2000-05-04",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 05298/1999-CR imprime «Aprobado -».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/A4CCBF249917564A05256CE1006A5CD9"
+    },
+    {
+      "date": "2000-05-30",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27273",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/085e262b84dc50dc05257e7400702d56/$FILE/L27273.pdf"
+    }
+  ]
+}

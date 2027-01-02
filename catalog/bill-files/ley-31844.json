@@ -1,0 +1,58 @@
+{
+  "bill": "02160/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-07-21",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31844 - LEY QUE MODIFICA LA LEY 30299, LEY DE ARMAS DE FUEGO, MUNICIONES, EXPLISIVOS, PRODUCTOS PIROTÉCNICOS Y MATERIALES RELACIONADOS DE USO CIVIL, PARA EL REGISTRO BALÍSTICO DE ARMAS ANTIGUAS"
+    },
+    {
+      "date": "2023-07-20",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31844"
+    },
+    {
+      "date": "2023-07-11",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 324 - LEY QUE MODIFICA LA LEY 30299, LEY DE ARMAS DE FUEGO, MUNICIONES, EXPLOSIVOS, PRODUCTOS PIROTÉCNICOS Y MATERIALES RELACIONADOS DE USO CIVIL, PARA EL REGISTRO BALÍSTICO DE ARMAS ANTIGUAS"
+    },
+    {
+      "date": "2023-06-23",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACÍON · 78 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI2MDE3/pdf",
+      "tally": {
+        "in_favor": 78,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2023-06-23",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTI2MDE4/pdf"
+    },
+    {
+      "date": "2023-06-22",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 22 DE JUNIO DE 2023, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE DEFENSA NACIONAL Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-06-20",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 30299, LEY DE ARMAS DE FUEGO, MUNICIONES, EXPLOSIVOS, PRODUCTOS PIROTÉCNICOS Y MATERIALES RELACIONADOS DE USO CIVIL, PARA EL REGISTRO BALÍSTICO DE ARMAS ANTIGUAS (EN RELATORÍA 20/06/2023)"
+    },
+    {
+      "date": "2022-05-30",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "date": "2022-05-26",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA QUINTA DISPOSICIÓN COMPLEMENTARIA FINAL DE LA LEY 30299 COMO FORMA DE MEJORAR EL CONTROL DE ARMAS DE FUEGO"
+    }
+  ]
+}

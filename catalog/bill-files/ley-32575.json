@@ -1,0 +1,135 @@
+{
+  "bill": "06052/2023-CR",
+  "joined_bills": [
+    "00922/2021-CR",
+    "02336/2021-CR",
+    "03844/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2026-04-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32575 - LEY QUE MODIFICA EL ARTÍCULO 25 DE LA LEY 30947, LEY DE SALUD MENTAL, PARA PRECISAR LA COMPETENCIA DE LOS PROFESIONALES DE LA SALUD PARA EL DIAGNÓSTICO"
+    },
+    {
+      "date": "2026-03-20",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 146 - LEY QUE MODIFICA EL ARTÍCULO 25 DE LA LEY 30947, LEY DE SALUD MENTAL PARA PRECISAR LA COMPETENCIA DE LOS PROFESIONALES DE LA SALUD PARA EL DIAGNÓSTICO (NUEVO TEXTO)"
+    },
+    {
+      "date": "2026-03-12",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk5ODk3/pdf"
+    },
+    {
+      "date": "2026-03-12",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mzk5ODkx/pdf"
+    },
+    {
+      "date": "2026-03-10",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 10 DE MARZO DE 2026, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2026-03-03",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 3 DE MARZO DE 2026, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2026-01-13",
+      "state": "CON DICTAMEN",
+      "detail": "Salud y Población · EN MAYORÍA - NUEVO TEXTO - LEY QUE MODIFICA EL ARTÍCULO 25 DE LA LEY 30947, LEY DE SALUD MENTAL, PARA PRECISAR LA COMPETENCIA DE LOS PROFESIONALES DE LA SALUD PARA EL DIAGNÓSTICO (DERIVADO A RELATORÍA 13/01/2026)"
+    },
+    {
+      "date": "2025-01-17",
+      "state": "EN COMISIÓN",
+      "detail": "Salud y Población"
+    },
+    {
+      "date": "2025-01-17",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTOGRAFA OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+    },
+    {
+      "date": "2024-12-19",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 149 - LEY QUE MODIFICA EL ARTÍCULO 25 DE LA LEY 30947, LEY DE SALUD MENTAL PARA PRECISAR LA COMPETENCIA DE LOS PROFESIONALES DE LA SALUD PARA EL DIAGNÓSTICO"
+    },
+    {
+      "date": "2024-12-11",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 81 votos a favor, 2 en contra y 9 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYzNDU2/pdf",
+      "tally": {
+        "in_favor": 81,
+        "against": 2,
+        "abstain": 9
+      }
+    },
+    {
+      "date": "2024-08-20",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 20 DE AGOSTO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-07-31",
+      "state": "ORDEN DEL DÍA",
+      "detail": "POR CULMINACIÓN DE LEGISLATURA 2023-2024"
+    },
+    {
+      "date": "2024-06-13",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (NO ALCAZÓ EL NÚMERO DE VOTOS)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjYzNDg1/pdf"
+    },
+    {
+      "date": "2024-06-13",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 68 votos a favor, 7 en contra y 24 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTk5NjIy/pdf",
+      "tally": {
+        "in_favor": 68,
+        "against": 7,
+        "abstain": 24
+      }
+    },
+    {
+      "date": "2024-06-13",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE SALUD (12:23 HORAS) - LEY QUE MODIFICA EL ARTÍCULO 25 DE LA LEY 30947, LEY DE SALUD MENTAL PARA PRECISAR LA COMPETENCIA DE LOS PROFESIONALES DE LA · SALUD PARA EL DIAGNÓSTICO"
+    },
+    {
+      "date": "2024-06-13",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA (RECHAZADA)"
+    },
+    {
+      "date": "2024-06-13",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE SALUD - LEY QUE MODIFICA EL ARTÍCULO 25 DE LA LEY 30947, LEY DE SALUD MENTAL, PARA PRECISAR LA COMPETENCIA DE LOS PROFESIONALES DE LA · SALUD PARA EL DIAGNÓSTICO"
+    },
+    {
+      "date": "2024-06-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE JUNIO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-06-03",
+      "state": "CON DICTAMEN",
+      "detail": "Salud y Población · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL ARTÍCULO 25 DE LA LEY 30947, LEY DE SALUD MENTAL, PARA PRECISAR LA COMPETENCIA PARA EL DIAGNÓSTICO (EN RELATORÍA 04/06/2024)"
+    },
+    {
+      "date": "2023-10-04",
+      "state": "EN COMISIÓN",
+      "detail": "Salud y Población"
+    },
+    {
+      "date": "2023-10-03",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY N° 30947, LEY DE LA SALUD MENTAL QUE DEFINE Y DELIMITA LAS COMPETENCIAS DEL PSICÓLOGO Y PSIQUIATRA PARA MEJORAR LA PROMOCIÓN, PREVENCIÓN, DIAGNÓSTICO, TRATAMIENTO Y REHABILITACIÓN DE LA SALUD MENTAL DE LA POBLACIÓN"
+    }
+  ]
+}

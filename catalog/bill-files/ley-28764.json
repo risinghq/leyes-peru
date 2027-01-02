@@ -1,0 +1,31 @@
+{
+  "bill": "13904/2005-CR",
+  "joined_bills": [],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/13904",
+  "steps": [
+    {
+      "date": "2005-12-01",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 13904/2005-CR imprime «Aprobado - 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/9FF221A72CD580910525709E0069DB99"
+    },
+    {
+      "date": "2005-12-01",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 13904/2005-CR imprime «Dispensado 2da Votación - Ac. N° 68-2005-2006/ JUNTA PORTAVOCES».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/9FF221A72CD580910525709E0069DB99"
+    },
+    {
+      "date": "2006-06-15",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 13904/2005-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/9FF221A72CD580910525709E0069DB99"
+    },
+    {
+      "date": "2006-06-23",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28764",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/44a4a3601d1d9a7505257a3900719d04/$FILE/28764.pdf"
+    }
+  ]
+}

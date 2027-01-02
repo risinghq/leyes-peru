@@ -1,0 +1,116 @@
+{
+  "bill": "01149/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-06-23",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31798 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1338, PARA FORTALECER LA SEGURIDAD CIUDADANA"
+    },
+    {
+      "date": "2023-06-22",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31798"
+    },
+    {
+      "date": "2023-06-22",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1338, PARA FORTALECER LA SEGURIDAD CIUDADANA (ALLANAMIENTO)"
+    },
+    {
+      "date": "2023-06-14",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ALLANAMIENTO A LAS OBSERVACIONES FORMULADAS · 102 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTMwNjEx/pdf",
+      "tally": {
+        "in_favor": 102,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-05-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 11 DE MAYO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-05-03",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 2 DE MAYO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-04-04",
+      "state": "CON DICTAMEN",
+      "detail": "Transportes y Comunicaciones · POR UNANIMIDAD - ALLANAMIENTO - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1338, PARA FORTALECER LA SEGURIDAD CIUDADANA"
+    },
+    {
+      "date": "2023-02-14",
+      "state": "EN COMISIÓN",
+      "detail": "Transportes y Comunicaciones"
+    },
+    {
+      "date": "2023-02-14",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "date": "2023-01-26",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 139 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1338 PARA FORTALECER LA SEGURIDAD CIUDADANA"
+    },
+    {
+      "date": "2023-01-12",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN AL TEXTO SUSTITUTORIO APROBADO · 85 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzY2Nzc=/pdf",
+      "tally": {
+        "in_favor": 85,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-11-07",
+      "state": "APROBADO",
+      "detail": "ACLARACIÓN PRESENTADA POR EL PRESIDENTE DE LA COMISIÓN DE TRANSPORTES Y COMUNICACIONES",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjA1Njk=/pdf"
+    },
+    {
+      "date": "2022-10-20",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzY2Nzk=/pdf"
+    },
+    {
+      "date": "2022-10-20",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NzY2ODA=/pdf"
+    },
+    {
+      "date": "2022-10-19",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 19 DE OCTUBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-10-11",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 11 DE OCTUBRE DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2022-06-28",
+      "state": "CON DICTAMEN",
+      "detail": "Transportes y Comunicaciones · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1338, PARA FORTALECER LA SEGURIDAD CIUDADANA (EN RELATORÍA 28/06/22)"
+    },
+    {
+      "date": "2022-01-19",
+      "state": "EN COMISIÓN",
+      "detail": "Transportes y Comunicaciones · LEY QUE MODIFICA EL NUMERAL 8.1 DEL ARTÍCULO 8º DEL DECRETO LEGISLATIVO Nº1338, LEY QUE CREA EL REGISTRO NACIONAL DE EQUIPOS TERMINALES MÓVILES PARA LA SEGURIDAD, ORIENTADO A LA PREVENCIÓN Y COMBATE DEL COMERCIO ILEGAL DE EQUIPOS TERMINALES MÓVILES Y AL FORTALECIMIENTO DE LA SEGURIDAD CIUDADANA"
+    },
+    {
+      "date": "2022-01-17",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL NUMERAL 8.1 DEL ARTÍCULO 8º DEL DECRETO LEGISLATIVO Nº1338, LEY QUE CREA EL REGISTRO NACIONAL DE EQUIPOS TERMINALES MÓVILES PARA LA SEGURIDAD, ORIENTADO A LA PREVENCIÓN Y COMBATE DEL COMERCIO ILEGAL DE EQUIPOS TERMINALES MÓVILES Y AL FORTALECIMIENTO DE LA SEGURIDAD CIUDADANA"
+    }
+  ]
+}

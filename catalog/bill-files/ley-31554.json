@@ -1,0 +1,81 @@
+{
+  "bill": "01263/2021-CR",
+  "joined_bills": [
+    "00629/2021-CR",
+    "01087/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-08-11",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31554 - LEY QUE MODIFICA LA LEY 27470, LEY QUE ESTABLECE NORMAS COMPLEMENTARIAS PARA LA EJECUCIÓN DEL PROGRAMA DEL VASO DE LECHE, A FIN DE MEJORAR LA FOCALIZACIÓN, LA COBERTURA DEL PROGRAMA Y LOS MECANISMOS DE CONTROL"
+    },
+    {
+      "date": "2022-08-10",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31554"
+    },
+    {
+      "date": "2022-08-10",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 27470, LEY QUE ESTABLECE NORMAS COMPLEMENTARIAS PARA LA EJECUCIÓN DEL PROGRAMA DEL VASO DE LECHE, A FIN DE MEJORAR LA FOCALIZACIÓN, LA COBERTURA DEL PROGRAMA Y LOS MECANISMOS DE CONTROL (PROMULGACIÓN)"
+    },
+    {
+      "date": "2022-07-15",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 216 - LEY QUE MODIFICA LA LEY 27470, LEY QUE ESTABLECE NORMAS COMPLEMENTARIAS PARA LA EJECUCIÓN DEL PROGRAMA DEL VASO DE LECHE, A FIN DE MEJORAR LA FOCALIZACIÓN, LA COBERTURA DEL PROGRAMA Y LOS MECANISMOS DE CONTROL"
+    },
+    {
+      "date": "2022-07-06",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 114 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzYwNjk=/pdf",
+      "tally": {
+        "in_favor": 114,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-07-06",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 116 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzYwNjY=/pdf",
+      "tally": {
+        "in_favor": 116,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-07-06",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE INCLUSIÓN SOCIAL"
+    },
+    {
+      "date": "2022-07-06",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNEN A LA COMISIÓN DE INCLUSICIÓN SOCIAL (RECHAZADA)"
+    },
+    {
+      "date": "2022-05-26",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-05-09",
+      "state": "CON DICTAMEN",
+      "detail": "Inclusión Social y Personas con Discapacidad · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27470, LEY QUE ESTABLECE NORMAS COMPLEMENTARIAS PARA LA EJECUCIÓN DEL PROGRAMA DEL VASO DE LECHE, A FIN DE MEJORAR LA FOCALIZACIÓN, LA COBERTURA DEL PROGRAMA Y LOS MECANISMOS DE CONTROL (EN RELATORÍA 09/05/22)"
+    },
+    {
+      "date": "2022-02-09",
+      "state": "EN COMISIÓN",
+      "detail": "Inclusión Social y Personas con Discapacidad"
+    },
+    {
+      "date": "2022-02-07",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL ARTÍCULO 6 DE LA LEY 27470 LEY QUE ESTABLECE NORMAS COMPLEMENTARIAS PARA LA EJECUCIÓN DEL PROGRAMA DEL VASO DE LECHE"
+    }
+  ]
+}

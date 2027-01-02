@@ -1,0 +1,68 @@
+{
+  "bill": "03339/2022-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-06-04",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31761 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 702, POR EL QUE SE APROBARON LAS NORMAS QUE REGULAN LA PROMOCIÓN DE INVERSIÓN PRIVADA EN TELECOMUNICACIONES, PARA OTORGAR A LOS USUARIOS EL DERECHO A RECIBIR UNA COMPENSACIÓN POR INTERRUPCIONES GENERADAS EN LOS SERVICIOS PÚBLICOS DE TELECOMUNICACIONES"
+    },
+    {
+      "date": "2023-06-02",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31761"
+    },
+    {
+      "date": "2023-05-17",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 228 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 702, POR EL QUE SE APROBARON LAS NORMAS QUE REGULAN LA PROMOCIÓN DE INVERSIÓN PRIVADA EN TELECOMUNICACIONES, PARA OTORGAR A LOS USUARIOS EL DERECHO A RECIBIR UNA COMPENSACIÓN POR INTERRUPCIONES GENERADAS EN LOS SERVICIOS PÚBLICOS DE TELECOMUNICACIONES"
+    },
+    {
+      "date": "2023-05-04",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 93 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIxNDQw/pdf",
+      "tally": {
+        "in_favor": 93,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-05-04",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 93 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIxNDQx/pdf",
+      "tally": {
+        "in_favor": 93,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2023-04-27",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DEFENSA DEL CONSUMIDOR - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 702, POR EL QUE SE APROBARON LAS NORMAS QUE REGULAN LA PROMOCIÓN DE INVERSIÓN PRIVADA EN TELECOMUNICACIONES, PARA OTORGAR A LOS USUARIOS EL DERECHO A RECIBIR UNA COMPENSACIÓN POR INTERRUPCIONES GENERADAS EN LOS SERVICIOS PÚBLICOS DE TELECOMUNICACIONES"
+    },
+    {
+      "date": "2023-04-12",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE ABRIL DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-03-30",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 702, POR EL QUE SE APROBARON LAS NORMAS QUE REGULAN LA PROMOCIÓN DE INVERSIÓN PRIVADA EN TELECOMUNICACIONES, PARA OTORGAR A LOS USUARIOS EL DERECHO A RECIBIR UNA COMPENSACIÓN POR INTERRUPCIONES GENERADAS EN LOS SERVICIOS PÚBLICOS DE TELECOMUNICACIONES (EN RELATORÍA 30/03/2023)"
+    },
+    {
+      "date": "2022-10-19",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
+    },
+    {
+      "date": "2022-10-18",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE OTORGA EL DERECHO DE LOS ABONADOS A RECIBIR UNA COMPENSACIÓN POR INTERRUPCIONES REGISTRADAS EN LOS SERVICIOS PÚBLICOS DE TELECOMUNICACIONES"
+    }
+  ]
+}

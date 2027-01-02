@@ -1,0 +1,27 @@
+{
+  "bill": "00824/2000-CR",
+  "joined_bills": [
+    "00888/2000-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2000.nsf/ProyectosExpDigital/00824",
+  "steps": [
+    {
+      "date": "2001-01-10",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 00824/2000-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso/6E7CEF7F20A5573805256CE1006D568F"
+    },
+    {
+      "date": "2001-05-10",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 00824/2000-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso/6E7CEF7F20A5573805256CE1006D568F"
+    },
+    {
+      "date": "2001-05-19",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27450",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/6cba250c2e6a51da05257a99006ede8d/$FILE/27450.pdf"
+    }
+  ]
+}

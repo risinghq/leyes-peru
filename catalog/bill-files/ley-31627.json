@@ -1,0 +1,69 @@
+{
+  "bill": "01553/2021-CR",
+  "joined_bills": [
+    "00772/2021-CR",
+    "00883/2021-CR",
+    "00942/2021-CR",
+    "01329/2021-CR",
+    "01965/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-11-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31627 - LEY QUE MODIFICA LA LEY 30947, LEY DE SALUD MENTAL, A FIN DE FORTALECER LA PREVENCIÓN Y PROMOCIÓN DE LA SALUD MENTAL DE LOS NIÑOS, NIÑAS Y ADOLECENTES Y OTRAS POBLACIONES VULNERABLES"
+    },
+    {
+      "date": "2022-11-17",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31627"
+    },
+    {
+      "date": "2022-10-26",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 64 - LEY QUE MODIFICA LA LEY 30947, LEY DE SALUD MENTAL, A FIN DE FORTALECER LA PREVENCIÓN Y PROMOCIÓN DE LA SALUD MENTAL DE LOS NIÑOS, NIÑAS Y ADOLESCENTES Y OTRAS POBLACIONES VULNERABLES"
+    },
+    {
+      "date": "2022-10-20",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 99 votos a favor, 0 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Njc1MTc=/pdf",
+      "tally": {
+        "in_favor": 99,
+        "against": 0,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2022-10-20",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 100 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Njc1Mjg=/pdf",
+      "tally": {
+        "in_favor": 100,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2022-10-19",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 19 DE OCTUBRE DE 2022, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE EDUCACIÓN RESPECTO DE LOS PROYECTOS DE LEY 883 Y 1553; LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE PRESUPUESTO SOBRE EL PROYECTO DE LEY 1329; Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-09-22",
+      "state": "CON DICTAMEN",
+      "detail": "Salud y Población · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 30947, LEY DE SALUD MENTAL, A FIN DE FORTALECER LA PREVENCIÓN Y PROMOCIÓN DE LA SALUD MENTAL DE LOS NIÑOS, NIÑAS Y ADOLESCENTES Y OTRAS POBLACIONES VULNERABLES"
+    },
+    {
+      "date": "2022-04-01",
+      "state": "EN COMISIÓN",
+      "detail": "Salud y Población · Educación, Juventud y Deporte"
+    },
+    {
+      "date": "2022-03-29",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE DECLARA DE INTERÉS NACIONAL LA PRIORIZACIÓN DE LA ATENCIÓN EN SALUD MENTAL EN CENTROS DE SALUD E INSTITUCIONES EDUCATIVAS DE EDUCACIÓN BÁSICA REGULAR, PARA LOS NIÑOS Y ADOLESCENTES AFECTADOS POR LA PANDEMIA Y MORTANDAD DE SUS FAMILIARES POR EL SARS-COV-2\""
+    }
+  ]
+}

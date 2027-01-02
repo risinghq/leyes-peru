@@ -1,0 +1,21 @@
+{
+  "bill": "10876/2003-PE",
+  "joined_bills": [
+    "10982/2003-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/10876",
+  "steps": [
+    {
+      "date": "2004-07-22",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La ficha de seguimiento del Proyecto 10876/2003-PE imprime «Aprobado Com.Permanente».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/4FD678FC8D51778905256EBD008311E7"
+    },
+    {
+      "date": "2004-08-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28323",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/976b262f91a0a4bb052574a20061ed5c/$FILE/L%2028323.pdf"
+    }
+  ]
+}

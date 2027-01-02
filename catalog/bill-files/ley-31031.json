@@ -1,0 +1,35 @@
+{
+  "bill": "04253/2018-CR",
+  "joined_bills": [
+    "04847/2019-PE",
+    "04854/2020-CR",
+    "04858/2020-CR",
+    "04885/2020-CR",
+    "04956/2020-CR",
+    "04978/2020-CR",
+    "05352/2020-CR",
+    "05441/2020-CR",
+    "05561/2020-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/04253",
+  "steps": [
+    {
+      "date": "2020-07-03",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 04253/2018-CR imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/F97AE111E1A5527A052583EB0078BCB4"
+    },
+    {
+      "date": "2020-07-03",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 04253/2018-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno virtual».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/F97AE111E1A5527A052583EB0078BCB4"
+    },
+    {
+      "date": "2020-07-23",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 31031",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31031-LEY.pdf"
+    }
+  ]
+}

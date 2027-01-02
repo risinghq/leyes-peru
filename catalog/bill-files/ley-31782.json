@@ -1,0 +1,78 @@
+{
+  "bill": "03102/2022-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-06-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31782 - LEY QUE MODIFICA LA LEY 27470, LEY QUE ESTABLECE NORMAS COMPLEMENTARIAS PARA LA EJECUCIÓN DEL PROGRAMA DEL VASO DE LECHE, PARA PRECISAR EL PROCEDIMIENTO DEL BENEFICIO DE DICHO PROGRAMA"
+    },
+    {
+      "date": "2023-06-12",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31782"
+    },
+    {
+      "date": "2023-05-23",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 249 - LEY QUE MODIFICA LA LEY 27470, LEY QUE ESTABLECE NORMAS COMPLEMENTARIAS PARA LA EJECUCIÓN DEL PROGRAMA DEL VASO DE LECHE, PARA PRECISAR EL PROCEDIMIENTO DEL BENEFICIO DE DICHO PROGRAMA"
+    },
+    {
+      "date": "2023-05-11",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 99 votos a favor, 0 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIxNDA5/pdf",
+      "tally": {
+        "in_favor": 99,
+        "against": 0,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2023-05-11",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 94 votos a favor, 0 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIxNDEw/pdf",
+      "tally": {
+        "in_favor": 94,
+        "against": 0,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2023-05-11",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIONES DE DESCENTRALIZACIÓN Y DE INCLUSIÓN SOCIAL (RECHAZADA)"
+    },
+    {
+      "date": "2023-05-11",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DESCENTRALIZACIÓN, REGIONALIZACIÓN, GOBIERNOS LOCALES Y MODERNIZACIÓN DE LA GESTIÓN DEL ESTADO"
+    },
+    {
+      "date": "2023-05-10",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 10 DE MAYO DE 2023, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-05-05",
+      "state": "CON DICTAMEN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27470, LEY QUE ESTABLECE NORMAS COMPLEMENTARIAS PARA LA EJECUCIÓN DEL PROGRAMA DEL VASO DE LECHE, PARA PRECISAR EL PROCEDIMIENTO DEL BENEFICIO DE DICHO PROGRAMA (EN RELATORÍA 05/05/2023)"
+    },
+    {
+      "date": "2023-02-06",
+      "state": "CON DICTAMEN",
+      "detail": "Inclusión Social y Personas con Discapacidad · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE DEROGA LA LEY 31554, LEY QUE MODIFICA LA LEY 27470, LEY QUE ESTABLECE NORMAS COMPLEMENTARIAS PARA LA EJECUCIÓN DEL PROGRAMA DEL VASO DE LECHE, A FIN DE MEJORAR LA FOCALIZACIÓN, LA COBERTURA DEL PROGRAMA Y LOS MECANISMOS DE CONTROL"
+    },
+    {
+      "date": "2022-09-21",
+      "state": "EN COMISIÓN",
+      "detail": "Descentralización, Regionalización, Gobiernos Locales y Modernización de la Gestión del Estado · Inclusión Social y Personas con Discapacidad"
+    },
+    {
+      "date": "2022-09-19",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE DEROGA LA LEY 31554, LEY QUE MODIFICA LA LEY 27470, LEY QUE ESTABLECE NORMAS COMPLEMENTARIAS PARA LA EJECUCIÓN DEL PROGRAMA DEL VASO DE LECHE, A FIN DE MEJORAR LA FOCALIZACIÓN, LA COBERTURA DEL PROGRAMA Y LOS MECANISMOS DE CONTROL"
+    }
+  ]
+}

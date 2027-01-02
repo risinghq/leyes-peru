@@ -1,0 +1,27 @@
+{
+  "bill": "14067/2005-CR",
+  "joined_bills": [
+    "14089/2005-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/14067",
+  "steps": [
+    {
+      "date": "2005-12-14",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 14067/2005-CR imprime «Aprobado - 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/9685B0B2A6F39404052570B900794EDF"
+    },
+    {
+      "date": "2005-12-15",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 14067/2005-CR imprime «Dispensado 2da Votación - Ac. N° 85-2005-2006/JUNTA PORTAVOCES-CR».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/9685B0B2A6F39404052570B900794EDF"
+    },
+    {
+      "date": "2005-12-29",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28658",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/e6eb83e71934d49f0525745d0053827a/$FILE/28658.pdf"
+    }
+  ]
+}

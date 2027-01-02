@@ -1,0 +1,21 @@
+{
+  "bill": "00382/1995-PE",
+  "joined_bills": [
+    "00166/1995-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/00166",
+  "steps": [
+    {
+      "date": "1995-10-05",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 00382/1995-PE imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/404401062803AD4205256CE10069F094"
+    },
+    {
+      "date": "1995-10-13",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26537",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/d298d9d72b77c5e70525774c0061cda4/$FILE/26537.pdf"
+    }
+  ]
+}

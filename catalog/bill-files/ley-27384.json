@@ -1,0 +1,27 @@
+{
+  "bill": "00351/2000-CR",
+  "joined_bills": [
+    "00337/2000-CR",
+    "00437/2000-CR",
+    "00500/2000-CR",
+    "00609/2000-CR",
+    "00751/2000-CR",
+    "00926/2000-CR",
+    "00958/2000-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2000.nsf/ProyectosExpDigital/00351",
+  "steps": [
+    {
+      "date": "2000-12-20",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 00351/2000-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso/A2BCE61A3976A7B905256CE1006D582A"
+    },
+    {
+      "date": "2000-12-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27384",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_2000.nsf/d99575da99ebfbe305256f2e006d1cf0/b16e16ebe689e2c5052576c60056a37c/$FILE/L27384.pdf"
+    }
+  ]
+}

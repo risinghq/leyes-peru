@@ -1,0 +1,27 @@
+{
+  "bill": "03955/2009-CR",
+  "joined_bills": [
+    "04091/2009-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2006.nsf/ProyectosExpDigital/03955",
+  "steps": [
+    {
+      "date": "2010-06-23",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 03955/2009-CR imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/12E0D6DC521663C1052576FF007703E2"
+    },
+    {
+      "date": "2010-06-23",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 03955/2009-CR imprime «Dispensado 2da Votación - Ac. Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/12E0D6DC521663C1052576FF007703E2"
+    },
+    {
+      "date": "2010-06-29",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29546",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos//2006_2011/ADLP/Normas_Legales/29546-LEY.pdf"
+    }
+  ]
+}

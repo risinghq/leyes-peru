@@ -1,0 +1,29 @@
+{
+  "bill": "00584/2011-GL",
+  "joined_bills": [
+    "00710/2011-CR",
+    "00770/2011-CR",
+    "01365/2012-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00584",
+  "steps": [
+    {
+      "date": "2012-12-06",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00584/2011-GL imprime «Aprobado 1ra. votación - (texto sustitutorio presentado por la Comisión de Energía y Minas).-».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/BAE6CA3E740CAFE30525838500639A7A"
+    },
+    {
+      "date": "2012-12-06",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00584/2011-GL imprime «Dispensado 2da Votación - por el Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/BAE6CA3E740CAFE30525838500639A7A"
+    },
+    {
+      "date": "2012-12-22",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29969",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/0/8cc02265bf4154bd05257ae0005801f6/$FILE/L29969.pdf"
+    }
+  ]
+}

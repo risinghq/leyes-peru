@@ -1,0 +1,106 @@
+{
+  "bill": "09796/2024-CR",
+  "joined_bills": [
+    "02707/2021-CR",
+    "03981/2022-CR",
+    "03992/2022-CR",
+    "05179/2022-CR",
+    "07345/2023-CR",
+    "08691/2024-CR",
+    "09371/2024-CR",
+    "09586/2024-CR",
+    "09740/2024-CR",
+    "10209/2024-CR",
+    "10637/2024-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-06-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32392 - NUEVA LEY GENERAL DE TURISMO"
+    },
+    {
+      "date": "2025-06-24",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 360 - NUEVA LEY GENERAL DE TURISMO"
+    },
+    {
+      "date": "2025-06-04",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - SEGUNDA VOTACIÓN · 75 votos a favor, 11 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIxMzA1/pdf",
+      "tally": {
+        "in_favor": 75,
+        "against": 11,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2025-06-04",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ECONOMÍA (RECHAZADA)",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjk3MzE1/pdf"
+    },
+    {
+      "date": "2025-05-22",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 69 votos a favor, 7 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzIxMzI4/pdf",
+      "tally": {
+        "in_favor": 69,
+        "against": 7,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2025-05-22",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE COMERCIO EXTERIOR (21:07 HORAS) - NUEVA LEY GENERAL DE TURISMO"
+    },
+    {
+      "date": "2025-05-22",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ECONOMÍA (RECHAZADA)"
+    },
+    {
+      "date": "2025-05-22",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE COMERCIO EXTERIOR (18:52 HORAS) - NUEVA LEY GENERAL DE TURISMO"
+    },
+    {
+      "date": "2025-05-22",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE COMERCIO EXTERIOR - NUEVA LEY GENERAL DE TURISMO"
+    },
+    {
+      "date": "2025-05-15",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE COMERCIO EXTERIOR - NUEVA LEY GENERAL DE TURISMO"
+    },
+    {
+      "date": "2025-05-08",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "SE INICIÓ EL DEBATE Y PASÓ A UN CUARTO INTERMEDIO"
+    },
+    {
+      "date": "2025-04-16",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 16 DE ABRIL DE 2025, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN RESPECTO DE LOS PROYECTOS DE LEY 3981 Y 10209, LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE ECONOMÍA RESPECTO DEL PROYECTO DE LEY 9371, LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE COMERCIO EXTERIOR, Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2025-04-16",
+      "state": "CON DICTAMEN",
+      "detail": "Comercio Exterior y Turismo · EN MAYORÍA - FÓRMULA SUSTITUTORIA - NUEVA LEY GENERAL DE TURISMO (EN RELATORÍA 16/04/2025)"
+    },
+    {
+      "date": "2024-12-18",
+      "state": "EN COMISIÓN",
+      "detail": "Comercio Exterior y Turismo"
+    },
+    {
+      "date": "2024-12-17",
+      "state": "PRESENTADO",
+      "detail": "NUEVA LEY GENERAL DE TURISMO"
+    }
+  ]
+}

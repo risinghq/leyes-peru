@@ -1,0 +1,22 @@
+{
+  "bill": "04994/1999-CR",
+  "joined_bills": [
+    "05389/1999-CR",
+    "05400/1999-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/04994",
+  "steps": [
+    {
+      "date": "1999-12-02",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 04994/1999-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/5D45D52047602ED305256CE1006A5AB0"
+    },
+    {
+      "date": "1999-12-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27213",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/66b519caa40a4b9d05257e8b0062d2d3/$FILE/27213-LEY.PDF"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "bill": "03240/1997-PE",
+  "joined_bills": [
+    "03161/1997-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03161",
+  "steps": [
+    {
+      "date": "1998-01-08",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 03240/1997-PE imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/1FB5F72E4A96184D05256CE1006A32D9"
+    },
+    {
+      "date": "1998-01-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26911",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/0/54d7fa35208894cb05257fb2006b9c72/$FILE/L-26911.pdf"
+    }
+  ]
+}

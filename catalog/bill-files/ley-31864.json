@@ -1,0 +1,58 @@
+{
+  "bill": "03726/2022-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-08-11",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31864 - LEY QUE MODIFICA LA LEY 23274, POR LA CUAL EL GOBIERNO SEÑALA A LOS FUNCIONARIOS QUE TIENEN DERECHO AL PASAPORTE DIPLOMÁTICO, A FIN DE GARANTIZAR SU CORRECTO USO"
+    },
+    {
+      "date": "2023-08-10",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31864"
+    },
+    {
+      "date": "2023-07-20",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 349 - LEY QUE MODIFICA LA LEY 23274, POR LA CUAL EL GOBIERNO SEÑALA A LOS FUNCIONARIOS QUE TIENEN DERECHO AL PASAPORTE DIPLOMÁTICO, A FIN DE GARANTIZAR SU CORRECTO USO"
+    },
+    {
+      "date": "2023-06-21",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 103 votos a favor, 2 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTE3MzM5/pdf",
+      "tally": {
+        "in_favor": 103,
+        "against": 2,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2023-06-21",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQxOTYz/pdf"
+    },
+    {
+      "date": "2023-06-15",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 15 DE JUNIO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-05-30",
+      "state": "CON DICTAMEN",
+      "detail": "Relaciones Exteriores · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 23274, POR LA CUAL EL GOBIERNO SEÑALA A LOS FUNCIONARIOS QUE TIENEN DERECHO AL PASAPORTE DIPLOMÁTICO, A FIN DE GARANTIZAR SU CORRECTO USO (EN RELATORÍA 30/05/2023)"
+    },
+    {
+      "date": "2022-12-05",
+      "state": "EN COMISIÓN",
+      "detail": "Relaciones Exteriores"
+    },
+    {
+      "date": "2022-12-01",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY 23274, SOBRE EL USO DEL PASAPORTE DIPLOMÁTICO"
+    }
+  ]
+}

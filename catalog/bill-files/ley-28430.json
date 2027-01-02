@@ -1,0 +1,24 @@
+{
+  "bill": "05997/2002-CR",
+  "joined_bills": [
+    "04815/2002-CR",
+    "06091/2002-CR",
+    "06401/2002-CR",
+    "08239/2003-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/05997",
+  "steps": [
+    {
+      "date": "2004-11-30",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 05997/2002-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/E0B67DF86FF9130305256D24007AAC82"
+    },
+    {
+      "date": "2004-12-24",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28430",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/390fa0e02842a2fa05257489005fb7f5/$FILE/L%2028430.pdf"
+    }
+  ]
+}

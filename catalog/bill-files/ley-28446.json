@@ -1,0 +1,27 @@
+{
+  "bill": "12020/2004-CR",
+  "joined_bills": [
+    "12043/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/12020",
+  "steps": [
+    {
+      "date": "2004-12-14",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 12020/2004-CR imprime «Aprobado - 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/EE17BE08497F43D905256F560082E215"
+    },
+    {
+      "date": "2004-12-15",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 12020/2004-CR imprime «Dispensado 2da Votación - Acuerdo N° 93-2004-2005/Junta Portavoces».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/EE17BE08497F43D905256F560082E215"
+    },
+    {
+      "date": "2004-12-30",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28446",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/e49933239ac5964805257489006178de/$FILE/L28446.pdf"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "bill": "00009/2021-CR",
+  "joined_bills": [
+    "00013/2021-CR",
+    "00017/2021-CR",
+    "00147/2021-CR",
+    "00170/2021-CR",
+    "00268/2021-CR",
+    "00278/2021-CR",
+    "00524/2021-CR",
+    "00574/2021-CR",
+    "00694/2021-CR",
+    "00707/2021-CR",
+    "00871/2021-CR",
+    "00939/2021-CR",
+    "01180/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2022-04-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31458 - LEY QUE RECONOCE LAS OLLAS COMUNES Y GARANTIZA SU SOSTENIBILIDAD, FINANCIAMIENTO Y EL TRABAJO PRODUCTIVO DE SUS BENEFICIARIOS, PROMOVIENDO SU EMPRENDIMIENTO"
+    },
+    {
+      "date": "2022-04-26",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31458"
+    },
+    {
+      "date": "2022-04-12",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 126 - LEY QUE RECONOCE LAS OLLAS COMUNES Y GARANTIZA SU SOSTENIBILIDAD, FINANCIAMIENTO Y EL TRABAJO PRODUCTIVO DE SUS BENEFICIARIOS, PROMOVIENDO SU EMPRENDIMIENTO"
+    },
+    {
+      "date": "2022-04-07",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 111 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjAzMzQ=/pdf",
+      "tally": {
+        "in_favor": 111,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-04-07",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 110 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjAzMTk=/pdf",
+      "tally": {
+        "in_favor": 110,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-03-31",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE INCLUSIÓN SOCIAL - LEY QUE RECONOCE A LAS OLLAS COMUNES Y GARANTIZA SU SOSTENIBILIDAD, FINANCIAMIENTO Y EL TRABAJO PRODUCTIVO DE SUS BENEFICIARIOS, PROMOVIENDO SU EMPRENDIMIENTO"
+    },
+    {
+      "date": "2022-03-07",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE MARZO DE 2022, ACORDÓ LA EXONERACIÓN DEL DICTAMEN DE LA COMISIÓN DE RELACIONES EXTERIORES (PRINCIPAL) RESPECTO DEL PROYECTO DE LEY 694; LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE DESCENTRALIZACIÓN RESPECTO DEL PROYECTO DE LEY 707 Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2021-12-30",
+      "state": "CON DICTAMEN",
+      "detail": "Inclusión Social y Personas con Discapacidad · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE RECONOCE A LAS OLLAS COMUNES Y GARANTIZA SU SOSTENIBILIDAD Y FINANCIAMIENTO"
+    },
+    {
+      "date": "2021-11-04",
+      "state": "EN COMISIÓN",
+      "detail": "Inclusión Social y Personas con Discapacidad · RETORNÓ A LA COMISIÓN DE INCLUSIÓN SOCIAL"
+    },
+    {
+      "date": "2021-10-28",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE INCLUSIÓN SOCIAL (APROBADA)"
+    },
+    {
+      "date": "2021-10-28",
+      "state": "EN DEBATE - PLENO",
+      "detail": "LEY DE LAS OLLAS COMUNES"
+    },
+    {
+      "date": "2021-10-25",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 25 DE OCTUBRE DE 2021, ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE INCLUSIÓN SOCIAL Y LA AMPLIACIÓN DE AGENDA."
+    },
+    {
+      "date": "2021-08-20",
+      "state": "EN COMISIÓN",
+      "detail": "Inclusión Social y Personas con Discapacidad"
+    },
+    {
+      "date": "2021-08-11",
+      "state": "PRESENTADO",
+      "detail": "LEY DE LAS OLLAS COMUNES"
+    }
+  ]
+}

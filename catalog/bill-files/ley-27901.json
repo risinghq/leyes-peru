@@ -1,0 +1,24 @@
+{
+  "bill": "03998/2002-CR",
+  "joined_bills": [
+    "04456/2002-CR",
+    "04688/2002-CR",
+    "04717/2002-CR",
+    "04730/2002-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/03998",
+  "steps": [
+    {
+      "date": "2002-12-10",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "La ficha de seguimiento del Proyecto 03998/2002-CR imprime «Aprobado - Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/561D1A80BEA4679005256D24007A9F9F"
+    },
+    {
+      "date": "2002-12-31",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27901",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/8b24e2ebb8a5402f052574ac006396e8/$FILE/L%2027901.pdf"
+    }
+  ]
+}

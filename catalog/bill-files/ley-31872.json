@@ -1,0 +1,169 @@
+{
+  "bill": "01460/2021-CR",
+  "joined_bills": [
+    "00831/2021-CR",
+    "04047/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2023-09-14",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31872 - LEY QUE MODIFICA LA LEY 28890, LEY QUE CREA SIERRA Y SELVA EXPORTADORA, CON LA FINALIDAD DE MODIFICAR SUS COMPETENCIAS, ESTRUCTURA, ÁMBITO DE INTERVENCIÓN Y DENOMINACIÓN A AGROMERCADO"
+    },
+    {
+      "date": "2023-09-13",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 28890, LEY QUE CREA SIERRA Y SELVA EXPORTADORA, CON LA FINALIDAD DE MODIFICAR SUS COMPETENCIAS, ESTRUCTURA, ÁMBITO DE INTERVENCIÓN Y DENOMINACIÓN A AGROMERCADO (INSISTENCIA)"
+    },
+    {
+      "date": "2023-09-12",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31872"
+    },
+    {
+      "date": "2023-08-31",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 93 votos a favor, 0 en contra y 8 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQ0MTk4/pdf",
+      "tally": {
+        "in_favor": 93,
+        "against": 0,
+        "abstain": 8
+      }
+    },
+    {
+      "date": "2023-08-31",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 31 DE AGOSTO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-05-23",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 23 DE MAYO DE 2023, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN AGRARIA Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-05-17",
+      "state": "CON DICTAMEN",
+      "detail": "Agraria · EN MAYORÍA - INSISTENCIA - LEY QUE MODIFICA LA LEY 28890, LEY QUE CREA SIERRA Y SELVA EXPORTADORA, CON LA FINALIDAD DE MODIFICAR SUS COMPETENCIAS, ESTRUCTURA, ÁMBITO DE INTERVENCIÓN Y DENOMINACIÓN A AGROMERCADO (EN RELATORÍA 17/05/2023)"
+    },
+    {
+      "date": "2023-05-05",
+      "state": "EN COMISIÓN",
+      "detail": "Agraria"
+    },
+    {
+      "date": "2023-05-05",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTE DE LA REPUBLICA"
+    },
+    {
+      "date": "2023-04-12",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 188 - LEY QUE MODIFICA LA LEY 28890, LEY QUE CREA SIERRA Y SELVA EXPORTADORA, CON LA FINALIDAD DE MODIFICAR SUS COMPETENCIAS, ESTRUCTURA, ÁMBITO DE INTERVENCIÓN Y DENOMINACIÓN A AGROMERCADO (NUEVO TEXTO)"
+    },
+    {
+      "date": "2023-03-23",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 89 votos a favor, 2 en contra y 12 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQ0Mzgx/pdf",
+      "tally": {
+        "in_favor": 89,
+        "against": 2,
+        "abstain": 12
+      }
+    },
+    {
+      "date": "2023-03-23",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - NUEVO TEXTO SUSTITUTORIO · 99 votos a favor, 2 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQ0Mzg3/pdf",
+      "tally": {
+        "in_favor": 99,
+        "against": 2,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2023-03-23",
+      "state": "EN DEBATE - PLENO",
+      "detail": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 4047 AL TEXTO SUSTITUTORIO DE LA COMISIÓN AGRARIA RECAÍDO EN LOS PROYECTOS DE LEY 831 Y 1460"
+    },
+    {
+      "date": "2023-03-22",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "NUEVO TEXTO SUSTITUTORIO DE LA COMISIÓN AGRARIA - LEY QUE MODIFICA LA LEY 28890, LEY QUE CREA SIERRA Y SELVA EXPORTADORA, CON LA FINALIDAD DE MODIFICAR SUS COMPETENCIAS, ESTRUCTURA, ÁMBITO DE INTERVENCIÓN Y DENOMINACIÓN A \"AGROMERCADO\" (EN RELATORÍA 22/03/2023)"
+    },
+    {
+      "date": "2023-03-07",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE MARZO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA."
+    },
+    {
+      "date": "2022-11-03",
+      "state": "CON DICTAMEN",
+      "detail": "Agraria · POR UNANIMIDAD - NUEVO TEXTO - LEY QUE MODIFICA LA LEY 28890 ,\"LEY QUE CREA SIERRA Y SELVA EXPORTADORA\", CON LA FINALIDAD DE MODIFICAR SUS COMPETENCIAS, ESTRUCTURA, ÁMBITO DE INTERVENCIÓN Y ESTABLECE COMO SU NUEVA DENOMINACIÓN \"AGROMERCADO\" (EN RELATORÍA 03/11/2022)"
+    },
+    {
+      "date": "2022-07-20",
+      "state": "EN COMISIÓN",
+      "detail": "Agraria"
+    },
+    {
+      "date": "2022-07-19",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "date": "2022-06-28",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 194 - LEY QUE MODIFICA LA LEY 28890, LEY QUE CREA SIERRA Y SELVA EXPORTADORA, CON LA FINALIDAD DE MODIFICAR SUS COMPETENCIAS, ESTRUCTURA, ÁMBITO DE INTERVENCIÓN Y ESTABLECE COMO SU NUEVA DENOMINACIÓN “AGROMERCADO”"
+    },
+    {
+      "date": "2022-06-16",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzYwNTk=/pdf"
+    },
+    {
+      "date": "2022-06-16",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 105 votos a favor, 2 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzYwNTY=/pdf",
+      "tally": {
+        "in_favor": 105,
+        "against": 2,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2022-06-16",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO - COMISIÓN AGRARIA"
+    },
+    {
+      "date": "2022-06-15",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA EXONERACIÓN DE DICTAMEN DE LA COMISIÓN DE COMERCIO EXTERIOR RESPECTO DEL PROYECTO 1460, Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-06-15",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN AGRARIA"
+    },
+    {
+      "date": "2022-05-05",
+      "state": "CON DICTAMEN",
+      "detail": "Agraria · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 28890, LEY QUE CREA SIERRA Y SELVA EXPORTADORA, CON LA FINALIDAD DE MODIFICAR SUS COMPETENCIAS, ESTRUCTURA, ÁMBITO DE INTERVENCIÓN Y ESTABLECE COMO SU NUEVA DENOMINACIÓN \"AGROMERCADO\" (EN RELATORÍA 15/06/22)"
+    },
+    {
+      "date": "2022-03-16",
+      "state": "EN COMISIÓN",
+      "detail": "Agraria · Comercio Exterior y Turismo"
+    },
+    {
+      "date": "2022-03-11",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA DENOMINACIÓN DE SIERRA Y SELVA EXPORTADORA POR AGROMERCADO Y AMPLÍA SU ÁMBITO DE INFLUENCIA A NIVEL NACIONAL"
+    }
+  ]
+}

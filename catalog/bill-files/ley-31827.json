@@ -1,0 +1,123 @@
+{
+  "bill": "03633/2022-CR",
+  "joined_bills": [
+    "00633/2021-CR",
+    "03580/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2023-07-12",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31827 - LEY QUE MODIFICA LA LEY 30001, LEY DE REINSERCIÓN ECONÓMICA Y SOCIAL PARA EL MIGRANTE RETORNADO"
+    },
+    {
+      "date": "2023-07-11",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 30001, LEY DE REINSERCIÓN ECONÓMICA Y SOCIAL PARA EL MIGRANTE RETORNADO (ALLANAMIENTO)"
+    },
+    {
+      "date": "2023-07-10",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31827"
+    },
+    {
+      "date": "2023-06-22",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ALLANAMIENTO A LAS OBSERVACIONES FORMULADAS",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM3NDY3/pdf"
+    },
+    {
+      "date": "2023-06-20",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 20 DE JUNIO DE 2023, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE ECONOMÍA Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-06-19",
+      "state": "CON DICTAMEN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · POR UNANIMIDAD - ALLANAMIENTO - LEY QUE MODIFICA LA LEY 30001, LEY DE REINSERCIÓN ECONÓMICA Y SOCIAL PARA EL MIGRANTE RETORNADO (EN RELATORÍA 19/06/2023)"
+    },
+    {
+      "date": "2023-05-18",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera"
+    },
+    {
+      "date": "2023-05-18",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTE DE LA REPÚBLICA"
+    },
+    {
+      "date": "2023-04-25",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 196 - LEY QUE MODIFICA LA LEY 30001, LEY DE REINSERCIÓN ECONÓMICA Y SOCIAL PARA EL MIGRANTE RETORNADO"
+    },
+    {
+      "date": "2023-04-13",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN DEL TEXTO SUSTITUTORIO APROBADO · 84 votos a favor, 1 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA3MTE2/pdf",
+      "tally": {
+        "in_favor": 84,
+        "against": 1,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2023-04-05",
+      "state": "ACLARACIÓN",
+      "detail": "ACLARACIÓN AL TEXTO APROBADO, PRESENTADA POR LA PRESIDENTA DE LA COMISIÓN DE ECONOMÍA, CONGRESISTA BARBARÁN REYES (EN RELATORÍA 05/04/2023)"
+    },
+    {
+      "date": "2023-03-29",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 76 votos a favor, 10 en contra y 10 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA3MDkz/pdf",
+      "tally": {
+        "in_favor": 76,
+        "against": 10,
+        "abstain": 10
+      }
+    },
+    {
+      "date": "2023-03-29",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 78 votos a favor, 11 en contra y 9 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA3MDk2/pdf",
+      "tally": {
+        "in_favor": 78,
+        "against": 11,
+        "abstain": 9
+      }
+    },
+    {
+      "date": "2023-03-29",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ACUMULACIÓN DEL PROYECTO DE LEY 633 AL TEXTO SUSTITUTORIO DE LA COMISIÓN DE ECONOMÍA RECAÍDO EN LOS PROYECTOS DE LEY 3580 Y 3633"
+    },
+    {
+      "date": "2023-03-29",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE ECONOMÍA Y FINANZAS - LEY QUE MODIFICA LA LEY 30001, LEY DE REINSERCIÓN ECONÓMICA Y SOCIAL PARA EL MIGRANTE RETORNADO"
+    },
+    {
+      "date": "2023-02-09",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 9 DE FEBRERO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-02-01",
+      "state": "CON DICTAMEN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 30001, LEY DE REINSERCIÓN ECONÓMICA Y SOCIAL PARA EL MIGRANTE RETORNADO (EN RELATORÍA 01/02/2023)"
+    },
+    {
+      "date": "2022-11-25",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera"
+    },
+    {
+      "date": "2022-11-22",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE PRORROGA LA VIGENCIA DE LOS BENEFICIOS TRIBUTARIOS DE LA LEY 30001, LEY DE REINSERCIÓN ECONÓMICA Y SOCIAL PARA EL MIGRANTE RETORNADO"
+    }
+  ]
+}

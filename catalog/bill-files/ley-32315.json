@@ -1,0 +1,248 @@
+{
+  "bill": "00679/2021-PE",
+  "joined_bills": [
+    "00523/2021-CR",
+    "00817/2021-CR",
+    "01453/2021-CR",
+    "01939/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2025-04-30",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32315 - LEY QUE ESTABLECE MEDIDAS PARA IMPULSAR LA MASIFICACIÓN DEL GAS NATURAL"
+    },
+    {
+      "date": "2025-04-29",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE ESTABLECE MEDIDAS PARA IMPULSAR LA MASIFICACIÓN DEL GAS NATURAL (INSISTENCIA)"
+    },
+    {
+      "date": "2025-04-16",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA APROBADA · 100 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE1NTQ1/pdf",
+      "tally": {
+        "in_favor": 100,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2025-04-15",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "EL PRESIDENTE DE LA COMISIÓN DE ENERGÍA, CONGRESISTA GUTIÉRREZ TICONA, SOLICITÓ EL RETIRO DEL TEXTO SUSTITUTORIO PRESENTADO EL 2 DE MAYO DE 2024 Y QUE SE MANTENGA LA VIGENCIA DEL DICTAMEN DE INSISTENCIA PRESENTADO EL 18 DE ABRIL DE 2024"
+    },
+    {
+      "date": "2025-04-14",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 14 DE ABRIL DE 2025, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-07-31",
+      "state": "ORDEN DEL DÍA",
+      "detail": "POR CULMINACIÓN DE LEGISLATURA 2023-2024"
+    },
+    {
+      "date": "2024-05-02",
+      "state": "EN CUARTO INTERMEDIO",
+      "detail": "SE INICIÓ EL DEBATE E INGRESÓ A UN CUARTO INTERMEDIO"
+    },
+    {
+      "date": "2024-05-02",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE ENERGÍA Y MINAS (17:40 HORAS) - LEY QUE ESTABLECE MEDIDAS PARA IMPULSAR LA MASIFICACIÓN DEL GAS NATURAL"
+    },
+    {
+      "date": "2024-04-30",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 30 DE ABRIL DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA."
+    },
+    {
+      "date": "2024-04-18",
+      "state": "CON DICTAMEN",
+      "detail": "Energía y Minas · EN MAYORÍA - INSISTENCIA - LEY QUE ESTABLECE MEDIDAS PARA IMPULSAR LA MASIFICACIÓN DEL GAS NATURAL (EN RELATORÍA 19/04/2024)"
+    },
+    {
+      "date": "2023-12-04",
+      "state": "EN COMISIÓN",
+      "detail": "Energía y Minas"
+    },
+    {
+      "date": "2023-12-04",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+    },
+    {
+      "date": "2023-11-14",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 84 - LEY QUE ESTABLECE MEDIDAS PARA IMPULSAR LA MASIFICACIÓN DEL GAS NATURAL (TEXTO NUEVO)"
+    },
+    {
+      "date": "2023-11-09",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN DEL TEXTO SUSTITUTORIO APROBADO · 103 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU2OTQ2/pdf",
+      "tally": {
+        "in_favor": 103,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2023-10-31",
+      "state": "ACLARACIÓN",
+      "detail": "ACLARACIÓN PRESENTADA POR EL PRESIDENTE DE LA COMISIÓN DE ENERGÍA Y MINAS"
+    },
+    {
+      "date": "2023-09-04",
+      "state": "ACLARACIÓN",
+      "detail": "ACLARACIÓN PRESENTADA POR EL PRESIDENTE DE LA COMISIÓN DE ENERGÍA Y MINAS, LA CUAL QUEDÓ PENDIENTE DE VOTACIÓN EN EL ANTERIOR PERIODO ANUAL DE SESIONES"
+    },
+    {
+      "date": "2023-07-20",
+      "state": "ACLARACIÓN",
+      "detail": "ACLARACIÓN AL TEXTO SUSTITUTORIO, CON LAS MODIFICACIONES, APROBADO EN LA SESIÓN DEL PLENO DEL 23 DE JUNIO DE 2023, PRESENTADA POR EL PRESIDENTE DE LA COMISIÓN DE ENERGÍA Y MINAS, CONGRESISTA FLORES ANCACHI"
+    },
+    {
+      "date": "2023-06-23",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTE3ODM1/pdf"
+    },
+    {
+      "date": "2023-06-23",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 89 votos a favor, 1 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTE3ODMw/pdf",
+      "tally": {
+        "in_favor": 89,
+        "against": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-06-23",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE ENERGÍA Y MINAS - LEY QUE ESTABLECE MEDIDAS PARA IMPULSAR LA MASIFICACIÓN DEL GAS NATURAL"
+    },
+    {
+      "date": "2023-05-04",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 4 DE MAYO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-03-28",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 24 DE MARZO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-01-25",
+      "state": "CON DICTAMEN",
+      "detail": "Energía y Minas · EN MAYORÍA - NUEVO TEXTO - NUEVO TEXTO - LEY QUE ESTABLECE MEDIDAS PARA IMPULSAR LA MASIFICACIÓN DEL GAS NATURAL (EN RELATORÍA 25/01/2023)"
+    },
+    {
+      "date": "2022-08-15",
+      "state": "EN COMISIÓN",
+      "detail": "Energía y Minas"
+    },
+    {
+      "date": "2022-08-15",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA DE LEY OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "date": "2022-07-21",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 238 - LEY QUE ESTABLECE MEDIDAS PARA IMPULSAR LA MASIFICACIÓN DEL GAS NATURAL"
+    },
+    {
+      "date": "2022-07-15",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ACLARACIÓN DEL TEXTO SUSTITUTORIO APROBADO · 113 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDIwMzE=/pdf",
+      "tally": {
+        "in_favor": 113,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-07-14",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 111 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MzE1NTgx/pdf",
+      "tally": {
+        "in_favor": 111,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-07-14",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDIwNDY=/pdf"
+    },
+    {
+      "date": "2022-07-13",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "DURANTE LA SESIÓN DEL PLENO SE ACUMULARON LOS PROYECTOS 523, 817, 1453 Y 1939 AL DICTAMEN DE LA COMISIÓN DE ENERGÍA Y MINAS RECAÍDO EN EL PROYECTO 679"
+    },
+    {
+      "date": "2022-07-13",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE ENERGÍA Y MINAS"
+    },
+    {
+      "date": "2022-07-13",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN SOBRE LA CUESTIÓN PREVIA QUE PROPONE EL RETORNO A LA COMISIÓN DE ENERGÍA Y MINAS (APROBADA)"
+    },
+    {
+      "date": "2022-07-13",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN PRESENTADA POR EL CONGRESISTA ALVA ROJAS"
+    },
+    {
+      "date": "2022-07-13",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN PRESENTADA POR LA CONGRESISTA UGARTE MAMANI"
+    },
+    {
+      "date": "2022-07-13",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN PRESENTADA POR LA CONGRESISTA LUQUE IBARRA"
+    },
+    {
+      "date": "2022-07-13",
+      "state": "RETORNA A COMISIÓN",
+      "detail": "Energía y Minas · ASISTENCIA Y VOTACIÓN - CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ENERGÍA Y MINAS (APROBADA)"
+    },
+    {
+      "date": "2022-06-30",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "DICTAMEN EN MINORÍA DE LA COMISIÓN DE ENERGÍA Y MINAS (EN RELATORÍA 30/06/22)"
+    },
+    {
+      "date": "2022-04-07",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 7 DE ABRIL DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-03-15",
+      "state": "CON DICTAMEN",
+      "detail": "Energía y Minas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE ESTABLECE MEDIDAS PARA IMPULSAR LA MASIFICACIÓN DEL GAS NATURAL (EN RELATORÍA 15/03/22)"
+    },
+    {
+      "date": "2021-11-11",
+      "state": "EN COMISIÓN",
+      "detail": "Energía y Minas"
+    },
+    {
+      "date": "2021-11-10",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE ESTABLECE MEDIDAS PARA IMPULSAR LA MASIFICACIÓN DEL GAS NATURAL"
+    }
+  ]
+}

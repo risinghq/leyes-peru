@@ -1,0 +1,63 @@
+{
+  "bill": "00893/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-06-01",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31487 - LEY QUE MODIFICA LA LEY 27336, LEY DE DESARROLLO DE LAS FUNCIONES Y FACULTADES DEL ORGANISMO SUPERVISOR DE INVERSIÓN PRIVADA EN TELECOMUNICACIONES - OSIPTEL, PARA REGULAR LAS TARIFAS TOPE EN LA RECONEXIÓN DEL SERVICIO Y EN AQUELLAS QUE SE DERIVEN DE LAS NORMAS DE CONDICIONES DE USO"
+    },
+    {
+      "date": "2022-06-01",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31487"
+    },
+    {
+      "date": "2022-05-11",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 150 - LEY QUE MODIFICA LA LEY 27336, LEY DE DESARROLLO DE LAS FUNCIONES Y FACULTADES DEL ORGANISMO SUPERVISOR DE INVERSIÓN PRIVADA EN TELECOMUNICACIONES - OSIPTEL, PARA REGULAR LAS TARIFAS TOPE EN LA RECONEXIÓN DEL SERVICIO Y EN AQUELLAS QUE SE DERIVEN DE LAS NORMAS DE CONDICIONES DE USO"
+    },
+    {
+      "date": "2022-05-05",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN (EN EJERCICIO DE LA PRESIDENCIA, EL SEGUNDO VICEPRESIDENTE CONGRESISTA WONG PUJADA DEJÓ CONSTANCIA DE SU VOTO A FAVOR) · 77 votos a favor, 32 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU2NTM=/pdf",
+      "tally": {
+        "in_favor": 77,
+        "against": 32,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2022-05-05",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 77 votos a favor, 31 en contra y 7 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjU1NDM=/pdf",
+      "tally": {
+        "in_favor": 77,
+        "against": 31,
+        "abstain": 7
+      }
+    },
+    {
+      "date": "2022-04-26",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 26 DE ABRIL DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-03-04",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27336, LEY DE DESARROLLO DE LAS FUNCIONES Y FACULTADES DEL ORGANISMO SUPERVISOR DE INVERSIÓN PRIVADA EN TELECOMUNICACIONES - OSIPTEL, PARA REGULAR LAS TARIFAS TOPE EN LA RECONEXIÓN DEL SERVICIO Y EN AQUELLAS QUE SE DERIVEN DE LAS NORMAS DE CONDICIONES DE USO (EN RELATORÍA 04/03/22)"
+    },
+    {
+      "date": "2021-12-10",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa del Consumidor y Organismos Reguladores de los Servicios Públicos"
+    },
+    {
+      "date": "2021-12-06",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE REGULA Y FIJA LOS CARGOS POR RECONEXIÓN DE LOS SERVICIOS DE TELEFONÍA FIJA, CABLE, CELULAR E INTERNET"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "bill": "01395/2021-CR",
+  "joined_bills": [
+    "03432/2022-CR",
+    "03705/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2023-05-24",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31750 - LEY QUE MODIFICA LOS ARTÍCULOS 2 Y 4 DE LA LEY 30024, LEY QUE CREA EL REGISTRO NACIONAL DE HISTORIAS CLÍNICAS ELECTRÓNICAS"
+    },
+    {
+      "date": "2023-05-23",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LOS ARTÍCULOS 2 Y 4 DE LA LEY 30024, LEY QUE CREA EL REGISTRO NACIONAL DE HISTORIAS CLÍNICAS ELECTRÓNICAS (ALLANAMIENTO)"
+    },
+    {
+      "date": "2023-05-22",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31750"
+    },
+    {
+      "date": "2023-05-11",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ALLANAMIENTO A LAS OBSERVACIONES FORMULADAS · 99 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM3NTQ0/pdf",
+      "tally": {
+        "in_favor": 99,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2023-05-10",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 10 DE MAYO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-03-28",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 24 DE MARZO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-03-06",
+      "state": "CON DICTAMEN",
+      "detail": "Salud y Población · POR UNANIMIDAD - ALLANAMIENTO - LEY QUE MODIFICA LOS ARTÍCULOS 2 Y 4 DE LA LEY 30024, LEY QUE CREA EL REGISTRO NACIONAL DE HISTORIAS CLÍNICAS ELECTRÓNICAS (EN RELATORÍA 06/03/2023)"
+    },
+    {
+      "date": "2023-02-02",
+      "state": "EN COMISIÓN",
+      "detail": "Salud y Población"
+    },
+    {
+      "date": "2023-02-02",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA OBSERVADA POR LA PRESIDENTE DE LA REPÚBLICA"
+    },
+    {
+      "date": "2023-01-12",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 124 - LEY QUE MODIFICA LOS ARTÍCULOS 2, 4 Y 5 DE LA LEY 30024, LEY QUE CREA EL REGISTRO NACIONAL DE HISTORIAS CLÍNICAS ELECTRÓNICAS"
+    },
+    {
+      "date": "2022-12-28",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjgxNjQ=/pdf"
+    },
+    {
+      "date": "2022-12-28",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NjgxNjM=/pdf"
+    },
+    {
+      "date": "2022-12-28",
+      "state": "EN DEBATE - PLENO",
+      "detail": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 3705 AL DICTAMEN DE LA COMISIÓN DE SALUD RECAÍDO EN EL PROYECTO DE LEY 1395"
+    },
+    {
+      "date": "2022-12-28",
+      "state": "EN DEBATE - PLENO",
+      "detail": "DURANTE LA SESIÓN DEL PLENO SE ACUMULÓ EL PROYECTO DE LEY 3432 AL DICTAMEN DE LA COMISIÓN DE SALUD RECAÍDO EN EL PROYECTO DE LEY 1395"
+    },
+    {
+      "date": "2022-11-23",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 23 DE NOVIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-11-15",
+      "state": "CON DICTAMEN",
+      "detail": "Salud y Población · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LOS ARTÍCULOS 2, 4 Y 5 DE LA LEY 30024, LEY QUE CREA EL REGISTRO NACIONAL DE HISTORIAS CLÍNICAS ELECTRÓNICAS (EN RELATORÍA 15/11/2022)"
+    },
+    {
+      "date": "2022-03-03",
+      "state": "EN COMISIÓN",
+      "detail": "Salud y Población"
+    },
+    {
+      "date": "2022-03-02",
+      "state": "PRESENTADO",
+      "detail": "LEY DE MODIFICACIÓN DE LOS ARTÍCULOS 2, 3, 4, 5 Y 6 DE LA LEY 30024, LEY QUE CREA EL REGISTRO NACIONAL DE HISTORIAS CLÍNICAS ELECTRÓNICAS"
+    }
+  ]
+}

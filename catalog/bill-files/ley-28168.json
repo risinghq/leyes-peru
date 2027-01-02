@@ -1,0 +1,28 @@
+{
+  "bill": "03555/2002-CR",
+  "joined_bills": [
+    "03562/2002-CR",
+    "04455/2002-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/03555",
+  "steps": [
+    {
+      "date": "2003-07-10",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La ficha de seguimiento del Proyecto 03555/2002-CR imprime «Aprobado Com.Permanente - Com.Permanente».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/A8C3D8CD6009992905256D24007A9C69"
+    },
+    {
+      "date": "2004-01-29",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "La ficha de seguimiento del Proyecto 03555/2002-CR imprime «Aprobado - Pleno;ampl.legislatura;se aprobó insistencia».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/A8C3D8CD6009992905256D24007A9C69"
+    },
+    {
+      "date": "2004-02-03",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28168",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/e0badcd0bb08640e052574a20053e9a6/$FILE/L%2028168.pdf"
+    }
+  ]
+}

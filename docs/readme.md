@@ -18,8 +18,9 @@
    and lists of names.
 10. [Codes that start by judicial district](judicial-districts.md): criminal
     procedure and the criminal responsibility of adolescents.
-11. [Gaps in the sources](gaps.md): what waits for a publication and what was
-    not found.
+11. [Gaps in the sources](gaps.md): what waits for a publication.
+12. [Missing documents](missing-documents.md): printings and records to look for
+    by hand.
 
 ## Notes on the laws
 

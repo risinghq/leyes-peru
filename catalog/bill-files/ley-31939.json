@@ -1,0 +1,110 @@
+{
+  "bill": "01276/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2023-11-21",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31939 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1428, DECRETO LEGISLATIVO QUE DESARROLLA LAS MEDIDAS PARA LA ATENCIÓN DE CASOS DE DESAPARICIÓN DE PERSONAS EN SITUACIÓN DE VULNERABILIDAD, A FIN DE INCORPORAR LA ALERTA AMBER"
+    },
+    {
+      "date": "2023-11-21",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31939"
+    },
+    {
+      "date": "2023-10-30",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 72 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1428, DECRETO LEGISLATIVO QUE DESARROLLA LAS MEDIDAS PARA LA ATENCIÓN DE CASOS DE DESAPARICIÓN DE PERSONAS EN SITUACIÓN DE VULNERABILIDAD, A FIN DE INCORPORAR LA ALERTA AMBER"
+    },
+    {
+      "date": "2023-10-19",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL NUEVO TEXTO SUSTITUTORIO",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3NTY1/pdf"
+    },
+    {
+      "date": "2023-10-19",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - NUEVO TEXTO SUSTITUTORIO",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3NjI4/pdf"
+    },
+    {
+      "date": "2023-10-19",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE MUJER - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1428, DECRETO LEGISLATIVO QUE DESARROLLA LAS MEDIDAS PARA LA ATENCIÓN DE CASOS DE DESAPARICIÓN DE PERSONAS EN SITUACIÓN DE VULNERABILIDAD, A FIN DE INCORPORAR LA ALERTA AMBER"
+    },
+    {
+      "date": "2023-10-19",
+      "state": "EN DEBATE - PLENO",
+      "detail": "ASISTENCIA Y VOTACIÓN - RECONSIDERACIÓN DE LA VOTACIÓN POR LA QUE SE APROBÓ EL TEXTO SUSTITUTORIO (APROBADA)"
+    },
+    {
+      "date": "2023-10-17",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 17 DE OCTUBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-03-02",
+      "state": "EN RECONSIDERACIÓN",
+      "detail": "RECONSIDERACIÓN A LA VOTACIÓN, PRESENTADA POR LA PRESIDENTA DE LA COMISIÓN DE MUJER Y FAMILIA, CONGRESISTA VÁSQUEZ VELA"
+    },
+    {
+      "date": "2023-02-09",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 106 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3NjE2/pdf",
+      "tally": {
+        "in_favor": 106,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-02-09",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTU3NjUw/pdf"
+    },
+    {
+      "date": "2023-02-09",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE MUJER Y FAMILIA"
+    },
+    {
+      "date": "2022-11-03",
+      "state": "EN DEBATE - PLENO",
+      "detail": "SE INICIÓ EL DEBATE Y PASÓ A UN CUARTO INTERMEDIO"
+    },
+    {
+      "date": "2022-11-02",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 2 DE NOVIEMBRE DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-10-11",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 11 DE OCTUBRE DE 2022, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2022-07-05",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · POR UNANIMIDAD - INHIBICIÓN - INHIBICIÓN (EN RELATORÍA 05/07/22)"
+    },
+    {
+      "date": "2022-06-08",
+      "state": "CON DICTAMEN",
+      "detail": "Mujer y Familia · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1428, DECRETO LEGISLATIVO QUE DESARROLLA LAS MEDIDAS PARA LA ATENCIÓN DE CASOS DE DESAPARICIÓN DE PERSONAS EN SITUACIÓN DE VULNERABILIDAD, A FIN DE INCORPORAR LA ALERTA AMBER"
+    },
+    {
+      "date": "2022-02-21",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · Mujer y Familia"
+    },
+    {
+      "date": "2022-02-09",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE INCORPORA LA ALERTA AMBER COMO MEDIDA PARA ATENDER CASOS DE DESAPARICIÓN DE PERSONAS EN SITUACIÓN DE VULNERABILIDAD"
+    }
+  ]
+}

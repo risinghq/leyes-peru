@@ -1,0 +1,23 @@
+{
+  "bill": "01195/2001-CR",
+  "joined_bills": [
+    "04523/2002-CR",
+    "05274/2002-CR",
+    "07042/2002-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/01195",
+  "steps": [
+    {
+      "date": "2005-05-25",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 01195/2001-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/20C5528DD8C9133305256D24007A8B68"
+    },
+    {
+      "date": "2005-06-10",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28541",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/029fa2fedf5a048f0525748a005de772/$FILE/28541.pdf"
+    }
+  ]
+}

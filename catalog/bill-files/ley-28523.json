@@ -1,0 +1,27 @@
+{
+  "bill": "11993/2004-CR",
+  "joined_bills": [
+    "12211/2004-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/11993",
+  "steps": [
+    {
+      "date": "2005-03-31",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 11993/2004-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/41D3A1E0BCEF809605256F540061599B"
+    },
+    {
+      "date": "2005-04-28",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 11993/2004-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/41D3A1E0BCEF809605256F540061599B"
+    },
+    {
+      "date": "2005-05-25",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28523",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/d9261f63e5ab9e2f0525747d00502f8a/$FILE/28523.pdf"
+    }
+  ]
+}

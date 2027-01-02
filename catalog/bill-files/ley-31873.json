@@ -1,0 +1,130 @@
+{
+  "bill": "04038/2022-CR",
+  "joined_bills": [
+    "01530/2021-CR",
+    "03201/2022-CR",
+    "03259/2022-CR",
+    "03336/2022-CR",
+    "03519/2022-CR",
+    "03544/2022-CR",
+    "03590/2022-CR",
+    "03699/2022-CR",
+    "03818/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2023-09-14",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31873 - LEY QUE REGULA LOS PROCESOS DE ASCENSOS DEL PERSONAL DE LA POLICÍA NACIONAL DEL PERÚ"
+    },
+    {
+      "date": "2023-09-13",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31873"
+    },
+    {
+      "date": "2023-09-13",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE REGULA LOS PROCESOS DE ASCENSOS DEL PERSONAL DE LA POLICÍA NACIONAL DEL PERÚ"
+    },
+    {
+      "date": "2023-08-31",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - ALLANAMIENTO A LAS OBSERVACIONES FORMULADAS · 105 votos a favor, 1 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTM3ODE4/pdf",
+      "tally": {
+        "in_favor": 105,
+        "against": 1,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2023-08-29",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 29 DE AGOSTO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-07-06",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · POR UNANIMIDAD - ALLANAMIENTO - LEY QUE REGULA LOS PROCESOS DE ASCENSOS DEL PERSONAL DE LA POLICÍA NACIONAL DEL PERÚ (EN RELATORÍA 06/07/2023)"
+    },
+    {
+      "date": "2023-06-26",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · LEY QUE REGULA LOS PROCESOS DE ASCENSOS DEL PERSONAL DE LA POLICÍA NACIONAL DEL PERÚ"
+    },
+    {
+      "date": "2023-06-26",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "LEY QUE REGULA LOS PROCESOS DE ASCENSOS DEL PERSONAL DE LA POLICÍA NACIONAL DEL PERÚ"
+    },
+    {
+      "date": "2023-06-02",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 265 - LEY QUE REGULA LOS PROCESOS DE ASCENSOS DEL PERSONAL DE LA POLICÍA NACIONAL DEL PERÚ"
+    },
+    {
+      "date": "2023-05-29",
+      "state": "APROBADO",
+      "detail": "OFICIO DEL PRESIDENTE DE LA COMISIÓN DE DEFENSA NACIONAL MEDIANTE EL CUAL DEJA SIN EFECTO LA ACLARACIÓN SOLICITADA",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTA1NjIx/pdf"
+    },
+    {
+      "date": "2023-05-23",
+      "state": "ACLARACIÓN",
+      "detail": "ACLARACIÓN AL TEXTO APROBADO PRESENTADO POR EL PRESIDENTE DE LA COMISIÓN DE DEFENSA NACIONAL"
+    },
+    {
+      "date": "2023-05-11",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 88 votos a favor, 4 en contra y 6 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTE2MjY3/pdf",
+      "tally": {
+        "in_favor": 88,
+        "against": 4,
+        "abstain": 6
+      }
+    },
+    {
+      "date": "2023-05-11",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTE2Mjc3/pdf"
+    },
+    {
+      "date": "2023-05-11",
+      "state": "EN DEBATE - PLENO",
+      "detail": "NUEVO TEXTO SUSTITUTORIO DE LA COMISIÓN DE DEFENSA NACIONAL (9:44 H) - LEY QUE REGULA LOS PROCESOS DE ASCENSOS DEL PERSONAL DE LA POLICÍA NACIONAL DEL PERÚ"
+    },
+    {
+      "date": "2023-05-10",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE DEFENSA NACIONAL - LEY QUE REGULA LOS PROCESOS DE ASCENSOS DEL PERSONAL DE LA POLICÍA NACIONAL DEL PERÚ"
+    },
+    {
+      "date": "2023-05-10",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 10 DE MAYO DE 2023, ACORDÓ LA EXONERACIÓN DE PLAZO DE PUBLICACIÓN EN EL PORTAL DEL CONGRESO DEL DICTAMEN DE LA COMISIÓN DE DEFENSA NACIONAL Y LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-05-05",
+      "state": "CON DICTAMEN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE REGULA LOS PROCESOS DE ASCENSOS DEL PERSONAL DE LA POLICÍA NACIONAL DEL PERÚ (EN RELATORÍA 08/05/2023)"
+    },
+    {
+      "date": "2023-01-25",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    },
+    {
+      "date": "2023-01-24",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE REGULA EL PROCESO DE ASCENSO DE LOS OFICIALES DE LA POLICÍA NACIONAL DEL PERÚ"
+    },
+    {
+      "date": "2022-11-23",
+      "state": "EN COMISIÓN",
+      "detail": "Defensa Nacional, Orden Interno, Desarrollo Alternativo y Lucha Contra las Drogas"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "bill": "03927/2002-CR",
+  "joined_bills": [
+    "04415/2002-CR",
+    "04780/2002-CR",
+    "04945/2002-CR",
+    "05108/2002-CR",
+    "06964/2002-CR",
+    "08670/2003-CR",
+    "08750/2003-CR",
+    "08761/2003-CR",
+    "08931/2003-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/03927",
+  "steps": [
+    {
+      "date": "2004-01-28",
+      "state": "APROBADO EN EL PLENO",
+      "detail": "La ficha de seguimiento del Proyecto 03927/2002-CR imprime «Aprobado - Pleno;ampl.legislatura».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/0A910162E7942FC605256D24007A9F27"
+    },
+    {
+      "date": "2004-05-26",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 03927/2002-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/0A910162E7942FC605256D24007A9F27"
+    },
+    {
+      "date": "2004-06-01",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28243",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/28f722bb67237b66052574a2005a5052/$FILE/L%2028243.pdf"
+    }
+  ]
+}

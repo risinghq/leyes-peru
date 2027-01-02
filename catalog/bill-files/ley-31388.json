@@ -1,0 +1,51 @@
+{
+  "bill": "00733/2021-CR",
+  "joined_bills": [
+    "00688/2021-CR",
+    "00705/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2021-12-31",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31388 - LEY QUE PRORROGA LA VIGENCIA DEL PROCESO DE FORMALIZACIÓN MINERA INTEGRAL"
+    },
+    {
+      "date": "2021-12-30",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31388"
+    },
+    {
+      "date": "2021-12-17",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 39 - LEY QUE PRORROGA LA VIGENCIA DEL PROCESO DE FORMALIZACIÓN MINERA INTEGRAL"
+    },
+    {
+      "date": "2021-12-16",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDc1NTU=/pdf"
+    },
+    {
+      "date": "2021-12-16",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/OTYyMg==/pdf"
+    },
+    {
+      "date": "2021-12-09",
+      "state": "CON DICTAMEN",
+      "detail": "Energía y Minas · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE PRORROGA LA VIGENCIA DEL PROCESO DE FORMALIZACIÓN MINERA INTEGRAL (EN RELATORÍA 09/12/21)"
+    },
+    {
+      "date": "2021-11-18",
+      "state": "EN COMISIÓN",
+      "detail": "Energía y Minas"
+    },
+    {
+      "date": "2021-11-16",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE AMPLÍA DE FORMA EXCEPCIONAL PLAZO DE FORMALIZACIÓN MINERA INTEGRAL DE LAS ACTIVIDADES DE LA PEQUEÑA MINERÍA Y MINERÍA ARTESANAL"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "bill": "12361/2004-CR",
+  "joined_bills": [
+    "12448/2004-CR",
+    "12597/2004-CR",
+    "12609/2004-CR",
+    "12730/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/12361",
+  "steps": [
+    {
+      "date": "2005-06-09",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 12361/2004-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/261B3DF57ED79B6405256FA500758FB8"
+    },
+    {
+      "date": "2005-07-06",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28572",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/ede488073deda580052574720075a2e3/$FILE/28572.pdf"
+    }
+  ]
+}

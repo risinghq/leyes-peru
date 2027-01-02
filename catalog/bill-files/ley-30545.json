@@ -1,0 +1,40 @@
+{
+  "bill": "00903/2016-CR",
+  "joined_bills": [
+    "00858/2016-CR",
+    "00909/2016-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00858",
+  "steps": [
+    {
+      "date": "2017-01-31",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00903/2016-CR imprime «Aprobado 1ra. votación - en la Comisión Permanente».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/76F8EE7473840757052580B50075A6A9"
+    },
+    {
+      "date": "2017-01-31",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 00903/2016-CR imprime «Aprobado - la Aclaración formulada por el Presidente de la Comisión de Constitución, Congresista Torres Morales».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/76F8EE7473840757052580B50075A6A9"
+    },
+    {
+      "date": "2017-01-31",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00903/2016-CR imprime «Dispensado 2da Votación - Ac. JUNTA DE PORTAVOCES».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/76F8EE7473840757052580B50075A6A9"
+    },
+    {
+      "date": "2017-03-09",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "La ficha de seguimiento del Proyecto 00903/2016-CR imprime «Aprobado - la Insistencia, por Acuerdo del Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/76F8EE7473840757052580B50075A6A9"
+    },
+    {
+      "date": "2017-03-11",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30545",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30545-LEY.pdf"
+    }
+  ]
+}

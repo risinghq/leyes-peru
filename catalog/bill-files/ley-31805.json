@@ -1,0 +1,70 @@
+{
+  "bill": "02789/2022-CR",
+  "joined_bills": [
+    "01877/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2023-06-28",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31805 - LEY QUE MODIFICA LA LEY 30355, LEY DE PROMOCIÓN Y DESARROLLO DE LA AGRICULTURA FAMILIAR, Y LA LEY 31071, LEY DE COMPRAS ESTATALES DE ALIMENTOS DE ORIGEN EN LA AGRICULTURA FAMILIAR"
+    },
+    {
+      "date": "2023-06-28",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31805"
+    },
+    {
+      "date": "2023-06-07",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 277 - LEY QUE MODIFICA LA LEY 30355, LEY DE PROMOCIÓN Y DESARROLLO DE LA AGRICULTURA FAMILIAR, Y LA LEY 31071, LEY DE COMPRAS ESTATALES DE ALIMENTOS DE ORIGEN EN LA AGRICULTURA FAMILIAR"
+    },
+    {
+      "date": "2023-05-24",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 100 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIxOTMw/pdf",
+      "tally": {
+        "in_favor": 100,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-05-24",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 102 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTIxOTMy/pdf",
+      "tally": {
+        "in_favor": 102,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2023-05-24",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 23 DE MAYO DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-03-28",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 24 DE MARZO DE 2023, TOMÓ CONOCIMIENTO DEL DICTAMEN Y LO INCLUYÓ EN EL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-02-10",
+      "state": "CON DICTAMEN",
+      "detail": "Agraria · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 30355, LEY DE PROMOCIÓN Y DESARROLLO DE LA AGRICULTURA FAMILIAR, Y LA LEY 31071, LEY DE COMPRAS ESTATALES DE ALIMENTOS DE ORIGEN EN LA AGRICULTURA FAMILIAR (EN RELATORÍA 10/02/2023)"
+    },
+    {
+      "date": "2022-08-23",
+      "state": "EN COMISIÓN",
+      "detail": "Agraria"
+    },
+    {
+      "date": "2022-08-11",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY 30355, LEY DE PROMOCIÓN Y DESARROLLO DE LA AGRICULTURA FAMILIAR, PARA MEJORAR LAS ACTIVIDADES DE PROMOCIÓN Y DESARROLLO DE LA AGRICULTURA FAMILIAR"
+    }
+  ]
+}

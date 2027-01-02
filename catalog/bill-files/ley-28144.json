@@ -1,0 +1,29 @@
+{
+  "bill": "09028/2003-CR",
+  "joined_bills": [
+    "08021/2003-CR",
+    "08333/2003-CR",
+    "08887/2003-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/09028",
+  "steps": [
+    {
+      "date": "2003-12-12",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 09028/2003-CR imprime «Aprobado - Pleno;1ra votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/488B1D97B558C77605256DE20064C3EC"
+    },
+    {
+      "date": "2003-12-12",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 09028/2003-CR imprime «Dispensado 2da Votación - Ac.J.Portavoces».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/488B1D97B558C77605256DE20064C3EC"
+    },
+    {
+      "date": "2003-12-30",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28144",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/97843f4b6b6ad71f052574ad005b484b/$FILE/L28144.pdf"
+    }
+  ]
+}

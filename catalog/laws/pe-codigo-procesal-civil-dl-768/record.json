@@ -3,6 +3,32 @@
   "state": "verified",
   "inventory_row": "120007",
   "start": "1993-07-28",
+  "own_starts": [
+    {
+      "start": "1992-03-05",
+      "units": [
+        "finales-decimo-tercera",
+        "finales-decimo-quinta",
+        "transitorias-primera"
+      ],
+      "clause": "El Código Procesal Civil entrará en vigencia el 01 de enero de 1993, salvo lo referente a la décimo segunda, décimo tercera y décimo quinta disposiciones finales, así como todas las disposiciones transitorias, las mismas que entrarán en vigencia al día siguiente de la publicación del presente Decreto Legislativo.",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00768.pdf",
+      "criterion": "El artículo 2 del Decreto Legislativo 768, del 4 de marzo de 1992, las puso en vigencia al día siguiente. El Decreto Ley 25940 pasó después el inicio del código al 28 de julio de 1993, pero estas disposiciones ya regían y su texto no cambió."
+    },
+    {
+      "start": "1992-12-12",
+      "units": [
+        "transitorias-segunda",
+        "transitorias-tercera",
+        "transitorias-cuarta",
+        "transitorias-quinta"
+      ],
+      "clause": "El presente Decreto Ley entrará en vigencia al día siguiente de su publicación.",
+      "source": "https://docs.peru.justia.com/federales/decretos-leyes/25940-dec-10-1992.pdf",
+      "criterion": "Las disposiciones transitorias regían desde marzo de 1992. El artículo 4 del Decreto Ley 25940, publicado el 11 de diciembre de 1992, les dio este texto, que manda actos anteriores al 31 de diciembre de ese año. El archivo no tiene el texto que reemplazó."
+    }
+  ],
+  "notice": "Según el artículo 7 del Decreto Ley 25940, los artículos 446 inciso 11, 447, 448, 450, 451 inciso 5, 457 y 546 rigieron antes del 28 de julio de 1993, solo para los procesos de la ley de arbitraje (Decreto Ley 25935) y desde la fecha que esa ley señala.",
   "articles": 840,
   "titles_on_their_line": {
     "only": [

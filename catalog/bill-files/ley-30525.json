@@ -1,0 +1,28 @@
+{
+  "bill": "00154/2016-CR",
+  "joined_bills": [
+    "00161/2016-CR",
+    "00247/2016-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00154",
+  "steps": [
+    {
+      "date": "2016-12-01",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00154/2016-CR imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/57F7A1034BFC693A0525801B0006378D"
+    },
+    {
+      "date": "2016-12-01",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00154/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/57F7A1034BFC693A0525801B0006378D"
+    },
+    {
+      "date": "2016-12-15",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30525",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Fe_de_Erratas/Leyes/30525-FE.pdf"
+    }
+  ]
+}

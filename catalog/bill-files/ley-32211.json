@@ -1,0 +1,96 @@
+{
+  "bill": "05322/2022-CR",
+  "joined_bills": [
+    "00923/2021-CR"
+  ],
+  "steps": [
+    {
+      "date": "2024-12-20",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 32211 - LEY QUE MODIFICA EL TEXTO ÚNICO ORDENADO DE LA LEY DEL IMPUESTO GENERAL A LAS VENTAS E IMPUESTO SELECTIVO AL CONSUMO, APROBADO POR EL DECRETO SUPREMO 055-99-EF, PARA FACILITAR EL INGRESO DE REMESAS AL PERÚ ENVIADAS POR PERUANOS EN EL EXTERIOR"
+    },
+    {
+      "date": "2024-12-19",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 32211"
+    },
+    {
+      "date": "2024-12-19",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA EL TEXTO ÚNICO ORDENADO DE LA LEY DEL IMPUESTO GENERAL A LAS VENTAS E IMPUESTO SELECTIVO AL CONSUMO, APROBADO POR EL DECRETO SUPREMO 055-99-EF, PARA FACILITAR EL INGRESO DE REMESAS AL PERÚ ENVIADAS POR PERUANOS EN EL EXTERIOR (INSISTENCIA)"
+    },
+    {
+      "date": "2024-12-13",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - AUTÓGRAFA OBSERVADA - INSISTENCIA · 79 votos a favor, 6 en contra y 4 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg0MTE0/pdf",
+      "tally": {
+        "in_favor": 79,
+        "against": 6,
+        "abstain": 4
+      }
+    },
+    {
+      "date": "2024-12-12",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, CON FECHA 12 DE DICIEMBRE DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-12-04",
+      "state": "CON DICTAMEN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · EN MAYORÍA - INSISTENCIA - LEY QUE MODIFICA EL TEXTO ÚNICO ORDENADO DE LA LEY DEL IMPUESTO GENERAL A LAS VENTAS E IMPUESTO SELECTIVO AL CONSUMO, APROBADO POR EL DECRETO SUPREMO 055-99-EF, PARA FACILITAR EL INGRESO DE REMESAS AL PERÚ ENVIADAS POR PERUANOS EN EL EXTERIOR (EN RELATORÍA 04/12/2024)"
+    },
+    {
+      "date": "2024-07-22",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera"
+    },
+    {
+      "date": "2024-07-22",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA DE LEY OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA"
+    },
+    {
+      "date": "2024-07-01",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 246 - LEY QUE MODIFICA EL TEXTO ÚNICO ORDENADO DE LA LEY DEL IMPUESTO GENERAL A LAS VENTAS E IMPUESTO SELECTIVO AL CONSUMO, APROBADO POR EL DECRETO SUPREMO 055-99-EF, PARA FACILITAR EL INGRESO DE REMESAS AL PERÚ ENVIADAS POR PERUANOS EN EL EXTERIOR"
+    },
+    {
+      "date": "2024-06-13",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 99 votos a favor, 1 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjM4Nzc0/pdf",
+      "tally": {
+        "in_favor": 99,
+        "against": 1,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2024-06-13",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/Mjg0MTMx/pdf"
+    },
+    {
+      "date": "2024-06-11",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 11 DE JUNIO DE 2024, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2024-05-23",
+      "state": "CON DICTAMEN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL TEXTO ÚNICO ORDENADO DE LA LEY DEL IMPUESTO GENERAL A LAS VENTAS E IMPUESTO SELECTIVO AL CONSUMO, APROBADO POR EL DECRETO SUPREMO 055-99-EF, PARA FACILITAR EL INGRESO DE REMESAS AL PERÚ ENVIADOS POR PERUANOS EN EL EXTERIOR (EN RELATORÍA 24/05/2024)"
+    },
+    {
+      "date": "2023-06-14",
+      "state": "EN COMISIÓN",
+      "detail": "Economía, Banca, Finanzas e Inteligencia Financiera"
+    },
+    {
+      "date": "2023-06-13",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE FACULTA AL BANCO DE LA NACIÓN A RECIBIR REMESAS DE LOS PERUANOS QUE RESIDEN EN EL EXTERIOR, Y FACULTA A BRINDAR SERVICIOS DE CRÉDITOS FINANCIEROS."
+    }
+  ]
+}

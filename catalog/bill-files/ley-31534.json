@@ -1,0 +1,104 @@
+{
+  "bill": "00483/2021-CR",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-07-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31534 - LEY QUE MODIFICA LA LEY 27585, LEY DE SIMPLIFICACIÓN ADMINISTRATIVA DE LAS SOLICITUDES DE PENSIÓN DEL SISTEMA NACIONAL DE PENSIONES, REGULADO POR EL DECRETO LEY 19990"
+    },
+    {
+      "date": "2022-07-26",
+      "state": "AUTÓGRAFA",
+      "detail": "LEY QUE MODIFICA LA LEY 27585, LEY DE SIMPLIFICACIÓN ADMINISTRATIVA DE LAS SOLICITUDES DE PENSIÓN DEL SISTEMA NACIONAL DE PENSIONES, REGULADO POR EL DECRETO LEY 19990 (INSISTENCIA)"
+    },
+    {
+      "date": "2022-07-25",
+      "state": "PROMULGADO/PRESIDENTE DEL CONGRESO",
+      "detail": "LEY N° 31534"
+    },
+    {
+      "date": "2022-07-12",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - INSISTENCIA EN LA AUTÓGRAFA OBSERVADA · 110 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE5NjE=/pdf",
+      "tally": {
+        "in_favor": 110,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2022-07-06",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-05-25",
+      "state": "CON DICTAMEN",
+      "detail": "Trabajo y Seguridad Social · POR UNANIMIDAD - INSISTENCIA - INSISTENCIA (EN RELATORÍA 25/05/22)"
+    },
+    {
+      "date": "2022-04-06",
+      "state": "EN COMISIÓN",
+      "detail": "Trabajo y Seguridad Social"
+    },
+    {
+      "date": "2022-04-06",
+      "state": "AUTÓGRAFA OBSERVADA",
+      "detail": "AUTÓGRAFA DE LEY OBSERVADA POR EL PODER EJECUTIVO"
+    },
+    {
+      "date": "2022-03-16",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 101 - LEY QUE MODIFICA LA LEY 27585, LEY DE SIMPLIFICACIÓN ADMINISTRATIVA DE LAS SOLICITUDES DE PENSIÓN DEL SISTEMA NACIONAL DE PENSIONES, REGULADO POR EL DECRETO LEY 19990"
+    },
+    {
+      "date": "2022-03-10",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE 2DA. VOTACIÓN · 102 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ2NjQ=/pdf",
+      "tally": {
+        "in_favor": 102,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-03-10",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN · 103 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MjQ2NjU=/pdf",
+      "tally": {
+        "in_favor": 103,
+        "against": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "date": "2022-03-10",
+      "state": "EN DEBATE - PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN DE TRABAJO - LEY QUE MODIFICA LA LEY 27585, LEY DE SIMPLIFICACIÓN ADMINISTRATIVA DE LAS SOLICITUDES DE PENSIÓN DEL SISTEMA NACIONAL DE PENSIONES, REGULADO POR EL DECRETO LEY 19990"
+    },
+    {
+      "date": "2022-02-28",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 28 DE FEBRERO DE 2022, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-01-20",
+      "state": "CON DICTAMEN",
+      "detail": "Trabajo y Seguridad Social · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LA LEY 27585, LEY DE SIMPLIFICACIÓN ADMINISTRATIVA DE LAS SOLICITUDES DE PENSIÓN DEL SISTEMA NACIONAL DE PENSIONES, REGULADO POR EL DECRETO LEY 19990"
+    },
+    {
+      "date": "2021-10-21",
+      "state": "EN COMISIÓN",
+      "detail": "Trabajo y Seguridad Social"
+    },
+    {
+      "date": "2021-10-19",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY 27585 LEY DE SIMPLIFICACIÓN ADMINISTRATIVA DE LAS SOLICITUDES DE PENSIÓN DEL SISTEMA NACIONAL DE PENSIONES REGULADO POR EL DECRETO LEY 19990"
+    }
+  ]
+}

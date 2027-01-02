@@ -1,0 +1,27 @@
+{
+  "bill": "13338/2004-PE",
+  "joined_bills": [
+    "13384/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/13338",
+  "steps": [
+    {
+      "date": "2005-07-20",
+      "state": "APROBADO EN LA COMISIÓN PERMANENTE",
+      "detail": "La ficha de seguimiento del Proyecto 13338/2004-PE imprime «Aprobado Com.Permanente - 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/C51E1DC130B0FEBB05257036007D947D"
+    },
+    {
+      "date": "2005-07-20",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 13338/2004-PE imprime «Dispensado 2da Votación - Ac. N° 216-2004-2005/JUNTA PORTAVOCES».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/C51E1DC130B0FEBB05257036007D947D"
+    },
+    {
+      "date": "2005-08-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28599",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/d9d5301ebfd8ab38052574750053103b/$FILE/28599.pdf"
+    }
+  ]
+}

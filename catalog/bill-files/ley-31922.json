@@ -1,0 +1,80 @@
+{
+  "bill": "05561/2022-CR",
+  "joined_bills": [
+    "03857/2022-CR"
+  ],
+  "steps": [
+    {
+      "date": "2023-11-08",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31922 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1077, DECRETO LEGISLATIVO QUE CREA EL PROGRAMA DE COMPENSACIONES PARA LA COMPETITIVIDAD, A FIN DE CONTAR CON UNA GESTIÓN EFICIENTE A FAVOR DE LOS PRODUCTORES AGRARIOS"
+    },
+    {
+      "date": "2023-11-07",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31922"
+    },
+    {
+      "date": "2023-10-20",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 52 - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1077, DECRETO LEGISLATIVO QUE CREA EL PROGRAMA DE COMPENSACIONES PARA LA COMPETITIVIDAD, A FIN DE CONTAR CON UNA GESTIÓN EFICIENTE A FAVOR DE LOS PRODUCTORES AGRARIOS"
+    },
+    {
+      "date": "2023-10-12",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE LA SEGUNDA VOTACIÓN · 88 votos a favor, 2 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQ2NjUy/pdf",
+      "tally": {
+        "in_favor": 88,
+        "against": 2,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2023-10-12",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN - TEXTO SUSTITUTORIO · 89 votos a favor, 2 en contra y 3 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQ2NjU0/pdf",
+      "tally": {
+        "in_favor": 89,
+        "against": 2,
+        "abstain": 3
+      }
+    },
+    {
+      "date": "2023-10-12",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN AGRARIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1077, DECRETO LEGISLATIVO QUE CREA EL PROGRAMA DE COMPENSACIONES PARA LA COMPETITIVIDAD, A FIN DE CONTAR CON UNA GESTIÓN EFICIENTE A FAVOR DE LOS PRODUCTORES AGRARIOS"
+    },
+    {
+      "date": "2023-10-12",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "TEXTO SUSTITUTORIO DE LA COMISIÓN AGRARIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1077, DECRETO LEGISLATIVO QUE CREA EL PROGRAMA DE COMPENSACIONES PARA LA COMPETITIVIDAD, A FIN DE CONTAR CON UNA GESTIÓN EFICIENTE A FAVOR DE LOS PRODUCTORES AGRARIOS"
+    },
+    {
+      "date": "2023-10-10",
+      "state": "EN AGENDA DEL PLENO",
+      "detail": "LA JUNTA DE PORTAVOCES, EN SESIÓN DEL 10 DE OCTUBRE DE 2023, ACORDÓ LA AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2023-09-18",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EL CONSEJO DIRECTIVO, EN SESIÓN DEL 18 DE SETIEMBRE DE 2023, ACORDÓ QUE PASE AL ORDEN DEL DÍA"
+    },
+    {
+      "date": "2023-09-08",
+      "state": "CON DICTAMEN",
+      "detail": "Agraria · POR UNANIMIDAD - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1077 QUE CREA EL PROGRAMA DE COMPENSACIONES PARA LA COMPETITIVIDAD, A FIN DE CONTAR CON UNA GESTIÓN EFICIENTE A FAVOR DE PRODUCTORES AGRARIOS (EN RELATORÍA 11/09/2023)"
+    },
+    {
+      "date": "2023-07-14",
+      "state": "EN COMISIÓN",
+      "detail": "Agraria"
+    },
+    {
+      "date": "2023-07-13",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA EL DECRETO LEGISLATIVO 1077, DECRETO LEGISLATIVO QUE CREA EL PROGRAMA DE COMPENSACIONES PARA LA COMPETITIVIDAD, A FIN DE ADECUAR EL PROGRAMA A LAS TENDENCIAS DEL SECTOR AGROPECUARIO, Y DOTARLO DE UNA GESTIÓN EFICIENTE Y PERMANENTE EN FAVOR DE LOS PRODUCTORES AGRARIOS"
+    }
+  ]
+}

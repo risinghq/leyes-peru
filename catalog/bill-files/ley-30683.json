@@ -1,0 +1,34 @@
+{
+  "bill": "00699/2016-CR",
+  "joined_bills": [
+    "00776/2016-CR",
+    "01300/2016-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc1621/00699",
+  "steps": [
+    {
+      "date": "2017-05-04",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00699/2016-CR imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/986341F1451E3F9D05258079005DFC1A"
+    },
+    {
+      "date": "2017-05-04",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00699/2016-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/986341F1451E3F9D05258079005DFC1A"
+    },
+    {
+      "date": "2017-11-09",
+      "state": "APROBADA LA INSISTENCIA",
+      "detail": "La ficha de seguimiento del Proyecto 00699/2016-CR imprime «Aprobado - la Insistencia».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/CLProLey2016.nsf/Local%20Por%20Numero%20Inverso/986341F1451E3F9D05258079005DFC1A"
+    },
+    {
+      "date": "2017-11-21",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 30683",
+      "source": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30683-LEY.pdf"
+    }
+  ]
+}

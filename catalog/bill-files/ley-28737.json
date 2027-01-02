@@ -1,0 +1,27 @@
+{
+  "bill": "14224/2005-PE",
+  "joined_bills": [
+    "14609/2005-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/14224",
+  "steps": [
+    {
+      "date": "2006-04-27",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 14224/2005-PE imprime «Aprobado - 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/5CAD0B8735AC43FF052570D500794CA9"
+    },
+    {
+      "date": "2006-04-27",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 14224/2005-PE imprime «Dispensado 2da Votación - Ac. JUNTA PORTAVOCES».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/5CAD0B8735AC43FF052570D500794CA9"
+    },
+    {
+      "date": "2006-05-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28737",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2006.nsf/0/e5a0cf2db750e98a05257a390061bb43/$FILE/28737.pdf"
+    }
+  ]
+}

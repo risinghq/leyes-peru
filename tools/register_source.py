@@ -21,19 +21,16 @@ PUBLISHERS = {
     "congreso": ("congreso", "Congreso de la República, Archivo Digital de la Legislación del Perú"),
     "elperuano-en-faolex": ("elperuano", "Diario Oficial El Peruano, copia servida por FAOLEX"),
     "elperuano-en-justia": ("elperuano", "Diario Oficial El Peruano, copia servida por Justia"),
+    "elperuano-en-lpderecho": ("elperuano", "Diario Oficial El Peruano, copia servida por LP Derecho"),
     "congreso-en-justia": (
         "congreso",
         "Congreso de la República, Archivo Digital de la Legislación del Perú, copia servida por Justia",
     ),
     "tc": ("tc", "Tribunal Constitucional"),
     "sweet-maxwell": ("sweet-maxwell", "Sweet & Maxwell, Londres"),
-    "promocion-inversiones": (
-        "promocion-inversiones",
-        "Compilación «Promoción de Inversiones», sin editor a la vista, copia servida por FAOLEX",
-    ),
 }
 # Publishers that are not official: their text serves for comparison and cannot support an amendment.
-PRIVATE = {"sweet-maxwell", "promocion-inversiones"}
+PRIVATE = {"sweet-maxwell"}
 PUBLICATION = re.compile(r"\AFecha de Publicación: (\d{1,2}) de (\w+) de (\d{4})\n")
 MONTHS = (
     "enero", "febrero", "marzo", "abril", "mayo", "junio",

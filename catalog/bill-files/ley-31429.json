@@ -1,0 +1,63 @@
+{
+  "bill": "00990/2021-PE",
+  "joined_bills": [],
+  "steps": [
+    {
+      "date": "2022-02-26",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "LEY N° 31429 - LEY QUE MODIFICA LOS ARTÍCULOS 1, 2 Y 3, E INCORPORA EL ARTÍCULO 3-A EN LA LEY 27510, LEY QUE CREA EL FONDO DE COMPENSACIÓN SOCIAL ELÉCTRICA"
+    },
+    {
+      "date": "2022-02-25",
+      "state": "PROMULGADO/PRESIDENTE DE LA REPÚBLICA",
+      "detail": "LEY N° 31429"
+    },
+    {
+      "date": "2022-02-08",
+      "state": "AUTÓGRAFA",
+      "detail": "SOBRE N° 92 - LEY QUE MODIFICA LOS ARTÍCULOS 1, 2 Y 3, E INCORPORA EL ARTÍCULO 3-A EN LA LEY 27510, LEY QUE CREA EL FONDO DE COMPENSACIÓN SOCIAL ELÉCTRICA"
+    },
+    {
+      "date": "2022-02-01",
+      "state": "APROBADO",
+      "detail": "ASISTENCIA Y VOTACIÓN - EXONERACIÓN DE 2DA. VOTACIÓN · 110 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQzNDA=/pdf",
+      "tally": {
+        "in_favor": 110,
+        "against": 0,
+        "abstain": 1
+      }
+    },
+    {
+      "date": "2022-02-01",
+      "state": "APROBADO 1ERA. VOTACIÓN",
+      "detail": "ASISTENCIA Y VOTACIÓN · 104 votos a favor, 0 en contra y 2 abstenciones",
+      "source": "https://api.congreso.gob.pe/spley-portal-service/archivo/MTQzMzk=/pdf",
+      "tally": {
+        "in_favor": 104,
+        "against": 0,
+        "abstain": 2
+      }
+    },
+    {
+      "date": "2022-01-31",
+      "state": "ORDEN DEL DÍA",
+      "detail": "EXONERACIÓN DEL PLAZO DE PUBLICACIÓN Y AMPLIACIÓN DE AGENDA"
+    },
+    {
+      "date": "2022-01-31",
+      "state": "CON DICTAMEN",
+      "detail": "Energía y Minas · EN MAYORÍA - FÓRMULA SUSTITUTORIA - LEY QUE MODIFICA LOS ARTÍCULOS 1, 2 Y 3, E INCORPORA EL ARTÍCULO 3.1 EN LA LEY 27510, LEY QUE CREA EL FONDO DE COMPENSACIÓN SOCIAL ELÉCTRICA (EN RELATORÍA 31/01/2022)"
+    },
+    {
+      "date": "2021-12-17",
+      "state": "EN COMISIÓN",
+      "detail": "Energía y Minas"
+    },
+    {
+      "date": "2021-12-14",
+      "state": "PRESENTADO",
+      "detail": "LEY QUE MODIFICA LA LEY 27510, LEY QUE CREA EL FONDO DE LA COMPENSACIÓN SOCIAL ELÉCTRICA"
+    }
+  ]
+}

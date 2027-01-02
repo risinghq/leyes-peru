@@ -1,0 +1,21 @@
+{
+  "bill": "00828/1995-CR",
+  "joined_bills": [
+    "01605/1996-PE"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/00828",
+  "steps": [
+    {
+      "date": "1996-10-03",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 00828/1995-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/553DA3D8FAEC0BEF05256CE10069F24A"
+    },
+    {
+      "date": "1996-10-24",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26677",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/f29baca5a58c6d230525778200590e7f/$FILE/L26677.pdf"
+    }
+  ]
+}

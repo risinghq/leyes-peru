@@ -1,0 +1,23 @@
+{
+  "bill": "13114/2004-CR",
+  "joined_bills": [
+    "13124/2004-CR",
+    "13198/2004-CR",
+    "13203/2004-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/13114",
+  "steps": [
+    {
+      "date": "2005-06-15",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 13114/2004-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/71659FAABBCDE0FA052570120079BEE3"
+    },
+    {
+      "date": "2005-06-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28547",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/f7c72d968064dbe20525746d005f3fea/$FILE/28547.pdf"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "bill": "01511/2001-PE",
+  "joined_bills": [
+    "00852/2001-CR",
+    "01197/2001-CR",
+    "01492/2001-CR",
+    "01548/2001-CR",
+    "01622/2001-CR",
+    "01668/2001-CR",
+    "01705/2001-CR",
+    "01779/2001-CR",
+    "01921/2001-CR",
+    "04820/2002-CR",
+    "05267/2002-CR",
+    "05409/2002-CR",
+    "06961/2002-CR",
+    "06989/2002-CR",
+    "07188/2002-CR",
+    "07614/2002-CR",
+    "08112/2003-CR",
+    "08383/2003-CR",
+    "08477/2003-CR",
+    "08798/2003-CR",
+    "08847/2003-CR",
+    "08900/2003-CR",
+    "09154/2003-CR",
+    "10492/2003-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/TraDoc_expdig_2001.nsf/ProyectosExpDigital/01511",
+  "steps": [
+    {
+      "date": "2004-06-03",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 01511/2001-PE imprime «Aprobado - 1ra.votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/9D840B7F925D5C7105256D24007A8DAD"
+    },
+    {
+      "date": "2004-06-17",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 01511/2001-PE imprime «Aprobado - 1ra.votac.arts.22º,24º,75º y 76º».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/9D840B7F925D5C7105256D24007A8DAD"
+    },
+    {
+      "date": "2004-06-17",
+      "state": "APROBADO EN SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 01511/2001-PE imprime «Aprobado - 2da.votac.excepto arts. 22º,24º, 75º y 76º».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/9D840B7F925D5C7105256D24007A8DAD"
+    },
+    {
+      "date": "2004-07-16",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 28278",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/TraDoc_condoc_2001.nsf/d99575da99ebfbe305256f2e006d1cf0/c84e230f2ce8ff78052574a2005d3fad/$FILE/28278.pdf"
+    }
+  ]
+}

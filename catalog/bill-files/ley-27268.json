@@ -1,0 +1,38 @@
+{
+  "bill": "03514/1997-CR",
+  "joined_bills": [
+    "02928/1997-CR",
+    "03256/1997-CR",
+    "03412/1997-CR",
+    "04553/1998-CR",
+    "04569/1998-CR",
+    "05210/1999-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03514",
+  "steps": [
+    {
+      "date": "1999-06-15",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 03514/1997-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/42C13F88648FEC3F05256CE1006A381C"
+    },
+    {
+      "date": "1999-12-03",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 03514/1997-CR imprime «Aprobado -».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/42C13F88648FEC3F05256CE1006A381C"
+    },
+    {
+      "date": "2000-05-11",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 03514/1997-CR imprime «Aprobado -».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/42C13F88648FEC3F05256CE1006A381C"
+    },
+    {
+      "date": "2000-05-27",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 27268",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/c1aad0a6da9669dd05257e5b00030766/$FILE/L27268.pdf"
+    }
+  ]
+}

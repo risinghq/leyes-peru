@@ -1,0 +1,25 @@
+{
+  "bill": "03468/1997-CR",
+  "joined_bills": [
+    "03005/1997-CR",
+    "03045/1997-CR",
+    "03116/1997-CR",
+    "03138/1997-CR",
+    "03162/1997-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/03468",
+  "steps": [
+    {
+      "date": "1998-05-14",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 03468/1997-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/7BDDF2BDFDE23DF805256CE1006A33B6"
+    },
+    {
+      "date": "1998-05-30",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26960",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/5085f00aa6d8cae3052580050057744e/$FILE/26960-LEY.pdf"
+    }
+  ]
+}

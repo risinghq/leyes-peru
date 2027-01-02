@@ -1,0 +1,22 @@
+{
+  "bill": "00717/1995-CR",
+  "joined_bills": [
+    "00610/1995-CR",
+    "00634/1995-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/tradoc_expdig_1995.nsf/ProyectosExpDigital/00610",
+  "steps": [
+    {
+      "date": "1996-03-21",
+      "state": "APROBADO",
+      "detail": "La ficha de seguimiento del Proyecto 00717/1995-CR imprime «Aprobado».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/DF9BFC6FAC45496405256CE10069F1DC"
+    },
+    {
+      "date": "1996-04-18",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 26590",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/tradoc_condoc_1995.nsf/d99575da99ebfbe305256f2e006d1cf0/870653dc515f9df20525775e0076bdc1/$FILE/26590-LEY.pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "bill": "00967/2011-PE",
+  "joined_bills": [
+    "01196/2011-CR"
+  ],
+  "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/Expvirt_2011.nsf/visbusqptramdoc/00967",
+  "steps": [
+    {
+      "date": "2012-10-31",
+      "state": "APROBADO EN PRIMERA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00967/2011-PE imprime «Aprobado 1ra. votación».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/5A325F36072D3C760525838500639CCF"
+    },
+    {
+      "date": "2012-10-31",
+      "state": "EXONERADO DE SEGUNDA VOTACIÓN",
+      "detail": "La ficha de seguimiento del Proyecto 00967/2011-PE imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
+      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/5A325F36072D3C760525838500639CCF"
+    },
+    {
+      "date": "2012-12-06",
+      "state": "PUBLICADA EN EL DIARIO OFICIAL EL PERUANO",
+      "detail": "Ley 29955",
+      "source": "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/Contdoc01_2011.nsf/d99575da99ebfbe305256f2e006d1cf0/75c92c4601abad1405257acc004df0a8/$FILE/L29955.pdf"
+    }
+  ]
+}
