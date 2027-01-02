@@ -17,8 +17,13 @@
     {
       "date": "2002-03-26",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 01211/2001-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/173EF41CEFA3B43D05256D24007A8B86"
+      "detail": "La ficha de seguimiento del Proyecto 01211/2001-CR imprime «Aprobado». · 44 votos a favor, 22 en contra y 4 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905256B8900611174/$FILE/SLO-2001-5A.pdf#page=59",
+      "tally": {
+        "in_favor": 44,
+        "against": 22,
+        "abstain": 4
+      }
     },
     {
       "date": "2002-04-20",

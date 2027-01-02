@@ -14,8 +14,13 @@
     {
       "date": "2000-12-20",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 00351/2000-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso/A2BCE61A3976A7B905256CE1006D582A"
+      "detail": "La ficha de seguimiento del Proyecto 00351/2000-CR imprime «Aprobado». · 73 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/052564B400212FE1052569D10072723D/$FILE/SLO-2000-12A.pdf#page=44",
+      "tally": {
+        "in_favor": 73,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2000-12-28",

@@ -8,14 +8,24 @@
     {
       "date": "2001-01-10",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 00824/2000-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso/6E7CEF7F20A5573805256CE1006D568F"
+      "detail": "La ficha de seguimiento del Proyecto 00824/2000-CR imprime «Aprobado». · 80 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/052564B400212FE1052569D1000DE8F4/$FILE/SLO-2000-14A.pdf#page=33",
+      "tally": {
+        "in_favor": 80,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2001-05-10",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 00824/2000-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso/6E7CEF7F20A5573805256CE1006D568F"
+      "detail": "La ficha de seguimiento del Proyecto 00824/2000-CR imprime «Aprobado». · 68 votos a favor, 2 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/052564B400212FE105256A49005A1401/$FILE/SLO-2000-21C.pdf#page=67",
+      "tally": {
+        "in_favor": 68,
+        "against": 2,
+        "abstain": 2
+      }
     },
     {
       "date": "2001-05-19",

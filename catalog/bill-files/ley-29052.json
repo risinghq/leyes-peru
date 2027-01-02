@@ -6,8 +6,13 @@
     {
       "date": "2007-01-09",
       "state": "APROBADO EN LA COMISIÓN PERMANENTE",
-      "detail": "La ficha de seguimiento del Proyecto 00294/2006-CR imprime «Aprobado Com.Permanente - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/C4C8941EEBB8E6D0052571F10057ED8A"
+      "detail": "La ficha de seguimiento del Proyecto 00294/2006-CR imprime «Aprobado Com.Permanente - 1ra. votación». · 16 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE90525725E007CF97C/$FILE/PER-2006-5.pdf#page=93",
+      "tally": {
+        "in_favor": 16,
+        "against": 0,
+        "abstain": 1
+      }
     },
     {
       "date": "2007-01-17",

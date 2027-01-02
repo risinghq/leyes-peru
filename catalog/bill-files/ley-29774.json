@@ -6,8 +6,14 @@
     {
       "date": "2011-07-21",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 04616/2010-PE imprime «Aprobado 1ra. votación - (por la Comisión Permanente)».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/057F250E69780FE50525781F007A5C4B"
+      "detail": "La ficha de seguimiento del Proyecto 04616/2010-PE imprime «Aprobado 1ra. votación - (por la Comisión Permanente)». · 18 votos a favor, 5 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE9052578D400788970/$FILE/PER-2010-13.pdf#page=41",
+      "tally": {
+        "in_favor": 18,
+        "against": 5,
+        "abstain": 1
+      },
+      "without_list": "El Diario de los Debates nombra a 6 congresistas en contra e imprime un total de 5."
     },
     {
       "date": "2011-07-21",

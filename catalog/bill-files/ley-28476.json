@@ -23,8 +23,14 @@
     {
       "date": "2004-07-15",
       "state": "APROBADO EN LA COMISIÓN PERMANENTE",
-      "detail": "La ficha de seguimiento del Proyecto 01045/2001-CR imprime «Aprobado Com.Permanente».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/28D7C0F58713EE5305256D24007A8A60"
+      "detail": "La ficha de seguimiento del Proyecto 01045/2001-CR imprime «Aprobado Com.Permanente». · 12 votos a favor, 2 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905256ED30018CCAB/$FILE/PER-2003-30A.pdf#page=82",
+      "tally": {
+        "in_favor": 12,
+        "against": 2,
+        "abstain": 1
+      },
+      "without_list": "La Comisión Permanente votó a mano alzada y el Diario de los Debates solo da el total."
     },
     {
       "date": "2005-03-22",

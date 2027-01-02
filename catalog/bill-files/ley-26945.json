@@ -14,8 +14,13 @@
     {
       "date": "1998-04-08",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 02940/1997-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/FC01BE307D243B6905256CE1006A31B8"
+      "detail": "La ficha de seguimiento del Proyecto 02940/1997-CR imprime «Aprobado». · 66 votos a favor, 0 en contra y 8 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE9052565EC00733B59/$FILE/SLO-1997-7A.pdf#page=39",
+      "tally": {
+        "in_favor": 66,
+        "against": 0,
+        "abstain": 8
+      }
     },
     {
       "date": "1998-04-30",

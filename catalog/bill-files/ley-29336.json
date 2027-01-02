@@ -17,8 +17,14 @@
     {
       "date": "2009-03-26",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 03038/2008-PE imprime «Dispensado 2da Votación - Ac. Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/5AB98B6152ECD2DE0525756200634921"
+      "detail": "La ficha de seguimiento del Proyecto 03038/2008-PE imprime «Dispensado 2da Votación - Ac. Pleno». · 43 votos a favor, 18 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE90525758600009CB3/$FILE/SLO-2008-5.pdf#page=58",
+      "tally": {
+        "in_favor": 43,
+        "against": 18,
+        "abstain": 2
+      },
+      "without_list": "El Diario de los Debates nombra a 17 de los 18 congresistas que votaron en contra."
     },
     {
       "date": "2009-03-28",

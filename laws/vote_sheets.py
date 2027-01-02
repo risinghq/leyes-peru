@@ -28,10 +28,14 @@ def steps_with_count():
                 yield law, step
 
 
+def needs_list(step):
+    """Whether a count waits for its list: Congress publishes names since 2001 and nothing explains their absence."""
+    return "tally" in step and step["date"] >= legislators.FIRST_DATE and "without_list" not in step and not has_list(step)
+
+
 def steps_without_list():
-    """The counts that still wait for their list: Congress publishes names since 2001 and nothing explains their absence."""
     for law, step in steps_with_count():
-        if step["date"] >= legislators.FIRST_DATE and "without_list" not in step and not has_list(step):
+        if needs_list(step):
             yield law, step
 
 

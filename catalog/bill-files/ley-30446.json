@@ -12,14 +12,26 @@
     {
       "date": "2015-11-19",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01345/2011-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/E1DDFC2BE916F4CD0525838500639F20"
+      "detail": "La ficha de seguimiento del Proyecto 01345/2011-CR imprime «Aprobado 1ra. votación». · 73 votos a favor, 8 en contra y 3 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905257F030068E92A/$FILE/PLO-2015-25.pdf#page=100",
+      "tally": {
+        "in_favor": 73,
+        "against": 8,
+        "abstain": 3
+      },
+      "without_list": "El Diario de los Debates solo da el total."
     },
     {
       "date": "2015-11-19",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01345/2011-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/E1DDFC2BE916F4CD0525838500639F20"
+      "detail": "La ficha de seguimiento del Proyecto 01345/2011-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 69 votos a favor, 12 en contra y 2 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905257F030068E92A/$FILE/PLO-2015-25.pdf#page=100",
+      "tally": {
+        "in_favor": 69,
+        "against": 12,
+        "abstain": 2
+      },
+      "without_list": "El Diario de los Debates solo da el total."
     },
     {
       "date": "2016-05-05",

@@ -8,8 +8,13 @@
     {
       "date": "1996-11-28",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 02284/1996-PE imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/41271B238FA9CE0E05256CE10069F7D6"
+      "detail": "La ficha de seguimiento del Proyecto 02284/1996-PE imprime «Aprobado». · 53 votos a favor, 4 en contra y 5 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/F300A92D2744F98B052578160059BD2F/$FILE/PLO-1996-21A.pdf#page=5",
+      "tally": {
+        "in_favor": 53,
+        "against": 4,
+        "abstain": 5
+      }
     },
     {
       "date": "1996-12-22",

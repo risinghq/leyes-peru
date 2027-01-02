@@ -6,8 +6,13 @@
     {
       "date": "2000-08-17",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 00124/2000-PE imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso/A3FDC34136E7B7CA05256CE1006D55CC"
+      "detail": "La ficha de seguimiento del Proyecto 00124/2000-PE imprime «Aprobado». · 64 votos a favor, 25 en contra y 18 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/052564B400212FE1052569420057A221/$FILE/PLO-2000-5A.pdf#page=21",
+      "tally": {
+        "in_favor": 64,
+        "against": 25,
+        "abstain": 18
+      }
     },
     {
       "date": "2000-08-18",

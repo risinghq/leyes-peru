@@ -10,8 +10,13 @@
     {
       "date": "1997-12-03",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 03004/1997-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/541555B333B9928505256CE1006A37F0"
+      "detail": "La ficha de seguimiento del Proyecto 03004/1997-CR imprime «Aprobado». · 60 votos a favor, 4 en contra y 4 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE90525659400564029/$FILE/PLO-1997-26.pdf#page=16",
+      "tally": {
+        "in_favor": 60,
+        "against": 4,
+        "abstain": 4
+      }
     },
     {
       "date": "1997-12-09",

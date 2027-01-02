@@ -6,14 +6,25 @@
     {
       "date": "2013-02-06",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01034/2011-CR imprime «Aprobado 1ra. votación - Comisión Permanente.-».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/203E7857B7A4BA860525838500639D38"
+      "detail": "La ficha de seguimiento del Proyecto 01034/2011-CR imprime «Aprobado 1ra. votación - Comisión Permanente.-». · 15 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905257B0B0004D6FA/$FILE/PER-2012-8.pdf#page=29",
+      "tally": {
+        "in_favor": 15,
+        "against": 0,
+        "abstain": 1
+      },
+      "without_list": "El Diario de los Debates nombra a 16 congresistas a favor e imprime un total de 15."
     },
     {
       "date": "2013-05-09",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 01034/2011-CR imprime «Aprobado - el Allanamiento».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/203E7857B7A4BA860525838500639D38"
+      "detail": "La ficha de seguimiento del Proyecto 01034/2011-CR imprime «Aprobado - el Allanamiento». · 77 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905257B6700629726/$FILE/SLO-2012-4E.pdf#page=123",
+      "tally": {
+        "in_favor": 77,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2013-06-07",

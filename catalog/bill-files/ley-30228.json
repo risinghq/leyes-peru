@@ -6,8 +6,13 @@
     {
       "date": "2014-06-11",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 03139/2013-PE imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/BC8D879C44F01830052583850063AA1E"
+      "detail": "La ficha de seguimiento del Proyecto 03139/2013-PE imprime «Aprobado 1ra. votación». · 80 votos a favor, 3 en contra y 4 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905257CF5005926FF/$FILE/SLO-2013-15.pdf#page=108",
+      "tally": {
+        "in_favor": 80,
+        "against": 3,
+        "abstain": 4
+      }
     },
     {
       "date": "2014-06-11",

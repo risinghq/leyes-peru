@@ -6,7 +6,7 @@ import shutil
 import unittest
 from pathlib import Path
 
-from laws import vote_sheets
+from laws import bill_files, vote_sheets
 from tests.support import ROOT, WithCopy, ask, run_module
 
 ROUND = "votes/31988-2023-06-08"
@@ -171,6 +171,20 @@ class VoteSheetTest(WithChecks):
         self.assertEqual(counted.returncode, 0, counted.stderr)
         self.assertEqual(self.current_step()["tally"], self.step["tally"])
 
+    def test_a_reason_settles_a_count_that_waits_for_its_names(self):
+        self.list.unlink()
+        read = self.folder / "read.tsv"
+        line = "\t".join(("ley-31347", self.step["date"], self.step["state"], ""))
+
+        outcomes = []
+        for content in ("92 0 11", "La hoja solo imprime el total."):
+            read.write_text(f"{line}\t{content}\n", encoding="utf-8")
+            outcomes.append(run_module("tools.record_counts", read, root=self.copy))
+
+        self.assertIn("the count is already recorded in ley-31347", outcomes[0].stderr)
+        self.assertEqual(outcomes[1].returncode, 0, outcomes[1].stderr)
+        self.assertEqual(self.current_step(), self.step | {"without_list": "La hoja solo imprime el total."})
+
     def test_the_detail_chooses_between_two_approvals_of_a_day_with_the_same_state(self):
         self.forget_the_count()
         record = self.read(self.FILE)
@@ -232,15 +246,18 @@ class MinutesTest(WithCopy):
         "abstain": "Señores congresistas que se abstuvieron: ",
     }
 
-    def minutes(self, votes):
-        return "\n".join(
+    def minutes(self, bill, votes):
+        return f"Votación del Proyecto de Ley N.° {bill}\n" + "\n".join(
             heading + ", ".join(name for name, vote in votes if vote == direction) + "."
             for direction, heading in self.HEADINGS.items()
             if any(vote == direction for _, vote in votes)
         )
 
-    def test_the_minutes_give_the_list_only_if_they_name_every_voter(self):
-        step = next(step for _, step in vote_sheets.steps_with_count() if vote_sheets.key_of(step) == "2002-05-23-7930ffba")
+    def test_the_minutes_give_the_list_only_if_they_name_the_bill_and_every_voter(self):
+        law, step = next(
+            (law, step) for law, step in vote_sheets.steps_with_count() if vote_sheets.key_of(step) == "2002-05-23-7930ffba"
+        )
+        bill = bill_files.catalog()[law]["bill"].partition("/")[0].lstrip("0")
         file = self.copy / vote_sheets.path_of(step).relative_to(ROOT)
         # Two legislators share the surname Rengifo, so the minutes print their first names.
         votes = [(name.partition(",")[0] if "Rengifo" not in name else name, vote) for name, vote in vote_sheets.name_list(step)]
@@ -250,13 +267,13 @@ class MinutesTest(WithCopy):
         file.unlink()
 
         written = []
-        for named in (votes[1:], votes):
-            (texts / f"{vote_sheets.document(step['source'])}.txt").write_text(self.minutes(named), encoding="utf-8")
+        for minutes in (self.minutes(bill, votes[1:]), self.minutes("99999", votes), self.minutes(bill, votes)):
+            (texts / f"{vote_sheets.document(step['source'])}.txt").write_text(minutes, encoding="utf-8")
             reading = run_module("tools.read_minutes", texts, "--write", root=self.copy)
             self.assertEqual(reading.returncode, 0, reading.stderr)
             written.append(file.read_text(encoding="utf-8") if file.exists() else None)
 
-        self.assertEqual(written, [None, expected])
+        self.assertEqual(written, [None, None, expected])
 
 
 if __name__ == "__main__":

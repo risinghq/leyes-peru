@@ -6,8 +6,13 @@
     {
       "date": "2000-10-26",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 00645/2000-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso/267D19A045C2403305256CE1006D56CF"
+      "detail": "La ficha de seguimiento del Proyecto 00645/2000-CR imprime «Aprobado». · 102 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/052564B400212FE10525698F00568E87/$FILE/PLO-2000-16.pdf#page=14",
+      "tally": {
+        "in_favor": 102,
+        "against": 0,
+        "abstain": 1
+      }
     },
     {
       "date": "2000-10-31",

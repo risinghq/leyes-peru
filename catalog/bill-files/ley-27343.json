@@ -6,8 +6,13 @@
     {
       "date": "2000-08-31",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 00138/2000-PE imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso/01BD7D88389A9FB305256CE1006D555A"
+      "detail": "La ficha de seguimiento del Proyecto 00138/2000-PE imprime «Aprobado». · 64 votos a favor, 27 en contra y 8 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/052564B400212FE10525695300824522/$FILE/PLO-2000-7A.pdf#page=50",
+      "tally": {
+        "in_favor": 64,
+        "against": 27,
+        "abstain": 8
+      }
     },
     {
       "date": "2000-09-06",

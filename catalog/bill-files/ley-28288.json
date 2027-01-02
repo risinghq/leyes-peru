@@ -16,8 +16,14 @@
     {
       "date": "2004-07-08",
       "state": "APROBADO EN LA COMISIÓN PERMANENTE",
-      "detail": "La ficha de seguimiento del Proyecto 09356/2003-CR imprime «Aprobado Com.Permanente - Sr.Solari presentó reconsideración a votación-aprobada».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/ECE998F5B2E99A8305256DFD007A83A1"
+      "detail": "La ficha de seguimiento del Proyecto 09356/2003-CR imprime «Aprobado Com.Permanente - Sr.Solari presentó reconsideración a votación-aprobada». · 12 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905256ECB00796315/$FILE/PER-2003-29.pdf#page=80",
+      "tally": {
+        "in_favor": 12,
+        "against": 0,
+        "abstain": 1
+      },
+      "without_list": "La Comisión Permanente votó a mano alzada y el Diario de los Debates solo da el total."
     },
     {
       "date": "2004-07-17",

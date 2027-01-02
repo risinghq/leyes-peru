@@ -6,8 +6,13 @@
     {
       "date": "2000-09-21",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 00292/2000-PE imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso/10FC68CEED82DD5105256CE1006D5552"
+      "detail": "La ficha de seguimiento del Proyecto 00292/2000-PE imprime «Aprobado». · 27 votos a favor, 11 en contra y 19 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/052564B400212FE105256969005AD6E2/$FILE/PLO-2000-11A.pdf#page=14",
+      "tally": {
+        "in_favor": 27,
+        "against": 11,
+        "abstain": 19
+      }
     },
     {
       "date": "2000-10-06",

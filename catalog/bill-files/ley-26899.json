@@ -8,8 +8,13 @@
     {
       "date": "1997-12-03",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 02887/1997-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/FD4731EFF63F543D05256CE1006A3187"
+      "detail": "La ficha de seguimiento del Proyecto 02887/1997-CR imprime «Aprobado». · 49 votos a favor, 14 en contra y 4 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE90525657500831133/$FILE/PLO-1997-26A.pdf#page=23",
+      "tally": {
+        "in_favor": 49,
+        "against": 14,
+        "abstain": 4
+      }
     },
     {
       "date": "1997-12-16",

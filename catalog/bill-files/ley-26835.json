@@ -6,8 +6,13 @@
     {
       "date": "1997-06-26",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 02792/1996-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/DF7872017FCC2E3D05256CE1006A312D"
+      "detail": "La ficha de seguimiento del Proyecto 02792/1996-CR imprime «Aprobado». · 55 votos a favor, 0 en contra y 12 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/E1AE74C79D0A32F605257816005973D7/$FILE/SLO-1996-25C.pdf#page=74",
+      "tally": {
+        "in_favor": 55,
+        "against": 0,
+        "abstain": 12
+      }
     },
     {
       "date": "1997-07-04",

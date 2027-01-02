@@ -202,11 +202,15 @@ of the step. Laws that cite the same sheet share the list.
 If the sum is wrong, the tally in the catalog can be the error. Read the printed
 result again before you doubt the list.
 
-Votes of 2001 to 2007 can have their names in the minutes or in the Diario
-instead. Extract the text with `pdftotext` to `TEXTS/<document>.txt` and run
-`python -m tools.read_minutes TEXTS --write`.
+Votes since 2001 can have their names in the minutes or in the Diario instead.
+Extract the text with `pdftotext` to `TEXTS/<document>.txt` and run
+`python -m tools.read_minutes TEXTS --write`. Two votes of one session can have
+the same tally. The command therefore writes a list only when its title names a
+bill of the law. It prints the other lists that add up with their position. Read
+the page, and pass the right one with `--accept KEY@START`.
 
-If the source prints no names, write the reason in `without_list`, in the step.
+If the source prints no names, or its names do not add up to its own total, save
+the reason with `python -m tools.record_counts FILE`. It goes in `without_list`.
 The check fails when a tally since 2001 has neither a list nor a reason.
 
 [`catalog/legislators.json`](../catalog/legislators.json) holds the members of

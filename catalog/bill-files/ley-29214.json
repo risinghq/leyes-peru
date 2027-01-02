@@ -8,8 +8,13 @@
     {
       "date": "2007-07-19",
       "state": "APROBADO EN LA COMISIÓN PERMANENTE",
-      "detail": "La ficha de seguimiento del Proyecto 01029/2006-CR imprime «Aprobado Com.Permanente - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/224697B2CEE7BB06052572920072D0C5"
+      "detail": "La ficha de seguimiento del Proyecto 01029/2006-CR imprime «Aprobado Com.Permanente - 1ra. votación». · 15 votos a favor, 2 en contra y 4 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE90525731E000EA667/$FILE/PER-2006-16A.pdf#page=126",
+      "tally": {
+        "in_favor": 15,
+        "against": 2,
+        "abstain": 4
+      }
     },
     {
       "date": "2007-08-23",

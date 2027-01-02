@@ -6,8 +6,13 @@
     {
       "date": "2011-01-27",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 04190/2010-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/1ED6AC44E28E48250525777600538ADD"
+      "detail": "La ficha de seguimiento del Proyecto 04190/2010-CR imprime «Aprobado 1ra. votación». · 17 votos a favor, 1 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905257825007262EB/$FILE/PER-2010-7.pdf#page=14",
+      "tally": {
+        "in_favor": 17,
+        "against": 1,
+        "abstain": 1
+      }
     },
     {
       "date": "2011-01-27",

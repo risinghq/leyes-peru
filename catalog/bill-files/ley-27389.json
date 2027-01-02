@@ -6,8 +6,13 @@
     {
       "date": "2000-12-28",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 01138/2000-PE imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso/D335D089FE9A42A805256CE1006D594F"
+      "detail": "La ficha de seguimiento del Proyecto 01138/2000-PE imprime «Aprobado». · 60 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/052564B400212FE1052569C40081084A/$FILE/SLO-2000-13C.pdf#page=7",
+      "tally": {
+        "in_favor": 60,
+        "against": 0,
+        "abstain": 1
+      }
     },
     {
       "date": "2000-12-30",

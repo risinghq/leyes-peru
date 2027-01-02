@@ -6,8 +6,14 @@
     {
       "date": "2003-04-22",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 04927/2002-CR imprime «Aprobado - Pleno,primera votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2001.nsf/PorNumeroInverso/04927"
+      "detail": "La ficha de seguimiento del Proyecto 04927/2002-CR imprime «Aprobado - Pleno,primera votación». · 75 votos a favor, 0 en contra y 5 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905256D2C004F9441/$FILE/SLO-2002-19.pdf#page=25",
+      "tally": {
+        "in_favor": 75,
+        "against": 0,
+        "abstain": 5
+      },
+      "without_list": "El Diario de los Debates nombra a 72 de los 75 congresistas que votaron a favor."
     },
     {
       "date": "2003-04-24",

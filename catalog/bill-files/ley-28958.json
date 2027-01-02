@@ -6,8 +6,13 @@
     {
       "date": "2007-01-04",
       "state": "APROBADO EN LA COMISIÓN PERMANENTE",
-      "detail": "La ficha de seguimiento del Proyecto 00104/2006-PE imprime «Aprobado Com.Permanente - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/70D226D2BCD62BC1052571DC005935E6"
+      "detail": "La ficha de seguimiento del Proyecto 00104/2006-PE imprime «Aprobado Com.Permanente - 1ra. votación». · 16 votos a favor, 0 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE90525725A0007E982/$FILE/PER-2006-4.pdf#page=44",
+      "tally": {
+        "in_favor": 16,
+        "against": 0,
+        "abstain": 1
+      }
     },
     {
       "date": "2007-01-11",

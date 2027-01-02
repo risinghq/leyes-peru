@@ -35,8 +35,13 @@
     {
       "date": "2000-05-11",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 03514/1997-CR imprime «Aprobado -».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/42C13F88648FEC3F05256CE1006A381C"
+      "detail": "La ficha de seguimiento del Proyecto 03514/1997-CR imprime «Aprobado -». · 81 votos a favor, 1 en contra y 9 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE9052568DC006F3995/$FILE/SLO-1999-4B.pdf#page=15",
+      "tally": {
+        "in_favor": 81,
+        "against": 1,
+        "abstain": 9
+      }
     },
     {
       "date": "2000-05-27",

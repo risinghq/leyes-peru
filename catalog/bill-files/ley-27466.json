@@ -15,8 +15,13 @@
     {
       "date": "2001-05-17",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 01110/2000-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2000.nsf/PorNumeroInverso/E99D410C5DA8A34B05256CE1006D5A8B"
+      "detail": "La ficha de seguimiento del Proyecto 01110/2000-CR imprime «Aprobado». · 69 votos a favor, 6 en contra y 8 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905256A4F007F227D/$FILE/SLO-2000-23.pdf#page=18",
+      "tally": {
+        "in_favor": 69,
+        "against": 6,
+        "abstain": 8
+      }
     }
   ]
 }

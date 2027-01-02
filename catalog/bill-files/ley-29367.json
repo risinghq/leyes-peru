@@ -6,20 +6,35 @@
     {
       "date": "2008-05-22",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01465/2006-CR imprime «Aprobado - 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/EA9A7671B5FAB9C70525731B00768774"
+      "detail": "La ficha de seguimiento del Proyecto 01465/2006-CR imprime «Aprobado - 1ra. votación». · 63 votos a favor, 11 en contra y 6 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905257452000D9411/$FILE/SLO-2007-2V.pdf#page=29",
+      "tally": {
+        "in_favor": 63,
+        "against": 11,
+        "abstain": 6
+      }
     },
     {
       "date": "2008-05-22",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 01465/2006-CR imprime «Dispensado 2da Votación - Ac. Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/EA9A7671B5FAB9C70525731B00768774"
+      "detail": "La ficha de seguimiento del Proyecto 01465/2006-CR imprime «Dispensado 2da Votación - Ac. Pleno». · 56 votos a favor, 8 en contra y 11 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905257452000D9411/$FILE/SLO-2007-2V.pdf#page=31",
+      "tally": {
+        "in_favor": 56,
+        "against": 8,
+        "abstain": 11
+      }
     },
     {
       "date": "2009-05-13",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 01465/2006-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2006.nsf/Numinversopa/EA9A7671B5FAB9C70525731B00768774"
+      "detail": "La ficha de seguimiento del Proyecto 01465/2006-CR imprime «Aprobado». · 67 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE9052575B6000D0208/$FILE/SLO-2008-12.pdf#page=32",
+      "tally": {
+        "in_favor": 67,
+        "against": 0,
+        "abstain": 0
+      }
     },
     {
       "date": "2009-05-29",

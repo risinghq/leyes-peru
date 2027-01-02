@@ -8,8 +8,13 @@
     {
       "date": "1998-05-14",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 03378/1997-CR imprime «Aprobado».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley1995.nsf/PorNumeroInverso/9960A4F493B1DE3D05256CE1006A335D"
+      "detail": "La ficha de seguimiento del Proyecto 03378/1997-CR imprime «Aprobado». · 57 votos a favor, 0 en contra y 22 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE90525661300732D85/$FILE/SLO-1997-15B.pdf#page=18",
+      "tally": {
+        "in_favor": 57,
+        "against": 0,
+        "abstain": 22
+      }
     },
     {
       "date": "1998-06-03",

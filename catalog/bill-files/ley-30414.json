@@ -42,26 +42,50 @@
     {
       "date": "2015-10-01",
       "state": "APROBADO EN PRIMERA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00009/2011-CR imprime «Aprobado 1ra. votación».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/6BA4EDDD031B32080525838500627033"
+      "detail": "La ficha de seguimiento del Proyecto 00009/2011-CR imprime «Aprobado 1ra. votación». · 61 votos a favor, 4 en contra y 20 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905257ED2005CC4FE/$FILE/PLO-2015-16.pdf#page=72",
+      "tally": {
+        "in_favor": 61,
+        "against": 4,
+        "abstain": 20
+      },
+      "without_list": "El Diario de los Debates solo da el total."
     },
     {
       "date": "2015-10-01",
       "state": "EXONERADO DE SEGUNDA VOTACIÓN",
-      "detail": "La ficha de seguimiento del Proyecto 00009/2011-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/6BA4EDDD031B32080525838500627033"
+      "detail": "La ficha de seguimiento del Proyecto 00009/2011-CR imprime «Dispensado 2da Votación - por Acuerdo del Pleno». · 65 votos a favor, 5 en contra y 15 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905257ED2005CC4FE/$FILE/PLO-2015-16.pdf#page=72",
+      "tally": {
+        "in_favor": 65,
+        "against": 5,
+        "abstain": 15
+      },
+      "without_list": "El Diario de los Debates solo da el total."
     },
     {
       "date": "2015-10-01",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 00009/2011-CR imprime «Aprobado - la Aclaración al texto aprobado, planteada por el Presidente de la Comisión de Constitución, Congresista Otárola Peñaranda».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/6BA4EDDD031B32080525838500627033"
+      "detail": "La ficha de seguimiento del Proyecto 00009/2011-CR imprime «Aprobado - la Aclaración al texto aprobado, planteada por el Presidente de la Comisión de Constitución, Congresista Otárola Peñaranda». · 73 votos a favor, 3 en contra y 1 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905257ED2005CC4FE/$FILE/PLO-2015-16.pdf#page=104",
+      "tally": {
+        "in_favor": 73,
+        "against": 3,
+        "abstain": 1
+      },
+      "without_list": "El Diario de los Debates solo da el total."
     },
     {
       "date": "2015-10-21",
       "state": "APROBADO",
-      "detail": "La ficha de seguimiento del Proyecto 00009/2011-CR imprime «Aprobado - diversos errores materiales en el texto sustitutorio del proyecto de Ley 9/2011-CR y otros».",
-      "source": "https://www2.congreso.gob.pe/sicr/tradocestproc/clproley2011.nsf/Local%20Por%20Numero%20Inverso/6BA4EDDD031B32080525838500627033"
+      "detail": "La ficha de seguimiento del Proyecto 00009/2011-CR imprime «Aprobado - diversos errores materiales en el texto sustitutorio del proyecto de Ley 9/2011-CR y otros». · 80 votos a favor, 0 en contra y 0 abstenciones",
+      "source": "https://www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE905257EE6000D5367/$FILE/PLO-2015-21.pdf#page=24",
+      "tally": {
+        "in_favor": 80,
+        "against": 0,
+        "abstain": 0
+      },
+      "without_list": "El Diario de los Debates solo da el total."
     },
     {
       "date": "2015-12-15",
